@@ -712,8 +712,10 @@ lux_guide/
     guide.css           styles de ces fiches
     communaute.js       astuces de la communauté, autonome, une entrée par fiche
     simulateur.js       calcul du net et de la capacité d'emprunt
+    emprunt_champs.js   ses champs : une liste courte devient une rangée de boutons, un petit nombre un compteur
     emprunt_etapes.js   le parcours en étapes de la capacité d'emprunt : frise, boutons, résumés
     emprunt_bilan.js    son panneau de résultat : le prix, ce qu'il coûte, qui le paie, la mensualité
+    emprunt_aides.js    ses aides de l'État : une ligne de résumé par aide (montant, plafond de revenu, où la demander), le détail dessous
     simulateur.css      la tête de la rubrique Simulateurs et ce parcours
     chat.js             profil, recherche, appel au modèle
     ui.js               rendu des panneaux, comparateur, carte, widget, administration

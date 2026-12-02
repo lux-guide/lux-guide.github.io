@@ -90,6 +90,64 @@
 }
 .row-trois { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .row-quatre { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.row-deux { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 28px; }
+.emp-etape .champ { margin-top: 18px; }
+.emp-etape h3 + .champ { margin-top: 0; }
+.emp-etape .champ + .row, .emp-etape .row + .champ { margin-top: 18px; }
+
+/* ---------- Des champs à la mesure de ce qu'ils reçoivent ----------
+   La colonne donne sa largeur à l'intitulé et à l'aide, pas au champ : « 25 ans »
+   n'a pas à être aussi large qu'un montant, ni un montant aussi large que sa
+   colonne. La largeur suit l'unité, que pose app/emprunt_etapes.js. */
+.champ-unite { max-width: 220px; }
+.champ-unite[data-unite="%"], .champ-unite[data-unite="ans"], .champ-unite[data-unite="mois"] { max-width: 132px; }
+
+/* Un choix parmi trois ou quatre : tous visibles, côte à côte, à la largeur de
+   leur texte. Une liste déroulante cachait les autres choix et coupait le sien.
+   Les boutons sont écrits par app/emprunt_champs.js depuis les options. */
+.choix {
+  display: grid; grid-auto-flow: column; grid-auto-columns: 1fr;
+  width: fit-content; max-width: 100%;
+  border: 1px solid var(--border-fort); border-radius: 11px; background: var(--surface);
+}
+.choix button {
+  font: inherit; text-align: left; cursor: pointer; min-width: 108px;
+  display: flex; flex-direction: column; justify-content: center; gap: 1px;
+  padding: 8px 18px 9px; min-height: 51px;
+  border: 0; border-left: 1px solid var(--border-fort); background: none; color: var(--text);
+  transition: background .14s, box-shadow .14s;
+}
+.choix button:first-child { border-left: 0; border-radius: 10px 0 0 10px; }
+.choix button:last-child { border-radius: 0 10px 10px 0; }
+.choix b { font-size: 15px; font-weight: 600; line-height: 1.35; white-space: nowrap; }
+.choix i { font-style: normal; font-size: 12.5px; line-height: 1.35; color: var(--muted); white-space: nowrap; }
+.choix button:hover { background: var(--surface-2); }
+.choix button[aria-checked="true"] { background: var(--accent-soft); box-shadow: inset 0 0 0 1.5px var(--accent); }
+.choix button[aria-checked="true"] b { color: var(--accent); }
+.choix button[aria-checked="true"] i { color: var(--text-2); }
+.choix button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; position: relative; z-index: 1; }
+
+/* Un petit nombre entier : moins, le nombre, plus. */
+.compteur {
+  display: inline-grid; grid-template-columns: 46px 52px 46px; width: fit-content;
+  border: 1px solid var(--border-fort); border-radius: 11px; background: var(--surface);
+  transition: border-color .16s, box-shadow .16s;
+}
+.compteur:focus-within { border-color: var(--accent); box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 15%, transparent); }
+.compteur input {
+  border: 0; border-radius: 0; padding: 12px 0; text-align: center; background: none;
+  font-variant-numeric: tabular-nums; -moz-appearance: textfield; appearance: textfield;
+}
+.compteur input:focus { box-shadow: none; }
+.compteur input::-webkit-outer-spin-button, .compteur input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+.compteur button {
+  font: inherit; font-size: 19px; line-height: 1; cursor: pointer;
+  border: 0; background: none; color: var(--text-2); border-radius: 10px;
+  transition: background .14s, color .14s;
+}
+.compteur button:hover:not(:disabled) { background: var(--surface-2); color: var(--accent); }
+.compteur button:disabled { color: var(--border-fort); cursor: default; }
+.compteur button:focus-visible { outline: 2px solid var(--accent); outline-offset: -3px; }
 
 /* L'unité dans le champ. --n est la longueur de l'unité, posée par
    app/emprunt_etapes.js : le texte saisi s'arrête avant elle. */
@@ -189,6 +247,54 @@
   .bil-bloc { margin-top: 14px; }
   .bil-mois { padding-top: 0; border-top: 0; }
 }
+/* ---------- Les aides de l'État : le résumé, puis le détail ----------
+   Une ligne par aide, en colonnes : le nom, ce qu'elle vaut pour la situation
+   saisie, le plafond de revenu, l'endroit où elle se demande. La ligne s'ouvre
+   sur le détail (app/emprunt_aides.js). L'en-tête et les lignes partagent la
+   même grille, pour que les colonnes tombent l'une sous l'autre. */
+.aides-liste { margin-top: 18px; border: 1px solid var(--border); border-radius: var(--r-s); background: var(--surface); overflow: hidden; }
+.aides-liste .aides-locatif { margin: 14px 18px; }
+.aide-ligne {
+  display: grid; align-items: start; column-gap: 22px;
+  grid-template-columns: minmax(0, 1.45fr) minmax(0, 1.15fr) minmax(0, .95fr) minmax(0, 1.2fr);
+  padding: 13px 46px 13px 18px;
+}
+.aides-tete {
+  padding-top: 10px; padding-bottom: 10px; background: var(--surface-2);
+  font-size: 12.5px; font-weight: 600; color: var(--muted);
+}
+.aide-l { border-top: 1px solid var(--border); }
+.aide-l summary { list-style: none; cursor: pointer; position: relative; }
+.aide-l summary::-webkit-details-marker { display: none; }
+.aide-l summary::after {
+  content: ""; position: absolute; right: 20px; top: 22px; width: 8px; height: 8px;
+  border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted);
+  transform: rotate(45deg); transition: transform .18s;
+}
+.aide-l[open] summary::after { transform: translateY(4px) rotate(-135deg); }
+.aide-l summary:hover { background: var(--surface-2); }
+.aide-l summary:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.aide-l[open] summary { background: var(--accent-soft); }
+.aide-ligne b, .aide-ligne i { display: block; font-style: normal; }
+.aide-ligne i { margin-top: 1px; font-size: 12.5px; line-height: 1.4; color: var(--muted); font-weight: 400; }
+.a-nom b { font-size: 15px; font-weight: 600; }
+.a-montant b { font-family: var(--serif); font-size: 19px; line-height: 1.25; font-weight: 400; color: var(--accent); font-variant-numeric: tabular-nums; }
+.a-plafond, .a-ou { font-size: 13.5px; line-height: 1.45; padding-top: 2px; }
+
+/* Le détail en deux colonnes, ce que c'est puis ce qu'il faut remplir et
+   fournir, pour ne pas étirer une phrase sur toute la largeur de l'écran. */
+.aide-detail {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 4px 28px;
+  padding: 16px 18px 18px; border-top: 1px solid var(--border);
+}
+.aide-detail p, .aide-detail ul { margin: 0 0 10px; font-size: 14px; }
+.aide-detail .sous { color: var(--muted); }
+.aide-detail .a-bloc + .a-bloc { margin-top: 14px; }
+.aide-detail h4 { margin: 0 0 5px; font-size: 13px; font-weight: 600; color: var(--muted); }
+.aide-detail ul { padding-left: 18px; }
+.aide-detail li { margin: 3px 0; }
+.aide-detail .liens { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 4px 0 0; font-size: 13.5px; }
+
 @media (max-width: 1000px) {
   .row-trois, .row-quatre { grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); }
 }
@@ -197,5 +303,16 @@
   .bil-mois { padding-top: 14px; border-top: 1px solid var(--border); }
   .emp-frise { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 14px; }
   .emp-frise li:nth-child(2n)::after { display: none; }
-  .row-trois, .row-quatre { grid-template-columns: 1fr; }
+  .row-trois, .row-quatre, .row-deux { grid-template-columns: 1fr; }
+  /* Au téléphone, les choix s'empilent : chacun garde son texte entier. */
+  .choix { grid-auto-flow: row; width: 100%; }
+  .choix button { border-left: 0; border-top: 1px solid var(--border-fort); flex-direction: row; align-items: baseline; gap: 8px; justify-content: flex-start; }
+  .choix button:first-child { border-top: 0; border-radius: 10px 10px 0 0; }
+  .choix button:last-child { border-radius: 0 0 10px 10px; }
+  /* Au téléphone, une aide est une petite fiche : le nom, le montant, puis le
+     plafond et l'endroit, chacun précédé du nom de sa colonne. */
+  .aides-tete { display: none; }
+  .aides-liste > .aide-l:first-of-type, .aides-liste > .aides-tete + .aide-l { border-top: 0; }
+  .aide-ligne { grid-template-columns: 1fr; row-gap: 7px; padding-right: 42px; }
+  .a-plafond::before, .a-ou::before { content: attr(data-t) " : "; color: var(--muted); }
 }

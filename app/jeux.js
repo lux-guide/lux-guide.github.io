@@ -10,6 +10,8 @@
 // ouverte ne les publie sous forme exploitable, et chaque ligne a été relevée à
 // la main. Les coordonnées viennent du géocodeur officiel apiv3.geoportail.lu,
 // figées ici pour que la carte s'affiche sans un appel de plus.
+// Un lieu relevé un autre jour que RELEVE porte sa date dans « releve » : la
+// note sous la carte la dit.
 // Tout est générique et public, aucune donnée personnelle.
 
 (function () {
@@ -87,6 +89,16 @@
       lat: 49.88594, lon: 5.98347, min: 0, max: null,
       horaires: "Mardi et jeudi 12h à minuit, mercredi et vendredi 16h à minuit, samedi 10h à 1h, dimanche 10h à minuit. Fermé le lundi",
       quoi: "Aire de jeux pour les petits et, pour les grands, bowling et jeux. Les moins d'un an entrent sans payer."
+    },
+    {
+      // De l'autre côté de la frontière, à Sterpenich : relevé sur funnymountain.be,
+      // le point de la carte vient du lien de la page contact du lieu.
+      nom: "Funny Mountain", commune: "Arlon, Belgique", couvert: true,
+      adresse: "Rue de Grass 101, B-6700 Arlon",
+      tel: "+32 63 39 59 99", mail: "info@funnymountain.be",
+      lat: 49.63922, lon: 5.88622, min: 5, max: null, releve: "29 novembre 2026",
+      horaires: "Mardi à jeudi 14h à 18h, vendredi 16h à 19h, samedi et dimanche 10h à 18h. Pendant les congés scolaires belges, mardi à dimanche 10h à 18h. Fermé le lundi",
+      quoi: "Salle d'escalade ludique, permise dès 5 ans, pour débutants comme pour grimpeurs expérimentés. La séance se réserve en ligne ; arriver 20 à 25 minutes avant pour l'équipement et les consignes, avec des baskets d'intérieur propres."
     },
     {
       nom: "Parc Merveilleux", commune: "Bettembourg", couvert: false,
@@ -257,6 +269,13 @@
     }).join("");
   }
 
+  // « (Funny Mountain le 29 novembre 2026) » : les lieux relevés un autre jour.
+  function autresReleves() {
+    var t = LIEUX.filter(function (l) { return l.releve; })
+      .map(function (l) { return l.nom + " le " + l.releve; });
+    return t.length ? " (" + t.join(", ") + ")" : "";
+  }
+
   function ecrire(p) {
     p.innerHTML =
       "<h1>Où jouer avec les enfants</h1>" +
@@ -271,7 +290,7 @@
       '<tbody id="jx-corps"></tbody></table></div>' +
       '<div id="jx-map"></div>' +
       '<p class="jx-note">Cliquer une ligne la montre sur la carte. Horaires et tranches ' +
-      "d'âge relevés le " + RELEVE + " auprès des annuaires et des pages des lieux, les " +
+      "d'âge relevés le " + RELEVE + autresReleves() + " auprès des annuaires et des pages des lieux, les " +
       "coordonnées auprès du géocodeur officiel. Les tarifs ne figurent pas ici : ils changent " +
       "souvent, varient selon la durée, le jour et l'âge, et aucune source publique ne les tient " +
       "à jour. Un appel avant de partir évite la porte fermée, en particulier le lundi, jour de " +

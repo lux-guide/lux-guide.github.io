@@ -1422,15 +1422,10 @@
   // Trois etapes, dans l'ordre ou la banque les fait : la mensualite que le
   // net supporte, le capital que cette mensualite rembourse, puis le prix
   // d'achat une fois les frais d'acte payes et la quotite CSSF respectee.
-  // Les aides de l'Etat suivent, avec le montant qui s'applique au cas saisi.
+  // Les aides de l'Etat, avec le montant qui s'applique au cas saisi, sont
+  // ecrites par app/emprunt_aides.js, qui ecoute le meme evenement.
 
   var EFFORTS = [[0.33, "33 %"], [0.35, "35 %"], [0.40, "40 %"], [0.45, "45 %"]];
-
-  // Plafonds de revenu de la prime d'accession a la propriete, moyenne des
-  // revenus 2024 et 2025, logement.public.lu, page du 5 fevrier 2026.
-  var PRIME_PLAFONDS = { seul: 52233.65, couple: 78345.72, enfants: [99239.18, 120132.64, 141026.10], parEnfantSup: 15665.33 };
-  // Garantie de l'Etat, guichet.lu, page du 17 fevrier 2026, valeurs 2025.
-  var GARANTIE = { seul: 101874.03, plusieurs: 141048.97, plafond: 303862, part: 0.40 };
 
   // Communes montrees en premier dans la table des surfaces : les plus
   // peuplees et les chefs-lieux, la ou les nouveaux arrivants cherchent.
@@ -1580,7 +1575,8 @@
         ? "Les charges en cours absorbent déjà toute la part des revenus qu'une banque accepte. Aucun nouveau prêt n'est possible sans les solder ou sans revenus supplémentaires."
         : "Saisissez au moins un revenu pour calculer une capacité d'emprunt."));
       $("#e-surface").innerHTML = "";
-      rendreAides(o, plan);
+      rendreDossier();
+      rendreSourcesEmprunt();
       return;
     }
 
@@ -1681,7 +1677,8 @@
       + "la demander en même temps que l'offre de prêt, elle pèse sur la mensualité réelle."));
 
     rendreSurfaces(plan);
-    rendreAides(o, plan);
+    rendreDossier();
+    rendreSourcesEmprunt();
     var bs = $("#sim-emprunt .onglets-internes button[data-vue=surface]");
     if (bs) bs.textContent = plan.prix > 0 ? "Ce que " + eur(plan.prix) + " achète" : "Ce que ça achète";
   }
@@ -1742,166 +1739,6 @@
       det.appendChild(t2.wrap);
       z.appendChild(det);
     }
-  }
-
-  // Les aides de l'Etat, chacune avec le montant qui s'applique au cas saisi.
-  function carteAide(titre, chiffre, sousChiffre, paras, liens) {
-    var c = el("div", "card aide");
-    c.appendChild(el("h3", null, titre));
-    if (chiffre) c.appendChild(el("div", "chiffre", chiffre));
-    if (sousChiffre) c.appendChild(el("p", "sous", sousChiffre));
-    paras.forEach(function (p) {
-      if (typeof p === "string") { c.appendChild(el("p", null, p)); return; }
-      c.appendChild(el("h4", null, p.h));
-      var ul = el("ul");
-      p.l.forEach(function (x) { ul.appendChild(el("li", null, x)); });
-      c.appendChild(ul);
-    });
-    if (liens && liens.length) {
-      var pl = el("p", "liens");
-      liens.forEach(function (l) {
-        if (l.fiche) {
-          var b = el("button", "lien-fiche-inline", l.t);
-          b.type = "button";
-          b.addEventListener("click", function () { montrerFiche(l.fiche); });
-          pl.appendChild(b);
-        } else {
-          var a = el("a", null, l.t);
-          a.href = l.u; a.target = "_blank"; a.rel = "noopener noreferrer";
-          pl.appendChild(a);
-        }
-      });
-      c.appendChild(pl);
-    }
-    return c;
-  }
-
-  function rendreAides(o, plan) {
-    var z = $("#e-aides");
-    z.innerHTML = "";
-    var P = window.SIM.params();
-    var enf = o.enfants;
-    var locatif = o.situation === "locatif";
-    if (locatif) {
-      var nl = el("p", "notice small aides-locatif");
-      nl.textContent = "Ces aides visent la résidence principale. Pour un achat locatif, il ne reste que la déduction "
-        + "des intérêts et des charges du revenu locatif, et le régime d'amortissement accéléré annoncé le 16 juillet 2026 "
-        + "(6 % par an pendant 6 ans jusqu'à 600 000 € par immeuble), à confirmer par la loi.";
-      z.appendChild(nl);
-    }
-
-    // 1. Bellegen Akt
-    var aktMax = P.bellegenAkt * o.acquereurs;
-    z.appendChild(carteAide("Bëllegen Akt, le crédit d'impôt chez le notaire",
-      locatif ? "0 €" : eur(plan.frais.akt),
-      locatif ? "réservé à l'habitation personnelle, rien pour du locatif"
-              : "sur " + eur(plan.frais.droitsBruts) + " de droits, plafond " + eur(aktMax) + " pour " + o.acquereurs + (o.acquereurs > 1 ? " acquéreurs" : " acquéreur"),
-      ["Les droits d'enregistrement et de transcription font " + pct(P.droitsEnregistrement + P.droitsTranscription)
-        + " du prix. L'État en abandonne jusqu'à " + eur(P.bellegenAkt) + " par acquéreur, une fois dans la vie, et ce qui n'est pas utilisé reste "
-        + "disponible pour un achat suivant. Sans condition de revenu ni de prix.",
-       { h: "Conditions", l: ["Occuper le logement soi-même dans les 2 ans de l'acte, 4 ans pour un terrain à bâtir.",
-                              "Y rester au moins 2 ans de suite. Louer avant, même en partie, oblige à rembourser le crédit.",
-                              "Un minimum de 100 € de droits reste toujours perçu."] },
-       { h: "Démarche", l: ["Rien à demander : le notaire l'inscrit dans l'acte et le déduit du décompte.",
-                            "Le gouvernement a annoncé le 16 juillet 2026 un passage à 45 000 € pour les actes signés depuis cette date. Tant que la loi n'est pas votée, le notaire applique 40 000 € et la différence se demande ensuite en remboursement à l'Administration de l'enregistrement."] }],
-      [{ t: "Guichet.lu, la fiche", u: "https://guichet.public.lu/fr/citoyens/aides/logement-construction/aides-indirectes/credit-impot-actes-notaries.html" },
-       { t: "Administration de l'enregistrement", u: "https://pfi.public.lu/fr/citoyen/enregistrement/credit-impot.html" },
-       { t: "Communiqué du 16 juillet 2026", u: "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/07-juillet/16-meisch-roth-booster-wunnengsbau2.html" }]));
-
-    // 2. TVA logement
-    z.appendChild(carteAide("TVA logement à 3 %, sur le neuf et les travaux",
-      "jusqu'à " + eur(P.tvaLogementPlafond),
-      "de TVA en moins par logement, soit 14 points sur environ " + eur(P.tvaLogementPlafond / 0.14) + " de travaux hors taxe",
-      ["Le taux normal est de 17 %. Pour créer ou rénover la résidence principale, il descend à 3 % sur les travaux, "
-        + "jusqu'à ce que l'avantage atteigne " + eur(P.tvaLogementPlafond) + " sur la vie du logement. Un appartement acheté sur plan en profite "
-        + "sur sa part construction, un logement ancien sur ses travaux de rénovation.",
-       { h: "Conditions", l: ["Le logement sert d'habitation principale pendant au moins 2 ans, sinon l'avantage se rembourse avec les intérêts légaux.",
-                              "L'habitation principale occupe plus des trois quarts de la surface, sinon l'avantage est proportionnel.",
-                              "Le neuf mis en location n'y a plus droit depuis 2024, la rénovation d'un logement loué si."] },
-       { h: "Démarche et pièces", l: ["Application directe : la demande se dépose avant le début des travaux, signée par l'entreprise et par vous, et la facture arrive à 3 %.",
-                                      "Remboursement : après paiement à 17 %, dans les 5 ans, pour au moins 3 000 € hors taxe et 6 mois de factures.",
-                                      "Formulaires sur Guichet.lu, à envoyer au bureau d'imposition Luxembourg 12 de l'Administration de l'enregistrement. Le solde d'avantage restant sur un logement se consulte sur MyGuichet.",
-                                      "Un doublement du plafond à 100 000 € a été annoncé en juin 2026, sous réserve de l'accord de la Commission européenne : pas encore applicable."] }],
-      [{ t: "Guichet.lu, remboursement ou application directe", u: "https://guichet.public.lu/fr/citoyens/aides/logement-construction/aides-indirectes/remboursement-tva-taux-reduit.html" },
-       { t: "Formulaire d'application directe", u: "https://guichet.public.lu/dam-assets/catalogue-formulaires/logement-aides/application-tva/demande-application-fr.pdf" },
-       { t: "Formulaire de remboursement", u: "https://guichet.public.lu/dam-assets/catalogue-formulaires/logement-aides/remboursement-tva/remboursement-tva-fr.pdf" }]));
-
-    // 3. Prime d'accession
-    var plafondPrime = enf > 0
-      ? (enf <= 3 ? PRIME_PLAFONDS.enfants[enf - 1] : PRIME_PLAFONDS.enfants[2] + (enf - 3) * PRIME_PLAFONDS.parEnfantSup)
-      : (o.acquereurs > 1 ? PRIME_PLAFONDS.couple : PRIME_PLAFONDS.seul);
-    z.appendChild(carteAide("Prime d'accession à la propriété",
-      "500 à 10 000 €",
-      "selon le revenu et la composition du ménage, + 40 % en copropriété ou maison en rangée, + 15 % en jumelée",
-      ["Une aide en capital, versée une fois, pour un ménage qui achète ou construit sa résidence principale avec un prêt hypothécaire "
-        + "et dont le revenu reste sous un plafond. Pour votre ménage, tel que saisi, ce plafond est de " + eur(plafondPrime)
-        + " par an, revenu moyen des deux années précédentes, au sens de la loi sur les aides au logement.",
-       { h: "Conditions", l: ["Résider au Luxembourg depuis plus de 3 mois, être inscrit au registre national.",
-                              "Ne posséder aucun autre logement, même à l'étranger, au-delà d'un tiers en indivision.",
-                              "Habiter le logement au moins 2 ans. Toutes les aides en capital réunies ne dépassent pas 35 000 € par personne."] },
-       { h: "Démarche et pièces", l: ["Demande dans l'année qui suit l'acte notarié, au Guichet unique des aides au logement, 11 rue de Hollerich à Luxembourg, tél. 8002 1010.",
-                                      "Pièce d'identité, déclaration de composition du ménage (formulaire L/A21), déclaration sur l'honneur (A92), certificats de salaire des 2 années, copie de l'acte, certificat de prêt de la banque."] }],
-      [{ t: "Guichet.lu, la fiche et le formulaire", u: "https://guichet.public.lu/fr/citoyens/aides/logement-construction/aides-capital/prime-construction-acquisition.html" },
-       { t: "Logement.lu, les plafonds de revenu", u: "https://logement.public.lu/fr/proprietaire/obtenir-aide-achat-construction/prime-accession-propriete.html" }]));
-
-    // 4. Garantie de l'Etat
-    var garantieMax = Math.min(GARANTIE.plafond, GARANTIE.part * (plan.prix + plan.frais.total));
-    z.appendChild(carteAide("Garantie de l'État, quand l'apport manque",
-      plan.prix > 0 ? "jusqu'à " + eur(garantieMax) : "jusqu'à " + eur(GARANTIE.plafond),
-      "l'État se porte garant de la part du prêt au-delà de 60 % du coût, dans la limite de 40 % et de " + eur(GARANTIE.plafond),
-      ["Elle remplace l'apport que la banque exige d'un ménage qui a épargné régulièrement mais pas assez. Revenu maximal : "
-        + eur(o.acquereurs > 1 ? GARANTIE.plusieurs : GARANTIE.seul) + " par an pour " + (o.acquereurs > 1 ? "plusieurs emprunteurs" : "un emprunteur seul") + ", valeurs 2025.",
-       { h: "Conditions", l: ["Avoir épargné au moins 3 ans sur un compte de la même banque, avec un solde qui a monté d'au moins 1 000 € nets par an.",
-                              "Un prêt hypothécaire qui finance au moins 60 % du coût du projet, pour la résidence principale.",
-                              "Aucun autre logement possédé au-delà d'un tiers en indivision."] },
-       { h: "Pièces", l: ["Historique du compte d'épargne sur 3 ans, compromis ou acte, plan de financement et conditions du prêt, justificatifs de revenus, formulaires L/A21 et A92.",
-                          "Les pièces manquantes se fournissent dans les 3 mois, sinon le dossier est classé."] }],
-      [{ t: "Guichet.lu, la fiche et le formulaire", u: "https://guichet.public.lu/fr/citoyens/aides/logement-construction/aides-capital/garantie-etat.html" }]));
-
-    // 5. Subvention d'interet
-    var plafondSubv = (o.jeune ? P.subvPlafondPretJeune : P.subvPlafondPret) + enf * P.subvMajorationEnfant;
-    var pretRetenu = Math.min(plan.emprunt, plafondSubv);
-    z.appendChild(carteAide("Subvention d'intérêt, chaque année",
-      "0,25 à 3,50 points",
-      "de taux pris en charge par l'État, sur un prêt retenu jusqu'à " + eur(plafondSubv) + " pour votre ménage",
-      ["Une aide qui suit le prêt pendant toute sa durée, versée à la banque ou à vous, selon le revenu et le nombre d'enfants. "
-        + "Sur votre emprunt, la part retenue serait de " + eur(pretRetenu) + " : à 1 point de subvention, cela fait "
-        + eur(pretRetenu * 0.01 / 12) + " par mois en moins. Le plafond de prêt est passé à 250 000 € le 16 juillet 2026, "
-        + "majoré de 30 000 € par enfant, et à 300 000 € quand tous les acquéreurs ont 35 ans ou moins.",
-       { h: "Conditions", l: ["Résidence principale occupée au moins 2 ans après le premier versement, et tant que l'aide court.",
-                              "Revenu du ménage sous le plafond de la loi, revu chaque année. La subvention ne dépasse jamais le taux du prêt."] },
-       { h: "Démarche et pièces", l: ["Demande à tout moment de l'année au Guichet unique des aides au logement, puis renouvelée.",
-                                      "Pièce d'identité, L/A21, A92, acte notarié, certificat de prêt, justificatifs de revenus.",
-                                      "La fiche Guichet.lu du 19 février 2026 affiche encore l'ancien plafond de 200 000 € : le communiqué du gouvernement fait foi pour les demandes depuis le 16 juillet 2026."] }],
-      [{ t: "Guichet.lu, la fiche et le formulaire", u: "https://guichet.public.lu/fr/citoyens/aides/logement-construction/aides-interet/subvention-interet.html" },
-       { t: "Communiqué du 16 juillet 2026", u: "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/07-juillet/16-meisch-roth-booster-wunnengsbau2.html" }]));
-
-    // 6. Deduction des interets
-    var membres = o.acquereurs + enf;
-    z.appendChild(carteAide("Déduire les intérêts du prêt de l'impôt",
-      plan.interetsAn1 > 0 ? "≈ " + eur(plan.interetsAn1) : "",
-      plan.interetsAn1 > 0 ? "d'intérêts la première année sur cet emprunt, déductibles en entier les deux premières années" : "",
-      ["Ensuite le plafond dépend de l'ancienneté d'occupation et se multiplie par le nombre de membres du ménage : pour "
-        + membres + (membres > 1 ? " personnes" : " personne") + ", " + eur(4000 * membres) + " par an les années 3 à 6, puis "
-        + eur(3000 * membres) + ", puis " + eur(2000 * membres) + ". Cela passe par la déclaration annuelle, pas par la paie.",
-       { h: "À prévoir", l: ["Garder le certificat d'intérêts que la banque envoie chaque début d'année.",
-                             "L'assurance solde restant dû est déductible aussi, et une prime unique l'est avec un plafond majoré : demandez le décompte à l'assureur."] }],
-      [{ t: "La fiche du guide sur la déduction", fiche: "interets" },
-       { t: "Administration des contributions directes", u: "https://impotsdirects.public.lu/fr/az/i/inter_debit.html" }]));
-
-    // 7. Achat sur plan
-    z.appendChild(carteAide("Achat sur plan : les droits sur le terrain seul",
-      "3 ans",
-      "pour les ventes en état futur d'achèvement signées depuis le 16 juillet 2026",
-      ["Quand la construction est achevée à 80 % au plus le jour de l'acte, les droits d'enregistrement et de transcription ne portent que sur la valeur "
-        + "du terrain, plus sur la partie construction. Sur un appartement neuf, la construction fait souvent la plus grande part du prix : "
-        + "l'économie dépasse alors le Bëllegen Akt lui-même, et les deux se cumulent.",
-       { h: "Démarche", l: ["Mesure annoncée par le gouvernement, projet de loi en cours : le notaire perçoit les droits pleins et l'excédent se demande en remboursement une fois la loi publiée.",
-                            "Demander au promoteur la ventilation terrain et construction dans l'acte."] }],
-      [{ t: "Communiqué du 16 juillet 2026", u: "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/07-juillet/16-meisch-roth-booster-wunnengsbau2.html" }]));
-
-    rendreDossier();
-    rendreSourcesEmprunt();
   }
 
   // Les pieces que la banque demande. Liste de Spuerkeess, feuille de rendez-vous

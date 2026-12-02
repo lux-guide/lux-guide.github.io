@@ -81,6 +81,7 @@
     cadre.appendChild(c);
     cadre.appendChild(el("span", "unite", UNITES[id]));
     cadre.style.setProperty("--n", String(UNITES[id].length));
+    cadre.setAttribute("data-unite", UNITES[id]);
   });
 
   // ---------- La frise et les boutons ----------

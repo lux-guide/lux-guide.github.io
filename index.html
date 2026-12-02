@@ -4,10 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vivre au Luxembourg</title>
-<link rel="stylesheet" href="app/styles.css?v=45">
+<link rel="stylesheet" href="app/styles.css?v=46">
 <link rel="stylesheet" href="app/guide.css?v=3">
-<link rel="stylesheet" href="app/simulateur.css?v=2">
+<link rel="stylesheet" href="app/simulateur.css?v=4">
 <link rel="stylesheet" href="app/entete.css?v=1">
+<script src="app/mesure.js" defer></script>
 </head>
 <body>
 
@@ -378,17 +379,20 @@
       </section>
 
       <section class="card emp-etape" data-etape="projet" data-titre="Projet et prêt" hidden>
+        <!-- Les listes de cette étape s'affichent en rangées de boutons et le
+             nombre d'enfants en compteur : app/emprunt_champs.js. Les listes
+             restent ici, avec leurs id, pour le calcul de ui.js. -->
         <h3 class="premier">Logement</h3>
-        <div class="row row-trois avec-aides">
-          <div>
-            <label for="e-situation">Ce que vous achetez</label>
-            <select id="e-situation">
-              <option value="primo" selected>Premier logement, résidence principale</option>
-              <option value="autre">Résidence principale, déjà propriétaire</option>
-              <option value="locatif">Investissement locatif</option>
-            </select>
-            <p class="aide-champ">Fixe la part du prix que le prêt peut couvrir : 100, 90 ou 80 %.</p>
-          </div>
+        <div class="champ">
+          <label for="e-situation">Ce que vous achetez</label>
+          <select id="e-situation">
+            <option value="primo" selected>Premier logement, résidence principale</option>
+            <option value="autre">Résidence principale, déjà propriétaire</option>
+            <option value="locatif">Investissement locatif</option>
+          </select>
+          <p class="aide-champ">Fixe la part du prix que le prêt peut couvrir : 100, 90 ou 80 %.</p>
+        </div>
+        <div class="row row-deux avec-aides">
           <div>
             <label for="e-apport">Fonds propres</label>
             <input type="number" id="e-apport" value="50000" min="0" step="5000">
@@ -401,7 +405,7 @@
           </div>
         </div>
         <h3>Prêt, et ce que la banque retient</h3>
-        <div class="row row-quatre avec-aides">
+        <div class="row row-deux avec-aides">
           <div>
             <label for="e-taux">Taux annuel</label>
             <input type="number" id="e-taux" value="3.9" min="0" step="0.1">
@@ -412,25 +416,25 @@
             <input type="number" id="e-duree" value="25" min="5" max="35" step="1">
             <p class="aide-champ">35 ans au plus chez Spuerkeess et la BIL, 30 chez BGL et Raiffeisen.</p>
           </div>
-          <div>
-            <label for="e-effort">Part des revenus en mensualités</label>
-            <select id="e-effort">
-              <option value="0.33">33 %, la plus prudente</option>
-              <option value="0.35">35 %, la moyenne observée</option>
-              <option value="0.40" selected>40 %, la plus courante</option>
-              <option value="0.45">45 %, le plus haut pratiqué</option>
-            </select>
-            <p class="aide-champ">Aucune règle légale : chaque banque décide selon le reste à vivre.</p>
-          </div>
-          <div>
-            <label for="e-part">Part des loyers et primes retenue</label>
-            <select id="e-part">
-              <option value="1">100 %, tout compte</option>
-              <option value="0.8" selected>80 %, le plus courant</option>
-              <option value="0.7">70 %, prudent</option>
-            </select>
-            <p class="aide-champ">Ils peuvent baisser : un locataire part, une prime saute. 70 % est l'usage le plus cité pour les loyers.</p>
-          </div>
+        </div>
+        <div class="champ">
+          <label for="e-effort">Part des revenus en mensualités</label>
+          <select id="e-effort">
+            <option value="0.33">33 %, la plus prudente</option>
+            <option value="0.35">35 %, la moyenne observée</option>
+            <option value="0.40" selected>40 %, la plus courante</option>
+            <option value="0.45">45 %, le plus haut pratiqué</option>
+          </select>
+          <p class="aide-champ">Aucune règle légale : chaque banque décide selon le reste à vivre.</p>
+        </div>
+        <div class="champ">
+          <label for="e-part">Part des loyers et primes retenue</label>
+          <select id="e-part">
+            <option value="1">100 %, tout compte</option>
+            <option value="0.8" selected>80 %, le plus courant</option>
+            <option value="0.7">70 %, prudent</option>
+          </select>
+          <p class="aide-champ">Ils peuvent baisser : un locataire part, une prime saute. 70 % est l'usage le plus cité pour les loyers.</p>
         </div>
       </section>
 
@@ -448,14 +452,8 @@
       <div id="e-surface"></div>
     </div>
     <div data-pane="aides" hidden>
-      <h2 id="e-titre-aides">Les aides de l'État, et les papiers à demander</h2>
-      <p class="lead small">
-        Sept dispositifs pour l'achat d'une résidence principale. Deux se règlent chez le notaire
-        ou avec l'entreprise, les autres se demandent au Guichet unique des aides au logement, sous
-        conditions de revenu. Chaque carte donne le montant pour la situation saisie, les conditions,
-        les pièces, et le lien officiel où déposer la demande.
-      </p>
-      <div id="e-aides" class="grid serre aides"></div>
+      <!-- Écrit par app/emprunt_aides.js : une ligne de résumé par aide, le détail dessous. -->
+      <div id="e-aides" class="aides-liste"></div>
     </div>
     <div data-pane="dossier" hidden>
       <div id="e-dossier"></div>
@@ -731,6 +729,7 @@
         envoyée à aucun serveur du guide.
       </p>
     </div>
+    <div id="lg-resume"></div>
     <div id="lignes-map"></div>
     <div id="lg-sortie"></div>
     <p class="hint" id="lg-source"></p>
@@ -1049,12 +1048,14 @@
 <script src="app/chat.js?v=40"></script>
 <script src="app/avantages.js?v=2"></script>
 <!-- Avant ui.js : ils ecoutent le plan que ui.js envoie des son premier calcul. -->
-<script src="app/emprunt_etapes.js?v=2"></script>
+<script src="app/emprunt_champs.js?v=1"></script>
+<script src="app/emprunt_etapes.js?v=3"></script>
 <script src="app/emprunt_bilan.js?v=1"></script>
-<script src="app/ui.js?v=46"></script>
-<script src="app/lignes.js?v=5"></script>
+<script src="app/emprunt_aides.js?v=1"></script>
+<script src="app/ui.js?v=47"></script>
+<script src="app/lignes.js?v=7"></script>
 <script src="app/cartes.js?v=14"></script>
-<script src="app/jeux.js?v=2"></script>
+<script src="app/jeux.js?v=3"></script>
 <script src="app/communaute.js?v=39"></script>
 <script src="app/communaute.js"></script>
 </body>
