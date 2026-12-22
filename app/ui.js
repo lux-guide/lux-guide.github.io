@@ -793,6 +793,12 @@
         a.href = src.u; a.target = "_blank"; a.rel = "noopener";
         bs.appendChild(a);
       });
+      // Une fiche ajoutée après la vérification d'ensemble porte sa propre date.
+      if (f.verifie) {
+        var MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
+        var dv = String(f.verifie).split("-");
+        bs.appendChild(el("p", "hint", "Relevé sur ces pages en " + (MOIS[Number(dv[1]) - 1] || "") + " " + dv[0] + "."));
+      }
       cote.appendChild(bs);
     }
 

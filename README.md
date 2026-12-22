@@ -125,7 +125,7 @@ L'ancre `#admin` continue de fonctionner.
 
 ### Protection des données
 
-Le guide n'a ni compte, ni serveur, ni mesure d'audience. Tout reste dans la mémoire locale du navigateur, et l'onglet **Mes données** liste les dix clés utilisées, leur contenu et leur taille.
+Le guide n'a ni compte ni serveur : ce que l'on saisit reste dans la mémoire locale du navigateur, et l'onglet **Mes données** liste les douze clés utilisées, leur contenu et leur taille. Les visites sont comptées par Google Analytics (`app/mesure.js`, adresse IP tronquée), ce que la page Mes données dit désormais : elle affirmait « pas de mesure d'audience ».
 
 Une exception est écrite noir sur blanc plutôt que passée sous silence : l'onglet Carte interroge Nominatim et Overpass, deux services publics basés sur OpenStreetMap. Les adresses saisies leur sont donc bien transmises, avec l'adresse IP, comme pour n'importe quelle recherche cartographique. Les autres onglets ne font aucun appel réseau.
 
@@ -441,6 +441,68 @@ La partie MRH réutilise la case study marché luxembourgeois du dépôt voisin 
 
 ---
 
+## Douze fiches sur la vie après l'installation
+
+Ajoutées le 22 décembre 2026, parce que le guide s'arrêtait à la première année : retraite,
+chômage, contrat de travail, arrêt maladie, maternité et congé parental, déclaration d'impôt,
+mariage et partenariat, études supérieures, quitter le pays, chiens, droit de vote, énergie.
+Quarante-huit fiches, quatre-vingt-onze questions, trois étapes de plus au parcours.
+
+Chaque fiche porte `verifie: "2026-12"`, que la fiche ouverte affiche sous ses sources : la
+mention « vérifié en août 2026 » de l'accueil ne vaut pas pour elles.
+
+**À relire par une personne avant de s'y fier.** Les chiffres ont été relevés dans les extraits
+des pages officielles que rend un moteur de recherche, les pages elles-mêmes n'étant pas
+joignables depuis l'environnement de travail. Sont écrits d'après la règle connue, sans extrait
+officiel relu : la clause d'essai écrite au plus tard à l'entrée en service, la fin du contrat
+après 78 semaines de maladie et le droit de licencier après 26, la déclaration de partenariat à
+la commune du domicile commun, l'inscription électorale en ligne, le chien sous contrôle hors
+agglomération. Le seuil de salaire de l'essai de douze mois (environ 5 318 €) est calculé depuis
+536 € à l'indice 100. Les montants indexés (congé parental, plafonds) valent à l'indice 992,24 :
+la CNAP annonce un salaire social minimum de 2 876,60 € au 1er janvier 2027, **le simulateur et
+ces fiches seront à mettre à jour à cette date**. La prolongation en 2027 des subventions sur
+l'électricité et le gaz n'était qu'un projet de loi au 20 novembre 2026, la fiche le dit.
+
+## Trouver ma commune
+
+« Les communes, chiffre par chiffre » répond à « combien vaut cet indicateur ici ». La question
+que l'on se pose avant de chercher un logement est l'inverse : avec mon budget, mon lieu de
+travail et ce que je veux autour de moi, où regarder. `app/trouver.js` y répond, en module
+autonome, sur la seule base `cartes/communes_kb.js` : aucune donnée de plus, aucun appel réseau.
+
+1. **Le projet** (louer, acheter un appartement, acheter une maison) fixe l'indicateur de coût
+   et celui du budget. Quand la source ne publie pas le premier pour une commune, le rang vient
+   du suivant, et la ligne dépliée le dit.
+2. **Neuf critères**, chacun avec un poids de 0 à 3. Le calme et la ville lisent la même
+   densité en sens inverse : en noter un remet l'autre à zéro.
+3. **La note** est la moyenne pondérée des rangs, de 0 à 100. Le rang et non la valeur, parce
+   que la capitale écraserait toute échelle de densité. Une commune sans chiffre pour un critère
+   y reçoit 50, et sa ligne le dit : 0 l'éliminerait pour un manque de la source, l'ignorer
+   l'avantagerait.
+4. **La carte est un SVG** tracé depuis les contours de la base : elle s'affiche hors ligne.
+5. Chaque ligne se déplie : le chiffre et le rang de chaque critère, les cinq communes au
+   profil le plus proche, et un renvoi vers la fiche chiffrée (`window.CARTES.montrer`).
+
+Limites écrites sous le résultat : distances à vol d'oiseau entre centres de communes, loyers
+publiés pour 35 communes seulement, prix annoncés et non signés.
+
+## Ce que l'adresse subit
+
+`app/risques.js` pose sur la carte des logements les cartes officielles de l'État : crues
+décennale, centennale et extrême, fortes pluies, bruit des grandes routes, des voies ferrées et
+de l'aéroport, plans d'aménagement particulier approuvés, sites et monuments protégés. Ce sont
+des services WMS publics, sans clé (`wms.inspire.geoportail.lu` et `wms.geoportail.lu`), chaque
+couche avec son producteur, sa licence, son millésime et sa page.
+
+Un clic sur la carte lit le point dans chaque couche allumée (GetFeatureInfo), et un bouton lit
+l'eau et le bruit à toutes les adresses enregistrées. Trois réponses, jamais deux : dans la
+zone, hors zone, pas lu. Un service qui ne répond pas ne doit pas se lire « hors zone ».
+
+Le module ne lit rien de `ui.js` : la carte lui arrive par l'événement `luxguide:carte`, les
+adresses par la clé `luxguide.carte.v1`. Essayé le 22 décembre 2026 avec des réponses simulées
+(images, point dans la zone, point hors zone, service muet) : **la lecture en direct sur le
+géoportail reste à vérifier dans un navigateur**, l'environnement de travail n'y avait pas accès.
+
 ## La carte
 
 L'onglet Carte compare jusqu'à quatre logements candidats. On fixe d'abord un repère (le lieu de travail, ou tout autre point), puis on ajoute les adresses : chacune reçoit une couleur, un marqueur et un cercle de rayon. Le tableau les compare ligne par ligne : distance au repère, puis pour chaque catégorie (écoles, crèches, bus tram train, commerces, santé) le nombre de points dans le rayon et le plus proche, avec sa distance, son temps de marche et son nom. La meilleure valeur de chaque ligne est surlignée. Cocher ou décocher une catégorie, ou changer le rayon, recalcule tout sans retaper les adresses.
@@ -711,6 +773,8 @@ lux_guide/
     guide.js            rendu des fiches guidées : repères, étapes, onglets, dossier à cocher
     guide.css           styles de ces fiches
     communaute.js       astuces de la communauté, autonome, une entrée par fiche
+    trouver.js          Trouver ma commune : critères pondérés, classement, carte SVG
+    risques.js          cartes officielles (crues, bruit, projets) sur la carte des logements
     simulateur.js       calcul du net et de la capacité d'emprunt
     emprunt_champs.js   ses champs : une liste courte devient une rangée de boutons, un petit nombre un compteur
     emprunt_etapes.js   le parcours en étapes de la capacité d'emprunt : frise, boutons, résumés
