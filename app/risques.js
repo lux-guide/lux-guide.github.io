@@ -190,16 +190,28 @@
           "leurs images, elles, s'affichent sur la carte, et la couleur sous chaque pastille se lit à l'oeil.</div>";
         return;
       }
+      // Les cartes rangées sous leur groupe, Eau puis Bruit. Quand tout un
+      // groupe vient du même producteur, la source se dit une fois, sur la
+      // ligne du groupe : répétée sous chaque carte, elle prenait trois lignes
+      // par rangée sur un téléphone.
       var h = '<div class="table-wrap"><table class="rq-table"><thead><tr><th>Carte officielle</th>' +
-        liste.map(function (a, i) { return "<th>" + (i + 1) + ". " + esc(a.nom) + "</th>"; }).join("") + "</tr></thead><tbody>";
-      couches.forEach(function (c, k) {
-        h += "<tr><th>" + esc(c.nom) + '<span class="rq-source">' + esc(c.par) + ", " + c.annee + "</span></th>" +
-          grille.map(function (l) {
-            var r = l[k];
-            if (r === null) return '<td class="rq-inconnu">pas lu</td>';
-            return '<td class="' + (r.dedans ? "rq-oui" : "rq-non") + '">' + (r.dedans ? "Dans la zone" : "Hors zone") +
-              (r.champs.length ? '<span class="rq-champs">' + esc(r.champs.map(function (ch) { return ch[1]; }).join(" · ")) + "</span>" : "") + "</td>";
-          }).join("") + "</tr>";
+        liste.map(function (a, i) { return '<th class="rq-adr"><span class="rq-num">' + (i + 1) + "</span> " + esc(a.nom) + "</th>"; }).join("") + "</tr></thead><tbody>";
+      GROUPES.forEach(function (g) {
+        var du = g.couches.filter(function (c) { return couches.indexOf(c) >= 0; });
+        if (!du.length) return;
+        var meme = du.every(function (c) { return c.par === du[0].par && c.annee === du[0].annee; });
+        h += '<tr class="rq-gr"><th colspan="' + (liste.length + 1) + '">' + esc(g.nom) +
+          (meme ? ' <span class="rq-source">' + esc(du[0].par) + ", " + du[0].annee + "</span>" : "") + "</th></tr>";
+        du.forEach(function (c) {
+          var k = couches.indexOf(c);
+          h += "<tr><th>" + esc(c.nom) + (meme ? "" : '<span class="rq-source">' + esc(c.par) + ", " + c.annee + "</span>") + "</th>" +
+            grille.map(function (l) {
+              var r = l[k];
+              if (r === null) return '<td class="rq-inconnu">pas lu</td>';
+              return '<td class="' + (r.dedans ? "rq-oui" : "rq-non") + '">' + (r.dedans ? "Dans la zone" : "Hors zone") +
+                (r.champs.length ? '<span class="rq-champs">' + esc(r.champs.map(function (ch) { return ch[1]; }).join(" · ")) + "</span>" : "") + "</td>";
+            }).join("") + "</tr>";
+        });
       });
       h += "</tbody></table></div>" +
         '<p class="hint">Lu au point exact de l\'adresse, tel que le géocodage l\'a placé : pour un quartier ou une commune, c\'est son centre. ' +
@@ -244,21 +256,42 @@
     var s = document.createElement("style");
     s.id = "rq-style";
     s.textContent = [
-      ".rq-bloc{margin:14px 0 0;padding:14px 16px;border:1px solid var(--border);border-radius:var(--r-s);background:var(--surface)}",
-      ".rq-tete{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 14px;margin-bottom:8px}",
-      ".rq-tete h3{margin:0;font-size:16px}.rq-tete span{font-size:13px;color:var(--muted)}",
-      ".rq-groupe{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin:7px 0}",
-      ".rq-groupe-t{flex:none;width:52px;font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600}",
-      "#rq-legende ul{margin:10px 0 0;padding-left:18px;font-size:13.5px;color:var(--text-2)}#rq-legende li{margin:4px 0}",
-      ".rq-source{display:block;font-size:12.5px;color:var(--muted);font-weight:400;text-transform:none;letter-spacing:0}",
-      ".rq-actions{margin-top:12px}",
-      ".rq-table{width:100%;border-collapse:collapse;font-size:14px;margin-top:12px}",
-      ".rq-table th,.rq-table td{padding:8px 10px;text-align:left;vertical-align:top;border-top:1px solid var(--border)}",
-      ".rq-table thead th{border-top:0;font-size:13px}.rq-table tbody th{font-weight:500;text-transform:none;letter-spacing:0;font-size:14px;color:var(--text);background:none}",
+      ".rq-bloc{margin:16px 0 0;padding:18px 20px;border:1px solid var(--border);border-radius:var(--r-m);background:var(--surface);box-shadow:var(--ombre-s)}",
+      ".rq-tete{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 14px;margin-bottom:12px}",
+      ".rq-tete h3{margin:0;font-size:17px}.rq-tete span{font-size:13px;color:var(--muted)}",
+      ".rq-groupe{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin:8px 0}",
+      ".rq-groupe-t{flex:none;width:58px;font-size:var(--micro);text-transform:uppercase;letter-spacing:1px;color:var(--muted);font-weight:650}",
+      "#rq-legende .hint{margin:12px 0 0}",
+      "#rq-legende ul{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:10px;font-size:13.5px;line-height:1.5;color:var(--text-2)}",
+      "#rq-legende li{margin:0;padding-left:12px;border-left:2px solid var(--accent)}",
+      "#rq-legende li b{color:var(--text)}",
+      ".rq-source{display:block;font-size:12.5px;line-height:1.45;color:var(--muted);font-weight:400;text-transform:none;letter-spacing:0}",
+      ".rq-actions{margin:14px 0 0}",
+      // Largeur nulle puis ramenée à 100 % : le tableau défile dans son cadre
+      // au lieu d'élargir la colonne de la carte, et la page avec elle.
+      "#rq-adresses .table-wrap{width:0;min-width:100%;margin:14px 0 0;box-shadow:none;border-radius:var(--r-s)}",
+      "#rq-adresses>.hint{margin:10px 0 0}",
+      "#rq-adresses>.notice{margin:14px 0 0}",
+      ".rq-table{width:100%;border-collapse:collapse;font-size:14px;margin:0}",
+      ".rq-table th,.rq-table td{padding:9px 14px;text-align:left;vertical-align:top;line-height:1.4;border:0;border-top:1px solid var(--border)}",
+      ".rq-table thead th{border-top:0;vertical-align:middle}",
+      // Une adresse n'est pas un intitulé de colonne : elle garde sa casse, comme dans le tableau des logements juste dessous.
+      ".rq-table thead th.rq-adr{text-transform:none;letter-spacing:0;font-size:13.5px;font-weight:600;color:var(--text);min-width:112px}",
+      ".rq-num{display:inline-grid;place-items:center;width:20px;height:20px;margin-right:7px;border-radius:50%;background:var(--text);color:var(--surface);font-size:11.5px;line-height:1;font-weight:700;vertical-align:baseline}",
+      ".rq-table tbody th{font-weight:500;text-transform:none;letter-spacing:0;font-size:14px;color:var(--text);background:none}",
+      ".rq-table tr.rq-gr th{padding-top:11px;padding-bottom:7px;background:var(--surface-2);font-size:var(--micro);font-weight:650;text-transform:uppercase;letter-spacing:1px;color:var(--muted)}",
+      ".rq-table tr.rq-gr .rq-source{display:inline;margin-left:10px;font-size:12px}",
+      ".rq-table tbody tr.rq-gr:hover{background:none}",
       ".rq-oui{color:var(--warn);font-weight:600}.rq-non{color:var(--ok)}.rq-inconnu{color:var(--muted);font-style:italic}",
-      ".rq-champs{display:block;font-size:12.5px;color:var(--muted);font-weight:400}",
-      ".rq-bulle b{font-size:14px}.rq-bulle ul{margin:6px 0 0;padding-left:16px;font-size:13px}.rq-bulle li{margin:3px 0}.rq-bulle p{margin:6px 0 0;font-size:13px}",
-      "@media (max-width:640px){.rq-groupe-t{width:100%}}"
+      // Une pastille devant le verdict : la couleur seule ne suffit pas à qui distingue mal le vert de l'ocre.
+      ".rq-table td.rq-oui,.rq-table td.rq-non{white-space:nowrap}",
+      ".rq-table td.rq-oui::before,.rq-table td.rq-non::before{content:\"\";display:inline-block;width:8px;height:8px;margin-right:7px;border-radius:50%;background:currentColor;vertical-align:1px}",
+      ".rq-table td.rq-non::before{background:none;box-shadow:inset 0 0 0 1.5px currentColor}",
+      ".rq-champs{display:block;font-size:12.5px;color:var(--muted);font-weight:400;white-space:normal}",
+      // La bulle de Leaflet reste blanche dans les deux thèmes : ses couleurs sont donc celles du thème clair, fixes, sinon l'ocre et le vert du thème sombre s'y lisent mal.
+      ".rq-bulle{color:#0b0f16}.rq-bulle b{font-size:14px}.rq-bulle ul{margin:6px 0 0;padding-left:16px;font-size:13px}.rq-bulle li{margin:3px 0}.rq-bulle p{margin:6px 0 0;font-size:13px}",
+      ".rq-bulle .rq-oui{color:#96570a}.rq-bulle .rq-non{color:#0c6b3e}.rq-bulle .rq-inconnu,.rq-bulle .rq-champs{color:#636d7b}",
+      "@media (max-width:640px){.rq-bloc{padding:16px}.rq-groupe-t{width:100%}.rq-groupe{margin:10px 0}.rq-table th,.rq-table td{padding:9px 10px}.rq-table thead th.rq-adr{min-width:0}.rq-table td.rq-oui,.rq-table td.rq-non{white-space:normal}.rq-table tr.rq-gr .rq-source{display:block;margin-left:0}.rq-actions .btn{width:100%}}"
     ].join("\n");
     document.head.appendChild(s);
   }

@@ -622,7 +622,9 @@ details.e-autres summary { cursor: pointer; color: var(--accent); font-weight: 6
   .detail-corps { grid-template-columns: 1fr; gap: 34px; }
   .detail-cote { position: static; }
 }
-.back { background: none; border: 0; color: var(--accent); cursor: pointer; font: inherit; font-size: 14.5px; padding: 0; margin-bottom: 20px; font-weight: 550; }
+/* Le retour fait 40 px de haut pour le doigt : la marge du bas rend ce que
+   le remplissage ajoute, le texte ne bouge pas. */
+.back { background: none; border: 0; color: var(--accent); cursor: pointer; font: inherit; font-size: 14.5px; padding: 8px 0; min-height: 40px; margin: -8px 0 12px; font-weight: 550; }
 .back:hover { text-decoration: underline; }
 .srcbox {
   margin-top: 34px; padding: 18px 20px; border: 1px solid var(--border);
@@ -635,6 +637,24 @@ details.e-autres summary { cursor: pointer; color: var(--accent); font-weight: 6
 .muted { color: var(--muted); }
 .small { font-size: 13.5px; }
 .hint { font-size: 13px; color: var(--muted); margin-top: 9px; }
+
+/* Un titre en tete de carte n'ajoute pas sa marge haute au remplissage de la
+   carte : la fiche des sorties de plein air s'ouvrait sur 70 px de vide. */
+#panel-jeux .card > h2:first-child { margin-top: 0; }
+
+/* Ou jouer avec les enfants, au telephone : le tableau de 720 px defilait de
+   cote et ne montrait que deux colonnes sur cinq, avec des rangees de 200 px
+   de haut. Chaque lieu devient une fiche, tout se lit sans defiler. */
+@media (max-width: 640px) {
+  #panel-jeux .jx-tbl { display: block; min-width: 0; }
+  #panel-jeux .jx-tbl thead { display: none; }
+  #panel-jeux .jx-tbl tbody { display: block; }
+  #panel-jeux .jx-tbl tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 5px 12px; padding: 14px 0; border-top: 1px solid var(--border); }
+  #panel-jeux .jx-tbl td { display: block; padding: 0; border: 0; max-width: none; font-size: 14px; line-height: 1.5; }
+  #panel-jeux .jx-tbl td:nth-child(2) { justify-self: end; }
+  #panel-jeux .jx-tbl td:nth-child(n+3) { grid-column: 1 / -1; }
+  #panel-jeux .jx-tbl .jx-tel a { display: inline-block; padding: 6px 0; }
+}
 .panel > .hint, .ct-note { margin-top: 16px; }
 .credits { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--border); font-size: 12.5px; color: var(--muted); }
 
@@ -832,6 +852,9 @@ body.rail-ouvert .onglets-internes { z-index: 4; }
   display: inline-block; font-size: var(--micro); font-weight: 650;
   letter-spacing: .6px; text-transform: uppercase;
   padding: 3px 10px; border-radius: 999px; margin-bottom: 10px;
+  /* La carte est une colonne flex : sans cela le badge s'etire sur toute la
+     largeur et se lit comme un bandeau. */
+  align-self: flex-start;
 }
 .vert-badge.reel { color: var(--ok); background: color-mix(in srgb, var(--ok) 13%, transparent); }
 .vert-badge.demo { color: var(--warn); background: var(--warn-soft); }
