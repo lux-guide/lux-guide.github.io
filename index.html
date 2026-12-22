@@ -15,7 +15,7 @@
 <!-- La barre, ses menus et leur comportement sont communs a tout le site :
      app/entete.js les ecrit ici, avant que les autres scripts ne les cherchent. -->
 <header class="top" id="entete" data-racine=""></header>
-<script src="app/entete.js?v=3"></script>
+<script src="app/entete.js?v=4"></script>
 
 <main>
 
@@ -677,6 +677,8 @@
   <!-- Lignes : tout ce qui arrive a une adresse sans changement -->
   <!-- Où jouer : le module app/jeux.js écrit ce panneau au premier affichage. -->
   <section class="panel" role="region" aria-label="Où jouer avec les enfants" id="panel-jeux" hidden></section>
+  <!-- Trouver ma commune : le module app/trouver.js écrit ce panneau au premier affichage. -->
+  <section class="panel" role="region" aria-label="Trouver ma commune" id="panel-trouver" hidden></section>
 
   <section class="panel" role="region" aria-labelledby="nom-lignes" id="panel-lignes" hidden>
     <h1>Chercher un logement sur une ligne de bus, de tram ou de train</h1>
@@ -916,15 +918,20 @@
         <div id="par-stockage"></div>
         <p class="hint">
           Tout ce que vous saisissez reste dans la mémoire locale de ce navigateur. Il n'y a pas
-          de compte, pas de serveur du guide, pas de mesure d'audience, et rien n'est envoyé à
-          personne. Effacer les données de navigation du site les supprime définitivement.
+          de compte ni de serveur du guide, et vos saisies ne sont envoyées à personne. Effacer
+          les données de navigation du site les supprime définitivement. Le site compte ses
+          visites avec Google Analytics, adresse IP tronquée : les pages ouvertes sont comptées,
+          jamais ce que vous y tapez.
         </p>
         <div class="notice small">
           <strong>Une exception, la carte.</strong> Pour placer une adresse et chercher ce qui
           l'entoure, l'onglet Comparer des logements interroge deux services publics extérieurs, Nominatim et
           Overpass, tous deux basés sur OpenStreetMap. Les adresses que vous y tapez leur sont
           donc bien transmises, avec votre adresse IP, comme pour n'importe quelle recherche
-          cartographique. Les autres onglets ne font aucun appel réseau.
+          cartographique. Les cartes officielles que vous y allumez (crues, bruit, projets)
+          viennent du géoportail de l'État, qui reçoit alors le cadre regardé et le point lu.
+          Les autres cartes du site ne chargent que leur fond, et « Trouver ma commune » ne
+          fait aucun appel réseau.
         </div>
         <div style="margin-top:14px; display:flex; gap:8px; flex-wrap:wrap">
           <button class="btn danger" id="par-effacer">Effacer toutes mes données</button>
@@ -1041,7 +1048,7 @@
 <script src="app/fiches/vehicule.js?v=3"></script>
 <script src="app/kb.js?v=42"></script>
 <script src="app/guide.js?v=2"></script>
-<script src="app/simulateur.js?v=40"></script>
+<script src="app/simulateur.js?v=41"></script>
 <script src="comparateur/contrats_kb.js?v=39"></script>
 <script src="comparateur/mrh_kb.js?v=39"></script>
 <script src="comparateur/offres_kb.js?v=39"></script>
@@ -1052,11 +1059,12 @@
 <script src="app/emprunt_etapes.js?v=3"></script>
 <script src="app/emprunt_bilan.js?v=1"></script>
 <script src="app/emprunt_aides.js?v=1"></script>
-<script src="app/ui.js?v=47"></script>
+<script src="app/ui.js?v=48"></script>
 <script src="app/lignes.js?v=7"></script>
-<script src="app/cartes.js?v=14"></script>
+<script src="app/cartes.js?v=15"></script>
 <script src="app/jeux.js?v=3"></script>
+<script src="app/trouver.js?v=1"></script>
+<script src="app/risques.js?v=1"></script>
 <script src="app/communaute.js?v=39"></script>
-<script src="app/communaute.js"></script>
 </body>
 </html>

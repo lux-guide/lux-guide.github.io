@@ -113,7 +113,8 @@
     ["luxguide.theme.v1", "Le thème choisi"],
     ["luxguide.rail.v1", "L'assistant ouvert en panneau ou non"],
     ["luxguide.rail.largeur.v1", "La largeur du panneau de l'assistant"],
-    ["luxguide.tout.v1", "L'affichage sans filtrage de profil"]
+    ["luxguide.tout.v1", "L'affichage sans filtrage de profil"],
+    ["luxguide.trouver.v1", "Vos critères dans l'onglet Trouver ma commune"]
   ];
 
   function chargerTout() {
@@ -247,7 +248,7 @@
 
   // ---------- Navigation ----------
 
-  var PANNEAUX = ["accueil", "fiches", "parcours", "faq", "simulateur", "comparateur", "avantages", "carte", "lignes", "cartes", "jeux", "assistant", "admin"];
+  var PANNEAUX = ["accueil", "fiches", "parcours", "faq", "simulateur", "comparateur", "avantages", "carte", "lignes", "cartes", "trouver", "jeux", "assistant", "admin"];
 
   var pagePrecedente = null;
 
@@ -551,7 +552,7 @@
     var FAMILLES = [
       ["Guide d'installation", "Pour qui vient d'arriver", ["parcours", "fiches", "faq"]],
       ["Budget", "Pour tout le monde", ["simulateur", "comparateur", "avantages", "epargne"]],
-      ["Où habiter", "Pour tout le monde", ["carte", "lignes", "cartes"]]
+      ["Où vivre", "Pour tout le monde", ["trouver", "carte", "lignes", "cartes"]]
     ];
     var TUILES = {};
     [
@@ -570,6 +571,9 @@
       ["comparateur", "Comparateur", "Finances",
        "Quatre contrats habitation du marché lus intégralement, sinistre par sinistre, clause citée. Et trois démonstrations sur l'auto, le mobile et l'électricité.",
        "4 postes"],
+      ["trouver", "Trouver ma commune", "Logement",
+       "Votre budget, votre lieu de travail et ce qui compte pour vous, chaque critère avec son poids : les cent communes se classent, et chaque note se déplie chiffre par chiffre.",
+       "100 communes · 9 critères"],
       ["carte", "Comparer des logements", "Famille",
        "Plusieurs adresses côte à côte : distance au travail, écoles, crèches, transports, commerces et santé autour de chacune.",
        "jusqu'à 4 adresses"],
@@ -4601,6 +4605,10 @@
         attribution: "© les contributeurs OpenStreetMap"
       }).addTo(carteObj);
       carteCouche = L.layerGroup().addTo(carteObj);
+      // Les cartes officielles (app/risques.js) se posent sur cette carte :
+      // elle leur est remise ici, le module ne lit rien d'autre de ce fichier.
+      window.LUXGUIDE_CARTE = carteObj;
+      try { document.dispatchEvent(new CustomEvent("luxguide:carte", { detail: { carte: carteObj } })); } catch (e) { /* vieux navigateur : pas de couches */ }
       chargerEcoles(rafraichirCarte);
     });
 

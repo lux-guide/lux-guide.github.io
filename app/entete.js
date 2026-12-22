@@ -42,6 +42,7 @@
       { rubrique: "epargne", page: "prevoyance/", nom: "Épargne et retraite", aide: "La déduction 111bis et les autres postes, chiffrée sur votre situation" }
     ] },
     { id: "lieu", libelle: "Où vivre", items: [
+      { panneau: "trouver", nom: "Trouver ma commune", aide: "Votre budget, votre travail, vos critères : les cent communes classées" },
       { panneau: "carte", nom: "Comparer des logements", aide: "Écoles, crèches et transports autour de chaque adresse" },
       { panneau: "lignes", nom: "Bus, tram et train", aide: "Les arrêts d'où l'on rejoint le travail sans changement" },
       { panneau: "cartes", nom: "Les communes, chiffre par chiffre", aide: "Loyers, salaires, écoles et nationalités, au Luxembourg et chez les trois voisins" },

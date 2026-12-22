@@ -2787,6 +2787,19 @@
     poserFormes();
   }
 
+  // Un autre onglet peut demander une commune : « Trouver ma commune » ouvre
+  // ici la fiche de celle qu'on vient de regarder. La demande attend que la
+  // carte soit prête.
+  var demandee = null;
+  function servirDemande() {
+    if (!demandee || !map || !kb) return;
+    var nom = demandee;
+    demandee = null;
+    if (estFrontalier() || mode !== "carte") return;
+    if (zones().some(function (x) { return x.nom === nom; })) choisir(nom);
+  }
+  window.CARTES = { montrer: function (nom) { demandee = nom; setTimeout(servirDemande, 200); } };
+
   function init() {
     if (demarre) return;
     demarre = true;
@@ -2805,6 +2818,7 @@
       setTimeout(function () {
         map.invalidateSize();
         if (cadreTotal) map.fitBounds(cadreTotal, { padding: [8, 8] });
+        servirDemande();
       }, 120);
     });
   }
