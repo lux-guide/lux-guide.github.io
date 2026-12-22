@@ -1,0 +1,63 @@
+/* Le premier écran de l'accueil : la photo porte le titre et la recherche.
+   Ces règles complètent celles du hero dans styles.css, pour l'accueil seul. */
+
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.hero-accueil { min-height: min(78vh, 640px); margin-top: 6px; }
+/* Le voile part de la gauche, où est le texte : la ville reste lisible à
+   droite au lieu de disparaître sous un fondu uniforme. */
+.hero-accueil .hero-img::after {
+  background:
+    linear-gradient(90deg, rgba(4,10,22,.86) 0%, rgba(4,10,22,.62) 46%, rgba(4,10,22,.18) 100%),
+    linear-gradient(180deg, rgba(4,8,16,.10) 0%, rgba(4,8,16,.30) 55%, rgba(4,8,16,.88) 100%);
+}
+.hero-accueil .hero-in { padding: 72px 44px 34px; }
+.hero-accueil h1 { max-width: none; margin-bottom: 14px; }
+/* La promesse sur sa propre ligne : coupée au hasard, elle se lisait mal. */
+.hero-accueil h1 em { display: block; }
+.hero-accueil p { max-width: 50ch; margin-bottom: 24px; }
+
+.hero-ask { max-width: 660px; }
+.hero-ask input {
+  border-color: transparent; background: #fff; color: #0b0f16;
+  box-shadow: 0 10px 34px -10px rgba(0,0,0,.55);
+}
+.hero-ask input::placeholder { color: #5b6573; }
+.hero-ask .btn { box-shadow: 0 10px 34px -10px rgba(0,0,0,.55); }
+
+/* Les questions rapides, sur la photo : verre dépoli, une seule ligne chacune. */
+.hero-accueil #ask-chips { max-width: 760px; margin-top: 14px; }
+.hero-accueil #ask-chips .chip {
+  background: rgba(255,255,255,.12); color: #fff; border-color: rgba(255,255,255,.30);
+  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+  max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+.hero-accueil #ask-chips .chip:hover { background: rgba(255,255,255,.24); border-color: rgba(255,255,255,.6); color: #fff; }
+
+/* Les chiffres à gauche, les deux portes d'entrée à droite, sur la même ligne. */
+.hero-pied {
+  display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 22px 40px;
+  margin-top: 40px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,.2);
+}
+.hero-pied .hero-stats { margin: 0; padding: 0; border: 0; }
+
+#accueil-resultats:not(:empty) { margin-top: 24px; }
+
+@media (max-width: 760px) {
+  .hero-accueil { min-height: 0; }
+  .hero-accueil .hero-in { padding: 44px 20px 26px; }
+  .hero-accueil .hero-img::after {
+    background: linear-gradient(180deg, rgba(4,10,22,.62) 0%, rgba(4,10,22,.78) 50%, rgba(4,10,22,.94) 100%);
+  }
+  .hero-pied { margin-top: 28px; padding-top: 18px; }
+  .hero-pied .hero-cta { width: 100%; }
+  .hero-pied .hero-cta .btn { flex: 1 1 auto; justify-content: center; text-align: center; }
+  .hero-pied .hero-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 22px; width: 100%; }
+}
+@media (max-width: 560px) {
+  .hero-ask { flex-direction: column; }
+  .hero-ask .btn { padding: 13px 26px; justify-content: center; text-align: center; }
+  /* Quatre questions sur un téléphone poussent les chiffres hors de l'écran :
+     deux suffisent à dire qu'on peut demander. */
+  .hero-accueil #ask-chips .chip:nth-child(n+3) { display: none; }
+}

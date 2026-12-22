@@ -4,10 +4,31 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vivre au Luxembourg</title>
+<meta name="description" content="Guide pratique pour vivre au Luxembourg : fiches avec leurs sources officielles, simulateur de salaire net, communes comparées et transports publics.">
+<link rel="canonical" href="https://lux-guide.github.io/">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#fcfcfd" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#080a0f" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Vivre au Luxembourg">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Vivre au Luxembourg, chaque réponse avec sa source">
+<meta property="og:description" content="Guide pratique pour vivre au Luxembourg : fiches avec leurs sources officielles, simulateur de salaire net, communes comparées et transports publics.">
+<meta property="og:url" content="https://lux-guide.github.io/">
+<meta property="og:image" content="https://lux-guide.github.io/assets/partage.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Vivre au Luxembourg, chaque réponse avec sa source. Vue de la vieille ville de Luxembourg et du plateau de Kirchberg.">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="app/styles.css?v=46">
 <link rel="stylesheet" href="app/guide.css?v=3">
 <link rel="stylesheet" href="app/simulateur.css?v=4">
 <link rel="stylesheet" href="app/entete.css?v=1">
+<link rel="stylesheet" href="app/visuels.css?v=1">
+<link rel="stylesheet" href="app/accueil.css?v=1">
 <script src="app/mesure.js" defer></script>
 </head>
 <body>
@@ -22,41 +43,41 @@
   <!-- Accueil -->
   <section class="panel" role="region" aria-labelledby="tab-accueil" id="panel-accueil">
 
-    <div class="ask">
-      <h2 class="ask-titre">Une question sur la vie au Luxembourg&nbsp;?</h2>
-      <p class="ask-sous">Démarches, salaire, logement, transports : cherchez une fiche ou posez votre question. L'assistant répond depuis le guide, sources à l'appui.</p>
-      <div class="ask-bar">
-        <input type="search" id="q-accueil" placeholder="Cherchez un mot, ou posez votre question puis Entrée" autocomplete="off">
-        <button class="btn" id="q-accueil-btn">Demander</button>
-      </div>
-      <div class="chips" id="ask-chips"></div>
-      <div class="grid" id="accueil-resultats"></div>
-    </div>
-
-    <div class="hero">
+    <!-- Un seul premier écran : la photo, le titre et la recherche. La recherche
+         vivait dans un bloc à part, au-dessus de la photo : deux grands blocs se
+         suivaient et le titre du site arrivait en second. -->
+    <div class="hero hero-accueil">
       <div class="hero-img">
-        <img src="assets/hero.jpg" alt="Vue de la vieille ville de Luxembourg, du Grund et du plateau de Kirchberg" loading="eager">
+        <img src="assets/hero.jpg" width="1600" height="968" alt="Vue de la vieille ville de Luxembourg, du Grund et du plateau de Kirchberg" loading="eager">
       </div>
       <div class="hero-in">
-        <span class="kicker"><span class="pt"></span>Vérifié en août 2026</span>
+        <span class="kicker"><span class="pt"></span>Sources officielles</span>
         <h1>Vivre au Luxembourg, <em>chaque réponse avec sa source</em></h1>
         <p>
-          Les démarches, le salaire net, le choix d'une commune, les transports : tout est
-          expliqué ici avec sa source officielle, que vous arriviez ou que vous viviez au
-          Luxembourg depuis longtemps.
+          Les démarches, le salaire net, le choix d'une commune, les transports&nbsp;: cherchez une
+          fiche ou posez votre question, que vous arriviez ou que vous viviez ici depuis longtemps.
         </p>
-        <div class="hero-cta">
-          <button class="btn clair" data-go="assistant">Poser une question</button>
-          <button class="btn contour" data-go="parcours">Je viens d'arriver</button>
+        <div class="ask-bar hero-ask">
+          <label class="sr-only" for="q-accueil">Chercher dans le guide ou poser une question</label>
+          <input type="search" id="q-accueil" placeholder="Caution, congé parental… ou votre question" autocomplete="off">
+          <button class="btn clair" id="q-accueil-btn">Demander</button>
         </div>
-        <div class="hero-stats">
-          <div class="s"><div class="n" id="stat-fiches">—</div><div class="l">fiches pratiques</div></div>
-          <div class="s"><div class="n">1 006</div><div class="l">communes comparées</div></div>
-          <div class="s"><div class="n">11,55 %</div><div class="l">de cotisations salariales</div></div>
-          <div class="s"><div class="n">0 €</div><div class="l">les transports publics</div></div>
+        <div class="chips" id="ask-chips"></div>
+        <div class="hero-pied">
+          <div class="hero-stats">
+            <div class="s"><div class="n" id="stat-fiches">—</div><div class="l">fiches pratiques</div></div>
+            <div class="s"><div class="n">1 006</div><div class="l">communes comparées</div></div>
+            <div class="s"><div class="n">11,55 %</div><div class="l">de cotisations salariales</div></div>
+            <div class="s"><div class="n">0 €</div><div class="l">les transports publics</div></div>
+          </div>
+          <div class="hero-cta">
+            <button class="btn contour" data-go="parcours">Je viens d'arriver</button>
+            <button class="btn contour" data-go="trouver">Trouver ma commune</button>
+          </div>
         </div>
       </div>
     </div>
+    <div class="grid" id="accueil-resultats"></div>
 
     <div id="accueil-reprise"></div>
 
@@ -1059,7 +1080,8 @@
 <script src="app/emprunt_etapes.js?v=3"></script>
 <script src="app/emprunt_bilan.js?v=1"></script>
 <script src="app/emprunt_aides.js?v=1"></script>
-<script src="app/ui.js?v=48"></script>
+<script src="app/visuels.js?v=1"></script>
+<script src="app/ui.js?v=49"></script>
 <script src="app/lignes.js?v=7"></script>
 <script src="app/cartes.js?v=15"></script>
 <script src="app/jeux.js?v=3"></script>

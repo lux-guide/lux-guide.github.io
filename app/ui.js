@@ -454,12 +454,22 @@
 
   // etiquette : ce qui s'imprime sur le visuel. null pour n'en mettre aucune,
   // parce qu'une carte de section n'appartient a aucune categorie de fiche.
-  function tuile(cat, titre, texte, compte, onClick, etiquette) {
+  // outil : l'identifiant de l'outil, pour les tuiles de l'accueil. S'il a un
+  // dessin dans app/visuels.js, la tuile le montre a la place de la photo de
+  // categorie : le dessin dit ce que fait l'outil, la photo non. Sans dessin
+  // (fichier absent, outil nouveau), la photo reste.
+  function tuile(cat, titre, texte, compte, onClick, etiquette, outil) {
     var t = el("div", "tuile reveal");
     var v = el("div", "visuel");
-    var img = el("img");
-    img.src = visuel(cat); img.alt = ""; img.loading = "lazy";
-    v.appendChild(img);
+    var dessin = outil && window.VISUELS_OUTILS && window.VISUELS_OUTILS[outil];
+    if (dessin) {
+      v.className = "visuel visuel-ill";
+      v.innerHTML = dessin;
+    } else {
+      var img = el("img");
+      img.src = visuel(cat); img.alt = ""; img.loading = "lazy";
+      v.appendChild(img);
+    }
     if (etiquette !== null) v.appendChild(el("span", "etiquette", etiquette || libelleCat(cat)));
     t.appendChild(v);
     var c = el("div", "corps");
@@ -552,7 +562,7 @@
     var FAMILLES = [
       ["Guide d'installation", "Pour qui vient d'arriver", ["parcours", "fiches", "faq"]],
       ["Budget", "Pour tout le monde", ["simulateur", "comparateur", "avantages", "epargne"]],
-      ["Où vivre", "Pour tout le monde", ["trouver", "carte", "lignes", "cartes"]]
+      ["Où vivre", "Pour tout le monde", ["trouver", "carte", "lignes", "cartes", "jeux"]]
     ];
     var TUILES = {};
     [
@@ -583,6 +593,12 @@
       ["cartes", "Les communes, chiffre par chiffre", "Sante",
        "Loyers, prix, salaires, écoles, nationalités et population, commune par commune, sur la carte et dans le temps. Jusqu'à cinq communes se comparent côte à côte, et la carte passe de l'autre côté de la frontière.",
        "48 indicateurs · 1 006 communes"],
+      // Le panneau existait sans tuile : on ne le trouvait que par le menu.
+      // Le compte est celui de LIEUX dans app/jeux.js, charge apres ui.js et
+      // qui ne l'expose pas : a reprendre ici quand la liste change.
+      ["jeux", "Où jouer avec les enfants", "Famille",
+       "Où emmener un enfant : les aires de jeux couvertes pour les jours de pluie et les parcs, filtrés par son âge, sur une carte.",
+       "15 lieux · 9 couverts"],
       // Le compte vient du module app/avantages.js, charge avant ui.js.
       ["avantages", "Économies et avantages fiscaux", "Avantages",
        "Crédits d'impôt, primes exemptées, aides au logement, allocations : chaque avantage avec son montant, sa source officielle, et s'il vient tout seul ou s'il faut le demander.",
@@ -599,14 +615,16 @@
       tete.appendChild(el("h2", null, fam[0]));
       tete.appendChild(el("span", "grp-compte", fam[1]));
       g.appendChild(tete);
-      var sous = el("div", "grid grp-grille");
+      // fam-nX : app/visuels.css donne a chaque famille les colonnes de son
+      // nombre d'outils, pour qu'aucune tuile ne reste seule sur une rangee.
+      var sous = el("div", "grid grp-grille fam fam-n" + fam[2].length);
       fam[2].forEach(function (id) {
         var s = TUILES[id];
         if (!s) return;
         var action = id === "epargne"
           ? function () { window.location.href = "prevoyance/"; }
           : function () { ouvrir(s[0]); };
-        sous.appendChild(tuile(s[2], s[1], s[3], s[4], action, null));
+        sous.appendChild(tuile(s[2], s[1], s[3], s[4], action, null, id));
       });
       g.appendChild(sous);
     });
@@ -615,11 +633,33 @@
   function rendreCredits() {
     var c = $("#credits-photos");
     if (!c) return;
-    c.innerHTML = "";
-    c.appendChild(document.createTextNode(
-      "Photographies : Luxembourg, sous licence Creative Commons via Wikimedia Commons. " +
-      "Auteurs : Cayambe, GilPe, Krzysztof Golik, Dietmar Rabich. Détail des licences dans assets/CREDITS.json."
-    ));
+    // La licence CC BY-SA demande de nommer chaque auteur. La liste ecrite ici
+    // sert tout de suite, et quand la page est ouverte sans serveur ; celle de
+    // assets/CREDITS.json la remplace des qu'elle est lue, pour qu'une photo
+    // ajoutee la-bas soit creditee ici sans toucher a ce fichier.
+    function ecrire(auteurs) {
+      c.innerHTML = "";
+      c.appendChild(document.createTextNode(
+        "Photographies : Luxembourg, via Wikimedia Commons, sous licence Creative Commons " +
+        "Attribution, Partage dans les mêmes conditions (CC BY-SA). Auteurs : " +
+        auteurs.join(", ") + ". Titre, version de la licence et page d'origine de chaque photo dans "));
+      var a = el("a", null, "assets/CREDITS.json");
+      a.href = "assets/CREDITS.json";
+      c.appendChild(a);
+      c.appendChild(document.createTextNode("."));
+    }
+    ecrire(["Cayambe", "Krzysztof Golik", "Dennis G. Jarvis", "GilPe", "Michael Paraskevas",
+      "Pudelek (Marcin Szala)", "Dietmar Rabich"]);
+    if (!window.fetch || location.protocol === "file:") return;
+    fetch("assets/CREDITS.json").then(function (r) { return r.ok ? r.json() : null; }).then(function (liste) {
+      if (!Array.isArray(liste)) return;
+      var vus = {}, auteurs = [];
+      liste.forEach(function (p) {
+        var n = p && typeof p.auteur === "string" ? p.auteur.trim() : "";
+        if (n && !vus[n]) { vus[n] = true; auteurs.push(n); }
+      });
+      if (auteurs.length) ecrire(auteurs);
+    }).catch(function () { /* la liste ecrite plus haut reste */ });
   }
 
   // ---------- Fiches ----------
@@ -659,7 +699,9 @@
     // Sans recherche ni filtre, les fiches se groupent par theme. Trente-six
     // cartes d'un bloc, toutes du meme poids, ne disent pas par ou commencer ;
     // un intitule tous les quelques rangs redonne des reperes en defilant.
-    var lot = effective || window.KB.fiches;
+    // Une recherche garde l'ordre de pertinence ; tout le reste suit l'ordre
+    // des themes.
+    var lot = liste ? effective : ordonner(effective || window.KB.fiches);
     if (!liste && !themeActif && !profilRenseigne()) {
       var ordre = [];
       lot.forEach(function (f) { if (ordre.indexOf(f.cat) === -1) ordre.push(f.cat); });
@@ -685,11 +727,45 @@
 
   var themeActif = null;
 
+  // L'ordre des themes et, dans chacun, celui des fiches. La base les rend
+  // dans l'ordre ou elles ont ete ecrites : la sante passait avant le
+  // logement, et « Quitter le Luxembourg » avant « Voter ». Ici l'ordre suit
+  // la vie : s'installer, se loger, travailler, payer l'impot, puis le reste ;
+  // et dans un theme, ce qui se fait d'abord vient d'abord. Une fiche absente
+  // de la liste se range a la fin de son theme, sans disparaitre.
+  var ORDRE_FICHES = [
+    ["Administratif", ["arrivee", "administration", "luxtrust", "vote", "nationalite", "quitter"]],
+    ["Logement", ["choisir_commune", "recherche_logement", "bail", "emmenagement", "assurance_habitation", "energie", "logement_abordable", "achat", "frontalier"]],
+    ["Travail", ["emploi", "contrat_travail", "conges", "independant", "chomage", "pension"]],
+    ["Impots", ["impots_classes", "declaration_impot", "deductions", "interets", "conseil_fiscal", "impatries"]],
+    ["Finances", ["banque", "cout_vie"]],
+    ["Sante", ["matricule", "sante_pratique", "assurance_sante", "maladie"]],
+    ["Famille", ["couple", "conge_parental", "allocations", "garde", "ecole", "etudes"]],
+    ["Mobilite", ["transport", "permis", "vehicule", "assurance_auto"]],
+    ["Quotidien", ["langues", "telecom", "dechets", "animaux", "reclamation"]]
+  ];
+  function rangTheme(c) {
+    for (var i = 0; i < ORDRE_FICHES.length; i++) if (ORDRE_FICHES[i][0] === c) return i;
+    return ORDRE_FICHES.length;
+  }
+  function rangFiche(f) {
+    var t = rangTheme(f.cat);
+    var ids = t < ORDRE_FICHES.length ? ORDRE_FICHES[t][1] : [];
+    var i = ids.indexOf(f.id);
+    return t * 1000 + (i === -1 ? 999 : i);
+  }
+  // Le tri est stable : deux fiches hors liste gardent l'ordre de la base.
+  function ordonner(liste) {
+    return liste.map(function (f, i) { return [rangFiche(f), i, f]; })
+      .sort(function (a, b) { return a[0] - b[0] || a[1] - b[1]; })
+      .map(function (x) { return x[2]; });
+  }
+
   function rendreThemes() {
     var z = $("#fiches-themes");
     if (!z) return;
     var cats = [];
-    window.KB.fiches.forEach(function (f) { if (cats.indexOf(f.cat) === -1) cats.push(f.cat); });
+    ordonner(window.KB.fiches).forEach(function (f) { if (cats.indexOf(f.cat) === -1) cats.push(f.cat); });
     z.innerHTML = "";
     var tous = el("button", "chip" + (themeActif ? "" : " actif"),
       "Tous les thèmes (" + window.KB.fiches.length + ")");
@@ -802,15 +878,29 @@
       cote.appendChild(bs);
     }
 
-    var voisines = window.KB.fiches.filter(function (x) { return x.cat === f.cat && x.id !== f.id; }).slice(0, 4);
+    // Les fiches qui suivent celle-ci dans son theme, et non les quatre
+    // premieres du theme : depuis « Acheter un logement », on proposait
+    // toujours « Trouver un logement », jamais la suite.
+    var duTheme = ordonner(window.KB.fiches.filter(function (x) { return x.cat === f.cat; }));
+    var ici = duTheme.indexOf(f);
+    var voisines = duTheme.slice(ici + 1).concat(duTheme.slice(0, ici)).slice(0, 4);
     if (voisines.length) {
       var bv = el("div", "bloc");
-      bv.appendChild(el("h4", null, "Dans la meme rubrique"));
+      bv.appendChild(el("h4", null, "À lire ensuite"));
       voisines.forEach(function (v) {
         var b = el("button", "lien-fiche", v.titre);
         b.addEventListener("click", function () { montrerFiche(v.id); });
         bv.appendChild(b);
       });
+      if (duTheme.length > voisines.length + 1) {
+        var bt = el("button", "lien-fiche", "Les " + duTheme.length + " fiches du thème " + libelleCat(f.cat));
+        bt.addEventListener("click", function () {
+          themeActif = f.cat;
+          if (window.location.hash !== "#fiches") window.location.hash = "#fiches";
+          rendreFiches();
+        });
+        bv.appendChild(bt);
+      }
       cote.appendChild(bv);
     }
 
@@ -1014,8 +1104,11 @@
       groupes[cat].push({ item: item, fiche: f });
     });
 
+    // Meme ordre de themes que les fiches, et le meme libelle accentue : la
+    // page affichait « Sante » et « Impots », l'identifiant brut de la base.
+    ordre.sort(function (x, y) { return rangTheme(x) - rangTheme(y); });
     ordre.forEach(function (cat) {
-      liste.appendChild(el("h2", "faq-groupe", cat));
+      liste.appendChild(el("h2", "faq-groupe", libelleCat(cat)));
       groupes[cat].forEach(function (x) {
         var d = el("details", "faq-item");
         d.appendChild(el("summary", null, x.item.q));

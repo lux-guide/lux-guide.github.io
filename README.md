@@ -101,6 +101,12 @@ Neuf photos pour trente-six fiches, une par catégorie : sur la grille, la même
 
 Les fiches sont aussi **groupées par thème**, avec un intitulé et un compte. Trente-six cartes d'un bloc, toutes du même poids, ne disaient pas par où commencer. Dans un groupe, l'étiquette de chaque carte disparaît : elle répéterait le titre juste au-dessus. Elle revient dès que les cartes sont mêlées, après une recherche ou un filtrage par profil.
 
+### L'ordre des thèmes suit la vie, pas l'écriture
+
+Les thèmes sortaient dans l'ordre où la base avait été écrite : la santé avant le logement, et dans Administratif « Quitter le Luxembourg » avant « Voter ». Une table dans `app/ui.js` (`ORDRE_FICHES`) fixe l'ordre des thèmes (s'installer, se loger, travailler, l'impôt, l'argent, la santé, la famille, se déplacer, le quotidien) et, dans chacun, celui des fiches : ce qui se fait d'abord vient d'abord. Les filtres, la grille et les questions et réponses suivent tous cette table. Une fiche que la table ne cite pas se range à la fin de son thème.
+
+Au pied d'une fiche, « À lire ensuite » propose les fiches qui la **suivent** dans son thème, puis le thème entier. La liste montrait les quatre premières du thème : depuis « Acheter un logement » on revenait toujours à « Trouver un logement ».
+
 ### Les catégories portent leurs accents
 
 « Sante », « Impots », « Mobilite » s'affichaient tels quels dans les filtres. Ce sont des identifiants, clés des visuels et valeur de comparaison du filtre : ils gardent leur forme, et une table d'affichage les accentue, comme celle qui existe déjà pour les valeurs de profil.
@@ -767,6 +773,9 @@ lux_guide/
   app/
     entete.js           la barre du site, ses menus et leur comportement, pour toutes les pages
     entete.css          son apparence
+    accueil.css         le premier écran de l'accueil
+    visuels.js          un dessin par outil, pour les tuiles de l'accueil
+    visuels.css         leurs couleurs et la grille des familles
     bareme.js           barème officiel ACD, extrait de la source
     kb.js               base de connaissances, fiches et questions
     fiches/             fiches guidées, une par fichier, reprises par kb.js
@@ -815,6 +824,20 @@ Les valeurs du simulateur suivent les paramètres sociaux publiés par l'IGSS, a
 4. Cotisations salariales : pension 8,50 % depuis le 1er janvier 2026 (loi du 18 décembre 2025 portant réforme des pensions), maladie 3,05 %, soit 11,55 %, plus 1,40 % de dépendance.
 
 Ces paramètres sont modifiables dans l'onglet Administration, sans toucher au code.
+
+## L'accueil : un premier écran, puis les outils dessinés
+
+Deux grands blocs se suivaient en haut de l'accueil, la recherche puis la photo, et le titre du site arrivait en second. Ils n'en font plus qu'un : la photo porte le titre, la recherche, les questions rapides, les chiffres et deux portes d'entrée. Le voile sombre part de la gauche, où est le texte, et laisse la ville lisible à droite. Ces règles sont dans `app/accueil.css`.
+
+Les tuiles des outils portaient les photos de catégorie : neuf photos pour douze outils, le même sapin deux fois dans une rangée, une cascade pour l'épargne. Aucune ne disait ce que fait l'outil. Chaque outil a maintenant son dessin, une miniature de ce qu'il affiche (`app/visuels.js`, `app/visuels.css`), coloré par les variables du thème pour suivre le clair et le sombre. Le contour du pays vient de `lignes/lu_polygon.json`, simplifié et figé dans le fichier. La grille ne laisse plus de tuile seule sur une ligne, et « Où jouer avec les enfants », absent de l'accueil, a sa tuile. Son compte de lieux est écrit en dur dans `rendreSections` : à mettre à jour avec `app/jeux.js`.
+
+Les photos restent là où elles ont du sens : le premier écran et le bandeau d'une fiche ouverte.
+
+## L'image de partage et l'icône
+
+Un lien vers le site n'affichait qu'une adresse nue. Chaque page a maintenant sa description, son adresse canonique, ses balises Open Graph et une image de 1200 sur 630 (`assets/partage*.jpg`), ainsi qu'une icône (`assets/favicon.svg` et ses deux PNG). Les images sont composées hors du dépôt à partir de `hero.jpg` ; les chiffres qu'elles portent (48 fiches, 1 006 communes) sont à refaire si le site change.
+
+**À régler :** `hero.jpg` et `logement.jpg` ne figurent pas dans `assets/CREDITS.json`. Leur auteur et leur page d'origine n'ont pas pu être retrouvés ; tant qu'ils manquent, ces deux photos sont publiées sans l'attribution que leur licence exige probablement, et `hero.jpg` sert de fond aux images de partage.
 
 ## Photographies
 
