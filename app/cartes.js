@@ -49,8 +49,14 @@
   var FOND = "https://services.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}";
   var FOND_NOMS = "https://services.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}";
   var FOND_SECOURS = "https://tile.openstreetmap.org/{z}/{x}/{y}.png";
-  var FOND_CREDIT = "Fond : Esri, © OpenStreetMap · Données : STATEC, ACT, Eurostat, INSEE, Statbel, IGSS";
-  var FOND_CREDIT_2 = "© OpenStreetMap · Données : STATEC, ACT, Eurostat, INSEE, Statbel, IGSS";
+  // Le crédit que chaque fond demande. Esri : sa ligne de sources, qui cite
+  // HERE, Garmin et OpenStreetMap. OpenStreetMap : « © les contributeurs
+  // d'OpenStreetMap », avec le lien vers la page de sa licence.
+  var CREDIT_OSM = '<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© les contributeurs d\'OpenStreetMap</a>';
+  var CREDIT_ESRI = 'Fond : <a href="https://www.esri.com/" target="_blank" rel="noopener">Esri</a>, HERE, Garmin, ' + CREDIT_OSM + " et la communauté SIG";
+  var CREDIT_DONNEES = "Données : STATEC, ACT, Eurostat, INSEE, Statbel, IGSS";
+  var FOND_CREDIT = CREDIT_ESRI + " · " + CREDIT_DONNEES;
+  var FOND_CREDIT_2 = "Fond : " + CREDIT_OSM + " · " + CREDIT_DONNEES;
 
   // Les deux couches de tuiles et le panneau qui les sépare, posés sur une
   // carte Leaflet quelconque.
@@ -84,6 +90,11 @@
         maxZoom: 19, opacity: .85,
         attribution: credit === false ? "" : FOND_CREDIT_2
       }).addTo(m);
+      // Les cartes sans cartouche (la comparaison) portent leur crédit dans
+      // une ligne sous elles : elle suit le fond réellement affiché.
+      if (credit === false) {
+        Array.prototype.forEach.call(document.querySelectorAll(".ct-credit-fond"), function (n) { n.innerHTML = FOND_CREDIT_2; });
+      }
       // Sans couche de noms séparée, les aplats doivent laisser lire la carte.
       Object.keys(formes).forEach(function (n) {
         formes[n].forEach(function (p) {
@@ -1113,7 +1124,7 @@
       }
       coucheFond = L.tileLayer(FONDS[voulu].url, {
         pane: "fondplus", subdomains: "1234", minZoom: FONDS[voulu].min, maxZoom: 20, maxNativeZoom: 19,
-        attribution: "Photo aérienne et plan cadastral : Administration du cadastre et de la topographie"
+        attribution: 'Photo aérienne et plan cadastral : <a href="https://www.geoportail.lu/" target="_blank" rel="noopener">Administration du cadastre et de la topographie</a>, geoportail.lu'
       }).addTo(map);
     }
     map.getPane("overlayPane").style.opacity = voulu === "clair" ? "" : ".22";
@@ -2285,7 +2296,10 @@
       'cadrage : ce qui change d\'une carte à l\'autre vient de l\'indicateur, pas du ' +
       'dessin. Survolez une commune, elle s\'éclaire des deux côtés. Deux cartes qui se ' +
       'ressemblent disent que les deux mesures vont ensemble dans le pays, pas que l\'une ' +
-      'cause l\'autre.</p>';
+      'cause l\'autre.</p>' +
+      // Deux petites cartes côte à côte : le cartouche de Leaflet y mangerait
+      // un quart de la hauteur. Le crédit du fond s'écrit donc ici, une fois.
+      '<p class="hint ct-credit-fond">' + FOND_CREDIT + "</p>";
 
     [0, 1].forEach(function (i) {
       var m = L.map("ct-carte-" + i, {

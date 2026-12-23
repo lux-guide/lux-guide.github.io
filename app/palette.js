@@ -33,7 +33,7 @@
   // Les mêmes adresses que les modules qui chargent déjà ces fichiers, pour
   // que le cache du navigateur serve aux deux.
   var URL_COMMUNES = "cartes/communes_kb.js?v=5";
-  var URL_GUIDE = ["app/fiches/vehicule.js?v=3", "app/kb.js?v=43", "app/avantages.js?v=2"];
+  var URL_GUIDE = ["app/fiches/vehicule.js?v=3", "app/kb.js?v=44", "app/avantages.js?v=2"];
 
   var entete = document.getElementById("entete");
   var racine = entete ? (entete.getAttribute("data-racine") || "") : "";
@@ -73,9 +73,11 @@
     return t;
   }
 
-  // Un terme et ses variantes, de la plus exacte à la plus tolérante. La
-  // dernière retire une lettre : une faute de frappe finale ou un pluriel que
-  // la règle ci-dessus ne connaît pas ne doit pas vider la liste.
+  // Un terme et ses variantes, de la plus exacte à la plus tolérante. « c »
+  // retire la dernière lettre : un accord ou un pluriel que la règle ci-dessus
+  // ne connaît pas (« fiscale » trouve « fiscal ») ne doit pas vider la liste.
+  // « f », les mots voisins à une faute près, est posé plus tard par
+  // corriger(), et seulement quand le mot tapé n'existe nulle part.
   function termesDe(q) {
     var mots = normaliser(q).split(" ").filter(function (m) { return m.length > 0; });
     var pleins = mots.filter(function (m) { return VIDES.indexOf(m) === -1; });
@@ -86,14 +88,122 @@
     });
   }
 
+  // Le terme raccourci d'une lettre ne vaut que pour un mot de sa taille, à
+  // une lettre près : « impo », tiré de « impot », rencontrait « imposé »,
+  // « important » et « imposition », et la recherche les montrait coloriés.
+  function debutCourt(champ, c) {
+    var p = champ.indexOf(" " + c), fin;
+    while (p !== -1) {
+      fin = champ.indexOf(" ", p + 1);
+      if (fin - p - 1 <= c.length + 1) return true;
+      p = champ.indexOf(" " + c, p + 1);
+    }
+    return false;
+  }
+
+  // ---------- Une faute de frappe ----------
+  //
+  // « loyr », « comune », « impto » : une lettre manquante, en trop, changée,
+  // ou deux lettres voisines inversées. La correction ne se cherche que
+  // lorsque le mot tapé ne commence aucun mot du site : tant qu'une saisie
+  // mène quelque part, elle n'est pas une faute, et « caution » ne doit pas
+  // se mettre à trouver autre chose que ce qu'il trouvait. Les mots voisins
+  // sont pris dans le vocabulaire du site lui-même, jamais dans un
+  // dictionnaire : on ne propose que ce qui existe ici.
+
+  // Sous l'exact (1), le début de mot (0,9), le singulier (0,8) et l'accord
+  // (0,55) : un mot corrigé passe toujours après un mot trouvé tel quel.
+  var Q_FAUTE = 0.45;
+  var MAX_VOISINS = 4;
+  var vocabulaire = null, corrections = {};
+  // Levé par chercher() quand la correction n'a rien donné dans les titres,
+  // les résumés et les mots-clés : mieux vaut alors un passage dans un corps
+  // de fiche qu'une liste vide. Jamais levé tant qu'il y a un résultat.
+  var fautePartout = false;
+
+  // Les mots de tout l'index, avec le nombre de champs où chacun paraît.
+  function lireVocabulaire() {
+    var v = {};
+    Object.keys(index).forEach(function (g) {
+      index[g].forEach(function (e) {
+        e.champs.forEach(function (c) {
+          c[0].split(" ").forEach(function (m) { if (m) v[m] = (v[m] || 0) + 1; });
+        });
+      });
+    });
+    return v;
+  }
+
+  // Vrai quand une seule retouche sépare a de b : une lettre ajoutée, retirée
+  // ou remplacée, ou deux lettres voisines échangées. La première lettre doit
+  // être la bonne : on se trompe rarement dessus, et l'exiger écarte
+  // « pension » quand on a tapé « tension ».
+  function uneFaute(a, b) {
+    var la = a.length, lb = b.length, i = 0, j, k;
+    if (a === b || Math.abs(la - lb) > 1 || a.charAt(0) !== b.charAt(0)) return false;
+    while (i < la && i < lb && a.charAt(i) === b.charAt(i)) i++;
+    if (la === lb) {
+      if (a.slice(i + 1) === b.slice(i + 1)) return true;
+      return a.charAt(i) === b.charAt(i + 1) && a.charAt(i + 1) === b.charAt(i) && a.slice(i + 2) === b.slice(i + 2);
+    }
+    j = la > lb ? i + 1 : i; k = la > lb ? i : i + 1;
+    return a.slice(j) === b.slice(k);
+  }
+
+  // Les mots du site à une faute du mot tapé, les plus fréquents d'abord.
+  // Rend false quand le mot tapé existe, null quand rien ne lui ressemble.
+  // Le mot visé a cinq lettres au moins : en dessous, tout est voisin de tout
+  // (« bail », « bain », « mail »). Le mot tapé peut donc en avoir quatre,
+  // quand il lui manque une lettre.
+  function voisins(t) {
+    if (t.length < 4 || /[0-9]/.test(t)) return null;
+    if (corrections.hasOwnProperty(t)) return corrections[t];
+    if (!vocabulaire) vocabulaire = lireVocabulaire();
+    var mots = Object.keys(vocabulaire), i, m, out = [];
+    for (i = 0; i < mots.length; i++) {
+      m = mots[i];
+      // Le mot existe, ou commence un mot qui existe : pas une faute.
+      if (m.indexOf(t) === 0) { corrections[t] = false; return false; }
+      if (m.length >= 5 && uneFaute(t, m)) out.push(m);
+    }
+    // « loyrs » ressemble à « loyers » : c'est « loyer » qu'il faut chercher,
+    // sinon le singulier, présent partout, ne remonte pas.
+    out = out.map(function (m) { var s = singulier(m); return vocabulaire[s] ? s : m; });
+    out.sort(function (a, b) { return vocabulaire[b] - vocabulaire[a] || a.length - b.length; });
+    // « impot » suffit à trouver « impots » : la recherche se fait par début de mot.
+    out = out.filter(function (m, n) {
+      if (out.indexOf(m) !== n) return false;
+      for (var k = 0; k < out.length; k++) if (k !== n && m.length > out[k].length && m.indexOf(out[k]) === 0) return false;
+      return true;
+    }).slice(0, MAX_VOISINS);
+    corrections[t] = out.length ? out : null;
+    return corrections[t];
+  }
+
+  function corriger(termes) {
+    termes.forEach(function (x) {
+      var f = voisins(x.t);
+      // Le pluriel d'un mot mal tapé : « loyrs » se corrige depuis « loyr ».
+      if (f === null && x.s) f = voisins(x.s);
+      x.f = f || null;
+    });
+    return termes;
+  }
+
   // Qualité de la rencontre entre un terme et un champ, de 0 à 1. Le champ
   // commence par une espace et ses mots sont séparés d'une seule espace : un
   // début de mot se cherche donc par " " + terme.
-  function qualite(terme, champ) {
+  // faible : le champ pèse trop peu pour qu'un mot corrigé y compte. Une
+  // faute rattrapée dans un titre, un résumé ou un mot-clé est un résultat ;
+  // rattrapée au fil d'un corps de fiche, elle ferait remonter tout le site.
+  function qualite(terme, champ, faible) {
     if (champ.indexOf(" " + terme.t + " ") !== -1) return 1;
     if (champ.indexOf(" " + terme.t) !== -1) return 0.9;
     if (terme.s && champ.indexOf(" " + terme.s) !== -1) return 0.8;
-    if (terme.c && champ.indexOf(" " + terme.c) !== -1) return 0.55;
+    if (terme.c && debutCourt(champ, terme.c)) return 0.55;
+    if (terme.f && (!faible || fautePartout)) {
+      for (var k = 0; k < terme.f.length; k++) if (champ.indexOf(" " + terme.f[k]) !== -1) return Q_FAUTE;
+    }
     // Au milieu d'un mot, à partir de quatre lettres seulement : en dessous,
     // tout ressemble à tout.
     if (terme.t.length >= 4 && champ.indexOf(terme.t) !== -1) return 0.4;
@@ -108,7 +218,7 @@
     for (i = 0; i < termes.length; i++) {
       m = 0; autres = 0;
       for (j = 0; j < e.champs.length; j++) {
-        v = qualite(termes[i], e.champs[j][0]) * e.champs[j][1];
+        v = qualite(termes[i], e.champs[j][0], e.champs[j][1] < 3) * e.champs[j][1];
         autres += v;
         if (v > m) m = v;
       }
@@ -119,7 +229,7 @@
     }
     // Une rencontre faible dans un texte long (un bout de mot, au fil du
     // corps) n'est pas un résultat.
-    if (total / termes.length < 0.5) return 0;
+    if (total / termes.length < (fautePartout ? 0.4 : 0.5)) return 0;
     var titre = e.champs[0][0];
     if (titre.indexOf(" " + phrase) === 0) total += 5;
     else if (termes.length > 1 && titre.indexOf(" " + phrase) !== -1) total += 3;
@@ -136,13 +246,14 @@
     while ((m = re.exec(texte))) {
       var mot = m[0], n = normaliser(mot), debut = -1, long = 0, i, k, cands, p;
       for (i = 0; i < termes.length; i++) {
-        cands = [termes[i].t, termes[i].s, termes[i].c];
+        cands = [termes[i].t, termes[i].s, termes[i].c].concat(termes[i].f || []);
         for (k = 0; k < cands.length; k++) {
           if (!cands[k]) continue;
           p = n.indexOf(cands[k]);
           // La variante raccourcie d'une lettre ne se montre que sur un mot
-          // de la même taille : « impo » ne doit pas colorer « imposition ».
-          if (k === 2 && n.length > cands[k].length + 2) continue;
+          // de sa taille, à une lettre près, comme elle se cherche (voir
+          // debutCourt) : « impo », tiré de « impot », coloriait « imposé ».
+          if (k === 2 && n.length > cands[k].length + 1) continue;
           if (p === 0 || (p > 0 && k === 0 && cands[k].length >= 4)) {
             if (cands[k].length > long) { debut = p; long = cands[k].length; }
             break;
@@ -264,6 +375,7 @@
     // Les fiches peuvent changer sans changer de nombre : elles sont relues à
     // chaque ouverture, c'est quelques millisecondes.
     index.outil = outils();
+    vocabulaire = null; corrections = {};
     var titres = {}, cats = {};
     index.fiche = (kb && kb.fiches ? kb.fiches : []).map(function (f) {
       titres[f.id] = f.titre; cats[f.id] = f.cat;
@@ -366,6 +478,7 @@
   // Rend les groupes à afficher : [{ titre, items: [{ e, titreH, sousH }] }].
   function chercher(q) {
     var termes = termesDe(q), groupes = [];
+    corriger(termes);
     if (!termes.length) {
       var rec = lireRecents();
       if (rec.length) groupes.push({ titre: "Récents", recents: true, items: rec.map(function (r) {
@@ -377,27 +490,33 @@
       return groupes;
     }
     var phrase = termes.map(function (t) { return t.t; }).join(" ");
-    GROUPES.forEach(function (g) {
-      var notes = [];
-      index[g[0]].forEach(function (e, i) {
-        var s = noter(e, termes, phrase);
-        if (s > 0) notes.push({ e: e, s: s, i: i });
+    var corrige = termes.some(function (t) { return t.f; });
+    fautePartout = false;
+    function passe() {
+      GROUPES.forEach(function (g) {
+        var notes = [];
+        index[g[0]].forEach(function (e, i) {
+          var s = noter(e, termes, phrase);
+          if (s > 0) notes.push({ e: e, s: s, i: i });
+        });
+        if (!notes.length) return;
+        // À note égale, le titre le plus court : il est le plus proche de ce
+        // qui a été tapé.
+        notes.sort(function (a, b) { return b.s - a.s || a.e.titre.length - b.e.titre.length || a.i - b.i; });
+        groupes.push({ titre: g[1], total: notes.length, items: notes.slice(0, MAX_GROUPE).map(function (x) {
+          var e = x.e, sous = e.sous;
+          // La phrase qui contient les mots cherchés, quand il y en a une : on
+          // voit pourquoi la fiche est là avant de l'ouvrir.
+          if (e.textes) {
+            var p = meilleurePhrase(e.textes.reduce(function (acc, t) { return acc.concat(phrases(t)); }, []), termes);
+            sous = raccourcir(p || phrases(sous)[0] || sous, termes, 150);
+          }
+          return { e: e, titreH: surligner(e.titre, termes), sousH: surligner(sous, termes) };
+        }) });
       });
-      if (!notes.length) return;
-      // À note égale, le titre le plus court : il est le plus proche de ce
-      // qui a été tapé.
-      notes.sort(function (a, b) { return b.s - a.s || a.e.titre.length - b.e.titre.length || a.i - b.i; });
-      groupes.push({ titre: g[1], total: notes.length, items: notes.slice(0, MAX_GROUPE).map(function (x) {
-        var e = x.e, sous = e.sous;
-        // La phrase qui contient les mots cherchés, quand il y en a une : on
-        // voit pourquoi la fiche est là avant de l'ouvrir.
-        if (e.textes) {
-          var p = meilleurePhrase(e.textes.reduce(function (acc, t) { return acc.concat(phrases(t)); }, []), termes);
-          sous = raccourcir(p || phrases(sous)[0] || sous, termes, 150);
-        }
-        return { e: e, titreH: surligner(e.titre, termes), sousH: surligner(sous, termes) };
-      }) });
-    });
+    }
+    passe();
+    if (!groupes.length && corrige) { fautePartout = true; passe(); fautePartout = false; }
     return groupes;
   }
 
@@ -491,9 +610,9 @@
   }
 
   function ouvrirCommune(nom) {
-    // montrer garde le nom jusqu'à ce que la carte soit prête.
-    if (window.CARTES && window.CARTES.montrer) window.CARTES.montrer(nom);
-    aller("cartes");
+    // Le portrait en phrases d'abord : il mène ensuite à la carte chiffrée,
+    // au budget et aux lignes. ui.js ouvre le panneau, app/portrait.js lit le nom.
+    poserAncre("#portrait/" + encodeURIComponent(nom));
     viserPanneau();
   }
 

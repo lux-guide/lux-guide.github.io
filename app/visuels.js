@@ -213,6 +213,23 @@
     return svg(s);
   }
 
+  // ---------- Comprendre une commune : une commune entouree, et ses phrases ----------
+  // Chaque ligne de texte porte un chiffre, la pastille bleue, et sous elle le
+  // trait du classement avec le losange a la place de la commune.
+
+  function portrait() {
+    var zones = [["-2,-2 100,-2 100,142 -2,142", 0], ["30,64 60,60 64,92 34,96", 5]];
+    var s = pays("vo-lu-p", 40, 20, zones) + '<circle class="vo-rayon" cx="87" cy="98" r="25"/>';
+    var ys = [46, 88, 130], avant = [34, 20, 44], apres = [38, 52, 26], rang = [86, 38, 60];
+    ys.forEach(function (y, i) {
+      var cx = 178 + rang[i], cy = y + 8.5;
+      s += barre("vo-t", 176, y - 10, avant[i], 6) + barre("vo-a", 182 + avant[i], y - 11, 24, 8) +
+        barre("vo-t", 212 + avant[i], y - 10, apres[i], 6) + barre("vo-l vo-att", 176, y + 7, 110, 3) +
+        '<rect class="vo-a" x="' + (cx - 4) + '" y="' + (cy - 4) + '" width="8" height="8" transform="rotate(45 ' + cx + " " + cy + ')"/>';
+    });
+    return svg(s);
+  }
+
   // ---------- Comparer des logements : des adresses numerotees, un rayon autour ----------
 
   function carte() {
@@ -321,6 +338,7 @@
     avantages: avantages(),
     epargne: epargne(),
     trouver: trouver(),
+    portrait: portrait(),
     carte: carte(),
     lignes: lignes(),
     cartes: cartes(),

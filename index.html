@@ -36,7 +36,7 @@
 <!-- La barre, ses menus et leur comportement sont communs a tout le site :
      app/entete.js les ecrit ici, avant que les autres scripts ne les cherchent. -->
 <header class="top" id="entete" data-racine=""></header>
-<script src="app/entete.js?v=5"></script>
+<script src="app/entete.js?v=6"></script>
 
 <main>
 
@@ -93,6 +93,7 @@
       <strong>Fiabilité.</strong> Informations vérifiées en août 2026 auprès des administrations
       luxembourgeoises. La réglementation évolue, en particulier les barèmes et les plafonds :
       chaque fiche renvoie à sa source, qui fait foi avant toute démarche engageante.
+      <a href="#donnees">Toutes les données publiques derrière le site</a>, avec leur producteur et leur licence.
     </div>
 
     <div class="credits" id="credits-photos"></div>
@@ -702,6 +703,10 @@
   <section class="panel" role="region" aria-label="Mon budget au Luxembourg" id="panel-budget" hidden></section>
   <!-- Trouver ma commune : le module app/trouver.js écrit ce panneau au premier affichage. -->
   <section class="panel" role="region" aria-label="Trouver ma commune" id="panel-trouver" hidden></section>
+  <!-- Comprendre une commune : le module app/portrait.js écrit ce panneau au premier affichage. -->
+  <section class="panel" role="region" aria-label="Comprendre une commune" id="panel-portrait" hidden></section>
+  <!-- Données publiques : le module app/donnees.js écrit ce panneau au premier affichage. -->
+  <section class="panel" role="region" aria-label="Données publiques" id="panel-donnees" hidden></section>
 
   <section class="panel" role="region" aria-labelledby="nom-lignes" id="panel-lignes" hidden>
     <h1>Chercher un logement sur une ligne de bus, de tram ou de train</h1>
@@ -953,6 +958,8 @@
           donc bien transmises, avec votre adresse IP, comme pour n'importe quelle recherche
           cartographique. Les cartes officielles que vous y allumez (crues, bruit, projets)
           viennent du géoportail de l'État, qui reçoit alors le cadre regardé et le point lu.
+          Le bloc « La rue : animée ou calme » envoie à Overpass, seulement quand vous appuyez
+          sur son bouton, la position de chaque adresse lue, et la même au géoportail pour le bruit.
           Les autres cartes du site ne chargent que leur fond, et « Trouver ma commune » ne
           fait aucun appel réseau.
         </div>
@@ -1069,7 +1076,7 @@
 
 <script src="app/bareme.js?v=39"></script>
 <script src="app/fiches/vehicule.js?v=3"></script>
-<script src="app/kb.js?v=43"></script>
+<script src="app/kb.js?v=44"></script>
 <script src="app/guide.js?v=2"></script>
 <script src="app/simulateur.js?v=41"></script>
 <script src="comparateur/contrats_kb.js?v=39"></script>
@@ -1082,15 +1089,18 @@
 <script src="app/emprunt_etapes.js?v=3"></script>
 <script src="app/emprunt_bilan.js?v=1"></script>
 <script src="app/emprunt_aides.js?v=1"></script>
-<script src="app/visuels.js?v=3"></script>
-<script src="app/ui.js?v=50"></script>
-<script src="app/lignes.js?v=8"></script>
-<script src="app/cartes.js?v=16"></script>
-<script src="app/jeux.js?v=3"></script>
+<script src="app/visuels.js?v=4"></script>
+<script src="app/ui.js?v=51"></script>
+<script src="app/lignes.js?v=9"></script>
+<script src="app/cartes.js?v=17"></script>
+<script src="app/jeux.js?v=4"></script>
 <script src="app/trouver.js?v=3"></script>
+<script src="app/portrait.js?v=1"></script>
 <script src="app/budget.js?v=1"></script>
-<script src="app/risques.js?v=2"></script>
+<script src="app/donnees.js?v=1"></script>
+<script src="app/risques.js?v=3"></script>
+<script src="app/animation.js?v=1"></script>
 <script src="app/communaute.js?v=39"></script>
-<script src="app/palette.js?v=1"></script>
+<script src="app/palette.js?v=2"></script>
 </body>
 </html>

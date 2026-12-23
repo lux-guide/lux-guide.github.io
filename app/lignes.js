@@ -677,7 +677,7 @@
 
     L.tileLayer("https://wmts{s}.geoportail.lu/opendata/wmts/topomap/GLOBAL_WEBMERCATOR/{z}/{x}/{y}.png", {
       subdomains: "1234", maxZoom: 19, updateWhenZooming: false, updateWhenIdle: true, keepBuffer: 3,
-      attribution: "Fond de carte : Administration du cadastre et de la topographie, geoportail.lu"
+      attribution: 'Fond de carte : <a href="https://www.geoportail.lu/" target="_blank" rel="noopener">Administration du cadastre et de la topographie</a>, geoportail.lu'
     }).addTo(map);
     coucheArrets = L.layerGroup().addTo(map);
     coucheDest = L.layerGroup().addTo(map);
@@ -712,12 +712,51 @@
       (logements.length > 1 ? "s" : "") + " sur la carte";
   }
 
+  // La base vient d'un fichier GTFS dont le nom porte la période de validité,
+  // « gtfs-AAAAMMJJ-AAAAMMJJ.zip ». Passé le dernier jour, les horaires
+  // affichés sont ceux d'une période finie : l'onglet doit le dire en tête,
+  // plutôt que de laisser croire qu'ils sont ceux d'aujourd'hui. Avant cette
+  // date, rien ne s'affiche. Rend la date de fin, ou null si le nom ne la
+  // porte pas.
+  var MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
+  function finPeriode(source) {
+    var m = /(\d{4})(\d{2})(\d{2})\D+(\d{4})(\d{2})(\d{2})/.exec(String(source || ""));
+    if (!m) return null;
+    var a = +m[4], mo = +m[5], j = +m[6];
+    if (mo < 1 || mo > 12 || j < 1 || j > 31) return null;
+    return { nombre: a * 10000 + mo * 100 + j, texte: (j === 1 ? "1er" : j) + " " + MOIS[mo - 1] + " " + a };
+  }
+
+  function avisPeriode() {
+    var p = document.getElementById(PANEL), meta = window.LIGNES && window.LIGNES.meta;
+    if (!p || !meta || document.getElementById("lg-perime")) return;
+    var fin = finPeriode(meta.source);
+    if (!fin) return;
+    // Le jour de fin est encore dans la période : on compare des dates
+    // locales, sans heure.
+    var d = new Date(), auj = d.getFullYear() * 10000 + (d.getMonth() + 1) * 100 + d.getDate();
+    if (auj <= fin.nombre) return;
+    var n = document.createElement("div");
+    n.id = "lg-perime";
+    n.className = "notice";
+    n.setAttribute("role", "note");
+    n.innerHTML = "<strong>Les horaires affichés ici viennent d'une période qui s'est terminée le " + fin.texte + ".</strong> " +
+      "Les lignes et les arrêts changent peu d'une période à l'autre, mais les heures de passage et les temps de trajet ont pu changer. " +
+      'Avant de vous décider, vérifiez votre trajet sur <a href="https://www.mobiliteit.lu/" target="_blank" rel="noopener">mobiliteit.lu, le planificateur officiel</a>. ' +
+      'Les horaires en vigueur sont publiés dans <a href="https://data.public.lu/fr/datasets/horaires-et-arrets-des-transport-publics-gtfs/" target="_blank" rel="noopener">le jeu de données GTFS national</a>.';
+    var ancre = p.querySelector(".lead");
+    if (ancre && ancre.parentNode === p) p.insertBefore(n, ancre.nextSibling);
+    else p.insertBefore(n, p.firstChild);
+  }
+
   function init() {
     if (demarre) return;
     demarre = true;
     injecterStyle();
     message("Chargement de la carte et des lignes…");
     chargerTout(function () {
+      // Avant la carte : l'avis de période finie ne dépend pas de Leaflet.
+      avisPeriode();
       if (!window.L || !window.LIGNES) return;
       var m = window.LIGNES.meta;
       var p = document.getElementById("lg-source");
@@ -726,6 +765,8 @@
           " (un mardi ordinaire), " + m.n_stops + " arrêts et " + m.n_routes +
           " lignes, bus RGTR et AVL, tram et trains CFL. Base construite le " + m.construit +
           ". Temps de trajet médians, sans le temps d'attente.";
+        var fin = finPeriode(m.source);
+        if (fin) p.textContent += " Période couverte par ce fichier : jusqu'au " + fin.texte + ".";
       }
       creerCarte();
       $("#lg-chercher").addEventListener("click", function () { chercher(true); });

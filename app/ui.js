@@ -116,6 +116,7 @@
     ["luxguide.tout.v1", "L'affichage sans filtrage de profil"],
     ["luxguide.trouver.v1", "Vos critères dans l'onglet Trouver ma commune"],
     ["luxguide.budget.v1", "Les montants saisis dans l'onglet Mon budget"],
+    ["luxguide.portrait.v1", "La commune et les critères choisis dans l'onglet Comprendre une commune"],
     ["luxguide.palette.v1", "Les derniers résultats ouverts depuis la recherche"]
   ];
 
@@ -250,7 +251,7 @@
 
   // ---------- Navigation ----------
 
-  var PANNEAUX = ["accueil", "fiches", "parcours", "faq", "simulateur", "comparateur", "avantages", "budget", "carte", "lignes", "cartes", "trouver", "jeux", "assistant", "admin"];
+  var PANNEAUX = ["accueil", "fiches", "parcours", "faq", "simulateur", "comparateur", "avantages", "budget", "carte", "lignes", "cartes", "trouver", "portrait", "jeux", "donnees", "assistant", "admin"];
 
   var pagePrecedente = null;
 
@@ -369,6 +370,8 @@
       montrerFiche(id, true);
       return;
     }
+    // #portrait/Mersch : le panneau s'ouvre, app/portrait.js lit le nom.
+    if (h.indexOf("portrait/") === 0) { ouvrir("portrait", true); return; }
     if (h.indexOf("simulateur/") === 0) {
       ouvrir("simulateur", true);
       choisirVueSim(h.slice(11), true);
@@ -564,7 +567,7 @@
     var FAMILLES = [
       ["Guide d'installation", "Pour qui vient d'arriver", ["parcours", "fiches", "faq"]],
       ["Budget", "Pour tout le monde", ["budget", "simulateur", "comparateur", "avantages", "epargne"]],
-      ["Où vivre", "Pour tout le monde", ["trouver", "carte", "lignes", "cartes", "jeux"]]
+      ["Où vivre", "Pour tout le monde", ["trouver", "portrait", "carte", "lignes", "cartes", "jeux"]]
     ];
     var TUILES = {};
     [
@@ -591,6 +594,12 @@
       ["trouver", "Trouver ma commune", "Logement",
        "Votre budget, votre lieu de travail et ce qui compte pour vous, chaque critère avec son poids : les cent communes se classent, et chaque note se déplie chiffre par chiffre.",
        "100 communes · 9 critères"],
+      // Le portrait en phrases : app/portrait.js. Le compte des quartiers est
+      // celui de la base des communes, chargee plus tard : a reprendre ici
+      // si la Ville en change le decoupage.
+      ["portrait", "Comprendre une commune", "Logement",
+       "Chaque commune racontée en phrases, chaque phrase avec son chiffre, son rang parmi les cent et sa source. Et la recherche d'un endroit par ce que l'on veut y trouver : une gare, un loyer, une distance.",
+       "100 communes · 24 quartiers"],
       ["carte", "Comparer des logements", "Famille",
        "Plusieurs adresses côte à côte : distance au travail, écoles, crèches, transports, commerces et santé autour de chacune.",
        "jusqu'à 4 adresses"],
@@ -742,7 +751,7 @@
   // de la liste se range a la fin de son theme, sans disparaitre.
   var ORDRE_FICHES = [
     ["Administratif", ["arrivee", "administration", "luxtrust", "vote", "nationalite", "quitter"]],
-    ["Logement", ["choisir_commune", "recherche_logement", "bail", "emmenagement", "assurance_habitation", "energie", "logement_abordable", "achat", "frontalier"]],
+    ["Logement", ["choisir_commune", "recherche_logement", "bail", "lire_adresse", "emmenagement", "assurance_habitation", "energie", "logement_abordable", "achat", "frontalier"]],
     ["Travail", ["emploi", "contrat_travail", "conges", "independant", "chomage", "pension"]],
     ["Impots", ["impots_classes", "declaration_impot", "deductions", "interets", "conseil_fiscal", "impatries"]],
     ["Finances", ["banque", "cout_vie"]],
@@ -4711,7 +4720,7 @@
       carteObj = L.map("carte-map").setView([49.6116, 6.1319], 11);
       L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
         maxZoom: 19,
-        attribution: "© les contributeurs OpenStreetMap"
+        attribution: '<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© les contributeurs d\'OpenStreetMap</a>'
       }).addTo(carteObj);
       carteCouche = L.layerGroup().addTo(carteObj);
       // Les cartes officielles (app/risques.js) se posent sur cette carte :

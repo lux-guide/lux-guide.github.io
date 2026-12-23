@@ -133,7 +133,7 @@ L'ancre `#admin` continue de fonctionner.
 
 Le guide n'a ni compte ni serveur : ce que l'on saisit reste dans la mémoire locale du navigateur, et l'onglet **Mes données** liste les douze clés utilisées, leur contenu et leur taille. Les visites sont comptées par Google Analytics (`app/mesure.js`, adresse IP tronquée), ce que la page Mes données dit désormais : elle affirmait « pas de mesure d'audience ».
 
-Une exception est écrite noir sur blanc plutôt que passée sous silence : l'onglet Carte interroge Nominatim et Overpass, deux services publics basés sur OpenStreetMap. Les adresses saisies leur sont donc bien transmises, avec l'adresse IP, comme pour n'importe quelle recherche cartographique. Les autres onglets ne font aucun appel réseau.
+Une exception est écrite noir sur blanc plutôt que passée sous silence : l'onglet Carte interroge Nominatim et Overpass, deux services publics basés sur OpenStreetMap. Les adresses saisies leur sont donc bien transmises, avec l'adresse IP, comme pour n'importe quelle recherche cartographique. Le bloc « La rue : animée ou calme » du même onglet envoie lui aussi à Overpass la position de chaque adresse lue, et la même au géoportail de l'État pour le bruit, seulement quand on appuie sur son bouton. Les autres onglets ne font aucun appel réseau.
 
 Navigation directe possible par ancre : `index.html#simulateur`, `#assistant`, `#fiche/banque`, etc.
 
@@ -492,6 +492,61 @@ autonome, sur la seule base `cartes/communes_kb.js` : aucune donnée de plus, au
 Limites écrites sous le résultat : distances à vol d'oiseau entre centres de communes, loyers
 publiés pour 35 communes seulement, prix annoncés et non signés.
 
+## Comprendre une commune
+
+Le site a quarante-huit chiffres par commune, mais un chiffre seul ne dit rien à qui arrive.
+`app/portrait.js` (panneau `portrait`, lien direct `#portrait/<nom>`, `#portrait/Luxembourg/<quartier>`
+et `#portrait/chercher`) les met en phrases, en module autonome, sur `cartes/communes_kb.js`, puis,
+chargées après le premier affichage, `cartes/ecoles_kb.js` et `lignes/lignes_kb.js`.
+
+1. **Le portrait** : huit paragraphes écrits par le code (population, âges et nationalités, coût du
+   logement, maisons et ménages, travail et revenus, enfants et écoles, se déplacer, ce qui distingue
+   la commune). Chaque phrase porte son chiffre, son rang (« 7e rang sur les 35 communes où il est
+   publié », le 1er rang étant le chiffre le plus élevé) et un « i » qui déplie la source et l'année.
+   Quand la source ne porte pas l'année, c'est la dernière année de la série de la base.
+2. **Les bandes de rang**, définies une fois dans `BANDES` et reprises par la note « Comment lire » :
+   la position va de 0 à 1 d'après le rang, les ex aequo au rang moyen. 0,90 et plus : « parmi les
+   communes où… est le plus élevé » ; de 0,75 à 0,90 : « dans le quart des communes où… » ; entre
+   0,25 et 0,75 : « dans la moyenne des communes » ; puis les deux bandes symétriques du bas.
+3. **Ce qui la distingue** : parmi 22 taux et moyennes (pas d'effectifs, qui rediraient la taille),
+   les trois dont le rang est le plus loin du milieu ; à égalité, l'écart à la médiane en écarts
+   interquartiles départage.
+4. **Ce que le site calcule lui-même, et le dit** : la distance au centre de la capitale, à vol
+   d'oiseau entre centres de communes ; les arrêts et les lignes d'une commune, un arrêt étant compté
+   dans la zone dont le contour contient son point (règle pair-impair sur les anneaux de `g`) ; les
+   gares, qui sont les arrêts où passe une ligne de type train dans le GTFS du jour de référence.
+   Ce jour-là, la base ne contient aucun train au nord d'Ettelbruck ni vers Wasserbillig : le texte
+   dit donc « aucun train ne s'arrête dans la commune dans les horaires du… », jamais « aucune gare »,
+   et signale les arrêts nommés « Gare » ou « Gare routière ».
+5. **Les quartiers de Luxembourg-Ville** : la même lecture sur `COMMUNES.quartiers` (24 quartiers),
+   avec ce que la base contient à cette échelle : loyers et prix annoncés, population, âges,
+   nationalités, plus les écoles et les arrêts rattachés par leur point. Un classement des quartiers
+   par chiffre, et l'encadré de ce qui n'est pas publié par quartier (salaires, chômage, élèves par
+   classe, ménages, part de maisons, densité).
+6. **Chercher par critères** : onze critères qui se cumulent (loyer annoncé sous un montant, prix au
+   m² d'un appartement, distance à une commune, gare, tram, école fondamentale, plus de maisons que
+   d'appartements, classes sous N élèves, plus ou moins dense que la médiane, part d'enfants dans le
+   quart du haut). Chaque critère répond oui, non, ou « on ne sait pas » ; la carte a ces trois états,
+   le troisième en hachures, et une commune sans chiffre n'est jamais comptée parmi les réponses. Pour
+   la gare, une commune sans train ce jour-là mais avec un arrêt nommé « Gare » est rangée dans
+   « on ne sait pas ».
+7. **Le texte libre** est lu par des règles de mots-clés (`comprendre`), pas par un modèle : « pas
+   cher » devient « loyer annoncé sous la médiane », « calme » « moins dense que la médiane »,
+   « près du Kirchberg » « à moins de 10 km de Luxembourg ». Chaque mot reconnu s'affiche dans une
+   pastille qui dit comment il a été compris et qui se retire d'un clic ; les mots non reconnus sont
+   listés comme ignorés.
+
+Ce que le module refuse : tout jugement que le chiffre ne porte pas (jamais « agréable », « sûr »,
+« recherché »), toute estimation d'un chiffre absent (« non publié pour cette commune », ou la
+phrase disparaît), et tout rang là où une phrase énumère (écoles, gares, nationalités suivantes).
+La bande de profil place le losange selon le rang et non selon la valeur, parce que la capitale
+écraserait l'échelle ; le nom, la valeur et les trois bornes sont écrits.
+
+Depuis un portrait : les cinq communes au profil proche (`window.TROUVER.semblables`), et les
+renvois vers Trouver ma commune, Mon budget (le champ de commune y est rempli), les lignes, la carte
+chiffrée (`window.CARTES.montrer`) et la comparaison d'adresses. La recherche du site (`Ctrl K`)
+ouvre désormais le portrait d'une commune en première action.
+
 ## Mon budget
 
 La question de celui qui arrive tient en une phrase : avec ce salaire brut, dans cette commune,
@@ -533,22 +588,85 @@ Ce que l'outil refuse d'estimer : un loyer là où la source n'en publie pas, to
 courante, le reste à charge d'une crèche, les majorations d'âge des allocations, et l'impôt
 d'un couple non marié, qui se calcule personne par personne.
 
+## Données publiques
+
+Le site repose sur des dizaines de jeux de données et de services publics, et chacun n'était cité que sous l'outil qui s'en sert. `app/donnees.js` les montre ensemble dans le panneau `#donnees`, dernier de la famille « Guide d'installation » et lié depuis la notice Fiabilité de l'accueil : pour chaque jeu, ce qu'il contient, son producteur, sa licence, son millésime, son lien, et les outils du site qui le lisent, cliquables. Une recherche et trois filtres (producteur, outil, utilisé ou pas encore) portent sur toute la page.
+
+1. **La licence est celle que le site écrit déjà** dans ses bases (`meta.sources`), sous ses cartes ou dans `app/risques.js`. Quand il n'en écrit aucune, la carte porte « licence non relevée ». C'est le cas du STATEC : la base ne donne pas sa licence, et un commentaire de `app/cartes.js` qui la range parmi les sources CC0 n'a pas été repris faute de l'avoir relu à la source.
+2. **Les nombres sont comptés** sur les bases chargées : communes, indicateurs par source, séries, nationalités, quartiers, arrêts, lignes, courses, fiches, pages citées et sites, tranches du barème, photos. Les bases lourdes sont chargées une à une après l'affichage, et pas du tout quand le navigateur demande d'économiser les données.
+3. **Les couches de risque ne sont pas recopiées** : elles sont lues dans `window.RISQUES.couches`. Une couche ajoutée dans `app/risques.js` apparaît sur la page.
+4. **Une seconde partie, « Publiques, et pas encore dans le site »**, liste quinze jeux ouverts utiles au choix d'un logement (bruit de nuit, comptages de trafic, chantiers, LiDAR, occupation du sol, PAG, Seveso, bornes de recharge...), avec ce que chacun apporterait. Liens et licences y ont été notés en décembre 2026 **sans que les pages aient pu être ouvertes** depuis l'environnement de travail : la page le dit, et ils restent à relire. Deux jeux de cette liste étaient en fait déjà utilisés (les prix par quartier de la capitale, les adresses géoréférencées) et figurent dans la première partie.
+5. **Ce que nous n'avons pas trouvé en donnée ouverte** est écrit comme tel, et non comme une certitude : radon, îlots de chaleur, stationnement résidentiel, secteurs scolaires, délinquance par quartier.
+
+Ajouter un jeu : une entrée dans `CATALOGUE` (thème, nom, phrase, producteurs, licence, millésime, lien, outils, et une fonction `compte` si un nombre se lit dans une base).
+
 ## Ce que l'adresse subit
 
-`app/risques.js` pose sur la carte des logements les cartes officielles de l'État : crues
-décennale, centennale et extrême, fortes pluies, bruit des grandes routes, des voies ferrées et
-de l'aéroport, plans d'aménagement particulier approuvés, sites et monuments protégés. Ce sont
-des services WMS publics, sans clé (`wms.inspire.geoportail.lu` et `wms.geoportail.lu`), chaque
-couche avec son producteur, sa licence, son millésime et sa page.
+`app/risques.js` pose sur la carte des logements quatorze cartes officielles, rangées en quatre
+groupes. Ce sont des services WMS publics, sans clé (`wms.inspire.geoportail.lu` et
+`wms.geoportail.lu`).
+
+| Groupe | Couches | Producteur, licence |
+|---|---|---|
+| Eau | crues décennale, centennale et extrême, fortes pluies | Administration de la gestion de l'eau, CC0 1.0, 2021 |
+| Bruit | grandes routes, rues de l'agglomération, voies ferrées, aéroport (`HH.NoiseContours_*_LDEN_2021`) | Administration de l'environnement, CC0 1.0, 2021 |
+| Autour | plans d'aménagement particulier (696), sites et monuments (709), zones archéologiques (2560), tram, bus et arrêts (813) | Ministère des Affaires intérieures, CC0 ; Institut national de recherches archéologiques, CC0 ; Luxtram, AVL, TICE, RGTR, licence non précisée sur la couche |
+| Le terrain | parcelle cadastrale (`CP.CadastralParcel`), bâtiments (`BU.Building`) | Administration du cadastre et de la topographie, CC0 |
+
+Chaque couche est une ligne : un interrupteur, son nom, une ligne d'aide. Le producteur, la
+licence, le millésime quand il est connu et le lien vers la source se déplient à la demande
+(« Source »), pour que quatorze cartes ne fassent pas un mur de texte. Le cartouche de la carte
+cite le producteur et la licence de chaque couche allumée, une seule fois par producteur.
 
 Un clic sur la carte lit le point dans chaque couche allumée (GetFeatureInfo), et un bouton lit
 l'eau et le bruit à toutes les adresses enregistrées. Trois réponses, jamais deux : dans la
 zone, hors zone, pas lu. Un service qui ne répond pas ne doit pas se lire « hors zone ».
 
+Le bruit a ses propres mots. Les cartes sont en Lden, l'indicateur de la directive 2002/49/CE :
+le niveau moyen sur vingt-quatre heures, où la soirée et la nuit pèsent plus lourd que la
+journée, donc pas le bruit de jour. Elles commencent à 55 dB et ne couvrent que les grands axes
+et l'agglomération. Un point sans couleur se dit donc « sous 55 dB ou non cartographié », jamais
+« hors zone », et il n'est pas peint en vert. Quand le service rend la classe (champ `category` :
+`Lden5559`, `Lden6064`, `Lden6569`, `Lden7074`, `LdenGreaterThan75`), elle s'affiche en décibels,
+« 65 à 69 dB » ; sinon le site écrit seulement « dans une zone de 55 dB ou plus », sans inventer
+de classe.
+
+La parcelle et les bâtiments ne délimitent pas une zone : la bulle donne le numéro de la
+parcelle, sa surface en mètres carrés et sa référence quand le service les rend, ou dit
+qu'un bâtiment est relevé au point cliqué, sans couleur de verdict. Ils ne figurent pas dans le
+tableau des adresses : le géocodage pose souvent une adresse sur la chaussée, et la parcelle lue
+serait celle de la rue. La couche des transports est une image, le clic ne la lit pas.
+
+Ce qui n'est pas affiché : la carte de bruit de nuit (Lnight), qui existe dans les données
+téléchargeables ; la couche des commerces par secteur (2315), dont la licence n'est pas établie ;
+le millésime des couches du cadastre, des zones archéologiques et des transports, qui n'est pas
+connu.
+
 Le module ne lit rien de `ui.js` : la carte lui arrive par l'événement `luxguide:carte`, les
-adresses par la clé `luxguide.carte.v1`. Essayé le 22 décembre 2026 avec des réponses simulées
-(images, point dans la zone, point hors zone, service muet) : **la lecture en direct sur le
-géoportail reste à vérifier dans un navigateur**, l'environnement de travail n'y avait pas accès.
+adresses par la clé `luxguide.carte.v1`. `window.RISQUES` expose les couches, les groupes,
+l'adresse de requête, la lecture d'un point et la classe de bruit. Essayé le 23 décembre 2026
+avec des réponses simulées (images, classe de bruit rendue ou non, point sous le seuil, service
+muet, parcelle avec numéro et surface) : **la lecture en direct sur le géoportail reste à
+vérifier dans un navigateur**, l'environnement de travail n'y avait pas accès. Les noms des
+champs rendus par les services réels (`category`, `label`, `area`) n'ont donc pas été constatés.
+
+### Les horaires dont la période est finie
+
+`app/lignes.js` lit la fin de période dans le nom du fichier source (`gtfs-20260902-20261212.zip`,
+soit le 12 décembre 2026). Passé ce jour, l'onglet « Bus, tram et train » l'écrit en tête, avec
+le lien vers mobiliteit.lu et vers le jeu de données GTFS national. Avant, rien ne s'affiche.
+Reconstruire `lignes/lignes_kb.js` depuis le GTFS en vigueur reste à faire.
+
+### Les crédits des fonds de carte
+
+| Carte | Fond | Crédit affiché |
+|---|---|---|
+| Comparer des logements (`ui.js`) | tile.openstreetmap.org | © les contributeurs d'OpenStreetMap, lien vers la licence |
+| Les communes (`cartes.js`), carte principale | services.arcgisonline.com, gris clair et noms | Esri, HERE, Garmin, © les contributeurs d'OpenStreetMap et la communauté SIG |
+| Les communes, fond de secours | tile.openstreetmap.org | © les contributeurs d'OpenStreetMap |
+| Les communes, photo aérienne et plan cadastral | wmts.geoportail.lu | Administration du cadastre et de la topographie |
+| Les communes, deux cartes côte à côte | les mêmes fonds, sans cartouche | une ligne sous les deux cartes, qui suit le fond affiché |
+| Bus, tram et train (`lignes.js`), Jeux (`jeux.js`) | wmts.geoportail.lu, carte topographique | Administration du cadastre et de la topographie |
 
 ## La carte
 
@@ -825,8 +943,11 @@ lux_guide/
     guide.css           styles de ces fiches
     communaute.js       astuces de la communauté, autonome, une entrée par fiche
     trouver.js          Trouver ma commune : critères pondérés, classement, carte SVG
+    portrait.js         Comprendre une commune : le portrait en phrases, les quartiers de la capitale, la recherche par critères
     budget.js           Mon budget : du brut au reste à vivre dans une commune, le net du simulateur et le loyer annoncé
+    donnees.js          Données publiques : chaque jeu de données du site, son producteur, sa licence, son millésime, l'outil qui s'en sert
     risques.js          cartes officielles (crues, bruit, projets) sur la carte des logements
+    animation.js        la rue animée ou calme : commerces, bars, arrêts et rang de la rue autour d'une adresse, par OpenStreetMap
     simulateur.js       calcul du net et de la capacité d'emprunt
     emprunt_champs.js   ses champs : une liste courte devient une rangée de boutons, un petit nombre un compteur
     emprunt_etapes.js   le parcours en étapes de la capacité d'emprunt : frise, boutons, résumés
@@ -884,7 +1005,7 @@ Un lien vers le site n'affichait qu'une adresse nue. Chaque page a maintenant sa
 
 ## Une recherche pour tout le site
 
-Ctrl+K (Cmd+K sur Mac), la touche « / » hors d'un champ, ou la loupe de la barre : une seule recherche atteint les outils, les fiches, les questions, les cent communes et les avantages, et propose l'assistant en dernière ligne. Elle ignore les accents, exige tous les mots, tolère un pluriel ou une lettre finale manquante, et classe un titre avant un corps de texte. Elle ne corrige pas une faute au milieu d'un mot. Les outils sont lus dans le menu (`window.Entete.familles`) : un outil ajouté au menu y apparaît seul.
+Ctrl+K (Cmd+K sur Mac), la touche « / » hors d'un champ, ou la loupe de la barre : une seule recherche atteint les outils, les fiches, les questions, les cent communes et les avantages, et propose l'assistant en dernière ligne. Elle ignore les accents, exige tous les mots, tolère un pluriel ou une lettre finale manquante, et classe un titre avant un corps de texte. Elle rattrape une faute de frappe : une lettre manquante, en trop, changée, ou deux lettres voisines inversées (« loyr », « comune », « impto »). La correction ne se cherche que si le mot tapé ne commence aucun mot du site, dans le vocabulaire du site lui-même, pour un mot visé de cinq lettres au moins et dont la première lettre est juste. Un mot corrigé ne compte que dans un titre, un résumé ou un mot-clé, et passe après tout mot trouvé tel quel ; il n'est cherché dans les corps de texte que si la liste resterait vide. Le terme raccourci d'une lettre (« fiscale » trouve « fiscal ») ne vaut plus que pour un mot de sa taille : « impot » rencontrait et coloriait « imposé ». Les outils sont lus dans le menu (`window.Entete.familles`) : un outil ajouté au menu y apparaît seul.
 
 Le module est `app/palette.js`. Sur `prevoyance/` et `immatriculation/`, il charge la base à la première ouverture ; si le chargement échoue, il se limite aux outils et renvoie la recherche au guide par `#chercher/<mots>`. Les versions des fichiers qu'il charge sont écrites en dur dans `palette.js` : à suivre quand on change celles de `kb.js`, `avantages.js` ou `communes_kb.js`. Les cinq derniers résultats ouverts restent dans le navigateur (`luxguide.palette.v1`).
 

@@ -230,7 +230,7 @@
     map = L.map("jx-map", { scrollWheelZoom: false, zoomSnap: 1 }).setView([49.75, 6.1], 9);
     L.tileLayer("https://wmts{s}.geoportail.lu/opendata/wmts/topomap/GLOBAL_WEBMERCATOR/{z}/{x}/{y}.png", {
       subdomains: "1234", maxZoom: 19, updateWhenIdle: true,
-      attribution: "Fond de carte : Administration du cadastre et de la topographie, geoportail.lu"
+      attribution: 'Fond de carte : <a href="https://www.geoportail.lu/" target="_blank" rel="noopener">Administration du cadastre et de la topographie</a>, geoportail.lu'
     }).addTo(map);
     couche = L.layerGroup().addTo(map);
   }

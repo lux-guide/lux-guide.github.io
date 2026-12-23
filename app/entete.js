@@ -31,7 +31,10 @@
     { id: "guide", libelle: "Guide d'installation", items: [
       { panneau: "fiches", nom: "Fiches pratiques", aide: "Chaque fiche est autonome, avec ses sources officielles" },
       { panneau: "parcours", nom: "Parcours d'installation", aide: "Les démarches dans l'ordre, celles qui conditionnent les autres d'abord" },
-      { panneau: "faq", nom: "Questions et réponses", aide: "Toutes les questions recensées, chaque réponse adossée à une fiche" }
+      { panneau: "faq", nom: "Questions et réponses", aide: "Toutes les questions recensées, chaque réponse adossée à une fiche" },
+      // En dernier, et discret : on y vient pour vérifier d'où sort un chiffre,
+      // pas pour s'installer.
+      { panneau: "donnees", nom: "Données publiques", aide: "Tous les jeux de données derrière le site, avec leur source et leur licence" }
     ] },
     { id: "budget", libelle: "Budget", items: [
       { panneau: "budget", nom: "Mon budget", aide: "Du salaire brut au reste à vivre, dans la commune de votre choix" },
@@ -44,6 +47,7 @@
     ] },
     { id: "lieu", libelle: "Où vivre", items: [
       { panneau: "trouver", nom: "Trouver ma commune", aide: "Votre budget, votre travail, vos critères : les cent communes classées" },
+      { panneau: "portrait", nom: "Comprendre une commune", aide: "Le portrait de chaque commune en phrases, et la recherche par critères" },
       { panneau: "carte", nom: "Comparer des logements", aide: "Écoles, crèches et transports autour de chaque adresse" },
       { panneau: "lignes", nom: "Bus, tram et train", aide: "Les arrêts d'où l'on rejoint le travail sans changement" },
       { panneau: "cartes", nom: "Les communes, chiffre par chiffre", aide: "Loyers, salaires, écoles et nationalités, au Luxembourg et chez les trois voisins" },
