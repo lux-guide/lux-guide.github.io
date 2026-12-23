@@ -64,7 +64,9 @@
     '<span class="mark" aria-hidden="true">' +
     '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" focusable="false">' +
     '<circle cx="12" cy="12" r="9"/><path d="M15.6 8.4 13.4 13.4 8.4 15.6 10.6 10.6z" fill="currentColor"/></svg></span>' +
-    '<span class="brand-lock"><span class="brand-txt">Vivre</span><span class="brand-desc">au Luxembourg</span></span>';
+    // L'espace entre les deux mots : sans lui le texte du bouton se lisait
+    // « Vivreau Luxembourg » et ne correspondait plus a son nom accessible.
+    '<span class="brand-lock"><span class="brand-txt">Vivre</span> <span class="brand-desc">au Luxembourg</span></span>';
 
   var ENGRENAGE =
     '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true">' +
@@ -123,7 +125,9 @@
       f.items.map(item).join("") + "</div></div>";
   }
 
-  var h = '<div class="top-in">';
+  // Le lien d'evitement : premier arret de la tabulation, il saute la barre et
+  // ses menus. Invisible tant qu'il n'a pas le focus (entete.css).
+  var h = '<a class="evitement" href="#contenu">Aller au contenu</a><div class="top-in">';
   h += guide
     ? '<button class="brand" id="brand" title="Vivre au Luxembourg. Revenir à l\'accueil" aria-label="Vivre au Luxembourg, revenir à l\'accueil">'
     : '<a class="brand" href="' + esc(racine) + '" title="Vivre au Luxembourg. Revenir à l\'accueil" aria-label="Vivre au Luxembourg, revenir à l\'accueil">';
@@ -154,7 +158,9 @@
   // grand écran, avec la touche du système.
   var MAC = /Mac|iPhone|iPad|iPod/.test(navigator.platform || "");
   h += '<button type="button" id="palette-btn" class="outil outil-chercher" aria-haspopup="dialog" aria-keyshortcuts="' +
-    (MAC ? "Meta+K" : "Control+K") + '" title="Rechercher dans tout le site" aria-label="Rechercher dans tout le site">' +
+    (MAC ? "Meta+K" : "Control+K") + '" title="Rechercher dans tout le site" aria-label="Rechercher dans tout le site, ' +
+    // Le raccourci affiche fait partie du nom : qui dicte « Ctrl K » le trouve.
+    (MAC ? "\u2318 K" : "Ctrl K") + '">' +
     LOUPE + '<kbd aria-hidden="true">' + (MAC ? "\u2318 K" : "Ctrl K") + "</kbd></button>";
   h += guide
     ? '<button id="admin-btn" class="outil" data-panel="admin" title="Paramètres" aria-label="Paramètres">' + ENGRENAGE + "</button>"
@@ -163,6 +169,40 @@
   entete.innerHTML = h;
 
   // ---------- Le comportement ----------
+
+  // Le lien d'evitement pose le focus sur <main>. Son ancre n'est pas suivie :
+  // le guide lit l'ancre de l'adresse comme un nom de panneau.
+  var evitement = entete.querySelector(".evitement");
+  if (evitement) evitement.addEventListener("click", function (e) {
+    var m = document.querySelector("main");
+    if (!m) return;
+    e.preventDefault();
+    m.setAttribute("tabindex", "-1");
+    m.focus({ preventScroll: true });
+    window.scrollTo(0, 0);
+  });
+
+  // Les annonces pour lecteur d'ecran : une seule zone discrete pour tout le
+  // site. Un compte de resultats qui change a l'ecran ne se voit pas sans les
+  // yeux. La zone attend la fin de la frappe et ne dit que la phrase donnee,
+  // jamais le contenu. zone : si elle est fournie, l'annonce ne part que si
+  // le focus s'y trouve, pour ne rien dire d'un calcul fait hors de vue.
+  var voix = document.createElement("div");
+  voix.id = "annonce";
+  voix.className = "annonce-sr";
+  voix.setAttribute("role", "status");
+  voix.setAttribute("aria-live", "polite");
+  document.body.appendChild(voix);
+  var attenteVoix = null;
+  window.annoncer = function (texte, zone) {
+    if (zone && !(document.activeElement && zone.contains(document.activeElement))) return;
+    window.clearTimeout(attenteVoix);
+    attenteVoix = window.setTimeout(function () {
+      // Vide puis ecrit : deux fois la meme phrase doivent se dire deux fois.
+      voix.textContent = "";
+      window.setTimeout(function () { voix.textContent = String(texte); }, 40);
+    }, 650);
+  };
 
   var nav = entete.querySelector("nav.tabs");
   function $$(sel, ctx) { return Array.prototype.slice.call((ctx || entete).querySelectorAll(sel)); }

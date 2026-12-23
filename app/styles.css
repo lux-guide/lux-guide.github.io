@@ -1447,6 +1447,10 @@ tr.lo-section td span { position: sticky; left: 12px; display: inline-block; }
    carte forme son propre contexte d'empilement : ses couches se classent
    entre elles, et la carte entiere reste sous l'en-tete. */
 .leaflet-container { isolation: isolate; }
+/* Les credits de la carte : le bleu de Leaflet (#0078a8) sur son fond blanc
+   translucide tombait a 3,2:1 des que le fond de carte etait sombre. Un bleu
+   plus dense tient 4,5:1 sur ce fond dans les deux themes. */
+.leaflet-container .leaflet-control-attribution a { color: #005a80; }
 
 /* ---------- Cibles tactiles ---------- */
 /* Au doigt, une case a cocher de 17 px se rate. On agrandit la case et surtout

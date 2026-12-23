@@ -82,6 +82,9 @@
 
     zone.appendChild(el("p", "bil-nom", "Prix d'achat possible"));
     zone.appendChild(el("p", "bil-prix", eur(plan.prix)));
+    // Le panneau entier n'est plus une zone vivante : il etait relu en entier
+    // a chaque frappe. Seul le prix est annonce, si le focus est dans l'outil.
+    if (window.annoncer) window.annoncer("Prix d'achat possible : " + eur(plan.prix), document.getElementById("sim-emprunt"));
     zone.appendChild(el("p", "bil-pourquoi", LIMITE[plan.limite] || ""));
 
     var frais = plan.frais ? plan.frais.total : 0;

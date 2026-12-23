@@ -400,6 +400,9 @@
       return;
     }
     var lg = logement(), b = budget(sal, lg.v), manque = lg.origine === "manque";
+    // Le bloc de resultat n'est plus une zone vivante, il etait relu en entier
+    // a chaque chiffre tape : seul le reste du mois est annonce.
+    if (window.annoncer) window.annoncer((manque ? "Reste avant loyer : " : "Reste à vivre : ") + eur(b.reste) + " par mois", document.getElementById(PANEL));
     var h = '<div class="card bg-bilan">' + recapitulatif(lg);
     h += '<p class="bg-sur">' + (manque ? "Reste avant loyer, par mois" : "Reste à vivre, par mois") + "</p>" +
       '<p class="bg-grand' + (b.reste < 0 ? " neg" : "") + '" id="bg-reste" data-v="' + b.reste.toFixed(2) + '">' + eur(b.reste) + "</p>";
@@ -558,7 +561,7 @@
       '<p class="lead">Avec ce salaire brut, dans cette commune, que reste-t-il en fin de mois ? Le net sort du même calcul que le simulateur, ' +
       "le loyer est celui des annonces de la commune quand il est publié, et tout le reste est ce que vous saisissez.</p>" +
       '<div class="bg-corps"><div class="bg-gauche"><div id="bg-form">' + formulaire() + "</div>" +
-      '<div class="bg-flottant" id="bg-flottant" hidden></div></div><div id="bg-resultat" aria-live="polite"></div></div>' +
+      '<div class="bg-flottant" id="bg-flottant" hidden></div></div><div id="bg-resultat"></div></div>' +
       '<div class="notice small bg-methode"><strong>D\'où vient chaque chiffre.</strong>' +
       "<ul><li><b>Calculé sur des barèmes officiels :</b> les cotisations, l'impôt et les crédits d'impôt, donc le net. " +
       "Barème de l'Administration des contributions directes, paramètres sociaux 2026, forfaits pour frais et dépenses spéciales, sans le régime des impatriés. " +

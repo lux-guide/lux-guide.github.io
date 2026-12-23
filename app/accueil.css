@@ -23,6 +23,10 @@
   box-shadow: 0 10px 34px -10px rgba(0,0,0,.55);
 }
 .hero-ask input::placeholder { color: #5b6573; }
+/* Le champ est blanc sur la photo et n'a ni bordure ni halo : au clavier,
+   rien ne disait qu'il avait le focus. Un anneau blanc detache du champ se
+   voit sur la photo dans les deux themes. */
+.hero-ask input:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
 .hero-ask .btn { box-shadow: 0 10px 34px -10px rgba(0,0,0,.55); }
 
 /* Les questions rapides, sur la photo : verre dépoli, une seule ligne chacune. */

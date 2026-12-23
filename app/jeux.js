@@ -141,6 +141,7 @@
       "  color:var(--muted,#5b6472);font-weight:600;text-align:left;padding:9px 10px;white-space:nowrap}",
       ".jx-tbl td{padding:11px 10px;border-top:1px solid var(--border,#dfe3ea);vertical-align:top}",
       ".jx-tbl tbody tr{cursor:pointer}",
+      ".jx-tbl tbody tr:focus-visible{outline:2px solid var(--accent,#0a4fa8);outline-offset:-2px}",
       ".jx-tbl tbody tr:hover{background:var(--accent-soft,#eef3fb)}",
       ".jx-nom{font-weight:650}",
       ".jx-dehors{font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.04em;",
@@ -188,7 +189,9 @@
       ? '<a href="tel:' + esc(l.tel.replace(/\s/g, "")) + '">' + esc(l.tel) + "</a>"
       : '<span class="jx-vide">à vérifier</span>';
     if (l.mail) tel += '<br><a href="mailto:' + esc(l.mail) + '">' + esc(l.mail) + "</a>";
-    return '<tr data-i="' + i + '">' +
+    // La ligne se clique pour montrer le lieu sur la carte : elle entre dans
+    // la tabulation et repond a Entree (voir init).
+    return '<tr data-i="' + i + '" tabindex="0">' +
       '<td><div class="jx-nom">' + esc(l.nom) +
       (l.couvert ? "" : '<span class="jx-dehors">plein air</span>') + "</div>" +
       '<div class="jx-quoi">' + esc(l.quoi) + "</div></td>" +
@@ -241,7 +244,8 @@
     marqueurs = {};
     if (!lst.length) return;
     lst.forEach(function (l) {
-      var m = L.marker([l.lat, l.lon]).bindPopup(
+      // alt : sans lui chaque repere se lit « Marker », en anglais et sans nom.
+      var m = L.marker([l.lat, l.lon], { alt: l.nom }).bindPopup(
         '<div class="jx-pop"><b>' + esc(l.nom) + "</b>" +
         "<div>" + esc(libelleAge(l)) + (l.couvert ? ", couvert" : ", plein air") + "</div>" +
         "<div>" + esc(l.adresse) + "</div>" +
@@ -285,8 +289,8 @@
       '<div class="card">' +
       '<label for="jx-tranches">L\'âge de l\'enfant</label>' +
       '<div class="chips" id="jx-tranches">' + chips() + "</div>" +
-      '<div class="jx-scroll"><table class="jx-tbl">' +
-      "<thead><tr><th>Lieu</th><th>Âges</th><th>Où</th><th>Ouverture</th><th>Téléphone</th></tr></thead>" +
+      '<div class="jx-scroll"><table class="jx-tbl" aria-label="Lieux de jeux, Entrée sur une ligne la montre sur la carte">' +
+      '<thead><tr><th scope="col">Lieu</th><th scope="col">Âges</th><th scope="col">Où</th><th scope="col">Ouverture</th><th scope="col">Téléphone</th></tr></thead>' +
       '<tbody id="jx-corps"></tbody></table></div>' +
       '<div id="jx-map"></div>' +
       '<p class="jx-note">Cliquer une ligne la montre sur la carte. Horaires et tranches ' +
@@ -327,6 +331,13 @@
     p.querySelector("#jx-corps").addEventListener("click", function (ev) {
       var tr = ev.target.closest("tr[data-i]");
       if (tr) montrer(Number(tr.getAttribute("data-i")));
+    });
+    // Au clavier : Entree ou Espace sur la ligne, pas sur le lien qu'elle contient.
+    p.querySelector("#jx-corps").addEventListener("keydown", function (ev) {
+      if (ev.key !== "Enter" && ev.key !== " ") return;
+      if (!ev.target.matches || !ev.target.matches("tr[data-i]")) return;
+      ev.preventDefault();
+      montrer(Number(ev.target.getAttribute("data-i")));
     });
     dessiner();
     if (window.L) { creerCarte(); dessiner(); }

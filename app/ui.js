@@ -22,6 +22,139 @@
     return e;
   }
 
+  // ---------- Clavier et lecteur d'ecran ----------
+
+  // Un bloc cliquable (tuile, carte) n'existait que pour la souris : il recoit
+  // un role, une place dans la tabulation, et repond a Entree et a Espace
+  // comme un bouton. Le balisage et le style ne changent pas.
+  function activable(e, role, action) {
+    e.tabIndex = 0;
+    e.setAttribute("role", role);
+    e.addEventListener("click", action);
+    e.addEventListener("keydown", function (ev) {
+      if (ev.target !== e) return;
+      // Par un clic, et non par l'action directe : le clic passe aussi par la
+      // reprise du focus (initRattrapageFocus).
+      if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); e.click(); }
+    });
+  }
+
+  function annoncer(texte, zone) { if (window.annoncer) window.annoncer(texte, zone); }
+
+  function focusPerdu() {
+    var a = document.activeElement;
+    return !a || a === document.body || !a.isConnected || !a.getClientRects().length;
+  }
+
+  // Le titre du panneau visible (ou de la fiche ouverte) prend le focus : apres
+  // un changement de vue, le lecteur d'ecran lit ou l'on est arrive et la
+  // tabulation repart du contenu, pas du haut de la page.
+  function focusTitre() {
+    var p = $$(".panel").filter(function (x) { return !x.hidden; })[0];
+    if (!p) return;
+    var t = $$("h1", p).filter(function (h) { return h.getClientRects().length; })[0] || p;
+    t.setAttribute("tabindex", "-1");
+    try { t.focus({ preventScroll: true }); } catch (e) { t.focus(); }
+  }
+
+  // Beaucoup de vues se redessinent en entier quand on active un de leurs
+  // boutons : le bouton disparait, le focus tombe sur <body> et la tabulation
+  // repart du debut de la page. Apres chaque activation, si le focus est
+  // perdu, on le rend au bouton equivalent de la vue redessinee, sinon au
+  // titre du panneau.
+  function signature(e) {
+    var anc = e.parentElement;
+    while (anc && !anc.id) anc = anc.parentElement;
+    return {
+      tag: e.tagName, id: e.id, cls: typeof e.className === "string" ? e.className.replace(/\b(actif|on|pris)\b/g, "").trim() : "",
+      txt: (e.getAttribute("aria-label") || e.textContent || "").trim().slice(0, 60),
+      anc: anc ? anc.id : "",
+      rang: anc ? Array.prototype.indexOf.call(anc.getElementsByTagName(e.tagName), e) : -1
+    };
+  }
+  function retrouver(sg) {
+    if (sg.id && document.getElementById(sg.id)) return document.getElementById(sg.id);
+    var anc = sg.anc && document.getElementById(sg.anc);
+    if (!anc) return null;
+    var tous = Array.prototype.slice.call(anc.getElementsByTagName(sg.tag));
+    var memes = tous.filter(function (x) {
+      return (x.getAttribute("aria-label") || x.textContent || "").trim().slice(0, 60) === sg.txt;
+    });
+    // Le meme libelle d'abord ; sinon le bouton au meme rang, s'il est de la
+    // meme famille (un bouton bascule change de libelle en se redessinant).
+    var c = memes[0];
+    if (!c && tous[sg.rang] && typeof tous[sg.rang].className === "string" &&
+        tous[sg.rang].className.replace(/\b(actif|on|pris)\b/g, "").trim() === sg.cls) c = tous[sg.rang];
+    return c && !c.disabled && c.getClientRects().length ? c : null;
+  }
+  function initRattrapageFocus() {
+    document.addEventListener("click", function (ev) {
+      var a = document.activeElement;
+      if (!a || a === document.body || !a.closest) return;
+      // Seules les activations du contenu : la barre et les dialogues gerent
+      // deja leur focus.
+      if (!a.closest("main")) return;
+      var sg = signature(a);
+      window.setTimeout(function () {
+        if (!focusPerdu()) return;
+        var c = retrouver(sg);
+        if (c) { try { c.focus({ preventScroll: true }); } catch (e) { c.focus(); } }
+        else focusTitre();
+      }, 0);
+    }, true);
+  }
+
+  // Deux reprises faites apres coup, parce que vingt fonctions ecrivent des
+  // titres et des tableaux : aucun niveau de titre saute dans le panneau
+  // visible (aria-level corrige le niveau lu sans toucher a la balise ni au
+  // style), et chaque en-tete de tableau dit s'il coiffe une colonne ou une
+  // ligne. Une passe par image au plus, et rien pendant qu'une carte charge
+  // ses dalles.
+  function reprendreStructure() {
+    var p = $$(".panel").filter(function (x) { return !x.hidden; })[0];
+    if (!p) return;
+    var pile = [];
+    $$("h1,h2,h3,h4,h5,h6", p).forEach(function (h) {
+      if (h.closest("[hidden]")) return;
+      var n = Number(h.tagName.charAt(1)), lu;
+      if (n === 1) { pile = [1]; lu = 1; }
+      else {
+        while (pile.length && pile[pile.length - 1] >= n) pile.pop();
+        lu = Math.min(n, Math.max(2, pile.length + 1));
+        pile.push(n);
+      }
+      if (lu !== n) { if (h.getAttribute("aria-level") !== String(lu)) h.setAttribute("aria-level", String(lu)); }
+      else if (h.hasAttribute("aria-level")) h.removeAttribute("aria-level");
+    });
+    $$("th:not([scope])", p).forEach(function (th) {
+      var ligne = th.parentNode, table = th.closest("table");
+      // En-tete de colonne : dans un <thead>, ou dans une premiere ligne faite
+      // seulement d'en-tetes. Partout ailleurs, il nomme sa ligne.
+      var tete = !!th.closest("thead") || (!!table && !table.querySelector("thead") &&
+        table.querySelector("tr") === ligne && !ligne.querySelector("td"));
+      th.setAttribute("scope", tete ? "col" : "row");
+    });
+  }
+  function initStructure() {
+    var attente = false;
+    function passe() { attente = false; reprendreStructure(); }
+    function demander() {
+      if (attente) return;
+      attente = true;
+      (window.requestAnimationFrame || window.setTimeout)(passe, 16);
+    }
+    var main = $("main");
+    if (!main || !window.MutationObserver) { reprendreStructure(); return; }
+    new MutationObserver(function (ms) {
+      for (var i = 0; i < ms.length; i++) {
+        var t = ms[i].target;
+        if (t.nodeType === 1 && t.closest && t.closest(".leaflet-container")) continue;
+        demander(); return;
+      }
+    }).observe(main, { childList: true, subtree: true, attributes: true, attributeFilter: ["hidden"] });
+    demander();
+  }
+
   // ---------- Persistance ----------
 
   function chargerKB() {
@@ -305,6 +438,9 @@
 
   function ouvrir(nom, sansHash) {
     if (PANNEAUX.indexOf(nom) === -1) nom = "accueil";
+    // Au chargement de la page le focus n'est nulle part, et doit le rester :
+    // la premiere tabulation commence par le lien d'evitement.
+    var focusAvant = !!document.activeElement && document.activeElement !== document.body;
     // Retenue pour revenir au contenu quand on rebascule en panneau lateral.
     var courante = $$(".panel").filter(function (p) { return !p.hidden; })[0];
     if (courante) pagePrecedente = courante.id.replace("panel-", "");
@@ -358,6 +494,17 @@
       try { history.pushState(null, "", "#" + nom); } catch (e) { /* file:// */ }
     }
     window.scrollTo(0, 0);
+    // Le bouton qui a ouvert le panneau a pu disparaitre avec le precedent
+    // (une tuile, une entree de menu qui se referme) : le focus tomberait sur
+    // <body>. Il va alors au titre du panneau. Un onglet de la barre, lui,
+    // reste a l'ecran et garde le focus.
+    // Deux passes : un module d'onglet charge a la demande ecrit son panneau
+    // juste apres l'ouverture, et emporterait le titre qui venait de recevoir
+    // le focus.
+    if (focusAvant) {
+      window.setTimeout(function () { if (focusPerdu()) focusTitre(); }, 0);
+      window.setTimeout(function () { if (focusPerdu()) focusTitre(); }, 500);
+    }
   }
 
   // Ouverture directe par ancre.
@@ -450,6 +597,8 @@
     t.tabIndex = 0;
     t.setAttribute("role", "button");
     t.dataset.cat = f.cat;
+    // Pour rendre le focus a cette carte quand on revient de la fiche.
+    t.dataset.fiche = f.id;
     t.appendChild(el("span", "fcarte-cat", libelleCat(f.cat)));
     t.appendChild(el("h3", null, f.titre));
     t.appendChild(el("p", null, f.resume));
@@ -486,7 +635,9 @@
     c.appendChild(el("p", null, texte));
     if (compte) c.appendChild(el("div", "compte", compte));
     t.appendChild(c);
-    t.addEventListener("click", onClick);
+    // Une tuile mene a une section : c'est un lien, pour le clavier comme
+    // pour le lecteur d'ecran.
+    activable(t, "link", onClick);
     return t;
   }
 
@@ -839,6 +990,11 @@
     back.addEventListener("click", function () {
       try { history.pushState(null, "", "#fiches"); } catch (e) {}
       rendreFiches();
+      // Le focus revient a la carte d'ou l'on venait : la liste se reprend
+      // la ou on l'avait quittee, pas a son debut.
+      var carte = $$("#fiches-grid .fcarte").filter(function (x) { return x.dataset.fiche === id; })[0];
+      if (carte) { try { carte.focus({ preventScroll: true }); } catch (e) { carte.focus(); } carte.scrollIntoView({ block: "center" }); }
+      else focusTitre();
     });
     d.appendChild(back);
 
@@ -938,6 +1094,10 @@
     $("#fiches-liste").hidden = true;
     d.hidden = false;
     window.scrollTo(0, 0);
+    // La carte qu'on vient d'activer est masquee avec la liste : le focus va
+    // au titre de la fiche. Pas au chargement par l'adresse, ou rien n'avait
+    // le focus.
+    if (!sansHash && focusPerdu()) focusTitre();
   }
 
   // Une seule regle de recherche pour tout le site :
@@ -1001,6 +1161,7 @@
       if (!q) return rendreFiches();
       var hits = window.CHAT.rechercher(q, 50);
       rendreFiches(hits.map(function (h) { return h.fiche; }));
+      annoncer(hits.length ? hits.length + (hits.length > 1 ? " fiches trouvées" : " fiche trouvée") : "Aucune fiche trouvée, l'assistant est proposé");
       if (!hits.length) {
         var g = $("#fiches-grid");
         g.appendChild(boutonAssistant(q, "Poser cette question à l'assistant"));
@@ -1106,6 +1267,7 @@
       compte.textContent = termes.length
         ? visibles.length + " / " + window.KB.faq.length + " questions"
         : window.KB.faq.length + " questions";
+      if (termes.length) annoncer(visibles.length + (visibles.length > 1 ? " questions" : " question") + " sur " + window.KB.faq.length, $("#panel-faq"));
     }
 
     if (!visibles.length) {
@@ -1321,6 +1483,8 @@
 
     var k = $("#s-kpis");
     k.innerHTML = "";
+    // Le resultat change a chaque frappe : seul le net est dit, pas le tableau.
+    annoncer("Net mensuel estimé : " + eur(r.netMensuel), $("#panel-simulateur"));
     [["Net mensuel estimé", eur(r.netMensuel), true],
      ["Net annuel", eur(r.netAnnuel), false],
      ["Impôt total", eur(r.impotTotal), false],
@@ -1336,6 +1500,7 @@
     var det = $("#s-detail");
     det.innerHTML = "";
     var wrap = el("div", "table-wrap"), tab = el("table");
+    tab.setAttribute("aria-label", "Du brut au net, ligne par ligne");
     // L'ordre est celui d'une fiche de paie : les cotisations deductibles,
     // l'impot sur ce qui reste, puis la contribution dependance, qui n'est
     // pas deductible et se retranche apres l'impot.
@@ -1361,7 +1526,11 @@
     var tb = el("tbody");
     lignes.forEach(function (l) {
       var tr = el("tr");
-      tr.appendChild(el("td", null, l[0]));
+      // Le libelle nomme sa ligne : il est lu avec le montant. Le role, et non
+      // une balise th, pour ne rien changer au style du tableau.
+      var nomLigne = el("td", null, l[0]);
+      nomLigne.setAttribute("role", "rowheader");
+      tr.appendChild(nomLigne);
       tr.appendChild(el("td", "num", l[1]));
       tb.appendChild(tr);
     });
@@ -2365,6 +2534,8 @@
         setTimeout(pas, 22);
       } else {
         ms.forEach(function (m) { garnir(m, sources, chips, grp); });
+        // La reponse s'ecrit mot a mot : elle est dite une fois, entiere.
+        annoncer(texte);
         if (apres) apres();
       }
     })();
@@ -2492,6 +2663,10 @@
     if (wb && w) {
       wb.addEventListener("click", montrerWidget);
       $("#widget-close").addEventListener("click", cacherWidget);
+      // Echap referme le panneau quand on y est, comme les menus et la recherche.
+      w.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && !e.defaultPrevented) { e.preventDefault(); cacherWidget(); }
+      });
       // Panneau lateral vers pleine page, et retour : la conversation est la
       // meme des deux cotes, le passage ne perd donc rien.
       $("#widget-plein").addEventListener("click", function () {
@@ -2581,9 +2756,13 @@
   function cacherWidget() {
     var w = $("#widget"), wb = $("#widget-btn");
     if (!w || !wb) return;
+    // Si le focus etait dans le panneau, il revient a la bulle qui le rouvre :
+    // sinon il tombait sur <body>.
+    var dedans = !w.hidden && w.contains(document.activeElement);
     w.hidden = true;
     wb.hidden = !bulleUtile();
     document.body.classList.remove("rail-ouvert");
+    if (dedans && !wb.hidden) wb.focus();
     try { localStorage.setItem(STORAGE_RAIL, "0"); } catch (e) {}
     if (carteObj) setTimeout(function () { carteObj.invalidateSize(); }, 260);
   }
@@ -2616,6 +2795,12 @@
   function appliquerLargeurRail(px, sauver) {
     var l = bornerLargeur(px);
     document.documentElement.style.setProperty("--rail-w", l + "px");
+    // La poignee est un separateur reglable au clavier : elle dit sa valeur.
+    var poignee = $("#widget-poignee");
+    if (poignee) {
+      poignee.setAttribute("aria-valuenow", String(l));
+      poignee.setAttribute("aria-valuetext", l + " pixels");
+    }
     if (sauver) { try { localStorage.setItem(STORAGE_RAIL_L, String(l)); } catch (e) {} }
     if (carteObj) carteObj.invalidateSize();
     return l;
@@ -2750,7 +2935,7 @@
       "avec sa page, un classement selon ce qui vous concerne, et un tableau que vous " +
       "construisez vous-même."));
     mrh.appendChild(el("span", "vert-quoi", "6 volets · 4 contrats · 17 garanties"));
-    mrh.addEventListener("click", ouvrirMrh);
+    activable(mrh, "button", ouvrirMrh);
     g.appendChild(mrh);
 
     window.OFFRES_KB.verticales.forEach(function (v) {
@@ -2762,7 +2947,7 @@
       c.appendChild(el("span", "vert-quoi",
         v.criteres.length + " critères · " + v.offres.length + " offres · " +
         v.questions.length + " questions"));
-      c.addEventListener("click", function () { ouvrirVerticale(v); });
+      activable(c, "button", function () { ouvrirVerticale(v); });
       g.appendChild(c);
     });
   }
@@ -4373,7 +4558,7 @@
 
   function marquerRepere() {
     if (!repere) return;
-    L.marker([repere.lat, repere.lon]).addTo(carteCouche)
+    L.marker([repere.lat, repere.lon], { alt: "Repère : " + repere.nom }).addTo(carteCouche)
       .bindTooltip("Repère : " + repere.nom, { direction: "top" });
   }
 
@@ -5019,4 +5204,6 @@
   initAdmin();
   ouvrirDepuisHash();
   window.addEventListener("hashchange", ouvrirDepuisHash);
+  initRattrapageFocus();
+  initStructure();
 })();

@@ -23,12 +23,12 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Vivre au Luxembourg, chaque réponse avec sa source. Vue de la vieille ville de Luxembourg et du plateau de Kirchberg.">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="app/styles.css?v=48">
+<link rel="stylesheet" href="app/styles.css?v=49">
 <link rel="stylesheet" href="app/guide.css?v=4">
 <link rel="stylesheet" href="app/simulateur.css?v=5">
-<link rel="stylesheet" href="app/entete.css?v=2">
+<link rel="stylesheet" href="app/entete.css?v=3">
 <link rel="stylesheet" href="app/visuels.css?v=2">
-<link rel="stylesheet" href="app/accueil.css?v=1">
+<link rel="stylesheet" href="app/accueil.css?v=2">
 <script src="app/mesure.js" defer></script>
 </head>
 <body>
@@ -36,9 +36,9 @@
 <!-- La barre, ses menus et leur comportement sont communs a tout le site :
      app/entete.js les ecrit ici, avant que les autres scripts ne les cherchent. -->
 <header class="top" id="entete" data-racine=""></header>
-<script src="app/entete.js?v=6"></script>
+<script src="app/entete.js?v=7"></script>
 
-<main>
+<main id="contenu">
 
   <!-- Accueil -->
   <section class="panel" role="region" aria-labelledby="tab-accueil" id="panel-accueil">
@@ -103,12 +103,12 @@
   </section>
 
   <!-- Fiches -->
-  <section class="panel" role="region" aria-labelledby="nom-fiches" id="panel-fiches" hidden>
+  <section class="panel" role="region" aria-label="Fiches pratiques" id="panel-fiches" hidden>
     <div id="fiches-liste">
       <h1>Fiches pratiques</h1>
       <p class="lead">Chaque fiche est autonome, avec ses points clés et ses sources officielles.</p>
       <div class="search-bar">
-        <input type="search" id="q-fiches" placeholder="Caution, matricule, impatriés, crèche, permis...">
+        <input type="search" id="q-fiches" aria-label="Chercher une fiche" placeholder="Caution, matricule, impatriés, crèche, permis...">
       </div>
       <div class="chips" id="fiches-themes"></div>
       <div id="fiches-perso"></div>
@@ -118,7 +118,7 @@
   </section>
 
   <!-- Parcours -->
-  <section class="panel" role="region" aria-labelledby="nom-parcours" id="panel-parcours" hidden>
+  <section class="panel" role="region" aria-label="Parcours d'installation" id="panel-parcours" hidden>
     <h1>Parcours d'installation</h1>
     <p class="lead">L'ordre compte : certaines démarches en conditionnent d'autres.</p>
     <div class="notice">
@@ -130,7 +130,7 @@
   </section>
 
   <!-- FAQ -->
-  <section class="panel" role="region" aria-labelledby="nom-faq" id="panel-faq" hidden>
+  <section class="panel" role="region" aria-label="Questions et réponses" id="panel-faq" hidden>
     <h1>Questions et réponses</h1>
     <p class="lead">
       Toutes les questions recensées par le guide, avec des réponses vérifiées : chaque réponse
@@ -138,7 +138,7 @@
       <span class="badge" id="faq-compte"></span>
     </p>
     <div class="search-bar">
-      <input type="search" id="q-faq" placeholder="Filtrer : classe d'impôt, caution, crèche, permis. Entrée pour demander à l'assistant." autocomplete="off">
+      <input type="search" id="q-faq" aria-label="Filtrer les questions" placeholder="Filtrer : classe d'impôt, caution, crèche, permis. Entrée pour demander à l'assistant." autocomplete="off">
     </div>
     <div id="faq-liste"></div>
     <div class="notice small" style="margin-top:26px">
@@ -150,7 +150,7 @@
 
   <!-- Economies et avantages fiscaux. Le contenu est rendu par
        app/avantages.js, module autonome comme les lignes et les cartes. -->
-  <section class="panel" role="region" aria-labelledby="nom-avantages" id="panel-avantages" hidden>
+  <section class="panel" role="region" aria-label="Économies et avantages fiscaux" id="panel-avantages" hidden>
     <h1>Économies et avantages fiscaux</h1>
     <p class="lead">
       Ce que l'État rend, ou ne prélève pas, moment de vie par moment de vie. Chaque carte donne
@@ -170,7 +170,7 @@
   </section>
 
   <!-- Simulateur -->
-  <section class="panel" role="region" aria-labelledby="nom-simulateur" id="panel-simulateur" hidden>
+  <section class="panel" role="region" aria-label="Simulateurs" id="panel-simulateur" hidden>
     <div class="sim-tete">
       <h1>Simulateurs</h1>
       <p class="sim-note">Les montants saisis restent dans ce navigateur d'une visite à l'autre.</p>
@@ -488,7 +488,7 @@
 
       <div class="emp-nav" id="emp-nav"></div>
       </div>
-      <aside class="emp-bilan" id="e-bilan" aria-label="Résultat" aria-live="polite"></aside>
+      <aside class="emp-bilan" id="e-bilan" aria-label="Résultat"></aside>
       </div>
     </div>
 
@@ -525,7 +525,7 @@
   </section>
 
   <!-- Comparateur -->
-  <section class="panel" role="region" aria-labelledby="nom-comparateur" id="panel-comparateur" hidden>
+  <section class="panel" role="region" aria-label="Comparateur" id="panel-comparateur" hidden>
     <h1>Comparateur</h1>
     <p class="lead">
       En arrivant au Luxembourg, quatre contrats se signent presque en même temps : l'assurance
@@ -662,7 +662,7 @@
   </section>
 
   <!-- Cartes : les communes comparees indicateur par indicateur -->
-  <section class="panel" role="region" aria-labelledby="nom-cartes" id="panel-cartes" hidden>
+  <section class="panel" role="region" aria-label="Les communes, chiffre par chiffre" id="panel-cartes" hidden>
     <h1>Les communes, chiffre par chiffre</h1>
     <p class="lead">
       Le Luxembourg tient dans une heure de route, et pourtant le loyer double d'une
@@ -711,7 +711,7 @@
   <!-- Données publiques : le module app/donnees.js écrit ce panneau au premier affichage. -->
   <section class="panel" role="region" aria-label="Données publiques" id="panel-donnees" hidden></section>
 
-  <section class="panel" role="region" aria-labelledby="nom-lignes" id="panel-lignes" hidden>
+  <section class="panel" role="region" aria-label="Bus, tram et train" id="panel-lignes" hidden>
     <h1>Chercher un logement sur une ligne de bus, de tram ou de train</h1>
     <p class="lead">
       Un logement se juge mal à vol d'oiseau. Deux kilomètres avec une correspondance et
@@ -777,7 +777,7 @@
   </section>
 
   <!-- Carte : ecoles et transports autour d'une adresse -->
-  <section class="panel" role="region" aria-labelledby="nom-carte" id="panel-carte" hidden>
+  <section class="panel" role="region" aria-label="Comparer des logements" id="panel-carte" hidden>
     <h1>Comparer des logements</h1>
     <p class="lead">
       Quand on hésite entre plusieurs logements, la question n'est pas « qu'y a-t-il autour »
@@ -875,7 +875,7 @@
     <div class="card chat-wrap">
       <div class="chat-log" id="chat-log"></div>
       <div class="chat-bar">
-        <input type="text" id="chat-input" placeholder="Posez votre question..." autocomplete="off">
+        <input type="text" id="chat-input" aria-label="Votre question à l'assistant" placeholder="Posez votre question..." autocomplete="off">
         <button class="btn" id="chat-send">Envoyer</button>
         <button class="btn ghost" id="chat-reset" title="Réinitialiser le profil">Réinitialiser</button>
       </div>
@@ -887,7 +887,7 @@
   </section>
 
   <!-- Administration -->
-  <section class="panel" id="panel-admin" hidden>
+  <section class="panel" role="region" aria-label="Paramètres" id="panel-admin" hidden>
     <h1>Paramètres</h1>
     <p class="lead">
       L'apparence du guide, votre profil, le contenu des fiches, les paramètres de calcul
@@ -1060,8 +1060,8 @@
 </main>
 
 <!-- Assistant flottant, present sur tous les onglets -->
-<div id="widget" hidden>
-  <div id="widget-poignee" title="Glisser pour régler la largeur" role="separator" aria-orientation="vertical" aria-label="Régler la largeur du panneau" tabindex="0"></div>
+<div id="widget" role="complementary" aria-label="Assistant du guide" hidden>
+  <div id="widget-poignee" title="Glisser pour régler la largeur" role="separator" aria-orientation="vertical" aria-label="Régler la largeur du panneau, flèches gauche et droite" aria-valuemin="320" aria-valuemax="680" aria-valuenow="400" tabindex="0"></div>
   <div class="w-head">
     <span>Assistant du guide</span>
     <span class="w-actions">
@@ -1071,7 +1071,7 @@
   </div>
   <div class="chat-log" id="widget-log"></div>
   <div class="chat-bar">
-    <input type="text" id="widget-input" placeholder="Posez votre question..." autocomplete="off">
+    <input type="text" id="widget-input" aria-label="Votre question à l'assistant" placeholder="Posez votre question..." autocomplete="off">
     <button class="btn" id="widget-send">Envoyer</button>
   </div>
 </div>
@@ -1086,23 +1086,23 @@
 <script src="comparateur/mrh_kb.js?v=39"></script>
 <script src="comparateur/offres_kb.js?v=39"></script>
 <script src="app/chat.js?v=40"></script>
-<script src="app/avantages.js?v=2"></script>
+<script src="app/avantages.js?v=3"></script>
 <!-- Avant ui.js : ils ecoutent le plan que ui.js envoie des son premier calcul. -->
 <script src="app/emprunt_champs.js?v=1"></script>
 <script src="app/emprunt_etapes.js?v=3"></script>
-<script src="app/emprunt_bilan.js?v=1"></script>
+<script src="app/emprunt_bilan.js?v=2"></script>
 <script src="app/emprunt_aides.js?v=1"></script>
 <script src="app/visuels.js?v=4"></script>
 <!-- Avant ui.js et hors du chargeur différé : le bloc « Par où commencer ? »
      est le deuxième écran de l'accueil, il doit être là au premier affichage. -->
 <script src="app/chemins.js?v=1"></script>
-<script src="app/ui.js?v=54"></script>
+<script src="app/ui.js?v=55"></script>
 <!-- Les modules d'onglet ne servent pas au premier affichage de l'accueil :
      ils arrivent juste après, dans l'ordre, sans retenir la page. Une adresse
      qui ouvre directement un de leurs onglets les charge tout de suite. -->
 <script>
 (function () {
-  var M = ["app/lignes.js?v=9", "app/cartes.js?v=17", "app/jeux.js?v=4", "app/trouver.js?v=3", "app/portrait.js?v=2", "app/budget.js?v=1", "app/donnees.js?v=2", "app/risques.js?v=3", "app/animation.js?v=1", "app/communaute.js?v=39"];
+  var M = ["app/lignes.js?v=9", "app/cartes.js?v=18", "app/jeux.js?v=5", "app/trouver.js?v=4", "app/portrait.js?v=3", "app/budget.js?v=2", "app/donnees.js?v=2", "app/risques.js?v=3", "app/animation.js?v=1", "app/communaute.js?v=39"];
   function tout() {
     if (tout.fait) return; tout.fait = true;
     M.forEach(function (u) { var s = document.createElement("script"); s.src = u; s.async = false; document.body.appendChild(s); });
@@ -1116,6 +1116,6 @@
 })();
 </script>
 <!-- La recherche reste chargée d'emblée : son bouton et son raccourci doivent répondre à la première frappe. -->
-<script src="app/palette.js?v=2"></script>
+<script src="app/palette.js?v=3"></script>
 </body>
 </html>

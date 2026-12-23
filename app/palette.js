@@ -33,7 +33,7 @@
   // Les mêmes adresses que les modules qui chargent déjà ces fichiers, pour
   // que le cache du navigateur serve aux deux.
   var URL_COMMUNES = "cartes/communes_kb.js?v=5";
-  var URL_GUIDE = ["app/fiches/vehicule.js?v=3", "app/kb.js?v=44", "app/avantages.js?v=2"];
+  var URL_GUIDE = ["app/fiches/vehicule.js?v=3", "app/kb.js?v=44", "app/avantages.js?v=3"];
 
   var entete = document.getElementById("entete");
   var racine = entete ? (entete.getAttribute("data-racine") || "") : "";
@@ -812,7 +812,7 @@
           '<input class="pal-champ" id="pal-champ" type="text" role="combobox" aria-expanded="true" aria-controls="pal-liste" ' +
             'aria-autocomplete="list" aria-label="Rechercher une fiche, une question, une commune, un outil" ' +
             'placeholder="Rechercher une fiche, une commune, un outil…" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go">' +
-          '<button type="button" class="pal-fermer" aria-label="Fermer la recherche"><span class="pal-f-long">Échap</span></button>' +
+          '<button type="button" class="pal-fermer" aria-label="Fermer la recherche, Échap"><span class="pal-f-long">Échap</span></button>' +
         "</div>" +
         '<div class="pal-liste" id="pal-liste" role="listbox" aria-label="Résultats"></div>' +
         '<div class="pal-pied">' +
@@ -833,6 +833,7 @@
     // Sur téléphone il n'y a pas de touche Échap : le bouton dit « Fermer ».
     if (window.matchMedia && window.matchMedia("(max-width: 640px)").matches) {
       fond.querySelector(".pal-f-long").textContent = "Fermer";
+      fond.querySelector(".pal-fermer").setAttribute("aria-label", "Fermer la recherche");
       // Et la phrase d'invite du grand écran n'y tient pas.
       champSaisie.placeholder = "Rechercher dans tout le site";
     }

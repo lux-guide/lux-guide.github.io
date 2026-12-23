@@ -398,6 +398,11 @@
     var ecartees = res.lignes.length - gardees.length;
     var projet = PROJETS[etat.projet];
     var sansBudget = etat.budget > 0 ? gardees.filter(function (l) { return l.budget === null; }).length : 0;
+    // Le classement se refait a chaque reglage : le lecteur d'ecran en recoit
+    // le compte et la premiere commune, pas la liste.
+    if (window.annoncer) window.annoncer(gardees.length
+      ? gardees.length + " communes classées, en tête : " + gardees[0].c.nom + (ecartees ? ". " + ecartees + " écartée" + (ecartees > 1 ? "s" : "") + " par le budget" : "")
+      : "Aucune commune ne passe sous ce budget", document.getElementById(PANEL));
 
     // La carte et son titre dans un même cadre, la liste dessous sur toute la
     // largeur : côte à côte, la carte tombait à 280 pixels et les lignes se
@@ -593,7 +598,7 @@
       ".tr-champs input[type=number],.tr-champs select{width:100%}",
       ".tr-coche{display:flex;align-items:center;gap:10px;min-height:40px;margin:6px 0 0;font-size:14px;line-height:1.4;cursor:pointer;text-transform:none;letter-spacing:0;color:var(--text-2);font-weight:400;transition:opacity .15s}",
       ".tr-coche input{width:18px;height:18px;flex:none;margin:0;padding:0;accent-color:var(--accent)}",
-      ".tr-coche.inactif{opacity:.6}",
+      ".tr-coche.inactif{opacity:.82}",
       ".tr-coche+.aide-champ{margin-top:2px}",
       ".tr-cle{display:flex;flex-wrap:wrap;gap:4px 16px;margin:12px 0 10px;font-size:12px;line-height:1.5;color:var(--muted)}",
       ".tr-cle span{white-space:nowrap}.tr-cle b{display:inline-block;min-width:10px;margin-right:6px;font-size:9px;letter-spacing:1px;color:var(--text-2);vertical-align:1px}.tr-cle span:first-child b{font-size:12px;vertical-align:0}",

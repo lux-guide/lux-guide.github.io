@@ -270,6 +270,7 @@
       ".ct-tbl td{padding:7px 8px;border-top:1px solid var(--border,#e6eaef)}",
       ".ct-tbl td.n,.ct-tbl th.n{text-align:right;white-space:nowrap}",
       ".ct-tbl tbody tr{cursor:pointer}",
+      ".ct-tbl tbody tr:focus-visible{outline:2px solid var(--accent,#0a4fa8);outline-offset:-2px}",
       ".ct-tbl tbody tr:hover,.ct-tbl tbody tr.on{background:var(--accent-soft,#eaf1fb)}",
       ".ct-jauge{height:7px;border-radius:4px;background:var(--border,#e6eaef);position:relative;min-width:60px}",
       ".ct-jauge i{position:absolute;left:0;top:0;bottom:0;border-radius:4px;display:block}",
@@ -1012,12 +1013,12 @@
     var h = "<h3>Les " + zones().length + " " + motZone(true) + ", de A à Z</h3>" +
       '<div class="ct-cherche"><input type="search" id="ct-filtre" placeholder="Chercher une ' +
       motZone(false) + '…" aria-label="Chercher une ' + motZone(false) + '" value="' + esc(filtreTxt) + '"></div>' +
-      '<div class="ct-scroll ct-scroll-choix"><table class="ct-tbl"><tbody id="ct-rangs">';
+      '<div class="ct-scroll ct-scroll-choix"><table class="ct-tbl" aria-label="Choisir une ' + motZone(false) + '"><tbody id="ct-rangs">';
     tri.forEach(function (c) {
       var j = liste.indexOf(c.nom);
-      h += '<tr data-nom="' + esc(c.nom) + '" data-cle="' + esc(normaliser(c.nom)) + '"' +
+      h += '<tr tabindex="0" data-nom="' + esc(c.nom) + '" data-cle="' + esc(normaliser(c.nom)) + '"' +
         (j >= 0 ? ' class="on"' : "") + '><td style="width:14px;padding-right:0"><i class="pt" style="margin:0;background:' +
-        (j >= 0 ? CAT[j] : "transparent") + '"></i></td><td>' + esc(c.nom) +
+        (j >= 0 ? CAT[j] : "transparent") + '"></i></td><td role="rowheader">' + esc(c.nom) +
         (estFrontalier() ? ' <span class="muted">' + esc(c.region || c.canton) + "</span>" : "") +
         "</td></tr>";
     });
@@ -1026,6 +1027,7 @@
     var lignes = cote.querySelectorAll("tr[data-nom]");
     lignes.forEach(function (tr) {
       tr.addEventListener("click", function () { choisir(tr.dataset.nom); });
+      tr.addEventListener("keydown", function (e) { toucheLigne(e, tr); });
     });
     brancherSurvol(cote);
     function filtrer() {
@@ -1244,6 +1246,18 @@
     k.querySelectorAll("tr[data-nom]").forEach(function (tr) {
       tr.classList.toggle("hov", on && tr.dataset.nom === nom);
     });
+  }
+  // Une ligne du classement se choisit a la souris : au clavier, Entree ou
+  // Espace font de meme, et le focus reste sur la ligne choisie.
+  function toucheLigne(e, tr) {
+    if (e.key !== "Enter" && e.key !== " ") return;
+    e.preventDefault();
+    var nom = tr.dataset.nom;
+    choisir(nom);
+    var k = document.getElementById("ct-rangs");
+    if (!k || k.contains(document.activeElement)) return;
+    var memes = k.querySelectorAll("tr[data-nom]");
+    for (var i = 0; i < memes.length; i++) if (memes[i].dataset.nom === nom) { memes[i].focus(); break; }
   }
   function brancherSurvol(cote) {
     cote.querySelectorAll("tr[data-nom]").forEach(function (tr) {
@@ -1984,12 +1998,12 @@
     var mini = vals.length ? Math.min.apply(null, vals) : 0;
     var maxi = vals.length ? Math.max.apply(null, vals) : 1;
     var t = "<h3>Classement des " + zones().length + " " + motZone(true) + "</h3>" +
-      '<div class="ct-scroll"><table class="ct-tbl"><tbody id="ct-rangs">';
+      '<div class="ct-scroll"><table class="ct-tbl" aria-label="Classement, ' + esc(ind.nom || "") + '"><tbody id="ct-rangs">';
     tri.forEach(function (c, idx) {
       var v = c.i[champ];
       var part = v === undefined ? 0 : Math.max(2, 100 * (v - mini) / (maxi - mini || 1));
-      t += '<tr data-nom="' + esc(c.nom) + '"><td class="n muted" style="width:26px">' +
-        (v === undefined ? "" : idx + 1) + "</td><td>" + esc(c.nom) +
+      t += '<tr tabindex="0" data-nom="' + esc(c.nom) + '"><td class="n muted" style="width:26px">' +
+        (v === undefined ? "" : idx + 1) + '</td><td role="rowheader">' + esc(c.nom) +
         '</td><td class="n">' + nf(v, ind.fmt) + '</td><td style="width:64px"><div class="ct-jauge"><i style="width:' +
         part.toFixed(1) + "%;background:" + (v === undefined ? SANS : couleurDe(v, c)) +
         '"></i></div></td></tr>';
@@ -1999,6 +2013,7 @@
     cote.innerHTML = t;
     cote.querySelectorAll("tr[data-nom]").forEach(function (tr) {
       tr.addEventListener("click", function () { choisir(tr.dataset.nom); });
+      tr.addEventListener("keydown", function (e) { toucheLigne(e, tr); });
       if (selection) tr.classList.toggle("on", tr.dataset.nom === selection);
     });
     brancherSurvol(cote);

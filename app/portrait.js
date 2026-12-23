@@ -1581,6 +1581,11 @@
   function majResultats() {
     var r = $("#pt-res");
     if (r) r.innerHTML = resultats();
+    // Le nombre de communes qui correspondent, dit apres la frappe ou le clic.
+    if (r && window.annoncer) {
+      var t = r.querySelector(".pt-res-carte h2");
+      if (t) window.annoncer(t.textContent, document.getElementById(PANEL));
+    }
   }
 
   function ecrire() {

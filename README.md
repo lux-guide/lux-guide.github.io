@@ -1057,6 +1057,50 @@ Ctrl+K (Cmd+K sur Mac), la touche « / » hors d'un champ, ou la loupe de la bar
 
 Le module est `app/palette.js`. Sur `prevoyance/` et `immatriculation/`, il charge la base à la première ouverture ; si le chargement échoue, il se limite aux outils et renvoie la recherche au guide par `#chercher/<mots>`. Les versions des fichiers qu'il charge sont écrites en dur dans `palette.js` : à suivre quand on change celles de `kb.js`, `avantages.js` ou `communes_kb.js`. Les cinq derniers résultats ouverts restent dans le navigateur (`luxguide.palette.v1`).
 
+## Accessibilité : clavier et lecteur d'écran
+
+**Ce qui a été mesuré, et avec quoi.** Chromium piloté par Playwright, le 23-12-2026. Trois scripts :
+
+- les règles automatiques d'axe-core (version 4.14, règles WCAG 2.1 niveaux A et AA) sur 27 états : les 21 panneaux et vues du guide, une ligne dépliée de « Trouver ma commune », la recherche ouverte, l'assistant ouvert, un menu ouvert, et les deux pages `prevoyance/` et `immatriculation/`. Chaque état à 1280 et 390 px, en thème clair et sombre, soit 108 passages ;
+- un parcours à la tabulation de chaque panneau, dans les deux thèmes : ordre des arrêts, blocs cliquables hors tabulation, anneau de focus calculé sur chaque élément focalisable, niveaux de titre, tableaux sans en-tête, champs sans étiquette, repères de page ;
+- 43 scénarios de focus : menus, recherche, assistant, ouverture et fermeture d'une fiche, tuile de l'accueil, et l'activation au clavier de 75 boutons (un par famille et par panneau) pour vérifier que le focus ne tombe pas sur `<body>`.
+
+Le texte posé sur la photo de l'accueil, qu'axe ne sait pas juger, a été mesuré à part : pixel le plus défavorable derrière chaque bloc de texte, sur une capture sans le texte.
+
+| | Avant | Après |
+|---|---|---|
+| Violations axe critiques, 108 passages | 6 | 0 |
+| Violations axe sérieuses, 108 passages | 290 | 0 |
+| Blocs cliquables hors tabulation, par thème | 128 (14 tuiles, 4 cartes du comparateur, 100 lignes du classement, 10 lignes des aires de jeux) | 0 |
+| Sauts de niveau de titre, par thème | 5 panneaux | 0 |
+| Tableaux de données sans aucun en-tête | 2 | 0 |
+| Scénarios de focus en échec | 14 sur 37 | 0 sur 43 |
+| Textes sous le seuil de contraste sur la photo d'accueil | non mesuré | 0 sur 64 |
+
+Les 290 violations sérieuses étaient : 164 noms accessibles qui ne contenaient pas le texte affiché (la marque, le bouton de recherche, sur toutes les pages), 122 contrastes insuffisants (les quatre teintes d'« Économies et avantages fiscaux » en thème sombre, entre 2,2:1 et 3,5:1 ; la case inactive de « Trouver ma commune » ; les crédits des cartes) et 4 zones défilantes sans élément focalisable. Les 6 critiques : la poignée de largeur de l'assistant, séparateur réglable sans valeur.
+
+**Ce qui a été corrigé.**
+
+- Un lien « Aller au contenu », premier arrêt de la tabulation sur toutes les pages (`app/entete.js`, `app/entete.css`).
+- Les tuiles de l'accueil, les cartes du comparateur, les lignes du classement des communes et celles des aires de jeux entrent dans la tabulation et répondent à Entrée et à Espace.
+- Le focus ne se perd plus : après un changement de panneau par un menu ou une tuile, il va au titre du panneau ; à l'ouverture d'une fiche, au titre de la fiche ; au retour, à la carte d'où l'on venait ; quand une vue se redessine sous un bouton, au bouton équivalent (`initRattrapageFocus` dans `app/ui.js`). Échap referme l'assistant, et le focus revient à sa bulle.
+- Le champ de recherche de l'accueil, blanc sur la photo, n'avait aucun signe de focus : il a un anneau blanc. Partout ailleurs l'anneau est celui de `:focus-visible` dans `app/styles.css`, à la couleur d'accent du thème.
+- Les résultats qui changent sont annoncés par une seule zone discrète, `window.annoncer` dans `app/entete.js` : elle attend la fin de la frappe et ne dit qu'un compte ou un chiffre (fiches trouvées, questions, communes classées, communes qui correspondent, net mensuel, prix d'achat possible, reste à vivre), puis la réponse de l'assistant une fois écrite. Les deux blocs de résultat qui étaient relus en entier à chaque frappe (budget, capacité d'emprunt) ne sont plus des zones vivantes.
+- Les niveaux de titre du panneau affiché ne sautent plus (`aria-level` posé par `reprendreStructure` dans `app/ui.js`, sans toucher aux balises ni au style), et chaque en-tête de tableau porte son `scope`.
+- Neuf panneaux étaient nommés par un identifiant qui n'existait plus : ils portent leur nom. Les champs de recherche et de l'assistant ont une étiquette, les repères de carte un nom.
+- `prefers-reduced-motion` vaut pour tout le site, feuilles des modules comprises (`app/entete.css`).
+
+**Ce qui reste.**
+
+- Les formes des cartes dessinées de « Trouver ma commune » et de « Comprendre une commune » ne se choisissent qu'à la souris. Tout ce qu'elles ouvrent s'atteint aussi par la liste ou par le champ de commune.
+- Les cartes Leaflet se parcourent avec le clavier de Leaflet (flèches, plus et moins) ; leurs polygones ne sont pas focalisables. Le classement et les listes à côté donnent les mêmes choix.
+- Le classement des communes ajoute cent arrêts de tabulation. Le lien d'évitement et la recherche (Ctrl+K) permettent de ne pas les traverser.
+- Le site n'a pas de pied de page, donc pas de repère `footer`.
+
+**Ce qui n'a pas été testé.** Aucun lecteur d'écran réel (NVDA, JAWS, VoiceOver, TalkBack) : les annonces et les noms sont vérifiés dans le code et dans l'arbre d'accessibilité de Chromium, pas à l'oreille. Ni Firefox ni Safari. Les règles automatiques ne détectent qu'une partie des obstacles : zéro violation ne veut pas dire conforme. Axe laisse aussi de côté les contrastes qu'il ne sait pas calculer (texte sur image ou dégradé) ; seul l'accueil a été repris à la main. Le zoom à 200 %, la commande vocale et les contenus de l'administration n'ont pas été vérifiés.
+
+Les scripts de mesure ne sont pas dans le dépôt.
+
 ## Photographies
 
 Les visuels proviennent de Wikimedia Commons, sous licence Creative Commons. Les auteurs, titres et licences exacts sont listés dans `assets/CREDITS.json`, et rappelés en bas de la page d'accueil. Toute réutilisation doit conserver ces attributions.
