@@ -405,7 +405,10 @@ window.SIM = (function () {
   function capaciteEmprunt(opts) {
     var net = Math.max(0, Number(opts.netMensuel) || 0);
     var charges = Math.max(0, Number(opts.chargesMensuelles) || 0);
-    var taux = Number(opts.tauxAnnuel) || 0.04;
+    // Un taux de 0 % est une saisie, pas une absence : seul un taux non
+    // renseigné prend la valeur par défaut. « || 0.04 » lisait 0 comme 4 %.
+    var tauxSaisi = opts.tauxAnnuel === undefined || opts.tauxAnnuel === null || opts.tauxAnnuel === "" ? NaN : Number(opts.tauxAnnuel);
+    var taux = isNaN(tauxSaisi) ? 0.04 : Math.max(0, tauxSaisi);
     var annees = Number(opts.annees) || 25;
     var effort = Number(opts.effort) || 0.33;
 

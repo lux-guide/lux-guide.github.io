@@ -236,3 +236,54 @@ nav.tabs button.tab-assistant[aria-expanded="true"] .tab-pt { animation: none; }
   .outil { width: 42px; height: 42px; }
   .brand .mark { width: 34px; height: 34px; }
 }
+
+/* La recherche universelle. Sur grand écran le bouton porte son raccourci :
+   c'est lui qui apprend que Ctrl K existe. En dessous, la place manque et il
+   n'y a souvent pas de clavier, la loupe reste seule. */
+.outil.outil-chercher { display: inline-flex; align-items: center; gap: 8px; width: auto; padding: 0 8px 0 10px; }
+.outil-chercher kbd {
+  font: 600 11px/1 var(--sans); letter-spacing: .2px; color: var(--muted);
+  padding: 4px 6px; border-radius: 6px; white-space: nowrap;
+  background: var(--surface-2); border: 1px solid var(--border);
+  transition: color .16s, border-color .16s;
+}
+.outil-chercher:hover kbd { color: var(--accent); border-color: color-mix(in srgb, var(--accent) 35%, transparent); }
+@media (max-width: 1099px), (pointer: coarse) {
+  .outil.outil-chercher { display: grid; width: 34px; padding: 0; }
+  .outil-chercher kbd { display: none; }
+}
+@media (pointer: coarse) { .outil.outil-chercher { width: 42px; } }
+
+/* ---------- Clavier et lecteur d'ecran ---------- */
+
+/* Le lien d'evitement : hors de vue tant qu'il n'a pas le focus, puis pose sur
+   la barre. Il epargne a qui navigue au clavier de retraverser les menus a
+   chaque page. */
+.evitement {
+  position: absolute; left: 12px; top: -80px; z-index: 5;
+  padding: 10px 16px; border-radius: 10px;
+  background: var(--text, #0b0f16); color: var(--bg, #fff); font: 600 14px/1.2 var(--sans, system-ui, sans-serif);
+  text-decoration: none;
+}
+.evitement:focus { top: 8px; outline: 2px solid var(--accent, #0a4fa8); outline-offset: 2px; }
+
+/* La zone des annonces : lue, jamais vue. */
+.annonce-sr {
+  position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+/* Le focus pose par programme sur le contenu ou sur un titre (changement de
+   panneau, lien d'evitement) sert au lecteur d'ecran : il ne dessine pas
+   d'anneau autour d'un bloc entier. */
+main[tabindex="-1"]:focus, h1[tabindex="-1"]:focus, section.panel[tabindex="-1"]:focus { outline: none; }
+
+/* Mouvement reduit : la demande du systeme vaut pour tout le site, feuilles
+   des modules comprises. Les durees tombent a presque rien plutot qu'a zero,
+   pour que les evenements de fin de transition partent toujours. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important; animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important; scroll-behavior: auto !important;
+  }
+}

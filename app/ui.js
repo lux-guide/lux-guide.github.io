@@ -22,6 +22,139 @@
     return e;
   }
 
+  // ---------- Clavier et lecteur d'ecran ----------
+
+  // Un bloc cliquable (tuile, carte) n'existait que pour la souris : il recoit
+  // un role, une place dans la tabulation, et repond a Entree et a Espace
+  // comme un bouton. Le balisage et le style ne changent pas.
+  function activable(e, role, action) {
+    e.tabIndex = 0;
+    e.setAttribute("role", role);
+    e.addEventListener("click", action);
+    e.addEventListener("keydown", function (ev) {
+      if (ev.target !== e) return;
+      // Par un clic, et non par l'action directe : le clic passe aussi par la
+      // reprise du focus (initRattrapageFocus).
+      if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); e.click(); }
+    });
+  }
+
+  function annoncer(texte, zone) { if (window.annoncer) window.annoncer(texte, zone); }
+
+  function focusPerdu() {
+    var a = document.activeElement;
+    return !a || a === document.body || !a.isConnected || !a.getClientRects().length;
+  }
+
+  // Le titre du panneau visible (ou de la fiche ouverte) prend le focus : apres
+  // un changement de vue, le lecteur d'ecran lit ou l'on est arrive et la
+  // tabulation repart du contenu, pas du haut de la page.
+  function focusTitre() {
+    var p = $$(".panel").filter(function (x) { return !x.hidden; })[0];
+    if (!p) return;
+    var t = $$("h1", p).filter(function (h) { return h.getClientRects().length; })[0] || p;
+    t.setAttribute("tabindex", "-1");
+    try { t.focus({ preventScroll: true }); } catch (e) { t.focus(); }
+  }
+
+  // Beaucoup de vues se redessinent en entier quand on active un de leurs
+  // boutons : le bouton disparait, le focus tombe sur <body> et la tabulation
+  // repart du debut de la page. Apres chaque activation, si le focus est
+  // perdu, on le rend au bouton equivalent de la vue redessinee, sinon au
+  // titre du panneau.
+  function signature(e) {
+    var anc = e.parentElement;
+    while (anc && !anc.id) anc = anc.parentElement;
+    return {
+      tag: e.tagName, id: e.id, cls: typeof e.className === "string" ? e.className.replace(/\b(actif|on|pris)\b/g, "").trim() : "",
+      txt: (e.getAttribute("aria-label") || e.textContent || "").trim().slice(0, 60),
+      anc: anc ? anc.id : "",
+      rang: anc ? Array.prototype.indexOf.call(anc.getElementsByTagName(e.tagName), e) : -1
+    };
+  }
+  function retrouver(sg) {
+    if (sg.id && document.getElementById(sg.id)) return document.getElementById(sg.id);
+    var anc = sg.anc && document.getElementById(sg.anc);
+    if (!anc) return null;
+    var tous = Array.prototype.slice.call(anc.getElementsByTagName(sg.tag));
+    var memes = tous.filter(function (x) {
+      return (x.getAttribute("aria-label") || x.textContent || "").trim().slice(0, 60) === sg.txt;
+    });
+    // Le meme libelle d'abord ; sinon le bouton au meme rang, s'il est de la
+    // meme famille (un bouton bascule change de libelle en se redessinant).
+    var c = memes[0];
+    if (!c && tous[sg.rang] && typeof tous[sg.rang].className === "string" &&
+        tous[sg.rang].className.replace(/\b(actif|on|pris)\b/g, "").trim() === sg.cls) c = tous[sg.rang];
+    return c && !c.disabled && c.getClientRects().length ? c : null;
+  }
+  function initRattrapageFocus() {
+    document.addEventListener("click", function (ev) {
+      var a = document.activeElement;
+      if (!a || a === document.body || !a.closest) return;
+      // Seules les activations du contenu : la barre et les dialogues gerent
+      // deja leur focus.
+      if (!a.closest("main")) return;
+      var sg = signature(a);
+      window.setTimeout(function () {
+        if (!focusPerdu()) return;
+        var c = retrouver(sg);
+        if (c) { try { c.focus({ preventScroll: true }); } catch (e) { c.focus(); } }
+        else focusTitre();
+      }, 0);
+    }, true);
+  }
+
+  // Deux reprises faites apres coup, parce que vingt fonctions ecrivent des
+  // titres et des tableaux : aucun niveau de titre saute dans le panneau
+  // visible (aria-level corrige le niveau lu sans toucher a la balise ni au
+  // style), et chaque en-tete de tableau dit s'il coiffe une colonne ou une
+  // ligne. Une passe par image au plus, et rien pendant qu'une carte charge
+  // ses dalles.
+  function reprendreStructure() {
+    var p = $$(".panel").filter(function (x) { return !x.hidden; })[0];
+    if (!p) return;
+    var pile = [];
+    $$("h1,h2,h3,h4,h5,h6", p).forEach(function (h) {
+      if (h.closest("[hidden]")) return;
+      var n = Number(h.tagName.charAt(1)), lu;
+      if (n === 1) { pile = [1]; lu = 1; }
+      else {
+        while (pile.length && pile[pile.length - 1] >= n) pile.pop();
+        lu = Math.min(n, Math.max(2, pile.length + 1));
+        pile.push(n);
+      }
+      if (lu !== n) { if (h.getAttribute("aria-level") !== String(lu)) h.setAttribute("aria-level", String(lu)); }
+      else if (h.hasAttribute("aria-level")) h.removeAttribute("aria-level");
+    });
+    $$("th:not([scope])", p).forEach(function (th) {
+      var ligne = th.parentNode, table = th.closest("table");
+      // En-tete de colonne : dans un <thead>, ou dans une premiere ligne faite
+      // seulement d'en-tetes. Partout ailleurs, il nomme sa ligne.
+      var tete = !!th.closest("thead") || (!!table && !table.querySelector("thead") &&
+        table.querySelector("tr") === ligne && !ligne.querySelector("td"));
+      th.setAttribute("scope", tete ? "col" : "row");
+    });
+  }
+  function initStructure() {
+    var attente = false;
+    function passe() { attente = false; reprendreStructure(); }
+    function demander() {
+      if (attente) return;
+      attente = true;
+      (window.requestAnimationFrame || window.setTimeout)(passe, 16);
+    }
+    var main = $("main");
+    if (!main || !window.MutationObserver) { reprendreStructure(); return; }
+    new MutationObserver(function (ms) {
+      for (var i = 0; i < ms.length; i++) {
+        var t = ms[i].target;
+        if (t.nodeType === 1 && t.closest && t.closest(".leaflet-container")) continue;
+        demander(); return;
+      }
+    }).observe(main, { childList: true, subtree: true, attributes: true, attributeFilter: ["hidden"] });
+    demander();
+  }
+
   // ---------- Persistance ----------
 
   function chargerKB() {
@@ -113,7 +246,12 @@
     ["luxguide.theme.v1", "Le thème choisi"],
     ["luxguide.rail.v1", "L'assistant ouvert en panneau ou non"],
     ["luxguide.rail.largeur.v1", "La largeur du panneau de l'assistant"],
-    ["luxguide.tout.v1", "L'affichage sans filtrage de profil"]
+    ["luxguide.tout.v1", "L'affichage sans filtrage de profil"],
+    ["luxguide.trouver.v1", "Vos critères dans l'onglet Trouver ma commune"],
+    ["luxguide.budget.v1", "Les montants saisis dans l'onglet Mon budget"],
+    ["luxguide.portrait.v1", "La commune et les critères choisis dans l'onglet Comprendre une commune"],
+    ["luxguide.palette.v1", "Les derniers résultats ouverts depuis la recherche"],
+    ["luxguide.chemin.v1", "La situation choisie sur l'accueil et les étapes déjà ouvertes"]
   ];
 
   function chargerTout() {
@@ -247,7 +385,7 @@
 
   // ---------- Navigation ----------
 
-  var PANNEAUX = ["accueil", "fiches", "parcours", "faq", "simulateur", "comparateur", "avantages", "carte", "lignes", "cartes", "jeux", "assistant", "admin"];
+  var PANNEAUX = ["accueil", "fiches", "parcours", "faq", "simulateur", "comparateur", "avantages", "budget", "carte", "lignes", "cartes", "trouver", "portrait", "jeux", "donnees", "assistant", "admin"];
 
   var pagePrecedente = null;
 
@@ -300,12 +438,16 @@
 
   function ouvrir(nom, sansHash) {
     if (PANNEAUX.indexOf(nom) === -1) nom = "accueil";
+    // Au chargement de la page le focus n'est nulle part, et doit le rester :
+    // la premiere tabulation commence par le lien d'evitement.
+    var focusAvant = !!document.activeElement && document.activeElement !== document.body;
     // Retenue pour revenir au contenu quand on rebascule en panneau lateral.
     var courante = $$(".panel").filter(function (p) { return !p.hidden; })[0];
     if (courante) pagePrecedente = courante.id.replace("panel-", "");
     // La conversation ne s'affiche pas deux fois : ouvrir l'assistant en pleine
     // page referme le panneau lateral.
     if (nom === "assistant" && document.body.classList.contains("rail-ouvert")) cacherWidget();
+    if (nom === "simulateur" && !window.COMMUNES) setTimeout(function () { try { majEmprunt(); } catch (e) {} }, 0);
     if (nom === "carte") {
       initCarte();
       // La carte a pu etre creee dans un panneau cache : recaler sa taille
@@ -352,6 +494,17 @@
       try { history.pushState(null, "", "#" + nom); } catch (e) { /* file:// */ }
     }
     window.scrollTo(0, 0);
+    // Le bouton qui a ouvert le panneau a pu disparaitre avec le precedent
+    // (une tuile, une entree de menu qui se referme) : le focus tomberait sur
+    // <body>. Il va alors au titre du panneau. Un onglet de la barre, lui,
+    // reste a l'ecran et garde le focus.
+    // Deux passes : un module d'onglet charge a la demande ecrit son panneau
+    // juste apres l'ouverture, et emporterait le titre qui venait de recevoir
+    // le focus.
+    if (focusAvant) {
+      window.setTimeout(function () { if (focusPerdu()) focusTitre(); }, 0);
+      window.setTimeout(function () { if (focusPerdu()) focusTitre(); }, 500);
+    }
   }
 
   // Ouverture directe par ancre.
@@ -366,6 +519,10 @@
       montrerFiche(id, true);
       return;
     }
+    // #portrait/Mersch : le panneau s'ouvre, app/portrait.js lit le nom.
+    if (h.indexOf("portrait/") === 0) { ouvrir("portrait", true); return; }
+    // #accueil/chemin/2 : l'accueil s'ouvre, app/chemins.js lit le numéro.
+    if (h.indexOf("accueil/") === 0) { ouvrir("accueil", true); return; }
     if (h.indexOf("simulateur/") === 0) {
       ouvrir("simulateur", true);
       choisirVueSim(h.slice(11), true);
@@ -440,6 +597,8 @@
     t.tabIndex = 0;
     t.setAttribute("role", "button");
     t.dataset.cat = f.cat;
+    // Pour rendre le focus a cette carte quand on revient de la fiche.
+    t.dataset.fiche = f.id;
     t.appendChild(el("span", "fcarte-cat", libelleCat(f.cat)));
     t.appendChild(el("h3", null, f.titre));
     t.appendChild(el("p", null, f.resume));
@@ -453,12 +612,22 @@
 
   // etiquette : ce qui s'imprime sur le visuel. null pour n'en mettre aucune,
   // parce qu'une carte de section n'appartient a aucune categorie de fiche.
-  function tuile(cat, titre, texte, compte, onClick, etiquette) {
+  // outil : l'identifiant de l'outil, pour les tuiles de l'accueil. S'il a un
+  // dessin dans app/visuels.js, la tuile le montre a la place de la photo de
+  // categorie : le dessin dit ce que fait l'outil, la photo non. Sans dessin
+  // (fichier absent, outil nouveau), la photo reste.
+  function tuile(cat, titre, texte, compte, onClick, etiquette, outil) {
     var t = el("div", "tuile reveal");
     var v = el("div", "visuel");
-    var img = el("img");
-    img.src = visuel(cat); img.alt = ""; img.loading = "lazy";
-    v.appendChild(img);
+    var dessin = outil && window.VISUELS_OUTILS && window.VISUELS_OUTILS[outil];
+    if (dessin) {
+      v.className = "visuel visuel-ill";
+      v.innerHTML = dessin;
+    } else {
+      var img = el("img");
+      img.src = visuel(cat); img.alt = ""; img.loading = "lazy";
+      v.appendChild(img);
+    }
     if (etiquette !== null) v.appendChild(el("span", "etiquette", etiquette || libelleCat(cat)));
     t.appendChild(v);
     var c = el("div", "corps");
@@ -466,7 +635,9 @@
     c.appendChild(el("p", null, texte));
     if (compte) c.appendChild(el("div", "compte", compte));
     t.appendChild(c);
-    t.addEventListener("click", onClick);
+    // Une tuile mene a une section : c'est un lien, pour le clavier comme
+    // pour le lecteur d'ecran.
+    activable(t, "link", onClick);
     return t;
   }
 
@@ -479,6 +650,15 @@
   function rendreAccueil() {
     var stat = $("#stat-fiches");
     if (stat) stat.textContent = window.KB.fiches.length;
+    // Le taux affiche vient des parametres du simulateur (pension et maladie,
+    // hors assurance dependance) : ecrit en dur, il aurait survecu a un
+    // changement de taux.
+    var sc = $("#stat-cotis");
+    if (sc && window.SIM && window.SIM.params) {
+      var P = window.SIM.params();
+      var t = (P.tauxPension + P.tauxMaladieNature + P.tauxMaladieEspeces) * 100;
+      if (isFinite(t)) sc.textContent = t.toFixed(2).replace(".", ",") + " %";
+    }
     rendreReprise();
     rendreSections();
     rendreCredits();
@@ -550,8 +730,8 @@
     // les outils de tous les jours ensuite. Chaque famille porte son intitule.
     var FAMILLES = [
       ["Guide d'installation", "Pour qui vient d'arriver", ["parcours", "fiches", "faq"]],
-      ["Budget", "Pour tout le monde", ["simulateur", "comparateur", "avantages", "epargne"]],
-      ["Où habiter", "Pour tout le monde", ["carte", "lignes", "cartes"]]
+      ["Budget", "Pour tout le monde", ["budget", "simulateur", "comparateur", "avantages", "epargne"]],
+      ["Où vivre", "Pour tout le monde", ["trouver", "portrait", "carte", "lignes", "cartes", "jeux"]]
     ];
     var TUILES = {};
     [
@@ -564,21 +744,41 @@
       ["faq", "Questions et réponses", "Quotidien",
        "Les questions que se posent les arrivants, avec une réponse vérifiée et la fiche qui la porte. Rien n'y est deviné.",
        nbFaq + " questions"],
+      // La question entière en un écran : le net du simulateur, le loyer de
+      // la commune et les dépenses saisies, jusqu'au reste à vivre.
+      ["budget", "Mon budget", "Finances",
+       "Avec ce salaire brut, dans cette commune, que reste-t-il en fin de mois ? Le net du simulateur, le loyer annoncé de la commune et vos dépenses, sur un seul écran.",
+       "du brut au reste à vivre"],
       ["simulateur", "Simulateur", "Impots",
        "Le salaire net à partir du brut, selon la classe d'impôt, et la capacité d'emprunt. Barème officiel, résultat indicatif.",
        "2 calculs"],
       ["comparateur", "Comparateur", "Finances",
        "Quatre contrats habitation du marché lus intégralement, sinistre par sinistre, clause citée. Et trois démonstrations sur l'auto, le mobile et l'électricité.",
        "4 postes"],
+      ["trouver", "Trouver ma commune", "Logement",
+       "Votre budget, votre lieu de travail et ce qui compte pour vous, chaque critère avec son poids : les cent communes se classent, et chaque note se déplie chiffre par chiffre.",
+       "100 communes · 9 critères"],
+      // Le portrait en phrases : app/portrait.js. Le compte des quartiers est
+      // celui de la base des communes, chargee plus tard : a reprendre ici
+      // si la Ville en change le decoupage.
+      ["portrait", "Comprendre une commune", "Logement",
+       "Chaque commune racontée en phrases, chaque phrase avec son chiffre, son rang parmi les cent et sa source. Et la recherche d'un endroit par ce que l'on veut y trouver : une gare, un loyer, une distance.",
+       "100 communes · 24 quartiers"],
       ["carte", "Comparer des logements", "Famille",
        "Plusieurs adresses côte à côte : distance au travail, écoles, crèches, transports, commerces et santé autour de chacune.",
-       "jusqu'à 4 adresses"],
+       "jusqu'à " + (MAX_LOGEMENTS || 10) + " adresses"],
       ["lignes", "Bus, tram et train", "Mobilite",
        "Indiquez le lieu où vous vous rendez chaque jour : tous les arrêts d'où l'on y arrive sans changement, colorés par temps de trajet.",
        "tout le réseau"],
       ["cartes", "Les communes, chiffre par chiffre", "Sante",
        "Loyers, prix, salaires, écoles, nationalités et population, commune par commune, sur la carte et dans le temps. Jusqu'à cinq communes se comparent côte à côte, et la carte passe de l'autre côté de la frontière.",
        "48 indicateurs · 1 006 communes"],
+      // Le panneau existait sans tuile : on ne le trouvait que par le menu.
+      // Le compte est celui de LIEUX dans app/jeux.js, charge apres ui.js et
+      // qui ne l'expose pas : a reprendre ici quand la liste change.
+      ["jeux", "Où jouer avec les enfants", "Famille",
+       "Où emmener un enfant : les aires de jeux couvertes pour les jours de pluie et les parcs, filtrés par son âge, sur une carte.",
+       "15 lieux · 9 couverts"],
       // Le compte vient du module app/avantages.js, charge avant ui.js.
       ["avantages", "Économies et avantages fiscaux", "Avantages",
        "Crédits d'impôt, primes exemptées, aides au logement, allocations : chaque avantage avec son montant, sa source officielle, et s'il vient tout seul ou s'il faut le demander.",
@@ -595,14 +795,16 @@
       tete.appendChild(el("h2", null, fam[0]));
       tete.appendChild(el("span", "grp-compte", fam[1]));
       g.appendChild(tete);
-      var sous = el("div", "grid grp-grille");
+      // fam-nX : app/visuels.css donne a chaque famille les colonnes de son
+      // nombre d'outils, pour qu'aucune tuile ne reste seule sur une rangee.
+      var sous = el("div", "grid grp-grille fam fam-n" + fam[2].length);
       fam[2].forEach(function (id) {
         var s = TUILES[id];
         if (!s) return;
         var action = id === "epargne"
           ? function () { window.location.href = "prevoyance/"; }
           : function () { ouvrir(s[0]); };
-        sous.appendChild(tuile(s[2], s[1], s[3], s[4], action, null));
+        sous.appendChild(tuile(s[2], s[1], s[3], s[4], action, null, id));
       });
       g.appendChild(sous);
     });
@@ -611,11 +813,33 @@
   function rendreCredits() {
     var c = $("#credits-photos");
     if (!c) return;
-    c.innerHTML = "";
-    c.appendChild(document.createTextNode(
-      "Photographies : Luxembourg, sous licence Creative Commons via Wikimedia Commons. " +
-      "Auteurs : Cayambe, GilPe, Krzysztof Golik, Dietmar Rabich. Détail des licences dans assets/CREDITS.json."
-    ));
+    // La licence CC BY-SA demande de nommer chaque auteur. La liste ecrite ici
+    // sert tout de suite, et quand la page est ouverte sans serveur ; celle de
+    // assets/CREDITS.json la remplace des qu'elle est lue, pour qu'une photo
+    // ajoutee la-bas soit creditee ici sans toucher a ce fichier.
+    function ecrire(auteurs) {
+      c.innerHTML = "";
+      c.appendChild(document.createTextNode(
+        "Photographies : Luxembourg, via Wikimedia Commons, sous licence Creative Commons " +
+        "Attribution, Partage dans les mêmes conditions (CC BY-SA). Auteurs : " +
+        auteurs.join(", ") + ". Titre, version de la licence et page d'origine de chaque photo dans "));
+      var a = el("a", null, "assets/CREDITS.json");
+      a.href = "assets/CREDITS.json";
+      c.appendChild(a);
+      c.appendChild(document.createTextNode("."));
+    }
+    ecrire(["Cayambe", "Krzysztof Golik", "Dennis G. Jarvis", "GilPe", "Michael Paraskevas",
+      "Pudelek (Marcin Szala)", "Dietmar Rabich"]);
+    if (!window.fetch || location.protocol === "file:") return;
+    fetch("assets/CREDITS.json").then(function (r) { return r.ok ? r.json() : null; }).then(function (liste) {
+      if (!Array.isArray(liste)) return;
+      var vus = {}, auteurs = [];
+      liste.forEach(function (p) {
+        var n = p && typeof p.auteur === "string" ? p.auteur.trim() : "";
+        if (n && !vus[n]) { vus[n] = true; auteurs.push(n); }
+      });
+      if (auteurs.length) ecrire(auteurs);
+    }).catch(function () { /* la liste ecrite plus haut reste */ });
   }
 
   // ---------- Fiches ----------
@@ -655,7 +879,9 @@
     // Sans recherche ni filtre, les fiches se groupent par theme. Trente-six
     // cartes d'un bloc, toutes du meme poids, ne disent pas par ou commencer ;
     // un intitule tous les quelques rangs redonne des reperes en defilant.
-    var lot = effective || window.KB.fiches;
+    // Une recherche garde l'ordre de pertinence ; tout le reste suit l'ordre
+    // des themes.
+    var lot = liste ? effective : ordonner(effective || window.KB.fiches);
     if (!liste && !themeActif && !profilRenseigne()) {
       var ordre = [];
       lot.forEach(function (f) { if (ordre.indexOf(f.cat) === -1) ordre.push(f.cat); });
@@ -681,11 +907,45 @@
 
   var themeActif = null;
 
+  // L'ordre des themes et, dans chacun, celui des fiches. La base les rend
+  // dans l'ordre ou elles ont ete ecrites : la sante passait avant le
+  // logement, et « Quitter le Luxembourg » avant « Voter ». Ici l'ordre suit
+  // la vie : s'installer, se loger, travailler, payer l'impot, puis le reste ;
+  // et dans un theme, ce qui se fait d'abord vient d'abord. Une fiche absente
+  // de la liste se range a la fin de son theme, sans disparaitre.
+  var ORDRE_FICHES = [
+    ["Administratif", ["arrivee", "administration", "luxtrust", "vote", "nationalite", "quitter"]],
+    ["Logement", ["choisir_commune", "recherche_logement", "bail", "lire_adresse", "emmenagement", "assurance_habitation", "energie", "logement_abordable", "achat", "frontalier"]],
+    ["Travail", ["emploi", "contrat_travail", "conges", "independant", "chomage", "pension"]],
+    ["Impots", ["impots_classes", "declaration_impot", "deductions", "interets", "conseil_fiscal", "impatries"]],
+    ["Finances", ["banque", "cout_vie"]],
+    ["Sante", ["matricule", "sante_pratique", "assurance_sante", "maladie"]],
+    ["Famille", ["couple", "conge_parental", "allocations", "garde", "ecole", "etudes"]],
+    ["Mobilite", ["transport", "permis", "vehicule", "assurance_auto"]],
+    ["Quotidien", ["langues", "telecom", "dechets", "animaux", "reclamation"]]
+  ];
+  function rangTheme(c) {
+    for (var i = 0; i < ORDRE_FICHES.length; i++) if (ORDRE_FICHES[i][0] === c) return i;
+    return ORDRE_FICHES.length;
+  }
+  function rangFiche(f) {
+    var t = rangTheme(f.cat);
+    var ids = t < ORDRE_FICHES.length ? ORDRE_FICHES[t][1] : [];
+    var i = ids.indexOf(f.id);
+    return t * 1000 + (i === -1 ? 999 : i);
+  }
+  // Le tri est stable : deux fiches hors liste gardent l'ordre de la base.
+  function ordonner(liste) {
+    return liste.map(function (f, i) { return [rangFiche(f), i, f]; })
+      .sort(function (a, b) { return a[0] - b[0] || a[1] - b[1]; })
+      .map(function (x) { return x[2]; });
+  }
+
   function rendreThemes() {
     var z = $("#fiches-themes");
     if (!z) return;
     var cats = [];
-    window.KB.fiches.forEach(function (f) { if (cats.indexOf(f.cat) === -1) cats.push(f.cat); });
+    ordonner(window.KB.fiches).forEach(function (f) { if (cats.indexOf(f.cat) === -1) cats.push(f.cat); });
     z.innerHTML = "";
     var tous = el("button", "chip" + (themeActif ? "" : " actif"),
       "Tous les thèmes (" + window.KB.fiches.length + ")");
@@ -730,6 +990,11 @@
     back.addEventListener("click", function () {
       try { history.pushState(null, "", "#fiches"); } catch (e) {}
       rendreFiches();
+      // Le focus revient a la carte d'ou l'on venait : la liste se reprend
+      // la ou on l'avait quittee, pas a son debut.
+      var carte = $$("#fiches-grid .fcarte").filter(function (x) { return x.dataset.fiche === id; })[0];
+      if (carte) { try { carte.focus({ preventScroll: true }); } catch (e) { carte.focus(); } carte.scrollIntoView({ block: "center" }); }
+      else focusTitre();
     });
     d.appendChild(back);
 
@@ -789,18 +1054,38 @@
         a.href = src.u; a.target = "_blank"; a.rel = "noopener";
         bs.appendChild(a);
       });
+      // Une fiche ajoutée après la vérification d'ensemble porte sa propre date.
+      if (f.verifie) {
+        var MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
+        var dv = String(f.verifie).split("-");
+        bs.appendChild(el("p", "hint", "Relevé sur ces pages en " + (MOIS[Number(dv[1]) - 1] || "") + " " + dv[0] + "."));
+      }
       cote.appendChild(bs);
     }
 
-    var voisines = window.KB.fiches.filter(function (x) { return x.cat === f.cat && x.id !== f.id; }).slice(0, 4);
+    // Les fiches qui suivent celle-ci dans son theme, et non les quatre
+    // premieres du theme : depuis « Acheter un logement », on proposait
+    // toujours « Trouver un logement », jamais la suite.
+    var duTheme = ordonner(window.KB.fiches.filter(function (x) { return x.cat === f.cat; }));
+    var ici = duTheme.indexOf(f);
+    var voisines = duTheme.slice(ici + 1).concat(duTheme.slice(0, ici)).slice(0, 4);
     if (voisines.length) {
       var bv = el("div", "bloc");
-      bv.appendChild(el("h4", null, "Dans la meme rubrique"));
+      bv.appendChild(el("h4", null, "À lire ensuite"));
       voisines.forEach(function (v) {
         var b = el("button", "lien-fiche", v.titre);
         b.addEventListener("click", function () { montrerFiche(v.id); });
         bv.appendChild(b);
       });
+      if (duTheme.length > voisines.length + 1) {
+        var bt = el("button", "lien-fiche", "Les " + duTheme.length + " fiches du thème " + libelleCat(f.cat));
+        bt.addEventListener("click", function () {
+          themeActif = f.cat;
+          if (window.location.hash !== "#fiches") window.location.hash = "#fiches";
+          rendreFiches();
+        });
+        bv.appendChild(bt);
+      }
       cote.appendChild(bv);
     }
 
@@ -809,6 +1094,10 @@
     $("#fiches-liste").hidden = true;
     d.hidden = false;
     window.scrollTo(0, 0);
+    // La carte qu'on vient d'activer est masquee avec la liste : le focus va
+    // au titre de la fiche. Pas au chargement par l'adresse, ou rien n'avait
+    // le focus.
+    if (!sansHash && focusPerdu()) focusTitre();
   }
 
   // Une seule regle de recherche pour tout le site :
@@ -829,6 +1118,9 @@
     montrerWidget();
     if (q && q.trim().length >= 2) envoyer(q.trim());
   }
+  // La recherche universelle (app/palette.js) passe la main à l'assistant par
+  // le même chemin que la barre de l'accueil.
+  window.UI = { demanderAssistant: demanderAssistant };
 
   // Questions de la FAQ correspondant a une saisie, les mieux notees d'abord.
   function chercherFaqListe(q, limite) {
@@ -869,6 +1161,7 @@
       if (!q) return rendreFiches();
       var hits = window.CHAT.rechercher(q, 50);
       rendreFiches(hits.map(function (h) { return h.fiche; }));
+      annoncer(hits.length ? hits.length + (hits.length > 1 ? " fiches trouvées" : " fiche trouvée") : "Aucune fiche trouvée, l'assistant est proposé");
       if (!hits.length) {
         var g = $("#fiches-grid");
         g.appendChild(boutonAssistant(q, "Poser cette question à l'assistant"));
@@ -974,6 +1267,7 @@
       compte.textContent = termes.length
         ? visibles.length + " / " + window.KB.faq.length + " questions"
         : window.KB.faq.length + " questions";
+      if (termes.length) annoncer(visibles.length + (visibles.length > 1 ? " questions" : " question") + " sur " + window.KB.faq.length, $("#panel-faq"));
     }
 
     if (!visibles.length) {
@@ -1004,8 +1298,11 @@
       groupes[cat].push({ item: item, fiche: f });
     });
 
+    // Meme ordre de themes que les fiches, et le meme libelle accentue : la
+    // page affichait « Sante » et « Impots », l'identifiant brut de la base.
+    ordre.sort(function (x, y) { return rangTheme(x) - rangTheme(y); });
     ordre.forEach(function (cat) {
-      liste.appendChild(el("h2", "faq-groupe", cat));
+      liste.appendChild(el("h2", "faq-groupe", libelleCat(cat)));
       groupes[cat].forEach(function (x) {
         var d = el("details", "faq-item");
         d.appendChild(el("summary", null, x.item.q));
@@ -1186,6 +1483,8 @@
 
     var k = $("#s-kpis");
     k.innerHTML = "";
+    // Le resultat change a chaque frappe : seul le net est dit, pas le tableau.
+    annoncer("Net mensuel estimé : " + eur(r.netMensuel), $("#panel-simulateur"));
     [["Net mensuel estimé", eur(r.netMensuel), true],
      ["Net annuel", eur(r.netAnnuel), false],
      ["Impôt total", eur(r.impotTotal), false],
@@ -1201,6 +1500,7 @@
     var det = $("#s-detail");
     det.innerHTML = "";
     var wrap = el("div", "table-wrap"), tab = el("table");
+    tab.setAttribute("aria-label", "Du brut au net, ligne par ligne");
     // L'ordre est celui d'une fiche de paie : les cotisations deductibles,
     // l'impot sur ce qui reste, puis la contribution dependance, qui n'est
     // pas deductible et se retranche apres l'impot.
@@ -1226,7 +1526,11 @@
     var tb = el("tbody");
     lignes.forEach(function (l) {
       var tr = el("tr");
-      tr.appendChild(el("td", null, l[0]));
+      // Le libelle nomme sa ligne : il est lu avec le montant. Le role, et non
+      // une balise th, pour ne rien changer au style du tableau.
+      var nomLigne = el("td", null, l[0]);
+      nomLigne.setAttribute("role", "rowheader");
+      tr.appendChild(nomLigne);
       tr.appendChild(el("td", "num", l[1]));
       tb.appendChild(tr);
     });
@@ -1690,6 +1994,11 @@
     z.innerHTML = "";
     if (plan.prix <= 0) return;
     if (!window.COMMUNES) {
+      // La base des communes pese pres de 500 Ko : elle ne se charge que si le
+      // simulateur est a l'ecran. Elle partait des l'accueil, pour un tableau
+      // que la plupart des visiteurs n'ouvrent pas.
+      var ps = $("#panel-simulateur");
+      if (ps && ps.hidden) return;
       if (!rendreSurfaces.demande) {
         rendreSurfaces.demande = true;
         var n = document.createElement("script");
@@ -2225,6 +2534,8 @@
         setTimeout(pas, 22);
       } else {
         ms.forEach(function (m) { garnir(m, sources, chips, grp); });
+        // La reponse s'ecrit mot a mot : elle est dite une fois, entiere.
+        annoncer(texte);
         if (apres) apres();
       }
     })();
@@ -2352,6 +2663,10 @@
     if (wb && w) {
       wb.addEventListener("click", montrerWidget);
       $("#widget-close").addEventListener("click", cacherWidget);
+      // Echap referme le panneau quand on y est, comme les menus et la recherche.
+      w.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && !e.defaultPrevented) { e.preventDefault(); cacherWidget(); }
+      });
       // Panneau lateral vers pleine page, et retour : la conversation est la
       // meme des deux cotes, le passage ne perd donc rien.
       $("#widget-plein").addEventListener("click", function () {
@@ -2441,9 +2756,13 @@
   function cacherWidget() {
     var w = $("#widget"), wb = $("#widget-btn");
     if (!w || !wb) return;
+    // Si le focus etait dans le panneau, il revient a la bulle qui le rouvre :
+    // sinon il tombait sur <body>.
+    var dedans = !w.hidden && w.contains(document.activeElement);
     w.hidden = true;
     wb.hidden = !bulleUtile();
     document.body.classList.remove("rail-ouvert");
+    if (dedans && !wb.hidden) wb.focus();
     try { localStorage.setItem(STORAGE_RAIL, "0"); } catch (e) {}
     if (carteObj) setTimeout(function () { carteObj.invalidateSize(); }, 260);
   }
@@ -2476,6 +2795,12 @@
   function appliquerLargeurRail(px, sauver) {
     var l = bornerLargeur(px);
     document.documentElement.style.setProperty("--rail-w", l + "px");
+    // La poignee est un separateur reglable au clavier : elle dit sa valeur.
+    var poignee = $("#widget-poignee");
+    if (poignee) {
+      poignee.setAttribute("aria-valuenow", String(l));
+      poignee.setAttribute("aria-valuetext", l + " pixels");
+    }
     if (sauver) { try { localStorage.setItem(STORAGE_RAIL_L, String(l)); } catch (e) {} }
     if (carteObj) carteObj.invalidateSize();
     return l;
@@ -2610,7 +2935,7 @@
       "avec sa page, un classement selon ce qui vous concerne, et un tableau que vous " +
       "construisez vous-même."));
     mrh.appendChild(el("span", "vert-quoi", "6 volets · 4 contrats · 17 garanties"));
-    mrh.addEventListener("click", ouvrirMrh);
+    activable(mrh, "button", ouvrirMrh);
     g.appendChild(mrh);
 
     window.OFFRES_KB.verticales.forEach(function (v) {
@@ -2622,7 +2947,7 @@
       c.appendChild(el("span", "vert-quoi",
         v.criteres.length + " critères · " + v.offres.length + " offres · " +
         v.questions.length + " questions"));
-      c.addEventListener("click", function () { ouvrirVerticale(v); });
+      activable(c, "button", function () { ouvrirVerticale(v); });
       g.appendChild(c);
     });
   }
@@ -4233,7 +4558,7 @@
 
   function marquerRepere() {
     if (!repere) return;
-    L.marker([repere.lat, repere.lon]).addTo(carteCouche)
+    L.marker([repere.lat, repere.lon], { alt: "Repère : " + repere.nom }).addTo(carteCouche)
       .bindTooltip("Repère : " + repere.nom, { direction: "top" });
   }
 
@@ -4598,9 +4923,13 @@
       carteObj = L.map("carte-map").setView([49.6116, 6.1319], 11);
       L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
         maxZoom: 19,
-        attribution: "© les contributeurs OpenStreetMap"
+        attribution: '<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© les contributeurs d\'OpenStreetMap</a>'
       }).addTo(carteObj);
       carteCouche = L.layerGroup().addTo(carteObj);
+      // Les cartes officielles (app/risques.js) se posent sur cette carte :
+      // elle leur est remise ici, le module ne lit rien d'autre de ce fichier.
+      window.LUXGUIDE_CARTE = carteObj;
+      try { document.dispatchEvent(new CustomEvent("luxguide:carte", { detail: { carte: carteObj } })); } catch (e) { /* vieux navigateur : pas de couches */ }
       chargerEcoles(rafraichirCarte);
     });
 
@@ -4875,4 +5204,6 @@
   initAdmin();
   ouvrirDepuisHash();
   window.addEventListener("hashchange", ouvrirDepuisHash);
+  initRattrapageFocus();
+  initStructure();
 })();

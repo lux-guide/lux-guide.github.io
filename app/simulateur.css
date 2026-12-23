@@ -316,3 +316,7 @@
   .aide-ligne { grid-template-columns: 1fr; row-gap: 7px; padding-right: 42px; }
   .a-plafond::before, .a-ou::before { content: attr(data-t) " : "; color: var(--muted); }
 }
+
+/* Un montant ne se coupe pas : a 390 px le signe euro passait seul a la ligne
+   sous son chiffre dans le detail du calcul. */
+#panel-simulateur td.num { white-space: nowrap; }

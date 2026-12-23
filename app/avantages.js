@@ -384,6 +384,9 @@
 #panel-avantages .av-carte[data-mode=declaration] { --mode-c: #96570a; }\
 #panel-avantages .av-carte[data-mode=demande] { --mode-c: #0a4fa8; }\
 #panel-avantages .av-carte[data-mode=employeur] { --mode-c: #6b4df6; }\
+/* Theme sombre : les quatre teintes sont faites pour un fond clair, et leur texte tombait entre 2,2:1 et 3,5:1 sur la surface sombre. Le texte prend la meme teinte eclaircie de moitie, les filets gardent la teinte d'origine. */\
+:root[data-theme=dark] #panel-avantages .av-mode b, :root[data-theme=dark] #panel-avantages .av-mode i, :root[data-theme=dark] #panel-avantages .av-badge, :root[data-theme=dark] #panel-avantages .av-chiffre { color: color-mix(in srgb, var(--mode-c) 50%, #fff); }\
+@media (prefers-color-scheme: dark) { :root:not([data-theme=light]) #panel-avantages .av-mode b, :root:not([data-theme=light]) #panel-avantages .av-mode i, :root:not([data-theme=light]) #panel-avantages .av-badge, :root:not([data-theme=light]) #panel-avantages .av-chiffre { color: color-mix(in srgb, var(--mode-c) 50%, #fff); } }\
 #panel-avantages .av-badge { align-self: flex-start; font-size: var(--micro); font-weight: 650; letter-spacing: .9px; text-transform: uppercase; color: var(--mode-c); background: color-mix(in srgb, var(--mode-c) 10%, transparent); padding: 4px 10px; border-radius: 999px; margin-bottom: 12px; }\
 #panel-avantages .av-carte h3 { margin: 0 0 8px; font-size: 17px; letter-spacing: -.3px; line-height: 1.3; }\
 #panel-avantages .av-chiffre { font-family: var(--serif); font-size: 30px; line-height: 1.05; color: var(--mode-c); font-variant-numeric: tabular-nums; letter-spacing: -.5px; }\

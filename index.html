@@ -4,10 +4,31 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vivre au Luxembourg</title>
-<link rel="stylesheet" href="app/styles.css?v=46">
-<link rel="stylesheet" href="app/guide.css?v=3">
-<link rel="stylesheet" href="app/simulateur.css?v=4">
-<link rel="stylesheet" href="app/entete.css?v=1">
+<meta name="description" content="Guide pratique pour vivre au Luxembourg : fiches avec leurs sources officielles, simulateur de salaire net, communes comparées et transports publics.">
+<link rel="canonical" href="https://lux-guide.github.io/">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#fcfcfd" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#080a0f" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Vivre au Luxembourg">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Vivre au Luxembourg, chaque réponse avec sa source">
+<meta property="og:description" content="Guide pratique pour vivre au Luxembourg : fiches avec leurs sources officielles, simulateur de salaire net, communes comparées et transports publics.">
+<meta property="og:url" content="https://lux-guide.github.io/">
+<meta property="og:image" content="https://lux-guide.github.io/assets/partage.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Vivre au Luxembourg, chaque réponse avec sa source. Vue de la vieille ville de Luxembourg et du plateau de Kirchberg.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="app/styles.css?v=49">
+<link rel="stylesheet" href="app/guide.css?v=4">
+<link rel="stylesheet" href="app/simulateur.css?v=5">
+<link rel="stylesheet" href="app/entete.css?v=3">
+<link rel="stylesheet" href="app/visuels.css?v=2">
+<link rel="stylesheet" href="app/accueil.css?v=2">
 <script src="app/mesure.js" defer></script>
 </head>
 <body>
@@ -15,55 +36,58 @@
 <!-- La barre, ses menus et leur comportement sont communs a tout le site :
      app/entete.js les ecrit ici, avant que les autres scripts ne les cherchent. -->
 <header class="top" id="entete" data-racine=""></header>
-<script src="app/entete.js?v=3"></script>
+<script src="app/entete.js?v=7"></script>
 
-<main>
+<main id="contenu">
 
   <!-- Accueil -->
   <section class="panel" role="region" aria-labelledby="tab-accueil" id="panel-accueil">
 
-    <div class="ask">
-      <h2 class="ask-titre">Une question sur la vie au Luxembourg&nbsp;?</h2>
-      <p class="ask-sous">Démarches, salaire, logement, transports : cherchez une fiche ou posez votre question. L'assistant répond depuis le guide, sources à l'appui.</p>
-      <div class="ask-bar">
-        <input type="search" id="q-accueil" placeholder="Cherchez un mot, ou posez votre question puis Entrée" autocomplete="off">
-        <button class="btn" id="q-accueil-btn">Demander</button>
-      </div>
-      <div class="chips" id="ask-chips"></div>
-      <div class="grid" id="accueil-resultats"></div>
-    </div>
-
-    <div class="hero">
+    <!-- Un seul premier écran : la photo, le titre et la recherche. La recherche
+         vivait dans un bloc à part, au-dessus de la photo : deux grands blocs se
+         suivaient et le titre du site arrivait en second. -->
+    <div class="hero hero-accueil">
       <div class="hero-img">
-        <img src="assets/hero.jpg" alt="Vue de la vieille ville de Luxembourg, du Grund et du plateau de Kirchberg" loading="eager">
+        <img src="assets/hero.jpg" srcset="assets/hero-800.jpg 800w, assets/hero.jpg 1600w" sizes="(max-width: 760px) 100vw, 1180px" fetchpriority="high" decoding="async" width="1600" height="968" alt="Vue de la vieille ville de Luxembourg, du Grund et du plateau de Kirchberg" loading="eager">
       </div>
       <div class="hero-in">
-        <span class="kicker"><span class="pt"></span>Vérifié en août 2026</span>
+        <span class="kicker"><span class="pt"></span>Sources officielles</span>
         <h1>Vivre au Luxembourg, <em>chaque réponse avec sa source</em></h1>
         <p>
-          Les démarches, le salaire net, le choix d'une commune, les transports : tout est
-          expliqué ici avec sa source officielle, que vous arriviez ou que vous viviez au
-          Luxembourg depuis longtemps.
+          Les démarches, le salaire net, le choix d'une commune, les transports&nbsp;: cherchez une
+          fiche ou posez votre question, que vous arriviez ou que vous viviez ici depuis longtemps.
         </p>
-        <div class="hero-cta">
-          <button class="btn clair" data-go="assistant">Poser une question</button>
-          <button class="btn contour" data-go="parcours">Je viens d'arriver</button>
+        <div class="ask-bar hero-ask">
+          <label class="sr-only" for="q-accueil">Chercher dans le guide ou poser une question</label>
+          <input type="search" id="q-accueil" placeholder="Caution, congé parental… ou votre question" autocomplete="off">
+          <button class="btn clair" id="q-accueil-btn">Demander</button>
         </div>
-        <div class="hero-stats">
-          <div class="s"><div class="n" id="stat-fiches">—</div><div class="l">fiches pratiques</div></div>
-          <div class="s"><div class="n">1 006</div><div class="l">communes comparées</div></div>
-          <div class="s"><div class="n">11,55 %</div><div class="l">de cotisations salariales</div></div>
-          <div class="s"><div class="n">0 €</div><div class="l">les transports publics</div></div>
+        <div class="chips" id="ask-chips"></div>
+        <div class="hero-pied">
+          <div class="hero-stats">
+            <div class="s"><div class="n" id="stat-fiches">—</div><div class="l">fiches pratiques</div></div>
+            <div class="s"><div class="n">1 006</div><div class="l">communes comparées</div></div>
+            <div class="s"><div class="n" id="stat-cotis">11,55 %</div><div class="l">de cotisations, pension et maladie</div></div>
+            <div class="s"><div class="n">0 €</div><div class="l">les transports publics</div></div>
+          </div>
+          <div class="hero-cta">
+            <button class="btn contour" data-go="parcours">Je viens d'arriver</button>
+            <button class="btn contour" data-go="trouver">Trouver ma commune</button>
+          </div>
         </div>
       </div>
     </div>
+    <div class="grid" id="accueil-resultats"></div>
+
+    <!-- « Par où commencer ? » : quatre situations, chacune son chemin de
+         quelques étapes. Écrit par app/chemins.js. -->
+    <div id="accueil-chemins"></div>
 
     <div id="accueil-reprise"></div>
 
     <h2>Ce que contient le site</h2>
     <p class="lead">
-      Trois familles, les mêmes que le menu du haut. La première concerne l'arrivée, les deux
-      autres servent à tout le monde. Chaque outil est autonome et se prend dans n'importe
+      Trois familles, les mêmes que le menu du haut. Chaque outil se prend seul, dans n'importe
       quel ordre.
     </p>
     <div class="grid" id="accueil-sections"></div>
@@ -72,18 +96,19 @@
       <strong>Fiabilité.</strong> Informations vérifiées en août 2026 auprès des administrations
       luxembourgeoises. La réglementation évolue, en particulier les barèmes et les plafonds :
       chaque fiche renvoie à sa source, qui fait foi avant toute démarche engageante.
+      <a href="#donnees">Toutes les données publiques derrière le site</a>, avec leur producteur et leur licence.
     </div>
 
     <div class="credits" id="credits-photos"></div>
   </section>
 
   <!-- Fiches -->
-  <section class="panel" role="region" aria-labelledby="nom-fiches" id="panel-fiches" hidden>
+  <section class="panel" role="region" aria-label="Fiches pratiques" id="panel-fiches" hidden>
     <div id="fiches-liste">
       <h1>Fiches pratiques</h1>
       <p class="lead">Chaque fiche est autonome, avec ses points clés et ses sources officielles.</p>
       <div class="search-bar">
-        <input type="search" id="q-fiches" placeholder="Caution, matricule, impatriés, crèche, permis...">
+        <input type="search" id="q-fiches" aria-label="Chercher une fiche" placeholder="Caution, matricule, impatriés, crèche, permis...">
       </div>
       <div class="chips" id="fiches-themes"></div>
       <div id="fiches-perso"></div>
@@ -93,7 +118,7 @@
   </section>
 
   <!-- Parcours -->
-  <section class="panel" role="region" aria-labelledby="nom-parcours" id="panel-parcours" hidden>
+  <section class="panel" role="region" aria-label="Parcours d'installation" id="panel-parcours" hidden>
     <h1>Parcours d'installation</h1>
     <p class="lead">L'ordre compte : certaines démarches en conditionnent d'autres.</p>
     <div class="notice">
@@ -105,7 +130,7 @@
   </section>
 
   <!-- FAQ -->
-  <section class="panel" role="region" aria-labelledby="nom-faq" id="panel-faq" hidden>
+  <section class="panel" role="region" aria-label="Questions et réponses" id="panel-faq" hidden>
     <h1>Questions et réponses</h1>
     <p class="lead">
       Toutes les questions recensées par le guide, avec des réponses vérifiées : chaque réponse
@@ -113,7 +138,7 @@
       <span class="badge" id="faq-compte"></span>
     </p>
     <div class="search-bar">
-      <input type="search" id="q-faq" placeholder="Filtrer : classe d'impôt, caution, crèche, permis. Entrée pour demander à l'assistant." autocomplete="off">
+      <input type="search" id="q-faq" aria-label="Filtrer les questions" placeholder="Filtrer : classe d'impôt, caution, crèche, permis. Entrée pour demander à l'assistant." autocomplete="off">
     </div>
     <div id="faq-liste"></div>
     <div class="notice small" style="margin-top:26px">
@@ -125,7 +150,7 @@
 
   <!-- Economies et avantages fiscaux. Le contenu est rendu par
        app/avantages.js, module autonome comme les lignes et les cartes. -->
-  <section class="panel" role="region" aria-labelledby="nom-avantages" id="panel-avantages" hidden>
+  <section class="panel" role="region" aria-label="Économies et avantages fiscaux" id="panel-avantages" hidden>
     <h1>Économies et avantages fiscaux</h1>
     <p class="lead">
       Ce que l'État rend, ou ne prélève pas, moment de vie par moment de vie. Chaque carte donne
@@ -145,7 +170,7 @@
   </section>
 
   <!-- Simulateur -->
-  <section class="panel" role="region" aria-labelledby="nom-simulateur" id="panel-simulateur" hidden>
+  <section class="panel" role="region" aria-label="Simulateurs" id="panel-simulateur" hidden>
     <div class="sim-tete">
       <h1>Simulateurs</h1>
       <p class="sim-note">Les montants saisis restent dans ce navigateur d'une visite à l'autre.</p>
@@ -463,7 +488,7 @@
 
       <div class="emp-nav" id="emp-nav"></div>
       </div>
-      <aside class="emp-bilan" id="e-bilan" aria-label="Résultat" aria-live="polite"></aside>
+      <aside class="emp-bilan" id="e-bilan" aria-label="Résultat"></aside>
       </div>
     </div>
 
@@ -500,7 +525,7 @@
   </section>
 
   <!-- Comparateur -->
-  <section class="panel" role="region" aria-labelledby="nom-comparateur" id="panel-comparateur" hidden>
+  <section class="panel" role="region" aria-label="Comparateur" id="panel-comparateur" hidden>
     <h1>Comparateur</h1>
     <p class="lead">
       En arrivant au Luxembourg, quatre contrats se signent presque en même temps : l'assurance
@@ -637,7 +662,7 @@
   </section>
 
   <!-- Cartes : les communes comparees indicateur par indicateur -->
-  <section class="panel" role="region" aria-labelledby="nom-cartes" id="panel-cartes" hidden>
+  <section class="panel" role="region" aria-label="Les communes, chiffre par chiffre" id="panel-cartes" hidden>
     <h1>Les communes, chiffre par chiffre</h1>
     <p class="lead">
       Le Luxembourg tient dans une heure de route, et pourtant le loyer double d'une
@@ -677,8 +702,16 @@
   <!-- Lignes : tout ce qui arrive a une adresse sans changement -->
   <!-- Où jouer : le module app/jeux.js écrit ce panneau au premier affichage. -->
   <section class="panel" role="region" aria-label="Où jouer avec les enfants" id="panel-jeux" hidden></section>
+  <!-- Mon budget : le module app/budget.js écrit ce panneau au premier affichage. -->
+  <section class="panel" role="region" aria-label="Mon budget au Luxembourg" id="panel-budget" hidden></section>
+  <!-- Trouver ma commune : le module app/trouver.js écrit ce panneau au premier affichage. -->
+  <section class="panel" role="region" aria-label="Trouver ma commune" id="panel-trouver" hidden></section>
+  <!-- Comprendre une commune : le module app/portrait.js écrit ce panneau au premier affichage. -->
+  <section class="panel" role="region" aria-label="Comprendre une commune" id="panel-portrait" hidden></section>
+  <!-- Données publiques : le module app/donnees.js écrit ce panneau au premier affichage. -->
+  <section class="panel" role="region" aria-label="Données publiques" id="panel-donnees" hidden></section>
 
-  <section class="panel" role="region" aria-labelledby="nom-lignes" id="panel-lignes" hidden>
+  <section class="panel" role="region" aria-label="Bus, tram et train" id="panel-lignes" hidden>
     <h1>Chercher un logement sur une ligne de bus, de tram ou de train</h1>
     <p class="lead">
       Un logement se juge mal à vol d'oiseau. Deux kilomètres avec une correspondance et
@@ -744,7 +777,7 @@
   </section>
 
   <!-- Carte : ecoles et transports autour d'une adresse -->
-  <section class="panel" role="region" aria-labelledby="nom-carte" id="panel-carte" hidden>
+  <section class="panel" role="region" aria-label="Comparer des logements" id="panel-carte" hidden>
     <h1>Comparer des logements</h1>
     <p class="lead">
       Quand on hésite entre plusieurs logements, la question n'est pas « qu'y a-t-il autour »
@@ -842,7 +875,7 @@
     <div class="card chat-wrap">
       <div class="chat-log" id="chat-log"></div>
       <div class="chat-bar">
-        <input type="text" id="chat-input" placeholder="Posez votre question..." autocomplete="off">
+        <input type="text" id="chat-input" aria-label="Votre question à l'assistant" placeholder="Posez votre question..." autocomplete="off">
         <button class="btn" id="chat-send">Envoyer</button>
         <button class="btn ghost" id="chat-reset" title="Réinitialiser le profil">Réinitialiser</button>
       </div>
@@ -854,7 +887,7 @@
   </section>
 
   <!-- Administration -->
-  <section class="panel" id="panel-admin" hidden>
+  <section class="panel" role="region" aria-label="Paramètres" id="panel-admin" hidden>
     <h1>Paramètres</h1>
     <p class="lead">
       L'apparence du guide, votre profil, le contenu des fiches, les paramètres de calcul
@@ -916,15 +949,22 @@
         <div id="par-stockage"></div>
         <p class="hint">
           Tout ce que vous saisissez reste dans la mémoire locale de ce navigateur. Il n'y a pas
-          de compte, pas de serveur du guide, pas de mesure d'audience, et rien n'est envoyé à
-          personne. Effacer les données de navigation du site les supprime définitivement.
+          de compte ni de serveur du guide, et vos saisies ne sont envoyées à personne. Effacer
+          les données de navigation du site les supprime définitivement. Le site compte ses
+          visites avec Google Analytics, adresse IP tronquée : les pages ouvertes sont comptées,
+          jamais ce que vous y tapez.
         </p>
         <div class="notice small">
           <strong>Une exception, la carte.</strong> Pour placer une adresse et chercher ce qui
           l'entoure, l'onglet Comparer des logements interroge deux services publics extérieurs, Nominatim et
           Overpass, tous deux basés sur OpenStreetMap. Les adresses que vous y tapez leur sont
           donc bien transmises, avec votre adresse IP, comme pour n'importe quelle recherche
-          cartographique. Les autres onglets ne font aucun appel réseau.
+          cartographique. Les cartes officielles que vous y allumez (crues, bruit, projets)
+          viennent du géoportail de l'État, qui reçoit alors le cadre regardé et le point lu.
+          Le bloc « La rue : animée ou calme » envoie à Overpass, seulement quand vous appuyez
+          sur son bouton, la position de chaque adresse lue, et la même au géoportail pour le bruit.
+          Les autres cartes du site ne chargent que leur fond, et « Trouver ma commune » ne
+          fait aucun appel réseau.
         </div>
         <div style="margin-top:14px; display:flex; gap:8px; flex-wrap:wrap">
           <button class="btn danger" id="par-effacer">Effacer toutes mes données</button>
@@ -1020,8 +1060,8 @@
 </main>
 
 <!-- Assistant flottant, present sur tous les onglets -->
-<div id="widget" hidden>
-  <div id="widget-poignee" title="Glisser pour régler la largeur" role="separator" aria-orientation="vertical" aria-label="Régler la largeur du panneau" tabindex="0"></div>
+<div id="widget" role="complementary" aria-label="Assistant du guide" hidden>
+  <div id="widget-poignee" title="Glisser pour régler la largeur" role="separator" aria-orientation="vertical" aria-label="Régler la largeur du panneau, flèches gauche et droite" aria-valuemin="320" aria-valuemax="680" aria-valuenow="400" tabindex="0"></div>
   <div class="w-head">
     <span>Assistant du guide</span>
     <span class="w-actions">
@@ -1031,7 +1071,7 @@
   </div>
   <div class="chat-log" id="widget-log"></div>
   <div class="chat-bar">
-    <input type="text" id="widget-input" placeholder="Posez votre question..." autocomplete="off">
+    <input type="text" id="widget-input" aria-label="Votre question à l'assistant" placeholder="Posez votre question..." autocomplete="off">
     <button class="btn" id="widget-send">Envoyer</button>
   </div>
 </div>
@@ -1039,24 +1079,43 @@
 
 <script src="app/bareme.js?v=39"></script>
 <script src="app/fiches/vehicule.js?v=3"></script>
-<script src="app/kb.js?v=42"></script>
+<script src="app/kb.js?v=44"></script>
 <script src="app/guide.js?v=2"></script>
-<script src="app/simulateur.js?v=40"></script>
+<script src="app/simulateur.js?v=41"></script>
 <script src="comparateur/contrats_kb.js?v=39"></script>
 <script src="comparateur/mrh_kb.js?v=39"></script>
 <script src="comparateur/offres_kb.js?v=39"></script>
 <script src="app/chat.js?v=40"></script>
-<script src="app/avantages.js?v=2"></script>
+<script src="app/avantages.js?v=3"></script>
 <!-- Avant ui.js : ils ecoutent le plan que ui.js envoie des son premier calcul. -->
 <script src="app/emprunt_champs.js?v=1"></script>
 <script src="app/emprunt_etapes.js?v=3"></script>
-<script src="app/emprunt_bilan.js?v=1"></script>
+<script src="app/emprunt_bilan.js?v=2"></script>
 <script src="app/emprunt_aides.js?v=1"></script>
-<script src="app/ui.js?v=47"></script>
-<script src="app/lignes.js?v=7"></script>
-<script src="app/cartes.js?v=14"></script>
-<script src="app/jeux.js?v=3"></script>
-<script src="app/communaute.js?v=39"></script>
-<script src="app/communaute.js"></script>
+<script src="app/visuels.js?v=4"></script>
+<!-- Avant ui.js et hors du chargeur différé : le bloc « Par où commencer ? »
+     est le deuxième écran de l'accueil, il doit être là au premier affichage. -->
+<script src="app/chemins.js?v=1"></script>
+<script src="app/ui.js?v=55"></script>
+<!-- Les modules d'onglet ne servent pas au premier affichage de l'accueil :
+     ils arrivent juste après, dans l'ordre, sans retenir la page. Une adresse
+     qui ouvre directement un de leurs onglets les charge tout de suite. -->
+<script>
+(function () {
+  var M = ["app/lignes.js?v=9", "app/cartes.js?v=18", "app/jeux.js?v=5", "app/trouver.js?v=4", "app/portrait.js?v=3", "app/budget.js?v=2", "app/donnees.js?v=2", "app/risques.js?v=3", "app/animation.js?v=1", "app/communaute.js?v=39"];
+  function tout() {
+    if (tout.fait) return; tout.fait = true;
+    M.forEach(function (u) { var s = document.createElement("script"); s.src = u; s.async = false; document.body.appendChild(s); });
+  }
+  var h = (window.location.hash || "").replace(/^#/, "").split("/")[0];
+  if (h && h !== "accueil") tout();
+  else if (window.requestIdleCallback) window.requestIdleCallback(tout, { timeout: 1200 });
+  else window.setTimeout(tout, 200);
+  // Un clic ou une touche avant ce délai les appelle aussitôt.
+  ["pointerdown", "keydown", "hashchange"].forEach(function (e) { window.addEventListener(e, tout, { once: true, capture: true }); });
+})();
+</script>
+<!-- La recherche reste chargée d'emblée : son bouton et son raccourci doivent répondre à la première frappe. -->
+<script src="app/palette.js?v=3"></script>
 </body>
 </html>

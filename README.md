@@ -101,6 +101,12 @@ Neuf photos pour trente-six fiches, une par catégorie : sur la grille, la même
 
 Les fiches sont aussi **groupées par thème**, avec un intitulé et un compte. Trente-six cartes d'un bloc, toutes du même poids, ne disaient pas par où commencer. Dans un groupe, l'étiquette de chaque carte disparaît : elle répéterait le titre juste au-dessus. Elle revient dès que les cartes sont mêlées, après une recherche ou un filtrage par profil.
 
+### L'ordre des thèmes suit la vie, pas l'écriture
+
+Les thèmes sortaient dans l'ordre où la base avait été écrite : la santé avant le logement, et dans Administratif « Quitter le Luxembourg » avant « Voter ». Une table dans `app/ui.js` (`ORDRE_FICHES`) fixe l'ordre des thèmes (s'installer, se loger, travailler, l'impôt, l'argent, la santé, la famille, se déplacer, le quotidien) et, dans chacun, celui des fiches : ce qui se fait d'abord vient d'abord. Les filtres, la grille et les questions et réponses suivent tous cette table. Une fiche que la table ne cite pas se range à la fin de son thème.
+
+Au pied d'une fiche, « À lire ensuite » propose les fiches qui la **suivent** dans son thème, puis le thème entier. La liste montrait les quatre premières du thème : depuis « Acheter un logement » on revenait toujours à « Trouver un logement ».
+
 ### Les catégories portent leurs accents
 
 « Sante », « Impots », « Mobilite » s'affichaient tels quels dans les filtres. Ce sont des identifiants, clés des visuels et valeur de comparaison du filtre : ils gardent leur forme, et une table d'affichage les accentue, comme celle qui existe déjà pour les valeurs de profil.
@@ -125,9 +131,9 @@ L'ancre `#admin` continue de fonctionner.
 
 ### Protection des données
 
-Le guide n'a ni compte, ni serveur, ni mesure d'audience. Tout reste dans la mémoire locale du navigateur, et l'onglet **Mes données** liste les dix clés utilisées, leur contenu et leur taille.
+Le guide n'a ni compte ni serveur : ce que l'on saisit reste dans la mémoire locale du navigateur, et l'onglet **Mes données** liste les douze clés utilisées, leur contenu et leur taille. Les visites sont comptées par Google Analytics (`app/mesure.js`, adresse IP tronquée), ce que la page Mes données dit désormais : elle affirmait « pas de mesure d'audience ».
 
-Une exception est écrite noir sur blanc plutôt que passée sous silence : l'onglet Carte interroge Nominatim et Overpass, deux services publics basés sur OpenStreetMap. Les adresses saisies leur sont donc bien transmises, avec l'adresse IP, comme pour n'importe quelle recherche cartographique. Les autres onglets ne font aucun appel réseau.
+Une exception est écrite noir sur blanc plutôt que passée sous silence : l'onglet Carte interroge Nominatim et Overpass, deux services publics basés sur OpenStreetMap. Les adresses saisies leur sont donc bien transmises, avec l'adresse IP, comme pour n'importe quelle recherche cartographique. Le bloc « La rue : animée ou calme » du même onglet envoie lui aussi à Overpass la position de chaque adresse lue, et la même au géoportail de l'État pour le bruit, seulement quand on appuie sur son bouton. Les autres onglets ne font aucun appel réseau.
 
 Navigation directe possible par ancre : `index.html#simulateur`, `#assistant`, `#fiche/banque`, etc.
 
@@ -441,6 +447,264 @@ La partie MRH réutilise la case study marché luxembourgeois du dépôt voisin 
 
 ---
 
+## Douze fiches sur la vie après l'installation
+
+Ajoutées le 22 décembre 2026, parce que le guide s'arrêtait à la première année : retraite,
+chômage, contrat de travail, arrêt maladie, maternité et congé parental, déclaration d'impôt,
+mariage et partenariat, études supérieures, quitter le pays, chiens, droit de vote, énergie.
+Quarante-huit fiches, quatre-vingt-onze questions, trois étapes de plus au parcours.
+
+Chaque fiche porte `verifie: "2026-12"`, que la fiche ouverte affiche sous ses sources : la
+mention « vérifié en août 2026 » de l'accueil ne vaut pas pour elles.
+
+**À relire par une personne avant de s'y fier.** Les chiffres ont été relevés dans les extraits
+des pages officielles que rend un moteur de recherche, les pages elles-mêmes n'étant pas
+joignables depuis l'environnement de travail. Sont écrits d'après la règle connue, sans extrait
+officiel relu : la clause d'essai écrite au plus tard à l'entrée en service, la fin du contrat
+après 78 semaines de maladie et le droit de licencier après 26, la déclaration de partenariat à
+la commune du domicile commun, l'inscription électorale en ligne, le chien sous contrôle hors
+agglomération. Le seuil de salaire de l'essai de douze mois (environ 5 318 €) est calculé depuis
+536 € à l'indice 100. Les montants indexés (congé parental, plafonds) valent à l'indice 992,24 :
+la CNAP annonce un salaire social minimum de 2 876,60 € au 1er janvier 2027, **le simulateur et
+ces fiches seront à mettre à jour à cette date**. La prolongation en 2027 des subventions sur
+l'électricité et le gaz n'était qu'un projet de loi au 20 novembre 2026, la fiche le dit.
+
+## Trouver ma commune
+
+« Les communes, chiffre par chiffre » répond à « combien vaut cet indicateur ici ». La question
+que l'on se pose avant de chercher un logement est l'inverse : avec mon budget, mon lieu de
+travail et ce que je veux autour de moi, où regarder. `app/trouver.js` y répond, en module
+autonome, sur la seule base `cartes/communes_kb.js` : aucune donnée de plus, aucun appel réseau.
+
+1. **Le projet** (louer, acheter un appartement, acheter une maison) fixe l'indicateur de coût
+   et celui du budget. Quand la source ne publie pas le premier pour une commune, le rang vient
+   du suivant, et la ligne dépliée le dit.
+2. **Neuf critères**, chacun avec un poids de 0 à 3. Le calme et la ville lisent la même
+   densité en sens inverse : en noter un remet l'autre à zéro.
+3. **La note** est la moyenne pondérée des rangs, de 0 à 100. Le rang et non la valeur, parce
+   que la capitale écraserait toute échelle de densité. Une commune sans chiffre pour un critère
+   y reçoit 50, et sa ligne le dit : 0 l'éliminerait pour un manque de la source, l'ignorer
+   l'avantagerait.
+4. **La carte est un SVG** tracé depuis les contours de la base : elle s'affiche hors ligne.
+5. Chaque ligne se déplie : le chiffre et le rang de chaque critère, les cinq communes au
+   profil le plus proche, et un renvoi vers la fiche chiffrée (`window.CARTES.montrer`).
+
+Limites écrites sous le résultat : distances à vol d'oiseau entre centres de communes, loyers
+publiés pour 35 communes seulement, prix annoncés et non signés.
+
+## Comprendre une commune
+
+Le site a quarante-huit chiffres par commune, mais un chiffre seul ne dit rien à qui arrive.
+`app/portrait.js` (panneau `portrait`, lien direct `#portrait/<nom>`, `#portrait/Luxembourg/<quartier>`,
+`#portrait/chercher` et `#portrait/comparer/<A>/<B>`) les met en phrases, en module autonome, sur `cartes/communes_kb.js`, puis,
+chargées après le premier affichage, `cartes/ecoles_kb.js` et `lignes/lignes_kb.js`.
+
+1. **Le portrait** : huit paragraphes écrits par le code (population, âges et nationalités, coût du
+   logement, maisons et ménages, travail et revenus, enfants et écoles, se déplacer, ce qui distingue
+   la commune). Chaque phrase porte son chiffre, son rang (« 7e rang sur les 35 communes où il est
+   publié », le 1er rang étant le chiffre le plus élevé) et un « i » qui déplie la source et l'année.
+   Quand la source ne porte pas l'année, c'est la dernière année de la série de la base.
+2. **Les bandes de rang**, définies une fois dans `BANDES` et reprises par la note « Comment lire » :
+   la position va de 0 à 1 d'après le rang, les ex aequo au rang moyen. 0,90 et plus : « parmi les
+   communes où… est le plus élevé » ; de 0,75 à 0,90 : « dans le quart des communes où… » ; entre
+   0,25 et 0,75 : « dans la moyenne des communes » ; puis les deux bandes symétriques du bas.
+3. **Ce qui la distingue** : parmi 22 taux et moyennes (pas d'effectifs, qui rediraient la taille),
+   les trois dont le rang est le plus loin du milieu ; à égalité, l'écart à la médiane en écarts
+   interquartiles départage.
+4. **Ce que le site calcule lui-même, et le dit** : la distance au centre de la capitale, à vol
+   d'oiseau entre centres de communes ; les arrêts et les lignes d'une commune, un arrêt étant compté
+   dans la zone dont le contour contient son point (règle pair-impair sur les anneaux de `g`) ; les
+   gares, qui sont les arrêts où passe une ligne de type train dans le GTFS du jour de référence.
+   Ce jour-là, la base ne contient aucun train au nord d'Ettelbruck ni vers Wasserbillig : le texte
+   dit donc « aucun train ne s'arrête dans la commune dans les horaires du… », jamais « aucune gare »,
+   et signale les arrêts nommés « Gare » ou « Gare routière ».
+5. **Les quartiers de Luxembourg-Ville** : la même lecture sur `COMMUNES.quartiers` (24 quartiers),
+   avec ce que la base contient à cette échelle : loyers et prix annoncés, population, âges,
+   nationalités, plus les écoles et les arrêts rattachés par leur point. Un classement des quartiers
+   par chiffre, et l'encadré de ce qui n'est pas publié par quartier (salaires, chômage, élèves par
+   classe, ménages, part de maisons, densité).
+6. **Chercher par critères** : onze critères qui se cumulent (loyer annoncé sous un montant, prix au
+   m² d'un appartement, distance à une commune, gare, tram, école fondamentale, plus de maisons que
+   d'appartements, classes sous N élèves, plus ou moins dense que la médiane, part d'enfants dans le
+   quart du haut). Chaque critère répond oui, non, ou « on ne sait pas » ; la carte a ces trois états,
+   le troisième en hachures, et une commune sans chiffre n'est jamais comptée parmi les réponses. Pour
+   la gare, une commune sans train ce jour-là mais avec un arrêt nommé « Gare » est rangée dans
+   « on ne sait pas ».
+7. **Le texte libre** est lu par des règles de mots-clés (`comprendre`), pas par un modèle : « pas
+   cher » devient « loyer annoncé sous la médiane », « calme » « moins dense que la médiane »,
+   « près du Kirchberg » « à moins de 10 km de Luxembourg ». Chaque mot reconnu s'affiche dans une
+   pastille qui dit comment il a été compris et qui se retire d'un clic ; les mots non reconnus sont
+   listés comme ignorés.
+8. **Comparer deux ou trois communes** (`#portrait/comparer/<A>/<B>`, troisième commune facultative
+   `/<C>`) : depuis un portrait par « Comparer avec… » (un champ, et les cinq communes au profil
+   proche à un clic), depuis la recherche en cochant deux ou trois résultats, ou par le troisième
+   bouton de la tête du panneau. Dix-neuf lignes, celles du portrait, sous les mêmes titres (`CMP_THEMES`) ;
+   pour chaque commune son chiffre et son rang, et sur un trait commun une marque par commune
+   (losange, rond, carré creux), placée ici selon la valeur entre le minimum et le maximum des cent
+   communes. Chaque ligne porte une phrase écrite par le code (`dire2`, `dire3`), dont voici les règles :
+   - la commune A est lue par rapport à la commune B : « plus élevé de 232 € à Strassen (1 973 €)
+     qu'à Mersch (1 741 €), soit 13 % de plus » ; à trois, la phrase range les communes et donne
+     l'écart entre la première et la dernière ;
+   - l'écart est toujours donné dans l'unité du chiffre, et calculé sur les chiffres affichés, pour
+     que la soustraction du lecteur tombe juste ;
+   - le pourcentage ne suit que pour les loyers, les prix, le salaire, la population, la densité,
+     les arrêts et les lignes (`pc` dans `CMP`), rapporté à la commune qui suit « que » ; à partir du
+     double (`FOIS_DES = 2`) il s'écrit « 3,6 fois le chiffre de… ». Entre deux parts l'écart se dit
+     en points, jamais en pourcentage ; l'âge, la taille des ménages, les élèves par classe et la
+     distance n'ont que l'écart ;
+   - « à peu près le même » sous un seuil défini une fois (`SEUIL_PROCHE`) et écrit dans « Comment
+     lire » : moins de 0,5 point entre deux parts, moins de 2 % du plus petit des deux chiffres pour
+     le reste ; « le même » quand les chiffres affichés sont égaux ;
+   - un chiffre absent d'un côté donne « non publié pour X, donc pas de comparaison », suivi du
+     chiffre de l'autre ; pour la distance à la capitale, « sans objet pour Luxembourg » ;
+   - aucun mot de jugement : « plus élevé », « plus bas », « plus proche », « plus éloigné » ;
+   - les noms à article s'accordent (`ARTICLES`) : « au Lac de la Haute-Sûre », « dans la Vallée de
+     l'Ernz », « qu'à Mersch », « d'Esch-sur-Alzette ».
+   En tête, les trois lignes où les rangs s'écartent le plus, parmi celles où chaque commune a un
+   chiffre. Les écoles, les gares et les nationalités ne se comparent pas en une ligne : elles
+   restent dans chaque portrait.
+9. **Imprimer et partager** : sous le titre d'un portrait ou d'une comparaison, « Imprimer »
+   (`@media print`, actif quand la classe `pt-imprime` est sur `<html>`, c'est-à-dire tant que le
+   panneau est ouvert) : ni barre, ni boutons, ni bulle de l'assistant, noir sur blanc quel que soit
+   le thème, texte sur deux colonnes, aucun paragraphe coupé entre deux pages, la carte et le profil
+   gardés, chaque « i » remplacé par un numéro qui renvoie à la liste des sources en pied. Trois
+   pages A4 pour un portrait, quatre pour une comparaison. « Copier le lien » passe par
+   `navigator.clipboard`, avec en secours un champ où le lien est sélectionné ; la confirmation est
+   écrite dans une zone `aria-live`. Le titre de l'onglet du navigateur suit la commune lue et
+   revient à celui du site quand on quitte le panneau.
+
+Ce que le module refuse : tout jugement que le chiffre ne porte pas (jamais « agréable », « sûr »,
+« recherché »), toute estimation d'un chiffre absent (« non publié pour cette commune », ou la
+phrase disparaît), et tout rang là où une phrase énumère (écoles, gares, nationalités suivantes).
+La bande de profil place le losange selon le rang et non selon la valeur, parce que la capitale
+écraserait l'échelle ; le nom, la valeur et les trois bornes sont écrits.
+
+Depuis un portrait : les cinq communes au profil proche (`window.TROUVER.semblables`), et les
+renvois vers Trouver ma commune, Mon budget (le champ de commune y est rempli), les lignes, la carte
+chiffrée (`window.CARTES.montrer`) et la comparaison d'adresses. La recherche du site (`Ctrl K`)
+ouvre désormais le portrait d'une commune en première action.
+
+## Mon budget
+
+La question de celui qui arrive tient en une phrase : avec ce salaire brut, dans cette commune,
+que reste-t-il en fin de mois. Le site y répondait en trois onglets, le simulateur pour le net,
+les communes pour le loyer, les avantages pour le reste, et l'addition restait à faire de tête.
+`app/budget.js` la fait sur un seul écran, en module autonome, premier outil de la famille Budget.
+
+1. **Le net n'est pas recalculé.** Il sort de `window.SIM`, par les fonctions `calcul()` et
+   `menage()` que l'onglet Simulateur appelle déjà, avec les mêmes options : forfaits compris,
+   sans le régime des impatriés. Le fichier ne contient aucun taux. Un test pilote les deux
+   onglets avec les mêmes montants et compare les deux nets, au caractère près.
+2. **Le loyer** est le loyer moyen annoncé d'un appartement dans la commune
+   (`cartes/communes_kb.js`, indicateur `loyer_appt`, Observatoire de l'Habitat), que la
+   personne remplace par le sien dès qu'elle le connaît. Il n'est publié que pour 35 communes
+   sur 100 : ailleurs le panneau le dit, demande un loyer, et le résultat s'arrête
+   « avant loyer ». Rien n'est interpolé depuis les communes voisines.
+3. **Les dépenses du mois partent vides.** Aucune moyenne officielle ne dit ce qu'une personne
+   dépense en courses ou en assurances, et une estimation sans source vaut moins qu'un champ
+   vide. Deux valeurs seulement sont reprises, parce que le site les publie déjà avec leur
+   source dans `app/avantages.js` : les transports publics à 0 €, et l'allocation familiale de
+   base par enfant, sans les majorations d'âge. Leur lien officiel s'affiche à côté.
+4. **Le résultat est une cascade** du brut au reste à vivre : cotisations, impôt, net, ce qui
+   s'ajoute, loyer, chaque dépense. Chaque ligne porte son libellé, son signe, son montant et
+   son origine (calculé, moyenne d'annonces, votre saisie) : la couleur regroupe, elle ne dit
+   rien à elle seule.
+5. **Le loyer face au net** : la part, la règle du tiers que demandent souvent les bailleurs,
+   et le renvoi vers la subvention de loyer quand le loyer dépasse le quart du net.
+6. **Le même budget ailleurs** : trois communes, où seul le loyer change. Proposées d'abord,
+   les communes au profil le plus proche (`window.TROUVER.semblables`, exposé par
+   `app/trouver.js`) dont le loyer est publié ; chacune se remplace par une liste.
+
+À deux salaires, le budget suit les paies, et une note donne l'écart que la déclaration commune
+réclamera ou rendra l'année suivante, ramené au mois. Le bouton « Détail du calcul du net »
+écrit les mêmes montants dans les champs du simulateur avant de l'ouvrir : il n'existe pas
+d'état commun aux deux onglets. Les saisies restent dans `luxguide.budget.v1`, et la page
+s'imprime : les champs deviennent du texte, la cascade garde ses couleurs.
+
+Ce que l'outil refuse d'estimer : un loyer là où la source n'en publie pas, toute dépense
+courante, le reste à charge d'une crèche, les majorations d'âge des allocations, et l'impôt
+d'un couple non marié, qui se calcule personne par personne.
+
+## Données publiques
+
+Le site repose sur des dizaines de jeux de données et de services publics, et chacun n'était cité que sous l'outil qui s'en sert. `app/donnees.js` les montre ensemble dans le panneau `#donnees`, dernier de la famille « Guide d'installation » et lié depuis la notice Fiabilité de l'accueil : pour chaque jeu, ce qu'il contient, son producteur, sa licence, son millésime, son lien, et les outils du site qui le lisent, cliquables. Une recherche et trois filtres (producteur, outil, utilisé ou pas encore) portent sur toute la page.
+
+1. **La licence est celle que le site écrit déjà** dans ses bases (`meta.sources`), sous ses cartes ou dans `app/risques.js`. Quand il n'en écrit aucune, la carte porte « licence non relevée ». C'est le cas du STATEC : la base ne donne pas sa licence, et un commentaire de `app/cartes.js` qui la range parmi les sources CC0 n'a pas été repris faute de l'avoir relu à la source.
+2. **Les nombres sont comptés** sur les bases chargées : communes, indicateurs par source, séries, nationalités, quartiers, arrêts, lignes, courses, fiches, pages citées et sites, tranches du barème, photos. Les bases lourdes sont chargées une à une après l'affichage, et pas du tout quand le navigateur demande d'économiser les données.
+3. **Les couches de risque ne sont pas recopiées** : elles sont lues dans `window.RISQUES.couches`. Une couche ajoutée dans `app/risques.js` apparaît sur la page.
+4. **Une seconde partie, « Publiques, et pas encore dans le site »**, liste quinze jeux ouverts utiles au choix d'un logement (bruit de nuit, comptages de trafic, chantiers, LiDAR, occupation du sol, PAG, Seveso, bornes de recharge...), avec ce que chacun apporterait. Liens et licences y ont été notés en décembre 2026 **sans que les pages aient pu être ouvertes** depuis l'environnement de travail : la page le dit, et ils restent à relire. Deux jeux de cette liste étaient en fait déjà utilisés (les prix par quartier de la capitale, les adresses géoréférencées) et figurent dans la première partie.
+5. **Ce que nous n'avons pas trouvé en donnée ouverte** est écrit comme tel, et non comme une certitude : radon, îlots de chaleur, stationnement résidentiel, secteurs scolaires, délinquance par quartier.
+
+Ajouter un jeu : une entrée dans `CATALOGUE` (thème, nom, phrase, producteurs, licence, millésime, lien, outils, et une fonction `compte` si un nombre se lit dans une base).
+
+## Ce que l'adresse subit
+
+`app/risques.js` pose sur la carte des logements quatorze cartes officielles, rangées en quatre
+groupes. Ce sont des services WMS publics, sans clé (`wms.inspire.geoportail.lu` et
+`wms.geoportail.lu`).
+
+| Groupe | Couches | Producteur, licence |
+|---|---|---|
+| Eau | crues décennale, centennale et extrême, fortes pluies | Administration de la gestion de l'eau, CC0 1.0, 2021 |
+| Bruit | grandes routes, rues de l'agglomération, voies ferrées, aéroport (`HH.NoiseContours_*_LDEN_2021`) | Administration de l'environnement, CC0 1.0, 2021 |
+| Autour | plans d'aménagement particulier (696), sites et monuments (709), zones archéologiques (2560), tram, bus et arrêts (813) | Ministère des Affaires intérieures, CC0 ; Institut national de recherches archéologiques, CC0 ; Luxtram, AVL, TICE, RGTR, licence non précisée sur la couche |
+| Le terrain | parcelle cadastrale (`CP.CadastralParcel`), bâtiments (`BU.Building`) | Administration du cadastre et de la topographie, CC0 |
+
+Chaque couche est une ligne : un interrupteur, son nom, une ligne d'aide. Le producteur, la
+licence, le millésime quand il est connu et le lien vers la source se déplient à la demande
+(« Source »), pour que quatorze cartes ne fassent pas un mur de texte. Le cartouche de la carte
+cite le producteur et la licence de chaque couche allumée, une seule fois par producteur.
+
+Un clic sur la carte lit le point dans chaque couche allumée (GetFeatureInfo), et un bouton lit
+l'eau et le bruit à toutes les adresses enregistrées. Trois réponses, jamais deux : dans la
+zone, hors zone, pas lu. Un service qui ne répond pas ne doit pas se lire « hors zone ».
+
+Le bruit a ses propres mots. Les cartes sont en Lden, l'indicateur de la directive 2002/49/CE :
+le niveau moyen sur vingt-quatre heures, où la soirée et la nuit pèsent plus lourd que la
+journée, donc pas le bruit de jour. Elles commencent à 55 dB et ne couvrent que les grands axes
+et l'agglomération. Un point sans couleur se dit donc « sous 55 dB ou non cartographié », jamais
+« hors zone », et il n'est pas peint en vert. Quand le service rend la classe (champ `category` :
+`Lden5559`, `Lden6064`, `Lden6569`, `Lden7074`, `LdenGreaterThan75`), elle s'affiche en décibels,
+« 65 à 69 dB » ; sinon le site écrit seulement « dans une zone de 55 dB ou plus », sans inventer
+de classe.
+
+La parcelle et les bâtiments ne délimitent pas une zone : la bulle donne le numéro de la
+parcelle, sa surface en mètres carrés et sa référence quand le service les rend, ou dit
+qu'un bâtiment est relevé au point cliqué, sans couleur de verdict. Ils ne figurent pas dans le
+tableau des adresses : le géocodage pose souvent une adresse sur la chaussée, et la parcelle lue
+serait celle de la rue. La couche des transports est une image, le clic ne la lit pas.
+
+Ce qui n'est pas affiché : la carte de bruit de nuit (Lnight), qui existe dans les données
+téléchargeables ; la couche des commerces par secteur (2315), dont la licence n'est pas établie ;
+le millésime des couches du cadastre, des zones archéologiques et des transports, qui n'est pas
+connu.
+
+Le module ne lit rien de `ui.js` : la carte lui arrive par l'événement `luxguide:carte`, les
+adresses par la clé `luxguide.carte.v1`. `window.RISQUES` expose les couches, les groupes,
+l'adresse de requête, la lecture d'un point et la classe de bruit. Essayé le 23 décembre 2026
+avec des réponses simulées (images, classe de bruit rendue ou non, point sous le seuil, service
+muet, parcelle avec numéro et surface) : **la lecture en direct sur le géoportail reste à
+vérifier dans un navigateur**, l'environnement de travail n'y avait pas accès. Les noms des
+champs rendus par les services réels (`category`, `label`, `area`) n'ont donc pas été constatés.
+
+### Les horaires dont la période est finie
+
+`app/lignes.js` lit la fin de période dans le nom du fichier source (`gtfs-20260902-20261212.zip`,
+soit le 12 décembre 2026). Passé ce jour, l'onglet « Bus, tram et train » l'écrit en tête, avec
+le lien vers mobiliteit.lu et vers le jeu de données GTFS national. Avant, rien ne s'affiche.
+Reconstruire `lignes/lignes_kb.js` depuis le GTFS en vigueur reste à faire.
+
+### Les crédits des fonds de carte
+
+| Carte | Fond | Crédit affiché |
+|---|---|---|
+| Comparer des logements (`ui.js`) | tile.openstreetmap.org | © les contributeurs d'OpenStreetMap, lien vers la licence |
+| Les communes (`cartes.js`), carte principale | services.arcgisonline.com, gris clair et noms | Esri, HERE, Garmin, © les contributeurs d'OpenStreetMap et la communauté SIG |
+| Les communes, fond de secours | tile.openstreetmap.org | © les contributeurs d'OpenStreetMap |
+| Les communes, photo aérienne et plan cadastral | wmts.geoportail.lu | Administration du cadastre et de la topographie |
+| Les communes, deux cartes côte à côte | les mêmes fonds, sans cartouche | une ligne sous les deux cartes, qui suit le fond affiché |
+| Bus, tram et train (`lignes.js`), Jeux (`jeux.js`) | wmts.geoportail.lu, carte topographique | Administration du cadastre et de la topographie |
+
 ## La carte
 
 L'onglet Carte compare jusqu'à quatre logements candidats. On fixe d'abord un repère (le lieu de travail, ou tout autre point), puis on ajoute les adresses : chacune reçoit une couleur, un marqueur et un cercle de rayon. Le tableau les compare ligne par ligne : distance au repère, puis pour chaque catégorie (écoles, crèches, bus tram train, commerces, santé) le nombre de points dans le rayon et le plus proche, avec sa distance, son temps de marche et son nom. La meilleure valeur de chaque ligne est surlignée. Cocher ou décocher une catégorie, ou changer le rayon, recalcule tout sans retaper les adresses.
@@ -705,12 +969,23 @@ lux_guide/
   app/
     entete.js           la barre du site, ses menus et leur comportement, pour toutes les pages
     entete.css          son apparence
+    palette.js          la recherche de tout le site, Ctrl+K
+    accueil.css         le premier écran de l'accueil
+    chemins.js          Par où commencer : quatre situations sur l'accueil, chacune son chemin de quelques étapes
+    visuels.js          un dessin par outil, pour les tuiles de l'accueil
+    visuels.css         leurs couleurs et la grille des familles
     bareme.js           barème officiel ACD, extrait de la source
     kb.js               base de connaissances, fiches et questions
     fiches/             fiches guidées, une par fichier, reprises par kb.js
     guide.js            rendu des fiches guidées : repères, étapes, onglets, dossier à cocher
     guide.css           styles de ces fiches
     communaute.js       astuces de la communauté, autonome, une entrée par fiche
+    trouver.js          Trouver ma commune : critères pondérés, classement, carte SVG
+    portrait.js         Comprendre une commune : le portrait en phrases, les quartiers de la capitale, la recherche par critères, la comparaison de deux ou trois communes, l'impression
+    budget.js           Mon budget : du brut au reste à vivre dans une commune, le net du simulateur et le loyer annoncé
+    donnees.js          Données publiques : chaque jeu de données du site, son producteur, sa licence, son millésime, l'outil qui s'en sert
+    risques.js          cartes officielles (crues, bruit, projets) sur la carte des logements
+    animation.js        la rue animée ou calme : commerces, bars, arrêts et rang de la rue autour d'une adresse, par OpenStreetMap
     simulateur.js       calcul du net et de la capacité d'emprunt
     emprunt_champs.js   ses champs : une liste courte devient une rangée de boutons, un petit nombre un compteur
     emprunt_etapes.js   le parcours en étapes de la capacité d'emprunt : frise, boutons, résumés
@@ -751,6 +1026,80 @@ Les valeurs du simulateur suivent les paramètres sociaux publiés par l'IGSS, a
 4. Cotisations salariales : pension 8,50 % depuis le 1er janvier 2026 (loi du 18 décembre 2025 portant réforme des pensions), maladie 3,05 %, soit 11,55 %, plus 1,40 % de dépendance.
 
 Ces paramètres sont modifiables dans l'onglet Administration, sans toucher au code.
+
+## L'accueil : un premier écran, puis les outils dessinés
+
+Deux grands blocs se suivaient en haut de l'accueil, la recherche puis la photo, et le titre du site arrivait en second. Ils n'en font plus qu'un : la photo porte le titre, la recherche, les questions rapides, les chiffres et deux portes d'entrée. Le voile sombre part de la gauche, où est le texte, et laisse la ville lisible à droite. Ces règles sont dans `app/accueil.css`.
+
+Les tuiles des outils portaient les photos de catégorie : neuf photos pour douze outils, le même sapin deux fois dans une rangée, une cascade pour l'épargne. Aucune ne disait ce que fait l'outil. Chaque outil a maintenant son dessin, une miniature de ce qu'il affiche (`app/visuels.js`, `app/visuels.css`), coloré par les variables du thème pour suivre le clair et le sombre. Le contour du pays vient de `lignes/lu_polygon.json`, simplifié et figé dans le fichier. La grille ne laisse plus de tuile seule sur une ligne, et « Où jouer avec les enfants », absent de l'accueil, a sa tuile. Son compte de lieux est écrit en dur dans `rendreSections` : à mettre à jour avec `app/jeux.js`.
+
+Les photos restent là où elles ont du sens : le premier écran et le bandeau d'une fiche ouverte.
+
+## Par où commencer
+
+L'accueil présentait quatorze outils d'un coup, et qui arrive ne sait pas lequel ouvrir. Entre le premier écran et les tuiles, `app/chemins.js` pose quatre phrases dans la voix du lecteur : « J'arrive dans les prochaines semaines », « Je cherche où habiter », « Je veux savoir ce qu'il me restera à la fin du mois », « Je vis ici et je veux payer moins ». En choisir une déplie sur place un chemin de quatre ou cinq étapes, dans l'ordre : un titre qui commence par un verbe, une phrase sur ce que l'on obtient, et le bouton qui ouvre l'outil ou la fiche.
+
+Rien n'est inventé. Une étape renvoie à un panneau ou à une fiche qui existe, et le nom affiché est lu dans le menu (`window.Entete.familles`) ou dans la base (`window.KB.fiches`) : une cible retirée du site retire l'étape au lieu de laisser un lien mort. Les phrases ne portent aucun chiffre. Pour ajouter ou réordonner une étape, modifier `SITUATIONS` en tête du fichier.
+
+Le choix et les étapes déjà ouvertes se gardent dans ce navigateur, sous `luxguide.chemin.v1`, que « Mes données » liste et efface. La coche se pose au clic sur le bouton, et vaut pour la cible : « Mon budget » ouvert depuis un chemin est coché dans l'autre. Un chemin entièrement ouvert se replie en une ligne au retour sur l'accueil, avec de quoi le rouvrir ou changer de situation. `#accueil/chemin/2` ouvre directement le deuxième chemin.
+
+Le module est un script ordinaire, placé avant `app/ui.js` et hors du chargeur différé des onglets : le bloc est le deuxième écran de l'accueil, il doit être là au premier affichage. Les largeurs se règlent sur celle du bloc (requêtes de conteneur) et non sur celle de la fenêtre, parce que l'assistant ouvert en panneau rétrécit la page : quatre cartes sur une ligne, puis deux par deux, puis empilées ; le chemin à l'horizontale, puis à la verticale.
+
+## L'image de partage et l'icône
+
+Un lien vers le site n'affichait qu'une adresse nue. Chaque page a maintenant sa description, son adresse canonique, ses balises Open Graph et une image de 1200 sur 630 (`assets/partage*.jpg`), ainsi qu'une icône (`assets/favicon.svg` et ses deux PNG). Les images sont composées hors du dépôt à partir de `hero.jpg` ; les chiffres qu'elles portent (48 fiches, 1 006 communes) sont à refaire si le site change.
+
+**À régler :** `hero.jpg` et `logement.jpg` ne figurent pas dans `assets/CREDITS.json`. Leur auteur et leur page d'origine n'ont pas pu être retrouvés ; tant qu'ils manquent, ces deux photos sont publiées sans l'attribution que leur licence exige probablement, et `hero.jpg` sert de fond aux images de partage.
+
+## Une recherche pour tout le site
+
+Ctrl+K (Cmd+K sur Mac), la touche « / » hors d'un champ, ou la loupe de la barre : une seule recherche atteint les outils, les fiches, les questions, les cent communes et les avantages, et propose l'assistant en dernière ligne. Elle ignore les accents, exige tous les mots, tolère un pluriel ou une lettre finale manquante, et classe un titre avant un corps de texte. Elle rattrape une faute de frappe : une lettre manquante, en trop, changée, ou deux lettres voisines inversées (« loyr », « comune », « impto »). La correction ne se cherche que si le mot tapé ne commence aucun mot du site, dans le vocabulaire du site lui-même, pour un mot visé de cinq lettres au moins et dont la première lettre est juste. Un mot corrigé ne compte que dans un titre, un résumé ou un mot-clé, et passe après tout mot trouvé tel quel ; il n'est cherché dans les corps de texte que si la liste resterait vide. Le terme raccourci d'une lettre (« fiscale » trouve « fiscal ») ne vaut plus que pour un mot de sa taille : « impot » rencontrait et coloriait « imposé ». Les outils sont lus dans le menu (`window.Entete.familles`) : un outil ajouté au menu y apparaît seul.
+
+Le module est `app/palette.js`. Sur `prevoyance/` et `immatriculation/`, il charge la base à la première ouverture ; si le chargement échoue, il se limite aux outils et renvoie la recherche au guide par `#chercher/<mots>`. Les versions des fichiers qu'il charge sont écrites en dur dans `palette.js` : à suivre quand on change celles de `kb.js`, `avantages.js` ou `communes_kb.js`. Les cinq derniers résultats ouverts restent dans le navigateur (`luxguide.palette.v1`).
+
+## Accessibilité : clavier et lecteur d'écran
+
+**Ce qui a été mesuré, et avec quoi.** Chromium piloté par Playwright, le 23-12-2026. Trois scripts :
+
+- les règles automatiques d'axe-core (version 4.14, règles WCAG 2.1 niveaux A et AA) sur 27 états : les 21 panneaux et vues du guide, une ligne dépliée de « Trouver ma commune », la recherche ouverte, l'assistant ouvert, un menu ouvert, et les deux pages `prevoyance/` et `immatriculation/`. Chaque état à 1280 et 390 px, en thème clair et sombre, soit 108 passages ;
+- un parcours à la tabulation de chaque panneau, dans les deux thèmes : ordre des arrêts, blocs cliquables hors tabulation, anneau de focus calculé sur chaque élément focalisable, niveaux de titre, tableaux sans en-tête, champs sans étiquette, repères de page ;
+- 43 scénarios de focus : menus, recherche, assistant, ouverture et fermeture d'une fiche, tuile de l'accueil, et l'activation au clavier de 75 boutons (un par famille et par panneau) pour vérifier que le focus ne tombe pas sur `<body>`.
+
+Le texte posé sur la photo de l'accueil, qu'axe ne sait pas juger, a été mesuré à part : pixel le plus défavorable derrière chaque bloc de texte, sur une capture sans le texte.
+
+| | Avant | Après |
+|---|---|---|
+| Violations axe critiques, 108 passages | 6 | 0 |
+| Violations axe sérieuses, 108 passages | 290 | 0 |
+| Blocs cliquables hors tabulation, par thème | 128 (14 tuiles, 4 cartes du comparateur, 100 lignes du classement, 10 lignes des aires de jeux) | 0 |
+| Sauts de niveau de titre, par thème | 5 panneaux | 0 |
+| Tableaux de données sans aucun en-tête | 2 | 0 |
+| Scénarios de focus en échec | 14 sur 37 | 0 sur 43 |
+| Textes sous le seuil de contraste sur la photo d'accueil | non mesuré | 0 sur 64 |
+
+Les 290 violations sérieuses étaient : 164 noms accessibles qui ne contenaient pas le texte affiché (la marque, le bouton de recherche, sur toutes les pages), 122 contrastes insuffisants (les quatre teintes d'« Économies et avantages fiscaux » en thème sombre, entre 2,2:1 et 3,5:1 ; la case inactive de « Trouver ma commune » ; les crédits des cartes) et 4 zones défilantes sans élément focalisable. Les 6 critiques : la poignée de largeur de l'assistant, séparateur réglable sans valeur.
+
+**Ce qui a été corrigé.**
+
+- Un lien « Aller au contenu », premier arrêt de la tabulation sur toutes les pages (`app/entete.js`, `app/entete.css`).
+- Les tuiles de l'accueil, les cartes du comparateur, les lignes du classement des communes et celles des aires de jeux entrent dans la tabulation et répondent à Entrée et à Espace.
+- Le focus ne se perd plus : après un changement de panneau par un menu ou une tuile, il va au titre du panneau ; à l'ouverture d'une fiche, au titre de la fiche ; au retour, à la carte d'où l'on venait ; quand une vue se redessine sous un bouton, au bouton équivalent (`initRattrapageFocus` dans `app/ui.js`). Échap referme l'assistant, et le focus revient à sa bulle.
+- Le champ de recherche de l'accueil, blanc sur la photo, n'avait aucun signe de focus : il a un anneau blanc. Partout ailleurs l'anneau est celui de `:focus-visible` dans `app/styles.css`, à la couleur d'accent du thème.
+- Les résultats qui changent sont annoncés par une seule zone discrète, `window.annoncer` dans `app/entete.js` : elle attend la fin de la frappe et ne dit qu'un compte ou un chiffre (fiches trouvées, questions, communes classées, communes qui correspondent, net mensuel, prix d'achat possible, reste à vivre), puis la réponse de l'assistant une fois écrite. Les deux blocs de résultat qui étaient relus en entier à chaque frappe (budget, capacité d'emprunt) ne sont plus des zones vivantes.
+- Les niveaux de titre du panneau affiché ne sautent plus (`aria-level` posé par `reprendreStructure` dans `app/ui.js`, sans toucher aux balises ni au style), et chaque en-tête de tableau porte son `scope`.
+- Neuf panneaux étaient nommés par un identifiant qui n'existait plus : ils portent leur nom. Les champs de recherche et de l'assistant ont une étiquette, les repères de carte un nom.
+- `prefers-reduced-motion` vaut pour tout le site, feuilles des modules comprises (`app/entete.css`).
+
+**Ce qui reste.**
+
+- Les formes des cartes dessinées de « Trouver ma commune » et de « Comprendre une commune » ne se choisissent qu'à la souris. Tout ce qu'elles ouvrent s'atteint aussi par la liste ou par le champ de commune.
+- Les cartes Leaflet se parcourent avec le clavier de Leaflet (flèches, plus et moins) ; leurs polygones ne sont pas focalisables. Le classement et les listes à côté donnent les mêmes choix.
+- Le classement des communes ajoute cent arrêts de tabulation. Le lien d'évitement et la recherche (Ctrl+K) permettent de ne pas les traverser.
+- Le site n'a pas de pied de page, donc pas de repère `footer`.
+
+**Ce qui n'a pas été testé.** Aucun lecteur d'écran réel (NVDA, JAWS, VoiceOver, TalkBack) : les annonces et les noms sont vérifiés dans le code et dans l'arbre d'accessibilité de Chromium, pas à l'oreille. Ni Firefox ni Safari. Les règles automatiques ne détectent qu'une partie des obstacles : zéro violation ne veut pas dire conforme. Axe laisse aussi de côté les contrastes qu'il ne sait pas calculer (texte sur image ou dégradé) ; seul l'accueil a été repris à la main. Le zoom à 200 %, la commande vocale et les contenus de l'administration n'ont pas été vérifiés.
+
+Les scripts de mesure ne sont pas dans le dépôt.
 
 ## Photographies
 

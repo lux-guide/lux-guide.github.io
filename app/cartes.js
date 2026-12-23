@@ -49,8 +49,14 @@
   var FOND = "https://services.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}";
   var FOND_NOMS = "https://services.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}";
   var FOND_SECOURS = "https://tile.openstreetmap.org/{z}/{x}/{y}.png";
-  var FOND_CREDIT = "Fond : Esri, © OpenStreetMap · Données : STATEC, ACT, Eurostat, INSEE, Statbel, IGSS";
-  var FOND_CREDIT_2 = "© OpenStreetMap · Données : STATEC, ACT, Eurostat, INSEE, Statbel, IGSS";
+  // Le crédit que chaque fond demande. Esri : sa ligne de sources, qui cite
+  // HERE, Garmin et OpenStreetMap. OpenStreetMap : « © les contributeurs
+  // d'OpenStreetMap », avec le lien vers la page de sa licence.
+  var CREDIT_OSM = '<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© les contributeurs d\'OpenStreetMap</a>';
+  var CREDIT_ESRI = 'Fond : <a href="https://www.esri.com/" target="_blank" rel="noopener">Esri</a>, HERE, Garmin, ' + CREDIT_OSM + " et la communauté SIG";
+  var CREDIT_DONNEES = "Données : STATEC, ACT, Eurostat, INSEE, Statbel, IGSS";
+  var FOND_CREDIT = CREDIT_ESRI + " · " + CREDIT_DONNEES;
+  var FOND_CREDIT_2 = "Fond : " + CREDIT_OSM + " · " + CREDIT_DONNEES;
 
   // Les deux couches de tuiles et le panneau qui les sépare, posés sur une
   // carte Leaflet quelconque.
@@ -84,6 +90,11 @@
         maxZoom: 19, opacity: .85,
         attribution: credit === false ? "" : FOND_CREDIT_2
       }).addTo(m);
+      // Les cartes sans cartouche (la comparaison) portent leur crédit dans
+      // une ligne sous elles : elle suit le fond réellement affiché.
+      if (credit === false) {
+        Array.prototype.forEach.call(document.querySelectorAll(".ct-credit-fond"), function (n) { n.innerHTML = FOND_CREDIT_2; });
+      }
       // Sans couche de noms séparée, les aplats doivent laisser lire la carte.
       Object.keys(formes).forEach(function (n) {
         formes[n].forEach(function (p) {
@@ -168,6 +179,9 @@
       ".ct-couches .chip{font-weight:600;height:var(--ct-h1);display:inline-flex;",
       "  align-items:center;padding:0 14px}",
       ".ct-couches .chip[disabled]{opacity:.45;cursor:not-allowed;transform:none}",
+      // La puce est en flex, l'espace ecrit entre le nom d'une region et son
+      // nombre de communes n'y compte pas : « Moselle272 ».
+      ".ct-couches .chip > .muted{margin-left:6px;font-weight:500}",
       ".ct-ajout,#ct-sel-0,#ct-sel-1,#ct-nation{",
       "  background-image:url('data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%236a7583%22 stroke-width=%222.2%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22><path d=%22m6 9 6 6 6-6%22/></svg>');background-repeat:no-repeat;",
       "  background-position:right 11px center;background-size:12px}",
@@ -256,6 +270,7 @@
       ".ct-tbl td{padding:7px 8px;border-top:1px solid var(--border,#e6eaef)}",
       ".ct-tbl td.n,.ct-tbl th.n{text-align:right;white-space:nowrap}",
       ".ct-tbl tbody tr{cursor:pointer}",
+      ".ct-tbl tbody tr:focus-visible{outline:2px solid var(--accent,#0a4fa8);outline-offset:-2px}",
       ".ct-tbl tbody tr:hover,.ct-tbl tbody tr.on{background:var(--accent-soft,#eaf1fb)}",
       ".ct-jauge{height:7px;border-radius:4px;background:var(--border,#e6eaef);position:relative;min-width:60px}",
       ".ct-jauge i{position:absolute;left:0;top:0;bottom:0;border-radius:4px;display:block}",
@@ -292,7 +307,13 @@
       ".ct-gr h3{margin:0 0 3px;font-size:16px}",
       ".ct-gr .deux{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start;",
       "  margin-top:16px}",
-      "@media(max-width:880px){.ct-gr .deux{grid-template-columns:1fr}}",
+      "@media(max-width:880px){.ct-gr .deux{grid-template-columns:minmax(0,1fr)}}",
+      // Sans cela un tableau large pousse sa colonne hors de la carte, et la
+      // page defile de cote sur un telephone.
+      ".ct-gr .deux > div{min-width:0}",
+      // Selecteurs plus precis que les regles generales, ecrites plus bas.
+      "@media(max-width:600px){.ct-gr .deux th,.ct-gr .deux td{padding:6px 4px}",
+      "  .ct-gr .deux thead th{letter-spacing:0;font-size:11px}.ct-gr .deux .bar{min-width:56px}}",
       ".ct-gr table{width:100%;border-collapse:collapse;font-size:13.5px;",
       "  font-variant-numeric:tabular-nums}",
       ".ct-gr th,.ct-gr td{padding:6px 8px;border-top:1px solid var(--border,#e6eaef);text-align:right}",
@@ -304,8 +325,10 @@
       "  background:var(--border,#e6eaef);min-width:90px}",
       ".ct-gr .bar i{position:absolute;left:0;top:0;bottom:0;border-radius:4px;display:block;",
       "  background:var(--accent,#2563eb)}",
-      ".ct-gr .moins{color:#0f8b57;font-weight:600}",
-      ".ct-gr .plus{color:#c2410c;font-weight:600}",
+      // Les deux teintes du theme, qui s'eclaircissent en sombre : le vert et
+      // l'orange en dur tombaient sous 4,5 de contraste sur fond sombre.
+      ".ct-gr .moins{color:var(--ok,#0c6b3e);font-weight:600}",
+      ".ct-gr .plus{color:var(--warn,#96570a);font-weight:600}",
       ".ct-cmpc{margin-top:18px}",
       ".ct-cmpc .tete{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}",
       ".ct-cmpc table{width:100%;border-collapse:collapse;font-size:13.5px;",
@@ -372,7 +395,10 @@
       "  font:600 13px/1 inherit;cursor:pointer;box-shadow:0 1px 4px rgba(11,15,22,.14)}",
       ".ct-btn:hover{background:var(--accent-soft,#eaf1fb)}",
       ".ct-mini{position:absolute;left:10px;bottom:22px;z-index:700;display:none;max-width:min(92vw,520px);",
-      "  background:rgba(255,255,255,.94);border:1px solid var(--border,#e6eaef);border-radius:11px;",
+      // Le fond suit le theme : blanc en dur, il portait en sombre un texte
+      // clair sur fond clair, titre et legende illisibles.
+      "  background:var(--surface,#fff);background:color-mix(in srgb,var(--surface,#fff) 94%,transparent);",
+      "  color:var(--text,#0b0f16);border:1px solid var(--border,#e6eaef);border-radius:11px;",
       "  padding:11px 13px;box-shadow:0 2px 10px rgba(11,15,22,.16)}",
       "#cartes-map.plein .ct-mini{display:block}",
       ".ct-mini b.t{display:block;font-size:13px;margin-bottom:8px}",
@@ -386,8 +412,10 @@
       // commune » : meme hauteur qu'elle, sinon la rangee du panier ondule.
       ".ct-natpuce{display:inline-flex;align-items:center;gap:7px;height:var(--ct-h2,39px);",
       "  padding:0 11px;border-radius:999px;",
-      "  border:1px solid var(--border-fort,#d4dae2);background:var(--surface,#fff);font-size:13px;",
-      "  cursor:pointer}",
+      // Un bouton ne prend pas la couleur du texte de la page : sans elle, le
+      // nom de la commune restait noir sur le fond du theme sombre.
+      "  border:1px solid var(--border-fort,#d4dae2);background:var(--surface,#fff);font:inherit;",
+      "  font-size:13px;color:var(--text,#0b0f16);cursor:pointer}",
       ".ct-natpuce i{width:11px;height:11px;border-radius:3px;display:inline-block;flex:none}",
       ".ct-natpuce b{font-weight:600}",
       ".ct-natpuce span.x{color:var(--muted,#6a7583);font-weight:600}",
@@ -448,7 +476,25 @@
       ".ct-temps .bornes{font-size:12px;color:var(--muted,#6a7583);white-space:nowrap}",
       "@media(max-width:700px){.ct-temps{flex-wrap:wrap}.ct-temps .bornes{display:none}}",
       "@media(max-width:1000px){.ct-vue{grid-template-columns:1fr}#ct-cote .ct-scroll{max-height:340px}}",
-      "@media(max-width:760px){#cartes-map{height:min(54vh,400px)}}"
+      "@media(max-width:760px){#cartes-map{height:min(54vh,400px)}}",
+      // Sur un telephone, l'intitule d'une rangee passe au-dessus de ses
+      // puces. A cote de la premiere, il tenait pour « Vue » mais pas pour
+      // « Territoire », dont la premiere puce est trop longue : une rangee
+      // sur deux avait son intitule seul sur sa ligne.
+      "@media(max-width:760px){.ct-couches > span{flex:0 0 100%;min-width:0;margin:0 0 -2px}",
+      "  .ct-couches + .ct-couches{margin-top:14px}}",
+      // Au doigt, 44 px partout ou l'on appuie. Ecran tactile ou ecran
+      // etroit : un telephone dont le navigateur annonce un pointeur fin
+      // reste un telephone.
+      "@media(pointer:coarse),(max-width:760px){#panel-cartes{--ct-h1:44px;--ct-h2:44px}",
+      "  .ct-btn{min-height:44px;padding:0 14px;display:inline-flex;align-items:center}",
+      "  .ct-temps .lire{width:44px;height:44px}",
+      "  .ct-temps input[type=range]{min-height:44px}",
+      "  .ct-nat select,.ct-cmp select{min-height:44px}",
+      "  #ct-cote .ct-tbl td{padding-top:12px;padding-bottom:12px}",
+      "  .ct-cmpc thead th .outils{gap:4px}",
+      "  .ct-cmpc thead th .outils button{width:34px;height:44px;font-size:15px}",
+      "  .ct-ecole .ct-cad{display:inline-block;padding:12px 0;margin-left:0}}"
     ].join("");
     document.head.appendChild(s);
   }
@@ -967,12 +1013,12 @@
     var h = "<h3>Les " + zones().length + " " + motZone(true) + ", de A à Z</h3>" +
       '<div class="ct-cherche"><input type="search" id="ct-filtre" placeholder="Chercher une ' +
       motZone(false) + '…" aria-label="Chercher une ' + motZone(false) + '" value="' + esc(filtreTxt) + '"></div>' +
-      '<div class="ct-scroll ct-scroll-choix"><table class="ct-tbl"><tbody id="ct-rangs">';
+      '<div class="ct-scroll ct-scroll-choix"><table class="ct-tbl" aria-label="Choisir une ' + motZone(false) + '"><tbody id="ct-rangs">';
     tri.forEach(function (c) {
       var j = liste.indexOf(c.nom);
-      h += '<tr data-nom="' + esc(c.nom) + '" data-cle="' + esc(normaliser(c.nom)) + '"' +
+      h += '<tr tabindex="0" data-nom="' + esc(c.nom) + '" data-cle="' + esc(normaliser(c.nom)) + '"' +
         (j >= 0 ? ' class="on"' : "") + '><td style="width:14px;padding-right:0"><i class="pt" style="margin:0;background:' +
-        (j >= 0 ? CAT[j] : "transparent") + '"></i></td><td>' + esc(c.nom) +
+        (j >= 0 ? CAT[j] : "transparent") + '"></i></td><td role="rowheader">' + esc(c.nom) +
         (estFrontalier() ? ' <span class="muted">' + esc(c.region || c.canton) + "</span>" : "") +
         "</td></tr>";
     });
@@ -981,6 +1027,7 @@
     var lignes = cote.querySelectorAll("tr[data-nom]");
     lignes.forEach(function (tr) {
       tr.addEventListener("click", function () { choisir(tr.dataset.nom); });
+      tr.addEventListener("keydown", function (e) { toucheLigne(e, tr); });
     });
     brancherSurvol(cote);
     function filtrer() {
@@ -1079,7 +1126,7 @@
       }
       coucheFond = L.tileLayer(FONDS[voulu].url, {
         pane: "fondplus", subdomains: "1234", minZoom: FONDS[voulu].min, maxZoom: 20, maxNativeZoom: 19,
-        attribution: "Photo aérienne et plan cadastral : Administration du cadastre et de la topographie"
+        attribution: 'Photo aérienne et plan cadastral : <a href="https://www.geoportail.lu/" target="_blank" rel="noopener">Administration du cadastre et de la topographie</a>, geoportail.lu'
       }).addTo(map);
     }
     map.getPane("overlayPane").style.opacity = voulu === "clair" ? "" : ".22";
@@ -1199,6 +1246,18 @@
     k.querySelectorAll("tr[data-nom]").forEach(function (tr) {
       tr.classList.toggle("hov", on && tr.dataset.nom === nom);
     });
+  }
+  // Une ligne du classement se choisit a la souris : au clavier, Entree ou
+  // Espace font de meme, et le focus reste sur la ligne choisie.
+  function toucheLigne(e, tr) {
+    if (e.key !== "Enter" && e.key !== " ") return;
+    e.preventDefault();
+    var nom = tr.dataset.nom;
+    choisir(nom);
+    var k = document.getElementById("ct-rangs");
+    if (!k || k.contains(document.activeElement)) return;
+    var memes = k.querySelectorAll("tr[data-nom]");
+    for (var i = 0; i < memes.length; i++) if (memes[i].dataset.nom === nom) { memes[i].focus(); break; }
   }
   function brancherSurvol(cote) {
     cote.querySelectorAll("tr[data-nom]").forEach(function (tr) {
@@ -1939,12 +1998,12 @@
     var mini = vals.length ? Math.min.apply(null, vals) : 0;
     var maxi = vals.length ? Math.max.apply(null, vals) : 1;
     var t = "<h3>Classement des " + zones().length + " " + motZone(true) + "</h3>" +
-      '<div class="ct-scroll"><table class="ct-tbl"><tbody id="ct-rangs">';
+      '<div class="ct-scroll"><table class="ct-tbl" aria-label="Classement, ' + esc(ind.nom || "") + '"><tbody id="ct-rangs">';
     tri.forEach(function (c, idx) {
       var v = c.i[champ];
       var part = v === undefined ? 0 : Math.max(2, 100 * (v - mini) / (maxi - mini || 1));
-      t += '<tr data-nom="' + esc(c.nom) + '"><td class="n muted" style="width:26px">' +
-        (v === undefined ? "" : idx + 1) + "</td><td>" + esc(c.nom) +
+      t += '<tr tabindex="0" data-nom="' + esc(c.nom) + '"><td class="n muted" style="width:26px">' +
+        (v === undefined ? "" : idx + 1) + '</td><td role="rowheader">' + esc(c.nom) +
         '</td><td class="n">' + nf(v, ind.fmt) + '</td><td style="width:64px"><div class="ct-jauge"><i style="width:' +
         part.toFixed(1) + "%;background:" + (v === undefined ? SANS : couleurDe(v, c)) +
         '"></i></div></td></tr>';
@@ -1954,6 +2013,7 @@
     cote.innerHTML = t;
     cote.querySelectorAll("tr[data-nom]").forEach(function (tr) {
       tr.addEventListener("click", function () { choisir(tr.dataset.nom); });
+      tr.addEventListener("keydown", function (e) { toucheLigne(e, tr); });
       if (selection) tr.classList.toggle("on", tr.dataset.nom === selection);
     });
     brancherSurvol(cote);
@@ -2251,7 +2311,10 @@
       'cadrage : ce qui change d\'une carte à l\'autre vient de l\'indicateur, pas du ' +
       'dessin. Survolez une commune, elle s\'éclaire des deux côtés. Deux cartes qui se ' +
       'ressemblent disent que les deux mesures vont ensemble dans le pays, pas que l\'une ' +
-      'cause l\'autre.</p>';
+      'cause l\'autre.</p>' +
+      // Deux petites cartes côte à côte : le cartouche de Leaflet y mangerait
+      // un quart de la hauteur. Le crédit du fond s'écrit donc ici, une fois.
+      '<p class="hint ct-credit-fond">' + FOND_CREDIT + "</p>";
 
     [0, 1].forEach(function (i) {
       var m = L.map("ct-carte-" + i, {
@@ -2787,6 +2850,19 @@
     poserFormes();
   }
 
+  // Un autre onglet peut demander une commune : « Trouver ma commune » ouvre
+  // ici la fiche de celle qu'on vient de regarder. La demande attend que la
+  // carte soit prête.
+  var demandee = null;
+  function servirDemande() {
+    if (!demandee || !map || !kb) return;
+    var nom = demandee;
+    demandee = null;
+    if (estFrontalier() || mode !== "carte") return;
+    if (zones().some(function (x) { return x.nom === nom; })) choisir(nom);
+  }
+  window.CARTES = { montrer: function (nom) { demandee = nom; setTimeout(servirDemande, 200); } };
+
   function init() {
     if (demarre) return;
     demarre = true;
@@ -2805,6 +2881,7 @@
       setTimeout(function () {
         map.invalidateSize();
         if (cadreTotal) map.fitBounds(cadreTotal, { padding: [8, 8] });
+        servirDemande();
       }, 120);
     });
   }

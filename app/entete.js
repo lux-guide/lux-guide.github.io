@@ -31,9 +31,13 @@
     { id: "guide", libelle: "Guide d'installation", items: [
       { panneau: "fiches", nom: "Fiches pratiques", aide: "Chaque fiche est autonome, avec ses sources officielles" },
       { panneau: "parcours", nom: "Parcours d'installation", aide: "Les démarches dans l'ordre, celles qui conditionnent les autres d'abord" },
-      { panneau: "faq", nom: "Questions et réponses", aide: "Toutes les questions recensées, chaque réponse adossée à une fiche" }
+      { panneau: "faq", nom: "Questions et réponses", aide: "Toutes les questions recensées, chaque réponse adossée à une fiche" },
+      // En dernier, et discret : on y vient pour vérifier d'où sort un chiffre,
+      // pas pour s'installer.
+      { panneau: "donnees", nom: "Données publiques", aide: "Tous les jeux de données derrière le site, avec leur source et leur licence" }
     ] },
     { id: "budget", libelle: "Budget", items: [
+      { panneau: "budget", nom: "Mon budget", aide: "Du salaire brut au reste à vivre, dans la commune de votre choix" },
       { panneau: "simulateur", nom: "Simulateur", aide: "Salaire net, capacité d'emprunt, classe d'impôt" },
       { panneau: "comparateur", nom: "Comparateur", aide: "Habitation, auto, mobile et électricité, critère par critère" },
       { panneau: "avantages", nom: "Économies et avantages fiscaux", aide: "Ce que l'État rend ou ne prélève pas, et s'il faut le demander" },
@@ -42,6 +46,8 @@
       { rubrique: "epargne", page: "prevoyance/", nom: "Épargne et retraite", aide: "La déduction 111bis et les autres postes, chiffrée sur votre situation" }
     ] },
     { id: "lieu", libelle: "Où vivre", items: [
+      { panneau: "trouver", nom: "Trouver ma commune", aide: "Votre budget, votre travail, vos critères : les cent communes classées" },
+      { panneau: "portrait", nom: "Comprendre une commune", aide: "Le portrait de chaque commune en phrases, et la recherche par critères" },
       { panneau: "carte", nom: "Comparer des logements", aide: "Écoles, crèches et transports autour de chaque adresse" },
       { panneau: "lignes", nom: "Bus, tram et train", aide: "Les arrêts d'où l'on rejoint le travail sans changement" },
       { panneau: "cartes", nom: "Les communes, chiffre par chiffre", aide: "Loyers, salaires, écoles et nationalités, au Luxembourg et chez les trois voisins" },
@@ -58,12 +64,18 @@
     '<span class="mark" aria-hidden="true">' +
     '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" focusable="false">' +
     '<circle cx="12" cy="12" r="9"/><path d="M15.6 8.4 13.4 13.4 8.4 15.6 10.6 10.6z" fill="currentColor"/></svg></span>' +
-    '<span class="brand-lock"><span class="brand-txt">Vivre</span><span class="brand-desc">au Luxembourg</span></span>';
+    // L'espace entre les deux mots : sans lui le texte du bouton se lisait
+    // « Vivreau Luxembourg » et ne correspondait plus a son nom accessible.
+    '<span class="brand-lock"><span class="brand-txt">Vivre</span> <span class="brand-desc">au Luxembourg</span></span>';
 
   var ENGRENAGE =
     '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true">' +
     '<circle cx="12" cy="12" r="3.1"/>' +
     '<path d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-1.87-.34 1.7 1.7 0 0 0-1 1.56V21a2 2 0 1 1-4 0v-.11a1.7 1.7 0 0 0-1.1-1.56 1.7 1.7 0 0 0-1.87.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.7 1.7 0 0 0 4.6 15a1.7 1.7 0 0 0-1.56-1H3a2 2 0 1 1 0-4h.11a1.7 1.7 0 0 0 1.56-1.1 1.7 1.7 0 0 0-.34-1.87l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.7 1.7 0 0 0 9 4.6h.08A1.7 1.7 0 0 0 10.13 3V3a2 2 0 1 1 4 0v.11a1.7 1.7 0 0 0 1.05 1.56 1.7 1.7 0 0 0 1.87-.34l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.7 1.7 0 0 0 19.4 9v.08a1.7 1.7 0 0 0 1.56 1.05H21a2 2 0 1 1 0 4h-.11a1.7 1.7 0 0 0-1.49 1z"/></svg>';
+
+  var LOUPE =
+    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true">' +
+    '<circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg>';
 
   var entete = document.getElementById("entete");
   if (!entete) return;
@@ -113,7 +125,9 @@
       f.items.map(item).join("") + "</div></div>";
   }
 
-  var h = '<div class="top-in">';
+  // Le lien d'evitement : premier arret de la tabulation, il saute la barre et
+  // ses menus. Invisible tant qu'il n'a pas le focus (entete.css).
+  var h = '<a class="evitement" href="#contenu">Aller au contenu</a><div class="top-in">';
   h += guide
     ? '<button class="brand" id="brand" title="Vivre au Luxembourg. Revenir à l\'accueil" aria-label="Vivre au Luxembourg, revenir à l\'accueil">'
     : '<a class="brand" href="' + esc(racine) + '" title="Vivre au Luxembourg. Revenir à l\'accueil" aria-label="Vivre au Luxembourg, revenir à l\'accueil">';
@@ -138,6 +152,16 @@
   h += "</nav>";
 
   h += '<div class="top-outils">';
+  // La recherche universelle (app/palette.js, qui écoute ce bouton). Un bouton
+  // sur toutes les pages : le raccourci clavier ne se devine pas, et un
+  // téléphone n'a pas de clavier. Le raccourci s'écrit à côté de la loupe sur
+  // grand écran, avec la touche du système.
+  var MAC = /Mac|iPhone|iPad|iPod/.test(navigator.platform || "");
+  h += '<button type="button" id="palette-btn" class="outil outil-chercher" aria-haspopup="dialog" aria-keyshortcuts="' +
+    (MAC ? "Meta+K" : "Control+K") + '" title="Rechercher dans tout le site" aria-label="Rechercher dans tout le site, ' +
+    // Le raccourci affiche fait partie du nom : qui dicte « Ctrl K » le trouve.
+    (MAC ? "\u2318 K" : "Ctrl K") + '">' +
+    LOUPE + '<kbd aria-hidden="true">' + (MAC ? "\u2318 K" : "Ctrl K") + "</kbd></button>";
   h += guide
     ? '<button id="admin-btn" class="outil" data-panel="admin" title="Paramètres" aria-label="Paramètres">' + ENGRENAGE + "</button>"
     : '<a class="outil" href="' + esc(racine) + '#admin" title="Paramètres" aria-label="Paramètres">' + ENGRENAGE + "</a>";
@@ -145,6 +169,40 @@
   entete.innerHTML = h;
 
   // ---------- Le comportement ----------
+
+  // Le lien d'evitement pose le focus sur <main>. Son ancre n'est pas suivie :
+  // le guide lit l'ancre de l'adresse comme un nom de panneau.
+  var evitement = entete.querySelector(".evitement");
+  if (evitement) evitement.addEventListener("click", function (e) {
+    var m = document.querySelector("main");
+    if (!m) return;
+    e.preventDefault();
+    m.setAttribute("tabindex", "-1");
+    m.focus({ preventScroll: true });
+    window.scrollTo(0, 0);
+  });
+
+  // Les annonces pour lecteur d'ecran : une seule zone discrete pour tout le
+  // site. Un compte de resultats qui change a l'ecran ne se voit pas sans les
+  // yeux. La zone attend la fin de la frappe et ne dit que la phrase donnee,
+  // jamais le contenu. zone : si elle est fournie, l'annonce ne part que si
+  // le focus s'y trouve, pour ne rien dire d'un calcul fait hors de vue.
+  var voix = document.createElement("div");
+  voix.id = "annonce";
+  voix.className = "annonce-sr";
+  voix.setAttribute("role", "status");
+  voix.setAttribute("aria-live", "polite");
+  document.body.appendChild(voix);
+  var attenteVoix = null;
+  window.annoncer = function (texte, zone) {
+    if (zone && !(document.activeElement && zone.contains(document.activeElement))) return;
+    window.clearTimeout(attenteVoix);
+    attenteVoix = window.setTimeout(function () {
+      // Vide puis ecrit : deux fois la meme phrase doivent se dire deux fois.
+      voix.textContent = "";
+      window.setTimeout(function () { voix.textContent = String(texte); }, 40);
+    }, 650);
+  };
 
   var nav = entete.querySelector("nav.tabs");
   function $$(sel, ctx) { return Array.prototype.slice.call((ctx || entete).querySelectorAll(sel)); }
@@ -254,5 +312,7 @@
   majDefilement();
   window.addEventListener("load", majDefilement);
 
-  window.Entete = { nav: nav, fermerMenus: fermerMenus, majDefilement: majDefilement };
+  // familles : la recherche universelle lit les outils ici, pour ne pas en
+  // tenir une seconde liste.
+  window.Entete = { nav: nav, fermerMenus: fermerMenus, majDefilement: majDefilement, familles: FAMILLES };
 })();

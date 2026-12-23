@@ -77,8 +77,11 @@
       "  text-decoration:underline;text-decoration-style:dotted;text-underline-offset:3px}",
       ".lg-arr:hover{text-decoration-style:solid}",
       ".lg-epingle{filter:drop-shadow(0 2px 3px rgba(0,0,0,.35))}",
+      // Le fond suit le theme comme le texte : sur le blanc de Leaflet, le
+      // texte clair du theme sombre ne se lisait pas.
       ".leaflet-tooltip.lg-etq{font-size:12.5px;line-height:1.5;padding:4px 8px;border:1px solid #0e7a5f;",
-      "  color:var(--text,#0b0f16);box-shadow:0 1px 4px rgba(11,15,22,.2)}",
+      "  background:var(--surface,#fff);color:var(--text,#0b0f16);box-shadow:0 1px 4px rgba(11,15,22,.2)}",
+      ".leaflet-tooltip.lg-etq::before{display:none}",
       ".leaflet-tooltip.lg-etq .lg-badge{font-size:11px;min-width:0;padding:0 5px}",
       ".lg-curseurs{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));margin-top:14px}",
       ".lg-curseurs output{font-weight:600;color:var(--accent,#1d4ed8)}",
@@ -87,7 +90,21 @@
       "  background:rgba(11,15,22,.42);color:#fff;font-size:15px;font-weight:600;z-index:600;",
       "  opacity:0;pointer-events:none;transition:opacity .18s;border-radius:var(--r-m,14px)}",
       ".lg-aide.on{opacity:1}",
-      "@media(max-width:760px){#lignes-map{height:min(52vh,380px)}}"
+      "@media(max-width:760px){#lignes-map{height:min(52vh,380px)}}",
+      // Le temps de trajet garde la couleur de sa tranche, celle des points
+      // de la carte. En sombre elle s'eclaircit : le rouge fonce des trajets
+      // de plus de 45 minutes tombait a 2 de contraste sur le fond.
+      ".lg-t{color:var(--c);font-weight:700}",
+      ":root[data-theme=dark] .lg-t{color:color-mix(in srgb,var(--c) 55%,#fff)}",
+      "@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .lg-t{",
+      "  color:color-mix(in srgb,var(--c) 55%,#fff)}}",
+      // Au doigt, 44 px pour le bouton de la carte et les curseurs, et une
+      // case a cocher que l'on ne rate pas dans le tableau des lignes.
+      "@media(pointer:coarse),(max-width:760px){",
+      "  .lg-btn{min-height:44px;padding:0 14px;display:inline-flex;align-items:center}",
+      "  .lg-curseurs input[type=range]{min-height:44px}",
+      "  .lg-tbl input[type=checkbox]{width:24px;height:24px;margin:8px 4px 8px 0}",
+      "  .lg-filtre{min-height:44px}}"
     ].join("");
     document.head.appendChild(s);
   }
@@ -535,7 +552,7 @@
     arrets.forEach(function (r) {
       var s = S[r.id];
       h += '<tr data-arret="' + r.id + '" data-n="' + esc(norm(s[0])) + '"><td>' + esc(s[0]) +
-        '</td><td class="n" style="color:' + bande(r.best / 60) + ';font-weight:700">' +
+        '</td><td class="n lg-t" style="--c:' + bande(r.best / 60) + '">' +
         Math.round(r.best / 60) + ' min</td><td class="n">' + r.nb + "</td><td>" +
         Object.keys(r.lines).sort(function (a, b) { return r.lines[a].t - r.lines[b].t; })
           .map(badge).join(" ") + "</td></tr>";
@@ -660,7 +677,7 @@
 
     L.tileLayer("https://wmts{s}.geoportail.lu/opendata/wmts/topomap/GLOBAL_WEBMERCATOR/{z}/{x}/{y}.png", {
       subdomains: "1234", maxZoom: 19, updateWhenZooming: false, updateWhenIdle: true, keepBuffer: 3,
-      attribution: "Fond de carte : Administration du cadastre et de la topographie, geoportail.lu"
+      attribution: 'Fond de carte : <a href="https://www.geoportail.lu/" target="_blank" rel="noopener">Administration du cadastre et de la topographie</a>, geoportail.lu'
     }).addTo(map);
     coucheArrets = L.layerGroup().addTo(map);
     coucheDest = L.layerGroup().addTo(map);
@@ -695,12 +712,51 @@
       (logements.length > 1 ? "s" : "") + " sur la carte";
   }
 
+  // La base vient d'un fichier GTFS dont le nom porte la période de validité,
+  // « gtfs-AAAAMMJJ-AAAAMMJJ.zip ». Passé le dernier jour, les horaires
+  // affichés sont ceux d'une période finie : l'onglet doit le dire en tête,
+  // plutôt que de laisser croire qu'ils sont ceux d'aujourd'hui. Avant cette
+  // date, rien ne s'affiche. Rend la date de fin, ou null si le nom ne la
+  // porte pas.
+  var MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
+  function finPeriode(source) {
+    var m = /(\d{4})(\d{2})(\d{2})\D+(\d{4})(\d{2})(\d{2})/.exec(String(source || ""));
+    if (!m) return null;
+    var a = +m[4], mo = +m[5], j = +m[6];
+    if (mo < 1 || mo > 12 || j < 1 || j > 31) return null;
+    return { nombre: a * 10000 + mo * 100 + j, texte: (j === 1 ? "1er" : j) + " " + MOIS[mo - 1] + " " + a };
+  }
+
+  function avisPeriode() {
+    var p = document.getElementById(PANEL), meta = window.LIGNES && window.LIGNES.meta;
+    if (!p || !meta || document.getElementById("lg-perime")) return;
+    var fin = finPeriode(meta.source);
+    if (!fin) return;
+    // Le jour de fin est encore dans la période : on compare des dates
+    // locales, sans heure.
+    var d = new Date(), auj = d.getFullYear() * 10000 + (d.getMonth() + 1) * 100 + d.getDate();
+    if (auj <= fin.nombre) return;
+    var n = document.createElement("div");
+    n.id = "lg-perime";
+    n.className = "notice";
+    n.setAttribute("role", "note");
+    n.innerHTML = "<strong>Les horaires affichés ici viennent d'une période qui s'est terminée le " + fin.texte + ".</strong> " +
+      "Les lignes et les arrêts changent peu d'une période à l'autre, mais les heures de passage et les temps de trajet ont pu changer. " +
+      'Avant de vous décider, vérifiez votre trajet sur <a href="https://www.mobiliteit.lu/" target="_blank" rel="noopener">mobiliteit.lu, le planificateur officiel</a>. ' +
+      'Les horaires en vigueur sont publiés dans <a href="https://data.public.lu/fr/datasets/horaires-et-arrets-des-transport-publics-gtfs/" target="_blank" rel="noopener">le jeu de données GTFS national</a>.';
+    var ancre = p.querySelector(".lead");
+    if (ancre && ancre.parentNode === p) p.insertBefore(n, ancre.nextSibling);
+    else p.insertBefore(n, p.firstChild);
+  }
+
   function init() {
     if (demarre) return;
     demarre = true;
     injecterStyle();
     message("Chargement de la carte et des lignes…");
     chargerTout(function () {
+      // Avant la carte : l'avis de période finie ne dépend pas de Leaflet.
+      avisPeriode();
       if (!window.L || !window.LIGNES) return;
       var m = window.LIGNES.meta;
       var p = document.getElementById("lg-source");
@@ -709,6 +765,8 @@
           " (un mardi ordinaire), " + m.n_stops + " arrêts et " + m.n_routes +
           " lignes, bus RGTR et AVL, tram et trains CFL. Base construite le " + m.construit +
           ". Temps de trajet médians, sans le temps d'attente.";
+        var fin = finPeriode(m.source);
+        if (fin) p.textContent += " Période couverte par ce fichier : jusqu'au " + fin.texte + ".";
       }
       creerCarte();
       $("#lg-chercher").addEventListener("click", function () { chercher(true); });
