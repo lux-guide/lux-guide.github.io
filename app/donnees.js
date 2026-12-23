@@ -740,7 +740,16 @@
   function compter(i) {
     if (i >= BASES.length) { lirePhotos(); return; }
     var b = BASES[i];
-    function suite() { rendreListe(); compter(i + 1); }
+    // Entre deux bases, seule la bande des chiffres se remet à jour : refaire
+    // toute la liste à chaque base reconstruisait sept fois plus de mille
+    // nœuds, trois saccades de plus de 100 ms sur un téléphone. La liste
+    // entière est refaite une seule fois, à la fin (lirePhotos).
+    function suite() {
+      var bande = document.getElementById("dn-chiffres");
+      if (bande) bande.innerHTML = chiffres(); else rendreListe();
+      // Laisser la main à l'écran avant d'analyser la base suivante.
+      setTimeout(function () { compter(i + 1); }, 30);
+    }
     if (window[b[0]]) { compter(i + 1); return; }
     if (b[2] && econome()) { compter(i + 1); return; }
     var s = document.createElement("script");
