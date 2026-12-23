@@ -117,7 +117,8 @@
     ["luxguide.trouver.v1", "Vos critères dans l'onglet Trouver ma commune"],
     ["luxguide.budget.v1", "Les montants saisis dans l'onglet Mon budget"],
     ["luxguide.portrait.v1", "La commune et les critères choisis dans l'onglet Comprendre une commune"],
-    ["luxguide.palette.v1", "Les derniers résultats ouverts depuis la recherche"]
+    ["luxguide.palette.v1", "Les derniers résultats ouverts depuis la recherche"],
+    ["luxguide.chemin.v1", "La situation choisie sur l'accueil et les étapes déjà ouvertes"]
   ];
 
   function chargerTout() {
@@ -373,6 +374,8 @@
     }
     // #portrait/Mersch : le panneau s'ouvre, app/portrait.js lit le nom.
     if (h.indexOf("portrait/") === 0) { ouvrir("portrait", true); return; }
+    // #accueil/chemin/2 : l'accueil s'ouvre, app/chemins.js lit le numéro.
+    if (h.indexOf("accueil/") === 0) { ouvrir("accueil", true); return; }
     if (h.indexOf("simulateur/") === 0) {
       ouvrir("simulateur", true);
       choisirVueSim(h.slice(11), true);
