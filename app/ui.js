@@ -250,6 +250,7 @@
     ["luxguide.trouver.v1", "Vos critères dans l'onglet Trouver ma commune"],
     ["luxguide.budget.v1", "Les montants saisis dans l'onglet Mon budget"],
     ["luxguide.portrait.v1", "La commune et les critères choisis dans l'onglet Comprendre une commune"],
+    ["luxguide.selection.v1", "Votre sélection de communes, cinq au plus, partagée entre les outils"],
     ["luxguide.palette.v1", "Les derniers résultats ouverts depuis la recherche"],
     ["luxguide.chemin.v1", "La situation choisie sur l'accueil et les étapes déjà ouvertes"]
   ];

@@ -496,7 +496,7 @@ publiés pour 35 communes seulement, prix annoncés et non signés.
 
 Le site a quarante-huit chiffres par commune, mais un chiffre seul ne dit rien à qui arrive.
 `app/portrait.js` (panneau `portrait`, lien direct `#portrait/<nom>`, `#portrait/Luxembourg/<quartier>`,
-`#portrait/chercher` et `#portrait/comparer/<A>/<B>`) les met en phrases, en module autonome, sur `cartes/communes_kb.js`, puis,
+`#portrait/chercher`, `#portrait/comparer/<A>/<B>` et `#portrait/comparer-quartiers/<A>/<B>`) les met en phrases, en module autonome, sur `cartes/communes_kb.js`, puis,
 chargées après le premier affichage, `cartes/ecoles_kb.js` et `lignes/lignes_kb.js`.
 
 1. **Le portrait** : huit paragraphes écrits par le code (population, âges et nationalités, coût du
@@ -567,11 +567,30 @@ chargées après le premier affichage, `cartes/ecoles_kb.js` et `lignes/lignes_k
    (`@media print`, actif quand la classe `pt-imprime` est sur `<html>`, c'est-à-dire tant que le
    panneau est ouvert) : ni barre, ni boutons, ni bulle de l'assistant, noir sur blanc quel que soit
    le thème, texte sur deux colonnes, aucun paragraphe coupé entre deux pages, la carte et le profil
-   gardés, chaque « i » remplacé par un numéro qui renvoie à la liste des sources en pied. Trois
-   pages A4 pour un portrait, quatre pour une comparaison. « Copier le lien » passe par
+   gardés, chaque « i » remplacé par un numéro qui renvoie à la liste des sources en pied, sur trois
+   colonnes serrées. Deux pages A4 pour un portrait, trois pour une comparaison de deux ou trois
+   communes, deux pour une comparaison de quartiers (mesuré au 23 décembre 2026 sur Mersch,
+   Luxembourg, Wiltz et Mersch / Strassen / Luxembourg ; le portrait de Luxembourg avec un
+   quartier ouvert en fait trois). Le corps est à 9 points dans un portrait, 8,6 dans une
+   comparaison. Les marges sont fixées par une page nommée (`@page portrait`, 11 à 12 mm) : sans
+   elles chaque navigateur met les siennes et le compte de pages ne vaut rien ; la page nommée ne
+   touche pas l'impression des autres onglets. « Comment lire » ne garde sur le papier que ce qui
+   vaut pour la page imprimée : les bandes pour un portrait, les règles d'écart pour une
+   comparaison. « Copier le lien » passe par
    `navigator.clipboard`, avec en secours un champ où le lien est sélectionné ; la confirmation est
    écrite dans une zone `aria-live`. Le titre de l'onglet du navigateur suit la commune lue et
    revient à celui du site quand on quitte le panneau.
+
+10. **Comparer deux ou trois quartiers de la capitale** (`#portrait/comparer-quartiers/<A>/<B>`,
+   troisième quartier facultatif) : les mêmes règles de phrase que pour les communes, sur les
+   seuls chiffres que la base publie par quartier (`CMPQ_THEMES` : population, âge médian, moins
+   de 15 ans, 65 ans et plus, résidents étrangers, nationalités présentes, loyer et prix annoncés,
+   arrêts et lignes comptés par le site dans le contour). Aucun chiffre de la commune n'y est
+   repris : un salaire médian « du quartier » serait celui de toute la ville, et la page le dit.
+   Les rangs se comptent parmi les 24 quartiers. Un quartier se nomme avec son mot devant, « dans
+   le quartier Gare », jamais « à Gare ». On y entre depuis le portrait d'un quartier (« Comparer
+   avec un autre quartier ») et depuis le classement des quartiers, où deux ou trois cases cochées
+   ouvrent la comparaison ; trois listes en tête de page changent les quartiers comparés.
 
 Ce que le module refuse : tout jugement que le chiffre ne porte pas (jamais « agréable », « sûr »,
 « recherché »), toute estimation d'un chiffre absent (« non publié pour cette commune », ou la
@@ -582,7 +601,52 @@ La bande de profil place le losange selon le rang et non selon la valeur, parce 
 Depuis un portrait : les cinq communes au profil proche (`window.TROUVER.semblables`), et les
 renvois vers Trouver ma commune, Mon budget (le champ de commune y est rempli), les lignes, la carte
 chiffrée (`window.CARTES.montrer`) et la comparaison d'adresses. La recherche du site (`Ctrl K`)
-ouvre désormais le portrait d'une commune en première action.
+ouvre désormais le portrait d'une commune en première action. Le titre d'un portrait porte le
+bouton « Garder », et chaque résultat de la recherche par critères aussi : voir « Ma sélection de
+communes ».
+
+## Ma sélection de communes
+
+On repère une commune dans « Trouver ma commune », on la relit dans son portrait, on la chiffre
+dans « Mon budget », et à chaque outil il fallait la rechoisir. `app/selection.js` est la mémoire
+commune : une liste de cinq noms au plus, dans l'ordre où ils ont été gardés.
+
+1. **Le module** : `window.SELECTION = { liste(), contient(nom), basculer(nom), retirer(nom),
+   vider(), max, surChangement(fn) }`, plus `bouton(nom)` (le HTML du bouton), `poser()` (la barre)
+   et `dAbord(noms)` (une liste coupée en « ma sélection » puis « les autres »). La liste est gardée
+   sous `luxguide.selection.v1`, relue du navigateur à chaque appel et jamais tenue en mémoire :
+   « Mes données » la liste et l'efface comme le reste. Une valeur abîmée, trop longue ou qui nomme
+   une commune inconnue de `cartes/communes_kb.js` est réécrite propre sans rien dire. Chaque
+   changement émet `luxguide:selection` sur `window` ; un autre onglet du navigateur le reçoit par
+   l'événement `storage`. Le module est le premier du chargeur différé de `index.html`.
+2. **Le bouton « Garder » / « Gardée »** : le même composant partout, un marque-page vide ou plein,
+   le mot, et `aria-pressed`. Sur chaque ligne du classement de « Trouver ma commune » et dans la
+   ligne dépliée, sous le titre d'un portrait, sur chaque résultat de la recherche par critères,
+   dans la fiche d'une commune de la carte chiffrée, et sur les lignes de communes de la recherche
+   du site (au clic, ou `Ctrl Entrée` sur la ligne active : la recherche reste ouverte). Le clic est
+   écouté une fois, sur le document : un module qui pose le bouton n'a rien à brancher, et les
+   boutons changent d'état sur place, sans redessin, pour que le focus reste où il est. 44 pixels
+   au doigt. La sélection pleine, le bouton répond « Cinq communes au plus : retirez-en une » dans
+   une bulle posée sous lui, lue aussi par un lecteur d'écran.
+3. **La barre** : en haut de « Trouver ma commune », de « Comprendre une commune » (toutes ses vues)
+   et de « Mon budget », dès qu'une commune est gardée. Une puce par commune (le nom ouvre son
+   portrait, la croix la retire), puis « Comparer », « Les voir sur la carte » et « Vider ». Avec
+   deux ou trois communes, « Comparer » ouvre `#portrait/comparer/…`. Avec quatre ou cinq, le bouton
+   déplie un choix : la comparaison n'en prend que trois, les trois premières sont cochées, on les
+   change avant de comparer. « Les voir sur la carte » verse la sélection dans le panier de la vue
+   « Comparer des communes » de la carte chiffrée (`window.CARTES.comparer`). Ce panier reste celui
+   de son onglet : dix zones, quartiers et communes voisines compris, jamais enregistré. La
+   sélection le remplit à la demande, elle ne le remplace pas et n'en reçoit rien.
+4. **Dans les listes** : partout où l'on choisit une commune (le champ de « Mon budget » et ses
+   trois listes « ailleurs », le champ du portrait, les trois champs de la comparaison,
+   « Comparer avec… »), les communes gardées viennent d'abord, sous « Ma sélection ». Le lieu de
+   travail de « Trouver ma commune » n'est pas concerné : ce n'est pas une commune où l'on cherche
+   à vivre. Dans « Mon budget », « Le même budget ailleurs » propose d'abord les communes gardées
+   dont le loyer est publié, puis les voisines de profil, et sa légende le dit.
+5. **Sur les cartes** de « Trouver ma commune » et du portrait (portrait, comparaison, recherche) :
+   le contour des communes gardées est repassé en épais et un marque-page est posé en leur centre,
+   avec une ligne de légende. Ni l'un ni l'autre n'est une teinte : la couleur dit déjà la note,
+   ou la commune choisie.
 
 ## Mon budget
 
@@ -612,6 +676,7 @@ les communes pour le loyer, les avantages pour le reste, et l'addition restait �
 5. **Le loyer face au net** : la part, la règle du tiers que demandent souvent les bailleurs,
    et le renvoi vers la subvention de loyer quand le loyer dépasse le quart du net.
 6. **Le même budget ailleurs** : trois communes, où seul le loyer change. Proposées d'abord,
+   les communes gardées dans « Ma sélection » dont le loyer est publié, puis
    les communes au profil le plus proche (`window.TROUVER.semblables`, exposé par
    `app/trouver.js`) dont le loyer est publié ; chacune se remplace par une liste.
 
@@ -981,7 +1046,8 @@ lux_guide/
     guide.css           styles de ces fiches
     communaute.js       astuces de la communauté, autonome, une entrée par fiche
     trouver.js          Trouver ma commune : critères pondérés, classement, carte SVG
-    portrait.js         Comprendre une commune : le portrait en phrases, les quartiers de la capitale, la recherche par critères, la comparaison de deux ou trois communes, l'impression
+    portrait.js         Comprendre une commune : le portrait en phrases, les quartiers de la capitale, la recherche par critères, la comparaison de deux ou trois communes ou quartiers, l'impression
+    selection.js        Ma sélection de communes : cinq communes gardées, le bouton « Garder », la barre commune aux outils
     budget.js           Mon budget : du brut au reste à vivre dans une commune, le net du simulateur et le loyer annoncé
     donnees.js          Données publiques : chaque jeu de données du site, son producteur, sa licence, son millésime, l'outil qui s'en sert
     risques.js          cartes officielles (crues, bruit, projets) sur la carte des logements

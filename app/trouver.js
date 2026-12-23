@@ -67,6 +67,9 @@
   var PROFIL = ["sal_med", "dens", "pct_etr", "age_median", "part_maisons", "taille_menage", "prix_maison_m2"];
 
   var kb = null, demarre = false, ouverte = null, toutes = false;
+  // Le dernier classement calculé : la carte se redessine seule quand la
+  // sélection de communes change, sans refaire la liste ni déplacer le focus.
+  var dernier = null;
   var etat = { projet: "louer", budget: 0, ecarter: true, travail: "Luxembourg",
                poids: { cout: 3, travail: 2, classes: 0, enfants: 0, calme: 0, ville: 0, international: 0, maisons: 0, emploi: 0 } };
 
@@ -284,6 +287,11 @@
     });
   }
 
+  // Les communes gardées dans « Ma sélection » (app/selection.js). Le module
+  // est chargé avant celui-ci ; s'il manquait, l'onglet marche sans lui.
+  function gardees() { return window.SELECTION ? window.SELECTION.liste() : []; }
+  function boutonGarder(nom, compact) { return window.SELECTION ? window.SELECTION.bouton(nom, { compact: compact }) : ""; }
+
   function teinte(note) {
     if (note === null) return "var(--surface-2)";
     return "var(--tr-r" + Math.min(CLASSES - 1, Math.floor(note / (100 / CLASSES))) + ")";
@@ -301,6 +309,15 @@
         "<title>" + esc(l.c.nom) + (l.note === null ? "" : ", note " + Math.round(l.note)) +
         (gris ? ", au-dessus du budget" : "") + "</title></path>";
     });
+    // Les communes de la sélection : leur contour est repassé par-dessus, plus
+    // épais, et un marque-page est posé en leur centre. Le trait et la marque
+    // le disent, pas une teinte : la couleur porte déjà la note.
+    var sel = gardees();
+    res.lignes.forEach(function (l) {
+      if (sel.indexOf(l.c.nom) < 0) return;
+      h += '<path class="tr-garde" d="' + traces[l.i] + '"/><path class="tr-garde-m" transform="translate(' + cadre.x(l.c.c[1]).toFixed(1) + " " +
+        cadre.y(l.c.c[0]).toFixed(1) + ')" d="M-4 -5.5h8v11l-4-3.1-4 3.1z"><title>' + esc(l.c.nom) + ", dans votre sélection</title></path>";
+    });
     if (lieu && etat.poids.travail > 0) {
       h += '<circle class="tr-lieu" cx="' + cadre.x(lieu.c[1]).toFixed(1) + '" cy="' + cadre.y(lieu.c[0]).toFixed(1) +
         '" r="5"><title>Lieu de travail : ' + esc(lieu.nom) + "</title></circle>";
@@ -316,6 +333,11 @@
     h += "</div><div class=\"tr-bornes\"><span>Moins adaptée</span><span>Plus adaptée</span></div></div>";
     if (lieu && etat.poids.travail > 0) {
       h += '<p class="tr-cle-lieu"><i></i>Lieu de travail : ' + esc(lieu.nom) + "</p>";
+    }
+    var sel = gardees();
+    if (sel.length) {
+      h += '<p class="tr-cle-lieu tr-cle-garde"><svg viewBox="-7 -8 14 16" width="14" height="16" aria-hidden="true"><path d="M-4 -5.5h8v11l-4-3.1-4 3.1z"/></svg>' +
+        "Dans ma sélection : contour épais et marque-page (" + sel.length + ")</p>";
     }
     return h + "</div>";
   }
@@ -361,7 +383,8 @@
             (v !== undefined && v !== null ? "<span>" + nf(v, d.fmt) + "</span>" : "") + "</button>";
         }).join("") + "</div></div>";
     }
-    h += '<p class="tr-actions">' +
+    h += '<p class="tr-actions">' + boutonGarder(l.c.nom, false) +
+      '<button type="button" class="btn ghost petit" data-portrait="' + esc(l.c.nom) + '">Lire son portrait</button>' +
       '<button type="button" class="btn ghost petit" data-fiche="' + esc(l.c.nom) + '">Tous ses chiffres sur la carte</button>' +
       '<button type="button" class="btn ghost petit" data-aller="lignes">Les arrêts qui mènent au travail sans changement</button>' +
       '<button type="button" class="btn ghost petit" data-aller="carte">Comparer des adresses précises</button></p>';
@@ -373,7 +396,9 @@
     // Trois étages lisibles d'un coup d'oeil : le nom, puis le canton en
     // gris, puis les chiffres des critères retenus, chacun dans sa pastille.
     var chiffres = res.actifs.slice(0, 3).map(function (cr) { return "<em>" + esc(valeurLisible(cr, l, res.m)) + "</em>"; }).join("");
-    var h = '<li class="tr-ligne' + (ouvert ? " on" : "") + '" data-nom="' + esc(l.c.nom) + '">' +
+    // Le bouton « Garder » est à côté du bouton qui déplie, pas dedans : un
+    // bouton dans un bouton ne se lit ni au clavier ni au lecteur d'écran.
+    var h = '<li class="tr-ligne' + (ouvert ? " on" : "") + '" data-nom="' + esc(l.c.nom) + '"><div class="tr-rangee">' +
       '<button type="button" class="tr-tete" aria-expanded="' + (ouvert ? "true" : "false") + '">' +
       '<span class="tr-rang">' + rang + "</span>" +
       '<span class="tr-nom"><b>' + esc(l.c.nom) + '</b><i class="tr-canton">Canton de ' + esc(l.c.canton) + "</i>" +
@@ -382,7 +407,7 @@
       (l.hors ? '<i class="tr-manque">Au-dessus du budget : ' + esc(nf(l.budget, "eur")) + "</i>" : "") + "</span>" +
       '<span class="tr-score"><b>' + Math.round(l.note) + '</b><span class="tr-jauge"><i style="width:' + Math.round(l.note) + '%"></i></span></span>' +
       '<span class="tr-chevron" aria-hidden="true"></span>' +
-      "</button>" + (ouvert ? detail(l, res) : "") + "</li>";
+      "</button>" + boutonGarder(l.c.nom, true) + "</div>" + (ouvert ? detail(l, res) : "") + "</li>";
     return h;
   }
 
@@ -390,6 +415,7 @@
     var z = $("#tr-resultat");
     if (!z) return;
     var res = classement();
+    dernier = res;
     if (!res.actifs.length) {
       z.innerHTML = '<div class="notice">Donnez au moins un poids à un critère : sans cela, les cent communes se valent.</div>';
       return;
@@ -486,6 +512,7 @@
       '<p class="lead">Cent communes, et personne ne les connaît toutes en arrivant. Dites ce que vous cherchez, ' +
       "où vous travaillez et ce qui compte pour vous : le pays se colore, et les communes se classent de la plus " +
       "adaptée à la moins adaptée. Chaque note se déplie, critère par critère, avec le chiffre qui la porte.</p>" +
+      '<div data-sel-barre="trouver" hidden></div>' +
       '<div class="tr-corps"><div id="tr-form">' + formulaire() + '</div><div id="tr-resultat"></div></div>' +
       '<div class="notice small tr-methode"><strong>Comment la note est calculée.</strong> Chaque critère range les communes ' +
       "de 0 à 100 selon leur rang, la mieux placée à 100. La note est la moyenne de vos critères, pondérée : « un plus » compte " +
@@ -494,6 +521,7 @@
       "des prix signés, et un loyer moyen dépend aussi de la taille des logements proposés : là où l'on loue surtout des studios, il paraît bas. C'est un tri pour savoir où regarder, pas un verdict : deux rues d'une même commune ne se ressemblent pas.</div>" +
       '<p class="hint">Sources : ' + esc((kb.meta.sources || []).slice(1).join(" · ")) + ". Base construite le " +
       esc(String(kb.meta.construit || "").split("-").reverse().join("/")) + ". Vos réglages restent dans ce navigateur.</p>";
+    if (window.SELECTION) window.SELECTION.poser();
     resultat();
   }
 
@@ -539,6 +567,7 @@
         if (window.CARTES && window.CARTES.montrer) window.CARTES.montrer(t.dataset.fiche);
         aller("cartes"); return;
       }
+      if (t.dataset.portrait) { window.location.hash = "#portrait/" + encodeURIComponent(t.dataset.portrait); return; }
       if (t.dataset.voir) { montrer(t.dataset.voir); return; }
       if (t.tagName.toLowerCase() === "path" && t.dataset.nom) { montrer(t.dataset.nom); return; }
       var li = t.closest(".tr-ligne");
@@ -548,6 +577,14 @@
         var b = p.querySelector('.tr-ligne[data-nom="' + (window.CSS && CSS.escape ? CSS.escape(li.dataset.nom) : li.dataset.nom) + '"] .tr-tete');
         if (b) b.focus();
       }
+    });
+    // La sélection a changé, ici ou dans un autre onglet : la carte et sa
+    // légende suivent. Les boutons « Garder » se mettent à jour d'eux-mêmes.
+    if (window.SELECTION) window.SELECTION.surChangement(function () {
+      var fig = p.querySelector(".tr-carte-fig"), k = p.querySelector(".tr-cles");
+      if (!dernier || !fig) return;
+      fig.innerHTML = carte(dernier);
+      if (k) k.outerHTML = cles();
     });
     p.addEventListener("change", function (e) {
       var t = e.target;
@@ -627,6 +664,10 @@
       ".tr-carte path:hover{opacity:.75}.tr-carte path.on{stroke:var(--text);stroke-width:2.2}",
       ".tr-carte path.hors{stroke:var(--border-fort)}",
       ".tr-lieu{fill:#fff;stroke:#c2185b;stroke-width:3;pointer-events:none}",
+      // Une commune de la sélection : le contour repassé en épais, doublé d'un liseré du fond pour se détacher des teintes foncées comme des claires.
+      ".tr-carte path.tr-garde{fill:none;stroke:var(--text);stroke-width:2.4;stroke-linejoin:round;pointer-events:none;paint-order:stroke}",
+      ".tr-carte path.tr-garde-m{fill:var(--text);stroke:var(--surface);stroke-width:1.4;stroke-linejoin:round;pointer-events:none}",
+      ".tr-cle-garde svg{flex:none;overflow:visible}.tr-cle-garde path{fill:var(--text);stroke:var(--surface);stroke-width:1.2}",
       ".tr-rampe{display:flex;gap:3px}.tr-rampe i{flex:1;height:10px;border-radius:3px}",
       ".tr-bornes{display:flex;justify-content:space-between;gap:10px;margin-top:6px;font-size:12px;line-height:1.4;color:var(--muted)}",
       ".tr-cle-lieu{display:flex;align-items:center;gap:8px;margin:12px 0 0;font-size:12.5px;line-height:1.4;color:var(--muted)}",
@@ -637,7 +678,8 @@
       ".tr-ligne.on{border-color:var(--accent);box-shadow:var(--ombre-m)}",
       ".tr-tete{display:flex;align-items:center;gap:14px;width:100%;padding:13px 16px;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer;min-height:64px}",
       ".tr-tete:hover{background:var(--surface-2)}",
-      ".tr-ligne.on .tr-tete{background:var(--accent-soft)}",
+      ".tr-rangee{display:flex;align-items:center;gap:4px;padding-right:14px}.tr-rangee .tr-tete{flex:1 1 0;width:auto;min-width:0}",
+      ".tr-ligne.on .tr-rangee{background:var(--accent-soft)}.tr-ligne.on .tr-tete:hover{background:none}",
       ".tr-rang{flex:none;width:32px;height:32px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-size:13px;font-weight:700;font-variant-numeric:tabular-nums}",
       // Le podium se détache : les trois premières pastilles sont pleines.
       ".tr-ligne:nth-child(-n+3) .tr-rang{background:var(--accent);color:var(--tr-sur)}",
@@ -675,13 +717,13 @@
       ".tr-lien{display:inline-flex;align-items:baseline;gap:7px;min-height:36px;padding:6px 13px;border:1px solid var(--border-fort);border-radius:999px;background:var(--surface);color:var(--text);font:inherit;font-size:13.5px;line-height:1.5;cursor:pointer;transition:border-color .15s,background .15s}",
       ".tr-lien b{font-weight:550;color:var(--accent)}.tr-lien span{font-size:12.5px;color:var(--muted);font-variant-numeric:tabular-nums}",
       ".tr-lien:hover{border-color:var(--accent);background:var(--accent-soft)}",
-      ".tr-actions{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}",
+      ".tr-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:16px 0 0}",
       ".tr-actions .btn{text-align:left}",
       "#tr-plus{justify-self:start;margin-top:4px}",
       ".tr-methode{margin-top:30px}",
       ".tr-tete:focus-visible,.tr-lien:focus-visible,.tr-segments button:focus-visible,.tr-poids-choix button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}",
       "@media (max-width:1100px){.tr-corps{grid-template-columns:1fr}}",
-      "@media (max-width:640px){.tr-carte-bloc{grid-template-columns:1fr;grid-template-areas:\"texte\" \"carte\" \"cles\";grid-template-rows:auto;padding:20px 18px}.tr-carte-fig{width:100%;max-width:290px;margin:0 auto}.tr-carte-texte h2{font-size:25px}.tr-table td.tr-barre{width:auto}.tr-barre .tr-jauge{display:none}.tr-table th{width:auto}.tr-tete{gap:11px;padding:13px 12px}.tr-score{width:46px}.tr-score b{font-size:27px}.tr-canton{display:block;white-space:normal}.tr-detail{padding:4px 12px 14px}.tr-actions .btn{flex:1 1 100%;text-align:center}}",
+      "@media (max-width:640px){.tr-carte-bloc{grid-template-columns:1fr;grid-template-areas:\"texte\" \"carte\" \"cles\";grid-template-rows:auto;padding:20px 18px}.tr-carte-fig{width:100%;max-width:290px;margin:0 auto}.tr-carte-texte h2{font-size:25px}.tr-table td.tr-barre{width:auto}.tr-barre .tr-jauge{display:none}.tr-table th{width:auto}.tr-tete{gap:11px;padding:13px 6px 13px 12px}.tr-rangee{padding-right:8px}.tr-score{width:46px}.tr-score b{font-size:27px}.tr-canton{display:block;white-space:normal}.tr-detail{padding:4px 12px 14px}.tr-actions .btn{flex:1 1 100%;text-align:center}}",
       // Au téléphone le libellé passe au-dessus et les quatre boutons prennent toute la largeur : côte à côte, le nom se coupait en quatre lignes.
       "@media (max-width:520px){.tr-critere{flex-direction:column;align-items:stretch;gap:9px;padding:13px 0}.tr-poids-choix button{flex:1;min-height:44px}.tr-form{padding:20px 18px}.tr-segments button{font-size:13.5px;padding:8px 6px}}",
       "@media (pointer:coarse){.tr-poids-choix button{min-width:44px;min-height:44px}.tr-lien{min-height:42px}}"

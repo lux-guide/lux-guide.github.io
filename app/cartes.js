@@ -1814,9 +1814,13 @@
     if (!c || !ind) { k.innerHTML = ""; return; }
     var liste = [c];
     var champ = ind.id;
+    // Le bouton « Garder » de la sélection partagée (app/selection.js) : il
+    // ne vaut que pour les cent communes, la sélection ne connaît ni les
+    // quartiers ni les communes voisines.
     var h = '<div class="card ct-fi"><div class="tete">' +
       '<h3 style="margin:0 8px 0 0">' + esc(c.nom) +
-      ' <span class="muted" style="font-weight:400;font-size:14px">' + esc(situation(c)) + "</span></h3></div>";
+      ' <span class="muted" style="font-weight:400;font-size:14px">' + esc(situation(c)) + "</span></h3>" +
+      (couche_nom === "communes" && window.SELECTION ? window.SELECTION.bouton(c.nom) : "") + "</div>";
     h += '<table class="ct-fitbl"><tbody>';
     liste.forEach(function (c, j) {
       var v = c.i[champ], rg = v === undefined ? null : rang(champ, c.nom), p = position(champ, v);
@@ -2853,15 +2857,37 @@
   // Un autre onglet peut demander une commune : « Trouver ma commune » ouvre
   // ici la fiche de celle qu'on vient de regarder. La demande attend que la
   // carte soit prête.
-  var demandee = null;
+  // « Ma sélection » (app/selection.js) peut aussi demander ses communes
+  // d'un coup : elles sont versées dans le panier de la vue « comparer ». Le
+  // panier reste celui de cet onglet, plus large (dix zones, quartiers et
+  // voisins compris) et jamais enregistré : la sélection le remplit à la
+  // demande, elle ne le remplace pas et n'en reçoit rien.
+  var demandee = null, demandeesPanier = null;
+  function servirPanier() {
+    if (!demandeesPanier || !map || !kb) return;
+    var noms = demandeesPanier;
+    demandeesPanier = null;
+    if (couche_nom !== "communes") changerCouche("communes");
+    noms = noms.filter(function (n) { return kb.communes.some(function (c) { return c.nom === n; }); }).slice(0, MAX_PANIER);
+    if (!noms.length) return;
+    if (selection) surligner(selection, false);
+    panierCommunes = noms.slice();
+    selection = noms[0];
+    if (mode !== "communes") changerMode("communes");
+    else { boutons(); dessinerChoix(); fiche(); }
+  }
   function servirDemande() {
+    servirPanier();
     if (!demandee || !map || !kb) return;
     var nom = demandee;
     demandee = null;
     if (estFrontalier() || mode !== "carte") return;
     if (zones().some(function (x) { return x.nom === nom; })) choisir(nom);
   }
-  window.CARTES = { montrer: function (nom) { demandee = nom; setTimeout(servirDemande, 200); } };
+  window.CARTES = {
+    montrer: function (nom) { demandee = nom; setTimeout(servirDemande, 200); },
+    comparer: function (noms) { demandee = null; demandeesPanier = (noms || []).slice(); setTimeout(servirDemande, 200); }
+  };
 
   function init() {
     if (demarre) return;

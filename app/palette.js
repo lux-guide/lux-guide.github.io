@@ -748,6 +748,9 @@
     ".pal-e svg { width: 15px; height: 15px; }",
     "@media (hover: hover) and (pointer: fine) {",
     "  .pal-o:not([aria-selected='true']) .pal-2 { display: none; }",
+    // « Garder » ne se montre que sur la ligne active, sauf quand la commune est déjà gardée : cela se voit alors d'un coup d'oeil.
+    "  .pal-o:not([aria-selected='true']) .sel-garder[aria-pressed='false'] { display: none; }",
+    "  .pal-o .sel-garder { min-height: 30px; font-size: 12.5px; }",
     "  .pal-o[aria-selected='true'] .pal-e { display: grid; }",
     "}",
     // La ligne de l'assistant n'est pas un résultat, c'est la sortie : un filet la sépare.
@@ -819,6 +822,7 @@
           '<span class="pal-touches"><kbd>↑</kbd><kbd>↓</kbd> Parcourir</span>' +
           '<span class="pal-touches"><kbd>↵</kbd> Ouvrir</span>' +
           '<span class="pal-touches pal-second" hidden><kbd>Maj</kbd><kbd>↵</kbd> Trouver ma commune</span>' +
+          '<span class="pal-touches pal-garde" hidden><kbd>Ctrl</kbd><kbd>↵</kbd> Garder</span>' +
           '<span class="pal-etat"></span>' +
         "</div>" +
         '<div class="pal-sr" aria-live="polite"></div>' +
@@ -847,6 +851,9 @@
     liste.addEventListener("click", function (e) {
       var o = e.target.closest ? e.target.closest(".pal-o") : null;
       if (!o) return;
+      // « Garder » agit sur place, la recherche reste ouverte : on peut en
+      // garder plusieurs d'affilée. Le clic lui-même est traité par selection.js.
+      if (e.target.closest && e.target.closest(".sel-garder")) return;
       var l = lignes[Number(o.getAttribute("data-i"))];
       if (l) executer(l.e, !!(e.target.closest && e.target.closest(".pal-2")));
     });
@@ -871,6 +878,10 @@
     var meta = l.recent ? NATURES[e.g] : e.meta;
     if (meta) h += '<span class="pal-m">' + esc(meta) + "</span>";
     if (g === "commune" && !l.recent) h += '<button type="button" class="pal-2" tabindex="-1">Trouver ma commune</button>';
+    // Le bouton « Garder » de la sélection de communes (app/selection.js),
+    // le même que dans les outils. Il n'existe que sur le guide : les
+    // rubriques à part ne chargent pas ce module.
+    if (g === "commune" && window.SELECTION) h += window.SELECTION.bouton(e.id, { compact: true, tabindex: -1 });
     h += '<span class="pal-e" aria-hidden="true">' + icone("entree") + "</span>";
     return h + "</div>";
   }
@@ -934,10 +945,17 @@
     if (a) a.setAttribute("aria-selected", "false");
     actif = i;
     var n = document.getElementById("pal-o-" + i);
-    if (!n) { champSaisie.removeAttribute("aria-activedescendant"); piedSecond.hidden = true; return; }
+    if (!n) {
+      champSaisie.removeAttribute("aria-activedescendant"); piedSecond.hidden = true;
+      if (fond.querySelector(".pal-garde")) fond.querySelector(".pal-garde").hidden = true;
+      return;
+    }
     n.setAttribute("aria-selected", "true");
     champSaisie.setAttribute("aria-activedescendant", n.id);
     piedSecond.hidden = !(lignes[i] && lignes[i].e.g === "commune" && !lignes[i].recent);
+    var piedGarde = fond.querySelector(".pal-garde");
+    // selection.js arrive avec les modules d'onglet, parfois après la première ouverture : on regarde à chaque fois.
+    if (piedGarde) piedGarde.hidden = !(window.SELECTION && lignes[i] && lignes[i].e.g === "commune");
     if (!defiler) return;
     // La première ligne ramène tout en haut, pour revoir le titre du groupe.
     if (i === 0) liste.scrollTop = 0;
@@ -955,6 +973,13 @@
       // d'abord son caractère.
       if (e.isComposing) return;
       e.preventDefault();
+      // Ctrl + Entrée garde la commune sans quitter la recherche : les lignes
+      // ne prennent pas le focus, le bouton « Garder » a donc sa touche.
+      if ((e.ctrlKey || e.metaKey) && lignes[actif] && lignes[actif].e.g === "commune") {
+        var bg = document.querySelector("#pal-o-" + actif + " .sel-garder");
+        if (bg) bg.click();
+        return;
+      }
       if (lignes[actif]) executer(lignes[actif].e, e.shiftKey && lignes[actif].e.g === "commune" && !lignes[actif].recent);
     }
   }
