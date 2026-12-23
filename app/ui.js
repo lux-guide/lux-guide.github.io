@@ -499,6 +499,15 @@
   function rendreAccueil() {
     var stat = $("#stat-fiches");
     if (stat) stat.textContent = window.KB.fiches.length;
+    // Le taux affiche vient des parametres du simulateur (pension et maladie,
+    // hors assurance dependance) : ecrit en dur, il aurait survecu a un
+    // changement de taux.
+    var sc = $("#stat-cotis");
+    if (sc && window.SIM && window.SIM.params) {
+      var P = window.SIM.params();
+      var t = (P.tauxPension + P.tauxMaladieNature + P.tauxMaladieEspeces) * 100;
+      if (isFinite(t)) sc.textContent = t.toFixed(2).replace(".", ",") + " %";
+    }
     rendreReprise();
     rendreSections();
     rendreCredits();
@@ -606,7 +615,7 @@
        "100 communes · 24 quartiers"],
       ["carte", "Comparer des logements", "Famille",
        "Plusieurs adresses côte à côte : distance au travail, écoles, crèches, transports, commerces et santé autour de chacune.",
-       "jusqu'à 4 adresses"],
+       "jusqu'à " + (MAX_LOGEMENTS || 10) + " adresses"],
       ["lignes", "Bus, tram et train", "Mobilite",
        "Indiquez le lieu où vous vous rendez chaque jour : tous les arrêts d'où l'on y arrive sans changement, colorés par temps de trajet.",
        "tout le réseau"],
