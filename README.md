@@ -495,8 +495,8 @@ publiés pour 35 communes seulement, prix annoncés et non signés.
 ## Comprendre une commune
 
 Le site a quarante-huit chiffres par commune, mais un chiffre seul ne dit rien à qui arrive.
-`app/portrait.js` (panneau `portrait`, lien direct `#portrait/<nom>`, `#portrait/Luxembourg/<quartier>`
-et `#portrait/chercher`) les met en phrases, en module autonome, sur `cartes/communes_kb.js`, puis,
+`app/portrait.js` (panneau `portrait`, lien direct `#portrait/<nom>`, `#portrait/Luxembourg/<quartier>`,
+`#portrait/chercher` et `#portrait/comparer/<A>/<B>`) les met en phrases, en module autonome, sur `cartes/communes_kb.js`, puis,
 chargées après le premier affichage, `cartes/ecoles_kb.js` et `lignes/lignes_kb.js`.
 
 1. **Le portrait** : huit paragraphes écrits par le code (population, âges et nationalités, coût du
@@ -535,6 +535,43 @@ chargées après le premier affichage, `cartes/ecoles_kb.js` et `lignes/lignes_k
    « près du Kirchberg » « à moins de 10 km de Luxembourg ». Chaque mot reconnu s'affiche dans une
    pastille qui dit comment il a été compris et qui se retire d'un clic ; les mots non reconnus sont
    listés comme ignorés.
+8. **Comparer deux ou trois communes** (`#portrait/comparer/<A>/<B>`, troisième commune facultative
+   `/<C>`) : depuis un portrait par « Comparer avec… » (un champ, et les cinq communes au profil
+   proche à un clic), depuis la recherche en cochant deux ou trois résultats, ou par le troisième
+   bouton de la tête du panneau. Dix-neuf lignes, celles du portrait, sous les mêmes titres (`CMP_THEMES`) ;
+   pour chaque commune son chiffre et son rang, et sur un trait commun une marque par commune
+   (losange, rond, carré creux), placée ici selon la valeur entre le minimum et le maximum des cent
+   communes. Chaque ligne porte une phrase écrite par le code (`dire2`, `dire3`), dont voici les règles :
+   - la commune A est lue par rapport à la commune B : « plus élevé de 232 € à Strassen (1 973 €)
+     qu'à Mersch (1 741 €), soit 13 % de plus » ; à trois, la phrase range les communes et donne
+     l'écart entre la première et la dernière ;
+   - l'écart est toujours donné dans l'unité du chiffre, et calculé sur les chiffres affichés, pour
+     que la soustraction du lecteur tombe juste ;
+   - le pourcentage ne suit que pour les loyers, les prix, le salaire, la population, la densité,
+     les arrêts et les lignes (`pc` dans `CMP`), rapporté à la commune qui suit « que » ; à partir du
+     double (`FOIS_DES = 2`) il s'écrit « 3,6 fois le chiffre de… ». Entre deux parts l'écart se dit
+     en points, jamais en pourcentage ; l'âge, la taille des ménages, les élèves par classe et la
+     distance n'ont que l'écart ;
+   - « à peu près le même » sous un seuil défini une fois (`SEUIL_PROCHE`) et écrit dans « Comment
+     lire » : moins de 0,5 point entre deux parts, moins de 2 % du plus petit des deux chiffres pour
+     le reste ; « le même » quand les chiffres affichés sont égaux ;
+   - un chiffre absent d'un côté donne « non publié pour X, donc pas de comparaison », suivi du
+     chiffre de l'autre ; pour la distance à la capitale, « sans objet pour Luxembourg » ;
+   - aucun mot de jugement : « plus élevé », « plus bas », « plus proche », « plus éloigné » ;
+   - les noms à article s'accordent (`ARTICLES`) : « au Lac de la Haute-Sûre », « dans la Vallée de
+     l'Ernz », « qu'à Mersch », « d'Esch-sur-Alzette ».
+   En tête, les trois lignes où les rangs s'écartent le plus, parmi celles où chaque commune a un
+   chiffre. Les écoles, les gares et les nationalités ne se comparent pas en une ligne : elles
+   restent dans chaque portrait.
+9. **Imprimer et partager** : sous le titre d'un portrait ou d'une comparaison, « Imprimer »
+   (`@media print`, actif quand la classe `pt-imprime` est sur `<html>`, c'est-à-dire tant que le
+   panneau est ouvert) : ni barre, ni boutons, ni bulle de l'assistant, noir sur blanc quel que soit
+   le thème, texte sur deux colonnes, aucun paragraphe coupé entre deux pages, la carte et le profil
+   gardés, chaque « i » remplacé par un numéro qui renvoie à la liste des sources en pied. Trois
+   pages A4 pour un portrait, quatre pour une comparaison. « Copier le lien » passe par
+   `navigator.clipboard`, avec en secours un champ où le lien est sélectionné ; la confirmation est
+   écrite dans une zone `aria-live`. Le titre de l'onglet du navigateur suit la commune lue et
+   revient à celui du site quand on quitte le panneau.
 
 Ce que le module refuse : tout jugement que le chiffre ne porte pas (jamais « agréable », « sûr »,
 « recherché »), toute estimation d'un chiffre absent (« non publié pour cette commune », ou la
@@ -934,6 +971,7 @@ lux_guide/
     entete.css          son apparence
     palette.js          la recherche de tout le site, Ctrl+K
     accueil.css         le premier écran de l'accueil
+    chemins.js          Par où commencer : quatre situations sur l'accueil, chacune son chemin de quelques étapes
     visuels.js          un dessin par outil, pour les tuiles de l'accueil
     visuels.css         leurs couleurs et la grille des familles
     bareme.js           barème officiel ACD, extrait de la source
@@ -943,7 +981,7 @@ lux_guide/
     guide.css           styles de ces fiches
     communaute.js       astuces de la communauté, autonome, une entrée par fiche
     trouver.js          Trouver ma commune : critères pondérés, classement, carte SVG
-    portrait.js         Comprendre une commune : le portrait en phrases, les quartiers de la capitale, la recherche par critères
+    portrait.js         Comprendre une commune : le portrait en phrases, les quartiers de la capitale, la recherche par critères, la comparaison de deux ou trois communes, l'impression
     budget.js           Mon budget : du brut au reste à vivre dans une commune, le net du simulateur et le loyer annoncé
     donnees.js          Données publiques : chaque jeu de données du site, son producteur, sa licence, son millésime, l'outil qui s'en sert
     risques.js          cartes officielles (crues, bruit, projets) sur la carte des logements
@@ -996,6 +1034,16 @@ Deux grands blocs se suivaient en haut de l'accueil, la recherche puis la photo,
 Les tuiles des outils portaient les photos de catégorie : neuf photos pour douze outils, le même sapin deux fois dans une rangée, une cascade pour l'épargne. Aucune ne disait ce que fait l'outil. Chaque outil a maintenant son dessin, une miniature de ce qu'il affiche (`app/visuels.js`, `app/visuels.css`), coloré par les variables du thème pour suivre le clair et le sombre. Le contour du pays vient de `lignes/lu_polygon.json`, simplifié et figé dans le fichier. La grille ne laisse plus de tuile seule sur une ligne, et « Où jouer avec les enfants », absent de l'accueil, a sa tuile. Son compte de lieux est écrit en dur dans `rendreSections` : à mettre à jour avec `app/jeux.js`.
 
 Les photos restent là où elles ont du sens : le premier écran et le bandeau d'une fiche ouverte.
+
+## Par où commencer
+
+L'accueil présentait quatorze outils d'un coup, et qui arrive ne sait pas lequel ouvrir. Entre le premier écran et les tuiles, `app/chemins.js` pose quatre phrases dans la voix du lecteur : « J'arrive dans les prochaines semaines », « Je cherche où habiter », « Je veux savoir ce qu'il me restera à la fin du mois », « Je vis ici et je veux payer moins ». En choisir une déplie sur place un chemin de quatre ou cinq étapes, dans l'ordre : un titre qui commence par un verbe, une phrase sur ce que l'on obtient, et le bouton qui ouvre l'outil ou la fiche.
+
+Rien n'est inventé. Une étape renvoie à un panneau ou à une fiche qui existe, et le nom affiché est lu dans le menu (`window.Entete.familles`) ou dans la base (`window.KB.fiches`) : une cible retirée du site retire l'étape au lieu de laisser un lien mort. Les phrases ne portent aucun chiffre. Pour ajouter ou réordonner une étape, modifier `SITUATIONS` en tête du fichier.
+
+Le choix et les étapes déjà ouvertes se gardent dans ce navigateur, sous `luxguide.chemin.v1`, que « Mes données » liste et efface. La coche se pose au clic sur le bouton, et vaut pour la cible : « Mon budget » ouvert depuis un chemin est coché dans l'autre. Un chemin entièrement ouvert se replie en une ligne au retour sur l'accueil, avec de quoi le rouvrir ou changer de situation. `#accueil/chemin/2` ouvre directement le deuxième chemin.
+
+Le module est un script ordinaire, placé avant `app/ui.js` et hors du chargeur différé des onglets : le bloc est le deuxième écran de l'accueil, il doit être là au premier affichage. Les largeurs se règlent sur celle du bloc (requêtes de conteneur) et non sur celle de la fenêtre, parce que l'assistant ouvert en panneau rétrécit la page : quatre cartes sur une ligne, puis deux par deux, puis empilées ; le chemin à l'horizontale, puis à la verticale.
 
 ## L'image de partage et l'icône
 

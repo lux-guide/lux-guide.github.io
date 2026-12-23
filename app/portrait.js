@@ -1,5 +1,6 @@
 // Onglet « Comprendre une commune » : le portrait de chaque commune écrit en
-// phrases, et la recherche d'un endroit par ce que l'on veut y trouver.
+// phrases, la recherche d'un endroit par ce que l'on veut y trouver, et deux
+// ou trois communes mises côte à côte, ligne par ligne.
 //
 // Le site a quarante-huit chiffres par commune, mais un chiffre seul ne dit
 // rien à qui arrive : 219 habitants au km², est-ce un village ou une ville ?
@@ -116,11 +117,17 @@
   var kb = null, demarre = false, C = null, Q = null;
   var ecoles = null, transports = null, echecLignes = false, echecEcoles = false;
   var toutes = false, nonCompris = [];
+  // Les communes cochées dans les résultats de la recherche, pour les comparer.
+  var coches = [];
+  // Les sources citées par la vue affichée, dans l'ordre où le texte les
+  // rencontre : à l'impression, chaque « i » devient un numéro et la liste
+  // est écrite en pied de page.
+  var refs = [];
   var etat = neuf();
 
   function neuf() {
     return {
-      commune: "Luxembourg", quartier: "", vue: "portrait", qInd: "loyer_appt",
+      commune: "Luxembourg", quartier: "", vue: "portrait", qInd: "loyer_appt", cmp: [],
       f: {
         loyer: { on: false, v: 0 }, prix: { on: false, v: 0 }, dist: { on: false, km: 10, lieu: "Luxembourg" },
         gare: { on: false }, tram: { on: false }, ecole: { on: false }, maisons: { on: false },
@@ -148,7 +155,8 @@
       if (!s) return;
       if (typeof s.commune === "string") etat.commune = s.commune;
       if (typeof s.quartier === "string") etat.quartier = s.quartier;
-      if (s.vue === "chercher" || s.vue === "portrait") etat.vue = s.vue;
+      if (s.vue === "chercher" || s.vue === "portrait" || s.vue === "comparer") etat.vue = s.vue;
+      if (s.cmp && s.cmp.length) etat.cmp = s.cmp.filter(function (n) { return typeof n === "string"; }).slice(0, 3);
       if (typeof s.qInd === "string") etat.qInd = s.qInd;
       Object.keys(etat.f).forEach(function (id) {
         var a = s.f && s.f[id];
@@ -264,7 +272,9 @@
   // survole rien.
   function marque(src) {
     if (!src) return "";
-    return '<span class="pt-fin">\u00a0<button type="button" class="pt-src" aria-expanded="false" aria-label="Source et année de ce chiffre" title="' + esc(src) +
+    var n = refs.indexOf(src);
+    if (n < 0) { refs.push(src); n = refs.length - 1; }
+    return '<sup class="pt-ref" aria-hidden="true">' + (n + 1) + '</sup><span class="pt-fin">\u00a0<button type="button" class="pt-src" aria-expanded="false" aria-label="Source et année de ce chiffre" title="' + esc(src) +
       '"><i aria-hidden="true">i</i></button></span><span class="pt-src-txt" hidden> Source : ' + esc(src) + ".</span>";
   }
 
@@ -629,7 +639,7 @@
         var s = stat(C, "dist_cap"), proche = 1;
         s.tri.forEach(function (x) { if (x < d) proche++; });
         return '<span class="pt-ph">Le centre de la commune est à <b>' + (d < 1 ? "moins de 1" : nombre(d, "ent")) + " km</b> du centre de Luxembourg-Ville, à vol d'oiseau : " +
-          ordinal(proche) + " commune la plus proche sur " + s.n + ", " + motBande(C, "dist_cap", position(C, "dist_cap", d)) + "." +
+          (proche === 1 ? "1re" : proche + "e") + " commune la plus proche sur " + s.n + ", " + motBande(C, "dist_cap", position(C, "dist_cap", d)) + "." +
           marque(sourceDe(C, "dist_cap")) + "</span>";
       })()
     ], note: "Le STATEC recommande la prudence sur le chômage par commune : les personnes sont rattachées par code postal, et certains codes couvrent plusieurs communes." });
@@ -720,26 +730,41 @@
   function semblables(nom) {
     var s = (window.TROUVER && window.TROUVER.semblables) ? window.TROUVER.semblables(nom, 5) : [];
     if (!s.length) return "";
-    return '<section class="pt-para pt-sem"><h3>Les communes qui lui ressemblent</h3>' +
+    return '<section class="pt-para pt-sem pt-ecran"><h3>Les communes qui lui ressemblent</h3>' +
       "<p>Par les salaires, la densité, l'âge, les ménages et les prix, le même calcul que dans « Trouver ma commune ».</p>" +
       '<div class="pt-liens">' + s.map(function (x) {
         return '<button type="button" class="pt-lien" data-commune="' + esc(x.c.nom) + '"><b>' + esc(x.c.nom) + "</b><span>" + canton(x.c.canton) + "</span></button>";
       }).join("") + "</div></section>";
   }
 
+  // « Comparer avec… » : un champ où taper le nom d'une commune, et les cinq
+  // communes au profil proche, à un clic.
+  function comparerAvec(nom) {
+    var s = (window.TROUVER && window.TROUVER.semblables) ? window.TROUVER.semblables(nom, 5) : [];
+    return '<section class="pt-para pt-cmp-avec pt-ecran" id="pt-cmp-avec"><h3>Comparer ' + esc(nom) + " avec une autre commune</h3>" +
+      "<p>Les mêmes chiffres côte à côte, et pour chacun une phrase qui dit l'écart.</p>" +
+      '<div class="pt-choix-l"><input type="text" id="pt-cmp-nom" list="pt-communes" autocomplete="off" spellcheck="false" aria-label="Commune à comparer avec ' + esc(nom) +
+      '" aria-describedby="pt-cmp-aide" placeholder="Tapez les premières lettres"><button type="button" class="btn petit" id="pt-cmp-voir">Comparer</button></div>' +
+      '<p class="aide-champ" id="pt-cmp-aide" role="status">' + (s.length ? "Ou, d'un clic, avec l'une des communes qui lui ressemblent :" : "Les cent communes du pays sont dans la liste.") + "</p>" +
+      (s.length ? '<div class="pt-liens">' + s.map(function (x) {
+        return '<button type="button" class="pt-lien" data-comparer="' + esc(x.c.nom) + '"><b>' + esc(x.c.nom) + "</b><span>comparer avec " + esc(nom) + "</span></button>";
+      }).join("") + "</div>" : "") + "</section>";
+  }
+
   function vuePortrait() {
     var i = indexDe(C, etat.commune);
     if (i < 0) { etat.commune = "Luxembourg"; i = indexDe(C, "Luxembourg"); }
-    var z = C.zones[i], noms = C.zones.map(function (c) { return c.nom; }).sort(function (a, b) { return a.localeCompare(b, "fr"); });
+    var z = C.zones[i];
     var h = '<div class="card pt-choix"><label for="pt-commune">Quelle commune ?</label>' +
       '<div class="pt-choix-l"><input type="text" id="pt-commune" list="pt-communes" autocomplete="off" spellcheck="false" value="' + esc(z.nom) +
-      '" placeholder="Tapez les premières lettres"><datalist id="pt-communes">' + noms.map(function (n) { return '<option value="' + esc(n) + '">'; }).join("") +
-      '</datalist><button type="button" class="btn petit" id="pt-voir">Lire le portrait</button></div>' +
+      '" placeholder="Tapez les premières lettres">' + listeCommunes() + '<button type="button" class="btn petit" id="pt-voir">Lire le portrait</button></div>' +
       '<p class="aide-champ" id="pt-commune-aide">Les cent communes du pays : effacez le nom et tapez quelques lettres. Un clic sur la carte ouvre aussi une commune.</p></div>';
 
     h += '<div class="pt-grille"><article class="pt-texte" id="pt-texte"><header><h2>' + esc(z.nom) + '</h2><p class="pt-canton">' + canton(z.canton, true) +
-      " · un portrait en phrases, écrit à partir des chiffres publiés</p></header>" + rendreParas(portraitCommune(i)) + semblables(z.nom) +
-      '<section class="pt-para"><h3>Aller plus loin avec cette commune</h3><p class="pt-actions">' +
+      " · un portrait en phrases, écrit à partir des chiffres publiés</p>" +
+      outils('<button type="button" class="btn ghost petit" id="pt-vers-cmp">Comparer avec…</button>') + "</header>" +
+      rendreParas(portraitCommune(i)) + semblables(z.nom) + comparerAvec(z.nom) +
+      '<section class="pt-para pt-ecran"><h3>Aller plus loin avec cette commune</h3><p class="pt-actions">' +
       '<button type="button" class="btn ghost petit" data-vers="trouver">La classer selon mes critères</button>' +
       '<button type="button" class="btn ghost petit" data-vers="budget">Mon budget dans cette commune</button>' +
       '<button type="button" class="btn ghost petit" data-vers="lignes">Ses bus, trams et trains</button>' +
@@ -757,6 +782,382 @@
     return h;
   }
 
+  // ---------- La comparaison de deux ou trois communes ----------
+  //
+  // Les mêmes lignes que le portrait, rangées sous les mêmes titres, et pour
+  // chaque ligne une phrase qui dit l'écart. Quatre règles, écrites aussi dans
+  // la note « Comment lire » :
+  //   1. L'écart est toujours donné dans l'unité du chiffre. Il se calcule sur
+  //      les chiffres tels qu'ils sont affichés, pour que la soustraction que
+  //      fait le lecteur tombe juste.
+  //   2. Le pourcentage ne suit que là où il a un sens : un loyer, un prix, un
+  //      salaire, un effectif, une densité. Entre deux parts de population,
+  //      l'écart se dit en points.
+  //   3. Sous un seuil fixé ici une fois, la phrase dit « à peu près le même ».
+  //   4. Un chiffre absent d'un côté se dit absent : aucune comparaison n'est
+  //      tirée d'un chiffre que la base n'a pas.
+  // Et aucun mot de jugement : « plus élevé », « plus bas », « plus proche ».
+
+  var SEUIL_PROCHE = { rel: 0.02, points: 0.5 };
+  // À partir du double, « 3,6 fois le chiffre de… » se lit mieux que « 259 % de plus ».
+  var FOIS_DES = 2;
+
+  // Les titres sont ceux des paragraphes du portrait, dans le même ordre.
+  var CMP_THEMES = [
+    ["Combien de monde y vit", ["pop", "dens", "pop_evol"]],
+    ["Les âges et les nationalités", ["age_median", "part_65plus", "pct_etr"]],
+    ["Ce que coûte un logement", ["loyer_appt", "prix_appt_m2", "prix_maison_m2"], RESERVE_ANNONCES],
+    ["Maisons, immeubles et ménages", ["part_maisons", "taille_menage", "part_menage_1p"]],
+    ["Le travail et les revenus", ["sal_med", "chomage", "dist_cap"],
+      "Le STATEC recommande la prudence sur le chômage par commune : les personnes sont rattachées par code postal, et certains codes couvrent plusieurs communes."],
+    ["Les enfants et les écoles", ["part_moins15", "eleves_classe"]],
+    ["Se déplacer sans voiture", ["arrets", "lignes_n"],
+      "Un arrêt est compté quand son point tombe à l'intérieur du contour de la commune ; chaque quai compte pour un arrêt."]
+  ];
+
+  // Pour chaque ligne : le sujet de la phrase, son genre (f), l'unité au
+  // singulier et au pluriel, et pc quand un pourcentage a un sens. Les parts
+  // (format « pct » de la base) n'ont ni unité ni pourcentage : des points.
+  var EUR = [" €", " €"];
+  var CMP = {
+    pop: { s: "La population", f: 1, u: [" habitant", " habitants"], pc: 1 },
+    dens: { s: "La densité", f: 1, u: [" habitant au km²", " habitants au km²"], pc: 1 },
+    pop_evol: { s: "La croissance de la population en dix ans", f: 1 },
+    age_median: { s: "L'âge médian", u: [" an", " ans"] },
+    part_65plus: { s: "La part des 65 ans et plus", f: 1 },
+    pct_etr: { s: "La part de résidents étrangers", f: 1 },
+    loyer_appt: { s: "Le loyer mensuel annoncé d'un appartement", u: EUR, pc: 1 },
+    prix_appt_m2: { s: "Le prix annoncé d'un appartement au m²", u: EUR, pc: 1 },
+    prix_maison_m2: { s: "Le prix annoncé d'une maison au m²", u: EUR, pc: 1 },
+    part_maisons: { s: "La part de maisons individuelles", f: 1 },
+    taille_menage: { s: "La taille moyenne des ménages", f: 1, u: [" personne", " personnes"] },
+    part_menage_1p: { s: "La part des ménages d'une seule personne", f: 1 },
+    sal_med: { s: "Le salaire mensuel médian des habitants", u: EUR, pc: 1 },
+    chomage: { s: "Le taux de chômage" },
+    dist_cap: { s: "La distance au centre de la capitale", f: 1, u: [" km", " km"], dist: 1 },
+    part_moins15: { s: "La part des moins de 15 ans", f: 1 },
+    eleves_classe: { s: "Le nombre d'élèves par classe à l'école fondamentale", u: [" élève", " élèves"] },
+    arrets: { s: "Le nombre d'arrêts de transport public", u: [" arrêt", " arrêts"], pc: 1 },
+    lignes_n: { s: "Le nombre de lignes de transport public", u: [" ligne", " lignes"], pc: 1 }
+  };
+
+  // Deux communes portent un article dans leur nom : « au Lac de la
+  // Haute-Sûre », « dans la Vallée de l'Ernz ». Toutes les autres prennent
+  // « à » et « de », avec l'élision devant une voyelle.
+  var ARTICLES = { "Lac de la Haute-Sûre": "le", "Vallée de l'Ernz": "la" };
+  function lieu(nom, prep) {
+    var art = ARTICLES[nom], n = esc(nom);
+    if (prep === "a") return art === "le" ? "au " + n : (art === "la" ? "dans la " + n : "à " + n);
+    if (prep === "de") return art === "le" ? "du " + n : (art === "la" ? "de la " + n : esc(de(nom)));
+    return prep + " " + (art ? art + " " : "") + n;
+  }
+  // « qu'à Mersch », « qu'au Lac… », mais « que dans la Vallée… ».
+  function que(s) { return (/^[aàâeéiouy]/i.test(s) ? "qu'" : "que ") + s; }
+
+  function precision(id) { var f = def(C, id).fmt; return f === "pct" ? 1 : (f === "dec" ? (FINS[id] ? 2 : 1) : 0); }
+  function arrondi(x, id) { var k = Math.pow(10, precision(id)); return Math.round(x * k) / k; }
+  // « 1,5 personne », « 2 personnes » : le pluriel commence à deux.
+  function unitePl(id, x) { var u = CMP[id].u || ["", ""]; return u[Math.abs(x) >= 2 ? 1 : 0]; }
+  // court : entre parenthèses, une unité longue (« habitants au km² ») n'est
+  // pas répétée, l'écart qui précède l'a déjà dite. « € », « ans » et « km » restent.
+  function cmpVal(id, v, court) {
+    var f = def(C, id).fmt, u = f === "pct" ? "" : unitePl(id, v);
+    return nombre(v, f, id) + (court && u.length > 4 ? "" : u);
+  }
+  function cmpEcart(id, e) {
+    var f = def(C, id).fmt;
+    if (f === "pct") return nombre(e, "dec") + (e >= 2 ? " points" : " point");
+    return nombre(e, f, id) + unitePl(id, e);
+  }
+  function ecartDe(id, a, b) { return arrondi(Math.abs(a - b), id); }
+  // Sous le seuil : un demi-point entre deux parts, 2 % du plus petit des
+  // deux chiffres pour tout le reste.
+  function proche(id, a, b) {
+    var e = ecartDe(id, a, b);
+    if (e === 0) return true;
+    if (def(C, id).fmt === "pct") return e < SEUIL_PROCHE.points;
+    var m = Math.min(Math.abs(a), Math.abs(b));
+    return m > 0 && e / m < SEUIL_PROCHE.rel;
+  }
+  // Le pourcentage se rapporte à la commune qui suit « que » : c'est elle la référence.
+  function suitePct(id, a, ref, nomRef) {
+    if (!CMP[id].pc || !(a > 0) || !(ref > 0) || a === ref) return "";
+    var r = a / ref;
+    if (r >= FOIS_DES) return ", soit <b>" + (r >= 10 ? nombre(r, "ent") : nombre(r, "dec")) + " fois</b> le chiffre " + lieu(nomRef, "de");
+    return ", soit <b>" + Math.round(100 * Math.abs(a - ref) / ref) + " %</b> de " + (a > ref ? "plus" : "moins");
+  }
+
+  function absents(id, noms) {
+    if (CMP[id].dist) return "sans objet pour Luxembourg, qui est la capitale";
+    return (CMP[id].f ? "non publiée " : "non publié ") + noms.map(function (n) { return lieu(n, "pour"); }).join(" ni ");
+  }
+
+  // La phrase d'une ligne pour deux communes. A est la commune lue, B celle à
+  // laquelle on la rapporte : l'ordre est celui que le lecteur a choisi.
+  function dire2(id, A, B) {
+    var c = CMP[id], e = ecartDe(id, A.v, B.v), va = cmpVal(id, A.v, true), vb = cmpVal(id, B.v, true);
+    if (c.dist) {
+      if (e === 0) return "Le centre de la capitale est à la même distance " + lieu(A.nom, "de") + " et " + lieu(B.nom, "de") + " : " + va + ", à vol d'oiseau.";
+      if (proche(id, A.v, B.v)) {
+        return "Le centre de la capitale est à peu près à la même distance " + lieu(A.nom, "de") + " (" + va + ") et " + lieu(B.nom, "de") + " (" + vb + "), à vol d'oiseau.";
+      }
+      return "Le centre de la capitale est " + (A.v < B.v ? "plus proche" : "plus éloigné") + " de <b>" + cmpEcart(id, e) + "</b> " + lieu(A.nom, "depuis") +
+        " (" + va + ") " + que(lieu(B.nom, "depuis")) + " (" + vb + "), à vol d'oiseau.";
+    }
+    var meme = c.f ? "la même" : "le même";
+    if (e === 0) return c.s + " est " + meme + " " + lieu(A.nom, "a") + " et " + lieu(B.nom, "a") + " : " + cmpVal(id, A.v) + ".";
+    if (proche(id, A.v, B.v)) {
+      return c.s + " est à peu près " + meme + " " + lieu(A.nom, "a") + " (" + va + ") et " + lieu(B.nom, "a") + " (" + vb + ") : <b>" + cmpEcart(id, e) + "</b> d'écart.";
+    }
+    return c.s + " est " + (A.v > B.v ? (c.f ? "plus élevée" : "plus élevé") : (c.f ? "plus basse" : "plus bas")) + " de <b>" + cmpEcart(id, e) + "</b> " +
+      lieu(A.nom, "a") + " (" + va + ") " + que(lieu(B.nom, "a")) + " (" + vb + ")" + suitePct(id, A.v, B.v, B.nom) + ".";
+  }
+
+  // Pour trois communes, la phrase les range, puis dit l'écart entre les deux bouts.
+  function dire3(id, L) {
+    var c = CMP[id], t = L.slice().sort(function (x, y) { return c.dist ? x.v - y.v : y.v - x.v; });
+    var haut = c.dist ? t[2] : t[0], bas = c.dist ? t[0] : t[2], e = ecartDe(id, haut.v, bas.v);
+    function enum_(prep) {
+      return t.map(function (x) { return lieu(x.nom, prep) + " (" + cmpVal(id, x.v, true) + ")"; });
+    }
+    if (c.dist) {
+      if (proche(id, haut.v, bas.v)) return "Le centre de la capitale est à peu près à la même distance des trois communes : " + listeEt(L.map(function (x) { return esc(x.nom) + " (" + cmpVal(id, x.v) + ")"; })) + ", à vol d'oiseau.";
+      return "Le centre de la capitale est le plus proche " + enum_("depuis").join(", puis ") + " : <b>" + cmpEcart(id, e) + "</b> d'écart entre la première et la dernière, à vol d'oiseau.";
+    }
+    if (e === 0) return c.s + " est " + (c.f ? "la même" : "le même") + " dans les trois communes : " + cmpVal(id, haut.v) + ".";
+    if (proche(id, haut.v, bas.v)) {
+      return c.s + " est à peu près " + (c.f ? "la même" : "le même") + " dans les trois communes : " +
+        listeEt(L.map(function (x) { return esc(x.nom) + " (" + cmpVal(id, x.v) + ")"; })) + ".";
+    }
+    return c.s + " est " + (c.f ? "la plus élevée " : "le plus élevé ") + enum_("a").join(", puis ") + " : <b>" + cmpEcart(id, e) +
+      "</b> d'écart entre la première et la dernière" + suitePct(id, haut.v, bas.v, bas.nom) + ".";
+  }
+
+  function listeEt(l) { return l.length > 1 ? l.slice(0, -1).join(", ") + " et " + l[l.length - 1] : (l[0] || ""); }
+
+  // La phrase d'une ligne, quel que soit le nombre de communes et de chiffres
+  // présents. compare vaut false quand la base ne permet aucune comparaison.
+  function direLigne(id, L) {
+    var la = L.filter(function (x) { return x.v !== null; }), sans = L.filter(function (x) { return x.v === null; }).map(function (x) { return x.nom; });
+    var c = CMP[id];
+    if (!la.length) {
+      if (L.length > 2 && !c.dist) return { compare: false, html: c.s + " n'est " + (c.f ? "publiée" : "publié") + " pour aucune des trois communes." };
+      return { compare: false, html: c.s + " : " + absents(id, sans) + "." };
+    }
+    if (la.length === 1) {
+      return { compare: false, html: c.s + " : " + absents(id, sans) + ", donc pas de comparaison. " + cap(lieu(la[0].nom, "a")) + " : " + cmpVal(id, la[0].v) + "." };
+    }
+    var h = la.length === 2 ? dire2(id, la[0], la[1]) : dire3(id, la);
+    if (sans.length) h += " " + cap(absents(id, sans)) + ".";
+    return { compare: true, html: h };
+  }
+
+  // Le rang écrit court, sous le chiffre. Pour la distance, on compte depuis
+  // la plus proche : « 3e rang » d'une distance ne dirait rien à personne.
+  function rangProche(v) { var r = 1; stat(C, "dist_cap").tri.forEach(function (x) { if (x < v) r++; }); return r; }
+  function rangCourt(id, v) {
+    if (CMP[id].dist) { var r = rangProche(v); return (r === 1 ? "1re" : r + "e") + " plus proche sur " + stat(C, id).n; }
+    return ordinal(rang(C, id, v)) + " rang sur " + stat(C, id).n;
+  }
+
+  function lignesCmp(idx) {
+    var l = [];
+    CMP_THEMES.forEach(function (t) {
+      t[1].forEach(function (id) {
+        // Les arrêts et les lignes n'existent qu'une fois la base des horaires lue.
+        if ((id === "arrets" || id === "lignes_n") && !transports) return;
+        l.push({ id: id, theme: t[0], L: idx.map(function (i) {
+          var v = val(C, i, id);
+          return { nom: C.zones[i].nom, v: v === null ? null : arrondi(v, id) };
+        }) });
+      });
+    });
+    return l;
+  }
+
+  var MARQUES = ["a", "b", "c"], LETTRES = ["A", "B", "C"];
+
+  function ligneCmp(x) {
+    var id = x.id, d = def(C, id), s = stat(C, id), dire = DIRE[id] || {}, u = d.fmt === "pct" ? "" : (dire.u || "");
+    var h = '<div class="pt-c-l" data-ligne="' + id + '"><h4>' + esc(dire.nom || d.nom) + '</h4><ul class="pt-c-vals">';
+    x.L.forEach(function (c, k) {
+      h += '<li><i class="pt-c-pt ' + MARQUES[k] + '" aria-hidden="true"></i><span class="pt-c-nom">' + esc(c.nom) + "</span>" +
+        (c.v === null ? '<span class="pt-c-v vide">' + (CMP[id].dist ? "sans objet" : "non publié") + "</span>" :
+          '<b class="pt-c-v">' + nombre(c.v, d.fmt, id) + u + '</b><span class="pt-c-rg">' + rangCourt(id, c.v) + "</span>") + "</li>";
+    });
+    h += "</ul>";
+    // Ici les marques sont placées selon la valeur, entre le chiffre le plus
+    // bas et le plus élevé des cent communes : c'est l'écart que l'on veut
+    // voir, pas le rang. Les lettres sont décalées en hauteur pour que deux
+    // chiffres voisins ne se recouvrent pas.
+    if (s.n > 1 && s.max > s.min) {
+      var pos = function (v) { return (100 * (v - s.min) / (s.max - s.min)).toFixed(1); };
+      h += '<div class="pt-c-axe" aria-hidden="true"><i class="pt-b-med" style="left:' + pos(s.med) + '%"></i>';
+      x.L.forEach(function (c, k) {
+        if (c.v !== null) h += '<i class="pt-c-pt ' + MARQUES[k] + '" style="left:' + pos(Math.max(s.min, Math.min(s.max, c.v))) + '%"></i>';
+      });
+      h += '</div><div class="pt-b-bornes" aria-hidden="true"><span>' + nombre(s.min, d.fmt, id) + "</span><span>médiane " + nombre(s.med, d.fmt, id) +
+        "</span><span>" + nombre(s.max, d.fmt, id) + "</span></div>";
+    }
+    var p = direLigne(id, x.L);
+    return h + '<p class="pt-c-ph' + (p.compare ? "" : " pt-absent") + '">' + p.html + marque(sourceDe(C, id)) + "</p></div>";
+  }
+
+  // Les trois lignes où les rangs s'écartent le plus. Seules comptent les
+  // lignes où chaque commune comparée a un chiffre.
+  function resumeCmp(lignes) {
+    var l = [];
+    lignes.forEach(function (x, ordre) {
+      if (x.L.some(function (c) { return c.v === null; })) return;
+      var r = x.L.map(function (c) { return CMP[x.id].dist ? rangProche(c.v) : rang(C, x.id, c.v); });
+      l.push({ x: x, r: r, e: Math.max.apply(null, r) - Math.min.apply(null, r), ordre: ordre });
+    });
+    var n = l.length;
+    l = l.filter(function (y) { return y.e > 0; }).sort(function (a, b) { return b.e - a.e || a.ordre - b.ordre; }).slice(0, 3);
+    if (!l.length) return "";
+    var trois = lignes[0].L.length > 2;
+    var h = '<section class="pt-para pt-c-resume"><h3>Là où leurs rangs s\'écartent le plus</h3><ol class="pt-trois">';
+    l.forEach(function (y) {
+      var id = y.x.id, s = stat(C, id), dist = CMP[id].dist;
+      h += "<li>" + esc(dist ? "Proximité du centre de la capitale" : ((DIRE[id] || {}).nom || def(C, id).nom)) + " : " +
+        y.x.L.map(function (c, k) { return esc(c.nom) + " au " + ordinal(y.r[k]) + " rang"; }).join(", ") + ", " +
+        (dist ? "sur " + s.n + " communes, la capitale mise à part" : (s.n < C.total ? "sur les " + s.n + " communes où ce chiffre est publié" : "sur " + s.n + " communes")) +
+        ", soit <b>" + y.e + " rang" + (y.e > 1 ? "s" : "") + "</b> d'écart" + (trois ? " entre les deux extrêmes" : "") + ".</li>";
+    });
+    return h + '</ol><p class="pt-note">Les ' + (l.length > 1 ? (l.length > 2 ? "trois" : "deux") + " lignes où les rangs sont les plus éloignés" : "seule ligne où les rangs diffèrent") + ", parmi les " + n +
+      " lignes où un chiffre est publié pour chacune. Le 1er rang est le chiffre le plus élevé, pas le « meilleur » ; pour la proximité, c'est la commune la plus proche.</p></section>";
+  }
+
+  function listeCommunes() {
+    var noms = C.zones.map(function (c) { return c.nom; }).sort(function (a, b) { return a.localeCompare(b, "fr"); });
+    return '<datalist id="pt-communes">' + noms.map(function (n) { return '<option value="' + esc(n) + '">'; }).join("") + "</datalist>";
+  }
+
+  // Imprimer et copier le lien : les deux mêmes boutons sous un portrait et
+  // sous une comparaison. La confirmation est écrite dans une zone annoncée
+  // aux lecteurs d'écran, et le champ de secours ne se montre que si le
+  // navigateur refuse l'accès au presse-papiers.
+  function outils(avant) {
+    return '<div class="pt-outils">' + (avant || "") +
+      '<button type="button" class="btn ghost petit" data-outil="imprimer">Imprimer</button>' +
+      '<button type="button" class="btn ghost petit" data-outil="copier">Copier le lien</button>' +
+      '<span class="pt-copie" role="status" aria-live="polite"></span>' +
+      '<input type="text" class="pt-lien-champ" readonly hidden aria-label="Lien de cette page, à copier"></div>';
+  }
+
+  function paireParDefaut() {
+    var a = etat.commune, s = (window.TROUVER && window.TROUVER.semblables) ? window.TROUVER.semblables(a, 1) : [];
+    return [a, s.length ? s[0].c.nom : (a === "Luxembourg" ? "Esch-sur-Alzette" : "Luxembourg")];
+  }
+
+  // Ne garde que des communes de la base, sans doublon, trois au plus.
+  function nettoyerCmp(noms) {
+    var l = [];
+    (noms || []).forEach(function (n) { var c = communeDe(n); if (c && l.indexOf(c.nom) < 0 && l.length < 3) l.push(c.nom); });
+    return l;
+  }
+
+  function vueComparer() {
+    etat.cmp = nettoyerCmp(etat.cmp);
+    if (etat.cmp.length < 2) etat.cmp = nettoyerCmp(etat.cmp.concat(paireParDefaut()));
+    var noms = etat.cmp, idx = noms.map(function (n) { return indexDe(C, n); });
+    var h = '<div class="card pt-choix pt-c-choix"><h2>Les communes à comparer</h2><div class="pt-c-champs">';
+    [0, 1, 2].forEach(function (k) {
+      h += '<div class="pt-c-champ"><label for="pt-c-' + k + '"><i class="pt-c-pt ' + MARQUES[k] + '" aria-hidden="true"></i>Commune ' + LETTRES[k] + (k === 2 ? " (facultative)" : "") + "</label>" +
+        '<input type="text" id="pt-c-' + k + '" data-slot="' + k + '" list="pt-communes" autocomplete="off" spellcheck="false" value="' + esc(noms[k] || "") +
+        '" placeholder="' + (k === 2 ? "Une troisième commune" : "Tapez les premières lettres") + '">' +
+        (k === 2 && noms[2] ? '<button type="button" class="chip" id="pt-c-retirer">Retirer la troisième</button>' : "") + "</div>";
+    });
+    h += "</div>" + listeCommunes() + '<p class="aide-champ" id="pt-c-aide" role="status">Effacez un nom et tapez quelques lettres pour en changer. Le chiffre de la commune A est lu par rapport à celui de la commune B.</p></div>';
+
+    var lignes = lignesCmp(idx);
+    h += '<div class="pt-grille"><article class="pt-texte pt-cmp" id="pt-texte"><header><h2 tabindex="-1" id="pt-c-titre">' + listeEt(noms.map(esc)) +
+      '</h2><p class="pt-canton">' + listeEt(idx.map(function (i) { return C.zones[i].canton; }).filter(function (x, k, a) { return a.indexOf(x) === k; }).map(function (c, k) { return canton(c, k === 0); })) +
+      " · " + (noms.length > 2 ? "trois" : "deux") + " communes côte à côte, ligne par ligne</p>" + outils() + "</header>" + resumeCmp(lignes);
+    CMP_THEMES.forEach(function (t) {
+      var l = lignes.filter(function (x) { return x.theme === t[0]; });
+      h += '<section class="pt-para pt-c-theme"><h3>' + esc(t[0]) + "</h3>";
+      if (!l.length) {
+        h += '<p class="pt-absent">' + (echecLignes ? "La base des lignes n'a pas pu être chargée : rechargez la page pour lire ces lignes." : "Lecture des arrêts et des lignes…") + "</p></section>";
+        return;
+      }
+      h += l.map(ligneCmp).join("") + (t[2] ? '<p class="pt-note">' + esc(t[2]) + "</p>" : "") + "</section>";
+    });
+    h += '<section class="pt-para pt-c-suite pt-ecran"><h3>Lire chaque commune en entier</h3><p class="pt-note">Les écoles, les gares et les nationalités ne se comparent pas en une ligne : elles sont dans le portrait de chaque commune.</p><div class="pt-liens">' +
+      noms.map(function (n) { return '<button type="button" class="pt-lien" data-commune="' + esc(n) + '"><b>' + esc(n) + "</b><span>son portrait</span></button>"; }).join("") +
+      "</div></section></article>";
+
+    preparerTraces(C);
+    var lettres = "";
+    idx.forEach(function (i, k) {
+      // La lettre est posée à côté du centre, pas dessus : une petite commune resterait cachée dessous.
+      var z = C.zones[i], x = (C.cadre.x(z.c[1]) + 10).toFixed(1), y = (C.cadre.y(z.c[0]) - 10).toFixed(1);
+      lettres += '<g class="pt-c-rep"><circle cx="' + x + '" cy="' + y + '" r="8"/><text x="' + x + '" y="' + y + '" dy="3.6" text-anchor="middle">' + LETTRES[k] + "</text></g>";
+    });
+    h += '<aside class="pt-cote"><div class="card pt-carte-bloc"><h3>Où elles sont dans le pays</h3>' +
+      carte(C, function (j) { return idx.indexOf(j) >= 0 ? "sel" : ""; }, function (j) { return C.zones[j].nom; },
+        "Carte du Luxembourg, les communes comparées mises en avant : " + noms.join(", ")).replace("</svg>", lettres + "</svg>") +
+      '<ul class="pt-c-leg">' + noms.map(function (n, k) { return '<li><i class="pt-c-pt ' + MARQUES[k] + '" aria-hidden="true"></i><b>' + LETTRES[k] + "</b> " + esc(n) + "</li>"; }).join("") + "</ul>" +
+      '<p class="pt-note">Sous chaque ligne, un trait va du chiffre le plus bas des cent communes, à gauche, au plus élevé, à droite. Chaque commune y est placée selon son chiffre, et le petit trait vertical marque la médiane.</p></div></aside></div>';
+    return h;
+  }
+
+  function comparer(noms) {
+    var l = nettoyerCmp(noms);
+    if (l.length < 2) return false;
+    etat.cmp = l; etat.vue = "comparer";
+    garder(); corps(); poserAdresse();
+    var t = $("#pt-c-titre"), p = document.getElementById(PANEL);
+    if (p && p.scrollIntoView) p.scrollIntoView({ block: "start" });
+    // Le titre reçoit le focus : un lecteur d'écran annonce la nouvelle page.
+    if (t) { try { t.focus({ preventScroll: true }); } catch (e) { t.focus(); } }
+    return true;
+  }
+
+  // Le pied de page de l'impression : les sources, numérotées dans l'ordre
+  // où le texte les cite. À l'écran il reste caché, le « i » fait ce travail.
+  function pied() {
+    if (!refs.length) return "";
+    return '<section class="pt-pied" aria-hidden="true"><h3>Sources</h3><ol>' + refs.map(function (r) { return "<li>" + esc(r.replace(/\.\s*$/, "")) + ".</li>"; }).join("") +
+      '</ol><p>Vivre au Luxembourg, « Comprendre une commune ». Phrases écrites par le site à partir des chiffres publiés ; un chiffre absent est dit « non publié », jamais estimé.<br>' +
+      esc(window.location.origin + window.location.pathname + adresse()) + "</p></section>";
+  }
+
+  // Le titre de l'onglet du navigateur suit ce qui est lu, pour qu'un lien
+  // gardé en favori ou envoyé dise de quelle commune il s'agit. Il est rendu
+  // tel quel dès que l'on quitte le panneau.
+  var titreSite = null;
+  function majTitre() {
+    var p = document.getElementById(PANEL);
+    if (!p || p.hidden || !kb) {
+      if (titreSite !== null) { document.title = titreSite; titreSite = null; }
+      return;
+    }
+    if (titreSite === null) titreSite = document.title;
+    var t = "Chercher une commune par critères";
+    if (etat.vue === "comparer") t = listeEt(etat.cmp) + " : comparaison";
+    else if (etat.vue === "portrait") t = etat.quartier && etat.commune === "Luxembourg" ? etat.quartier + ", Luxembourg : portrait du quartier" : etat.commune + " : portrait de la commune";
+    document.title = t + " · " + titreSite;
+  }
+
+  function copierLien(bouton) {
+    poserAdresse();
+    var boite = bouton.parentNode, zone = boite.querySelector(".pt-copie"), champ = boite.querySelector(".pt-lien-champ"), url = window.location.href;
+    function dit(t) { zone.textContent = ""; setTimeout(function () { zone.textContent = t; }, 30); }
+    // Sans presse-papiers (page non sécurisée, navigateur ancien, refus) : le
+    // lien est écrit dans un champ et sélectionné, il reste à le copier.
+    function secours() {
+      var ok = false;
+      champ.hidden = false; champ.value = url; champ.focus(); champ.select();
+      try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+      if (ok) { champ.hidden = true; bouton.focus(); dit("Lien copié."); }
+      else dit("Le lien est sélectionné dans le champ : copiez-le avec Ctrl + C, ou par un appui long.");
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function () { champ.hidden = true; dit("Lien copié."); }, secours);
+    } else secours();
+  }
+
   // ---------- Les quartiers de la capitale ----------
 
   var Q_CLASSEMENTS = [["loyer_appt", "Loyer annoncé"], ["prix_appt_m2", "Appartement, prix au m²"], ["prix_maison_m2", "Maison, prix au m²"],
@@ -766,7 +1167,7 @@
     if (!Q.inds[etat.qInd]) etat.qInd = "loyer_appt";
     var id = etat.qInd, d = def(Q, id), s = stat(Q, id), u = d.fmt === "pct" ? "" : ((DIRE[id] || {}).u || "");
     var qi = indexDe(Q, etat.quartier);
-    var h = '<section class="pt-quartiers" id="pt-quartiers"><h2>Luxembourg-Ville, quartier par quartier</h2>' +
+    var h = '<section class="pt-quartiers' + (qi < 0 ? " pt-ecran" : "") + '" id="pt-quartiers"><h2>Luxembourg-Ville, quartier par quartier</h2>' +
       '<p class="lead">La capitale compte ' + Q.zones.length + " quartiers qui ne se ressemblent pas. Voici la même lecture, avec ce qui est publié à cette échelle et rien de plus.</p>" +
       '<div class="notice small"><strong>Ce qui n\'est pas publié par quartier.</strong> Les salaires, le chômage, le nombre d\'élèves par classe, ' +
       "la taille des ménages, la part de maisons et la densité ne figurent dans la base qu'à l'échelle de la commune : pour ces chiffres, le portrait de Luxembourg ci-dessus vaut pour toute la ville. " +
@@ -1074,6 +1475,19 @@
     return h + "</div>";
   }
 
+  // Deux ou trois communes cochées dans la liste ouvrent leur comparaison.
+  // Le texte dit où l'on en est, et il est annoncé aux lecteurs d'écran.
+  function texteCoches() {
+    if (!coches.length) return "Cochez deux ou trois communes de la liste pour les comparer.";
+    if (coches.length === 1) return "Cochée : " + coches[0] + ". Il en faut une deuxième pour comparer.";
+    return "Cochées : " + listeEt(coches) + "." + (coches.length === 3 ? " Trois au plus." : "");
+  }
+  function barreCoches() {
+    return '<div class="pt-cmp-barre"><p id="pt-cmp-etat" role="status">' + esc(texteCoches()) + '</p>' +
+      '<button type="button" class="btn petit" id="pt-cmp-go"' + (coches.length < 2 ? " disabled" : "") + ">Comparer</button>" +
+      (coches.length ? '<button type="button" class="chip" id="pt-cmp-vider">Tout décocher</button>' : "") + "</div>";
+  }
+
   function resultats() {
     var r = chercher(), a = r.a;
     if (!a.length) {
@@ -1098,10 +1512,13 @@
       h += '<div class="notice small">Aucune commune dont les chiffres sont publiés ne remplit tous ces critères à la fois. Retirez-en un, ou relevez un seuil.</div>';
     }
     var tri = r.oui.slice().sort(function (x, y) { return C.zones[x].nom.localeCompare(C.zones[y].nom, "fr"); });
+    if (tri.length > 1) h += barreCoches();
     h += '<ol class="pt-liste">';
     tri.slice(0, toutes ? tri.length : MONTRES).forEach(function (i) {
-      var z = C.zones[i];
-      h += '<li><button type="button" class="pt-ligne" data-commune="' + esc(z.nom) + '"><span class="pt-l-nom"><b>' + esc(z.nom) + "</b><i>" + canton(z.canton, true) +
+      var z = C.zones[i], coche = coches.indexOf(z.nom) >= 0;
+      h += '<li>' + (tri.length > 1 ? '<label class="pt-coche" title="Cocher ' + esc(z.nom) + ' pour la comparer"><input type="checkbox" data-coche="' + esc(z.nom) + '"' +
+        (coche ? " checked" : (coches.length >= 3 ? " disabled" : "")) + ' aria-label="Comparer ' + esc(z.nom) + '"></label>' : "") +
+        '<button type="button" class="pt-ligne" data-commune="' + esc(z.nom) + '"><span class="pt-l-nom"><b>' + esc(z.nom) + "</b><i>" + canton(z.canton, true) +
         '</i></span><span class="pt-chiffres">' + pastilles(a.slice(0, 3), i) + '</span><span class="pt-l-va" aria-hidden="true">Portrait</span></button></li>';
     });
     h += "</ol>";
@@ -1138,13 +1555,21 @@
       ". « Au milieu du classement » désigne la médiane : la moitié des communes est au-dessus, l'autre au-dessous. " +
       "Les phrases qui énumèrent des écoles, des gares ou des nationalités n'ont pas de bande. " +
       "Le texte ne dit jamais qu'un lieu est agréable, sûr ou recherché : aucun chiffre de la base ne le mesure. Un chiffre absent est dit « non publié », il n'est jamais estimé. " +
-      "Deux rues d'une même commune ne se ressemblent pas : ce portrait dit où regarder, pas où signer.</div>";
+      "Deux rues d'une même commune ne se ressemblent pas : ce portrait dit où regarder, pas où signer. " +
+      "<strong>Dans une comparaison</strong>, chaque phrase lit la commune A par rapport à la commune B. L'écart est toujours donné dans l'unité du chiffre, et calculé sur les chiffres affichés. " +
+      "Le pourcentage ne suit que pour un loyer, un prix, un salaire, un effectif ou une densité ; à partir du double, il s'écrit « " + FOIS_DES + " fois le chiffre de… ». Entre deux parts, l'écart se dit en points. " +
+      "« À peu près le même » veut dire un écart de moins de " + nombre(SEUIL_PROCHE.points, "dec") + " point entre deux parts, ou de moins de " + Math.round(SEUIL_PROCHE.rel * 100) +
+      " % du plus petit des deux chiffres pour le reste. Un chiffre absent d'un côté est dit « non publié », et la ligne ne compare rien. " +
+      "Sur le trait d'une comparaison, les communes sont placées selon leur chiffre, et non selon leur rang comme dans la bande de profil.</div>";
   }
 
   function corps() {
     var z = $("#pt-corps");
     if (!z) return;
-    z.innerHTML = etat.vue === "chercher" ? vueChercher() : vuePortrait();
+    refs = [];
+    z.innerHTML = etat.vue === "chercher" ? vueChercher() : (etat.vue === "comparer" ? vueComparer() : vuePortrait());
+    if (etat.vue !== "chercher") z.insertAdjacentHTML("beforeend", pied());
+    majTitre();
     var p = document.getElementById(PANEL);
     Array.prototype.forEach.call(p.querySelectorAll("[data-vue]"), function (b) {
       var on = b.dataset.vue === etat.vue;
@@ -1165,9 +1590,10 @@
       "<h1>Comprendre une commune</h1>" +
       '<p class="lead">Cent communes, et des noms qui ne disent rien à qui arrive. Ici chaque commune est racontée en quelques paragraphes, ' +
       "chaque phrase avec son chiffre, sa place parmi les cent et sa source. Et si vous ne savez pas laquelle regarder, dites ce que vous voulez y trouver.</p>" +
-      '<div class="pt-vues" role="group" aria-label="Deux façons d\'entrer">' +
+      '<div class="pt-vues" role="group" aria-label="Trois façons d\'entrer">' +
       '<button type="button" data-vue="portrait" aria-pressed="true">Le portrait d\'une commune</button>' +
-      '<button type="button" data-vue="chercher" aria-pressed="false">Chercher par critères</button></div>' +
+      '<button type="button" data-vue="chercher" aria-pressed="false">Chercher par critères</button>' +
+      '<button type="button" data-vue="comparer" aria-pressed="false">Comparer des communes</button></div>' +
       '<div id="pt-corps"></div>' + lireNote() +
       '<p class="hint">Sources : ' + esc((kb.meta.sources || []).join(" · ")) + ". Base construite le " +
       esc(String(kb.meta.construit || "").split("-").reverse().join("/")) + ". Vos choix restent dans ce navigateur.</p>";
@@ -1175,9 +1601,14 @@
   }
 
   // L'adresse suit la commune affichée : le portrait se partage par son lien.
-  function poserAdresse() {
-    var h = "#portrait/" + (etat.vue === "chercher" ? "chercher" : encodeURIComponent(etat.commune) +
+  function adresse() {
+    if (etat.vue === "comparer" && etat.cmp.length > 1) return "#portrait/comparer/" + etat.cmp.map(encodeURIComponent).join("/");
+    return "#portrait/" + (etat.vue === "chercher" ? "chercher" : encodeURIComponent(etat.commune) +
       (etat.quartier && etat.commune === "Luxembourg" ? "/" + encodeURIComponent(etat.quartier) : ""));
+  }
+
+  function poserAdresse() {
+    var h = adresse();
     try { if (window.location.hash !== h) history.replaceState(null, "", h); } catch (e) { /* file:// */ }
   }
 
@@ -1186,6 +1617,15 @@
     if (h.indexOf("portrait/") !== 0 || !kb) return false;
     var parts = h.slice(9).split("/").map(function (s) { try { return decodeURIComponent(s); } catch (e) { return s; } });
     if (parts[0] === "chercher") { etat.vue = "chercher"; return true; }
+    if (parts[0] === "comparer") {
+      // #portrait/comparer/A/B, avec une troisième commune facultative. Un
+      // nom inconnu est écarté ; s'il n'en reste qu'un, on ouvre son portrait.
+      var l = nettoyerCmp(parts.slice(1).map(function (n) { var x = trouverCommune(n); return x ? x.nom : ""; }));
+      if (l.length > 1) { etat.vue = "comparer"; etat.cmp = l; return true; }
+      if (l.length === 1) { etat.vue = "portrait"; etat.commune = l[0]; etat.quartier = ""; return true; }
+      if (parts.length < 2 || !parts[1]) { etat.vue = "comparer"; return true; }
+      return false;
+    }
     var c = trouverCommune(parts[0]);
     if (!c) return false;
     etat.vue = "portrait";
@@ -1241,7 +1681,21 @@
         if (txt) txt.hidden = ouvert;
         return;
       }
-      if (t.dataset.vue) { etat.vue = t.dataset.vue; garder(); corps(); poserAdresse(); return; }
+      // garder() passe après le dessin : c'est lui qui choisit la paire quand il n'y en a pas encore.
+      if (t.dataset.vue) { etat.vue = t.dataset.vue; corps(); garder(); poserAdresse(); return; }
+      if (t.dataset.outil === "imprimer") { window.print(); return; }
+      if (t.dataset.outil === "copier") { copierLien(t); return; }
+      if (t.id === "pt-vers-cmp") {
+        var champCmp = $("#pt-cmp-nom");
+        viser("#pt-cmp-avec");
+        if (champCmp) { try { champCmp.focus({ preventScroll: true }); } catch (err) { champCmp.focus(); } }
+        return;
+      }
+      if (t.id === "pt-cmp-voir") { comparerSaisie(); return; }
+      if (t.dataset.comparer) { comparer([etat.commune, t.dataset.comparer]); return; }
+      if (t.id === "pt-c-retirer") { comparer(etat.cmp.slice(0, 2)); return; }
+      if (t.id === "pt-cmp-go") { if (comparer(coches)) coches = []; return; }
+      if (t.id === "pt-cmp-vider") { coches = []; majResultats(); return; }
       if (t.id === "pt-voir") {
         var c = trouverCommune($("#pt-commune").value);
         if (c) montrerCommune(c.nom, true);
@@ -1287,7 +1741,7 @@
         var q = $("#pt-q"); if (q) q.value = t.dataset.exemple;
         return;
       }
-      if (t.id === "pt-raz") { etat.f = neuf().f; nonCompris = []; toutes = false; garder(); corps(); return; }
+      if (t.id === "pt-raz") { etat.f = neuf().f; nonCompris = []; coches = []; toutes = false; garder(); corps(); return; }
       if (t.id === "pt-plus") { toutes = !toutes; majResultats(); return; }
     });
     p.addEventListener("submit", function (e) {
@@ -1301,6 +1755,18 @@
     p.addEventListener("change", function (e) {
       var t = e.target;
       if (t.id === "pt-commune") { var c = trouverCommune(t.value); if (c) montrerCommune(c.nom, true); return; }
+      if (t.dataset && t.dataset.coche) {
+        var k = coches.indexOf(t.dataset.coche);
+        if (t.checked && k < 0 && coches.length < 3) coches.push(t.dataset.coche);
+        else if (!t.checked && k >= 0) coches.splice(k, 1);
+        // La liste est redessinée, et la case retrouve le focus : au clavier
+        // on continue de cocher là où l'on était.
+        var nomCoche = t.dataset.coche;
+        majResultats();
+        Array.prototype.forEach.call(p.querySelectorAll("[data-coche]"), function (x) { if (x.dataset.coche === nomCoche) x.focus(); });
+        return;
+      }
+      if (t.dataset && t.dataset.slot) { changerSlot(t, true); return; }
       if (t.dataset && t.dataset.f && t.tagName === "SELECT") {
         etat.f[t.dataset.f][t.dataset.cle] = t.value; etat.f[t.dataset.f].on = true; delete etat.f[t.dataset.f].mot;
         garder(); corps();
@@ -1314,6 +1780,8 @@
         if (c && c.nom !== etat.commune) montrerCommune(c.nom, true);
         return;
       }
+      // Dans la comparaison aussi, un nom complet choisi dans la liste suffit.
+      if (t.dataset && t.dataset.slot) { if (communeDe(t.value)) changerSlot(t, false); return; }
       if (!t.dataset || !t.dataset.f || t.tagName !== "INPUT") return;
       var f = etat.f[t.dataset.f], v = Math.max(0, Number(t.value) || 0);
       f[t.dataset.cle] = v; f.on = v > 0; delete f.mot;
@@ -1323,9 +1791,38 @@
       if (b) { b.classList.toggle("actif", f.on); b.setAttribute("aria-pressed", f.on ? "true" : "false"); }
       toutes = false; garder(); majResultats();
     });
+    p.addEventListener("keydown", function (e) {
+      if (e.key !== "Enter") return;
+      if (e.target.id === "pt-cmp-nom") { e.preventDefault(); comparerSaisie(); }
+      else if (e.target.dataset && e.target.dataset.slot) { e.preventDefault(); changerSlot(e.target, true); }
+    });
     window.addEventListener("hashchange", function () {
       if (lireAdresse()) { garder(); corps(); }
     });
+  }
+
+  // Depuis un portrait : le nom tapé dans « Comparer avec… ».
+  function comparerSaisie() {
+    var champ = $("#pt-cmp-nom"), aide = $("#pt-cmp-aide"), c = champ ? trouverCommune(champ.value) : null;
+    if (c && c.nom !== etat.commune) { comparer([etat.commune, c.nom]); return; }
+    if (aide) aide.textContent = c ? "C'est la commune du portrait : choisissez-en une autre." : "Ce nom ne désigne pas une commune, ou en désigne plusieurs : choisissez dans la liste.";
+  }
+
+  // Dans la comparaison : un des trois champs a changé. dire vaut false
+  // pendant la frappe, pour ne pas reprocher un nom qui n'est pas fini.
+  function changerSlot(champ, dire) {
+    var k = Number(champ.dataset.slot), aide = $("#pt-c-aide"), c = trouverCommune(champ.value), l = etat.cmp.slice();
+    if (!champ.value.trim() && k === 2) { if (l.length > 2) comparer(l.slice(0, 2)); return; }
+    if (c && c.nom === l[k]) return;
+    if (!c || l.indexOf(c.nom) >= 0) {
+      if (dire && aide) aide.textContent = c ? c.nom + " est déjà dans la comparaison." : "Ce nom ne désigne pas une commune, ou en désigne plusieurs : choisissez dans la liste.";
+      return;
+    }
+    if (k > l.length) k = l.length;
+    l[k] = c.nom;
+    comparer(l);
+    var again = document.getElementById("pt-c-" + k);
+    if (again) again.focus();
   }
 
   function viser(sel) {
@@ -1338,7 +1835,7 @@
     var s = document.createElement("style");
     s.id = "pt-style";
     s.textContent = [
-      ".pt-vues{display:inline-grid;grid-template-columns:repeat(2,minmax(0,1fr));border:1px solid var(--border-fort);border-radius:12px;background:var(--surface);margin:0 0 24px;max-width:100%}",
+      ".pt-vues{display:inline-grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--border-fort);border-radius:12px;background:var(--surface);margin:0 0 24px;max-width:100%}",
       ".pt-vues button{min-height:48px;padding:8px 18px;border:0;background:none;color:var(--text-2);font:inherit;font-size:14.5px;line-height:1.3;cursor:pointer;border-radius:11px}",
       ".pt-vues button:hover{background:var(--surface-2)}",
       ".pt-vues button.actif{background:var(--accent-soft);color:var(--accent);font-weight:600;box-shadow:inset 0 0 0 1.5px var(--accent)}",
@@ -1437,12 +1934,83 @@
       ".pt-l-va{font-size:12.5px;font-weight:600;color:var(--accent)}",
       "#pt-plus{margin-top:12px;min-height:44px}",
       ".pt-sans{margin-top:16px;font-size:13.5px;color:var(--text-2)}.pt-sans summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:var(--accent)}.pt-sans p{margin:4px 0 0;line-height:1.6}",
+      // Les outils d'un portrait ou d'une comparaison : comparer, imprimer, copier le lien.
+      ".pt-outils{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:16px 0 0}.pt-outils .btn{min-height:44px}",
+      ".pt-copie{font-size:13.5px;font-weight:600;color:var(--ok)}.pt-copie:empty{display:none}",
+      ".pt-lien-champ{flex:1 1 100%;min-height:44px;font-size:13px}",
+      // Le numéro de renvoi et le pied des sources n'existent que sur le papier.
+      ".pt-ref,.pt-pied{display:none}",
+      ".pt-cmp-avec .pt-choix-l{margin-top:12px}.pt-para p.aide-champ{margin:12px 0 0;font-size:13.5px;line-height:1.45;color:var(--muted)}",
+      // Les cases à cocher de la recherche : 44 pixels au doigt, la case elle-même reste à sa taille.
+      ".pt-cmp-barre{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 12px;padding:10px 14px;border:1px dashed var(--border-fort);border-radius:var(--r-s)}",
+      ".pt-cmp-barre p{flex:1 1 220px;margin:0;font-size:13.5px;line-height:1.45;color:var(--text-2)}",
+      ".pt-cmp-barre .btn,.pt-cmp-barre .chip{min-height:44px}",
+      ".pt-cmp-barre .btn[disabled]{opacity:.5;cursor:not-allowed;transform:none;box-shadow:none}",
+      ".pt-liste li{display:flex;align-items:stretch;gap:6px;min-width:0}.pt-liste .pt-ligne{flex:1 1 0;width:auto;min-width:0}",
+      ".pt-coche{flex:none;display:grid;place-items:center;width:44px;min-height:44px;margin:0;border:1px solid var(--border);border-radius:var(--r-s);background:var(--surface);cursor:pointer}",
+      ".pt-coche:hover{border-color:var(--accent)}",
+      ".pt-coche input{width:20px;height:20px;min-height:0;margin:0;padding:0;accent-color:var(--accent);cursor:pointer}.pt-coche input[disabled]{cursor:not-allowed}",
+      // La comparaison. Une marque par commune, distinguée par sa forme autant que par sa teinte : losange, rond, carré creux.
+      ".pt-c-choix h2{margin:0 0 14px;font-size:21px}",
+      ".pt-c-champs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}",
+      ".pt-c-champ label{display:flex;align-items:center;gap:8px;margin-bottom:8px}.pt-c-champ input{min-height:44px}.pt-c-champ .chip{margin-top:8px;min-height:44px}",
+      ".pt-c-pt{flex:none;display:inline-block;width:12px;height:12px;box-sizing:border-box}",
+      ".pt-c-pt.a{background:var(--accent);transform:rotate(45deg) scale(.86)}",
+      ".pt-c-pt.b{background:var(--text);border-radius:50%}",
+      ".pt-c-pt.c{background:var(--surface);border:3px solid var(--text)}",
+      "#pt-c-titre:focus{outline:none}",
+      ".pt-c-l{padding:16px 0;border-top:1px solid var(--border)}.pt-c-theme h3+.pt-c-l{border-top:0;padding-top:4px}",
+      ".pt-c-l h4{margin:0 0 8px;font-size:15px;line-height:1.35;font-weight:650;color:var(--text)}",
+      ".pt-c-vals{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:6px 18px}",
+      ".pt-c-vals li{display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-areas:\"m n\" \". v\" \". r\";column-gap:8px;align-items:center;font-size:14px;line-height:1.4;min-width:0}",
+      ".pt-c-vals .pt-c-pt{grid-area:m}.pt-c-nom{grid-area:n;color:var(--text-2);overflow-wrap:anywhere}",
+      ".pt-c-v{grid-area:v;font-size:17px;font-weight:650;font-variant-numeric:tabular-nums;color:var(--text)}",
+      ".pt-c-v.vide{font-size:14px;font-weight:400;color:var(--muted)}",
+      ".pt-c-rg{grid-area:r;font-size:12.5px;color:var(--muted)}",
+      // Le trait commun : A au-dessus, B au-dessous, C sur le trait, pour que deux chiffres voisins restent lisibles.
+      ".pt-c-axe{position:relative;height:30px;margin:10px 7px 0}",
+      ".pt-c-axe::before{content:\"\";position:absolute;left:-7px;right:-7px;top:14px;height:2px;border-radius:1px;background:var(--border-fort)}",
+      ".pt-c-axe .pt-b-med{top:10px}.pt-c-axe .pt-c-pt{position:absolute;margin-left:-6px}",
+      ".pt-c-axe .pt-c-pt.a{top:0}.pt-c-axe .pt-c-pt.b{top:18px}.pt-c-axe .pt-c-pt.c{top:9px}",
+      ".pt-para p.pt-c-ph{margin:10px 0 0;font-size:15.5px;line-height:1.6;color:var(--text-2)}.pt-para p.pt-c-ph.pt-absent{color:var(--muted)}",
+      ".pt-c-ph b{color:var(--text);font-weight:650;white-space:nowrap}",
+      ".pt-c-rep{pointer-events:none}.pt-c-rep circle{fill:var(--surface);stroke:var(--text);stroke-width:1.4}.pt-c-rep text{font:700 10px var(--sans);fill:var(--text)}",
+      ".pt-c-leg{list-style:none;display:flex;flex-wrap:wrap;gap:6px 16px;margin:12px 0 0;padding:0;font-size:13px;color:var(--text-2)}.pt-c-leg li{display:flex;align-items:center;gap:7px}",
       ".pt-lire{margin-top:36px}",
       ".pt-vues button:focus-visible,.pt-lien:focus-visible,.pt-q-l:focus-visible,.pt-ligne:focus-visible,.pt-pris:focus-visible{outline:2px solid var(--accent);outline-offset:2px}",
       "@media (max-width:980px){.pt-grille{grid-template-columns:1fr}.pt-cote{position:static;grid-template-columns:minmax(0,300px) minmax(0,1fr);order:-1}.pt-q-grille,.pt-res-haut{grid-template-columns:1fr}.pt-res-carte .pt-carte{max-width:320px;margin:0 auto}}",
       // Au téléphone la carte passe avant le texte, petite, et la bande de profil après : on lit d'abord où l'on est.
       "@media (max-width:680px){.pt-vues{display:grid}.pt-vues button{padding:8px 10px;font-size:14px}.pt-cote{display:contents}.pt-carte-bloc{order:-1}.pt-carte-bloc .pt-carte{max-width:230px;margin:0 auto}" +
-        ".pt-texte header h2{font-size:36px}.pt-para p,.pt-phs,.pt-trois{font-size:15.5px}.pt-actions .btn{flex:1 1 100%;text-align:center}.pt-choix-l .btn{flex:1 1 100%}.pt-f input{width:92px}.pt-f select{flex:1 1 100%}.pt-l-va{display:none}}"
+        ".pt-texte header h2{font-size:36px}.pt-para p,.pt-phs,.pt-trois{font-size:15.5px}.pt-actions .btn{flex:1 1 100%;text-align:center}.pt-choix-l .btn{flex:1 1 100%}.pt-f input{width:92px}.pt-f select{flex:1 1 100%}.pt-l-va{display:none}" +
+        ".pt-c-champs{grid-template-columns:1fr}.pt-outils .btn{flex:1 1 auto;justify-content:center}}",
+      // Au téléphone, une ligne de comparaison s'empile : le nom du chiffre, puis une ligne par commune, le trait, la phrase.
+      "@media (max-width:560px){.pt-c-vals{grid-template-columns:1fr}.pt-c-vals li{grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:\"m n v\" \". r r\"}.pt-c-v{font-size:16px;text-align:right}}",
+      // L'impression d'un portrait ou d'une comparaison : le texte seul, noir sur blanc quel que soit le thème,
+      // sur deux colonnes pour tenir en deux ou trois pages, chaque « i » devenu un numéro, la carte et le
+      // profil gardés sous le texte, et les sources en pied.
+      "@media print{html.pt-imprime{--bg:#fff!important;--bg-alt:#fff!important;--surface:#fff!important;--surface-2:#ececec!important;--border:#bbb!important;--border-fort:#777!important;" +
+        "--text:#000!important;--text-2:#000!important;--muted:#333!important;--accent:#000!important;--accent-soft:#ececec!important;--warn:#000!important;--ok:#000!important;background:#fff!important}" +
+        "html.pt-imprime body{background:#fff!important;color:#000!important;padding-top:0!important}" +
+        "html.pt-imprime header.top,html.pt-imprime footer,html.pt-imprime #widget,html.pt-imprime #widget-btn,html.pt-imprime .panel:not(#panel-portrait){display:none!important}" +
+        "#panel-portrait{padding-top:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}" +
+        "#panel-portrait>h1,#panel-portrait>.lead,#panel-portrait>.hint,#panel-portrait .pt-vues,#panel-portrait .pt-choix,#panel-portrait .pt-outils,#panel-portrait .pt-fin,#panel-portrait .pt-src-txt," +
+        "#panel-portrait .pt-ecran,#panel-portrait .pt-q-rang,#panel-portrait .pt-quartiers>.notice,#panel-portrait .pt-quartiers>.lead{display:none!important}" +
+        ".pt-ref{display:inline;font-size:.68em;line-height:0;vertical-align:super;margin-left:1px}" +
+        ".pt-pied{display:block;margin-top:16px;padding-top:10px;border-top:1px solid #000;font-size:8pt;line-height:1.38}.pt-pied h3{margin:0 0 6px;font-size:11pt}.pt-pied ol{margin:0;padding-left:22px;column-count:2;column-gap:9mm}.pt-pied li{break-inside:avoid}.pt-pied p{margin:8px 0 0;overflow-wrap:anywhere}" +
+        ".pt-grille,.pt-q-detail{display:block;column-count:2;column-gap:9mm}.pt-texte{display:contents}" +
+        ".pt-texte>header{column-span:all;margin:0 0 3mm}.pt-q-carte{display:none}" +
+        ".pt-cote{column-span:all;position:static;display:grid;grid-template-columns:40mm minmax(0,1fr);gap:8mm;align-items:start;margin:6mm 0 0;padding-top:4mm;border-top:1px solid #000;break-inside:avoid}" +
+        ".pt-cote .card{box-shadow:none;border:0;padding:0;background:none}.pt-cote .pt-carte{max-height:52mm}.pt-profil{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px 14px}.pt-b-tete{font-size:8pt}.pt-b-tete b{white-space:normal;text-align:right}" +
+        // Dans une comparaison la carte n'est qu'un repère : elle suit le texte dans la colonne, sans barrer la page.
+        ".pt-cmp~.pt-cote{column-span:none;display:block;margin-top:9px;padding-top:8px;border-top:1px solid #bbb}.pt-cmp~.pt-cote .pt-carte{max-height:48mm}" +
+        ".pt-texte header h2,.pt-q-detail .pt-texte header h2{font-size:26pt}.pt-para{margin-top:9px;padding-top:8px}.pt-texte>header+.pt-para{margin-top:0}.pt-para h3{font-size:11.5pt;margin-bottom:4px;break-after:avoid}" +
+        ".pt-para p,.pt-phs,.pt-trois,.pt-para p.pt-c-ph{font-size:9.5pt;line-height:1.42}.pt-ph{margin-bottom:4px}.pt-para p.pt-note,.pt-note{font-size:8pt;line-height:1.4;margin-top:4px}" +
+        ".pt-para:not(.pt-c-theme),.pt-ph,.pt-trois li,.pt-c-l,.pt-b,.pt-carte-bloc,.pt-profil-bloc,.pt-lire{break-inside:avoid}" +
+        ".pt-c-l{padding:7px 0}.pt-c-l h4{font-size:9.5pt;margin-bottom:3px;break-after:avoid}.pt-c-vals{grid-template-columns:1fr;gap:2px}.pt-c-vals li{font-size:8.5pt;grid-template-columns:auto minmax(0,1fr) auto auto;grid-template-areas:\"m n r v\";column-gap:7px}" +
+        ".pt-c-v{font-size:9.5pt;text-align:right;min-width:27mm}.pt-c-rg{font-size:7.5pt}" +
+        ".pt-c-axe{margin-top:4px;height:26px}.pt-c-axe::before{top:12px}.pt-c-axe .pt-b-med{top:8px}.pt-c-axe .pt-c-pt.b{top:14px}.pt-c-axe .pt-c-pt.c{top:7px}.pt-b-bornes{font-size:7.5pt}.pt-para p.pt-c-ph{margin-top:5px}" +
+        ".pt-quartiers{margin-top:14px;padding-top:10px}.pt-quartiers>h2{font-size:14pt;margin:0 0 6px}.pt-q-grille{display:block;margin-top:0}" +
+        ".pt-lire{margin-top:12px;padding:8px 10px;font-size:7.5pt;line-height:1.38;box-shadow:none}}"
     ].join("\n");
     document.head.appendChild(s);
   }
@@ -1476,7 +2044,16 @@
     var p = document.getElementById(PANEL);
     if (!p || !$("#pt-corps")) return;
     var a = document.activeElement;
-    if (a && p.contains(a) && (a.tagName === "INPUT" || a.tagName === "SELECT")) { majResultats(); return; }
+    if (a && p.contains(a) && (a.tagName === "INPUT" || a.tagName === "SELECT")) {
+      if (etat.vue === "chercher") { majResultats(); return; }
+      // Portrait et comparaison : le texte est redessiné avec les arrêts et
+      // les écoles, puis le champ retrouve ce qui y était tapé et le curseur.
+      var id = a.id, v = a.value, d0 = a.selectionStart, d1 = a.selectionEnd;
+      corps();
+      var b = id ? document.getElementById(id) : null;
+      if (b) { b.value = v; b.focus(); try { b.setSelectionRange(d0, d1); } catch (e) { /* champ sans sélection */ } }
+      return;
+    }
     corps();
   }
 
@@ -1506,6 +2083,7 @@
       lireAdresse();
       if (!communeDe(etat.commune)) etat.commune = "Luxembourg";
       if (!communeDe(etat.f.dist.lieu)) etat.f.dist.lieu = "Luxembourg";
+      etat.cmp = nettoyerCmp(etat.cmp);
       ecrire();
       brancher();
       chargerAppoints();
@@ -1517,9 +2095,16 @@
   function surveiller() {
     var p = document.getElementById(PANEL);
     if (!p) return;
-    var obs = new MutationObserver(function () { if (!p.hidden) init(); });
+    // La classe posée sur la page dit à la feuille d'impression que c'est ce
+    // panneau que l'on imprime ; le titre de l'onglet suit le même signal.
+    function suivre() {
+      document.documentElement.classList.toggle("pt-imprime", !p.hidden);
+      if (!p.hidden) init();
+      majTitre();
+    }
+    var obs = new MutationObserver(suivre);
     obs.observe(p, { attributes: true, attributeFilter: ["hidden"] });
-    if (!p.hidden) init();
+    suivre();
   }
 
   // Pour les essais et pour les autres modules : lire une phrase libre sans
