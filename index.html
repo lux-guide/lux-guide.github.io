@@ -26,7 +26,7 @@
 <link rel="stylesheet" href="app/styles.css?v=49">
 <link rel="stylesheet" href="app/guide.css?v=4">
 <link rel="stylesheet" href="app/simulateur.css?v=5">
-<link rel="stylesheet" href="app/entete.css?v=3">
+<link rel="stylesheet" href="app/entete.css?v=4">
 <link rel="stylesheet" href="app/visuels.css?v=2">
 <link rel="stylesheet" href="app/accueil.css?v=2">
 <script src="app/mesure.js" defer></script>
@@ -36,7 +36,7 @@
 <!-- La barre, ses menus et leur comportement sont communs a tout le site :
      app/entete.js les ecrit ici, avant que les autres scripts ne les cherchent. -->
 <header class="top" id="entete" data-racine=""></header>
-<script src="app/entete.js?v=7"></script>
+<script src="app/entete.js?v=8"></script>
 
 <main id="contenu">
 
@@ -711,6 +711,10 @@
   <!-- Données publiques : le module app/donnees.js écrit ce panneau au premier affichage. -->
   <section class="panel" role="region" aria-label="Données publiques" id="panel-donnees" hidden></section>
 
+  <!-- Mon dossier : tout ce qui est saisi sur le site, à télécharger et à reprendre.
+       Le panneau est écrit par app/dossier.js à son premier affichage. -->
+  <section class="panel" role="region" aria-label="Mon dossier" id="panel-dossier" hidden></section>
+
   <section class="panel" role="region" aria-label="Bus, tram et train" id="panel-lignes" hidden>
     <h1>Chercher un logement sur une ligne de bus, de tram ou de train</h1>
     <p class="lead">
@@ -966,6 +970,10 @@
           Les autres cartes du site ne chargent que leur fond, et « Trouver ma commune » ne
           fait aucun appel réseau.
         </div>
+        <p style="margin:16px 0 0">
+          <a href="#dossier" id="par-vers-dossier">Tout voir et sauvegarder : Mon dossier</a>.
+          Un résumé de ces données, à télécharger dans un fichier avant de les effacer ou de changer d'appareil.
+        </p>
         <div style="margin-top:14px; display:flex; gap:8px; flex-wrap:wrap">
           <button class="btn danger" id="par-effacer">Effacer toutes mes données</button>
         </div>
@@ -1096,13 +1104,15 @@
 <!-- Avant ui.js et hors du chargeur différé : le bloc « Par où commencer ? »
      est le deuxième écran de l'accueil, il doit être là au premier affichage. -->
 <script src="app/chemins.js?v=1"></script>
-<script src="app/ui.js?v=55"></script>
+<script src="app/ui.js?v=56"></script>
 <!-- Les modules d'onglet ne servent pas au premier affichage de l'accueil :
      ils arrivent juste après, dans l'ordre, sans retenir la page. Une adresse
-     qui ouvre directement un de leurs onglets les charge tout de suite. -->
+     qui ouvre directement un de leurs onglets les charge tout de suite.
+     selection.js passe en tête : les outils de communes s'en servent dès
+     leur premier dessin. -->
 <script>
 (function () {
-  var M = ["app/lignes.js?v=9", "app/cartes.js?v=18", "app/jeux.js?v=5", "app/trouver.js?v=4", "app/portrait.js?v=3", "app/budget.js?v=2", "app/donnees.js?v=2", "app/risques.js?v=3", "app/animation.js?v=1", "app/communaute.js?v=39"];
+  var M = ["app/selection.js?v=1", "app/lignes.js?v=9", "app/cartes.js?v=19", "app/jeux.js?v=5", "app/trouver.js?v=5", "app/portrait.js?v=4", "app/budget.js?v=3", "app/donnees.js?v=2", "app/risques.js?v=3", "app/animation.js?v=1", "app/communaute.js?v=39", "app/dossier.js?v=1"];
   function tout() {
     if (tout.fait) return; tout.fait = true;
     M.forEach(function (u) { var s = document.createElement("script"); s.src = u; s.async = false; document.body.appendChild(s); });
@@ -1116,6 +1126,6 @@
 })();
 </script>
 <!-- La recherche reste chargée d'emblée : son bouton et son raccourci doivent répondre à la première frappe. -->
-<script src="app/palette.js?v=3"></script>
+<script src="app/palette.js?v=4"></script>
 </body>
 </html>

@@ -225,22 +225,33 @@
     return { revenus: revenus, depenses: depenses, reste: reste };
   }
 
-  // Les communes de comparaison. Par défaut, les voisines de profil que
-  // calcule « Trouver ma commune », en ne gardant que celles dont le loyer est
-  // publié : comparer à une commune sans chiffre ne montrerait rien.
+  // Les communes gardées dans « Ma sélection » (app/selection.js, chargé
+  // avant ce module ; s'il manquait, le budget marche sans lui).
+  function gardees() { return window.SELECTION ? window.SELECTION.liste() : []; }
+  // Celles de la sélection que l'on peut chiffrer ici : un loyer publié, et
+  // pas la commune du budget elle-même.
+  function gardeesPubliees() {
+    return gardees().filter(function (n) { var c = communeDe(n); return c && n !== etat.commune && loyerPublie(c) !== null; });
+  }
+
+  // Les communes de comparaison. D'abord celles que la personne a gardées
+  // dans sa sélection, puis les voisines de profil que calcule « Trouver ma
+  // commune ». Dans les deux cas, seules celles dont le loyer est publié :
+  // comparer à une commune sans chiffre ne montrerait rien.
   function comparees() {
-    var auto = [];
+    var auto = [], sel = gardeesPubliees();
     if (window.TROUVER && window.TROUVER.semblables) {
       auto = window.TROUVER.semblables(etat.commune, 99).filter(function (s) { return loyerPublie(s.c) !== null; })
         .map(function (s) { return s.c.nom; });
     }
+    auto = sel.concat(auto.filter(function (n) { return sel.indexOf(n) < 0; }));
     var prises = {}, k = 0;
     prises[etat.commune] = 1;
     etat.comparer.forEach(function (n) { if (n) prises[n] = 1; });
     return etat.comparer.map(function (n) {
       if (n && communeDe(n)) return { nom: n, auto: false };
       while (k < auto.length && prises[auto[k]]) k++;
-      if (k < auto.length) { prises[auto[k]] = 1; return { nom: auto[k], auto: true }; }
+      if (k < auto.length) { prises[auto[k]] = 1; return { nom: auto[k], auto: true, gardee: sel.indexOf(auto[k]) >= 0 }; }
       return { nom: null, auto: false };
     });
   }
@@ -320,22 +331,30 @@
 
   function blocComparer(sal, lg, b) {
     var liste = comparees(), noms = kb.communes.map(function (c) { return c.nom; }).sort(function (a, z) { return a.localeCompare(z, "fr"); });
+    // Dans chaque liste, « Ma sélection » d'abord, sous son titre.
+    var ordre = window.SELECTION ? window.SELECTION.dAbord(noms, etat.commune) : { choisies: [], autres: noms.filter(function (n) { return n !== etat.commune; }) };
+    var nSel = gardeesPubliees().length;
     var h = '<div class="bg-comp"><h3>Le même budget ailleurs</h3>' +
       '<p class="hint">Seul le loyer change : le loyer moyen annoncé de chaque commune remplace ' +
       (lg.origine === "saisi" ? "le vôtre" : lg.origine === "annonce" ? "celui de " + esc(etat.commune) : "le loyer manquant") +
-      ". Proposées d'abord, les communes au profil le plus proche de " + esc(etat.commune) +
-      " dont le loyer est publié. Changez-les à volonté.</p><div class=\"bg-comp-grille\">";
+      (nSel ? ". Proposées d'abord, " + (nSel > 1 ? "les communes de votre sélection" : "la commune de votre sélection") + " dont le loyer est publié" +
+          (nSel < 3 ? ", puis les communes au profil le plus proche de " + esc(etat.commune) : "")
+        : ". Proposées d'abord, les communes au profil le plus proche de " + esc(etat.commune) + " dont le loyer est publié") +
+      '. Changez-les à volonté.</p><div class="bg-comp-grille">';
     liste.forEach(function (x, n) {
       var c = x.nom ? communeDe(x.nom) : null, pub = loyerPublie(c);
       h += '<div class="bg-comp-carte" data-comp-nom="' + esc(x.nom || "") + '">' +
         '<label class="bg-sr" for="bg-comp-' + n + '">Commune de comparaison ' + (n + 1) + "</label>" +
         '<select id="bg-comp-' + n + '" data-comp="' + n + '"><option value="">' + (x.nom ? "Proposition du site" : "Choisir une commune") + "</option>";
-      noms.forEach(function (nom) {
-        if (nom === etat.commune) return;
+      var option = function (nom) {
         var p = loyerPublie(communeDe(nom));
-        h += '<option value="' + esc(nom) + '"' + (nom === x.nom ? " selected" : "") + ">" + esc(nom) +
+        return '<option value="' + esc(nom) + '"' + (nom === x.nom ? " selected" : "") + ">" + esc(nom) +
           (p === null ? " (loyer non publié)" : "") + "</option>";
-      });
+      };
+      if (ordre.choisies.length) {
+        h += '<optgroup label="Ma sélection">' + ordre.choisies.map(option).join("") + '</optgroup><optgroup label="Les autres communes">' +
+          ordre.autres.map(option).join("") + "</optgroup>";
+      } else h += ordre.autres.map(option).join("");
       h += "</select>";
       if (!c) {
         h += '<p class="bg-comp-vide">Choisissez une commune pour la comparer.</p>';
@@ -350,7 +369,7 @@
             (Math.abs(ecart) <= 0.5 ? "Le même reste, à l'euro près"
               : eur(Math.abs(ecart)) + (ecart > 0 ? " de plus par mois" : " de moins par mois")) + "</p>";
         }
-        if (x.auto) h += '<p class="bg-comp-note">Profil proche de ' + esc(etat.commune) + "</p>";
+        if (x.auto) h += '<p class="bg-comp-note">' + (x.gardee ? "Dans votre sélection" : "Profil proche de " + esc(etat.commune)) + "</p>";
       }
       h += "</div>";
     });
@@ -492,6 +511,17 @@
       ". Un couple non marié ne s'impose pas ensemble : laissez ce champ vide et portez le net de l'autre dans « Autres revenus nets ».</p>";
   }
 
+  // La liste où l'on tape un nom de commune. Celles de la sélection viennent
+  // en tête, étiquetées : une liste de saisie n'a pas de titres de groupe.
+  function listeCommunes() {
+    var noms = kb.communes.map(function (x) { return x.nom; }).sort(function (a, z) { return a.localeCompare(z, "fr"); });
+    var d = window.SELECTION ? window.SELECTION.dAbord(noms) : { choisies: [], autres: noms };
+    function loyer(n) { return loyerPublie(communeDe(n)) === null ? "loyer non publié" : "loyer publié"; }
+    return '<datalist id="bg-communes">' +
+      d.choisies.map(function (n) { return '<option value="' + esc(n) + '" label="Ma sélection, ' + loyer(n) + '">Ma sélection, ' + loyer(n) + "</option>"; }).join("") +
+      d.autres.map(function (n) { return '<option value="' + esc(n) + '">' + loyer(n) + "</option>"; }).join("") + "</datalist>";
+  }
+
   function formulaire() {
     var c = communeDe(etat.commune);
     var h = '<div class="card bg-form">';
@@ -512,10 +542,7 @@
     h += "<h2>Votre logement</h2>";
     h += '<div><label for="bg-commune">Commune</label>' +
       '<input type="text" id="bg-commune" list="bg-communes" autocomplete="off" spellcheck="false" value="' + esc(etat.commune) + '" placeholder="Tapez les premières lettres">' +
-      '<datalist id="bg-communes">' +
-      kb.communes.map(function (x) { return x.nom; }).sort(function (a, z) { return a.localeCompare(z, "fr"); }).map(function (n) {
-        return '<option value="' + esc(n) + '">' + (loyerPublie(communeDe(n)) === null ? "loyer non publié" : "loyer publié") + "</option>";
-      }).join("") + "</datalist>" +
+      listeCommunes() +
       '<p class="aide-champ" id="bg-commune-aide">' + (c ? "Canton de " + esc(c.canton) + ". " : "") + "Les cent communes du pays : effacez le nom et tapez quelques lettres pour chercher.</p></div>";
     h += '<div class="bg-segments" role="radiogroup" aria-label="Votre logement">' +
       [["louer", "Je loue un appartement"], ["loge", "Je suis déjà logé"]].map(function (x) {
@@ -560,6 +587,7 @@
       "<h1>" + TITRE + "</h1>" +
       '<p class="lead">Avec ce salaire brut, dans cette commune, que reste-t-il en fin de mois ? Le net sort du même calcul que le simulateur, ' +
       "le loyer est celui des annonces de la commune quand il est publié, et tout le reste est ce que vous saisissez.</p>" +
+      '<div data-sel-barre="budget" hidden></div>' +
       '<div class="bg-corps"><div class="bg-gauche"><div id="bg-form">' + formulaire() + "</div>" +
       '<div class="bg-flottant" id="bg-flottant" hidden></div></div><div id="bg-resultat"></div></div>' +
       '<div class="notice small bg-methode"><strong>D\'où vient chaque chiffre.</strong>' +
@@ -572,6 +600,7 @@
       "<li><b>Votre saisie :</b> tout le reste. Aucune dépense courante n'est estimée à votre place.</li></ul></div>" +
       '<p class="hint">Sources des communes : ' + esc((kb.meta.sources || []).slice(1).join(" · ")) + ". Base construite le " +
       esc(String(kb.meta.construit || "").split("-").reverse().join("/")) + ". Vos montants restent dans ce navigateur, rien n'est envoyé.</p>";
+    if (window.SELECTION) window.SELECTION.poser();
     resultat();
   }
 
@@ -695,6 +724,15 @@
         var again = document.getElementById("bg-comp-" + t.dataset.comp);
         if (again) again.focus();
       }
+    });
+
+    // La sélection a changé, ici ou dans un autre onglet : la liste de saisie
+    // la met en tête, et « Le même budget ailleurs » la propose d'abord. Un
+    // choix fait à la main dans une des trois listes n'est pas touché.
+    if (window.SELECTION) window.SELECTION.surChangement(function () {
+      var d = document.getElementById("bg-communes");
+      if (d) d.outerHTML = listeCommunes();
+      resultat();
     });
 
     // Le champ de la commune porte déjà un nom : sans sélection à l'entrée, la
