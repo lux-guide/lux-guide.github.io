@@ -34,6 +34,7 @@
       { panneau: "faq", nom: "Questions et réponses", aide: "Toutes les questions recensées, chaque réponse adossée à une fiche" }
     ] },
     { id: "budget", libelle: "Budget", items: [
+      { panneau: "budget", nom: "Mon budget", aide: "Du salaire brut au reste à vivre, dans la commune de votre choix" },
       { panneau: "simulateur", nom: "Simulateur", aide: "Salaire net, capacité d'emprunt, classe d'impôt" },
       { panneau: "comparateur", nom: "Comparateur", aide: "Habitation, auto, mobile et électricité, critère par critère" },
       { panneau: "avantages", nom: "Économies et avantages fiscaux", aide: "Ce que l'État rend ou ne prélève pas, et s'il faut le demander" },
@@ -65,6 +66,10 @@
     '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true">' +
     '<circle cx="12" cy="12" r="3.1"/>' +
     '<path d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-1.87-.34 1.7 1.7 0 0 0-1 1.56V21a2 2 0 1 1-4 0v-.11a1.7 1.7 0 0 0-1.1-1.56 1.7 1.7 0 0 0-1.87.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.7 1.7 0 0 0 4.6 15a1.7 1.7 0 0 0-1.56-1H3a2 2 0 1 1 0-4h.11a1.7 1.7 0 0 0 1.56-1.1 1.7 1.7 0 0 0-.34-1.87l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.7 1.7 0 0 0 9 4.6h.08A1.7 1.7 0 0 0 10.13 3V3a2 2 0 1 1 4 0v.11a1.7 1.7 0 0 0 1.05 1.56 1.7 1.7 0 0 0 1.87-.34l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.7 1.7 0 0 0 19.4 9v.08a1.7 1.7 0 0 0 1.56 1.05H21a2 2 0 1 1 0 4h-.11a1.7 1.7 0 0 0-1.49 1z"/></svg>';
+
+  var LOUPE =
+    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true">' +
+    '<circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg>';
 
   var entete = document.getElementById("entete");
   if (!entete) return;
@@ -139,6 +144,14 @@
   h += "</nav>";
 
   h += '<div class="top-outils">';
+  // La recherche universelle (app/palette.js, qui écoute ce bouton). Un bouton
+  // sur toutes les pages : le raccourci clavier ne se devine pas, et un
+  // téléphone n'a pas de clavier. Le raccourci s'écrit à côté de la loupe sur
+  // grand écran, avec la touche du système.
+  var MAC = /Mac|iPhone|iPad|iPod/.test(navigator.platform || "");
+  h += '<button type="button" id="palette-btn" class="outil outil-chercher" aria-haspopup="dialog" aria-keyshortcuts="' +
+    (MAC ? "Meta+K" : "Control+K") + '" title="Rechercher dans tout le site" aria-label="Rechercher dans tout le site">' +
+    LOUPE + '<kbd aria-hidden="true">' + (MAC ? "\u2318 K" : "Ctrl K") + "</kbd></button>";
   h += guide
     ? '<button id="admin-btn" class="outil" data-panel="admin" title="Paramètres" aria-label="Paramètres">' + ENGRENAGE + "</button>"
     : '<a class="outil" href="' + esc(racine) + '#admin" title="Paramètres" aria-label="Paramètres">' + ENGRENAGE + "</a>";
@@ -255,5 +268,7 @@
   majDefilement();
   window.addEventListener("load", majDefilement);
 
-  window.Entete = { nav: nav, fermerMenus: fermerMenus, majDefilement: majDefilement };
+  // familles : la recherche universelle lit les outils ici, pour ne pas en
+  // tenir une seconde liste.
+  window.Entete = { nav: nav, fermerMenus: fermerMenus, majDefilement: majDefilement, familles: FAMILLES };
 })();

@@ -492,6 +492,47 @@ autonome, sur la seule base `cartes/communes_kb.js` : aucune donnée de plus, au
 Limites écrites sous le résultat : distances à vol d'oiseau entre centres de communes, loyers
 publiés pour 35 communes seulement, prix annoncés et non signés.
 
+## Mon budget
+
+La question de celui qui arrive tient en une phrase : avec ce salaire brut, dans cette commune,
+que reste-t-il en fin de mois. Le site y répondait en trois onglets, le simulateur pour le net,
+les communes pour le loyer, les avantages pour le reste, et l'addition restait à faire de tête.
+`app/budget.js` la fait sur un seul écran, en module autonome, premier outil de la famille Budget.
+
+1. **Le net n'est pas recalculé.** Il sort de `window.SIM`, par les fonctions `calcul()` et
+   `menage()` que l'onglet Simulateur appelle déjà, avec les mêmes options : forfaits compris,
+   sans le régime des impatriés. Le fichier ne contient aucun taux. Un test pilote les deux
+   onglets avec les mêmes montants et compare les deux nets, au caractère près.
+2. **Le loyer** est le loyer moyen annoncé d'un appartement dans la commune
+   (`cartes/communes_kb.js`, indicateur `loyer_appt`, Observatoire de l'Habitat), que la
+   personne remplace par le sien dès qu'elle le connaît. Il n'est publié que pour 35 communes
+   sur 100 : ailleurs le panneau le dit, demande un loyer, et le résultat s'arrête
+   « avant loyer ». Rien n'est interpolé depuis les communes voisines.
+3. **Les dépenses du mois partent vides.** Aucune moyenne officielle ne dit ce qu'une personne
+   dépense en courses ou en assurances, et une estimation sans source vaut moins qu'un champ
+   vide. Deux valeurs seulement sont reprises, parce que le site les publie déjà avec leur
+   source dans `app/avantages.js` : les transports publics à 0 €, et l'allocation familiale de
+   base par enfant, sans les majorations d'âge. Leur lien officiel s'affiche à côté.
+4. **Le résultat est une cascade** du brut au reste à vivre : cotisations, impôt, net, ce qui
+   s'ajoute, loyer, chaque dépense. Chaque ligne porte son libellé, son signe, son montant et
+   son origine (calculé, moyenne d'annonces, votre saisie) : la couleur regroupe, elle ne dit
+   rien à elle seule.
+5. **Le loyer face au net** : la part, la règle du tiers que demandent souvent les bailleurs,
+   et le renvoi vers la subvention de loyer quand le loyer dépasse le quart du net.
+6. **Le même budget ailleurs** : trois communes, où seul le loyer change. Proposées d'abord,
+   les communes au profil le plus proche (`window.TROUVER.semblables`, exposé par
+   `app/trouver.js`) dont le loyer est publié ; chacune se remplace par une liste.
+
+À deux salaires, le budget suit les paies, et une note donne l'écart que la déclaration commune
+réclamera ou rendra l'année suivante, ramené au mois. Le bouton « Détail du calcul du net »
+écrit les mêmes montants dans les champs du simulateur avant de l'ouvrir : il n'existe pas
+d'état commun aux deux onglets. Les saisies restent dans `luxguide.budget.v1`, et la page
+s'imprime : les champs deviennent du texte, la cascade garde ses couleurs.
+
+Ce que l'outil refuse d'estimer : un loyer là où la source n'en publie pas, toute dépense
+courante, le reste à charge d'une crèche, les majorations d'âge des allocations, et l'impôt
+d'un couple non marié, qui se calcule personne par personne.
+
 ## Ce que l'adresse subit
 
 `app/risques.js` pose sur la carte des logements les cartes officielles de l'État : crues
@@ -773,6 +814,7 @@ lux_guide/
   app/
     entete.js           la barre du site, ses menus et leur comportement, pour toutes les pages
     entete.css          son apparence
+    palette.js          la recherche de tout le site, Ctrl+K
     accueil.css         le premier écran de l'accueil
     visuels.js          un dessin par outil, pour les tuiles de l'accueil
     visuels.css         leurs couleurs et la grille des familles
@@ -783,6 +825,7 @@ lux_guide/
     guide.css           styles de ces fiches
     communaute.js       astuces de la communauté, autonome, une entrée par fiche
     trouver.js          Trouver ma commune : critères pondérés, classement, carte SVG
+    budget.js           Mon budget : du brut au reste à vivre dans une commune, le net du simulateur et le loyer annoncé
     risques.js          cartes officielles (crues, bruit, projets) sur la carte des logements
     simulateur.js       calcul du net et de la capacité d'emprunt
     emprunt_champs.js   ses champs : une liste courte devient une rangée de boutons, un petit nombre un compteur
@@ -838,6 +881,12 @@ Les photos restent là où elles ont du sens : le premier écran et le bandeau d
 Un lien vers le site n'affichait qu'une adresse nue. Chaque page a maintenant sa description, son adresse canonique, ses balises Open Graph et une image de 1200 sur 630 (`assets/partage*.jpg`), ainsi qu'une icône (`assets/favicon.svg` et ses deux PNG). Les images sont composées hors du dépôt à partir de `hero.jpg` ; les chiffres qu'elles portent (48 fiches, 1 006 communes) sont à refaire si le site change.
 
 **À régler :** `hero.jpg` et `logement.jpg` ne figurent pas dans `assets/CREDITS.json`. Leur auteur et leur page d'origine n'ont pas pu être retrouvés ; tant qu'ils manquent, ces deux photos sont publiées sans l'attribution que leur licence exige probablement, et `hero.jpg` sert de fond aux images de partage.
+
+## Une recherche pour tout le site
+
+Ctrl+K (Cmd+K sur Mac), la touche « / » hors d'un champ, ou la loupe de la barre : une seule recherche atteint les outils, les fiches, les questions, les cent communes et les avantages, et propose l'assistant en dernière ligne. Elle ignore les accents, exige tous les mots, tolère un pluriel ou une lettre finale manquante, et classe un titre avant un corps de texte. Elle ne corrige pas une faute au milieu d'un mot. Les outils sont lus dans le menu (`window.Entete.familles`) : un outil ajouté au menu y apparaît seul.
+
+Le module est `app/palette.js`. Sur `prevoyance/` et `immatriculation/`, il charge la base à la première ouverture ; si le chargement échoue, il se limite aux outils et renvoie la recherche au guide par `#chercher/<mots>`. Les versions des fichiers qu'il charge sont écrites en dur dans `palette.js` : à suivre quand on change celles de `kb.js`, `avantages.js` ou `communes_kb.js`. Les cinq derniers résultats ouverts restent dans le navigateur (`luxguide.palette.v1`).
 
 ## Photographies
 

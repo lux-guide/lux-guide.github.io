@@ -236,3 +236,20 @@ nav.tabs button.tab-assistant[aria-expanded="true"] .tab-pt { animation: none; }
   .outil { width: 42px; height: 42px; }
   .brand .mark { width: 34px; height: 34px; }
 }
+
+/* La recherche universelle. Sur grand écran le bouton porte son raccourci :
+   c'est lui qui apprend que Ctrl K existe. En dessous, la place manque et il
+   n'y a souvent pas de clavier, la loupe reste seule. */
+.outil.outil-chercher { display: inline-flex; align-items: center; gap: 8px; width: auto; padding: 0 8px 0 10px; }
+.outil-chercher kbd {
+  font: 600 11px/1 var(--sans); letter-spacing: .2px; color: var(--muted);
+  padding: 4px 6px; border-radius: 6px; white-space: nowrap;
+  background: var(--surface-2); border: 1px solid var(--border);
+  transition: color .16s, border-color .16s;
+}
+.outil-chercher:hover kbd { color: var(--accent); border-color: color-mix(in srgb, var(--accent) 35%, transparent); }
+@media (max-width: 1099px), (pointer: coarse) {
+  .outil.outil-chercher { display: grid; width: 34px; padding: 0; }
+  .outil-chercher kbd { display: none; }
+}
+@media (pointer: coarse) { .outil.outil-chercher { width: 42px; } }

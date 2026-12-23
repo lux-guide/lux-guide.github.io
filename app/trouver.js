@@ -207,7 +207,13 @@
 
   // Les communes dont le profil est le plus proche, sur des indicateurs centrés
   // et réduits. Il en faut au moins cinq en commun pour parler de ressemblance.
-  function semblables(nom) {
+  // « combien » et l'exposition sur window servent à l'onglet Mon budget, qui
+  // compare le même budget dans les communes voisines de profil. Il peut
+  // appeler avant que cet onglet ait été ouvert : la base est alors déjà sur
+  // window, chargée par lui.
+  function semblables(nom, combien) {
+    if (!kb) kb = window.COMMUNES;
+    if (!kb) return [];
     var stats = PROFIL.map(function (id) {
       var v = kb.communes.map(function (c) {
         var x = c.i[id];
@@ -232,8 +238,9 @@
       if (n >= 5) res.push({ c: c, ecart: s / n });
     });
     res.sort(function (a, b) { return a.ecart - b.ecart; });
-    return res.slice(0, 5);
+    return res.slice(0, combien || 5);
   }
+  window.TROUVER = { semblables: semblables };
 
   // ---------- La carte, en SVG ----------
 

@@ -114,7 +114,9 @@
     ["luxguide.rail.v1", "L'assistant ouvert en panneau ou non"],
     ["luxguide.rail.largeur.v1", "La largeur du panneau de l'assistant"],
     ["luxguide.tout.v1", "L'affichage sans filtrage de profil"],
-    ["luxguide.trouver.v1", "Vos critères dans l'onglet Trouver ma commune"]
+    ["luxguide.trouver.v1", "Vos critères dans l'onglet Trouver ma commune"],
+    ["luxguide.budget.v1", "Les montants saisis dans l'onglet Mon budget"],
+    ["luxguide.palette.v1", "Les derniers résultats ouverts depuis la recherche"]
   ];
 
   function chargerTout() {
@@ -248,7 +250,7 @@
 
   // ---------- Navigation ----------
 
-  var PANNEAUX = ["accueil", "fiches", "parcours", "faq", "simulateur", "comparateur", "avantages", "carte", "lignes", "cartes", "trouver", "jeux", "assistant", "admin"];
+  var PANNEAUX = ["accueil", "fiches", "parcours", "faq", "simulateur", "comparateur", "avantages", "budget", "carte", "lignes", "cartes", "trouver", "jeux", "assistant", "admin"];
 
   var pagePrecedente = null;
 
@@ -561,7 +563,7 @@
     // les outils de tous les jours ensuite. Chaque famille porte son intitule.
     var FAMILLES = [
       ["Guide d'installation", "Pour qui vient d'arriver", ["parcours", "fiches", "faq"]],
-      ["Budget", "Pour tout le monde", ["simulateur", "comparateur", "avantages", "epargne"]],
+      ["Budget", "Pour tout le monde", ["budget", "simulateur", "comparateur", "avantages", "epargne"]],
       ["Où vivre", "Pour tout le monde", ["trouver", "carte", "lignes", "cartes", "jeux"]]
     ];
     var TUILES = {};
@@ -575,6 +577,11 @@
       ["faq", "Questions et réponses", "Quotidien",
        "Les questions que se posent les arrivants, avec une réponse vérifiée et la fiche qui la porte. Rien n'y est deviné.",
        nbFaq + " questions"],
+      // La question entière en un écran : le net du simulateur, le loyer de
+      // la commune et les dépenses saisies, jusqu'au reste à vivre.
+      ["budget", "Mon budget", "Finances",
+       "Avec ce salaire brut, dans cette commune, que reste-t-il en fin de mois ? Le net du simulateur, le loyer annoncé de la commune et vos dépenses, sur un seul écran.",
+       "du brut au reste à vivre"],
       ["simulateur", "Simulateur", "Impots",
        "Le salaire net à partir du brut, selon la classe d'impôt, et la capacité d'emprunt. Barème officiel, résultat indicatif.",
        "2 calculs"],
@@ -929,6 +936,9 @@
     montrerWidget();
     if (q && q.trim().length >= 2) envoyer(q.trim());
   }
+  // La recherche universelle (app/palette.js) passe la main à l'assistant par
+  // le même chemin que la barre de l'accueil.
+  window.UI = { demanderAssistant: demanderAssistant };
 
   // Questions de la FAQ correspondant a une saisie, les mieux notees d'abord.
   function chercherFaqListe(q, limite) {

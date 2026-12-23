@@ -9,8 +9,8 @@
 // rayons, memes epaisseurs, des aplats et un accent. Aucune couleur n'est
 // ecrite en dur, tout passe par les classes de app/visuels.css qui lisent les
 // variables du theme, pour que le clair et le sombre suivent sans rien faire.
-// Seule exception : la rampe de bleus des cartes du site, reprise telle quelle
-// pour que la miniature annonce la vraie carte.
+// La rampe de bleus des cartes du site y est reprise elle aussi, pour que la
+// miniature annonce la vraie carte.
 //
 // Purement decoratif : aria-hidden, et aucun texte a lire, seulement des
 // formes et quelques chiffres.
@@ -18,8 +18,10 @@
 (function () {
   "use strict";
 
-  // La rampe des cartes du site, du plus clair au plus fonce.
-  var B = ["#cde2fb", "#9ec5f4", "#6da7ec", "#3987e5", "#256abf", "#104281"];
+  // La rampe des cartes du site, du plus clair au plus fonce : six classes,
+  // vo-b0 a vo-b5, dont les teintes sont dans app/visuels.css. Elles y ont une
+  // variante pour le theme sombre, ou le bleu le plus fonce de la vraie carte
+  // se confondait avec le fond du cadre.
 
   // Le contour reel du pays (lignes/lu_polygon.json), simplifie a une
   // cinquantaine de points et ramene dans une boite de 98 x 140. Fige ici :
@@ -49,9 +51,9 @@
   function pays(id, x, y, zones) {
     var s = '<g transform="translate(' + x + " " + y + ')">' +
       '<clipPath id="' + id + '"><path d="' + PAYS + '"/></clipPath>' +
-      '<g clip-path="url(#' + id + ')"><rect x="-2" y="-2" width="102" height="145" fill="' + B[2] + '"/>';
+      '<g clip-path="url(#' + id + ')"><rect class="vo-b2" x="-2" y="-2" width="102" height="145"/>';
     zones.forEach(function (z) {
-      s += '<polygon class="vo-zone" points="' + z[0] + '" fill="' + B[z[1]] + '"/>';
+      s += '<polygon class="vo-zone vo-b' + z[1] + '" points="' + z[0] + '"/>';
     });
     return s + '</g><path class="vo-bord" d="' + PAYS + '"/></g>';
   }
@@ -120,6 +122,24 @@
       '<rect class="vo-l" x="236" y="22" width="40" height="28" rx="5"/>' +
       '<rect class="vo-a2" x="236" y="53" width="40" height="30" rx="5"/>' +
       '<rect class="vo-a" x="236" y="86" width="40" height="72" rx="5"/>'
+    );
+  }
+
+  // ---------- Mon budget : la cascade, du brut au reste à vivre ----------
+
+  function budget() {
+    // Chaque barre part de là où la précédente s'arrête, et la dernière, ce
+    // qui reste, est la seule en couleur pleine.
+    function lien(x, y) { return '<path class="vo-f vo-f-m vo-fin vo-tirets" d="M' + x + " " + y + 'v12"/>'; }
+    return svg(
+      '<rect class="vo-c" x="36" y="20" width="248" height="140" rx="8"/>' +
+      '<rect class="vo-m" x="54" y="36" width="212" height="11" rx="3"/>' + lien(208, 46) +
+      '<rect class="vo-a3" x="208" y="57" width="58" height="11" rx="3"/>' + lien(132, 67) +
+      '<rect class="vo-a2" x="132" y="78" width="76" height="11" rx="3"/>' + lien(98, 88) +
+      '<rect class="vo-a2 vo-att" x="98" y="99" width="34" height="11" rx="3"/>' +
+      '<path class="vo-f vo-fin" d="M54 121H266"/>' +
+      '<rect class="vo-s" x="48" y="127" width="224" height="26" rx="7"/>' +
+      '<rect class="vo-a" x="54" y="133" width="44" height="14" rx="3"/>' + barre("vo-a", 212, 134.5, 50, 11)
     );
   }
 
@@ -218,19 +238,38 @@
   // ---------- Bus, tram et train : les arrets colores par temps de trajet ----------
 
   function lignes() {
-    // Plus l'arret est proche de la destination, plus il est fonce.
+    // Trois lignes qui se croisent a la destination. Chaque arret prend la
+    // couleur de son temps de trajet, comme dans l'outil : vert tout pres,
+    // ambre ensuite, gris au-dela. Le vert est ce que l'on vient chercher.
+    var teinte = ["vo-ok", "vo-w", "vo-m"];
     var arrets = [
-      [56, 134, 1], [92, 134, 2], [118, 112, 3], [198, 90, 4], [234, 90, 3], [270, 90, 2],
-      [128, 26, 2], [160, 52, 4], [160, 124, 4], [212, 150, 2], [248, 150, 1], [250, 38, 1]
+      [82, 30, 2], [124, 30, 1],
+      [56, 120, 2], [90, 120, 1], [150, 82, 0],
+      [236, 82, 0], [270, 82, 1],
+      [200, 116, 0], [236, 138, 1], [272, 138, 2],
+      [268, 38, 1]
     ];
-    var s = '<path class="vo-f vo-ligne" d="M36 134H96L140 90H290M112 26H160V120L190 150H268M250 22V60L220 90"/>';
-    arrets.forEach(function (a) {
-      s += '<circle class="vo-arret" cx="' + a[0] + '" cy="' + a[1] + '" r="7.5" fill="' + B[a[2]] + '"/>';
-    });
-    s += '<circle class="vo-c vo-c-a vo-gros" cx="160" cy="90" r="12"/><circle class="vo-a" cx="160" cy="90" r="5"/>';
-    for (var i = 0; i < 5; i++) {
-      s += '<rect x="' + (36 + 13 * i) + '" y="158" width="13" height="6" fill="' + B[5 - i] + '"/>';
+    // Les minutes d'un arret : une pastille au-dessus de lui, et sa pointe.
+    function minutes(cls, x, y, l, n) {
+      return '<rect class="' + cls + '" x="' + (x - l / 2) + '" y="' + (y - 34) + '" width="' + l + '" height="20" rx="10"/>' +
+        '<path class="' + cls + '" d="M' + (x - 5) + " " + (y - 15) + 'h10l-5 6z"/>' +
+        '<text class="vo-n" x="' + x + '" y="' + (y - 19.4) + '">' + n + "</text>";
     }
+    var s = '<path class="vo-f vo-ligne" d="M60 30H148L200 82V116L222 138H288M36 120H92L130 82H288M268 22V50L236 82"/>';
+    arrets.forEach(function (a) {
+      s += '<circle class="vo-arret ' + teinte[a[2]] + '" cx="' + a[0] + '" cy="' + a[1] + '" r="7.5"/>';
+    });
+    // La destination : le seul point cercle d'accent, et son rayon de marche.
+    s += '<circle class="vo-rayon" cx="200" cy="82" r="20"/>' +
+      '<circle class="vo-c vo-c-a vo-gros" cx="200" cy="82" r="11"/><circle class="vo-a" cx="200" cy="82" r="4.5"/>';
+    s += minutes("vo-ok", 150, 82, 28, 8) + minutes("vo-w", 236, 138, 34, 25);
+    // La legende : les trois tranches, dans une pastille au lieu du filet de
+    // 6 px d'avant, qui ne se voyait pas a la taille d'une tuile.
+    s += '<rect class="vo-c" x="36" y="142" width="118" height="22" rx="11"/>';
+    [0, 1, 2].forEach(function (k) {
+      s += '<circle class="' + teinte[k] + '" cx="' + (52 + 36 * k) + '" cy="153" r="5"/>' +
+        barre("vo-l", 61 + 36 * k, 150.5, 12 + 4 * k, 5);
+    });
     return svg(s);
   }
 
@@ -276,6 +315,7 @@
     parcours: parcours(),
     fiches: fiches(),
     faq: faq(),
+    budget: budget(),
     simulateur: simulateur(),
     comparateur: comparateur(),
     avantages: avantages(),

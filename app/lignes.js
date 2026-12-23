@@ -77,8 +77,11 @@
       "  text-decoration:underline;text-decoration-style:dotted;text-underline-offset:3px}",
       ".lg-arr:hover{text-decoration-style:solid}",
       ".lg-epingle{filter:drop-shadow(0 2px 3px rgba(0,0,0,.35))}",
+      // Le fond suit le theme comme le texte : sur le blanc de Leaflet, le
+      // texte clair du theme sombre ne se lisait pas.
       ".leaflet-tooltip.lg-etq{font-size:12.5px;line-height:1.5;padding:4px 8px;border:1px solid #0e7a5f;",
-      "  color:var(--text,#0b0f16);box-shadow:0 1px 4px rgba(11,15,22,.2)}",
+      "  background:var(--surface,#fff);color:var(--text,#0b0f16);box-shadow:0 1px 4px rgba(11,15,22,.2)}",
+      ".leaflet-tooltip.lg-etq::before{display:none}",
       ".leaflet-tooltip.lg-etq .lg-badge{font-size:11px;min-width:0;padding:0 5px}",
       ".lg-curseurs{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));margin-top:14px}",
       ".lg-curseurs output{font-weight:600;color:var(--accent,#1d4ed8)}",
@@ -87,7 +90,21 @@
       "  background:rgba(11,15,22,.42);color:#fff;font-size:15px;font-weight:600;z-index:600;",
       "  opacity:0;pointer-events:none;transition:opacity .18s;border-radius:var(--r-m,14px)}",
       ".lg-aide.on{opacity:1}",
-      "@media(max-width:760px){#lignes-map{height:min(52vh,380px)}}"
+      "@media(max-width:760px){#lignes-map{height:min(52vh,380px)}}",
+      // Le temps de trajet garde la couleur de sa tranche, celle des points
+      // de la carte. En sombre elle s'eclaircit : le rouge fonce des trajets
+      // de plus de 45 minutes tombait a 2 de contraste sur le fond.
+      ".lg-t{color:var(--c);font-weight:700}",
+      ":root[data-theme=dark] .lg-t{color:color-mix(in srgb,var(--c) 55%,#fff)}",
+      "@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .lg-t{",
+      "  color:color-mix(in srgb,var(--c) 55%,#fff)}}",
+      // Au doigt, 44 px pour le bouton de la carte et les curseurs, et une
+      // case a cocher que l'on ne rate pas dans le tableau des lignes.
+      "@media(pointer:coarse),(max-width:760px){",
+      "  .lg-btn{min-height:44px;padding:0 14px;display:inline-flex;align-items:center}",
+      "  .lg-curseurs input[type=range]{min-height:44px}",
+      "  .lg-tbl input[type=checkbox]{width:24px;height:24px;margin:8px 4px 8px 0}",
+      "  .lg-filtre{min-height:44px}}"
     ].join("");
     document.head.appendChild(s);
   }
@@ -535,7 +552,7 @@
     arrets.forEach(function (r) {
       var s = S[r.id];
       h += '<tr data-arret="' + r.id + '" data-n="' + esc(norm(s[0])) + '"><td>' + esc(s[0]) +
-        '</td><td class="n" style="color:' + bande(r.best / 60) + ';font-weight:700">' +
+        '</td><td class="n lg-t" style="--c:' + bande(r.best / 60) + '">' +
         Math.round(r.best / 60) + ' min</td><td class="n">' + r.nb + "</td><td>" +
         Object.keys(r.lines).sort(function (a, b) { return r.lines[a].t - r.lines[b].t; })
           .map(badge).join(" ") + "</td></tr>";

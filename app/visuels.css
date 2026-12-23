@@ -52,6 +52,32 @@
 .vo .vo-att  { opacity: .55; }
 .vo .vo-att2 { opacity: .6; }
 
+/* La rampe des cartes du site, du plus clair au plus fonce. En clair, les
+   teintes memes de la vraie carte. En sombre, meme sens mais une rampe
+   remontee : le bleu le plus fonce (#104281) n'avait que 1,6 de contraste
+   avec le fond du cadre et la zone la plus forte disparaissait, alors que
+   c'est elle que la carte montre. */
+.vo {
+  --vo-b0: #cde2fb; --vo-b1: #9ec5f4; --vo-b2: #6da7ec;
+  --vo-b3: #3987e5; --vo-b4: #256abf; --vo-b5: #104281;
+}
+:root[data-theme="dark"] .vo {
+  --vo-b0: #d6e7fb; --vo-b1: #b0cef6; --vo-b2: #8ab5f0;
+  --vo-b3: #679de7; --vo-b4: #4a86d9; --vo-b5: #3270c6;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .vo {
+    --vo-b0: #d6e7fb; --vo-b1: #b0cef6; --vo-b2: #8ab5f0;
+    --vo-b3: #679de7; --vo-b4: #4a86d9; --vo-b5: #3270c6;
+  }
+}
+.vo .vo-b0 { fill: var(--vo-b0); }
+.vo .vo-b1 { fill: var(--vo-b1); }
+.vo .vo-b2 { fill: var(--vo-b2); }
+.vo .vo-b3 { fill: var(--vo-b3); }
+.vo .vo-b4 { fill: var(--vo-b4); }
+.vo .vo-b5 { fill: var(--vo-b5); }
+
 /* Variantes de contour sur un aplat */
 .vo .vo-c.vo-c-a { stroke: var(--accent); stroke-width: 2; }
 .vo .vo-c.vo-c-2 { stroke: var(--accent-2); stroke-width: 2; }

@@ -168,6 +168,9 @@
       ".ct-couches .chip{font-weight:600;height:var(--ct-h1);display:inline-flex;",
       "  align-items:center;padding:0 14px}",
       ".ct-couches .chip[disabled]{opacity:.45;cursor:not-allowed;transform:none}",
+      // La puce est en flex, l'espace ecrit entre le nom d'une region et son
+      // nombre de communes n'y compte pas : « Moselle272 ».
+      ".ct-couches .chip > .muted{margin-left:6px;font-weight:500}",
       ".ct-ajout,#ct-sel-0,#ct-sel-1,#ct-nation{",
       "  background-image:url('data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%236a7583%22 stroke-width=%222.2%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22><path d=%22m6 9 6 6 6-6%22/></svg>');background-repeat:no-repeat;",
       "  background-position:right 11px center;background-size:12px}",
@@ -292,7 +295,13 @@
       ".ct-gr h3{margin:0 0 3px;font-size:16px}",
       ".ct-gr .deux{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start;",
       "  margin-top:16px}",
-      "@media(max-width:880px){.ct-gr .deux{grid-template-columns:1fr}}",
+      "@media(max-width:880px){.ct-gr .deux{grid-template-columns:minmax(0,1fr)}}",
+      // Sans cela un tableau large pousse sa colonne hors de la carte, et la
+      // page defile de cote sur un telephone.
+      ".ct-gr .deux > div{min-width:0}",
+      // Selecteurs plus precis que les regles generales, ecrites plus bas.
+      "@media(max-width:600px){.ct-gr .deux th,.ct-gr .deux td{padding:6px 4px}",
+      "  .ct-gr .deux thead th{letter-spacing:0;font-size:11px}.ct-gr .deux .bar{min-width:56px}}",
       ".ct-gr table{width:100%;border-collapse:collapse;font-size:13.5px;",
       "  font-variant-numeric:tabular-nums}",
       ".ct-gr th,.ct-gr td{padding:6px 8px;border-top:1px solid var(--border,#e6eaef);text-align:right}",
@@ -304,8 +313,10 @@
       "  background:var(--border,#e6eaef);min-width:90px}",
       ".ct-gr .bar i{position:absolute;left:0;top:0;bottom:0;border-radius:4px;display:block;",
       "  background:var(--accent,#2563eb)}",
-      ".ct-gr .moins{color:#0f8b57;font-weight:600}",
-      ".ct-gr .plus{color:#c2410c;font-weight:600}",
+      // Les deux teintes du theme, qui s'eclaircissent en sombre : le vert et
+      // l'orange en dur tombaient sous 4,5 de contraste sur fond sombre.
+      ".ct-gr .moins{color:var(--ok,#0c6b3e);font-weight:600}",
+      ".ct-gr .plus{color:var(--warn,#96570a);font-weight:600}",
       ".ct-cmpc{margin-top:18px}",
       ".ct-cmpc .tete{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}",
       ".ct-cmpc table{width:100%;border-collapse:collapse;font-size:13.5px;",
@@ -372,7 +383,10 @@
       "  font:600 13px/1 inherit;cursor:pointer;box-shadow:0 1px 4px rgba(11,15,22,.14)}",
       ".ct-btn:hover{background:var(--accent-soft,#eaf1fb)}",
       ".ct-mini{position:absolute;left:10px;bottom:22px;z-index:700;display:none;max-width:min(92vw,520px);",
-      "  background:rgba(255,255,255,.94);border:1px solid var(--border,#e6eaef);border-radius:11px;",
+      // Le fond suit le theme : blanc en dur, il portait en sombre un texte
+      // clair sur fond clair, titre et legende illisibles.
+      "  background:var(--surface,#fff);background:color-mix(in srgb,var(--surface,#fff) 94%,transparent);",
+      "  color:var(--text,#0b0f16);border:1px solid var(--border,#e6eaef);border-radius:11px;",
       "  padding:11px 13px;box-shadow:0 2px 10px rgba(11,15,22,.16)}",
       "#cartes-map.plein .ct-mini{display:block}",
       ".ct-mini b.t{display:block;font-size:13px;margin-bottom:8px}",
@@ -386,8 +400,10 @@
       // commune » : meme hauteur qu'elle, sinon la rangee du panier ondule.
       ".ct-natpuce{display:inline-flex;align-items:center;gap:7px;height:var(--ct-h2,39px);",
       "  padding:0 11px;border-radius:999px;",
-      "  border:1px solid var(--border-fort,#d4dae2);background:var(--surface,#fff);font-size:13px;",
-      "  cursor:pointer}",
+      // Un bouton ne prend pas la couleur du texte de la page : sans elle, le
+      // nom de la commune restait noir sur le fond du theme sombre.
+      "  border:1px solid var(--border-fort,#d4dae2);background:var(--surface,#fff);font:inherit;",
+      "  font-size:13px;color:var(--text,#0b0f16);cursor:pointer}",
       ".ct-natpuce i{width:11px;height:11px;border-radius:3px;display:inline-block;flex:none}",
       ".ct-natpuce b{font-weight:600}",
       ".ct-natpuce span.x{color:var(--muted,#6a7583);font-weight:600}",
@@ -448,7 +464,25 @@
       ".ct-temps .bornes{font-size:12px;color:var(--muted,#6a7583);white-space:nowrap}",
       "@media(max-width:700px){.ct-temps{flex-wrap:wrap}.ct-temps .bornes{display:none}}",
       "@media(max-width:1000px){.ct-vue{grid-template-columns:1fr}#ct-cote .ct-scroll{max-height:340px}}",
-      "@media(max-width:760px){#cartes-map{height:min(54vh,400px)}}"
+      "@media(max-width:760px){#cartes-map{height:min(54vh,400px)}}",
+      // Sur un telephone, l'intitule d'une rangee passe au-dessus de ses
+      // puces. A cote de la premiere, il tenait pour « Vue » mais pas pour
+      // « Territoire », dont la premiere puce est trop longue : une rangee
+      // sur deux avait son intitule seul sur sa ligne.
+      "@media(max-width:760px){.ct-couches > span{flex:0 0 100%;min-width:0;margin:0 0 -2px}",
+      "  .ct-couches + .ct-couches{margin-top:14px}}",
+      // Au doigt, 44 px partout ou l'on appuie. Ecran tactile ou ecran
+      // etroit : un telephone dont le navigateur annonce un pointeur fin
+      // reste un telephone.
+      "@media(pointer:coarse),(max-width:760px){#panel-cartes{--ct-h1:44px;--ct-h2:44px}",
+      "  .ct-btn{min-height:44px;padding:0 14px;display:inline-flex;align-items:center}",
+      "  .ct-temps .lire{width:44px;height:44px}",
+      "  .ct-temps input[type=range]{min-height:44px}",
+      "  .ct-nat select,.ct-cmp select{min-height:44px}",
+      "  #ct-cote .ct-tbl td{padding-top:12px;padding-bottom:12px}",
+      "  .ct-cmpc thead th .outils{gap:4px}",
+      "  .ct-cmpc thead th .outils button{width:34px;height:44px;font-size:15px}",
+      "  .ct-ecole .ct-cad{display:inline-block;padding:12px 0;margin-left:0}}"
     ].join("");
     document.head.appendChild(s);
   }
