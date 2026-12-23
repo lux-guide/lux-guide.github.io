@@ -48,7 +48,7 @@
          suivaient et le titre du site arrivait en second. -->
     <div class="hero hero-accueil">
       <div class="hero-img">
-        <img src="assets/hero.jpg" width="1600" height="968" alt="Vue de la vieille ville de Luxembourg, du Grund et du plateau de Kirchberg" loading="eager">
+        <img src="assets/hero.jpg" srcset="assets/hero-800.jpg 800w, assets/hero.jpg 1600w" sizes="(max-width: 760px) 100vw, 1180px" fetchpriority="high" decoding="async" width="1600" height="968" alt="Vue de la vieille ville de Luxembourg, du Grund et du plateau de Kirchberg" loading="eager">
       </div>
       <div class="hero-in">
         <span class="kicker"><span class="pt"></span>Sources officielles</span>
@@ -1090,17 +1090,26 @@
 <script src="app/emprunt_bilan.js?v=1"></script>
 <script src="app/emprunt_aides.js?v=1"></script>
 <script src="app/visuels.js?v=4"></script>
-<script src="app/ui.js?v=51"></script>
-<script src="app/lignes.js?v=9"></script>
-<script src="app/cartes.js?v=17"></script>
-<script src="app/jeux.js?v=4"></script>
-<script src="app/trouver.js?v=3"></script>
-<script src="app/portrait.js?v=1"></script>
-<script src="app/budget.js?v=1"></script>
-<script src="app/donnees.js?v=1"></script>
-<script src="app/risques.js?v=3"></script>
-<script src="app/animation.js?v=1"></script>
-<script src="app/communaute.js?v=39"></script>
+<script src="app/ui.js?v=52"></script>
+<!-- Les modules d'onglet ne servent pas au premier affichage de l'accueil :
+     ils arrivent juste après, dans l'ordre, sans retenir la page. Une adresse
+     qui ouvre directement un de leurs onglets les charge tout de suite. -->
+<script>
+(function () {
+  var M = ["app/lignes.js?v=9", "app/cartes.js?v=17", "app/jeux.js?v=4", "app/trouver.js?v=3", "app/portrait.js?v=1", "app/budget.js?v=1", "app/donnees.js?v=1", "app/risques.js?v=3", "app/animation.js?v=1", "app/communaute.js?v=39"];
+  function tout() {
+    if (tout.fait) return; tout.fait = true;
+    M.forEach(function (u) { var s = document.createElement("script"); s.src = u; s.async = false; document.body.appendChild(s); });
+  }
+  var h = (window.location.hash || "").replace(/^#/, "").split("/")[0];
+  if (h && h !== "accueil") tout();
+  else if (window.requestIdleCallback) window.requestIdleCallback(tout, { timeout: 1200 });
+  else window.setTimeout(tout, 200);
+  // Un clic ou une touche avant ce délai les appelle aussitôt.
+  ["pointerdown", "keydown", "hashchange"].forEach(function (e) { window.addEventListener(e, tout, { once: true, capture: true }); });
+})();
+</script>
+<!-- La recherche reste chargée d'emblée : son bouton et son raccourci doivent répondre à la première frappe. -->
 <script src="app/palette.js?v=2"></script>
 </body>
 </html>

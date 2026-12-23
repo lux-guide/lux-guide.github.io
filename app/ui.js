@@ -310,6 +310,7 @@
     // La conversation ne s'affiche pas deux fois : ouvrir l'assistant en pleine
     // page referme le panneau lateral.
     if (nom === "assistant" && document.body.classList.contains("rail-ouvert")) cacherWidget();
+    if (nom === "simulateur" && !window.COMMUNES) setTimeout(function () { try { majEmprunt(); } catch (e) {} }, 0);
     if (nom === "carte") {
       initCarte();
       // La carte a pu etre creee dans un panneau cache : recaler sa taille
@@ -1812,6 +1813,11 @@
     z.innerHTML = "";
     if (plan.prix <= 0) return;
     if (!window.COMMUNES) {
+      // La base des communes pese pres de 500 Ko : elle ne se charge que si le
+      // simulateur est a l'ecran. Elle partait des l'accueil, pour un tableau
+      // que la plupart des visiteurs n'ouvrent pas.
+      var ps = $("#panel-simulateur");
+      if (ps && ps.hidden) return;
       if (!rendreSurfaces.demande) {
         rendreSurfaces.demande = true;
         var n = document.createElement("script");
