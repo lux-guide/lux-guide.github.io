@@ -32,6 +32,9 @@
       { panneau: "fiches", nom: "Fiches pratiques", aide: "Chaque fiche est autonome, avec ses sources officielles" },
       { panneau: "parcours", nom: "Parcours d'installation", aide: "Les démarches dans l'ordre, celles qui conditionnent les autres d'abord" },
       { panneau: "faq", nom: "Questions et réponses", aide: "Toutes les questions recensées, chaque réponse adossée à une fiche" },
+      // Ce que l'on a saisi dans tout le site, sur une page : rangé avec le
+      // parcours, parce que c'est là que l'on revient voir où l'on en est.
+      { panneau: "dossier", nom: "Mon dossier", aide: "Tout ce que vous avez saisi, sur une page, à télécharger et à reprendre" },
       // En dernier, et discret : on y vient pour vérifier d'où sort un chiffre,
       // pas pour s'installer.
       { panneau: "donnees", nom: "Données publiques", aide: "Tous les jeux de données derrière le site, avec leur source et leur licence" }

@@ -702,6 +702,38 @@ Le site repose sur des dizaines de jeux de données et de services publics, et c
 
 Ajouter un jeu : une entrée dans `CATALOGUE` (thème, nom, phrase, producteurs, licence, millésime, lien, outils, et une fonction `compte` si un nombre se lit dans une base).
 
+## Mon dossier
+
+Tout ce que le visiteur saisit (profil, parcours coché, budget, critères, adresses, sélection) vit dans la mémoire locale de son navigateur : changer d'appareil ou vider le cache faisait tout perdre, et rien ne montrait l'ensemble. `app/dossier.js` le montre dans le panneau `#dossier`, entrée « Mon dossier » de la famille « Guide d'installation », lié aussi depuis les paramètres (onglet « Mes données ») et depuis le bloc de reprise de l'accueil.
+
+**Ce que la page montre.** Dix cartes, une par domaine, chacune avec un lien vers son outil : le parcours (n étapes cochées sur N, la prochaine nommée), le profil tel que l'assistant le connaît, la situation choisie dans « Par où commencer » et les étapes ouvertes, le budget, les critères de « Trouver ma commune », la sélection de communes, la commune étudiée, les adresses à comparer (leurs libellés seulement), les dernières saisies du simulateur, les réglages. Une carte vide dit ce qu'elle contiendrait. Rien n'est inventé ni estimé :
+
+- le **reste à vivre** est le seul chiffre recalculé. `app/budget.js` n'expose pas son calcul : la carte appelle les mêmes fonctions que lui, `window.SIM.calcul()` et `window.SIM.menage()`, avec les mêmes options, puis refait la même addition (allocations, autres revenus, loyer saisi ou loyer moyen annoncé, lignes de dépenses). Aucun taux n'est écrit dans `dossier.js`. Ce miroir est à tenir à jour si `budget.js` change sa façon d'additionner ; la vérification compare les deux chiffres à l'écran, sur trois cas ;
+- le **classement des communes** n'est pas refait : `app/trouver.js` ne l'expose pas, la carte écrit les critères et renvoie à l'outil ;
+- un montant du simulateur resté à sa valeur d'origine n'est pas présenté comme une saisie.
+
+**Le fichier.** « Télécharger mon dossier » fabrique dans le navigateur `vivre-au-luxembourg-dossier-AAAA-MM-JJ.json` :
+
+    {
+      "format": "vivre-au-luxembourg.dossier",
+      "version": 1,
+      "exporte_le": "2026-12-23T21:26:29.984Z",
+      "site": "Vivre au Luxembourg",
+      "donnees": { "luxguide.budget.v1": "{\"brut1\":\"5200\", ...}", "luxguide.theme.v1": "clair" }
+    }
+
+`donnees` contient, telle quelle, la valeur de chaque clé de `STOCKAGE` (`app/ui.js`, la liste de « Mes données »), lue par `window.UI.stockage()` : une clé ajoutée à cette liste entre dans le fichier sans toucher à `dossier.js`. Le fichier est un Blob remis au navigateur, il n'est envoyé nulle part, et ni l'export ni l'import ne font d'appel réseau.
+
+**Ce qui n'est jamais exporté.** Le site n'enregistre ni mot de passe ni clé d'accès (l'assistant n'en demande pas). Par précaution, une clé dont un segment du nom désigne un secret (`api`, `cle`, `key`, `token`, `secret`...) reste hors du fichier même si elle entrait un jour dans `STOCKAGE`. Restent dehors aussi les clés `luxguide.*` qui ne sont pas dans `STOCKAGE` : le cache de `app/animation.js`, le dernier arrêt cherché (`luxguide.lignes.dst`), l'âge choisi pour les aires de jeux (`luxguide.jeux.age`), l'étape ouverte du simulateur d'emprunt. La page liste celles qui sont présentes dans le navigateur.
+
+**Comment l'import vérifie.** « Reprendre un dossier » lit le fichier sur place, et le refuse en entier, sans rien écrire, s'il pèse plus d'un Mo (il n'est alors pas lu), n'est pas du JSON, ne porte pas le nom de format, annonce une version inconnue, ou si la valeur d'une clé connue n'a pas la forme attendue : un texte, du JSON valide pour les clés qui en contiennent, et la forme que l'outil lira (une liste d'adresses avec des coordonnées numériques, cinq communes au plus, un thème parmi trois...). Les clés inconnues sont listées et ignorées. Dans les valeurs gardées, les noms `__proto__`, `constructor` et `prototype` sont retirés, les balises sont désarmées (`<` et `>` remplacés par `‹` et `›`) et une adresse `javascript:` est vidée : ces textes seront relus par les autres outils. Tout texte du fichier est posé dans la page par `textContent`, jamais comme du HTML.
+
+Rien n'est écrit avant l'aperçu : pour chaque élément, « ce fichier contient » en face de « votre navigateur contient », et s'il serait remplacé, s'il remplirait un vide, ou s'il est identique. Deux choix, « compléter seulement ce qui est vide ici » ou « tout remplacer par le fichier », plus « télécharger d'abord mon dossier actuel » et « annuler ». Après l'écriture, la page se recharge, parce que les outils gardent leurs réglages en mémoire et réécriraient les anciens, puis nomme ce qui a été écrit et ce qui a été laissé.
+
+**Imprimer.** « Imprimer mon dossier » sort le résumé seul, daté, sur deux colonnes, sans menu ni boutons.
+
+Ajouter un domaine : une fonction `carte…` dans `dossier.js`, ajoutée à la liste de `resume()`, une ligne dans `enUneLigne()` pour l'aperçu d'import, et la forme attendue de la valeur dans `TYPES` et `FORMES`.
+
 ## Ce que l'adresse subit
 
 `app/risques.js` pose sur la carte des logements quatorze cartes officielles, rangées en quatre
@@ -1050,6 +1082,7 @@ lux_guide/
     selection.js        Ma sélection de communes : cinq communes gardées, le bouton « Garder », la barre commune aux outils
     budget.js           Mon budget : du brut au reste à vivre dans une commune, le net du simulateur et le loyer annoncé
     donnees.js          Données publiques : chaque jeu de données du site, son producteur, sa licence, son millésime, l'outil qui s'en sert
+    dossier.js          Mon dossier : tout ce qui est saisi, résumé sur une page, à télécharger dans un fichier, à reprendre depuis ce fichier, à imprimer
     risques.js          cartes officielles (crues, bruit, projets) sur la carte des logements
     animation.js        la rue animée ou calme : commerces, bars, arrêts et rang de la rue autour d'une adresse, par OpenStreetMap
     simulateur.js       calcul du net et de la capacité d'emprunt

@@ -386,7 +386,7 @@
 
   // ---------- Navigation ----------
 
-  var PANNEAUX = ["accueil", "fiches", "parcours", "faq", "simulateur", "comparateur", "avantages", "budget", "carte", "lignes", "cartes", "trouver", "portrait", "jeux", "donnees", "assistant", "admin"];
+  var PANNEAUX = ["accueil", "fiches", "parcours", "faq", "simulateur", "comparateur", "avantages", "budget", "carte", "lignes", "cartes", "trouver", "portrait", "jeux", "donnees", "dossier", "assistant", "admin"];
 
   var pagePrecedente = null;
 
@@ -692,6 +692,13 @@
       g.appendChild(el("p", null, window.CHAT.decrireProfil(profil) +
         ". Le parcours et les fiches sont déjà filtrés en conséquence."));
     }
+    // Tout ce qui est saisi, et pas seulement le parcours, tient sur une
+    // page que l'on peut télécharger : le lien est là où l'on reprend.
+    var dossier = el("p", "reprise-dossier");
+    var versDossier = el("a", null, "Voir tout ce que j'ai saisi : Mon dossier");
+    versDossier.href = "#dossier";
+    dossier.appendChild(versDossier);
+    g.appendChild(dossier);
     c.appendChild(g);
 
     var barre = el("div", "reprise-jauge");
@@ -1121,7 +1128,14 @@
   }
   // La recherche universelle (app/palette.js) passe la main à l'assistant par
   // le même chemin que la barre de l'accueil.
-  window.UI = { demanderAssistant: demanderAssistant };
+  // « Mon dossier » (app/dossier.js) lit ici deux choses qu'il ne doit pas
+  // réécrire de son côté : la liste de ce qui est enregistré, celle de « Mes
+  // données », et la règle qui dit si une étape du parcours concerne le profil.
+  window.UI = {
+    demanderAssistant: demanderAssistant,
+    stockage: function () { return STOCKAGE.map(function (s) { return [s[0], s[1]]; }); },
+    etapeConcernee: function (item) { return etapeConcerne(item, profil); }
+  };
 
   // Questions de la FAQ correspondant a une saisie, les mieux notees d'abord.
   function chercherFaqListe(q, limite) {
