@@ -25,10 +25,10 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="app/styles.css?v=49">
 <link rel="stylesheet" href="app/guide.css?v=4">
-<link rel="stylesheet" href="app/simulateur.css?v=5">
+<link rel="stylesheet" href="app/simulateur.css?v=6">
 <link rel="stylesheet" href="app/entete.css?v=4">
 <link rel="stylesheet" href="app/visuels.css?v=2">
-<link rel="stylesheet" href="app/accueil.css?v=2">
+<link rel="stylesheet" href="app/accueil.css?v=3">
 <script src="app/mesure.js" defer></script>
 </head>
 <body>
@@ -65,7 +65,7 @@
         <div class="chips" id="ask-chips"></div>
         <div class="hero-pied">
           <div class="hero-stats">
-            <div class="s"><div class="n" id="stat-fiches">—</div><div class="l">fiches pratiques</div></div>
+            <div class="s"><div class="n" id="stat-fiches">&nbsp;</div><div class="l">fiches pratiques</div></div>
             <div class="s"><div class="n">1 006</div><div class="l">communes comparées</div></div>
             <div class="s"><div class="n" id="stat-cotis">11,55 %</div><div class="l">de cotisations, pension et maladie</div></div>
             <div class="s"><div class="n">0 €</div><div class="l">les transports publics</div></div>
@@ -208,13 +208,16 @@
         <div>
           <label for="s-classe">Classe d'impôt</label>
           <select id="s-classe">
-            <option value="classe1">Classe 1</option>
+            <!-- Classe 1 au départ, comme dans « Mon budget » : avec la classe 2
+                 ici et la classe 1 là-bas, le même brut donnait deux nets à qui
+                 ne touchait pas au champ. -->
+            <option value="classe1" selected>Classe 1</option>
             <option value="classe1a">Classe 1a</option>
-            <option value="classe2" selected>Classe 2</option>
+            <option value="classe2">Classe 2</option>
           </select>
         </div>
         <div>
-          <label for="s-mois">Réparti sur</label>
+          <label for="s-mois">Payé sur</label>
           <select id="s-mois">
             <option value="12" selected>12 mois</option>
             <option value="13">13 mois</option>
@@ -252,6 +255,13 @@
       aux forfaits, avantages en nature, crédits d'impôt. Plus la situation s'écarte du cas simple
       (un seul salaire, pas d'autre revenu), plus l'écart peut être grand.
     </div>
+
+    <!-- Le simulateur s'arrêtait au net, sans dire où aller ensuite : la suite
+         est le loyer et les dépenses, dans « Mon budget », qui reprend ce calcul. -->
+    <p class="sim-suite">
+      Et une fois le loyer payé&nbsp;?
+      <button type="button" class="btn ghost petit" data-go="budget">Poser le loyer et les dépenses dans Mon budget</button>
+    </p>
 
     <div class="onglets-internes" role="tablist" aria-label="Sections du salaire net">
       <button role="tab" data-vue="detail" class="actif" aria-selected="true">Le détail du calcul</button>
@@ -1104,7 +1114,7 @@
 <!-- Avant ui.js et hors du chargeur différé : le bloc « Par où commencer ? »
      est le deuxième écran de l'accueil, il doit être là au premier affichage. -->
 <script src="app/chemins.js?v=1"></script>
-<script src="app/ui.js?v=57"></script>
+<script src="app/ui.js?v=58"></script>
 <!-- Les modules d'onglet ne servent pas au premier affichage de l'accueil :
      ils arrivent juste après, dans l'ordre, sans retenir la page. Une adresse
      qui ouvre directement un de leurs onglets les charge tout de suite.
@@ -1112,7 +1122,7 @@
      leur premier dessin. -->
 <script>
 (function () {
-  var M = ["app/selection.js?v=1", "app/itineraire.js?v=1", "app/lignes.js?v=10", "app/cartes.js?v=19", "app/jeux.js?v=5", "app/trajets.js?v=1", "app/trouver.js?v=6", "app/portrait.js?v=5", "app/budget.js?v=4", "app/donnees.js?v=2", "app/risques.js?v=3", "app/animation.js?v=1", "app/communaute.js?v=39", "app/dossier.js?v=2"];
+  var M = ["app/selection.js?v=1", "app/itineraire.js?v=1", "app/lignes.js?v=10", "app/cartes.js?v=20", "app/jeux.js?v=5", "app/trajets.js?v=1", "app/trouver.js?v=7", "app/portrait.js?v=5", "app/budget.js?v=5", "app/donnees.js?v=3", "app/risques.js?v=3", "app/animation.js?v=1", "app/communaute.js?v=39", "app/dossier.js?v=2"];
   function tout() {
     if (tout.fait) return; tout.fait = true;
     M.forEach(function (u) { var s = document.createElement("script"); s.src = u; s.async = false; document.body.appendChild(s); });

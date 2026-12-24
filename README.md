@@ -1316,6 +1316,18 @@ Ctrl+K (Cmd+K sur Mac), la touche « / » hors d'un champ, ou la loupe de la bar
 
 Le module est `app/palette.js`. Sur `prevoyance/` et `immatriculation/`, il charge la base à la première ouverture ; si le chargement échoue, il se limite aux outils et renvoie la recherche au guide par `#chercher/<mots>`. Les versions des fichiers qu'il charge sont écrites en dur dans `palette.js` : à suivre quand on change celles de `kb.js`, `avantages.js` ou `communes_kb.js`. Les cinq derniers résultats ouverts restent dans le navigateur (`luxguide.palette.v1`).
 
+## Relu en visiteur, d'un outil à l'autre
+
+Trois parcours suivis au clic, sur téléphone et sur écran large (ticket 024), ont laissé quelques règles :
+
+1. **Le champ de l'accueil dit qu'il a trouvé.** Ses résultats s'écrivent sous la photo, hors de l'écran : une ligne sous le champ (`#q-accueil-etat`, écrite par `ui.js`) donne le nombre de fiches et de questions et y descend.
+2. **Une fiche, une entrée d'historique.** Tout ce qui ouvre une fiche appelle `ouvrir("fiches", true)` puis `montrerFiche(id)` : sans le second argument, « #fiches » s'ajoutait avant « #fiche/x » et le bouton retour ramenait à la liste.
+3. **Le simulateur et « Mon budget » partent du même cas** : classe 1, « Payé sur » 12 mois. Deux classes de départ différentes donnaient deux nets pour le même brut. Le simulateur renvoie à « Mon budget » sous son résultat.
+4. **Un chiffre porte son unité là où il s'affiche** : « élèves par classe » et « €/m² à l'achat » dans les pastilles de « Trouver ma commune », l'indicateur et son unité sous le titre du classement de la carte chiffrée.
+5. **« Canton d'Esch-sur-Alzette »** : l'élision est faite partout où un canton s'écrit, pas seulement dans le portrait.
+
+Ce qui reste est en tickets : l'historique et la position au retour (025), le sens du rang entre le portrait et la carte chiffrée (026), un second lieu de travail (027), le frontalier (028), les saisies entre le simulateur et « Mon budget » (029).
+
 ## Accessibilité : clavier et lecteur d'écran
 
 **Ce qui a été mesuré, et avec quoi.** Chromium piloté par Playwright, le 23-12-2026. Trois scripts :

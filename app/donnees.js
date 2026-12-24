@@ -77,6 +77,8 @@
   function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
   function nb(n) { return Number(n).toLocaleString("fr-FR"); }
   function pl(n, un, plusieurs) { return nb(n) + " " + (n > 1 ? plusieurs : un); }
+  // « 2026-09-20 » s'écrit « 20/09/2026 », comme les autres dates de la page.
+  function jour(d) { var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(d || "")); return m ? m[3] + "/" + m[2] + "/" + m[1] : String(d || ""); }
   function normaliser(s) {
     return String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "")
       .replace(/[^a-z0-9\s]/g, " ").replace(/\s+/g, " ").trim();
@@ -133,7 +135,7 @@
     { id: "limites", th: "terr", nom: "Limites administratives des communes",
       quoi: "Le contour de chaque commune du pays : le dessin de toutes les cartes du site.",
       par: [ACT], lic: "CC0", lien: PORTAIL,
-      date: function () { var c = window.COMMUNES; return c ? "base construite le " + c.meta.construit : null; },
+      date: function () { var c = window.COMMUNES; return c ? "base construite le " + jour(c.meta.construit) : null; },
       compte: function () { var c = window.COMMUNES; return c ? pl(c.communes.length, "commune", "communes") : null; },
       outils: ["cartes", "trouver"] },
     { id: "statec", th: "terr", nom: "Statistiques communales du STATEC",
@@ -343,7 +345,7 @@
     { id: "osm_ecoles", th: "eco", nom: "Emprises des écoles et équipements autour",
       quoi: "Le terrain de chaque école, et ce qui l'entoure : halls sportifs, piscines, aires de jeux, bibliothèques. Dessiné par des bénévoles, donc inégal.",
       par: [OSM], lic: "ODbL", lien: { t: "openstreetmap.org", u: "https://www.openstreetmap.org/copyright" },
-      date: function () { var e = window.EMPRISES; return e ? "extrait du " + e.meta.construit : null; },
+      date: function () { var e = window.EMPRISES; return e ? "extrait du " + jour(e.meta.construit) : null; },
       compte: function () {
         var e = window.EMPRISES, c = window.CAMPUS, sites = 0;
         if (!e || !c) return null;
@@ -441,7 +443,7 @@
     { id: "osrm", th: "vois", nom: "Temps et distance par la route",
       quoi: "Le trajet en voiture, à vitesse libre, du centre de chaque commune voisine au centre de la capitale. Il classe les communes, il ne prévoit pas une heure d'arrivée.",
       par: ["Service OSRM, sur le réseau d'OpenStreetMap"], lic: NR, lien: null,
-      date: function () { var f = window.FRONTALIERS; return f ? "calculé pour la base du " + f.meta.construit : null; },
+      date: function () { var f = window.FRONTALIERS; return f ? "calculé pour la base du " + jour(f.meta.construit) : null; },
       compte: function () { var f = window.FRONTALIERS; return f ? pl(indicateurs(f.indicateurs, /OSRM/), "indicateur", "indicateurs") : null; },
       outils: ["cartes"] },
 
@@ -570,7 +572,10 @@
   // ---------- Filtrer ----------
 
   function texte(j) {
-    return normaliser([j.nom, j.quoi || j.apport || "", (j.par || []).join(" "), j.lic, j.mention || "",
+    // Le nom du thème compte aussi : « frontalier » ne figurait dans le texte
+    // d'aucun jeu du thème « Voisins frontaliers », et la recherche rendait zéro.
+    var th = THEMES.filter(function (t) { return t[0] === j.th; })[0];
+    return normaliser([j.nom, th ? th[1] : "", j.quoi || j.apport || "", (j.par || []).join(" "), j.lic, j.mention || "",
       (j.outils || []).map(nomOutil).join(" "), typeof j.date === "string" ? j.date : ""].join(" "));
   }
   function retenu(j) {

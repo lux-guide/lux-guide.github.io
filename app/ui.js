@@ -1614,13 +1614,37 @@
       }
     });
 
+    // Les résultats de la barre de l'accueil s'écrivent sous la photo, donc
+    // hors de l'écran sur un téléphone comme sur un portable : on tapait un
+    // mot et rien ne semblait se passer. Une ligne, juste sous le champ, dit
+    // combien il y en a et y descend. Elle est créée à la première frappe.
+    function direResultats(texte) {
+      var z = $("#q-accueil-etat");
+      if (!z) {
+        var barre = $(".hero-ask");
+        if (!barre || !barre.parentNode) return;
+        z = el("div", "hero-trouve");
+        z.id = "q-accueil-etat";
+        var bt = el("button", "chip");
+        bt.type = "button";
+        bt.addEventListener("click", function () {
+          var g = $("#accueil-resultats");
+          if (g && g.scrollIntoView) g.scrollIntoView({ block: "start" });
+        });
+        z.appendChild(bt);
+        barre.parentNode.insertBefore(z, barre.nextSibling);
+      }
+      z.hidden = !texte;
+      z.firstChild.textContent = texte;
+    }
+
     // Barre de l'accueil : fiches et questions de la FAQ, puis l'assistant.
     var qa = $("#q-accueil");
     if (qa) qa.addEventListener("input", function (e) {
       var q = e.target.value.trim();
       var g = $("#accueil-resultats");
       g.innerHTML = "";
-      if (q.length < 2) return;
+      if (q.length < 2) { direResultats(""); return; }
 
       var hits = window.CHAT.rechercher(q, 6);
       var qfaq = chercherFaqListe(q, 3);
@@ -1630,15 +1654,23 @@
           "Aucune fiche ni question enregistrée ne correspond à ces mots. " +
           "L'assistant peut chercher autrement, ou dire qu'il ne sait pas."));
         g.appendChild(boutonAssistant(q));
+        direResultats("Aucune fiche trouvée : voir plus bas");
         return;
       }
       hits.forEach(function (h) {
         var f = h.fiche;
         g.appendChild(tuile(f.cat, f.titre, f.resume, null, function () {
-          ouvrir("fiches");
+          // Sans ancre pour la liste : « #fiches » puis « #fiche/x » faisaient
+          // deux entrées d'historique, et le bouton retour du navigateur
+          // ramenait à la liste des fiches au lieu de l'accueil.
+          ouvrir("fiches", true);
           montrerFiche(f.id);
         }));
       });
+      direResultats((hits.length ? hits.length + (hits.length > 1 ? " fiches" : " fiche") : "") +
+        (hits.length && qfaq.length ? " et " : "") +
+        (qfaq.length ? qfaq.length + (qfaq.length > 1 ? " questions" : " question") : "") +
+        " : voir plus bas");
       if (qfaq.length) g.appendChild(chipsFaq(qfaq, "ask-faq"));
       // Une vraie question (phrase, point d'interrogation) merite mieux qu'une
       // liste de fiches : proposer aussi l'assistant.
@@ -1655,6 +1687,7 @@
       demanderAssistant(q);
       qa.value = "";
       $("#accueil-resultats").innerHTML = "";
+      direResultats("");
     });
 
     // Bouton Demander : meme comportement que la touche Entree.
@@ -1665,6 +1698,7 @@
       if (q.length >= 2) {
         qa.value = "";
         $("#accueil-resultats").innerHTML = "";
+        direResultats("");
       }
     });
 
@@ -1721,7 +1755,7 @@
         var cf = el("div", "chips");
         hits.forEach(function (h) {
           var b2 = el("button", "chip", h.fiche.titre);
-          b2.addEventListener("click", function () { ouvrir("fiches"); montrerFiche(h.fiche.id); });
+          b2.addEventListener("click", function () { ouvrir("fiches", true); montrerFiche(h.fiche.id); });
           cf.appendChild(b2);
         });
         liste.appendChild(cf);
@@ -1751,7 +1785,7 @@
         if (x.fiche) {
           var c = el("div", "chips");
           var b = el("button", "chip", "Voir la fiche : " + x.fiche.titre);
-          b.addEventListener("click", function () { ouvrir("fiches"); montrerFiche(x.fiche.id); });
+          b.addEventListener("click", function () { ouvrir("fiches", true); montrerFiche(x.fiche.id); });
           c.appendChild(b);
           corps.appendChild(c);
           if (x.fiche.sources && x.fiche.sources.length) {
@@ -1889,7 +1923,7 @@
         li.appendChild(zone);
         if (item && item.fiche) {
           var lien = el("button", "tl-lien", texte);
-          lien.addEventListener("click", function () { ouvrir("fiches"); montrerFiche(item.fiche); });
+          lien.addEventListener("click", function () { ouvrir("fiches", true); montrerFiche(item.fiche); });
           li.appendChild(lien);
         } else {
           li.appendChild(el("span", null, texte));
@@ -2658,7 +2692,7 @@
       }
       var c = el("div", "chips");
       var bf = el("button", "chip", "Ouvrir la fiche Classes d'impôt");
-      bf.addEventListener("click", function () { ouvrir("fiches"); montrerFiche("impots_classes"); });
+      bf.addEventListener("click", function () { ouvrir("fiches", true); montrerFiche("impots_classes"); });
       c.appendChild(bf);
       var bs = el("button", "chip", "Calculer mon salaire net avec cette classe");
       bs.addEventListener("click", function () {
@@ -2680,7 +2714,7 @@
         "plupart des célibataires nouvellement arrivés, qu'il change le plus le net."));
       var ci = el("div", "chips");
       var bi = el("button", "chip", "Ouvrir la fiche Régime des impatriés");
-      bi.addEventListener("click", function () { ouvrir("fiches"); montrerFiche("impatries"); });
+      bi.addEventListener("click", function () { ouvrir("fiches", true); montrerFiche("impatries"); });
       ci.appendChild(bi);
       ni.appendChild(ci);
       z.appendChild(ni);
@@ -2986,7 +3020,7 @@
         ".\n\nLe parcours et les fiches sont maintenant filtrés pour vous. " +
         "Voici ce qui vous concerne en priorité, et vous pouvez poser vos questions librement.",
         "bot", [], window.CHAT.fichesPourProfil(profil).slice(0, 5).map(function (f) {
-          return { label: f.titre, action: function () { ouvrir("fiches"); montrerFiche(f.id); } };
+          return { label: f.titre, action: function () { ouvrir("fiches", true); montrerFiche(f.id); } };
         }));
       // Le profil vient d'etre complete : le parcours et les fiches s'y adaptent.
       rendreTimeline();
@@ -3036,7 +3070,7 @@
         var f = window.KB.fiches.filter(function (x) { return x.id === id; })[0];
         return f ? {
           label: "Ouvrir : " + f.titre,
-          action: function () { ouvrir("fiches"); montrerFiche(f.id); }
+          action: function () { ouvrir("fiches", true); montrerFiche(f.id); }
         } : null;
       }).filter(Boolean);
       // Relance : approfondir le sujet principal sans avoir a reformuler
@@ -3350,7 +3384,8 @@
     if (!idFiche || !railPossible() || document.body.classList.contains("rail-ouvert") === false) return;
     var f = window.KB.fiches.filter(function (x) { return x.id === idFiche; })[0];
     if (!f) return;
-    ouvrir("fiches");
+    // Sans ancre pour la liste : une seule entrée d'historique, celle de la fiche.
+    ouvrir("fiches", true);
     montrerFiche(idFiche);
     setTimeout(function () { surlignerDansFiche(question); }, 120);
   }
@@ -3465,7 +3500,7 @@
       if (f) {
         var cf = el("div", "chips");
         var bf = el("button", "chip", "Ouvrir la fiche : " + f.titre);
-        bf.addEventListener("click", function () { ouvrir("fiches"); montrerFiche(f.id); });
+        bf.addEventListener("click", function () { ouvrir("fiches", true); montrerFiche(f.id); });
         cf.appendChild(bf);
         vue.appendChild(cf);
       }
@@ -4509,7 +4544,7 @@
       tr.appendChild(el("td", null, l.bien));
       window.MRH_KB.assureurs.forEach(function (a) {
         var s = l.scores[a];
-        var td = el("td", "num cell-" + couleurScore(s), s === null ? "—" : Math.round(s * 100) + " %");
+        var td = el("td", "num cell-" + couleurScore(s), s === null ? "?" : Math.round(s * 100) + " %");
         tr.appendChild(td);
       });
       tb.appendChild(tr);
@@ -4517,7 +4552,7 @@
     tab.appendChild(tb); wrap.appendChild(tab); zone2.appendChild(wrap);
     zone2.appendChild(el("p", "hint",
       "100 % : payé sans réserve. 85 % : payé sous conditions. 50 % : payé mais avec un plafond " +
-      "réduit. 0 % : exclu ou non couvert. « — » : les extraits ne permettent pas de trancher, " +
+      "réduit. 0 % : exclu ou non couvert. « ? » : les extraits ne permettent pas de trancher, " +
       "et cela se demande par écrit à l'assureur."));
   }
 
@@ -4814,7 +4849,7 @@
   }
 
   function formaterDistance(m) {
-    if (m === null || m === undefined) return "—";
+    if (m === null || m === undefined) return "non calculée";
     if (m < 1000) return m + " m";
     return (m / 1000).toFixed(m < 10000 ? 1 : 0).replace(".", ",") + " km";
   }
@@ -5179,7 +5214,7 @@
             var lien = el("a", null, "Ouvrir l'annonce");
             lien.href = a.lien; lien.target = "_blank"; lien.rel = "noopener";
             td.appendChild(lien);
-          } else td.textContent = a[f[0]] || "—";
+          } else td.textContent = a[f[0]] || "non renseigné";
           tr.appendChild(td);
         });
         tb.appendChild(tr);

@@ -320,3 +320,10 @@
 /* Un montant ne se coupe pas : a 390 px le signe euro passait seul a la ligne
    sous son chiffre dans le detail du calcul. */
 #panel-simulateur td.num { white-space: nowrap; }
+
+/* La suite du salaire net : une phrase et un bouton vers « Mon budget ».
+   Le simulateur s'arrêtait sur le net sans dire où aller ensuite. */
+.sim-suite {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px;
+  margin: 14px 0 4px; font-size: 14.5px; color: var(--text-2);
+}
