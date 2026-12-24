@@ -20,8 +20,11 @@
 //   3. Une commune sans chiffre pour un critère y reçoit 50, le milieu, et la
 //      ligne le dit. Lui donner 0 l'éliminerait pour un manque de la source,
 //      l'ignorer l'avantagerait.
-// Les distances sont à vol d'oiseau entre centres de communes : un ordre de
-// grandeur, que l'onglet « Bus, tram et train » remplace par un vrai trajet.
+// Le lieu de travail se mesure en minutes de transport public un matin de
+// semaine (cartes/trajets_kb.js, lu par app/trajets.js, demandé à l'ouverture
+// de cet onglet seulement). La distance à vol d'oiseau entre centres de
+// communes reste affichée à côté, et reprend le classement si la base des
+// trajets n'a pas pu être lue : la page le dit alors.
 
 (function () {
   "use strict";
@@ -50,7 +53,7 @@
   // sens : 1 quand plus grand est mieux, -1 quand plus petit est mieux.
   var CRITERES = [
     { id: "cout", nom: "Un logement moins cher", aide: "Le rang de la commune dans les loyers ou les prix annoncés" },
-    { id: "travail", nom: "Près de mon lieu de travail", aide: "À vol d'oiseau, entre centres de communes" },
+    { id: "travail", nom: "Près de mon lieu de travail", aide: "Minutes en transport public, un matin de semaine" },
     { id: "classes", nom: "Des classes peu chargées", ind: "eleves_classe", sens: -1, aide: "Élèves par classe à l'école fondamentale" },
     { id: "enfants", nom: "Beaucoup de familles avec enfants", ind: "part_moins15", sens: 1, aide: "Part des moins de 15 ans" },
     { id: "calme", nom: "Au calme, peu dense", ind: "dens", sens: -1, aide: "Habitants au km²" },
@@ -70,7 +73,10 @@
   // Le dernier classement calculé : la carte se redessine seule quand la
   // sélection de communes change, sans refaire la liste ni déplacer le focus.
   var dernier = null;
-  var etat = { projet: "louer", budget: 0, ecarter: true, travail: "Luxembourg",
+  // tmax : « à moins de X minutes de mon lieu de travail », 0 pour sans limite.
+  // teinte : ce que la carte colore, la note ou le temps de trajet.
+  var TMAX = [30, 45, 60];
+  var etat = { projet: "louer", budget: 0, ecarter: true, travail: "Luxembourg", tmax: 0, teinte: "note",
                poids: { cout: 3, travail: 2, classes: 0, enfants: 0, calme: 0, ville: 0, international: 0, maisons: 0, emploi: 0 } };
 
   function $(s) { return document.querySelector(s); }
@@ -84,6 +90,8 @@
       if (s.budget > 0) etat.budget = Number(s.budget);
       etat.ecarter = s.ecarter !== false;
       if (typeof s.travail === "string") etat.travail = s.travail;
+      if (TMAX.indexOf(s.tmax) >= 0) etat.tmax = s.tmax;
+      if (s.teinte === "temps") etat.teinte = "temps";
       CRITERES.forEach(function (c) {
         var p = s.poids && s.poids[c.id];
         if (p === 0 || p === 1 || p === 2 || p === 3) etat.poids[c.id] = p;
@@ -169,9 +177,21 @@
         });
       } else if (cr.id === "travail") {
         var d = cs.map(function (c) { return lieu ? km(c.c, lieu.c) : null; });
-        ligne.valeurs = d;
-        ligne.notes = rangs(d, -1);
-        ligne.inds = cs.map(function () { return "km"; });
+        ligne.km = d;
+        if (lieu && trajetsLus()) {
+          // Les minutes de trajet. Une commune sans trajet trouvé n'est pas
+          // une commune sans chiffre : on sait qu'aucun trajet n'arrive à
+          // l'heure. Elle est donc rangée après toutes les autres, pas au milieu.
+          ligne.trajets = cs.map(function (c) { return window.TRAJET.entre(c.nom, lieu.nom); });
+          ligne.valeurs = ligne.trajets.map(function (r) { return r ? r.min : (r === null ? SANS_TRAJET : null); });
+          ligne.notes = rangs(ligne.valeurs, -1);
+          ligne.inds = ligne.trajets.map(function (r) { return r ? "min" : (r === null ? "sans" : "km"); });
+        } else {
+          // Repli : la base des trajets n'a pas pu être lue.
+          ligne.valeurs = d;
+          ligne.notes = rangs(d, -1);
+          ligne.inds = cs.map(function () { return "km"; });
+        }
       } else {
         var v = cs.map(function (c) { var x = c.i[cr.ind]; return x === undefined ? null : x; });
         ligne.valeurs = v;
@@ -183,8 +203,14 @@
     return m;
   }
 
+  // Les temps de trajet sont-ils lus ? Sinon tout l'onglet revient au vol d'oiseau.
+  function trajetsLus() { return !!(window.TRAJET && window.TRAJET.pret()); }
+  // Rang d'une commune sans trajet : derrière le trajet le plus long possible.
+  var SANS_TRAJET = 9999;
+  function filtreTemps() { return etat.tmax > 0 && trajetsLus() && !!communeDe(etat.travail); }
+
   function classement() {
-    var m = mesures(), projet = PROJETS[etat.projet];
+    var m = mesures(), projet = PROJETS[etat.projet], filtre = filtreTemps();
     var actifs = CRITERES.filter(function (cr) {
       if (cr.id === "travail" && !communeDe(etat.travail)) return false;
       return etat.poids[cr.id] > 0;
@@ -201,7 +227,9 @@
       return {
         c: c, i: i, note: total ? somme / total : null, manques: manques,
         budget: cout === undefined ? null : cout,
-        hors: !!(etat.budget > 0 && cout !== undefined && cout !== null && cout > etat.budget)
+        hors: !!(etat.budget > 0 && cout !== undefined && cout !== null && cout > etat.budget),
+        // Trop loin en minutes, ou sans trajet : le filtre ne garde que ce qu'il sait.
+        loin: !!(filtre && !(m.travail.valeurs[i] !== null && m.travail.valeurs[i] <= etat.tmax))
       };
     });
     lignes.sort(function (a, b) { return (b.note || 0) - (a.note || 0) || a.c.nom.localeCompare(b.c.nom, "fr"); });
@@ -297,17 +325,45 @@
     return "var(--tr-r" + Math.min(CLASSES - 1, Math.floor(note / (100 / CLASSES))) + ")";
   }
 
+  // La carte par temps de trajet : cinq classes de quinze minutes en quinze
+  // minutes, comme des isochrones. La classe se lit aussi sans la couleur :
+  // dans la légende, en toutes lettres avec son effectif, dans l'infobulle de
+  // chaque commune, et par des hachures là où aucun trajet n'est trouvé.
+  var CLASSES_TEMPS = [
+    { max: 15, nom: "15 min ou moins", r: 5 }, { max: 30, nom: "16 à 30 min", r: 4 }, { max: 45, nom: "31 à 45 min", r: 3 },
+    { max: 60, nom: "46 à 60 min", r: 2 }, { max: SANS_TRAJET - 1, nom: "plus d'une heure", r: 0 }
+  ];
+  function classeTemps(v) {
+    if (v === null || v === undefined || v >= SANS_TRAJET) return -1;
+    for (var k = 0; k < CLASSES_TEMPS.length; k++) if (v <= CLASSES_TEMPS[k].max) return k;
+    return -1;
+  }
+  function parTemps(res) { return etat.teinte === "temps" && trajetsLus() && !!communeDe(etat.travail) && !!res.m.travail.trajets; }
+
   function carte(res) {
     preparerTraces();
     var lieu = communeDe(etat.travail);
+    var temps = parTemps(res);
     var h = '<svg class="tr-carte" viewBox="-4 -4 ' + (cadre.l + 8) + " " + (cadre.h + 8).toFixed(0) +
-      '" role="img" aria-label="Carte des communes, colorées selon leur note">';
+      '" role="img" aria-label="' + (temps ? "Carte des communes, colorées selon le temps de trajet en transport public jusqu'à " + esc(lieu.nom)
+        : "Carte des communes, colorées selon leur note") + '">' +
+      '<defs><pattern id="tr-hach" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">' +
+      '<rect width="5" height="5" class="tr-hach-fond"/><line x1="0" y1="0" x2="0" y2="5" class="tr-hach-trait"/></pattern></defs>';
     res.lignes.forEach(function (l) {
-      var gris = l.hors && etat.ecarter;
+      var gris = (l.hors && etat.ecarter) || l.loin, fond = gris ? "var(--surface-2)" : teinte(l.note), dit = "";
+      if (temps) {
+        // Par temps de trajet, la carte montre tout le pays : le budget et le
+        // filtre n'y grisent rien, sinon l'isochrone aurait des trous.
+        var v = res.m.travail.valeurs[l.i], k = classeTemps(v), r = res.m.travail.trajets[l.i];
+        gris = false;
+        fond = r && r.place ? "var(--tr-r5)" : (k < 0 ? "url(#tr-hach)" : "var(--tr-r" + CLASSES_TEMPS[k].r + ")");
+        dit = r && r.place ? ", lieu de travail" : (k < 0 ? ", aucun trajet trouvé" : ", " + window.TRAJET.duree(v) + " en transport public, classe " + CLASSES_TEMPS[k].nom);
+      } else {
+        dit = (l.note === null ? "" : ", note " + Math.round(l.note)) + (l.hors && etat.ecarter ? ", au-dessus du budget" : "") + (l.loin ? ", au-delà du temps de trajet choisi" : "");
+      }
       h += '<path d="' + traces[l.i] + '" data-nom="' + esc(l.c.nom) + '" class="' +
-        (ouverte === l.c.nom ? "on" : "") + (gris ? " hors" : "") + '" fill="' + (gris ? "var(--surface-2)" : teinte(l.note)) + '">' +
-        "<title>" + esc(l.c.nom) + (l.note === null ? "" : ", note " + Math.round(l.note)) +
-        (gris ? ", au-dessus du budget" : "") + "</title></path>";
+        (ouverte === l.c.nom ? "on" : "") + (gris ? " hors" : "") + '" fill="' + fond + '">' +
+        "<title>" + esc(l.c.nom) + esc(dit) + "</title></path>";
     });
     // Les communes de la sélection : leur contour est repassé par-dessus, plus
     // épais, et un marque-page est posé en leur centre. Le trait et la marque
@@ -318,7 +374,7 @@
       h += '<path class="tr-garde" d="' + traces[l.i] + '"/><path class="tr-garde-m" transform="translate(' + cadre.x(l.c.c[1]).toFixed(1) + " " +
         cadre.y(l.c.c[0]).toFixed(1) + ')" d="M-4 -5.5h8v11l-4-3.1-4 3.1z"><title>' + esc(l.c.nom) + ", dans votre sélection</title></path>";
     });
-    if (lieu && etat.poids.travail > 0) {
+    if (lieu && (etat.poids.travail > 0 || temps)) {
       h += '<circle class="tr-lieu" cx="' + cadre.x(lieu.c[1]).toFixed(1) + '" cy="' + cadre.y(lieu.c[0]).toFixed(1) +
         '" r="5"><title>Lieu de travail : ' + esc(lieu.nom) + "</title></circle>";
     }
@@ -327,11 +383,39 @@
 
   // La clé de lecture de la carte : la rampe, et la pastille du lieu de
   // travail, qui sans cela reste un point rose que rien n'explique.
+  // Le choix de ce que la carte colore. Deux boutons, pas une case : les deux
+  // lectures ont un nom, et l'on voit laquelle est en place.
+  function choixTeinte() {
+    var lieu = communeDe(etat.travail);
+    if (!lieu || !trajetsLus()) return "";
+    var temps = etat.teinte === "temps";
+    return '<div class="tr-teinte" role="group" aria-label="Ce que la carte colore">' +
+      '<button type="button" data-teinte="note" aria-pressed="' + !temps + '" class="' + (temps ? "" : "actif") + '">La note</button>' +
+      '<button type="button" data-teinte="temps" aria-pressed="' + temps + '" class="' + (temps ? "actif" : "") + '">Le temps de trajet</button></div>';
+  }
+
   function cles() {
-    var lieu = communeDe(etat.travail), h = '<div class="tr-cles"><div class="tr-legende" aria-hidden="true"><div class="tr-rampe">';
-    for (var n = 0; n < CLASSES; n++) h += '<i style="background:var(--tr-r' + n + ')"></i>';
-    h += "</div><div class=\"tr-bornes\"><span>Moins adaptée</span><span>Plus adaptée</span></div></div>";
-    if (lieu && etat.poids.travail > 0) {
+    var lieu = communeDe(etat.travail), h = '<div class="tr-cles">' + choixTeinte();
+    if (dernier && parTemps(dernier)) {
+      // La légende des temps est une liste lue par tous : chaque classe en
+      // toutes lettres, avec le nombre de communes qu'elle contient.
+      var n = CLASSES_TEMPS.map(function () { return 0; }), sans = 0;
+      dernier.m.travail.trajets.forEach(function (r, i) {
+        if (r && r.place) return;
+        var k = classeTemps(dernier.m.travail.valeurs[i]);
+        if (k < 0) sans++; else n[k]++;
+      });
+      h += '<p class="tr-leg-titre">Temps en transport public jusqu\'à ' + esc(lieu.nom) + ", un matin de semaine</p><ul class=\"tr-leg-temps\">";
+      CLASSES_TEMPS.forEach(function (c, k) {
+        h += '<li><i style="background:var(--tr-r' + c.r + ')"></i>' + c.nom + " <span>" + n[k] + " commune" + (n[k] > 1 ? "s" : "") + "</span></li>";
+      });
+      h += '<li><i class="tr-leg-hach"></i>Aucun trajet trouvé <span>' + sans + " commune" + (sans > 1 ? "s" : "") + "</span></li></ul>";
+    } else {
+      h += '<div class="tr-legende" aria-hidden="true"><div class="tr-rampe">';
+      for (var q = 0; q < CLASSES; q++) h += '<i style="background:var(--tr-r' + q + ')"></i>';
+      h += "</div><div class=\"tr-bornes\"><span>Moins adaptée</span><span>Plus adaptée</span></div></div>";
+    }
+    if (lieu && (etat.poids.travail > 0 || (dernier && parTemps(dernier)))) {
       h += '<p class="tr-cle-lieu"><i></i>Lieu de travail : ' + esc(lieu.nom) + "</p>";
     }
     var sel = gardees();
@@ -347,11 +431,35 @@
   function valeurLisible(cr, l, m) {
     var v = m[cr.id].valeurs[l.i], ind = m[cr.id].inds[l.i];
     if (v === null || v === undefined) return "pas de chiffre publié";
-    if (cr.id === "travail") return v < 1 ? "sur place" : Math.round(v) + " km de " + etat.travail;
+    if (cr.id === "travail") {
+      if (ind === "sans") return "aucun trajet trouvé";
+      if (ind === "min") return v === 0 ? "sur place" : window.TRAJET.duree(v) + " en transport public";
+      return v < 1 ? "sur place" : Math.round(v) + " km de " + etat.travail + ", à vol d'oiseau";
+    }
     var d = indicateur(ind);
     if (d.fmt === "eur") return Math.round(v).toLocaleString("fr-FR") + " " + (d.unite || "€");
     if (d.fmt === "pct") return nf(v, d.fmt);
     return nf(v, d.fmt) + " " + d.unite;
+  }
+
+  // La ligne dépliée du lieu de travail : la phrase entière, puis en second
+  // la distance à vol d'oiseau et les deux arrêts entre lesquels le temps est
+  // compté, pour que chacun puisse refaire le trajet ailleurs.
+  function travailLisible(l, m) {
+    var t = m.travail;
+    if (!t.trajets) return valeurLisible(CRITERES[1], l, m);
+    return window.TRAJET.phrase(t.trajets[l.i], etat.travail);
+  }
+  function travailNote(l, m) {
+    var t = m.travail, d = t.km[l.i], h = "";
+    if (d === null || d === undefined) return "";
+    if (!t.trajets) return ' <span class="tr-note">Les temps de trajet n\'ont pas pu être chargés : distance entre centres de communes.</span>';
+    var r = t.trajets[l.i];
+    if (r && r.place) return "";
+    h = (d < 1 ? "Moins de 1" : Math.round(d)) + " km à vol d'oiseau entre centres de communes.";
+    if (r) h += " Compté de l'arrêt « " + r.de + " » à l'arrêt « " + r.a + " ».";
+    else h += " Classée après toutes les autres pour ce critère.";
+    return ' <span class="tr-note">' + esc(h) + "</span>";
   }
 
   function detail(l, res) {
@@ -364,7 +472,8 @@
       var repli = cr.id === "cout" && res.m.cout.inds[l.i] && res.m.cout.inds[l.i] !== PROJETS[etat.projet].cout[0];
       h += "<tr" + (actif ? "" : ' class="eteint"') + "><th>" + esc(cr.nom) +
         (actif ? '<span class="tr-poids">' + POIDS[etat.poids[cr.id]].toLowerCase() + "</span>" : "") + "</th>" +
-        "<td>" + esc(valeurLisible(cr, l, res.m)) +
+        "<td>" + esc(cr.id === "travail" ? travailLisible(l, res.m) : valeurLisible(cr, l, res.m)) +
+        (cr.id === "travail" ? travailNote(l, res.m) : "") +
         (repli ? ' <span class="tr-note">' + esc(indicateur(res.m.cout.inds[l.i]).nom.toLowerCase()) + ", faute de " +
           esc(indicateur(PROJETS[etat.projet].cout[0]).nom.toLowerCase()) + " publié</span>" : "") + "</td>" +
         '<td class="tr-barre">' + (n === null ? '<span class="tr-note">milieu par défaut</span>'
@@ -420,15 +529,19 @@
       z.innerHTML = '<div class="notice">Donnez au moins un poids à un critère : sans cela, les cent communes se valent.</div>';
       return;
     }
-    var gardees = res.lignes.filter(function (l) { return !(l.hors && etat.ecarter); });
-    var ecartees = res.lignes.length - gardees.length;
+    var gardees = res.lignes.filter(function (l) { return !(l.hors && etat.ecarter) && !l.loin; });
+    var loin = res.lignes.filter(function (l) { return l.loin; }).length;
+    // Une commune trop chère et trop loin n'est comptée qu'une fois, au temps de trajet.
+    var ecartees = res.lignes.length - gardees.length - loin;
+    var ditLoin = loin ? loin + " à plus de " + etat.tmax + " min de " + etat.travail + " ou sans trajet trouvé" : "";
     var projet = PROJETS[etat.projet];
     var sansBudget = etat.budget > 0 ? gardees.filter(function (l) { return l.budget === null; }).length : 0;
     // Le classement se refait a chaque reglage : le lecteur d'ecran en recoit
     // le compte et la premiere commune, pas la liste.
     if (window.annoncer) window.annoncer(gardees.length
-      ? gardees.length + " communes classées, en tête : " + gardees[0].c.nom + (ecartees ? ". " + ecartees + " écartée" + (ecartees > 1 ? "s" : "") + " par le budget" : "")
-      : "Aucune commune ne passe sous ce budget", document.getElementById(PANEL));
+      ? gardees.length + " communes classées, en tête : " + gardees[0].c.nom + (ecartees ? ". " + ecartees + " écartée" + (ecartees > 1 ? "s" : "") + " par le budget" : "") +
+        (loin ? ". " + ditLoin : "")
+      : "Aucune commune ne passe" + (loin ? " : " + ditLoin : " sous ce budget"), document.getElementById(PANEL));
 
     // La carte et son titre dans un même cadre, la liste dessous sur toute la
     // largeur : côte à côte, la carte tombait à 280 pixels et les lignes se
@@ -436,11 +549,13 @@
     var h = '<div class="tr-haut"><div class="card tr-carte-bloc"><div class="tr-carte-texte"><h2>' +
       (gardees.length ? "Où regarder d'abord" : "Aucune commune ne passe") + "</h2>";
     h += '<p class="hint">' + gardees.length + " communes classées" +
-      (ecartees ? ", " + ecartees + " écartée" + (ecartees > 1 ? "s" : "") + " par le budget" : "") + "." +
+      (ecartees ? ", " + ecartees + " écartée" + (ecartees > 1 ? "s" : "") + " par le budget" : "") +
+      (loin ? ", " + ditLoin : "") + "." +
       (sansBudget ? " " + sansBudget + " n'ont pas de " + indicateur(projet.budget).nom.toLowerCase() +
         " publié : elles restent dans la liste, le budget ne peut pas les juger." : "") + "</p>";
     if (!gardees.length) {
-      h += '<div class="notice small">Aucune commune dont le chiffre est publié ne tient sous ce budget. Relevez-le, ou décochez « écarter ».</div>';
+      h += '<div class="notice small">' + (loin && !ecartees ? "Aucune commune n'est à moins de " + etat.tmax + " min de " + esc(etat.travail) + " en transport public. Relevez la durée."
+        : "Aucune commune dont le chiffre est publié ne tient sous ce budget" + (loin ? " et dans ce temps de trajet. Relevez l'un des deux" : ". Relevez-le") + ", ou décochez « écarter ».") + "</div>";
     }
     h += '</div><div class="tr-carte-fig">' + carte(res) + "</div>" + cles() + "</div>";
     h += '<ol class="tr-liste">';
@@ -451,6 +566,34 @@
     }
     h += "</div>";
     z.innerHTML = h;
+  }
+
+  // « À moins de X minutes de mon lieu de travail » : un filtre, à côté du
+  // critère pondéré. Le critère classe, le filtre écarte. Chaque durée dit
+  // d'avance combien de communes elle laisse.
+  function filtreTmax() {
+    var lieu = communeDe(etat.travail);
+    if (!lieu) return "";
+    if (!trajetsLus()) {
+      return '<p class="aide-champ tr-repli">Les temps de trajet en transport public n\'ont pas pu être chargés : le critère « ' + esc(CRITERES[1].nom) +
+        " » se rabat sur la distance à vol d'oiseau entre centres de communes. Rechargez la page pour les retrouver.</p>";
+    }
+    var temps = kb.communes.map(function (c) { return window.TRAJET.entre(c.nom, lieu.nom); });
+    function reste(x) { return temps.filter(function (r) { return r && r.min <= x; }).length; }
+    var h = '<div class="tr-tmax"><span class="tr-tmax-lib" id="tr-tmax-lib">Temps de trajet maximum jusqu\'à ' + esc(lieu.nom) + ", en transport public</span>" +
+      '<div class="tr-segments tr-seg4" role="radiogroup" aria-labelledby="tr-tmax-lib">' +
+      '<button type="button" role="radio" aria-checked="' + (etat.tmax === 0) + '" class="' + (etat.tmax === 0 ? "actif" : "") + '" data-tmax="0">Sans limite</button>';
+    TMAX.forEach(function (x) {
+      h += '<button type="button" role="radio" aria-checked="' + (etat.tmax === x) + '" class="' + (etat.tmax === x ? "actif" : "") + '" data-tmax="' + x +
+        '">' + x + ' min<span class="tr-tmax-n">' + reste(x) + " communes</span></button>";
+    });
+    var sans = temps.filter(function (r) { return r === null; }).length;
+    h += '</div><p class="aide-champ" id="tr-tmax-etat">' + (etat.tmax
+      ? "À moins de " + etat.tmax + " min de " + esc(lieu.nom) + " : " + reste(etat.tmax) + " communes sur " + kb.communes.length + ", " + esc(lieu.nom) + " comprise. Les autres sont écartées du classement."
+      : "Aucune commune n'est écartée par le temps de trajet.") +
+      (sans ? " " + sans + " commune" + (sans > 1 ? "s n'ont" : " n'a") + " aucun trajet trouvé jusqu'à " + esc(lieu.nom) + " " + window.TRAJET.fenetre() + "." : "") +
+      " Un matin de semaine, d'arrêt à arrêt : la méthode et ses limites sont écrites sous le résultat.</p></div>";
+    return h;
   }
 
   function formulaire() {
@@ -475,7 +618,7 @@
     kb.communes.map(function (c) { return c.nom; }).sort(function (a, b) { return a.localeCompare(b, "fr"); }).forEach(function (n) {
       h += '<option value="' + esc(n) + '"' + (n === etat.travail ? " selected" : "") + ">" + esc(n) + "</option>";
     });
-    h += '</select><p class="aide-champ">La commune où vous travaillez. Kirchberg, la Cloche d\'Or et la gare sont dans Luxembourg, Belval dans Esch-sur-Alzette et Sanem.</p></div></div>';
+    h += '</select><p class="aide-champ">La commune où vous travaillez. Kirchberg, la Cloche d\'Or et la gare sont dans Luxembourg, Belval dans Esch-sur-Alzette et Sanem.</p>' + filtreTmax() + "</div></div>";
 
     h += "<h2>Ce qui compte pour vous</h2>";
     h += '<p class="aide-champ">Un poids par critère. Deux critères opposés, le calme et la ville, peuvent rester tous deux à zéro.</p>';
@@ -488,7 +631,7 @@
     CRITERES.forEach(function (cr) {
       var bloque = cr.id === "travail" && !etat.travail;
       h += '<div class="tr-critere' + (bloque ? " bloque" : "") + (etat.poids[cr.id] > 0 ? " pris" : "") + '"><div class="tr-crit-nom"><b>' + esc(cr.nom) + "</b><i>" +
-        esc(bloque ? "Choisissez d'abord un lieu de travail" : cr.aide) + "</i></div>" +
+        esc(bloque ? "Choisissez d'abord un lieu de travail" : (cr.id === "travail" && !trajetsLus() ? "À vol d'oiseau, entre centres de communes : les temps de trajet n'ont pas pu être chargés" : cr.aide)) + "</i></div>" +
         '<div class="tr-poids-choix" role="radiogroup" aria-label="' + esc(cr.nom) + '">';
       POIDS.forEach(function (lib, n) {
         var on = etat.poids[cr.id] === n;
@@ -517,9 +660,11 @@
       '<div class="notice small tr-methode"><strong>Comment la note est calculée.</strong> Chaque critère range les communes ' +
       "de 0 à 100 selon leur rang, la mieux placée à 100. La note est la moyenne de vos critères, pondérée : « un plus » compte " +
       "une fois, « important » deux, « essentiel » trois. Une commune sans chiffre pour un critère y reçoit 50, et sa ligne le dit. " +
-      "Les distances sont à vol d'oiseau entre centres de communes, les loyers et les prix sont ceux des annonces, donc au-dessus " +
+      (trajetsLus() ? "Le lieu de travail se compte en minutes de transport public ; une commune sans trajet trouvé est rangée après toutes les autres pour ce critère, et la distance à vol d'oiseau entre centres de communes n'est donnée qu'en second. Les loyers et les prix"
+        : "Les distances sont à vol d'oiseau entre centres de communes, les loyers et les prix") + " sont ceux des annonces, donc au-dessus " +
       "des prix signés, et un loyer moyen dépend aussi de la taille des logements proposés : là où l'on loue surtout des studios, il paraît bas. C'est un tri pour savoir où regarder, pas un verdict : deux rues d'une même commune ne se ressemblent pas.</div>" +
-      '<p class="hint">Sources : ' + esc((kb.meta.sources || []).slice(1).join(" · ")) + ". Base construite le " +
+      (trajetsLus() ? '<div class="notice small tr-limites"><strong>Temps de trajet : méthode et limites.</strong> ' + esc(window.TRAJET.limites()) + "</div>" : "") +
+      '<p class="hint">Sources : ' + esc((kb.meta.sources || []).slice(1).join(" · ")) + (trajetsLus() ? " · " + esc(window.TRAJET.source()) : "") + ". Base construite le " +
       esc(String(kb.meta.construit || "").split("-").reverse().join("/")) + ". Vos réglages restent dans ce navigateur.</p>";
     if (window.SELECTION) window.SELECTION.poser();
     resultat();
@@ -555,9 +700,27 @@
         if (again) again.focus();
         return;
       }
+      if (t.dataset.tmax !== undefined) {
+        etat.tmax = Number(t.dataset.tmax) || 0; toutes = false; garder(); redessinerFormulaire(); resultat();
+        var encore = p.querySelector('[data-tmax="' + etat.tmax + '"]');
+        if (encore) encore.focus();
+        // Ce que le filtre laisse, dit à voix haute : le focus est dans le formulaire, pas dans la liste.
+        var dit = document.getElementById("tr-tmax-etat");
+        if (dit && window.annoncer) window.annoncer(dit.textContent, p);
+        return;
+      }
+      if (t.dataset.teinte) {
+        etat.teinte = t.dataset.teinte === "temps" ? "temps" : "note"; garder();
+        var fig0 = p.querySelector(".tr-carte-fig"), k0 = p.querySelector(".tr-cles");
+        if (dernier && fig0) { fig0.innerHTML = carte(dernier); if (k0) k0.outerHTML = cles(); }
+        var b0 = p.querySelector('[data-teinte="' + etat.teinte + '"]');
+        if (b0) b0.focus();
+        if (window.annoncer) window.annoncer(etat.teinte === "temps" ? "Carte colorée selon le temps de trajet jusqu'à " + etat.travail : "Carte colorée selon la note", p);
+        return;
+      }
       if (t.id === "tr-raz") {
         try { localStorage.removeItem(STOCKAGE); } catch (err) { /* rien à effacer */ }
-        etat = { projet: "louer", budget: 0, ecarter: true, travail: "Luxembourg",
+        etat = { projet: "louer", budget: 0, ecarter: true, travail: "Luxembourg", tmax: 0, teinte: "note",
                  poids: { cout: 3, travail: 2, classes: 0, enfants: 0, calme: 0, ville: 0, international: 0, maisons: 0, emploi: 0 } };
         ouverte = null; toutes = false; redessinerFormulaire(); resultat(); return;
       }
@@ -668,6 +831,22 @@
       ".tr-carte path.tr-garde{fill:none;stroke:var(--text);stroke-width:2.4;stroke-linejoin:round;pointer-events:none;paint-order:stroke}",
       ".tr-carte path.tr-garde-m{fill:var(--text);stroke:var(--surface);stroke-width:1.4;stroke-linejoin:round;pointer-events:none}",
       ".tr-cle-garde svg{flex:none;overflow:visible}.tr-cle-garde path{fill:var(--text);stroke:var(--surface);stroke-width:1.2}",
+      ".tr-tmax{margin-top:18px}.tr-tmax-lib{display:block;margin-bottom:8px;font-size:13px;font-weight:600;color:var(--text-2)}",
+      ".tr-segments.tr-seg4{grid-template-columns:repeat(4,minmax(0,1fr))}.tr-tmax-n{display:block;font-size:11.5px;font-weight:400;color:var(--muted)}",
+      ".tr-segments button.actif .tr-tmax-n{color:inherit}",
+      ".tr-repli{color:var(--warn)}",
+      ".tr-teinte{display:inline-flex;margin:0 0 14px;border:1px solid var(--border-fort);border-radius:10px;overflow:hidden}",
+      ".tr-teinte button{min-height:44px;padding:0 14px;border:0;border-left:1px solid var(--border-fort);background:var(--surface);color:var(--text-2);font:inherit;font-size:13.5px;cursor:pointer}",
+      ".tr-teinte button:first-child{border-left:0}.tr-teinte button:hover{background:var(--surface-2)}",
+      ".tr-teinte button.actif{background:var(--accent-soft);color:var(--accent);font-weight:600;box-shadow:inset 0 0 0 1.5px var(--accent)}",
+      ".tr-leg-titre{margin:0 0 8px;font-size:12.5px;line-height:1.4;font-weight:600;color:var(--text-2)}",
+      ".tr-leg-temps{list-style:none;margin:0;padding:0;display:grid;gap:5px;font-size:12.5px;line-height:1.4;color:var(--text-2)}",
+      ".tr-leg-temps li{display:flex;align-items:center;gap:8px}.tr-leg-temps i{flex:none;width:22px;height:13px;border-radius:3px;border:1px solid var(--border-fort)}",
+      ".tr-leg-temps span{margin-left:auto;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}",
+      // Les hachures : « aucun trajet trouvé » se lit sans la couleur.
+      ".tr-hach-fond{fill:var(--surface-2)}.tr-hach-trait{stroke:var(--muted);stroke-width:1.6}",
+      ".tr-leg-hach{background:repeating-linear-gradient(45deg,var(--surface-2) 0 3px,var(--muted) 3px 4.5px)}",
+      ".tr-limites{margin-top:12px}",
       ".tr-rampe{display:flex;gap:3px}.tr-rampe i{flex:1;height:10px;border-radius:3px}",
       ".tr-bornes{display:flex;justify-content:space-between;gap:10px;margin-top:6px;font-size:12px;line-height:1.4;color:var(--muted)}",
       ".tr-cle-lieu{display:flex;align-items:center;gap:8px;margin:12px 0 0;font-size:12.5px;line-height:1.4;color:var(--muted)}",
@@ -721,7 +900,7 @@
       ".tr-actions .btn{text-align:left}",
       "#tr-plus{justify-self:start;margin-top:4px}",
       ".tr-methode{margin-top:30px}",
-      ".tr-tete:focus-visible,.tr-lien:focus-visible,.tr-segments button:focus-visible,.tr-poids-choix button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}",
+      ".tr-tete:focus-visible,.tr-lien:focus-visible,.tr-teinte button:focus-visible,.tr-segments button:focus-visible,.tr-poids-choix button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}",
       "@media (max-width:1100px){.tr-corps{grid-template-columns:1fr}}",
       "@media (max-width:640px){.tr-carte-bloc{grid-template-columns:1fr;grid-template-areas:\"texte\" \"carte\" \"cles\";grid-template-rows:auto;padding:20px 18px}.tr-carte-fig{width:100%;max-width:290px;margin:0 auto}.tr-carte-texte h2{font-size:25px}.tr-table td.tr-barre{width:auto}.tr-barre .tr-jauge{display:none}.tr-table th{width:auto}.tr-tete{gap:11px;padding:13px 6px 13px 12px}.tr-rangee{padding-right:8px}.tr-score{width:46px}.tr-score b{font-size:27px}.tr-canton{display:block;white-space:normal}.tr-detail{padding:4px 12px 14px}.tr-actions .btn{flex:1 1 100%;text-align:center}}",
       // Au téléphone le libellé passe au-dessus et les quatre boutons prennent toute la largeur : côte à côte, le nom se coupait en quatre lignes.
@@ -754,8 +933,11 @@
       if (!kb) return;
       lire();
       if (etat.travail && !communeDe(etat.travail)) etat.travail = "";
-      ecrire();
-      brancher();
+      // Les temps de trajet avant le premier dessin : écrits après, ils
+      // auraient rebattu le classement sous les yeux du lecteur. Lus ou non,
+      // l'onglet s'écrit ; sans eux il revient au vol d'oiseau et le dit.
+      var suite = function () { ecrire(); brancher(); };
+      if (window.TRAJET) window.TRAJET.charger(suite); else suite();
     });
   }
 
