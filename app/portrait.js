@@ -1233,15 +1233,17 @@
     return h;
   }
 
-  function comparer(noms) {
+  // surPlace : un champ de la comparaison vient de changer. La page se réécrit
+  // sans bouger, et c'est le champ qui reprend le focus.
+  function comparer(noms, surPlace) {
     var l = nettoyerCmp(noms);
     if (l.length < 2) return false;
     etat.cmp = l; etat.vue = "comparer";
-    garder(); corps(); poserAdresse();
-    var t = $("#pt-c-titre"), p = document.getElementById(PANEL);
-    if (p && p.scrollIntoView) p.scrollIntoView({ block: "start" });
-    // Le titre reçoit le focus : un lecteur d'écran annonce la nouvelle page.
-    if (t) { try { t.focus({ preventScroll: true }); } catch (e) { t.focus(); } }
+    montrerVue();
+    // L'écran arrive sur le résultat, et non sur le chapeau et le formulaire
+    // qui le précèdent. Le titre reçoit le focus : un lecteur d'écran annonce
+    // la nouvelle page.
+    if (!surPlace) window.HISTORIQUE.arriver($("#pt-c-titre"));
     return true;
   }
 
@@ -1327,20 +1329,18 @@
     return h;
   }
 
-  function comparerQ(noms) {
+  function comparerQ(noms, surPlace) {
     var l = nettoyerCmpQ(noms);
     if (l.length < 2) return false;
     etat.cmpq = l; etat.vue = "cmpq"; etat.commune = "Luxembourg";
-    garder(); corps(); poserAdresse();
-    var t = $("#pt-c-titre"), p = document.getElementById(PANEL);
-    if (p && p.scrollIntoView) p.scrollIntoView({ block: "start" });
-    if (t) { try { t.focus({ preventScroll: true }); } catch (e) { t.focus(); } }
+    montrerVue();
+    if (!surPlace) window.HISTORIQUE.arriver($("#pt-c-titre"));
     return true;
   }
 
   function ouvrirQuartier(nom) {
     etat.vue = "portrait"; etat.commune = "Luxembourg"; etat.quartier = nom;
-    garder(); corps(); poserAdresse(); viser("#pt-q-detail");
+    montrerVue(); viser("#pt-q-detail");
   }
 
   // Le pied de page de l'impression : les sources, numérotées dans l'ordre
@@ -1862,6 +1862,7 @@
     refs = [];
     z.innerHTML = etat.vue === "chercher" ? vueChercher() : (etat.vue === "comparer" ? vueComparer() : (etat.vue === "cmpq" ? vueComparerQ() : vuePortrait()));
     if (etat.vue !== "chercher") z.insertAdjacentHTML("beforeend", pied());
+    z.setAttribute("data-lu", adresse());
     majTitre();
     var p = document.getElementById(PANEL);
     // La vue affichée, lisible par la feuille d'impression : sur le papier,
@@ -1926,9 +1927,32 @@
       (etat.quartier && etat.commune === "Luxembourg" ? "/" + encodeURIComponent(etat.quartier) : ""));
   }
 
-  function poserAdresse() {
+  // geste vaut true quand le visiteur a choisi ce qui s'affiche : l'adresse
+  // devient une entrée d'historique, et le bouton retour la retrouve. Remettre
+  // un état en place ne fait que compléter l'entrée où l'on est.
+  // Ni l'un ni l'autre ne déclenche « hashchange » : pas de boucle possible.
+  function poserAdresse(geste) {
     var h = adresse();
-    try { if (window.location.hash !== h) history.replaceState(null, "", h); } catch (e) { /* file:// */ }
+    if (window.location.hash === h) return;
+    if (geste) { window.HISTORIQUE.pousser(h); return; }
+    try { history.replaceState(history.state, "", h); } catch (e) { /* file:// */ }
+  }
+
+  // L'onglet s'ouvre sous l'adresse « #portrait », sur la dernière lecture :
+  // l'adresse la nomme aussitôt, sinon un retour ne saurait pas la retrouver.
+  function completerAdresse() {
+    if (kb && $("#pt-corps") && window.location.hash === "#portrait") poserAdresse();
+  }
+
+  // Une commune, un quartier ou une comparaison ouverts par un geste. L'entrée
+  // est créée avant le dessin : le titre de l'onglet et la hauteur de la page
+  // sont encore ceux de la lecture que l'on quitte.
+  function montrerVue() {
+    if (etat.vue === "comparer") {
+      etat.cmp = nettoyerCmp(etat.cmp);
+      if (etat.cmp.length < 2) etat.cmp = nettoyerCmp(etat.cmp.concat(paireParDefaut()));
+    }
+    garder(); poserAdresse(true); corps();
   }
 
   function lireAdresse() {
@@ -1972,7 +1996,7 @@
     if (!c) return;
     if (c.nom !== etat.commune) etat.quartier = "";
     etat.commune = c.nom; etat.vue = "portrait";
-    garder(); corps(); poserAdresse();
+    montrerVue();
     if (!sansDefiler) {
       var p = document.getElementById(PANEL);
       if (p && p.scrollIntoView) p.scrollIntoView({ block: "start" });
@@ -2010,8 +2034,7 @@
         if (txt) txt.hidden = ouvert;
         return;
       }
-      // garder() passe après le dessin : c'est lui qui choisit la paire quand il n'y en a pas encore.
-      if (t.dataset.vue) { etat.vue = t.dataset.vue; corps(); garder(); poserAdresse(); return; }
+      if (t.dataset.vue) { etat.vue = t.dataset.vue; montrerVue(); return; }
       if (t.dataset.outil === "imprimer") { window.print(); return; }
       if (t.dataset.outil === "copier") { copierLien(t); return; }
       if (t.id === "pt-vers-cmp") {
@@ -2044,12 +2067,12 @@
       if (t.dataset.qind) { etat.qInd = t.dataset.qind; garder(); corps(); viser("#pt-quartiers .pt-q-rang"); return; }
       if (t.dataset.quartier) {
         etat.quartier = etat.quartier === t.dataset.quartier ? "" : t.dataset.quartier;
-        garder(); corps(); poserAdresse(); viser("#pt-q-detail");
+        montrerVue(); viser("#pt-q-detail");
         return;
       }
       if (t.tagName.toLowerCase() === "path" && t.dataset.zone) {
         if (etat.vue === "cmpq") ouvrirQuartier(t.dataset.zone);
-        else if (t.closest(".pt-quartiers")) { etat.quartier = t.dataset.zone; garder(); corps(); poserAdresse(); viser("#pt-q-detail"); }
+        else if (t.closest(".pt-quartiers")) { etat.quartier = t.dataset.zone; montrerVue(); viser("#pt-q-detail"); }
         else montrerCommune(t.dataset.zone, etat.vue === "portrait");
         return;
       }
@@ -2112,7 +2135,7 @@
         // réécrit, et la liste retrouve le focus.
         var ks = Number(t.dataset.qslot), lq = etat.cmpq.slice();
         if (!t.value) lq = lq.slice(0, 2); else lq[Math.min(ks, lq.length)] = t.value;
-        comparerQ(lq);
+        comparerQ(lq, true);
         var encore = document.getElementById("pt-cq-" + ks);
         if (encore) encore.focus();
         return;
@@ -2148,14 +2171,35 @@
       else if (e.target.dataset && e.target.dataset.slot) { e.preventDefault(); changerSlot(e.target, true); }
     });
     window.addEventListener("hashchange", function () {
+      completerAdresse();
+      // L'adresse nomme déjà ce qui est dessiné (un retour depuis un autre
+      // onglet) : rien à refaire, une source dépliée reste dépliée.
+      var avant = adresse();
       if (!lireAdresse()) return;
-      garder(); corps();
-      // Une comparaison ouverte par un lien (la barre « Ma sélection », par
-      // exemple) : le titre reçoit le focus, comme quand on la lance d'ici.
+      if (adresse() !== avant || $("#pt-corps").getAttribute("data-lu") !== avant) { garder(); corps(); }
+      // Une comparaison ouverte par un lien : le titre reçoit le focus, comme
+      // quand on la lance d'ici.
       var t = etat.vue === "comparer" || etat.vue === "cmpq" ? $("#pt-c-titre") : null;
       if (t) { try { t.focus({ preventScroll: true }); } catch (e) { t.focus(); } }
+      arriverComparaison();
     });
     if (window.SELECTION) window.SELECTION.surChangement(majSelection);
+  }
+
+  // « Comparer » dans la barre de la sélection, depuis n'importe quel onglet :
+  // l'écran arrive sur le résultat. À la première ouverture, il attend que la
+  // base soit lue ; si le visiteur a défilé entre-temps, on ne le déplace pas.
+  var comparaisonDemandee = 0;
+  function demanderComparaison(noms) {
+    var h = "#portrait/comparer/" + noms.map(encodeURIComponent).join("/");
+    comparaisonDemandee = Date.now();
+    if (window.location.hash === h) arriverComparaison(); else window.location.hash = h;
+  }
+  function arriverComparaison() {
+    var quand = comparaisonDemandee;
+    comparaisonDemandee = 0;
+    if (!quand || etat.vue !== "comparer" || document.getElementById(PANEL).hidden || window.HISTORIQUE.gesteDepuis(quand)) return;
+    window.HISTORIQUE.arriver($("#pt-c-titre"));
   }
 
   // Depuis un portrait : le nom tapé dans « Comparer avec… ».
@@ -2169,7 +2213,7 @@
   // pendant la frappe, pour ne pas reprocher un nom qui n'est pas fini.
   function changerSlot(champ, dire) {
     var k = Number(champ.dataset.slot), aide = $("#pt-c-aide"), c = trouverCommune(champ.value), l = etat.cmp.slice();
-    if (!champ.value.trim() && k === 2) { if (l.length > 2) comparer(l.slice(0, 2)); return; }
+    if (!champ.value.trim() && k === 2) { if (l.length > 2) comparer(l.slice(0, 2), true); return; }
     if (c && c.nom === l[k]) return;
     if (!c || l.indexOf(c.nom) >= 0) {
       if (dire && aide) aide.textContent = c ? c.nom + " est déjà dans la comparaison." : "Ce nom ne désigne pas une commune, ou en désigne plusieurs : choisissez dans la liste.";
@@ -2177,7 +2221,7 @@
     }
     if (k > l.length) k = l.length;
     l[k] = c.nom;
-    comparer(l);
+    comparer(l, true);
     var again = document.getElementById("pt-c-" + k);
     if (again) again.focus();
   }
@@ -2475,6 +2519,8 @@
       if (etat.vue === "cmpq" && etat.cmpq.length < 2) etat.vue = "portrait";
       ecrire();
       brancher();
+      completerAdresse();
+      arriverComparaison();
       chargerAppoints();
     }, function () {
       p.innerHTML = "<h1>Comprendre une commune</h1><div class=\"notice\">La base des communes n'a pas pu être chargée. Rechargez la page.</div>";
@@ -2488,7 +2534,7 @@
     // panneau que l'on imprime ; le titre de l'onglet suit le même signal.
     function suivre() {
       document.documentElement.classList.toggle("pt-imprime", !p.hidden);
-      if (!p.hidden) init();
+      if (!p.hidden) { init(); completerAdresse(); }
       majTitre();
     }
     var obs = new MutationObserver(suivre);
@@ -2500,6 +2546,7 @@
   // toucher à l'écran, et ouvrir un portrait.
   window.PORTRAIT = {
     ouvrir: function (nom) { if (kb) montrerCommune(nom); else window.location.hash = "#portrait/" + encodeURIComponent(nom); },
+    comparer: demanderComparaison,
     comprendre: function (q) { return kb ? comprendre(q) : null; }
   };
 

@@ -330,6 +330,7 @@
       // l'orange en dur tombaient sous 4,5 de contraste sur fond sombre.
       ".ct-gr .moins{color:var(--ok,#0c6b3e);font-weight:600}",
       ".ct-gr .plus{color:var(--warn,#96570a);font-weight:600}",
+      "#ct-titre-vue{margin:22px 0 12px;font-size:20px;line-height:1.3}#ct-titre-vue:focus{outline:none}",
       ".ct-cmpc{margin-top:18px}",
       ".ct-cmpc .tete{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}",
       ".ct-cmpc table{width:100%;border-collapse:collapse;font-size:13.5px;",
@@ -1468,6 +1469,7 @@
 
   function fiche() {
     var k = document.getElementById("ct-fiche");
+    suivreTitreCarte();
     if (!k) return;
     if (mode === "deux") { k.innerHTML = ""; return; }
     if (mode === "carte") { ficheIndicateur(); return; }
@@ -2868,7 +2870,7 @@
   // panier reste celui de cet onglet, plus large (dix zones, quartiers et
   // voisins compris) et jamais enregistré : la sélection le remplit à la
   // demande, elle ne le remplace pas et n'en reçoit rien.
-  var demandee = null, demandeesPanier = null;
+  var demandee = null, demandeesPanier = null, demandeLe = 0;
   function servirPanier() {
     if (!demandeesPanier || !map || !kb) return;
     var noms = demandeesPanier;
@@ -2881,6 +2883,33 @@
     selection = noms[0];
     if (mode !== "communes") changerMode("communes");
     else { boutons(); dessinerChoix(); fiche(); }
+    arriverSurCarte(noms);
+  }
+
+  // « Les voir sur la carte » arrive sur la carte, et non sur le chapeau et les
+  // réglages qui la précèdent. La carte n'avait pas de titre : celui-ci nomme
+  // les communes demandées et reçoit le focus. Il est retiré dès que la
+  // comparaison change, parce qu'il ne serait plus vrai. Si le visiteur a
+  // défilé pendant le chargement, on ne le déplace pas.
+  function arriverSurCarte(noms) {
+    var vue = document.querySelector("#panel-cartes .ct-vue");
+    retirerTitreCarte();
+    if (!vue || document.getElementById(PANEL).hidden) return;
+    var t = document.createElement("h2");
+    t.id = "ct-titre-vue";
+    t.textContent = (noms.length > 1 ? noms.slice(0, -1).join(", ") + " et " : "") + noms[noms.length - 1] + " sur la carte";
+    vue.parentNode.insertBefore(t, vue);
+    titreDe = noms.join("|");
+    if (!window.HISTORIQUE.gesteDepuis(demandeLe)) window.HISTORIQUE.arriver(t);
+  }
+  var titreDe = null;
+  function retirerTitreCarte() {
+    var t = document.getElementById("ct-titre-vue");
+    if (t) t.parentNode.removeChild(t);
+    titreDe = null;
+  }
+  function suivreTitreCarte() {
+    if (titreDe !== null && (mode !== "communes" || panierCommunes.join("|") !== titreDe)) retirerTitreCarte();
   }
   function servirDemande() {
     servirPanier();
@@ -2892,7 +2921,7 @@
   }
   window.CARTES = {
     montrer: function (nom) { demandee = nom; setTimeout(servirDemande, 200); },
-    comparer: function (noms) { demandee = null; demandeesPanier = (noms || []).slice(); setTimeout(servirDemande, 200); }
+    comparer: function (noms) { demandee = null; demandeesPanier = (noms || []).slice(); demandeLe = Date.now(); setTimeout(servirDemande, 200); }
   };
 
   function init() {
