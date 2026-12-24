@@ -238,6 +238,46 @@ L'épargne-retraite vit dans `prevoyance/`, sous ce dossier, exactement comme en
 
 ## Le simulateur
 
+### Un jeu de règles par année
+
+`app/simulateur.js` porte un jeu de règles par année (`JEUX`), chacun avec sa date d'effet. Le
+jeu actif est celui de la date de l'appareil, et le visiteur peut choisir l'autre dans le
+simulateur, Mon budget ou les paramètres : quelqu'un qui prépare janvier n'attend pas janvier.
+L'année est écrite à côté de chaque résultat (`app/annee.js`, éléments `data-annee`), et le
+choix vaut pour toute la page, emprunt, budget et Mon dossier compris : ils lisent le même jeu
+et se redessinent à l'événement `sim:annee`. Le choix n'est **pas enregistré** : gardé en
+décembre, il montrerait encore 2026 en janvier.
+
+Ce que 2027 change, chaque valeur ayant été lue dans la loi publiée au Mémorial :
+
+| Paramètre | 2026 | 2027 | Source |
+|---|---|---|---|
+| Salaire social minimum, par mois | 2 771,33 € | 2 876,60 € | loi du 18 décembre 2026, A668 |
+| Plafond cotisable, calculé, cinq fois | 13 856,63 € | 14 383,01 € | même loi |
+| Barème | fichier de l'ACD | tranches de la loi, déductions calculées | A673 |
+| Crédit CO2 | 216 €, puis 0,54 % en moins | 240 €, puis 0,6 % en moins | A673 |
+| Crédit salaire social minimum, par mois | 81 € | 179 € jusqu'en juin, 200 € ensuite | A562 |
+| Crédit d'impôt conjoncture | juin à décembre, affiché à part, hors du net | supprimé | A562 |
+
+La part salariale de la cotisation de santé n'était pas publiée pour 2027 au 24 décembre 2026 :
+le calcul garde 2,80 % et la page le dit (`nonPublie`). Le Bëllegen Akt est de 45 000 € dans les
+deux jeux, la loi (A676) valant pour les actes signés depuis le 16 juillet 2026.
+
+L'ACD n'avait pas publié son barème 2027. `construireBareme()` dans `app/bareme.js` part donc des
+tranches de la loi. Avec celles de 2025, la même fonction redonne exactement les 65 déductions
+du fichier de l'ACD, pour les trois classes. Le calcul de 2026 est resté identique au
+bit près à celui d'avant sur 1 872 cas ; celui de 2027 a été comparé sur 10 080 cas à une seconde
+écriture, faite depuis le texte de la loi, sans écart.
+
+**Pour ajouter 2028** : un barème `BAREME_2028` dans `bareme.js`, un objet `CHANGE_2028` avec les
+seules valeurs qui changent, une ligne dans `JEUX`, et `parAnnee` de la carte des allocations
+dans `avantages.js`. Attention : en 2028 la classe unique remplace les trois classes, avec une
+période transitoire pour les couples, ce qui demandera plus qu'un nouveau jeu de chiffres. Pour
+une valeur publiée en cours d'année (part de santé, tranche d'index), corriger `CHANGE_2027` et
+vider `nonPublie`.
+
+### Le calcul
+
 Il applique le **barème officiel de l'Administration des contributions directes** (fichier `bareme-2025-format-excel.xlsx` publié sur [impotsdirects.public.lu](https://impotsdirects.public.lu/fr/baremes.html)), pour les classes 1, 1a et 2.
 
 Chaîne de calcul :
@@ -297,7 +337,8 @@ premier logement, 90 % pour une autre résidence principale, 80 % en locatif), c
 formule d'annuité, puis prix maximal trouvé par dichotomie sous la double contrainte
 `emprunt ≤ quotité × prix` et `emprunt + apport ≥ prix + frais(prix, emprunt)`. Les frais
 sont les droits d'enregistrement et de transcription (7 %) moins le Bëllegen Akt (40 000 € par
-acquéreur, loi du 3 juillet 2025 ; 45 000 € annoncés le 16 juillet 2026, loi à voter), les
+acquéreur pour les actes signés avant le 16 juillet 2026, 45 000 € depuis, loi du 18 décembre 2026 ;
+le calcul prend 45 000 €), les
 honoraires du notaire au barème par tranches, et l'acte de prêt (droit d'obligation 0,24 %,
 inscription 0,05 %, honoraires). Le formulaire commence par « J'achète seul » ou « Nous achetons à deux » ; le bloc de la
 seconde personne n'apparaît qu'à deux. Les revenus se saisissent en entier : chaque emprunteur séparément (net après retenue, type
@@ -465,9 +506,10 @@ après 78 semaines de maladie et le droit de licencier après 26, la déclaratio
 la commune du domicile commun, l'inscription électorale en ligne, le chien sous contrôle hors
 agglomération. Le seuil de salaire de l'essai de douze mois (environ 5 318 €) est calculé depuis
 536 € à l'indice 100. Les montants indexés (congé parental, plafonds) valent à l'indice 992,24 :
-la CNAP annonce un salaire social minimum de 2 876,60 € au 1er janvier 2027, **le simulateur et
-ces fiches seront à mettre à jour à cette date**. La prolongation en 2027 des subventions sur
-l'électricité et le gaz n'était qu'un projet de loi au 20 novembre 2026, la fiche le dit.
+au 1er janvier 2027, le salaire social minimum passe à 2 876,60 € et les fiches donnent les deux
+années. Les montants 2027 ont été relus le 24 décembre 2026 sur les lois publiées et les pages
+des administrations, voir la fiche « Ce qui change au 1er janvier 2027 ». Après le 31 décembre,
+retirer les valeurs de 2026.
 
 ## Trouver ma commune
 
@@ -522,9 +564,10 @@ chargées après le premier affichage, `cartes/ecoles_kb.js` et `lignes/lignes_k
    d'oiseau entre centres de communes ; les arrêts et les lignes d'une commune, un arrêt étant compté
    dans la zone dont le contour contient son point (règle pair-impair sur les anneaux de `g`) ; les
    gares, qui sont les arrêts où passe une ligne de type train dans le GTFS du jour de référence.
-   Ce jour-là, la base ne contient aucun train au nord d'Ettelbruck ni vers Wasserbillig : le texte
-   dit donc « aucun train ne s'arrête dans la commune dans les horaires du… », jamais « aucune gare »,
-   et signale les arrêts nommés « Gare » ou « Gare routière ».
+   Une ligne peut être en travaux ce jour-là : le texte dit donc « aucun train ne s'arrête dans la
+   commune dans les horaires du… », jamais « aucune gare », et signale les arrêts nommés « Gare » ou
+   « Gare routière ». Les lignes comptées sont celles que tout le monde peut prendre : les lignes
+   scolaires réservées aux élèves ne sont pas dans la base.
 5. **Les quartiers de Luxembourg-Ville** : la même lecture sur `COMMUNES.quartiers` (24 quartiers),
    avec ce que la base contient à cette échelle : loyers et prix annoncés, population, âges,
    nationalités, plus les écoles et les arrêts rattachés par leur point. Un classement des quartiers
@@ -620,19 +663,23 @@ trajet entre les cent communes et écrit `cartes/trajets_kb.js` (`window.TRAJETS
 `app/trajets.js` le lit pour « Trouver ma commune » et « Comprendre une commune », et ne le
 demande qu'à l'ouverture de l'un des deux : la page d'accueil ne le charge pas.
 
-**Le jour.** `lignes/lignes_kb.js` ne contient qu'un jour de service, le mardi 08/09/2026, dans
-le fichier GTFS valable du 02/09/2026 au 12/12/2026 : il n'y avait pas de jour à choisir, et
-samedi, dimanche et soirée ne sont pas calculables. Ce jour-là, aucun train ne roule au nord
-d'Ettelbruck ni vers Wasserbillig dans ces horaires ; des bus (lignes L14 à L17, L30 à L34) y
-roulent à la place. Les temps du nord et de l'est en dépendent, et la page le dit.
+**Le jour.** `lignes/lignes_kb.js` ne contient qu'un jour de service, le mardi 2 février 2027, dans
+le fichier GTFS valable du 23/12/2026 au 02/07/2027 ; samedi, dimanche et soirée ne sont pas
+calculables. Le choix du jour et ce que la base contient sont dans la section « La base des
+lignes ». Les trains y roulent partout, au nord jusqu'à Troisvierges et à l'est jusqu'à
+Wasserbillig, ce qui n'était pas le cas de la base d'avant (08/09/2026, jour de vacances et de
+travaux) : Wincrange est passé de 2 h 13 à 1 h 38 du centre de la capitale, Troisvierges de
+1 h 44 à 1 h 18, Clervaux de 1 h 41 à 1 h 22. À l'inverse, une vingtaine de communes desservies par bus
+ont pris de une à sept minutes (Berdorf, Consdorf, Remich), surtout parce que la base d'avant
+donnait au bus de 7 h 30 le temps médian de toute la journée.
 
 **Les règles**, toutes en tête du script et recopiées dans `meta.regles` :
 
 1. **Fenêtre** : départ à partir de 6 h, arrivée au plus tard à 8 h 30.
 2. **D'où à où** : du pôle de la commune de départ à celui de la commune d'arrivée. Le pôle est
    l'arrêt de la commune autour duquel il passe le plus de véhicules dans la journée, en comptant
-   les arrêts à 400 m (Luxembourg : Amélie, au centre ; Esch-sur-Alzette : place de l'Hôtel de
-   Ville ; Mersch : Stäereplaz). Un arrêt appartient à la commune dont le contour contient son
+   les arrêts à 400 m (Luxembourg : Amélie, au centre ; Esch-sur-Alzette : gare
+   routière ; Mersch : Stäereplaz). Un arrêt appartient à la commune dont le contour contient son
    point, la règle du portrait. Prendre « n'importe quel arrêt de la commune » aux deux bouts
    donnait une ou deux minutes entre communes voisines, d'un arrêt de limite à l'autre.
 3. **Marche** : jusqu'à 800 m à chaque bout, comptée à 75 m par minute à vol d'oiseau, les deux
@@ -649,15 +696,20 @@ heure de départ possible. La vue des lignes directes de l'onglet « Bus, tram e
 pas ici : elle ne connaît que les trajets sans changement et ne lit pas l'heure. L'itinéraire du
 même onglet, lui, reprend ce calcul (section suivante).
 
-**Les comptes** : 9 900 paires ordonnées, 9 503 avec un trajet, 397 sans. Toutes en ont un si
+**Les comptes** : 9 900 paires ordonnées, 9 728 avec un trajet, 172 sans. Toutes en ont un si
 l'on part dès 4 h pour arriver avant 10 h avec cinq correspondances : « aucun trajet trouvé »
 veut dire aucun dans la fenêtre et sous ces règles, et la page l'écrit ainsi. Ce temps-là n'est
 jamais estimé. Dans « Trouver ma commune », une commune sans trajet est rangée après toutes les
 autres pour le critère, pas au milieu : on sait qu'aucun trajet n'arrive à l'heure. Vers le
 centre de la capitale, les 99 communes ont un trajet : 15 min au plus court (Strassen), 45 min à
-la médiane, 2 h 13 au plus long (Wincrange).
+la médiane, 1 h 38 au plus long (Wincrange).
 
-**Contrôles** : les mêmes 523 paires recalculées par un second algorithme écrit à part
+**Contrôles sur la base du 02/02/2027** : 215 paires tirées au sort, recalculées par un second
+algorithme qui lit les heures brutes du fichier officiel sans passer par la base des lignes. 204
+sont égales, 10 s'écartent d'une minute et une de deux, l'effet du regroupement des courses à une
+minute près.
+
+**Contrôles de la première version** (base du 08/09/2026) : les mêmes 523 paires recalculées par un second algorithme écrit à part
 (Dijkstra sur les états arrêt, véhicules pris) donnent exactement les mêmes temps,
 correspondances et départs ; 18 trajets directs comparés à la recherche de l'onglet des lignes
 (égaux, ou plus courts d'une à trois minutes côté onglet, qui s'arrête au premier arrêt du
@@ -666,8 +718,8 @@ d'une ligne. Aucun trajet ne dépasse 53 km/h à vol d'oiseau.
 
 **Limites**, écrites partout où un temps est affiché (`TRAJET.limites()`) : un seul jour, un
 matin de semaine ; d'arrêt à arrêt plus la marche, pas de porte à porte ; ni retard ni
-correspondance manquée ; la base range les courses par suite d'arrêts avec un seul jeu de temps
-de parcours, une heure de passage peut donc s'écarter un peu de l'horaire officiel ; les
+correspondance manquée ; heures de passage à une minute près de l'horaire officiel ; lignes
+scolaires réservées aux élèves non comptées ; les
 transports publics sont gratuits (fiche « Transports publics gratuits », source mobiliteit.lu).
 
 **Dans le portrait**, « Se déplacer sans voiture » donne le temps jusqu'au centre de la capitale
@@ -679,10 +731,8 @@ travail, et ne permet donc pas de classer des pôles d'emploi. La comparaison re
 « à moins de X min de telle commune en transport public », que le texte libre comprend aussi
 (« à moins de 30 min d'Esch-sur-Alzette »).
 
-**Après de nouveaux horaires** : reconstruire `lignes/lignes_kb.js`, lancer
-`node _outils/trajets.js`, relire les comptes affichés, monter le `?v=` de `KB` dans
-`app/trajets.js`, et corriger les comptes de cette section. `_outils/LISEZ-MOI.md` décrit les
-options de contrôle (`--trace Mersch Luxembourg` redit un trajet étape par étape).
+**Après de nouveaux horaires** : suivre les commandes de `_outils/LISEZ-MOI.md`, puis relire et
+corriger les comptes de cette section. Le même fichier décrit les options de contrôle (`--trace Mersch Luxembourg` redit un trajet étape par étape).
 
 ## Un itinéraire dans « Bus, tram et train »
 
@@ -730,11 +780,13 @@ l'arrêt le plus proche et sa distance), plus aucun départ après l'heure deman
 dernier de la journée, que l'on peut afficher), aucune arrivée avant l'heure demandée (avec le
 premier), ou aucune liaison sous les règles. Aucun temps n'est estimé.
 
-**Les limites**, écrites sous la carte : un seul jour d'horaires, le mardi 8 septembre 2026,
+**Les limites**, écrites sous la carte : un seul jour d'horaires, le mardi 2 février 2027,
 que la page nomme aussi dans le formulaire (l'heure se lit sur ce mardi, pas sur aujourd'hui) ;
-ni temps réel, ni retard, ni correspondance manquée ; pas de train au nord d'Ettelbruck ni vers
-Wasserbillig ce jour-là (constat lu dans la base, pas écrit en dur) ; un seul jeu de temps de
-parcours par suite d'arrêts ; marche à vol d'oiseau.
+ni temps réel, ni retard, ni correspondance manquée ; lignes scolaires réservées aux élèves non
+proposées ; heures à une minute près ; quelques arrêts où un bus transfrontalier ne fait que
+déposer ou que prendre, ce que la base ne sait pas ; marche à vol d'oiseau. Si aucun train ne
+roulait au nord d'Ettelbruck ou vers Wasserbillig le jour de référence, la page le dirait
+(constat lu dans la base, pas écrit en dur).
 
 **Le lien** : `#lignes/de/<départ>/a/<arrivée>`, suivi de `/h/0742` (partir à 7 h 42) ou de
 `/avant/0830` (arriver avant 8 h 30). L'adresse de la page suit la recherche sans ajouter
@@ -938,12 +990,48 @@ muet, parcelle avec numéro et surface) : **la lecture en direct sur le géoport
 vérifier dans un navigateur**, l'environnement de travail n'y avait pas accès. Les noms des
 champs rendus par les services réels (`category`, `label`, `area`) n'ont donc pas été constatés.
 
+### La base des lignes
+
+`_outils/lignes.py` (Python, bibliothèque standard) lit le fichier d'horaires officiel, le GTFS
+national publié sur data.public.lu, et écrit `lignes/lignes_kb.js` (`window.LIGNES`, 1,39 Mo,
+355 Ko compressés). Le script d'origine avait été retiré du dépôt en septembre 2026 ; il est
+revenu ici. Contrôle de reprise : sur le fichier du 02/09/2026 et le jour 08/09/2026, il redonne
+la base d'alors à l'octet près, date de construction mise à part.
+
+**Le jour**, mardi 2 février 2027 : un mardi ordinaire compte environ 15 200 courses, un mardi de
+vacances scolaires environ 14 000 (9 février, 30 mars, 6 avril, 1er juin). Parmi les mardis
+ordinaires, le 19 et le 26 janvier et les 16 et 23 février ont moins de trains au nord (133 au
+lieu de 152 au nord de 49,9° nord) ; le 23 mars, les trains du nord changent à Ettelbruck et à
+Mersch ; du 13 avril au 25 mai, les trains d'Arlon s'arrêtent à Bertrange et ceux d'Athus à
+Howald. Le 2 février, toutes les lignes de train roulent entières. `--mardis` refait ce tableau.
+
+**Ce qu'elle contient** : 2 519 arrêts, 265 lignes (259 de bus, 5 de train, le tram), 14 126
+courses. **Ce qu'elle laisse de côté** : 418 lignes scolaires du RGTR (1 085 courses), réservées
+aux élèves d'après mobiliteit.lu, qui précise que celles de la Ville de Luxembourg (AVL, 19
+lignes, gardées) sont ouvertes à tous. Le fichier ne les signale pas : ce sont les lignes qui
+roulent le 2 février et pas le 9 février, jour de vacances ; la liste est la même face au 30 mars
+et au 6 avril. La phrase de mobiliteit.lu a été lue dans un moteur de recherche, la page n'étant
+pas accessible depuis l'environnement de travail : **à relire sur la page**. Sont écartés aussi
+les points de frontière où un train passe sans que l'on puisse monter ni descendre.
+
+**Les heures.** La base d'avant donnait à toutes les courses d'une même suite d'arrêts le même
+temps de parcours, le médian de la journée. Mesuré sur le fichier du 2 février, l'écart à
+l'horaire officiel était nul à la médiane mais de 241 secondes au 95e centile et de 53 minutes au
+pire, et une heure sur neuf était fausse de plus de deux minutes. Les courses sont maintenant
+rangées par temps de parcours (`--tolerance`) : aucune heure ne s'écarte de plus de 60 secondes.
+Une halte d'une minute ou plus s'écrit en répétant l'arrêt, une fois à l'arrivée, une fois au
+départ : sans cela, un train qui attend cinq minutes à Luxembourg passait pour déjà parti. La vue
+des lignes directes, qui ne lit pas l'heure, réunit ces groupes et donne leur temps médian.
+
+**Limite** : 15 lignes de bus transfrontalières (323, 401, 403, 405, 406, 407, 503, 504, 505,
+507, 604, 606, 607, 608, 703) ont au Luxembourg des arrêts où l'on ne peut que descendre, ou que monter, environ 1 % des passages.
+Le format de la base ne le garde pas ; la page le dit sous l'itinéraire, sans nommer les arrêts.
+
 ### Les horaires dont la période est finie
 
-`app/lignes.js` lit la fin de période dans le nom du fichier source (`gtfs-20260902-20261212.zip`,
-soit le 12 décembre 2026). Passé ce jour, l'onglet « Bus, tram et train » l'écrit en tête, avec
+`app/lignes.js` lit la fin de période dans le nom du fichier source (`gtfs-20261223-20270702.zip`,
+soit le 2 juillet 2027). Passé ce jour, l'onglet « Bus, tram et train » l'écrit en tête, avec
 le lien vers mobiliteit.lu et vers le jeu de données GTFS national. Avant, rien ne s'affiche.
-Reconstruire `lignes/lignes_kb.js` depuis le GTFS en vigueur reste à faire.
 
 ### Les crédits des fonds de carte
 
@@ -1231,7 +1319,8 @@ lux_guide/
     chemins.js          Par où commencer : quatre situations sur l'accueil, chacune son chemin de quelques étapes
     visuels.js          un dessin par outil, pour les tuiles de l'accueil
     visuels.css         leurs couleurs et la grille des familles
-    bareme.js           barème officiel ACD, extrait de la source
+    bareme.js           barème officiel ACD, extrait de la source, et barème 2027 construit sur la loi
+    annee.js            le choix des règles, 2026 ou 2027, et la mention à côté des résultats
     kb.js               base de connaissances, fiches et questions
     fiches/             fiches guidées, une par fichier, reprises par kb.js
     guide.js            rendu des fiches guidées : repères, étapes, onglets, dossier à cocher
@@ -1277,14 +1366,14 @@ La réglementation évolue, en particulier les barèmes, les plafonds et les tau
 
 ## Paramètres de calcul
 
-Les valeurs du simulateur suivent les paramètres sociaux publiés par l'IGSS, applicables au 1er juin 2026 (indice 992,24) :
+Les valeurs du jeu de 2026 suivent les paramètres sociaux publiés par l'IGSS, applicables au 1er juin 2026 (indice 992,24). Celles de 2027 sont dans la section « Un jeu de règles par année ».
 
 1. Salaire social minimum non qualifié : 2 771,33 € par mois, soit 33 255,96 € par an.
 2. Maximum cotisable : 13 856,63 € par mois, soit cinq fois le salaire social minimum.
 3. Abattement pour la contribution dépendance : 692,83 € par mois.
 4. Cotisations salariales : pension 8,50 % depuis le 1er janvier 2026 (loi du 18 décembre 2025 portant réforme des pensions), maladie 3,05 %, soit 11,55 %, plus 1,40 % de dépendance.
 
-Ces paramètres sont modifiables dans l'onglet Administration, sans toucher au code.
+Ces paramètres sont modifiables dans l'onglet Administration, sans toucher au code, année par année : la clé `luxguide.params.v1` range les valeurs changées sous leur année. Un ancien enregistrement, à plat, s'applique à 2026.
 
 ## L'accueil : un premier écran, puis les outils dessinés
 

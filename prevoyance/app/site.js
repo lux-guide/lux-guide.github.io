@@ -583,6 +583,9 @@
   // des faits sur une personne, et ce site s'adresse a tout le monde. Seul
   // « impose au Luxembourg » est pose, parce que ce n'est pas un trait de
   // caractere, c'est le champ du dispositif dont la page parle.
+  // L'annee des regles : celle du jour, tant que le visiteur n'en choisit pas une.
+  var annee = window.PREVOYANCE.anneePour();
+
   var entree = { age: null, enfants: 0, pret: false, imposeLuxembourg: true };
 
 
@@ -722,7 +725,10 @@
       "Ces deux montants ne s'additionnent pas. Le premier revient chaque année, le second se " +
       "déduit une seule fois."));
 
-    if (compact) return f;
+    if (compact) {
+      f.appendChild(el("p", "hint", "Calculé avec les règles de " + r.annee + "."));
+      return f;
+    }
 
     var w = el("div", "table-wrap"), t = el("table");
     var th = el("thead"), tr0 = el("tr");
@@ -831,14 +837,45 @@
     var z = $("#sim-resultat");
     if (!z) return;
     z.innerHTML = "";
-    z.appendChild(tableauResultat(window.PREVOYANCE.simuler(entree), false));
+    z.appendChild(tableauResultat(window.PREVOYANCE.simuler(entree, annee), false));
+    rendreAnnee();
+  }
+
+  // Le choix de l'annee des regles, au-dessus du resultat. Construit une fois :
+  // refaire les boutons a chaque clic ferait perdre le focus. Il n'est pas
+  // enregistre, la date de l'appareil decide a chaque visite.
+  function rendreAnnee() {
+    var z = $("#sim-annee");
+    if (!z) return;
+    if (!z.firstChild) {
+      var p = el("p", "annee-dit");
+      p.setAttribute("role", "status");
+      z.appendChild(p);
+      var g = el("div", "chips");
+      g.setAttribute("role", "group");
+      g.setAttribute("aria-label", "Règles à appliquer");
+      window.PREVOYANCE.annees.forEach(function (a) {
+        var b = el("button", "chip", "Règles de " + a);
+        b.type = "button";
+        b.dataset.annee = a;
+        b.addEventListener("click", function () { annee = a; rendreSimulateur(true); rendreApercu(); });
+        g.appendChild(b);
+      });
+      z.appendChild(g);
+    }
+    $(".annee-dit", z).textContent = "Calculé avec les règles de " + annee + ".";
+    $$("button", z).forEach(function (b) {
+      var oui = Number(b.dataset.annee) === annee;
+      b.setAttribute("aria-pressed", String(oui));
+      b.classList.toggle("actif", oui);
+    });
   }
 
   function rendreApercu() {
     var z = $("#acc-apercu");
     if (!z) return;
     z.innerHTML = "";
-    z.appendChild(tableauResultat(window.PREVOYANCE.simuler(entree), true));
+    z.appendChild(tableauResultat(window.PREVOYANCE.simuler(entree, annee), true));
     var c = el("div", "chips");
     var b = el("button", "chip", "Ajouter ma situation et voir le détail");
     b.addEventListener("click", function () { ouvrir("simulateur"); });

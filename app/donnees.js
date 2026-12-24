@@ -38,7 +38,7 @@
     ["CAMPUS", "cartes/campus_kb.js?v=1", true],
     ["EMPRISES", "cartes/emprises_kb.js?v=1", true],
     ["FRONTALIERS", "cartes/frontaliers_kb.js?v=1", true],
-    ["LIGNES", "lignes/lignes_kb.js?v=2", true]
+    ["LIGNES", "lignes/lignes_kb.js?v=3", true]
   ];
   // Le mois où les liens et les licences de la seconde partie ont été notés.
   var RELEVE = "décembre 2026";
@@ -226,11 +226,11 @@
 
     // ----- Transports -----
     { id: "gtfs", th: "tra", nom: "Horaires des transports publics, fichier GTFS national",
-      quoi: "Tous les arrêts, toutes les lignes et toutes les courses d'un jour ordinaire : bus RGTR et AVL, tram, trains CFL.",
+      quoi: "Les arrêts, les lignes et les courses d'un seul jour : bus RGTR, AVL et TICE, tram, trains CFL. Les lignes scolaires réservées aux élèves n'y sont pas.",
       par: ["Transports publics du Luxembourg, fichier GTFS national"], lic: NR,
       lien: { t: "data.public.lu, horaires et arrêts des transports publics", u: "https://data.public.lu/fr/datasets/horaires-et-arrets-des-transport-publics-gtfs/" },
       liens: [{ t: "mobiliteit.lu, qui fait foi pour un horaire", u: "https://www.mobiliteit.lu/" }],
-      date: function () { var l = window.LIGNES; return l ? "fichier " + l.meta.source + ", jour de référence " + l.meta.jour : null; },
+      date: function () { var l = window.LIGNES; return l ? "fichier " + l.meta.source + ", jour de référence " + String(l.meta.jour).split("-").reverse().join("/") : null; },
       compte: function () {
         var l = window.LIGNES;
         if (!l) return null;
@@ -247,7 +247,7 @@
     { id: "bareme", th: "fis", nom: "Barème de l'impôt sur le revenu",
       quoi: "Les tranches officielles de l'impôt des personnes physiques, pour les classes 1, 1a et 2 : le calcul du salaire net en sort.",
       par: [ACD], lic: NR, lien: { t: "impotsdirects.public.lu, les barèmes", u: "https://impotsdirects.public.lu/fr/baremes.html" },
-      date: "barème 2025, toujours en vigueur en 2026",
+      date: "barème 2025, toujours en vigueur en 2026 ; pour 2027, tranches de la loi du 18 décembre 2026",
       compte: function () {
         var b = window.BAREME_2025, n = 0;
         if (!b) return null;
@@ -259,20 +259,20 @@
       quoi: "Le salaire social minimum, le maximum cotisable et l'abattement de la contribution dépendance, d'où sortent les cotisations.",
       par: ["Inspection générale de la sécurité sociale"], lic: NR,
       lien: { t: "guichet.lu, les paramètres sociaux", u: "https://guichet.public.lu/fr/citoyens/outils/parametres-sociaux.html" },
-      date: "valables au 1er juin 2026, indice 992,24",
+      date: "valables au 1er juin 2026, indice 992,24 ; pour 2027, salaire social minimum de la loi du 18 décembre 2026",
       outils: ["simulateur", "budget"] },
     { id: "credits_impot", th: "fis", nom: "Crédits d'impôt portés sur la fiche de paie",
       quoi: "Les règles du crédit d'impôt pour salariés, du crédit CO2, du crédit salaire social minimum et du crédit monoparental.",
       par: [ACD], lic: NR,
       lien: { t: "impotsdirects.public.lu, crédits d'impôt à partir de 2026", u: "https://impotsdirects.public.lu/fr/az/c/credit-impot-salaries/cis2026.html" },
-      date: "années d'imposition 2025 et 2026",
+      date: "années d'imposition 2025 et 2026 ; pour 2027, lois des 18 novembre et 18 décembre 2026",
       outils: ["simulateur", "budget"] },
     { id: "achat", th: "fis", nom: "Frais et aides à l'achat d'un logement",
       quoi: "Droits d'enregistrement et de transcription, crédit d'impôt sur l'acte notarié, subvention d'intérêt, TVA du logement, garantie de l'État.",
       par: ["Administration de l'enregistrement, des domaines et de la TVA", "Guichet.lu", "Ministère du Logement"], lic: NR,
       lien: { t: "pfi.public.lu, le crédit d'impôt sur l'acte", u: "https://pfi.public.lu/fr/citoyen/enregistrement/credit-impot.html" },
       liens: [{ t: "guichet.lu, la subvention d'intérêt", u: "https://guichet.public.lu/fr/citoyens/aides/logement-construction/aides-interet/subvention-interet.html" }],
-      date: "loi du 3 juillet 2025, communiqué du 16 juillet 2026",
+      date: "loi du 18 décembre 2026, communiqué du 16 juillet 2026",
       outils: ["simulateur"] },
 
     // ----- Démarches et pages officielles -----

@@ -151,9 +151,16 @@
     return liste.filter(function (a) { return a.id === id; })[0] || null;
   }
 
+  // Quand la carte a un montant par année (parAnnee), c'est celui de l'année
+  // choisie dans le simulateur : le net et l'allocation parlent de la même.
+  function chiffreDe(a) {
+    var an = window.SIM && window.SIM.annee ? window.SIM.annee() : null;
+    return a && a.parAnnee && a.parAnnee[an] ? a.parAnnee[an] : a ? a.chiffre : null;
+  }
+
   function montantDe(a) {
     if (!a || !a.chiffre) return null;
-    var m = String(a.chiffre).replace(/\s/g, "").match(/^(\d+(?:,\d+)?)€$/);
+    var m = String(chiffreDe(a)).replace(/\s/g, "").match(/^(\d+(?:,\d+)?)€$/);
     return m ? Number(m[1].replace(",", ".")) : null;
   }
 
@@ -266,7 +273,7 @@
         if (!communeDe(etat.commune)) etat.commune = "Luxembourg";
       }
       var a = assembler(), somme = 0, alloc = 0;
-      r = { commune: etat.commune, enfants: etat.enfants, salaire: !!a };
+      r = { commune: etat.commune, enfants: etat.enfants, salaire: !!a, annee: window.SIM.annee() };
       if (a) {
         a.b.depenses.forEach(function (d) { somme += d.v; });
         a.b.revenus.forEach(function (x) { if (x.cle === "allocations") alloc = x.v; });
@@ -481,7 +488,7 @@
     var lg = tout.lg, b = tout.b, manque = lg.origine === "manque";
     // Le bloc de resultat n'est plus une zone vivante, il etait relu en entier
     // a chaque chiffre tape : seul le reste du mois est annonce.
-    if (window.annoncer) window.annoncer((manque ? "Reste avant loyer : " : "Reste à vivre : ") + eur(b.reste) + " par mois", document.getElementById(PANEL));
+    if (window.annoncer) window.annoncer((manque ? "Reste avant loyer : " : "Reste à vivre : ") + eur(b.reste) + " par mois, avec les règles de " + window.SIM.annee(), document.getElementById(PANEL));
     var h = '<div class="card bg-bilan">' + recapitulatif(lg);
     h += '<p class="bg-sur">' + (manque ? "Reste avant loyer, par mois" : "Reste à vivre, par mois") + "</p>" +
       '<p class="bg-grand' + (b.reste < 0 ? " neg" : "") + '" id="bg-reste" data-v="' + b.reste.toFixed(2) + '">' + eur(b.reste) + "</p>";
@@ -491,7 +498,7 @@
       (sal.mois === 13 ? ", hors treizième mois" : "") + ", pour un brut de " + eur(sal.brut) + ". " +
       (manque ? "Le loyer n'est pas compté : " + esc(etat.commune) + " n'a pas de loyer moyen publié, et vous n'en avez pas saisi."
         : lg.origine === "annonce" ? "Le loyer est le loyer moyen annoncé à " + esc(etat.commune) + ", pas le vôtre : saisissez-le dès que vous le connaissez."
-        : "") + "</p>";
+        : "") + " " + window.SIM.mentionAnnee() + ".</p>";
     if (!b.depenses.length) {
       h += '<p class="bg-alerte">Aucune dépense du mois n\'est encore saisie : ce reste doit encore payer les courses, l\'énergie, les assurances et tout le reste. Remplissez les lignes pour le voir fondre à sa vraie taille.</p>';
     }
@@ -558,7 +565,7 @@
     var al = allocations(), a = avantage("allocations"), m = montantDe(a), src = sourceDe(a);
     if (m === null) return "";
     return '<p class="aide-champ">' + (al ? "<b>+ " + eur(al.v) + " par mois</b> : " : "") +
-      m.toLocaleString("fr-FR", { minimumFractionDigits: 2 }) + " € par enfant et par mois, montant de base sans les majorations d'âge" +
+      m.toLocaleString("fr-FR", { minimumFractionDigits: 2 }) + " € par enfant et par mois, montant de base de " + window.SIM.annee() + " sans les majorations d'âge" +
       (src ? ' (<a href="' + esc(src.u) + '" target="_blank" rel="noopener">' + esc(src.t) + "</a>, relevé le " + esc(a.verifie) + ")" : "") +
       ". Il se demande, il n'arrive pas tout seul.</p>";
   }
@@ -647,12 +654,13 @@
       "<h1>" + TITRE + "</h1>" +
       '<p class="lead">Avec ce salaire brut, dans cette commune, que reste-t-il en fin de mois ? Le net sort du même calcul que le simulateur, ' +
       "le loyer est celui des annonces de la commune quand il est publié, et tout le reste est ce que vous saisissez.</p>" +
+      '<div data-annee="choix"></div>' +
       '<div data-sel-barre="budget" hidden></div>' +
       '<div class="bg-corps"><div class="bg-gauche"><div id="bg-form">' + formulaire() + "</div>" +
       '<div class="bg-flottant" id="bg-flottant" hidden></div></div><div id="bg-resultat"></div></div>' +
       '<div class="notice small bg-methode"><strong>D\'où vient chaque chiffre.</strong>' +
       "<ul><li><b>Calculé sur des barèmes officiels :</b> les cotisations, l'impôt et les crédits d'impôt, donc le net. " +
-      "Barème de l'Administration des contributions directes, paramètres sociaux 2026, forfaits pour frais et dépenses spéciales, sans le régime des impatriés. " +
+      "Barème de l'impôt et paramètres sociaux de l'année choisie en haut de page, forfaits pour frais et dépenses spéciales, sans le régime des impatriés. " +
       "C'est la retenue à la source sur ce salaire, un ordre de grandeur et non une fiche de paie.</li>" +
       "<li><b>Une moyenne d'annonces :</b> le loyer proposé, quand vous n'en saisissez pas. " + esc(ind.source) +
       ". Des loyers demandés, hors charges, au-dessus des loyers signés, et tirés vers le bas là où l'on loue surtout de petits logements. Publié pour " + publiees() + ", jamais estimé pour les autres.</li>" +
@@ -661,6 +669,7 @@
       '<p class="hint">Sources des communes : ' + esc((kb.meta.sources || []).slice(1).join(" · ")) + ". Base construite le " +
       esc(String(kb.meta.construit || "").split("-").reverse().join("/")) + ". Vos montants restent dans ce navigateur, rien n'est envoyé.</p>";
     if (window.SELECTION) window.SELECTION.poser();
+    if (window.ANNEE) window.ANNEE.poser(p);
     resultat();
   }
 
@@ -965,6 +974,14 @@
     obs.observe(p, { attributes: true, attributeFilter: ["hidden"] });
     suivre();
   }
+
+  // L'année des règles change, ici ou dans le simulateur : le net et
+  // l'allocation préremplie bougent, les saisies restent.
+  document.addEventListener("sim:annee", function () {
+    if (!kb || !$("#bg-form")) return;
+    redessinerFormulaire();
+    resultat();
+  });
 
   // Le calcul, pour les autres modules (Mon dossier). Rien d'autre ne sort.
   window.BUDGET = {

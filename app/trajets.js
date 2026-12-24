@@ -16,7 +16,7 @@
 (function () {
   "use strict";
 
-  var KB = "cartes/trajets_kb.js?v=1";
+  var KB = "cartes/trajets_kb.js?v=2";
   var etat = "non", attente = [], rang = null;
 
   function base() { return window.TRAJETS || null; }
@@ -135,7 +135,9 @@
         (m.trains_a_l_est_de_6_2 === false ? "à l'est de la capitale, vers Wasserbillig" : "") +
         " : des bus y roulent à la place, et les temps de ces régions en dépendent. ";
     }
-    t += "La base range les courses d'une ligne par suite d'arrêts, avec un seul jeu de temps de parcours par suite : une heure de passage peut s'écarter un peu de l'horaire officiel. ";
+    if (m.scolaires_ecartees) t += "Les " + m.scolaires_ecartees + " lignes scolaires réservées aux élèves ne sont pas comptées. ";
+    t += m.tolerance ? "Les heures de passage employées sont celles du fichier officiel, à " + (m.tolerance > 60 ? Math.ceil(m.tolerance / 60) + " minutes" : "une minute") + " près. "
+      : "La base range les courses d'une ligne par suite d'arrêts, avec un seul jeu de temps de parcours par suite : une heure de passage peut s'écarter un peu de l'horaire officiel. ";
     t += "« Aucun trajet trouvé » veut dire aucun trajet dans cette fenêtre et sous ces règles (" + m.paires_sans + " paires de communes sur " +
       (m.paires_avec + m.paires_sans) + "), pas l'absence de toute liaison : ce temps-là n'est jamais estimé. ";
     t += "Les transports publics sont gratuits dans tout le pays, sans titre de transport (fiche « Transports publics gratuits » du guide, source mobiliteit.lu). Pour un trajet précis, mobiliteit.lu fait foi.";

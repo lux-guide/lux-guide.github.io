@@ -195,7 +195,7 @@ window.CHAT = (function () {
             return c.label + " : " + Math.round(c.res.netMensuel).toLocaleString("fr-FR") + " € net par mois";
           });
           return {
-            texte: "Pour " + brut.toLocaleString("fr-FR") + " € brut par an, sur 12 mois :\n\n" +
+            texte: "Pour " + brut.toLocaleString("fr-FR") + " € brut par an, sur 12 mois, avec les règles de " + window.SIM.annee() + " :\n\n" +
               lignes.join("\n") + "\n\nCes montants correspondent à la retenue sur le seul salaire. " +
               "L'onglet Simulateur permet d'ajuster le nombre de mois, le régime des impatriés et les forfaits.",
             sources: [{ t: "Barème officiel ACD", u: "https://impotsdirects.public.lu/fr/baremes.html" }],

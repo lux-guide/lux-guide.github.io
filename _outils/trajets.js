@@ -107,7 +107,9 @@ var suitesDe = [], passages = new Int32Array(N);
 for (var i = 0; i < N; i++) suitesDe.push([]);
 P.forEach(function (p, pi) {
   var vus = {};
-  p.s.forEach(function (s) {
+  p.s.forEach(function (s, j) {
+    // Une halte est écrite en deux passages de suite : c'est un seul véhicule.
+    if (j && p.s[j - 1] === s) return;
     passages[s] += p.d.length;
     if (!vus[s]) { vus[s] = 1; suitesDe[s].push(pi); }
   });
@@ -408,7 +410,12 @@ var sortie = {
     // Constat lu dans la base, pas une supposition : sert à l'avertissement affiché.
     trains_au_nord_de_49_9: trainsAuNord,
     trains_a_l_est_de_6_2: trainsALEst,
-    n_courses: L.meta.n_courses
+    n_courses: L.meta.n_courses,
+    // Repris de la base des lignes : l'écart entre ses heures et l'horaire
+    // officiel, et les lignes réservées aux élèves qu'elle laisse de côté.
+    // La page les dit avec les limites.
+    tolerance: L.meta.tolerance || 0,
+    scolaires_ecartees: L.meta.scolaires_ecartees || 0
   },
   // Dans l'ordre de COMMUNES.communes, avec le nom pour que le lecteur du fichier vérifie l'alignement.
   communes: C.communes.map(function (z) { return z.nom; }),

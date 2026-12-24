@@ -25,7 +25,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="app/styles.css?v=49">
 <link rel="stylesheet" href="app/guide.css?v=4">
-<link rel="stylesheet" href="app/simulateur.css?v=6">
+<link rel="stylesheet" href="app/simulateur.css?v=7">
 <link rel="stylesheet" href="app/entete.css?v=4">
 <link rel="stylesheet" href="app/visuels.css?v=2">
 <link rel="stylesheet" href="app/accueil.css?v=3">
@@ -194,8 +194,7 @@
     <div id="sim-salaire">
     <h2 class="sim-titre">Du brut au net</h2>
     <p class="lead small">
-      Barème officiel de l'Administration des contributions directes, paramètres sociaux 2026,
-      et les crédits d'impôt que l'employeur porte sur la fiche de paie : salarié, CO2, salaire
+      Barème de l'impôt, paramètres sociaux de l'année choisie sous le formulaire, et les crédits d'impôt que l'employeur porte sur la fiche de paie : salarié, CO2, salaire
       social minimum et, sur demande, monoparental. Résultat indicatif : il ne remplace ni une
       fiche de paie, ni un calcul de l'administration.
     </p>
@@ -245,11 +244,14 @@
       </div>
     </div>
 
+    <!-- Rempli par app/annee.js : les règles de 2026 ou de 2027. -->
+    <div data-annee="choix"></div>
     <div class="kpis" id="s-kpis"></div>
 
     <div class="notice small">
       <strong>Un ordre de grandeur, pas un chiffre à l'euro près.</strong>
-      Le résultat est la retenue à la source calculée sur ce seul salaire, avec le barème officiel.
+      Le résultat est la retenue à la source calculée sur ce seul salaire. Pour 2026, le barème est le
+      fichier de l'administration ; pour 2027, il est construit sur les tranches de la loi du 18 décembre 2026.
       Le net réellement perçu peut s'en écarter selon la situation personnelle : revenus étrangers
       en classe 2 (le taux moyen mondial s'applique à la déclaration), déductions réelles supérieures
       aux forfaits, avantages en nature, crédits d'impôt. Plus la situation s'écarte du cas simple
@@ -272,11 +274,13 @@
       <div id="s-detail"></div>
     </div>
     <div data-pane="menage" hidden>
+      <p data-annee="dit"></p>
       <div id="s-menage"></div>
     </div>
     <div data-pane="comparer" hidden>
       <h2>Comparaison des situations</h2>
       <p class="hint">Le même brut dans chaque classe, avec et sans le régime des impatriés : ce que change la situation de famille, et ce que le régime apporterait.</p>
+      <p data-annee="dit"></p>
       <div class="table-wrap"><table id="s-comp"></table></div>
     </div>
     </div>
@@ -481,6 +485,7 @@
       <button role="tab" data-vue="dossier" aria-selected="false">Le dossier pour la banque</button>
     </div>
     <div data-pane="plan">
+      <p data-annee="dit"></p>
       <div id="e-plan"></div>
     </div>
     <div data-pane="surface" hidden>
@@ -1064,8 +1069,10 @@
         <p class="hint" style="margin-top:0">
           Les valeurs sociales et fiscales qui entrent dans le calcul du salaire net. Elles suivent
           l'indexation et changent à chaque tranche indiciaire : les modifier ici change le résultat
-          du simulateur, dans ce navigateur uniquement.
+          du simulateur, dans ce navigateur uniquement. Chaque année a ses valeurs : celles qui
+          s'affichent sont celles de l'année choisie.
         </p>
+        <div data-annee="choix"></div>
         <div class="row" id="a-params"></div>
         <div style="margin-top:14px">
           <button class="btn" id="p-save">Enregistrer les paramètres</button>
@@ -1095,26 +1102,27 @@
 </div>
 <button id="widget-btn" title="Ouvrir l'assistant" aria-label="Ouvrir l'assistant">💬</button>
 
-<script src="app/bareme.js?v=39"></script>
+<script src="app/bareme.js?v=40"></script>
 <script src="app/fiches/vehicule.js?v=3"></script>
-<script src="app/kb.js?v=46"></script>
+<script src="app/kb.js?v=47"></script>
 <script src="app/guide.js?v=2"></script>
-<script src="app/simulateur.js?v=41"></script>
+<script src="app/simulateur.js?v=42"></script>
+<script src="app/annee.js?v=1"></script>
 <script src="comparateur/contrats_kb.js?v=39"></script>
 <script src="comparateur/mrh_kb.js?v=39"></script>
 <script src="comparateur/offres_kb.js?v=39"></script>
-<script src="app/chat.js?v=40"></script>
-<script src="app/avantages.js?v=5"></script>
+<script src="app/chat.js?v=41"></script>
+<script src="app/avantages.js?v=6"></script>
 <!-- Avant ui.js : ils ecoutent le plan que ui.js envoie des son premier calcul. -->
 <script src="app/emprunt_champs.js?v=1"></script>
 <script src="app/emprunt_etapes.js?v=4"></script>
 <script src="app/emprunt_bilan.js?v=2"></script>
-<script src="app/emprunt_aides.js?v=1"></script>
+<script src="app/emprunt_aides.js?v=2"></script>
 <script src="app/visuels.js?v=4"></script>
 <!-- Avant ui.js et hors du chargeur différé : le bloc « Par où commencer ? »
      est le deuxième écran de l'accueil, il doit être là au premier affichage. -->
 <script src="app/chemins.js?v=1"></script>
-<script src="app/ui.js?v=58"></script>
+<script src="app/ui.js?v=59"></script>
 <!-- Les modules d'onglet ne servent pas au premier affichage de l'accueil :
      ils arrivent juste après, dans l'ordre, sans retenir la page. Une adresse
      qui ouvre directement un de leurs onglets les charge tout de suite.
@@ -1122,7 +1130,7 @@
      leur premier dessin. -->
 <script>
 (function () {
-  var M = ["app/selection.js?v=1", "app/itineraire.js?v=1", "app/lignes.js?v=10", "app/cartes.js?v=20", "app/jeux.js?v=5", "app/trajets.js?v=1", "app/trouver.js?v=7", "app/portrait.js?v=5", "app/budget.js?v=5", "app/donnees.js?v=3", "app/risques.js?v=3", "app/animation.js?v=1", "app/communaute.js?v=39", "app/dossier.js?v=2"];
+  var M = ["app/selection.js?v=1", "app/itineraire.js?v=2", "app/lignes.js?v=11", "app/cartes.js?v=20", "app/jeux.js?v=5", "app/trajets.js?v=2", "app/trouver.js?v=7", "app/portrait.js?v=6", "app/budget.js?v=6", "app/donnees.js?v=4", "app/risques.js?v=3", "app/animation.js?v=1", "app/communaute.js?v=39", "app/dossier.js?v=3"];
   function tout() {
     if (tout.fait) return; tout.fait = true;
     M.forEach(function (u) { var s = document.createElement("script"); s.src = u; s.async = false; document.body.appendChild(s); });
@@ -1136,6 +1144,6 @@
 })();
 </script>
 <!-- La recherche reste chargée d'emblée : son bouton et son raccourci doivent répondre à la première frappe. -->
-<script src="app/palette.js?v=6"></script>
+<script src="app/palette.js?v=7"></script>
 </body>
 </html>

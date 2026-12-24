@@ -431,7 +431,9 @@
         " (" + Math.ceil(j.debut.w / 60) + " min)" });
     }
     j.legs.forEach(function (l, n) {
-      var monte = M.nom(l.p.s[l.de]), desc = M.nom(l.p.s[l.a]), nb = l.a - l.de;
+      var monte = M.nom(l.p.s[l.de]), desc = M.nom(l.p.s[l.a]), nb = 0;
+      // Un arrêt écrit deux fois de suite est une halte, pas deux arrêts.
+      for (var q = l.de + 1; q <= l.a; q++) if (l.p.s[q] !== l.p.s[q - 1]) nb++;
       if (n > 0) {
         // L'attente se compte sur les heures écrites, pour que la suite des
         // étapes s'additionne sous les yeux du lecteur.
@@ -624,14 +626,20 @@
   function limites() {
     var meta = window.LIGNES.meta, R = REGLES, fin = /(\d{4})(\d\d)(\d\d)\D+(\d{4})(\d\d)(\d\d)/.exec(meta.source || "");
     var t = "Ce que cet itinéraire ne dit pas. Il est calculé par le site sur un seul jour d'horaires, le " + dateLongue(meta.jour) +
-      (fin ? ", pris dans le fichier officiel valable du " + (+fin[3]) + " " + MOIS[+fin[2] - 1] + " au " + (+fin[6]) + " " + MOIS[+fin[5] - 1] + " " + fin[4] : "") +
+      (fin ? ", pris dans le fichier officiel valable du " + (+fin[3]) + " " + MOIS[+fin[2] - 1] + (fin[1] !== fin[4] ? " " + fin[1] : "") + " au " + (+fin[6]) + " " + MOIS[+fin[5] - 1] + " " + fin[4] : "") +
       " : ni samedi, ni dimanche, ni jour férié, ni vacances scolaires. Il ne connaît ni les retards, ni les travaux, ni une correspondance manquée. ";
     if (!M.trainsAuNord || !M.trainsALEst) {
       t += "Ce jour-là, aucun train ne roule dans ces horaires " + (!M.trainsAuNord ? "au nord d'Ettelbruck" : "") +
         (!M.trainsAuNord && !M.trainsALEst ? " ni " : "") + (!M.trainsALEst ? "vers Wasserbillig" : "") +
         " : des bus les remplacent, et les trajets du nord et de l'est en dépendent. ";
     }
-    t += "La base range les courses par suite d'arrêts avec un seul jeu de temps de parcours : une heure de passage peut s'écarter un peu de l'horaire officiel. " +
+    if (meta.scolaires_ecartees) t += "Les lignes scolaires réservées aux élèves (" + meta.scolaires_ecartees + ") ne sont pas proposées. ";
+    // L'écart est mesuré par _outils/lignes.py et écrit dans la base. Sans lui,
+    // la base n'a qu'un jeu de temps par suite d'arrêts, et on le dit.
+    t += (meta.tolerance ? "Les heures d'arrivée sont celles du fichier officiel, à " + (meta.tolerance > 60 ? Math.ceil(meta.tolerance / 60) + " minutes" : "une minute") + " près. " +
+        "Une halte de moins d'une minute n'est pas comptée : l'heure pour monter est alors celle où le véhicule arrive. "
+      : "La base range les courses par suite d'arrêts avec un seul jeu de temps de parcours : une heure de passage peut s'écarter un peu de l'horaire officiel. ") +
+      "Certains bus transfrontaliers ne font que déposer, ou que prendre, à quelques arrêts du pays : la base ne le sait pas. " +
       "La marche est comptée à vol d'oiseau, à " + R.marche_m_min + " m par minute : " + R.rayon_bout_m + " m au plus à chaque bout, " +
       R.rayon_corr_m + " m au plus entre deux véhicules, " + Math.round(R.marge_corr_s / 60) + " minutes de battement avant de remonter, " +
       (R.courses_max - 1) + " correspondances au plus. Le premier trajet proposé est celui qui arrive le plus tôt ; la marche n'est pas réduite au prix d'une arrivée plus tardive. " +

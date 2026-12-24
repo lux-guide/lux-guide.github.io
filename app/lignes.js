@@ -6,13 +6,13 @@
 // la présence de "lignes" dans PANNEAUX, et le bouton d'onglet dans index.html.
 //
 // Données : lignes/lignes_kb.js, construit depuis le GTFS national par
-// lignes/build_lignes.py. Aucune donnée personnelle, ici comme ailleurs.
+// _outils/lignes.py. Aucune donnée personnelle, ici comme ailleurs.
 
 (function () {
   "use strict";
 
   var PANEL = "panel-lignes";
-  var KB = "lignes/lignes_kb.js?v=2";
+  var KB = "lignes/lignes_kb.js?v=3";
   var LEAFLET_CSS = "https://unpkg.com/leaflet@1.9.4/dist/leaflet.css";
   var LEAFLET_JS = "https://unpkg.com/leaflet@1.9.4/dist/leaflet.js";
 
@@ -262,6 +262,34 @@
 
   // ---------- calcul ----------
 
+  // La base range les courses d'une même suite d'arrêts par temps de parcours :
+  // un bus de 7 h 30 et un bus de 21 h n'y sont pas ensemble. Cette vue, elle,
+  // ne lit pas l'heure. Elle réunit donc ces groupes, ne trace qu'une fois leur
+  // parcours commun, et donne le temps médian de toutes leurs courses : prendre
+  // le groupe le plus rapide annoncerait le temps d'un bus du soir.
+  var familles = null;
+  function lesFamilles() {
+    if (familles) return familles;
+    var rang = {};
+    familles = [];
+    window.LIGNES.patterns.forEach(function (p, pi) {
+      var cle = p[0] + "|" + p[3].join();
+      if (rang[cle] === undefined) { rang[cle] = familles.length; familles.push([]); }
+      familles[rang[cle]].push(pi);
+    });
+    return familles;
+  }
+  function tempsMedian(f, i, j) {
+    var P = window.LIGNES.patterns, total = 0, vus = 0;
+    if (f.length === 1) return P[f[0]][4][j] - P[f[0]][4][i];
+    var l = f.map(function (pi) {
+      total += P[pi][5].length;
+      return { t: P[pi][4][j] - P[pi][4][i], n: P[pi][5].length };
+    }).sort(function (a, b) { return a.t - b.t; });
+    for (var k = 0; k < l.length; k++) { vus += l[k].n; if (vus * 2 >= total) return l[k].t; }
+    return l[l.length - 1].t;
+  }
+
   function calculer() {
     var D = window.LIGNES, S = D.stops, P = D.patterns;
     var rayon = +$("#lg-rayon").value, tmax = +$("#lg-tmax").value * 60;
@@ -282,19 +310,27 @@
     dest.forEach(function (s) { estDest[s.id] = s.d; });
 
     var atteints = {}, lignes = {};
-    P.forEach(function (p, pi) {
-      var j = -1;
+    lesFamilles().forEach(function (f) {
+      var pi = f[0], p = P[pi], j = -1;
       for (var k = 0; k < p[3].length; k++) { if (estDest[p[3][k]] !== undefined) { j = k; break; } }
       if (j < 0) return;
       var nom = p[0];
       var L0 = lignes[nom] || (lignes[nom] = { line: nom, stops: {}, pats: [], am: 0, heads: {} });
       L0.pats.push(pi);
-      L0.heads[p[2]] = 1;
-      var arrivees = p[5].map(function (d) { return d + p[4][j]; })
-        .filter(function (a) { return a >= 6.5 * 3600 && a < 9.5 * 3600; }).length;
+      var arrivees = 0;
+      f.forEach(function (n) {
+        L0.heads[P[n][2]] = 1;
+        P[n][5].forEach(function (d) {
+          var a = d + P[n][4][j];
+          if (a >= 6.5 * 3600 && a < 9.5 * 3600) arrivees++;
+        });
+      });
       L0.am += arrivees;
-      for (var i = 0; i < j; i++) {
-        var sid = p[3][i], t = p[4][j] - p[4][i], nb = j - i;
+      // À rebours, pour compter les arrêts : un arrêt écrit deux fois de suite
+      // est une halte (l'arrivée, puis le départ), pas deux arrêts.
+      for (var i = j - 1, nb = 0; i >= 0; i--) {
+        if (p[3][i] !== p[3][i + 1]) nb++;
+        var sid = p[3][i], t = tempsMedian(f, i, j);
         if (t <= 0 || t > tmax || nb > nmax) continue;
         if (!hors && !S[sid][3]) continue;
         var r = atteints[sid] || (atteints[sid] = { id: sid, best: 1e9, nb: 0, lines: {} });
@@ -749,6 +785,12 @@
     return { nombre: a * 10000 + mo * 100 + j, texte: (j === 1 ? "1er" : j) + " " + MOIS[mo - 1] + " " + a };
   }
 
+  function jourLong(iso) {
+    var d = new Date(iso + "T12:00:00Z"), j = d.getUTCDate();
+    return ["dimanche", "lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi"][d.getUTCDay()] + " " +
+      (j === 1 ? "1er" : j) + " " + MOIS[d.getUTCMonth()] + " " + d.getUTCFullYear();
+  }
+
   function avisPeriode() {
     var p = document.getElementById(PANEL), meta = window.LIGNES && window.LIGNES.meta;
     if (!p || !meta || document.getElementById("lg-perime")) return;
@@ -783,10 +825,15 @@
       var m = window.LIGNES.meta;
       var p = document.getElementById("lg-source");
       if (p) {
-        p.textContent = "Horaires du GTFS national " + m.source + ", jour de référence " + m.jour +
-          " (un mardi ordinaire), " + m.n_stops + " arrêts et " + m.n_routes +
-          " lignes, bus RGTR et AVL, tram et trains CFL. Base construite le " + m.construit +
-          ". Temps de trajet médians, sans le temps d'attente.";
+        p.textContent = "Horaires du GTFS national " + m.source + ", un seul jour : le " + jourLong(m.jour) +
+          // L'outil n'écrit jour_vacances que s'il a comparé ce jour à un jour de vacances.
+          (m.jour_vacances ? ", en période scolaire" : "") + ", " + m.n_stops + " arrêts et " + m.n_routes +
+          " lignes, bus RGTR, AVL et TICE, tram et trains CFL. Base construite le " + m.construit +
+          ". Temps de trajet médians de la journée, sans le temps d'attente.";
+        if (m.scolaires_ecartees) {
+          p.textContent += " Les " + m.scolaires_ecartees + " lignes scolaires réservées aux élèves n'y sont pas : " +
+            "elles se cherchent sur mobiliteit.lu, page « Transport scolaire ».";
+        }
         var fin = finPeriode(m.source);
         if (fin) p.textContent += " Période couverte par ce fichier : jusqu'au " + fin.texte + ".";
       }
