@@ -19,6 +19,9 @@
   var demarre = false, map = null, cur = null, masquees = {};
   var couchesLignes = {}, coucheArrets = null, coucheDest = null, coucheLog = null;
   var arrivees = {};
+  // Vrai quand l'onglet montre un itinéraire (app/itineraire.js) : les calques
+  // de la vue des lignes directes quittent alors la carte, qui est partagée.
+  var horsDirect = false;
 
   // Les logements déjà saisis dans l'onglet « Comparer des logements » sont
   // relus ici, tels quels, depuis le navigateur. Aucune saisie en double : la
@@ -468,9 +471,26 @@
     });
     var vusLog = dessinerLogements(X);
     vusLog.forEach(function (v) { cadre.push([v.a.lat, v.a.lon]); });
-    if (cadrer === true && cadre.length > 1) map.fitBounds(L.latLngBounds(cadre).pad(.08));
+    // Une recherche de lignes directes qui aboutit pendant qu'on lit un
+    // itinéraire (la dernière destination se recharge à l'ouverture) ne doit
+    // ni recadrer la carte ni y reposer ses calques.
+    if (cadrer === true && !horsDirect && cadre.length > 1) map.fitBounds(L.latLngBounds(cadre).pad(.08));
+    if (horsDirect) calquesDirects(false);
 
     ecrire(X, listeLignes, arrets, vusLog);
+  }
+
+  // Pose ou retire de la carte tout ce que dessine la vue des lignes directes.
+  // Les lignes masquées par leur case restent masquées au retour.
+  function calquesDirects(on) {
+    if (!map) return;
+    [coucheArrets, coucheDest, coucheLog].forEach(function (c) {
+      if (!c) return;
+      if (on) c.addTo(map); else map.removeLayer(c);
+    });
+    Object.keys(couchesLignes).forEach(function (k) {
+      if (on && !masquees[k]) couchesLignes[k].addTo(map); else map.removeLayer(couchesLignes[k]);
+    });
   }
 
   function ecrire(X, listeLignes, arrets, vusLog) {
@@ -684,6 +704,8 @@
     coucheLog = L.layerGroup().addTo(map);
     map.on("zoomend", etiqueter);
     map.on("click", function (e) {
+      // En vue itinéraire, un clic sur la carte ne choisit pas de destination.
+      if (horsDirect) return;
       $("#lg-adresse").value = e.latlng.lat.toFixed(5) + ", " + e.latlng.lng.toFixed(5);
       cur = { ll: [e.latlng.lat, e.latlng.lng], label: "Point choisi sur la carte" };
       masquees = {};
@@ -785,6 +807,17 @@
       try { dernier = localStorage.getItem("luxguide.lignes.dst"); } catch (e) {}
       if (dernier) { $("#lg-adresse").value = dernier; chercher(); }
       else message("Indiquez le lieu où vous devez vous rendre, ou choisissez un exemple.");
+      // L'itinéraire avec correspondances vit dans app/itineraire.js. Il reçoit
+      // ici la carte et les outils de ce module, pour ne rien réécrire : même
+      // reconnaissance des arrêts, même géocodeur, mêmes couleurs de lignes.
+      if (window.ITINERAIRE) {
+        window.ITINERAIRE.demarrer({
+          carte: map, geocoder: geocoder, arretExact: arretExact, segment: segment,
+          couleur: couleur, esc: esc, norm: norm,
+          logements: function () { lireLogements(); return logements; },
+          vueDirecte: function (on) { horsDirect = !on; calquesDirects(on); }
+        });
+      }
       setTimeout(function () { map.invalidateSize(); }, 80);
     });
   }
@@ -804,6 +837,7 @@
         if (cur && logements.length !== avant) dessiner();
         setTimeout(function () { map.invalidateSize(); }, 60);
       }
+      if (window.ITINERAIRE && window.ITINERAIRE.retour) window.ITINERAIRE.retour();
     });
     obs.observe(p, { attributes: true, attributeFilter: ["hidden"] });
     if (!p.hidden) init();

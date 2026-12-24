@@ -428,6 +428,10 @@
 
   // ---------- Le rendu ----------
 
+  // « Canton de Capellen », mais « Canton d'Esch-sur-Alzette » : la même
+  // élision que dans le portrait, qui l'écrivait déjà.
+  function canton(c) { return "Canton d" + (/^[AEIOUYÉ]/.test(c) ? "'" : "e ") + esc(c); }
+
   function valeurLisible(cr, l, m) {
     var v = m[cr.id].valeurs[l.i], ind = m[cr.id].inds[l.i];
     if (v === null || v === undefined) return "pas de chiffre publié";
@@ -440,6 +444,20 @@
     if (d.fmt === "eur") return Math.round(v).toLocaleString("fr-FR") + " " + (d.unite || "€");
     if (d.fmt === "pct") return nf(v, d.fmt);
     return nf(v, d.fmt) + " " + d.unite;
+  }
+
+  // La pastille d'une ligne repliée n'a pas l'intitulé du critère au-dessus
+  // d'elle : « 13,4 élèves » ou, dans une recherche de location, « 6 928 €/m² »
+  // ne disaient pas de quoi il s'agissait. Quelques mots le disent.
+  function pastille(cr, l, m) {
+    var t = valeurLisible(cr, l, m), ind = m[cr.id].inds[l.i], v = m[cr.id].valeurs[l.i];
+    if (v === null || v === undefined) return t;
+    if (cr.id === "classes") return t + " par classe";
+    if (cr.id === "cout" && ind && ind !== PROJETS[etat.projet].cout[0]) {
+      if (etat.projet === "louer") return t + " à l'achat";
+      return t + (ind === "prix_maison_m2" ? ", maison" : ", appartement");
+    }
+    return t;
   }
 
   // La ligne dépliée du lieu de travail : la phrase entière, puis en second
@@ -489,7 +507,7 @@
         '<div class="tr-sem-liste">' + sem.map(function (s) {
           var v = s.c.i[id];
           return '<button type="button" class="tr-lien" data-voir="' + esc(s.c.nom) + '"><b>' + esc(s.c.nom) + "</b>" +
-            (v !== undefined && v !== null ? "<span>" + nf(v, d.fmt) + "</span>" : "") + "</button>";
+            (v !== undefined && v !== null ? "<span>" + nf(v, d.fmt) + (d.fmt === "eur" && d.unite && d.unite !== "€" ? esc(d.unite.replace(/^€/, "")) : "") + "</span>" : "") + "</button>";
         }).join("") + "</div></div>";
     }
     h += '<p class="tr-actions">' + boutonGarder(l.c.nom, false) +
@@ -504,13 +522,13 @@
     var ouvert = ouverte === l.c.nom;
     // Trois étages lisibles d'un coup d'oeil : le nom, puis le canton en
     // gris, puis les chiffres des critères retenus, chacun dans sa pastille.
-    var chiffres = res.actifs.slice(0, 3).map(function (cr) { return "<em>" + esc(valeurLisible(cr, l, res.m)) + "</em>"; }).join("");
+    var chiffres = res.actifs.slice(0, 3).map(function (cr) { return "<em>" + esc(pastille(cr, l, res.m)) + "</em>"; }).join("");
     // Le bouton « Garder » est à côté du bouton qui déplie, pas dedans : un
     // bouton dans un bouton ne se lit ni au clavier ni au lecteur d'écran.
     var h = '<li class="tr-ligne' + (ouvert ? " on" : "") + '" data-nom="' + esc(l.c.nom) + '"><div class="tr-rangee">' +
       '<button type="button" class="tr-tete" aria-expanded="' + (ouvert ? "true" : "false") + '">' +
       '<span class="tr-rang">' + rang + "</span>" +
-      '<span class="tr-nom"><b>' + esc(l.c.nom) + '</b><i class="tr-canton">Canton de ' + esc(l.c.canton) + "</i>" +
+      '<span class="tr-nom"><b>' + esc(l.c.nom) + '</b><i class="tr-canton">' + canton(l.c.canton) + "</i>" +
       '<span class="tr-chiffres">' + chiffres + "</span>" +
       (l.manques.length ? '<i class="tr-manque">' + l.manques.length + " critère" + (l.manques.length > 1 ? "s" : "") + " sans chiffre, compté au milieu</i>" : "") +
       (l.hors ? '<i class="tr-manque">Au-dessus du budget : ' + esc(nf(l.budget, "eur")) + "</i>" : "") + "</span>" +

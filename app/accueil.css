@@ -38,6 +38,16 @@
 }
 .hero-accueil #ask-chips .chip:hover { background: rgba(255,255,255,.24); border-color: rgba(255,255,255,.6); color: #fff; }
 
+/* Le nombre de résultats, juste sous le champ : les résultats eux-mêmes
+   s'écrivent sous la photo, hors de l'écran. Plein et clair, pour se
+   distinguer des questions rapides en verre dépoli qui le suivent. */
+.hero-trouve { margin-top: 12px; }
+.hero-trouve[hidden] { display: none; }
+.hero-trouve .chip { background: #fff; color: #0b0f16; border-color: #fff; font-weight: 600; min-height: 40px; }
+.hero-trouve .chip::after { content: "\2193"; margin-left: 8px; }
+.hero-trouve .chip:hover { background: #e8eefb; color: #0b0f16; border-color: #fff; }
+.hero-trouve .chip:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+
 /* Les chiffres à gauche, les deux portes d'entrée à droite, sur la même ligne. */
 .hero-pied {
   display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 22px 40px;

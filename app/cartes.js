@@ -159,6 +159,7 @@
       "  border:1px solid var(--border,#e6eaef);background:var(--surface,#fff)}",
       "#ct-cote{border:1px solid var(--border,#e6eaef);border-radius:var(--r-m,14px);overflow:hidden;",
       "  background:var(--surface,#fff)}",
+      "#ct-cote h3 .ct-rang-de{display:block;margin-top:3px;font-size:12.5px;font-weight:500;letter-spacing:0;text-transform:none}",
       "#ct-cote h3{margin:0;padding:12px 14px 10px;font-size:13px;text-transform:uppercase;",
       "  letter-spacing:.05em;color:var(--muted,#6a7583);border-bottom:1px solid var(--border,#e6eaef)}",
       ".ct-choix{display:flex;flex-wrap:wrap;gap:7px;margin-top:6px}",
@@ -1381,7 +1382,8 @@
   // passé la frontière. Le champ est le même, la phrase ne peut pas l'être.
   function situation(c) {
     if (!c || !c.canton) return "";
-    if (!estFrontalier()) return "canton de " + c.canton;
+    // « canton de Capellen », mais « canton d'Esch-sur-Alzette ».
+    if (!estFrontalier()) return "canton d" + (/^[AEIOUYÉ]/.test(c.canton) ? "'" : "e ") + c.canton;
     return c.region ? c.region + ", " + c.canton : c.canton;
   }
 
@@ -2001,7 +2003,11 @@
       .filter(function (v) { return v !== undefined; });
     var mini = vals.length ? Math.min.apply(null, vals) : 0;
     var maxi = vals.length ? Math.max.apply(null, vals) : 1;
-    var t = "<h3>Classement des " + zones().length + " " + motZone(true) + "</h3>" +
+    // L'intitulé de l'indicateur et son unité sont écrits plus bas dans la
+    // page, sous la carte : ici la colonne alignait « 17,1 », « 18,8 » sans
+    // dire de quoi. Ils sont rappelés dans le titre du classement.
+    var t = "<h3>Classement des " + zones().length + " " + motZone(true) +
+      (ind && ind.nom ? '<span class="ct-rang-de">' + esc(ind.nom) + (ind.unite ? ", en " + esc(ind.unite) : "") + "</span>" : "") + "</h3>" +
       '<div class="ct-scroll"><table class="ct-tbl" aria-label="Classement, ' + esc(ind.nom || "") + '"><tbody id="ct-rangs">';
     tri.forEach(function (c, idx) {
       var v = c.i[champ];
@@ -2258,7 +2264,7 @@
       ["FR", "BE", "DE"].forEach(function (p) {
         var r = c.LU ? Math.round(100 * c[p] / c.LU) : null;
         var cls = r === null ? "" : (r < 95 ? "moins" : (r > 105 ? "plus" : ""));
-        h += '<td class="' + cls + '">' + (r === null ? "—" : r) + "</td>";
+        h += '<td class="' + cls + '">' + (r === null ? "non publié" : r) + "</td>";
       });
       h += "</tr>";
     });

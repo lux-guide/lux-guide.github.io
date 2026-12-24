@@ -59,6 +59,8 @@
 
   function $(s) { return document.querySelector(s); }
   function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;"); }
+  // « Canton de Capellen », mais « Canton d'Esch-sur-Alzette », comme dans le portrait.
+  function canton(c) { return "Canton d" + (/^[AEIOUYÉ]/.test(c) ? "'" : "e ") + c; }
 
   // Un montant saisi : vide et zéro ne sont pas la même chose, « vide » veut
   // dire « pas encore renseigné » et n'ajoute aucune ligne au résultat.
@@ -601,7 +603,7 @@
     h += '<div><label for="bg-commune">Commune</label>' +
       '<input type="text" id="bg-commune" list="bg-communes" autocomplete="off" spellcheck="false" value="' + esc(etat.commune) + '" placeholder="Tapez les premières lettres">' +
       listeCommunes() +
-      '<p class="aide-champ" id="bg-commune-aide">' + (c ? "Canton de " + esc(c.canton) + ". " : "") + "Les cent communes du pays : effacez le nom et tapez quelques lettres pour chercher.</p></div>";
+      '<p class="aide-champ" id="bg-commune-aide">' + (c ? esc(canton(c.canton)) + ". " : "") + "Les cent communes du pays : effacez le nom et tapez quelques lettres pour chercher.</p></div>";
     h += '<div class="bg-segments" role="radiogroup" aria-label="Votre logement">' +
       [["louer", "Je loue un appartement"], ["loge", "Je suis déjà logé"]].map(function (x) {
         return '<button type="button" role="radio" aria-checked="' + (etat.logement === x[0]) + '" class="' + (etat.logement === x[0] ? "actif" : "") +
@@ -756,7 +758,7 @@
         if (!c || c.nom === etat.commune) return;
         etat.commune = c.nom; etat.comparer = [null, null, null];
         var aide = $("#bg-commune-aide");
-        if (aide) aide.textContent = "Canton de " + c.canton + ". Les cent communes du pays : effacez le nom et tapez quelques lettres pour chercher.";
+        if (aide) aide.textContent = canton(c.canton) + ". Les cent communes du pays : effacez le nom et tapez quelques lettres pour chercher.";
         var champLoyer = $("#bg-loyer");
         if (champLoyer) champLoyer.placeholder = etat.logement === "louer" && loyerPublie(c) !== null
           ? "Moyenne annoncée : " + Math.round(loyerPublie(c)).toLocaleString("fr-FR") : "Votre montant";
