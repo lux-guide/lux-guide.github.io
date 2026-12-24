@@ -58,9 +58,11 @@
       id: "cis", moment: "salaire", mode: "automatique",
       titre: "Crédit d'impôt pour salariés",
       chiffre: "600 €", sous: "par an, salaire brut de 11 266 à 40 000 €",
-      texte: "Un crédit d'impôt vient en déduction de la retenue sur salaire, et l'employeur l'applique lui-même sur la base de la fiche de retenue. Il vaut 600 euros par an pour un salaire brut annuel de 11 266 à 40 000 euros, puis diminue jusqu'à 80 000 euros, à partir desquels il n'est plus accordé. Un crédit d'impôt CO2 de 216 euros par an suit la même logique jusqu'à 40 000 euros, dégressif ensuite.",
+      texte: "Un crédit d'impôt vient en déduction de la retenue sur salaire, et l'employeur l'applique lui-même sur la base de la fiche de retenue. Il vaut 600 euros par an pour un salaire brut annuel de 11 266 à 40 000 euros, puis diminue jusqu'à 80 000 euros, à partir desquels il n'est plus accordé. Un crédit d'impôt CO2 de 216 euros par an suit la même logique jusqu'à 40 000 euros, dégressif ensuite. Deux autres crédits changent au 1er janvier 2027 : le crédit d'impôt salaire social minimum, pour un brut mensuel de 1 800 à 3 600 euros, passe de 81 à 179 euros par mois au plus, puis à 200 euros à partir du 1er juillet 2027, et le crédit d'impôt conjoncture prend fin le 31 décembre 2026.",
       savoir: "Il est imputable et restituable : si la retenue est inférieure au crédit, la différence est versée au salarié.",
-      sources: [{ t: "Administration des contributions directes, CIS et CI-CO2 salarié à partir de 2026", u: "https://impotsdirects.public.lu/fr/az/c/credit-impot-salaries/cis2026.html" }],
+      sources: [{ t: "Administration des contributions directes, CIS et CI-CO2 salarié à partir de 2026", u: "https://impotsdirects.public.lu/fr/az/c/credit-impot-salaries/cis2026.html" },
+        { t: "Legilux, loi du 18 novembre 2026, crédits d'impôt et épargne-logement (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://legilux.public.lu/eli/etat/leg/loi/2026/11/18/a562/jo" },
+        { t: "Chambre des députés, dossier 8775 (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://wdocs-pub.chd.lu/docs/compilation/docpa/pdf/8775_Dossier_Complet.pdf" }],
       verifie: "18 septembre 2026",
       lien: { panneau: "simulateur", texte: "Voir le simulateur de salaire net" }
     },
@@ -139,12 +141,14 @@
     {
       id: "bellegen-akt", moment: "logement", mode: "demande",
       titre: "Crédit d'impôt sur l'acte notarié, le Bëllegen Akt",
-      chiffre: "40 000 €", sous: "par personne, sur les droits d'enregistrement",
-      texte: "Qui achète une maison, un appartement ou un terrain à bâtir pour l'occuper personnellement bénéficie d'un crédit d'impôt sur les droits d'enregistrement et de transcription, limité à 40 000 euros par personne. Un couple qui achète à deux dispose donc de deux crédits. Le montant de 40 000 euros, introduit pour les actes signés depuis le 1er janvier 2024, est maintenu au-delà du 30 juin 2025.",
+      chiffre: "40 000 €", sous: "par personne ; 45 000 € votés pour les actes depuis le 16 juillet 2026",
+      texte: "Qui achète une maison, un appartement ou un terrain à bâtir pour l'occuper personnellement bénéficie d'un crédit d'impôt sur les droits d'enregistrement et de transcription, limité à 40 000 euros par personne. Un couple qui achète à deux dispose donc de deux crédits. Le montant de 40 000 euros, introduit pour les actes signés depuis le 1er janvier 2024, est maintenu au-delà du 30 juin 2025. Le 17 décembre 2026, la Chambre des députés l'a porté à 45 000 euros par personne, avec effet pour les actes signés depuis le 16 juillet 2026. La publication de cette loi n'avait pas été trouvée au 24 décembre 2026.",
       savoir: "C'est le notaire qui fait la demande à la signature de l'acte. Le logement doit être occupé dans les deux ans, quatre pour un terrain ou un logement en construction, pendant au moins deux ans d'affilée.",
       sources: [
         { t: "Guichet.lu, crédit d'impôt sur les actes notariés", u: "https://guichet.public.lu/fr/citoyens/aides/logement-construction/aides-indirectes/credit-impot-actes-notaries.html" },
-        { t: "Gouvernement luxembourgeois, nouvelles modalités des avantages fiscaux en matière de logement, 2 juin 2025", u: "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2025/06-juin/02-roth-avantages-fiscaux.html" }
+        { t: "Gouvernement luxembourgeois, nouvelles modalités des avantages fiscaux en matière de logement, 2 juin 2025", u: "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2025/06-juin/02-roth-avantages-fiscaux.html" },
+        { t: "Gouvernement luxembourgeois, Bëllegen Akt porté à 45 000 euros, 17 décembre 2026 (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/17-roth-bellegen-akt.html" },
+        { t: "Chambre des députés, séance du 17 décembre 2026, Bëllegen Akt (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://www.chd.lu/fr/seance-publique-17-decembre-2026-Bellegen-Akt" }
       ],
       verifie: "18 septembre 2026",
       lien: { fiche: "achat", texte: "Fiche « Acheter un logement »" }
@@ -153,9 +157,10 @@
       id: "tva-3", moment: "logement", mode: "demande",
       titre: "TVA à 3 % sur la construction et la rénovation",
       chiffre: "3 %", sous: "au lieu du taux normal, jusqu'à 50 000 € d'avantage par logement",
-      texte: "Les travaux de création ou de rénovation d'un logement affecté à l'habitation principale relèvent du taux super-réduit de TVA de 3 %. Soit l'artisan facture directement à 3 % après agrément de l'Administration de l'enregistrement, soit le propriétaire demande le remboursement de la différence avec le taux normal. L'avantage total ne peut pas dépasser 50 000 euros par logement créé ou rénové.",
+      texte: "Les travaux de création ou de rénovation d'un logement affecté à l'habitation principale relèvent du taux super-réduit de TVA de 3 %. Soit l'artisan facture directement à 3 % après agrément de l'Administration de l'enregistrement, soit le propriétaire demande le remboursement de la différence avec le taux normal. L'avantage total ne peut pas dépasser 50 000 euros par logement créé ou rénové. L'accord tripartite de juin 2026 annonce un doublement à 100 000 euros, sous réserve de l'accord de la Commission européenne : il n'est pas adopté, le plafond reste de 50 000 euros.",
       savoir: "Le logement doit rester la résidence principale pendant deux ans à partir de l'achèvement. Le remboursement se demande au plus tard cinq ans après le 31 décembre de l'année concernée.",
-      sources: [{ t: "Guichet.lu, remboursement de la TVA ou application directe du taux super-réduit", u: "https://guichet.public.lu/fr/citoyens/aides/logement-construction/aides-indirectes/remboursement-tva-taux-reduit.html" }],
+      sources: [{ t: "Guichet.lu, remboursement de la TVA ou application directe du taux super-réduit", u: "https://guichet.public.lu/fr/citoyens/aides/logement-construction/aides-indirectes/remboursement-tva-taux-reduit.html" },
+        { t: "Accord tripartite de juin 2026 (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://gouvernement.lu/dam-assets/images-documents/actualites/2026/06-juin/08-accord-tripartite/docs/accord-tripartite-final-juin-2026.pdf" }],
       verifie: "18 septembre 2026",
       lien: { fiche: "achat", texte: "Fiche « Acheter un logement »" }
     },
@@ -215,10 +220,12 @@
     {
       id: "allocations", moment: "famille", mode: "demande",
       titre: "Allocations familiales",
-      chiffre: "315,04 €", sous: "par mois et par enfant, majorées à 6 et 12 ans",
-      texte: "Toute famille dont l'enfant réside au Luxembourg reçoit une allocation de 315,04 euros par mois et par enfant, majorée de 23,81 euros au-delà de six ans et de 59,44 euros au-delà de douze ans, valeurs au 1er juin 2026. Il n'y a aucune condition de nationalité. Une allocation de rentrée scolaire s'y ajoute chaque année en août, sans démarche.",
+      chiffre: "315,04 €", sous: "par mois et par enfant, 360,04 € à partir du 1er janvier 2027",
+      texte: "Toute famille dont l'enfant réside au Luxembourg reçoit une allocation de 315,04 euros par mois et par enfant, majorée de 23,81 euros au-delà de six ans et de 59,44 euros au-delà de douze ans, valeurs du 1er juin au 31 décembre 2026. À partir du 1er janvier 2027, l'allocation est de 360,04 euros par mois avant six ans, 383,85 euros de six à onze ans et 434,48 euros à partir de douze ans. Il n'y a aucune condition de nationalité. Une allocation de rentrée scolaire s'y ajoute chaque année en août, sans démarche.",
       savoir: "Seule la première demande est à faire, auprès de la Caisse pour l'avenir des enfants. Les montants suivent l'indexation, ils sont revalorisés à chaque tranche indiciaire.",
-      sources: [{ t: "Caisse pour l'avenir des enfants, montants de l'allocation", u: "https://cae.public.lu/fr/allocations/allocation-pour-lavenir-des-enfants/montants.html" }],
+      sources: [{ t: "Caisse pour l'avenir des enfants, montants de l'allocation", u: "https://cae.public.lu/fr/allocations/allocation-pour-lavenir-des-enfants/montants.html" },
+        { t: "CAE, réforme de l'allocation familiale au 1er janvier 2027 (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://cae.public.lu/fr/actualites/2026/reform-alloc-fam.html" },
+        { t: "Legilux, loi du 10 novembre 2026, prestations familiales (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://legilux.public.lu/eli/etat/leg/loi/2026/11/10/a548/jo" }],
       verifie: "18 septembre 2026",
       lien: { fiche: "allocations", texte: "Fiche « Allocations familiales »" }
     },
@@ -226,19 +233,22 @@
       id: "cheque-service", moment: "famille", mode: "demande",
       titre: "Chèque-service accueil",
       chiffre: "20 h", sous: "de crèche gratuites par semaine, de 1 à 4 ans",
-      texte: "L'État prend en charge une part du coût de la garde chez les prestataires conventionnés. Entre un et quatre ans, un enfant a droit à vingt heures d'encadrement gratuites par semaine en crèche, pendant quarante-six semaines par an. À partir de la scolarisation, l'accueil et les repas principaux sont gratuits pendant les périodes scolaires, en semaine de sept à dix-neuf heures. La participation de l'État va jusqu'à soixante heures par semaine.",
+      texte: "L'État prend en charge une part du coût de la garde chez les prestataires conventionnés. Entre un et quatre ans, un enfant a droit à vingt heures d'encadrement gratuites par semaine en crèche, pendant quarante-six semaines par an. À partir de la scolarisation, l'accueil et les repas principaux sont gratuits pendant les périodes scolaires, en semaine de sept à dix-neuf heures. La participation de l'État va jusqu'à soixante heures par semaine. Une réforme, le projet de loi 8686, est en discussion : son vote n'avait pas été trouvé au 24 décembre 2026, et les règles actuelles s'appliquent tant qu'elle n'est pas votée.",
       savoir: "L'adhésion se fait à la commune de résidence, ce qui suppose d'avoir déjà déclaré son arrivée. Le tarif restant dépend du revenu du ménage et du rang de l'enfant.",
-      sources: [{ t: "Guichet.lu, bénéficier du chèque-service pour l'accueil d'un enfant", u: "https://guichet.public.lu/fr/citoyens/famille-education/parents/garde-enfants/cheque-service.html" }],
+      sources: [{ t: "Guichet.lu, bénéficier du chèque-service pour l'accueil d'un enfant", u: "https://guichet.public.lu/fr/citoyens/famille-education/parents/garde-enfants/cheque-service.html" },
+        { t: "Chambre des députés, dossier 8686, réforme du chèque-service accueil (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://www.chd.lu/fr/dossier/8686" }],
       verifie: "18 septembre 2026",
       lien: { fiche: "garde", texte: "Fiche « Garde d'enfants et chèque-service »" }
     },
     {
       id: "conge-parental", moment: "famille", mode: "demande",
       titre: "Congé parental indemnisé",
-      chiffre: "2 771 à 4 619 €", sous: "par mois à temps plein, pour chaque parent",
-      texte: "Chaque parent peut prendre un congé parental indemnisé par la Caisse pour l'avenir des enfants, en remplacement du salaire. À temps plein, l'indemnité est calculée sur le revenu des douze mois précédents, avec une limite inférieure de 2 771,33 euros et une limite supérieure de 4 618,88 euros par mois, montants publiés par la caisse en mai 2026. Elle est soumise aux cotisations et à l'impôt, la caisse figurant comme employeur sur la fiche de retenue.",
+      chiffre: "2 771 à 4 619 €", sous: "par mois à temps plein, par parent, jusqu'au 31 décembre 2026",
+      texte: "Chaque parent peut prendre un congé parental indemnisé par la Caisse pour l'avenir des enfants, en remplacement du salaire. À temps plein, l'indemnité est calculée sur le revenu des douze mois précédents, avec une limite inférieure de 2 771,33 euros et une limite supérieure de 4 618,88 euros par mois, montants publiés par la caisse en mai 2026 et valables jusqu'au 31 décembre. À partir du 1er janvier 2027, le salaire social minimum, qui sert de limite inférieure, passe à 2 876,60 euros et la caisse adapte l'indemnité d'office ; la nouvelle limite supérieure n'avait pas été trouvée au 24 décembre 2026. L'indemnité est soumise aux cotisations et à l'impôt, la caisse figurant comme employeur sur la fiche de retenue.",
       savoir: "Le congé se demande à l'employeur puis à la caisse, avec des délais qui dépendent du moment choisi. Le calculateur officiel donne le montant sur votre revenu.",
-      sources: [{ t: "Caisse pour l'avenir des enfants, montants du congé parental", u: "https://cae.public.lu/fr/conge-parental/informations-generales/montants.html" }],
+      sources: [{ t: "Caisse pour l'avenir des enfants, montants du congé parental", u: "https://cae.public.lu/fr/conge-parental/informations-generales/montants.html" },
+        { t: "CAE, hausse du salaire social minimum au 1er janvier 2027 (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://cae.public.lu/fr/actualites/2026/hausse-salaire-minim.html" },
+        { t: "CNAP, ce qui change au 1er janvier 2027 (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://cnap.public.lu/fr/actualites/2026/changements2027.html" }],
       verifie: "18 septembre 2026",
       lien: { fiche: "conges", texte: "Fiche « Congés et jours fériés »" }
     },
@@ -281,10 +291,12 @@
     {
       id: "epargne-logement", moment: "epargne", mode: "declaration",
       titre: "Épargne-logement",
-      chiffre: "1 344 €", sous: "par personne du ménage de 18 à 40 ans, 672 € ensuite",
-      texte: "Les cotisations à un contrat d'épargne-logement se déduisent jusqu'à 1 344 euros par an quand le souscripteur a entre 18 et 40 ans, 672 euros au-delà. Le plafond se majore pour le conjoint imposé collectivement et pour chaque enfant ouvrant droit à une modération d'impôt : pour une famille, il se multiplie. L'épargne doit financer l'habitation personnelle.",
+      chiffre: "1 344 €", sous: "par personne du ménage de 18 à 40 ans, et à tout âge à partir de 2027",
+      texte: "Les cotisations à un contrat d'épargne-logement se déduisent jusqu'à 1 344 euros par an quand le souscripteur a entre 18 et 40 ans, 672 euros au-delà. À partir de l'année d'imposition 2027, une loi du 18 novembre 2026 supprime la condition d'âge : 1 344 euros pour tous. Le plafond se majore pour le conjoint imposé collectivement et pour chaque enfant ouvrant droit à une modération d'impôt : pour une famille, il se multiplie. L'épargne doit financer l'habitation personnelle.",
       savoir: "Utilisée à autre chose avant dix ans, la déduction est reprise par une imposition rectificative.",
-      sources: [{ t: "Administration des contributions directes, cotisations d'épargne-logement", u: "https://impotsdirects.public.lu/fr/az/c/cotis-epargne-logement.html" }],
+      sources: [{ t: "Administration des contributions directes, cotisations d'épargne-logement", u: "https://impotsdirects.public.lu/fr/az/c/cotis-epargne-logement.html" },
+        { t: "Legilux, loi du 18 novembre 2026, crédits d'impôt et épargne-logement (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://legilux.public.lu/eli/etat/leg/loi/2026/11/18/a562/jo" },
+        { t: "Chambre des députés, dossier 8775 (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://wdocs-pub.chd.lu/docs/compilation/docpa/pdf/8775_Dossier_Complet.pdf" }],
       verifie: "18 septembre 2026",
       lien: { url: "prevoyance/", texte: "Ouvrir le site Épargne et retraite" }
     },
@@ -353,10 +365,12 @@
     {
       id: "vie-chere", moment: "quotidien", mode: "demande",
       titre: "Allocation de vie chère et prime énergie",
-      chiffre: "1 817 à 3 637 €", sous: "par an selon la taille du ménage, sous condition de revenu",
-      texte: "Le Fonds national de solidarité verse, sur demande, une allocation de vie chère aux ménages à revenu modeste : 1 817 euros pour une personne seule, 2 272 euros pour deux, 2 727 pour trois, 3 182 pour quatre, 3 637 à partir de cinq. Une prime énergie s'y ajoute, de 600 euros pour une personne seule à 1 200 euros à partir de cinq. Le revenu brut mensuel ne doit pas dépasser 2 710,52 euros pour une personne seule, davantage selon la taille du ménage.",
-      savoir: "Il faut avoir résidé au Luxembourg sans interruption pendant les trois mois précédant la demande, et la demande complète doit arriver au fonds au plus tard le 31 décembre de l'année.",
-      sources: [{ t: "Guichet.lu, allocation de vie chère et prime énergie", u: "https://guichet.public.lu/fr/citoyens/aides/famille-education/revenus-modestes/allocation-vie-chere.html" }],
+      chiffre: "1 817 à 3 637 €", sous: "pour 2026, selon la taille du ménage ; remplacée au 1er janvier 2027",
+      texte: "Cette aide vaut pour 2026. Au 1er janvier 2027, un complément de vie chère, voté le 17 décembre 2026, remplace l'allocation de vie chère et la prime énergie ; les montants du texte voté n'ont pas pu être lus, ils ne figurent donc pas ici. Pour 2026, le Fonds national de solidarité verse, sur demande, une allocation de vie chère aux ménages à revenu modeste : 1 817 euros pour une personne seule, 2 272 euros pour deux, 2 727 pour trois, 3 182 pour quatre, 3 637 à partir de cinq. Une prime énergie s'y ajoute, de 600 euros pour une personne seule à 1 200 euros à partir de cinq. Le revenu brut mensuel ne doit pas dépasser 2 710,52 euros pour une personne seule, davantage selon la taille du ménage.",
+      savoir: "Il faut avoir résidé au Luxembourg sans interruption pendant les trois mois précédant la demande, et la demande complète doit arriver au fonds au plus tard le 31 décembre de l'année. Pour 2026, la date limite est donc le 31 décembre 2026.",
+      sources: [{ t: "Guichet.lu, allocation de vie chère et prime énergie", u: "https://guichet.public.lu/fr/citoyens/aides/famille-education/revenus-modestes/allocation-vie-chere.html" },
+        { t: "Chambre des députés, derniers votes, projet de loi 8716 (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://www.chd.lu/fr" },
+        { t: "Gouvernement luxembourgeois, complément de vie chère, 27 février 2026 (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/02-fevrier/27-mifa-cvc.html" }],
       verifie: "18 septembre 2026",
       lien: { fiche: "cout_vie", texte: "Fiche « Salaire, coût de la vie et indexation »" }
     }
@@ -460,7 +474,10 @@
       l.href = x.u; l.target = "_blank"; l.rel = "noopener";
       src.appendChild(l);
     });
-    src.appendChild(document.createTextNode(". Lue le " + a.verifie + "."));
+    // Une source dont seul un extrait a été vu le dit dans son intitulé : la
+    // date de lecture ne vaut alors que pour les autres.
+    var extrait = a.sources.some(function (x) { return x.t.indexOf("page non ouverte") !== -1; });
+    src.appendChild(document.createTextNode((extrait ? ". Les autres pages lues le " : ". Lue le ") + a.verifie + "."));
     pied.appendChild(src);
     c.appendChild(pied);
     return c;
