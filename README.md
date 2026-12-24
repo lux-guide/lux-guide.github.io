@@ -82,7 +82,7 @@ l'assistant restent des entrées directes, ce sont les deux que l'on prend sans 
 | Budget | Comparateur | Habitation sur documents réels, auto, mobile et électricité en démonstration |
 | Budget | Économies et avantages fiscaux | Vingt-huit avantages en cinq moments de vie, chacun avec son montant, sa source officielle et son mode : automatique, à la déclaration, à demander, par l'employeur |
 | Où habiter | Comparer des logements | Distances au lieu de travail, écoles, crèches, transports, commerces, santé (OpenStreetMap) |
-| Où habiter | Bus, tram et train | Tous les arrêts d'où l'on rejoint une adresse sans changement, colorés par temps de trajet. « Une ligne » tout court ne disait pas de quoi il s'agissait |
+| Où habiter | Bus, tram et train | Un itinéraire avec correspondances d'un lieu à un autre, à une heure donnée, et tous les arrêts d'où l'on rejoint une adresse sans changement, colorés par temps de trajet. « Une ligne » tout court ne disait pas de quoi il s'agissait |
 | Où habiter | Les cent communes | Quarante-huit indicateurs par commune, douze séries annuelles, cent quatre-vingt-neuf nationalités, et les neuf cent six communes frontalières de France, de Belgique et d'Allemagne |
 | | Assistant | Le seul chatbot de l'application : il construit un profil puis cible ses réponses, en pleine page, en panneau latéral ou en bulle. Son onglet porte un point qui respire : ce n'est pas une page de plus, c'est quelqu'un qui attend |
 | Outil | Paramètres | Cinq onglets : apparence, profil, mes données, contenu, calcul |
@@ -645,8 +645,9 @@ roulent à la place. Les temps du nord et de l'est en dépendent, et la page le 
    départ plus tôt qui n'arrive pas plus tôt n'en est pas un).
 
 **L'algorithme** est RAPTOR, une recherche exacte de l'arrivée au plus tôt, lancée pour chaque
-heure de départ possible. La recherche de l'onglet « Bus, tram et train » ne sert pas ici : elle
-ne connaît que les trajets sans changement et ne lit pas l'heure.
+heure de départ possible. La vue des lignes directes de l'onglet « Bus, tram et train » ne sert
+pas ici : elle ne connaît que les trajets sans changement et ne lit pas l'heure. L'itinéraire du
+même onglet, lui, reprend ce calcul (section suivante).
 
 **Les comptes** : 9 900 paires ordonnées, 9 503 avec un trajet, 397 sans. Toutes en ont un si
 l'on part dès 4 h pour arriver avant 10 h avec cinq correspondances : « aucun trajet trouvé »
@@ -682,6 +683,81 @@ travail, et ne permet donc pas de classer des pôles d'emploi. La comparaison re
 `node _outils/trajets.js`, relire les comptes affichés, monter le `?v=` de `KB` dans
 `app/trajets.js`, et corriger les comptes de cette section. `_outils/LISEZ-MOI.md` décrit les
 options de contrôle (`--trace Mersch Luxembourg` redit un trajet étape par étape).
+
+## Un itinéraire dans « Bus, tram et train »
+
+L'onglet ne trouvait que les trajets directs, sans lire l'heure : un trajet avec une
+correspondance, le cas le plus courant, n'était pas proposé. `app/itineraire.js` ajoute une
+recherche d'itinéraire dans le même onglet. Deux boutons en tête choisissent la vue :
+« Itinéraire avec correspondances », ouverte d'abord, et « Lignes directes vers un lieu », la vue
+d'origine, inchangée. Les deux partagent la carte ; `app/lignes.js` passe à l'itinéraire sa carte,
+son géocodeur, sa reconnaissance des arrêts et ses couleurs de lignes (`ITINERAIRE.demarrer`), et
+retire ses propres calques tant que l'itinéraire est affiché. `itineraire.js` est chargé avant
+`lignes.js` dans le chargeur d'`index.html`.
+
+**Le calcul** est celui de `_outils/trajets.js`, repris dans la page : RAPTOR, un tour par
+véhicule, et les mêmes règles (`REGLES` : 75 m par minute à vol d'oiseau, 800 m au plus à chaque
+bout, 300 m au plus entre deux véhicules, deux minutes de battement, trois correspondances au
+plus). Une seule différence, qui ne change aucune heure : une heure à un arrêt qui n'est pas plus
+tôt que la meilleure arrivée déjà connue n'est pas notée, ce qui divise le temps de calcul par
+deux à trois. Les règles sont recopiées, pas réinventées : après un changement dans l'outil, les
+recopier dans `REGLES` d'`app/itineraire.js`.
+
+**Les lieux** : un arrêt (même reconnaissance que la vue directe), une commune (son arrêt le
+mieux desservi, le pôle de `cartes/trajets_kb.js`, dit sous le titre), un logement gardé dans
+« Comparer des logements », des coordonnées, ou une adresse située par le géoportail. La liste
+de suggestions est une `datalist` native, remplie à la frappe.
+
+**Les propositions**, quatre au plus. Pour « Partir à » : le trajet qui arrive le plus tôt, pris
+au départ le plus tardif qui arrive à cette heure, puis ceux qui arrivent plus tard avec moins de
+véhicules, puis les départs suivants. Pour « Arriver avant » : le dernier départ qui arrive à
+l'heure (recherche par moitiés sur les heures de départ possibles, l'arrivée la plus tôt ne
+reculant jamais quand on part plus tard), puis les départs d'avant. Un trajet est écarté si un
+autre part au moins aussi tard, arrive au moins aussi tôt, avec au plus autant de
+correspondances et de marche ; deux trajets par les mêmes lignes à deux minutes près n'en font
+qu'un. Ordre : heure d'arrivée, puis correspondances, puis marche. La marche n'est jamais réduite
+au prix d'une arrivée plus tardive : il n'y a pas de règle pour cela dans l'outil, et la page le
+dit. « Plus tôt » et « Plus tard » relancent la recherche de part et d'autre des trajets affichés.
+
+**Les étapes** sont des phrases : marcher tant de mètres jusqu'à tel arrêt, telle heure à tel
+arrêt telle ligne dans telle direction, descendre à tel arrêt à telle heure, attendre. Un départ
+s'arrondit à la minute d'avant, une arrivée à la minute d'après. Le trajet déplié est tracé sur
+la carte. Après minuit, l'heure est suivie de « (après minuit) » : la journée de service va
+jusqu'à 2 h 29.
+
+**Aucun trajet** : la page dit lequel manque. Un lieu à plus de 800 m de tout arrêt (avec
+l'arrêt le plus proche et sa distance), plus aucun départ après l'heure demandée (avec le
+dernier de la journée, que l'on peut afficher), aucune arrivée avant l'heure demandée (avec le
+premier), ou aucune liaison sous les règles. Aucun temps n'est estimé.
+
+**Les limites**, écrites sous la carte : un seul jour d'horaires, le mardi 8 septembre 2026,
+que la page nomme aussi dans le formulaire (l'heure se lit sur ce mardi, pas sur aujourd'hui) ;
+ni temps réel, ni retard, ni correspondance manquée ; pas de train au nord d'Ettelbruck ni vers
+Wasserbillig ce jour-là (constat lu dans la base, pas écrit en dur) ; un seul jeu de temps de
+parcours par suite d'arrêts ; marche à vol d'oiseau.
+
+**Le lien** : `#lignes/de/<départ>/a/<arrivée>`, suivi de `/h/0742` (partir à 7 h 42) ou de
+`/avant/0830` (arriver avant 8 h 30). L'adresse de la page suit la recherche sans ajouter
+d'entrée à l'historique, et un bouton la copie. `app/ui.js` ne connaît pas cette adresse et
+ouvre d'abord l'accueil : le module ouvre l'onglet lui-même, d'où un bref passage par l'accueil
+à l'ouverture d'un tel lien. Rien n'est gardé dans le navigateur : ni les lieux, ni la vue
+choisie.
+
+**Mesures** (24-12-2026, Chromium, processeur ralenti quatre fois, 72 paires d'arrêts) : index
+bâtis une fois en 99 ms ; « partir à » 34 ms à la médiane, 144 ms au pire ; « arriver avant »
+124 ms à la médiane, 224 ms au pire ; « plus tôt » 119 ms et 207 ms.
+
+**Contrôles** : 20 paires de pôles à des heures tirées entre 5 h et 22 h, heure d'arrivée égale
+à la seconde à celle du RAPTOR de l'outil ; « arriver avant » sur six cas, dernier départ égal à
+celui d'un balayage de tous les départs par l'outil ; trois trajets relus sur les passages bruts
+des lignes empruntées ; le même arrêt, aucun trajet, le dernier service, minuit ; un parcours au
+clavier seul ; axe-core sans violation critique ni sérieuse, en clair et en sombre, à 1280 et à
+390 px.
+
+**Ce qui reste** : les trajets de rechange avec moins de véhicules ne sont resserrés que véhicule
+par véhicule (un autre enchaînement de lignes pourrait partir un peu plus tard) ; un clic sur la
+carte ne choisit pas un lieu dans la vue itinéraire ; le titre et le chapeau de l'onglet, dans
+`index.html`, parlent encore des seules lignes directes.
 
 ## Ma sélection de communes
 
