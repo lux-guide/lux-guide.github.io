@@ -133,7 +133,10 @@
       apres.textContent = suivante.getAttribute("data-etape") === "resultat"
         ? "Voir le détail du résultat" : "Continuer : " + suivante.getAttribute("data-titre");
     }
-    try { localStorage.setItem(CLE, etapes[courant].getAttribute("data-etape")); } catch (e) { /* stockage bloqué */ }
+    // L'étape n'est retenue que sur un geste. À l'ouverture de la page, rien
+    // n'est écrit : sinon la clé revenait toute seule juste après « Effacer
+    // toutes mes données », sans que le visiteur ait rien touché.
+    if (parGeste) { try { localStorage.setItem(CLE, etapes[courant].getAttribute("data-etape")); } catch (e) { /* stockage bloqué */ } }
     // Un geste ramène la frise en haut de l'écran : l'étape suivante se lit
     // depuis son début, pas depuis l'endroit où était le bouton.
     if (parGeste && frise.getBoundingClientRect().top < 0) frise.scrollIntoView({ block: "start" });

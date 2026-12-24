@@ -162,7 +162,14 @@
       var brut = localStorage.getItem(STORAGE_KB);
       if (brut) {
         var kb = JSON.parse(brut);
-        if (kb && kb.fiches && kb.fiches.length) window.KB = kb;
+        // La copie enregistrée passe par la même vérification qu'un fichier
+        // importé : elle a pu arriver par Mon dossier, ou être retouchée à
+        // la main. Refusée, le contenu d'origine reste en place et la copie
+        // n'est pas effacée.
+        if (kb && kb.fiches && kb.fiches.length) {
+          var vu = validerKB(kb);
+          if (!vu.erreur) window.KB = vu.kb;
+        }
       }
     } catch (e) { /* stockage indisponible : on garde la version d'origine */ }
     try {
@@ -174,6 +181,359 @@
   function sauverKB() {
     try { localStorage.setItem(STORAGE_KB, JSON.stringify(window.KB)); return true; }
     catch (e) { return false; }
+  }
+
+  // ---------- La base de connaissances venue d'ailleurs ----------
+  //
+  // Un fichier importé dans les paramètres, ou la copie relue dans la mémoire
+  // du navigateur, est un texte que le site n'a pas écrit. Il n'est cru
+  // qu'après être passé ici. La règle est une liste fermée : seuls les champs
+  // que portent les fiches du site sont repris, chacun avec la forme qu'il a
+  // dans app/kb.js. Ce qui n'y figure pas est laissé de côté, ce qui n'a pas
+  // la bonne forme fait refuser le fichier entier, avec une phrase qui dit où.
+  //
+  // Les fiches du site ne contiennent aucune balise : leur texte est posé
+  // dans la page par textContent. Une balise dans un fichier importé n'a donc
+  // aucune raison d'être, elle est désarmée ici aussi, pour les modules qui
+  // reliraient la base autrement.
+
+  // Deux Mo : la base du site en pèse un dixième.
+  var KB_LIMITE = 2097152;
+  var KB_INTERDITS = ["__proto__", "constructor", "prototype"];
+
+  function estObjet(v) { return !!v && typeof v === "object" && !Array.isArray(v); }
+
+  // Une adresse de source n'est suivie que si elle commence par http ou
+  // https. Toute autre (« javascript: », « data: ») s'affiche comme un
+  // simple texte, sans lien.
+  function adresseSure(u) { return typeof u === "string" && /^https?:\/\//i.test(u); }
+
+  function lienSource(src) {
+    var sur = src && adresseSure(src.u);
+    var a = el(sur ? "a" : "span", null, src ? src.t : "");
+    if (sur) { a.href = src.u; a.target = "_blank"; a.rel = "noopener"; }
+    return a;
+  }
+
+  // Rend { kb, neutralises, ignores, guides } ou { erreur, quoi }. Aucun effet
+  // de bord : la base rendue est une copie neuve, rien n'est écrit.
+  function validerKB(source) {
+    var compte = { neutralises: 0, ignores: 0, guides: 0 };
+    function Refus(quoi, phrase) { this.quoi = quoi; this.phrase = phrase; }
+    function non(quoi, phrase) { throw new Refus(quoi, phrase); }
+
+    // Aucun nom qui touche au prototype, à aucune profondeur, et pas
+    // d'imbrication sans fond.
+    function fouiller(v, profondeur) {
+      if (profondeur > 14) non("imbrication", "Le fichier est anormalement imbriqué.");
+      if (Array.isArray(v)) { v.forEach(function (x) { fouiller(x, profondeur + 1); }); return; }
+      if (v && typeof v === "object") {
+        Object.keys(v).forEach(function (k) {
+          if (KB_INTERDITS.indexOf(k) !== -1) non("champ interdit", "Le fichier contient un champ interdit, « " + k + " ».");
+          fouiller(v[k], profondeur + 1);
+        });
+      }
+    }
+    function inconnus(o, permis) {
+      Object.keys(o).forEach(function (k) { if (permis.indexOf(k) === -1) compte.ignores++; });
+    }
+    function texte(v, max, ou, quoi) {
+      if (typeof v !== "string") non(quoi, ou + " devrait être un texte.");
+      if (v.length > max) non(quoi, ou + " est trop long (" + max + " caractères au plus).");
+      var t = v.replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g, "");
+      // Un chevron collé à une lettre ouvre une balise ; « a < b », avec son
+      // espace, reste ce qu'il est.
+      if (/<[a-zA-Z\/!?]/.test(t)) t = t.replace(/</g, "\u2039").replace(/>/g, "\u203a");
+      if (t !== v) compte.neutralises++;
+      return t;
+    }
+    function liste(v, max, ou, quoi) {
+      if (!Array.isArray(v)) non(quoi, ou + " devrait être une liste.");
+      if (v.length > max) non(quoi, ou + " compte trop d'éléments (" + max + " au plus).");
+      return v;
+    }
+    // Un identifiant sert de clé dans plusieurs modules : des lettres sans
+    // accent, des chiffres, le tiret, et jamais un nom qu'un objet porte déjà.
+    function ident(v, ou, quoi) {
+      if (typeof v !== "string" || !/^[A-Za-z0-9][A-Za-z0-9_\-]{0,63}$/.test(v) || (v in {})) {
+        non(quoi, ou + " n'est pas un identifiant valable (lettres sans accent, chiffres, tiret, 64 caractères au plus).");
+      }
+      return v;
+    }
+    function adresse(v, ou) {
+      if (typeof v !== "string") non("sources", ou + " devrait être un texte.");
+      if (v.length > 2000) non("sources", ou + " est trop longue.");
+      var nue = v.replace(/[\u0000-\u0020]/g, "");
+      // Une adresse qui annonce autre chose que http ou https, ou qui porte
+      // de quoi fermer un attribut, est vidée : la source reste, sans lien.
+      if ((/^[a-zA-Z][a-zA-Z0-9+.\-]*:/.test(nue) && !adresseSure(nue)) || /[<>"`]/.test(nue)) { compte.neutralises++; return ""; }
+      if (nue !== v) compte.neutralises++;
+      return nue;
+    }
+
+    function fiche(f, i, vus) {
+      var ou = "La fiche n° " + (i + 1);
+      if (!estObjet(f)) non("fiches", ou + " n'est pas une fiche.");
+      inconnus(f, ["id", "titre", "cat", "resume", "tags", "corps", "aRetenir", "sources", "verifie", "tableaux", "guide"]);
+      var o = { id: ident(f.id, "L'identifiant de la fiche n° " + (i + 1), "fiches") };
+      if (vus[o.id]) non("fiches", "Deux fiches portent l'identifiant « " + o.id + " ».");
+      vus[o.id] = 1;
+      ou = "Dans la fiche « " + o.id + " », ";
+      o.titre = texte(f.titre, 300, ou + "le titre", "fiches");
+      if (!o.titre.replace(/\s/g, "")) non("fiches", ou + "le titre est vide.");
+      o.cat = texte(f.cat === undefined ? "Divers" : f.cat, 40, ou + "la catégorie", "fiches");
+      if (!/^[A-Za-zÀ-ÿ0-9][A-Za-zÀ-ÿ0-9 '’,\-]*$/.test(o.cat) || (o.cat in {})) non("fiches", ou + "la catégorie n'est pas un nom de catégorie.");
+      o.resume = texte(f.resume === undefined ? "" : f.resume, 2000, ou + "le résumé", "fiches");
+      o.tags = liste(f.tags === undefined ? [] : f.tags, 80, ou + "les mots-clés", "fiches")
+        .map(function (t) { return texte(t, 120, ou + "un mot-clé", "fiches"); });
+      o.corps = liste(f.corps === undefined ? [] : f.corps, 400, ou + "le corps", "fiches").map(function (p) {
+        if (estObjet(p)) { inconnus(p, ["h"]); return { h: texte(p.h, 300, ou + "un sous-titre", "fiches") }; }
+        return texte(p, 12000, ou + "un paragraphe", "fiches");
+      });
+      o.aRetenir = liste(f.aRetenir === undefined ? [] : f.aRetenir, 60, ou + "la liste à retenir", "fiches")
+        .map(function (t) { return texte(t, 3000, ou + "un point à retenir", "fiches"); });
+      o.sources = liste(f.sources === undefined ? [] : f.sources, 60, ou + "les sources", "sources").map(function (x) {
+        if (!estObjet(x)) non("sources", ou + "une source n'a pas la forme attendue (un intitulé et une adresse).");
+        inconnus(x, ["t", "u"]);
+        return { t: texte(x.t, 400, ou + "l'intitulé d'une source", "sources"),
+                 u: adresse(x.u === undefined ? "" : x.u, ou + "l'adresse d'une source") };
+      });
+      if (f.verifie !== undefined) {
+        if (typeof f.verifie !== "string" || !/^\d{4}-\d{2}(-\d{2})?$/.test(f.verifie)) non("fiches", ou + "la date de vérification n'est pas une date (année et mois).");
+        o.verifie = f.verifie;
+      }
+      if (f.tableaux !== undefined) {
+        o.tableaux = liste(f.tableaux, 12, ou + "les tableaux", "tableaux").map(function (t) {
+          if (!estObjet(t)) non("tableaux", ou + "un tableau n'a pas la forme attendue.");
+          inconnus(t, ["titre", "colonnes", "lignes"]);
+          var colonnes = liste(t.colonnes, 12, ou + "les colonnes d'un tableau", "tableaux")
+            .map(function (c) { return texte(c, 300, ou + "un titre de colonne", "tableaux"); });
+          return { titre: texte(t.titre, 300, ou + "le titre d'un tableau", "tableaux"), colonnes: colonnes,
+            lignes: liste(t.lignes, 300, ou + "les lignes d'un tableau", "tableaux").map(function (l) {
+              return liste(l, 12, ou + "une ligne de tableau", "tableaux").map(function (c) {
+                if (typeof c === "number" && isFinite(c)) return c;
+                return texte(c, 600, ou + "une case de tableau", "tableaux");
+              });
+            }) };
+        });
+      }
+      // Une fiche guidée est dessinée par app/guide.js, bloc par bloc. Sa
+      // structure n'est pas reprise d'un fichier : seul le guide que le site
+      // publie pour cette fiche est accepté, et c'est lui qui est remis.
+      if (f.guide !== undefined) {
+        var origine = KB_ORIGINE.fiches.filter(function (x) { return x.id === o.id; })[0];
+        var sien = origine && origine.guide ? JSON.stringify(origine.guide) : null;
+        if (sien === null || JSON.stringify(f.guide) !== sien) compte.guides++;
+        if (sien !== null) {
+          o.guide = JSON.parse(sien);
+          if (window.FicheGuide && window.FicheGuide.texte) o.corps = window.FicheGuide.texte(o.guide);
+        }
+      }
+      return o;
+    }
+
+    function question(x, i) {
+      var ou = "La question n° " + (i + 1);
+      if (!estObjet(x)) non("questions", ou + " n'a pas la forme attendue.");
+      inconnus(x, ["q", "a", "fiche"]);
+      var o = { q: texte(x.q, 600, ou + " (son intitulé)", "questions"), a: texte(x.a, 8000, ou + " (sa réponse)", "questions") };
+      if (!o.q.replace(/\s/g, "")) non("questions", ou + " n'a pas d'intitulé.");
+      o.fiche = x.fiche === undefined || x.fiche === "" ? "" : ident(x.fiche, ou + " : la fiche citée", "questions");
+      return o;
+    }
+
+    function etape(x, ou) {
+      if (typeof x === "string") return texte(x, 1000, ou, "parcours");
+      if (!estObjet(x)) non("parcours", ou + " n'a pas la forme attendue.");
+      inconnus(x, ["t", "fiche", "si"]);
+      var o = { t: texte(x.t, 1000, ou, "parcours") };
+      if (x.fiche !== undefined && x.fiche !== "") o.fiche = ident(x.fiche, ou + " : la fiche citée", "parcours");
+      if (x.si !== undefined) {
+        if (!estObjet(x.si)) non("parcours", ou + " : la condition de profil n'a pas la forme attendue.");
+        o.si = {};
+        Object.keys(x.si).forEach(function (k) {
+          var v = x.si[k];
+          if (!/^[a-z_]{1,30}$/.test(k) || (k in {})) non("parcours", ou + " : la condition de profil porte un nom inconnu.");
+          o.si[k] = typeof v === "boolean" ? v : texte(v, 60, ou + " (sa condition de profil)", "parcours");
+        });
+      }
+      return o;
+    }
+
+    try {
+      if (!estObjet(source)) non("base", "Le fichier ne contient pas une base de connaissances.");
+      fouiller(source, 0);
+      inconnus(source, ["meta", "fiches", "faq", "timeline"]);
+      var kb = {};
+      if (source.meta !== undefined) {
+        if (!estObjet(source.meta)) non("base", "L'en-tête de la base n'a pas la forme attendue.");
+        inconnus(source.meta, ["verifie", "devise", "version"]);
+        kb.meta = {};
+        if (source.meta.verifie !== undefined) kb.meta.verifie = texte(source.meta.verifie, 20, "La date de l'en-tête", "base");
+        if (source.meta.devise !== undefined) kb.meta.devise = texte(source.meta.devise, 10, "La devise de l'en-tête", "base");
+        if (source.meta.version !== undefined) {
+          if (typeof source.meta.version !== "number" || !isFinite(source.meta.version)) non("base", "La version de l'en-tête n'est pas un nombre.");
+          kb.meta.version = source.meta.version;
+        }
+      }
+      if (!Array.isArray(source.fiches) || !source.fiches.length) non("fiches", "Le fichier ne contient aucune fiche : la liste « fiches » manque ou est vide.");
+      var vus = {};
+      kb.fiches = liste(source.fiches, 400, "La liste des fiches", "fiches").map(function (f, i) { return fiche(f, i, vus); });
+      if (!Array.isArray(source.faq)) non("questions", "La liste des questions, « faq », manque ou n'est pas une liste.");
+      kb.faq = liste(source.faq, 2000, "La liste des questions", "questions").map(question);
+      if (!Array.isArray(source.timeline)) non("parcours", "Le parcours, « timeline », manque ou n'est pas une liste.");
+      kb.timeline = liste(source.timeline, 40, "Le parcours", "parcours").map(function (ph, i) {
+        var ou = "La phase n° " + (i + 1) + " du parcours";
+        if (!estObjet(ph)) non("parcours", ou + " n'a pas la forme attendue.");
+        inconnus(ph, ["phase", "items"]);
+        return { phase: texte(ph.phase, 200, ou + " (son nom)", "parcours"),
+          items: liste(ph.items, 200, ou + " (ses étapes)", "parcours").map(function (x, j) {
+            return etape(x, "L'étape n° " + (j + 1) + " de la phase n° " + (i + 1));
+          }) };
+      });
+      return { kb: kb, neutralises: compte.neutralises, ignores: compte.ignores, guides: compte.guides };
+    } catch (e) {
+      if (e instanceof Refus) return { erreur: e.phrase, quoi: e.quoi };
+      return { erreur: "Le fichier n'a pas pu être vérifié.", quoi: "base" };
+    }
+  }
+
+  // Le texte d'un fichier, lu comme une base. Un export du site commence par
+  // « window.KB = » : on prend ce qui se trouve entre la première et la
+  // dernière accolade, et on le lit comme du JSON. Rien n'est exécuté.
+  function lireFichierKB(txt) {
+    if (typeof txt !== "string" || !txt.replace(/\s/g, "")) return { erreur: "Ce fichier est vide." };
+    if (txt.length > KB_LIMITE) return { erreur: "Ce fichier est trop gros pour être une base de connaissances (plus de deux Mo)." };
+    var i = txt.indexOf("{"), j = txt.lastIndexOf("}");
+    if (i === -1 || j <= i) return { erreur: "Ce fichier n'est pas une base de connaissances : on n'y trouve aucun contenu entre accolades." };
+    var obj;
+    try { obj = JSON.parse(txt.slice(i, j + 1)); }
+    catch (e) { return { erreur: "Ce fichier n'est pas une base de connaissances lisible : son contenu n'est pas du JSON." }; }
+    return validerKB(obj);
+  }
+
+  // Ce qu'un import changerait, fiche par fiche, avant d'écrire quoi que ce
+  // soit. Tout est posé par textContent : un titre venu du fichier reste un
+  // texte.
+  function apercuImportKB(res, nomFichier) {
+    var z = zoneImportKB();
+    z.textContent = "";
+    z.hidden = false;
+    // La base du navigateur passe par la même mise en forme que le fichier :
+    // deux fiches identiques se comparent alors à l'identique, quel que soit
+    // l'ordre de leurs champs.
+    var neuve = res.kb, ici = validerKB(window.KB).kb || window.KB;
+    function parId(l) { var m = {}; (l || []).forEach(function (f) { m["f:" + f.id] = f; }); return m; }
+    var avant = parId(ici.fiches), apres = parId(neuve.fiches);
+    var ajoutees = [], modifiees = [], retirees = [], identiques = 0;
+    neuve.fiches.forEach(function (f) {
+      var a = avant["f:" + f.id];
+      if (!a) ajoutees.push(f.titre);
+      else if (JSON.stringify(a) !== JSON.stringify(f)) modifiees.push(f.titre);
+      else identiques++;
+    });
+    (ici.fiches || []).forEach(function (f) { if (!apres["f:" + f.id]) retirees.push(f.titre); });
+    function etapes(kb) { var n = 0; (kb.timeline || []).forEach(function (ph) { n += (ph.items || []).length; }); return n; }
+    function noms(l) {
+      var vus = l.slice(0, 6).map(function (t) { return "« " + (t.length > 60 ? t.slice(0, 59) + "…" : t) + " »"; }).join(", ");
+      return l.length > 6 ? vus + " et " + (l.length - 6) + " de plus" : vus;
+    }
+    function pl(n, un, plusieurs) { return n + " " + (n > 1 ? plusieurs : un); }
+    var faqChange = JSON.stringify(ici.faq || []) !== JSON.stringify(neuve.faq);
+    var tlChange = JSON.stringify(ici.timeline || []) !== JSON.stringify(neuve.timeline);
+    var rien = !ajoutees.length && !modifiees.length && !retirees.length && !faqChange && !tlChange;
+
+    var bloc = el("div", "notice small");
+    bloc.setAttribute("role", "region");
+    bloc.setAttribute("aria-label", "Aperçu de l'import");
+    var h = el("h3", null, "Avant de remplacer le contenu");
+    h.style.marginTop = "0";
+    h.tabIndex = -1;
+    bloc.appendChild(h);
+    var nom = String(nomFichier || "sans nom");
+    bloc.appendChild(el("p", null, "Fichier « " + (nom.length > 80 ? nom.slice(0, 79) + "…" : nom) + " ». Rien n'est encore écrit : voici ce que ce fichier changerait dans ce navigateur."));
+    var ul = el("ul");
+    ul.appendChild(el("li", null, "Fiches : " + pl(neuve.fiches.length, "fiche", "fiches") + " dans le fichier, " + ici.fiches.length + " ici. " +
+      (ajoutees.length ? pl(ajoutees.length, "ajoutée", "ajoutées") + " (" + noms(ajoutees) + "). " : "") +
+      (modifiees.length ? pl(modifiees.length, "modifiée", "modifiées") + " (" + noms(modifiees) + "). " : "") +
+      (retirees.length ? pl(retirees.length, "retirée", "retirées") + " (" + noms(retirees) + "). " : "") +
+      (identiques ? pl(identiques, "identique", "identiques") + "." : "")));
+    ul.appendChild(el("li", null, "Questions et réponses : " + neuve.faq.length + " dans le fichier, " + (ici.faq || []).length + " ici" +
+      (faqChange ? ", elles seraient remplacées." : ", identiques.")));
+    ul.appendChild(el("li", null, "Parcours : " + pl(etapes(neuve), "étape", "étapes") + " dans le fichier, " + etapes(ici) + " ici" +
+      (tlChange ? ", il serait remplacé." : ", identique.")));
+    bloc.appendChild(ul);
+    if (res.neutralises) bloc.appendChild(el("p", null, pl(res.neutralises, "texte du fichier contenait", "textes du fichier contenaient") +
+      " une balise, du code ou une adresse qui n'est pas une adresse web : ce contenu a été désarmé, il s'écrira comme un texte ordinaire, sans lien."));
+    if (res.guides) bloc.appendChild(el("p", null, "Le guide pas à pas d'une fiche ne se reprend pas d'un fichier : celui du site est gardé (" +
+      pl(res.guides, "guide du fichier écarté", "guides du fichier écartés") + ")."));
+    if (res.ignores) bloc.appendChild(el("p", null, pl(res.ignores, "champ inconnu du site a été laissé", "champs inconnus du site ont été laissés") + " de côté."));
+
+    var actions = el("div");
+    actions.style.cssText = "display:flex; gap:8px; flex-wrap:wrap; margin-top:10px";
+    function fermer(message) {
+      z.textContent = "";
+      z.appendChild(etatImportKB(message));
+      var b = $("#x-import");
+      if (b) b.focus();
+    }
+    if (rien) {
+      bloc.appendChild(el("p", null, "Ce fichier contient exactement le contenu de ce navigateur : il n'y a rien à écrire."));
+    } else {
+      var oui = el("button", "btn", "Remplacer le contenu par ce fichier");
+      oui.type = "button"; oui.id = "x-confirmer";
+      oui.addEventListener("click", function () {
+        window.KB = neuve;
+        var ok = sauverKB();
+        remplirSelectFiches();
+        if (window.KB.fiches.length) chargerFicheDansFormulaire(window.KB.fiches[0].id);
+        rendreAccueil(); rendreFiches(); rendreTimeline();
+        if ($("#faq-liste")) rendreFaq(($("#q-faq") || {}).value || "");
+        fermer("Import réussi : " + pl(window.KB.fiches.length, "fiche", "fiches") + "." +
+          (ok ? "" : " La mémoire du navigateur est indisponible : le contenu vaut pour cette visite seulement."));
+      });
+      actions.appendChild(oui);
+    }
+    var nonB = el("button", "btn ghost", rien ? "Fermer" : "Annuler, ne rien écrire");
+    nonB.type = "button"; nonB.id = "x-annuler";
+    nonB.addEventListener("click", function () { fermer(rien ? "" : "Import annulé : rien n'a été écrit."); });
+    actions.appendChild(nonB);
+    bloc.appendChild(actions);
+    z.appendChild(bloc);
+    h.focus();
+  }
+
+  // La zone de l'aperçu et des messages d'import : créée sous les boutons au
+  // premier besoin.
+  function zoneImportKB() {
+    var z = $("#x-apercu");
+    if (z) return z;
+    z = el("div");
+    z.id = "x-apercu";
+    z.style.marginTop = "12px";
+    var rangee = $("#x-import").parentNode;
+    rangee.parentNode.insertBefore(z, rangee.nextSibling);
+    return z;
+  }
+
+  function etatImportKB(message) {
+    var p = el("p", "hint", message);
+    p.id = "x-etat";
+    p.setAttribute("role", "status");
+    if (message && window.annoncer) window.annoncer(message);
+    return p;
+  }
+
+  function refuserImportKB(message) {
+    var z = zoneImportKB();
+    z.textContent = "";
+    z.hidden = false;
+    var bloc = el("div", "notice small");
+    bloc.id = "x-refus";
+    bloc.setAttribute("role", "alert");
+    bloc.appendChild(el("strong", null, "Fichier refusé. "));
+    bloc.appendChild(document.createTextNode(message + " Rien n'a été écrit : le contenu de ce navigateur n'a pas changé."));
+    z.appendChild(bloc);
   }
 
   // ---------- Theme ----------
@@ -252,8 +612,41 @@
     ["luxguide.portrait.v1", "La commune et les critères choisis dans l'onglet Comprendre une commune"],
     ["luxguide.selection.v1", "Votre sélection de communes, cinq au plus, partagée entre les outils"],
     ["luxguide.palette.v1", "Les derniers résultats ouverts depuis la recherche"],
-    ["luxguide.chemin.v1", "La situation choisie sur l'accueil et les étapes déjà ouvertes"]
+    ["luxguide.chemin.v1", "La situation choisie sur l'accueil et les étapes déjà ouvertes"],
+    ["luxguide.lignes.dst", "Le dernier lieu cherché dans l'onglet Bus, tram et train"],
+    ["luxguide.jeux.age", "L'âge choisi dans l'onglet Où jouer avec les enfants"],
+    ["luxguide.emprunt.etape.v1", "L'étape où vous vous êtes arrêté dans la capacité d'emprunt du simulateur"],
+    ["luxguide.acte.v1", "L'acte de vente rempli et les pièces cochées sur la page Documents d'immatriculation"]
   ];
+
+  // Ce que le site écrit aussi, mais sous des noms qui varient (un par fiche,
+  // un par zone de carte) ou hors de la mémoire locale : on ne peut pas en
+  // tenir la liste clé par clé, on les reconnaît à leur début. Ils se lisent
+  // dans « Mes données » et s'effacent avec le reste ; ils n'entrent pas dans
+  // le fichier de Mon dossier, qui ne reprend que la liste du dessus.
+  // Troisième case : « local » (reste après la fermeture du navigateur) ou
+  // « session » (disparaît avec l'onglet).
+  var STOCKAGE_FAMILLES = [
+    ["guide:", "Les cases cochées dans les listes à préparer des fiches", "local"],
+    ["prevoyance.", "Sur la page Épargne et retraite : l'assistant ouvert ou non, sa largeur, son accueil déjà vu", "local"],
+    ["luxguide.animation.v1:", "Les trajets déjà calculés de la carte animée, gardés le temps de l'onglet", "session"],
+    ["luxguide.dossier.rapport", "Le compte rendu d'un import de Mon dossier, gardé le temps d'un rechargement", "session"]
+  ];
+
+  // Les clés d'une mémoire du navigateur qui commencent par un préfixe.
+  function clesDe(memoire, prefixe) {
+    var l = [];
+    try {
+      for (var i = 0; i < memoire.length; i++) {
+        var k = memoire.key(i);
+        if (k && k.indexOf(prefixe) === 0) l.push(k);
+      }
+    } catch (e) { /* mémoire indisponible : rien à relever */ }
+    return l;
+  }
+  function memoireDe(nom) {
+    try { return nom === "session" ? window.sessionStorage : window.localStorage; } catch (e) { return null; }
+  }
 
   function chargerTout() {
     try { toutAfficher = localStorage.getItem(STORAGE_TOUT) === "1"; } catch (e) {}
@@ -280,6 +673,24 @@
       tr.appendChild(td);
       tb.appendChild(tr);
     });
+    STOCKAGE_FAMILLES.forEach(function (f) {
+      var m = memoireDe(f[2]), poids = 0, n = 0;
+      if (m) clesDe(m, f[0]).forEach(function (k) {
+        var v = null;
+        try { v = m.getItem(k); } catch (e) {}
+        if (v !== null) { n++; poids += v.length; }
+      });
+      var tr = el("tr");
+      tr.appendChild(el("td", null, f[1]));
+      var td = el("td", "num");
+      if (!n) td.appendChild(el("span", "sm-info", "rien"));
+      else {
+        remplies++; total += poids;
+        td.appendChild(el("span", "mat-hits", Math.max(1, Math.round(poids / 1024)) + " Ko"));
+      }
+      tr.appendChild(td);
+      tb.appendChild(tr);
+    });
     tab.appendChild(tb);
     z.appendChild(tab);
     z.appendChild(el("p", "hint",
@@ -291,6 +702,17 @@
   function effacerDonnees() {
     STOCKAGE.forEach(function (s) {
       try { localStorage.removeItem(s[0]); } catch (e) {}
+    });
+    STOCKAGE_FAMILLES.forEach(function (f) {
+      var m = memoireDe(f[2]);
+      if (m) clesDe(m, f[0]).forEach(function (k) { try { m.removeItem(k); } catch (e) {} });
+    });
+    // Le filet : tout ce qui porte le nom du site part aussi, dans les deux
+    // mémoires, même une clé qu'un module aurait ajoutée sans la déclarer
+    // plus haut. « Tout effacer » ne dépend pas d'une liste tenue à la main.
+    ["local", "session"].forEach(function (nom) {
+      var m = memoireDe(nom);
+      if (m) clesDe(m, "luxguide.").forEach(function (k) { try { m.removeItem(k); } catch (e) {} });
     });
     var e = $("#par-effacer-etat");
     if (e) e.textContent = "Effacé. La page va se recharger pour repartir de zéro.";
@@ -377,8 +799,9 @@
         e.textContent = "Confirmer l'effacement";
         var s = $("#par-effacer-etat");
         if (s) {
-          s.textContent = "Cette action efface le profil, le parcours coché, les adresses de " +
-            "la carte, le tableau de comparaison et les fiches modifiées. Elle est définitive.";
+          s.textContent = "Cette action efface tout ce que liste le tableau ci-dessus : le profil, " +
+            "le parcours coché, le budget, les adresses de la carte, le tableau de comparaison, " +
+            "les fiches modifiées et le reste. Elle est définitive.";
         }
       });
     }
@@ -1058,8 +1481,7 @@
       var bs = el("div", "bloc");
       bs.appendChild(el("h4", null, "Sources officielles"));
       f.sources.forEach(function (src) {
-        var a = el("a", null, src.t);
-        a.href = src.u; a.target = "_blank"; a.rel = "noopener";
+        var a = lienSource(src);
         bs.appendChild(a);
       });
       // Une fiche ajoutée après la vérification d'ensemble porte sa propre date.
@@ -1134,6 +1556,9 @@
   window.UI = {
     demanderAssistant: demanderAssistant,
     stockage: function () { return STOCKAGE.map(function (s) { return [s[0], s[1]]; }); },
+    validerKB: validerKB,
+    lireFichierKB: lireFichierKB,
+    stockageFamilles: function () { return STOCKAGE_FAMILLES.map(function (f) { return [f[0], f[1], f[2]]; }); },
     etapeConcernee: function (item) { return etapeConcerne(item, profil); }
   };
 
@@ -1334,8 +1759,7 @@
             s.appendChild(document.createTextNode("Sources : "));
             x.fiche.sources.forEach(function (src, i) {
               if (i) s.appendChild(document.createTextNode(" · "));
-              var a = el("a", null, src.t);
-              a.href = src.u; a.target = "_blank"; a.rel = "noopener";
+              var a = lienSource(src);
               s.appendChild(a);
             });
             corps.appendChild(s);
@@ -2500,8 +2924,7 @@
       var s = el("div", "srcs");
       s.appendChild(el("strong", null, "Sources"));
       sources.forEach(function (src) {
-        var a = el("a", null, src.t);
-        a.href = src.u; a.target = "_blank"; a.rel = "noopener";
+        var a = lienSource(src);
         s.appendChild(a);
       });
       m.appendChild(s);
@@ -5166,27 +5589,26 @@
     });
 
     $("#x-import").addEventListener("click", function () { $("#x-file").click(); });
+    // Le fichier choisi n'est jamais écrit d'office : il est lu, vérifié
+    // (validerKB), puis montré en face de ce que le navigateur contient. Seul
+    // le bouton de l'aperçu écrit.
     $("#x-file").addEventListener("change", function (e) {
       var file = e.target.files[0];
       if (!file) return;
+      var nom = file.name;
+      if (file.size > KB_LIMITE) {
+        e.target.value = "";
+        refuserImportKB("Ce fichier est trop gros pour être une base de connaissances : " +
+          Math.round(file.size / 1024).toLocaleString("fr-FR") + " Ko, pour deux Mo au plus. Il n'a pas été lu.");
+        return;
+      }
       var fr = new FileReader();
       fr.onload = function () {
-        try {
-          var txt = String(fr.result);
-          var i = txt.indexOf("{");
-          var j = txt.lastIndexOf("}");
-          var obj = JSON.parse(txt.slice(i, j + 1));
-          if (!obj.fiches) throw new Error("fichier sans fiches");
-          window.KB = obj;
-          sauverKB();
-          remplirSelectFiches();
-          if (window.KB.fiches.length) chargerFicheDansFormulaire(window.KB.fiches[0].id);
-          rendreAccueil(); rendreFiches(); rendreTimeline();
-          $("#a-status").textContent = "Import réussi : " + window.KB.fiches.length + " fiches.";
-        } catch (err) {
-          $("#a-status").textContent = "Import impossible : " + err.message;
-        }
+        var res;
+        try { res = lireFichierKB(String(fr.result)); } catch (err) { res = { erreur: "Ce fichier n'a pas pu être vérifié." }; }
+        if (res.erreur) refuserImportKB(res.erreur); else apercuImportKB(res, nom);
       };
+      fr.onerror = function () { refuserImportKB("Ce fichier n'a pas pu être lu."); };
       fr.readAsText(file);
       e.target.value = "";
     });
@@ -5198,6 +5620,8 @@
       remplirSelectFiches();
       if (window.KB.fiches.length) chargerFicheDansFormulaire(window.KB.fiches[0].id);
       rendreAccueil(); rendreFiches(); rendreTimeline();
+      var zi = $("#x-apercu");
+      if (zi) zi.textContent = "";
       $("#a-status").textContent = "Contenu d'origine restauré.";
     });
   }
