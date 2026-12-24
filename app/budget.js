@@ -72,21 +72,33 @@
   }
   function pct(x) { return (x * 100).toFixed(1).replace(".", ",") + " %"; }
 
+  // Un budget enregistré, relu champ par champ : ce qui n'a pas la forme
+  // attendue est laissé à sa valeur d'origine. Sert à l'ouverture du panneau
+  // et à calculer(), pour que Mon dossier parte du même état que l'outil.
+  function depuis(s) {
+    var e = origine();
+    if (!s) return e;
+    try {
+      ["brut1", "brut2", "loyer", "revenus"].forEach(function (k) { if (saisi(s[k])) e[k] = String(s[k]); });
+      if (CLASSES.some(function (c) { return c[0] === s.classe; })) e.classe = s.classe;
+      if (s.mois === 13) e.mois = 13;
+      e.mono = !!s.mono;
+      if (typeof s.commune === "string") e.commune = s.commune;
+      if (s.logement === "loge") e.logement = "loge";
+      if (s.enfants > 0) e.enfants = Math.min(12, Math.floor(Number(s.enfants)) || 0);
+      LIGNES.forEach(function (l) { if (s.lignes && saisi(s.lignes[l.id])) e.lignes[l.id] = String(s.lignes[l.id]); });
+      if (s.comparer && s.comparer.length === 3) {
+        e.comparer = s.comparer.map(function (n) { return typeof n === "string" ? n : null; });
+      }
+    } catch (err) { /* valeur abîmée : ce qui a été lu avant elle est gardé */ }
+    return e;
+  }
+
   function lire() {
     try {
       var s = JSON.parse(localStorage.getItem(STOCKAGE) || "null");
       if (!s) return;
-      ["brut1", "brut2", "loyer", "revenus"].forEach(function (k) { if (saisi(s[k])) etat[k] = String(s[k]); });
-      if (CLASSES.some(function (c) { return c[0] === s.classe; })) etat.classe = s.classe;
-      if (s.mois === 13) etat.mois = 13;
-      etat.mono = !!s.mono;
-      if (typeof s.commune === "string") etat.commune = s.commune;
-      if (s.logement === "loge") etat.logement = "loge";
-      if (s.enfants > 0) etat.enfants = Math.min(12, Math.floor(Number(s.enfants)) || 0);
-      LIGNES.forEach(function (l) { if (s.lignes && saisi(s.lignes[l.id])) etat.lignes[l.id] = String(s.lignes[l.id]); });
-      if (s.comparer && s.comparer.length === 3) {
-        etat.comparer = s.comparer.map(function (n) { return typeof n === "string" ? n : null; });
-      }
+      etat = depuis(s);
     } catch (e) { /* stockage indisponible ou abîmé : un budget vierge */ }
   }
 
@@ -223,6 +235,52 @@
     reste -= loyer;
     depenses.forEach(function (d) { reste -= d.v; });
     return { revenus: revenus, depenses: depenses, reste: reste };
+  }
+
+  // Le budget de l'état en cours, d'un seul tenant : le panneau l'affiche, et
+  // calculer() le remet à Mon dossier. null sans salaire : il n'y a alors
+  // rien à calculer.
+  function assembler() {
+    var sal = salaires();
+    if (!sal) return null;
+    var lg = logement();
+    return { sal: sal, lg: lg, b: budget(sal, lg.v) };
+  }
+
+  // Le même calcul, pour un budget enregistré (ou pour celui du panneau si
+  // rien n'est passé), rendu en clair : c'est ce que lit Mon dossier, qui ne
+  // refait donc plus l'addition de son côté. null tant que le moteur du
+  // simulateur ou la base des communes ne sont pas là : mieux vaut ne rien
+  // rendre qu'un chiffre sans loyer.
+  function calculer(s) {
+    if (!window.SIM || !window.COMMUNES) return null;
+    var gardeEtat = etat, gardeKb = kb, r = null;
+    try {
+      kb = window.COMMUNES;
+      if (s !== undefined) {
+        etat = depuis(s);
+        // Comme à l'ouverture du panneau : une commune inconnue de la base
+        // redevient Luxembourg.
+        if (!communeDe(etat.commune)) etat.commune = "Luxembourg";
+      }
+      var a = assembler(), somme = 0, alloc = 0;
+      r = { commune: etat.commune, enfants: etat.enfants, salaire: !!a };
+      if (a) {
+        a.b.depenses.forEach(function (d) { somme += d.v; });
+        a.b.revenus.forEach(function (x) { if (x.cle === "allocations") alloc = x.v; });
+        r.deux = a.sal.deux; r.mois = a.sal.mois; r.brut = a.sal.brut;
+        r.cotisations = a.sal.cotisations; r.impot = a.sal.impot; r.soldeMois = a.sal.soldeMois;
+        r.net = a.sal.net;
+        r.allocations = alloc;
+        r.revenus = a.b.revenus.map(function (x) { return { cle: x.cle, nom: x.nom, v: x.v }; });
+        r.loyer = a.lg.v; r.origineLoyer = a.lg.origine; r.loyerPublie = a.lg.publie;
+        r.postes = a.b.depenses.map(function (d) { return { cle: d.cle, nom: d.nom, v: d.v }; });
+        r.depenses = somme;
+        r.reste = a.b.reste;
+      }
+    } catch (e) { r = null; }
+    etat = gardeEtat; kb = gardeKb;
+    return r;
   }
 
   // Les communes gardées dans « Ma sélection » (app/selection.js, chargé
@@ -410,7 +468,7 @@
   function resultat() {
     var z = $("#bg-resultat"), f = $("#bg-flottant");
     if (!z) return;
-    var sal = salaires();
+    var tout = assembler(), sal = tout ? tout.sal : null;
     if (!sal) {
       z.innerHTML = '<div class="card bg-vide"><h2>Ce qui reste en fin de mois</h2>' +
         "<p>Saisissez votre salaire brut mensuel : le net, le loyer de la commune et le reste à vivre s'affichent ici, étape par étape.</p>" +
@@ -418,7 +476,7 @@
       if (f) f.hidden = true;
       return;
     }
-    var lg = logement(), b = budget(sal, lg.v), manque = lg.origine === "manque";
+    var lg = tout.lg, b = tout.b, manque = lg.origine === "manque";
     // Le bloc de resultat n'est plus une zone vivante, il etait relu en entier
     // a chaque chiffre tape : seul le reste du mois est annonce.
     if (window.annoncer) window.annoncer((manque ? "Reste avant loyer : " : "Reste à vivre : ") + eur(b.reste) + " par mois", document.getElementById(PANEL));
@@ -865,6 +923,17 @@
     document.head.appendChild(s);
   }
 
+  // La base des communes pour qui veut calculer sans ouvrir le panneau : cb
+  // reçoit true quand elle est là, false si elle n'a pas pu être chargée.
+  function preparer(cb) {
+    if (window.COMMUNES) { cb(true); return; }
+    var s = document.createElement("script");
+    s.src = KB;
+    s.onload = function () { cb(!!window.COMMUNES); };
+    s.onerror = function () { cb(false); };
+    document.head.appendChild(s);
+  }
+
   function init() {
     if (demarre) return;
     demarre = true;
@@ -894,6 +963,13 @@
     obs.observe(p, { attributes: true, attributeFilter: ["hidden"] });
     suivre();
   }
+
+  // Le calcul, pour les autres modules (Mon dossier). Rien d'autre ne sort.
+  window.BUDGET = {
+    calculer: calculer,
+    preparer: preparer,
+    pret: function () { return !!(window.SIM && window.COMMUNES); }
+  };
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", surveiller);
   else surveiller();

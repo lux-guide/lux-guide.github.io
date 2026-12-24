@@ -1097,14 +1097,14 @@
 <script src="app/avantages.js?v=3"></script>
 <!-- Avant ui.js : ils ecoutent le plan que ui.js envoie des son premier calcul. -->
 <script src="app/emprunt_champs.js?v=1"></script>
-<script src="app/emprunt_etapes.js?v=3"></script>
+<script src="app/emprunt_etapes.js?v=4"></script>
 <script src="app/emprunt_bilan.js?v=2"></script>
 <script src="app/emprunt_aides.js?v=1"></script>
 <script src="app/visuels.js?v=4"></script>
 <!-- Avant ui.js et hors du chargeur différé : le bloc « Par où commencer ? »
      est le deuxième écran de l'accueil, il doit être là au premier affichage. -->
 <script src="app/chemins.js?v=1"></script>
-<script src="app/ui.js?v=56"></script>
+<script src="app/ui.js?v=57"></script>
 <!-- Les modules d'onglet ne servent pas au premier affichage de l'accueil :
      ils arrivent juste après, dans l'ordre, sans retenir la page. Une adresse
      qui ouvre directement un de leurs onglets les charge tout de suite.
@@ -1112,7 +1112,7 @@
      leur premier dessin. -->
 <script>
 (function () {
-  var M = ["app/selection.js?v=1", "app/lignes.js?v=9", "app/cartes.js?v=19", "app/jeux.js?v=5", "app/trouver.js?v=5", "app/portrait.js?v=4", "app/budget.js?v=3", "app/donnees.js?v=2", "app/risques.js?v=3", "app/animation.js?v=1", "app/communaute.js?v=39", "app/dossier.js?v=1"];
+  var M = ["app/selection.js?v=1", "app/lignes.js?v=9", "app/cartes.js?v=19", "app/jeux.js?v=5", "app/trajets.js?v=1", "app/trouver.js?v=6", "app/portrait.js?v=4", "app/budget.js?v=4", "app/donnees.js?v=2", "app/risques.js?v=3", "app/animation.js?v=1", "app/communaute.js?v=39", "app/dossier.js?v=2"];
   function tout() {
     if (tout.fait) return; tout.fait = true;
     M.forEach(function (u) { var s = document.createElement("script"); s.src = u; s.async = false; document.body.appendChild(s); });

@@ -18,9 +18,11 @@
 //      window.UI.stockage). Une clé ajoutée là-bas entre dans le fichier, une
 //      clé absente n'y entre jamais : les deux écrans ne peuvent pas diverger.
 //   2. Rien n'est inventé ni estimé. Une carte écrit ce qui est enregistré, et
-//      une carte vide dit ce qu'elle contiendrait. Le seul chiffre recalculé
-//      est le reste à vivre, avec le moteur du simulateur (window.SIM), appelé
-//      comme le fait budget.js : aucun taux n'est écrit ici.
+//      une carte vide dit ce qu'elle contiendrait. Le seul chiffre calculé est
+//      le reste à vivre, et il ne l'est pas ici : c'est Mon budget qui le rend
+//      (window.BUDGET.calculer, dans app/budget.js). Les deux écrans donnent
+//      donc le même chiffre, et tant que l'outil n'est pas là, la carte
+//      n'écrit que les saisies.
 //   3. Rien ne quitte le navigateur. Le fichier est fabriqué sur place (Blob),
 //      il est relu sur place (FileReader). Ce module ne fait aucun appel
 //      réseau pour exporter ni pour importer.
@@ -43,9 +45,6 @@
   // Un dossier réel pèse quelques dizaines de Ko. Au-delà d'un Mo, ce n'est
   // pas un dossier : le fichier est refusé sans être lu.
   var LIMITE = 1048576;
-  // La même adresse, version comprise, que budget.js : le navigateur ne
-  // télécharge la base des communes qu'une fois.
-  var KB_COMMUNES = "cartes/communes_kb.js?v=5";
   // Le compte rendu d'un import survit au rechargement de la page dans la
   // mémoire de session : il ne fait pas partie des données du visiteur.
   var RAPPORT = "luxguide.dossier.rapport";
@@ -73,7 +72,12 @@
     "luxguide.theme.v1": ["systeme", "clair", "sombre"],
     "luxguide.rail.v1": ["0", "1"],
     "luxguide.tout.v1": ["0", "1"],
-    "luxguide.rail.largeur.v1": "entier"
+    "luxguide.rail.largeur.v1": "entier",
+    // Un texte libre, tapé par le visiteur : jamais lu comme du JSON.
+    "luxguide.lignes.dst": "texte",
+    "luxguide.jeux.age": ["tout", "bebe", "petit", "moyen", "grand"],
+    "luxguide.emprunt.etape.v1": ["emprunteurs", "revenus", "projet", "resultat"],
+    "luxguide.acte.v1": "objet"
   };
 
   // Les libellés des critères de « Trouver ma commune ». trouver.js ne les
@@ -86,10 +90,9 @@
     international: "un voisinage international", maisons: "des maisons plutôt que des immeubles", emploi: "peu de chômage"
   };
   var POIDS = ["Sans importance", "Un plus", "Important", "Essentiel"];
-  // Les lignes de dépenses de budget.js, dans le même ordre, avec la carte
-  // d'avantages.js qui préremplit la ligne quand elle n'est pas saisie.
-  var LIGNES_BUDGET = [["charges"], ["energie"], ["alimentation"], ["transports", "transports"], ["voiture"],
-                       ["telecom"], ["assurances"], ["garde"], ["loisirs"], ["autres"]];
+  // Les âges de « Où jouer avec les enfants ». jeux.js ne les expose pas : ils
+  // sont repris ici pour écrire le choix en clair, comme les critères.
+  var AGES = { tout: "tous les âges", bebe: "moins de 3 ans", petit: "3 à 6 ans", moyen: "7 à 10 ans", grand: "11 ans et plus" };
   // Les champs du simulateur que la carte écrit, dans cet ordre. Leur libellé
   // est lu dans la page, sur l'étiquette du champ.
   var CHAMPS_SIM = [["s-brut", "eur"], ["s-brut2", "eur"], ["s-classe", "choix"], ["s-mois", "choix"],
@@ -247,6 +250,13 @@
       return (texte(v.s) ? "une situation choisie" : "aucune situation choisie") + ", " + pluriel(nv, "étape ouverte", "étapes ouvertes");
     }
     if (cle === "luxguide.palette.v1") return pluriel(v.length, "résultat récent", "résultats récents");
+    if (cle === "luxguide.lignes.dst") return "« " + court(brut, 60) + " »";
+    if (cle === "luxguide.jeux.age") return AGES[brut] || "un âge choisi";
+    if (cle === "luxguide.emprunt.etape.v1") return "étape « " + (titreEtape(brut) || court(brut, 30)) + " »";
+    if (cle === "luxguide.acte.v1") {
+      var ca = compteActe(v);
+      return pluriel(ca.champs, "champ rempli", "champs remplis") + ", " + pluriel(ca.pieces, "pièce cochée", "pièces cochées");
+    }
     if (cle === "luxguide.selection.v1") return v.length ? pluriel(v.length, "commune", "communes") + " : " + nomsDe(v, "nom", 5) : "aucune commune";
     return pluriel(String(brut).length, "caractère", "caractères");
   }
@@ -259,20 +269,38 @@
     return window.CHAT && window.CHAT.decrireProfil ? window.CHAT.decrireProfil(propre) : pluriel(Object.keys(propre).length, "réponse", "réponses");
   }
 
-  // ---------- Le budget, recalculé ----------
-  //
-  // budget.js n'expose pas son calcul. Le reste à vivre est donc refait ici
-  // avec les mêmes fonctions que lui : window.SIM.calcul() pour une paie,
-  // window.SIM.menage() pour deux, avec les mêmes options, puis la même
-  // addition (net, allocations, autres revenus, moins le loyer et les lignes
-  // saisies). L'impôt n'est écrit nulle part dans ce fichier. Les fonctions
-  // qui suivent sont le miroir de lire(), salaires(), logement() et budget()
-  // dans app/budget.js : si l'une change là-bas, elle change ici, et la
-  // vérification du ticket 020 compare les deux chiffres à l'écran.
+  // Le titre d'une étape de la capacité d'emprunt, lu dans la page, là où
+  // le simulateur l'écrit.
+  function titreEtape(id) {
+    var etapes = document.querySelectorAll(".emp-etape");
+    for (var i = 0; i < etapes.length; i++) {
+      if (etapes[i].getAttribute("data-etape") === id) return etapes[i].getAttribute("data-titre");
+    }
+    return null;
+  }
 
-  function etatBudget(s) {
+  // L'acte de vente de la page d'immatriculation : des champs de texte et des
+  // cases de pièces remises.
+  function compteActe(v) {
+    var c = { champs: 0, pieces: 0 };
+    if (objet(v)) Object.keys(v).forEach(function (k) {
+      if (v[k] === true) c.pieces++;
+      else if (texte(v[k]) && v[k]) c.champs++;
+    });
+    return c;
+  }
+
+  // ---------- Le budget : les saisies, et le calcul de l'outil ----------
+  //
+  // Le reste à vivre n'est pas refait ici. app/budget.js expose son calcul
+  // (window.BUDGET.calculer) : la carte lui remet le budget enregistré et
+  // écrit ce qu'il rend, le même objet que celui que le panneau affiche. Ce
+  // qui suit ne fait que relire les saisies, pour les écrire en clair quand
+  // l'outil n'est pas encore chargé : aucune addition, aucun taux.
+
+  function saisiesBudget(s) {
     var e = { brut1: "", brut2: "", classe: "classe1", mois: 12, mono: false, commune: "Luxembourg",
-              logement: "louer", loyer: "", enfants: 0, revenus: "", lignes: {} };
+              logement: "louer", loyer: "", enfants: 0, revenus: "", lignes: 0 };
     ["brut1", "brut2", "loyer", "revenus"].forEach(function (k) { if (saisi(s[k])) e[k] = String(s[k]); });
     if (s.classe === "classe1a" || s.classe === "classe2") e.classe = s.classe;
     if (s.mois === 13) e.mois = 13;
@@ -280,72 +308,8 @@
     if (texte(s.commune)) e.commune = s.commune;
     if (s.logement === "loge") e.logement = "loge";
     if (s.enfants > 0) e.enfants = Math.min(12, Math.floor(Number(s.enfants)) || 0);
-    LIGNES_BUDGET.forEach(function (l) { if (objet(s.lignes) && saisi(s.lignes[l[0]])) e.lignes[l[0]] = String(s.lignes[l[0]]); });
+    if (objet(s.lignes)) Object.keys(s.lignes).forEach(function (k) { if (saisi(s.lignes[k])) e.lignes++; });
     return e;
-  }
-
-  function avantage(id) {
-    var liste = window.AVANTAGES && window.AVANTAGES.liste;
-    if (!liste) return null;
-    return liste.filter(function (a) { return a.id === id; })[0] || null;
-  }
-
-  function montantDe(a) {
-    if (!a || !a.chiffre) return null;
-    var m = String(a.chiffre).replace(/\s/g, "").match(/^(\d+(?:,\d+)?)€$/);
-    return m ? Number(m[1].replace(",", ".")) : null;
-  }
-
-  function salaires(e) {
-    var S = window.SIM;
-    if (!S || !S.calcul || !S.menage) return null;
-    var mois = e.mois === 13 ? 13 : 12;
-    var b1 = nombre(e.brut1) * mois, b2 = nombre(e.brut2) * mois;
-    if (!(b1 > 0) && !(b2 > 0)) return null;
-    if (b1 > 0 && b2 > 0) {
-      var m = S.menage({ brut1: b1, brut2: b2, classe: e.classe, mois: mois, impatrie1: false, forfaits: true });
-      return { deux: true, net: m.netMensuelRetenue };
-    }
-    var r = S.calcul({ brut: b1 > 0 ? b1 : b2, classe: e.classe, mois: mois,
-                       impatrie: false, forfaits: true, monoparental: !!e.mono });
-    return { deux: false, net: r.netMensuel };
-  }
-
-  // null quand le calcul ne peut pas être refait à l'identique : la carte
-  // n'écrit alors que les saisies. « attendre » : il manque la base des
-  // communes, pour le loyer annoncé.
-  function budgetRecalcule(e) {
-    var sal;
-    try { sal = salaires(e); } catch (err) { sal = null; }
-    if (!sal || !isFinite(sal.net)) return null;
-    var kb = window.COMMUNES, loyer, origine;
-    // Comme budget.js à l'ouverture : une commune inconnue de la base
-    // redevient Luxembourg.
-    var commune = e.commune;
-    if (saisi(e.loyer)) { loyer = Number(e.loyer); origine = "saisi"; }
-    else if (e.logement === "loge") { loyer = 0; origine = "vide"; }
-    else {
-      if (!kb || !kb.communes) return { attendre: true };
-      var c = kb.communes.filter(function (x) { return x.nom === commune; })[0];
-      if (!c) { commune = "Luxembourg"; c = kb.communes.filter(function (x) { return x.nom === commune; })[0]; }
-      var pub = c && c.i ? c.i.loyer_appt : null;
-      if (pub === undefined || pub === null) { loyer = 0; origine = "manque"; }
-      else { loyer = pub; origine = "annonce"; }
-    }
-    var reste = sal.net, depenses = 0, nb = 0;
-    var al = montantDe(avantage("allocations"));
-    var alloc = al !== null && e.enfants > 0 ? al * e.enfants : 0;
-    reste += alloc;
-    if (nombre(e.revenus) > 0) reste += nombre(e.revenus);
-    reste -= loyer;
-    LIGNES_BUDGET.forEach(function (l) {
-      var v = null;
-      if (saisi(e.lignes[l[0]])) v = Number(e.lignes[l[0]]);
-      else if (l[1] && e.lignes[l[0]] === undefined) v = montantDe(avantage(l[1]));
-      if (v !== null && v > 0) { reste -= v; depenses += v; nb++; }
-    });
-    return { net: sal.net, deux: sal.deux, loyer: loyer, origine: origine, commune: commune,
-             allocations: alloc, depenses: depenses, nbDepenses: nb, reste: reste };
   }
 
   // ---------- Les cartes du résumé ----------
@@ -353,8 +317,10 @@
   function ligne(dl, terme, valeur) {
     var d = el("div");
     d.appendChild(el("dt", null, terme));
-    d.appendChild(el("dd", null, valeur));
+    var dd = el("dd", null, valeur);
+    d.appendChild(dd);
     dl.appendChild(d);
+    return dd;
   }
 
   // Une carte : un titre, un corps, et le lien vers l'outil. « vide » : la
@@ -498,59 +464,95 @@
   function carteBudget() {
     var s = lire("luxguide.budget.v1");
     var outil = ["#budget", "Voir le calcul"];
-    var e = objet(s) ? etatBudget(s) : null;
-    var rien = !e || (!(nombre(e.brut1) > 0) && !(nombre(e.brut2) > 0) && !saisi(e.loyer) && !Object.keys(e.lignes).length);
+    var e = objet(s) ? saisiesBudget(s) : null;
+    var rien = !e || (!(nombre(e.brut1) > 0) && !(nombre(e.brut2) > 0) && !saisi(e.loyer) && !e.lignes);
     if (rien) {
       return carte("budget", "Mon budget",
         [p("Votre salaire brut, la commune, le loyer retenu et vos dépenses du mois, avec le reste à vivre qui en sort.")],
         ["#budget", "Ouvrir Mon budget"], true);
     }
-    var corps = [], r = budgetRecalcule(e);
-    if (r && !r.attendre) {
-      corps.push(p(eur(r.reste), "ds-chiffre" + (r.reste < 0 ? " neg" : "")));
-      corps.push(p((r.origine === "manque" ? "de reste avant loyer" : "de reste à vivre") +
-        " par mois, recalculé à l'instant par le moteur du simulateur, comme dans l'outil.", "ds-sous"));
-    } else if (r && r.attendre) {
+    // Quatre cas. « fait » : l'outil a rendu son calcul. « attente » : il lui
+    // manque encore son module ou la base des communes, la carte se réécrira.
+    // « sans » : pas de salaire, l'outil n'affiche lui-même aucun reste.
+    // « echec » : l'outil n'a pas pu calculer. Hors de « fait », aucun chiffre
+    // calculé n'est écrit : jamais un autre nombre que celui de l'outil.
+    var B = window.BUDGET, r = null, cas;
+    if (!B || typeof B.calculer !== "function") { cas = budgetAbandonne ? "echec" : "attente"; attendreBudget(); }
+    else if (!B.pret()) { cas = budgetAbandonne ? "echec" : "attente"; attendreBudget(); }
+    else {
+      try { r = B.calculer(s); } catch (err) { r = null; }
+      cas = !r ? "echec" : r.salaire && isFinite(r.reste) ? "fait" : r.salaire ? "echec" : "sans";
+    }
+    var corps = [];
+    if (cas === "fait") {
+      var pr = p(eur(r.reste), "ds-chiffre" + (r.reste < 0 ? " neg" : ""));
+      pr.id = "ds-reste";
+      pr.setAttribute("data-v", r.reste.toFixed(2));
+      corps.push(pr);
+      corps.push(p((r.origineLoyer === "manque" ? "de reste avant loyer" : "de reste à vivre") +
+        " par mois : c'est le chiffre de Mon budget, calculé à l'instant par l'outil lui-même.", "ds-sous"));
+    } else if (cas === "attente") {
       corps.push(p("Reste à vivre : calcul en cours…", "ds-sous ds-attente"));
-      chargerCommunes();
     }
     var dl = el("dl", "ds-dl");
     var mois = e.mois === 13 ? "13 mois" : "12 mois";
     if (nombre(e.brut1) > 0) ligne(dl, "Salaire brut", eur(e.brut1) + " par mois, sur " + mois);
     if (nombre(e.brut2) > 0) ligne(dl, "Brut du conjoint", eur(e.brut2) + " par mois");
     ligne(dl, "Classe d'impôt", e.classe.replace("classe", "classe ") + (e.mono ? ", parent seul" : ""));
-    if (r && !r.attendre) ligne(dl, r.deux ? "Net du ménage" : "Net sur la paie", eur(r.net) + " par mois");
-    ligne(dl, "Commune", court(r && r.commune ? r.commune : e.commune, 60));
-    if (r && !r.attendre) {
-      ligne(dl, "Loyer retenu", r.origine === "saisi" ? eur(r.loyer) + ", votre saisie"
-        : r.origine === "annonce" ? eur(r.loyer) + ", loyer moyen annoncé de la commune"
-        : r.origine === "vide" ? "aucun, logé sans loyer" : "aucun : pas de loyer publié pour cette commune");
-      if (r.allocations > 0) ligne(dl, "Allocations familiales", eur(r.allocations) + ", " + pluriel(e.enfants, "enfant", "enfants"));
-      if (nombre(e.revenus) > 0) ligne(dl, "Autres revenus nets", eur(e.revenus));
-      ligne(dl, "Dépenses saisies", r.nbDepenses ? eur(r.depenses) + ", sur " + pluriel(r.nbDepenses, "ligne", "lignes") : "aucune");
+    if (cas === "fait") {
+      var dn = ligne(dl, r.deux ? "Net du ménage" : "Net sur la paie", eur(r.net) + " par mois");
+      dn.id = "ds-net";
+      dn.setAttribute("data-v", r.net.toFixed(2));
+      ligne(dl, "Commune", court(r.commune, 60));
+      var dy = ligne(dl, "Loyer retenu", r.origineLoyer === "saisi" ? eur(r.loyer) + ", votre saisie"
+        : r.origineLoyer === "annonce" ? eur(r.loyer) + ", loyer moyen annoncé de la commune"
+        : r.origineLoyer === "vide" ? "aucun, logé sans loyer" : "aucun : pas de loyer publié pour cette commune");
+      dy.id = "ds-loyer";
+      dy.setAttribute("data-v", r.loyer.toFixed(2));
+      dy.setAttribute("data-origine", r.origineLoyer);
+      if (r.allocations > 0) ligne(dl, "Allocations familiales", eur(r.allocations) + ", " + pluriel(r.enfants, "enfant", "enfants"));
+      r.revenus.forEach(function (x) { if (x.cle === "revenus") ligne(dl, "Autres revenus nets", eur(x.v)); });
+      var dd = ligne(dl, "Dépenses comptées", r.postes.length ? eur(r.depenses) + ", sur " + pluriel(r.postes.length, "ligne", "lignes") : "aucune");
+      dd.id = "ds-depenses";
+      dd.setAttribute("data-v", r.depenses.toFixed(2));
+      dd.setAttribute("data-n", String(r.postes.length));
     } else {
+      ligne(dl, "Commune", court(e.commune, 60));
       ligne(dl, "Loyer saisi", saisi(e.loyer) ? eur(e.loyer) : "aucun");
-      ligne(dl, "Dépenses saisies", pluriel(Object.keys(e.lignes).length, "ligne", "lignes"));
+      if (e.enfants > 0) ligne(dl, "Enfants", String(e.enfants));
+      if (nombre(e.revenus) > 0) ligne(dl, "Autres revenus nets", eur(e.revenus));
+      ligne(dl, "Dépenses saisies", pluriel(e.lignes, "ligne", "lignes"));
     }
     corps.push(dl);
-    if (!r) corps.push(p("Le reste à vivre se calcule dans l'outil : il n'est pas refait ici.", "ds-sous"));
+    if (cas === "sans") corps.push(p("Sans salaire saisi, Mon budget n'affiche pas de reste à vivre.", "ds-sous"));
+    if (cas === "echec") corps.push(p("Le reste à vivre se lit dans Mon budget : il n'a pas pu être calculé ici, et cette page ne le refait pas de son côté.", "ds-sous ds-echec"));
     return carte("budget", "Mon budget", corps, outil, false);
   }
 
-  // La base des communes ne sert ici qu'au loyer annoncé, quand aucun loyer
-  // n'est saisi. Elle n'est demandée que dans ce cas, une fois.
-  var communesDemandees = false;
-  function chargerCommunes() {
-    if (communesDemandees || window.COMMUNES) return;
-    communesDemandees = true;
-    var s = document.createElement("script");
-    s.src = KB_COMMUNES;
-    s.onload = function () { remplacerCarte("budget", carteBudget()); };
-    s.onerror = function () {
-      var z = document.querySelector("#" + PANEL + " .ds-attente");
-      if (z) z.textContent = "Le reste à vivre n'a pas pu être recalculé ici : la base des communes ne s'est pas chargée.";
-    };
-    document.head.appendChild(s);
+  // Les modules d'onglet arrivent en différé : Mon budget peut ne pas être là
+  // au premier dessin, ou ne pas avoir encore la base des communes. On
+  // l'attend, sans rien calculer en attendant, puis la carte est réécrite. Au
+  // bout de dix secondes sans lui, la carte le dit et garde les saisies.
+  var budgetAttendu = false, budgetAbandonne = false;
+  function attendreBudget() {
+    if (budgetAttendu || budgetAbandonne) return;
+    budgetAttendu = true;
+    var essais = 0;
+    function fini(ok) {
+      budgetAttendu = false;
+      if (!ok) budgetAbandonne = true;
+      remplacerCarte("budget", carteBudget());
+    }
+    function voir() {
+      var B = window.BUDGET;
+      if (B && typeof B.calculer === "function") {
+        if (B.pret()) { fini(true); return; }
+        if (typeof B.preparer === "function" && window.SIM) { B.preparer(function (ok) { fini(ok && B.pret()); }); return; }
+      }
+      if (++essais > 40) { fini(false); return; }
+      window.setTimeout(voir, 250);
+    }
+    voir();
   }
 
   function remplacerCarte(id, neuve) {
@@ -633,9 +635,13 @@
     var noms = [];
     if (objet(s) && Array.isArray(s.adresses)) s.adresses.forEach(function (a) { if (objet(a) && texte(a.nom)) noms.push(court(a.nom, 80)); });
     var repere = objet(s) && objet(s.repere) && texte(s.repere.nom) ? s.repere.nom : null;
-    if (!noms.length && !repere) {
+    // Le dernier lieu cherché dans « Bus, tram et train » : une adresse de
+    // plus que le visiteur a tapée, elle a sa place ici.
+    var cherche = lireBrut("luxguide.lignes.dst");
+    if (!texte(cherche) || !cherche.replace(/\s/g, "")) cherche = null;
+    if (!noms.length && !repere && !cherche) {
       return carte("adresses", "Mes adresses à comparer",
-        [p("Les adresses de logements que vous placez sur la carte pour les comparer, et votre lieu de travail s'il est indiqué.")],
+        [p("Les adresses de logements que vous placez sur la carte pour les comparer, votre lieu de travail s'il est indiqué, et le dernier lieu cherché dans Bus, tram et train.")],
         ["#carte", "Ouvrir Comparer des logements"], true);
     }
     var corps = [];
@@ -650,6 +656,13 @@
       r.appendChild(el("b", null, "Lieu de travail ou repère : "));
       r.appendChild(document.createTextNode(court(repere, 80)));
       corps.push(r);
+    }
+    if (cherche) {
+      var lc = el("p");
+      lc.setAttribute("data-cle", "luxguide.lignes.dst");
+      lc.appendChild(el("b", null, "Dernier lieu cherché dans Bus, tram et train : "));
+      lc.appendChild(document.createTextNode(court(cherche, 80)));
+      corps.push(lc);
     }
     return carte("adresses", "Mes adresses à comparer", corps, ["#carte", "Comparer ces adresses"], false);
   }
@@ -712,12 +725,56 @@
     var rec = lire("luxguide.palette.v1");
     if (Array.isArray(rec) && rec.length) { n++; ligne(dl, "Recherche", pluriel(rec.length, "résultat récent", "résultats récents")); }
     if (lireBrut("luxguide.rail.v1") === "1") { n++; ligne(dl, "Assistant", "ouvert en panneau sur le côté"); }
+    var age = lireBrut("luxguide.jeux.age");
+    if (age !== null && AGES[age]) { n++; ligne(dl, "Où jouer avec les enfants", "âge choisi : " + AGES[age]).setAttribute("data-cle", "luxguide.jeux.age"); }
+    var etape = lireBrut("luxguide.emprunt.etape.v1"), titre = etape === null ? null : titreEtape(etape);
+    if (titre) { n++; ligne(dl, "Capacité d'emprunt", "arrêté à l'étape « " + titre + " »").setAttribute("data-cle", "luxguide.emprunt.etape.v1"); }
     if (!n) {
       return carte("reglages", "Mes réglages",
-        [p("Le thème choisi, votre tableau du comparateur, les fiches ou les paramètres de calcul que vous auriez modifiés.")],
+        [p("Le thème choisi, votre tableau du comparateur, les fiches ou les paramètres de calcul que vous auriez modifiés, l'âge choisi pour les aires de jeux, l'étape où vous en êtes dans la capacité d'emprunt.")],
         ["#admin", "Ouvrir les paramètres"], true);
     }
     return carte("reglages", "Mes réglages", [dl], ["#admin", "Ouvrir les paramètres"], false);
+  }
+
+  // Les listes cochées dans les fiches guidées, et l'acte de vente de la page
+  // d'immatriculation. Les cases des fiches portent un nom par fiche et par
+  // liste (« guide:fiche:liste ») : elles sont relevées dans le navigateur.
+  function carteDocuments() {
+    var acte = lire("luxguide.acte.v1"), ca = compteActe(acte);
+    var coches = 0, parFiche = {};
+    try {
+      for (var i = 0; i < localStorage.length; i++) {
+        var k = localStorage.key(i);
+        if (!k || k.indexOf("guide:") !== 0) continue;
+        var v = json(localStorage.getItem(k)), n = 0;
+        if (objet(v)) Object.keys(v).forEach(function (x) { if (v[x] === true) n++; });
+        if (!n) continue;
+        coches += n;
+        var id = k.split(":")[1] || "";
+        parFiche[id] = (parFiche[id] || 0) + n;
+      }
+    } catch (e) { /* stockage indisponible : rien à relever */ }
+    if (!coches && !ca.champs && !ca.pieces) {
+      return carte("documents", "Mes listes et mes documents",
+        [p("Les cases que vous cochez dans les listes à préparer des fiches, et l'acte de vente que vous remplissez sur la page Documents d'immatriculation.")],
+        ["immatriculation/", "Ouvrir les documents d'immatriculation"], true);
+    }
+    var dl = el("dl", "ds-dl");
+    Object.keys(parFiche).forEach(function (id) {
+      var f = ficheDe(id);
+      ligne(dl, f ? "Fiche « " + court(f.titre, 60) + " »" : "Une fiche", pluriel(parFiche[id], "case cochée", "cases cochées") + " dans ses listes à préparer");
+    });
+    if (ca.champs || ca.pieces) {
+      ligne(dl, "Acte de vente d'un véhicule", pluriel(ca.champs, "champ rempli", "champs remplis") + ", " +
+        pluriel(ca.pieces, "pièce cochée", "pièces cochées")).setAttribute("data-cle", "luxguide.acte.v1");
+      var vehicule = [acte["ve-marque"], acte["ve-modele"]].filter(function (x) { return texte(x) && x; }).map(function (x) { return court(x, 40); }).join(" ");
+      if (vehicule) ligne(dl, "Véhicule", vehicule);
+    }
+    var corps = [dl];
+    if (coches) corps.push(p("Les cases cochées dans les fiches restent dans ce navigateur : elles n'entrent pas dans le fichier du dossier.", "ds-sous"));
+    return carte("documents", "Mes listes et mes documents", corps,
+      ca.champs || ca.pieces ? ["immatriculation/", "Rouvrir l'acte de vente"] : ["#fiches", "Ouvrir les fiches"], false);
   }
 
   function resume() {
@@ -725,7 +782,7 @@
     if (!z) return;
     z.textContent = "";
     [carteParcours, carteProfil, carteChemin, carteBudget, carteTrouver, carteSelection,
-     cartePortrait, carteAdresses, carteSimulateur, carteReglages].forEach(function (f) {
+     cartePortrait, carteAdresses, carteSimulateur, carteDocuments, carteReglages].forEach(function (f) {
       var c;
       // Une valeur abîmée dans le stockage ne doit pas emporter la page.
       try { c = f(); } catch (e) { c = null; }
@@ -754,20 +811,31 @@
     z.appendChild(ul);
     var jamais = el("p");
     jamais.appendChild(el("b", null, "Jamais dans le fichier. "));
-    // Ce que le site garde hors de « Mes données » : relevé dans le
-    // navigateur, pas recopié d'une liste qui vieillirait.
+    // Ce que le site garde hors du fichier. Deux sources, aucune recopiée
+    // ici : les familles de clés que « Mes données » déclare à part
+    // (window.UI.stockageFamilles), et un relevé du navigateur, qui nommerait
+    // une clé du site que personne n'aurait déclarée. Ce relevé doit rester
+    // vide : s'il ne l'est pas, c'est un oubli à corriger dans ui.js.
+    var familles = window.UI && typeof window.UI.stockageFamilles === "function" ? window.UI.stockageFamilles() : [];
     var hors = [];
     try {
       for (var i = 0; i < localStorage.length; i++) {
         var k = localStorage.key(i);
-        if (k && k.indexOf("luxguide.") === 0 && !inv.gardees.some(function (s) { return s[0] === k; })) hors.push(k);
+        if (!k || k.indexOf("luxguide.") !== 0) continue;
+        if (inv.gardees.some(function (s) { return s[0] === k; }) || inv.exclues.some(function (s) { return s[0] === k; })) continue;
+        if (familles.some(function (f) { return k.indexOf(f[0]) === 0; })) continue;
+        hors.push(k);
       }
     } catch (e) { /* stockage indisponible : rien à relever */ }
+    function minuscule(t) { return t.charAt(0).toLowerCase() + t.slice(1); }
     jamais.appendChild(document.createTextNode(
       "Le site n'enregistre ni mot de passe ni clé d'accès : l'assistant n'en demande pas. Si une clé venait à être enregistrée un jour, elle resterait hors du fichier. " +
-      "N'y entre que ce que liste « Mes données » : les caches techniques, qui se reconstruisent seuls, et quelques réglages d'affichage mineurs restent dehors." +
-      (hors.length ? " Dans ce navigateur, en ce moment : " + hors.sort().slice(0, 12).map(function (k) { return court(k, 48); }).join(", ") + "." : "") +
+      "N'y entre que la liste ci-dessus, la même que celle de « Mes données »." +
+      (familles.length ? " Restent dehors, parce qu'ils ne portent pas un nom fixe ou ne durent que le temps de l'onglet : " +
+        familles.map(function (f) { return minuscule(String(f[1])); }).join(" ; ") + ". « Effacer toutes mes données » les efface aussi." : "") +
+      (hors.length ? " Relevé dans ce navigateur, hors de toute liste : " + hors.sort().slice(0, 12).map(function (k) { return court(k, 48); }).join(", ") + "." : "") +
       (inv.exclues.length ? " Écarté aussi, par précaution : " + inv.exclues.map(function (s) { return s[1]; }).join(", ") + "." : "")));
+    if (hors.length) jamais.setAttribute("data-hors", String(hors.length));
     z.appendChild(jamais);
   }
 
@@ -879,6 +947,12 @@
       return null;
     },
     "luxguide.kb.v1": function (v) {
+      // La vérification des paramètres (ui.js), la même que pour un fichier
+      // importé là-bas : une seule règle pour la base de connaissances.
+      if (window.UI && typeof window.UI.validerKB === "function") {
+        var vu = window.UI.validerKB(v);
+        return vu.erreur ? (vu.quoi || "fiches") : null;
+      }
       if (!tous(v.fiches, function (f) { return objet(f) && texte(f.id) && texte(f.titre); }) || !v.fiches.length) return "fiches";
       if (!tous(v.faq, objet)) return "questions";
       if (!tous(v.timeline, function (t) { return objet(t) && texte(t.phase) && Array.isArray(t.items); })) return "parcours";
@@ -901,7 +975,15 @@
       return v.vus === undefined || objet(v.vus) ? null : "étapes";
     },
     "luxguide.palette.v1": function (v) { return tous(v, objet) && v.length <= 50 ? null : "résultats"; },
-    "luxguide.selection.v1": function (v) { return tous(v, texte) && v.length <= 5 ? null : "communes"; }
+    "luxguide.selection.v1": function (v) { return tous(v, texte) && v.length <= 5 ? null : "communes"; },
+    // Les champs de l'acte : des textes courts et des cases, sous les noms
+    // que porte la page (« v-nom », « p-certificat »).
+    "luxguide.acte.v1": function (v) {
+      var k = Object.keys(v);
+      return k.length <= 80 && k.every(function (c) {
+        return /^[a-z]{1,4}-[a-z]{1,20}$/.test(c) && (typeof v[c] === "boolean" || (texte(v[c]) && v[c].length <= 400));
+      }) ? null : "champs";
+    }
   };
 
   function refus(pourquoi) { return { erreur: pourquoi }; }
@@ -934,7 +1016,7 @@
         if (t.indexOf(brut) === -1) erreur = "Dans ce dossier, « " + nom + " » porte une valeur inconnue. Le fichier a été modifié ou abîmé : rien n'a été écrit.";
       } else if (t === "entier") {
         if (!/^\d{1,5}$/.test(brut)) erreur = "Dans ce dossier, « " + nom + " » n'est pas un nombre. Le fichier a été modifié ou abîmé : rien n'a été écrit.";
-      } else if (t === "objet" || t === "liste" || /^\s*[\[{]/.test(brut)) {
+      } else if (t === "objet" || t === "liste" || (t !== "texte" && /^\s*[\[{]/.test(brut))) {
         var v;
         try { v = JSON.parse(brut); } catch (e) { erreur = "Dans ce dossier, « " + nom + " » n'est pas lisible. Le fichier a été modifié ou abîmé : rien n'a été écrit."; return; }
         if ((t === "objet" && !objet(v)) || (t === "liste" && !Array.isArray(v))) {
@@ -948,6 +1030,7 @@
         // au caractère près.
         if (compte.n !== avant) ecrit = JSON.stringify(propre);
       } else {
+        if (t === "texte" && brut.length > 300) { erreur = "Dans ce dossier, « " + nom + " » est anormalement long. Le fichier a été modifié ou abîmé : rien n'a été écrit."; return; }
         var c2 = { n: 0 };
         ecrit = texteSur(brut, c2);
         compte.n += c2.n;
