@@ -90,3 +90,19 @@ Les textes de `index.html` qui annoncent « paramètres sociaux 2026 » sont à 
 ### Contrôles
 
 `node --check` sur les fichiers modifiés, forme des fiches comparée à la version précédente, puis une passe Playwright en 1280 et 390 px : onze fiches, la FAQ et la rubrique des avantages s'ouvrent sans erreur ni débordement.
+
+### Erratum du 24-12-2026, après ouverture des pages
+
+Le réseau de la session a ensuite laissé passer les sites officiels. Relues à la page même : CAE (allocations, salaire minimum), CNAP, gouvernement (Bëllegen Akt, énergie, classe unique).
+
+**Les montants des allocations familiales tirés des extraits étaient faux** et ont été en ligne quelques heures. La page de la CAE du 18 décembre 2026 donne :
+
+| Prestation | Écrit d'abord | Page de la CAE |
+|---|---|---|
+| Moins de 6 ans | 360,04 € | 361,18 € |
+| De 6 à 11 ans | 383,85 € | 384,99 € (361,18 + 23,81) |
+| 12 ans et plus | 434,48 € | 435,99 € (361,18 + 74,81) |
+| Rentrée, dès 6 ans | 175 € | 179,40 € |
+| Rentrée, dès 12 ans | 325 € | 333,19 € |
+
+Les autres valeurs relues concordent. Leçon : un extrait de recherche ne suffit pas pour écrire un montant.
