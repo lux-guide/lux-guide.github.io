@@ -563,6 +563,10 @@
     if (vieille && vieille.parentNode) vieille.parentNode.replaceChild(neuve, vieille);
   }
 
+  // « Gare » est le nom du quartier dans la base des trajets : seul, il ne dit
+  // pas laquelle. Même écriture que dans trouver.js.
+  function lieuTravail(nom) { return nom === "Gare" ? "Gare de Luxembourg" : court(nom, 60); }
+
   function carteTrouver() {
     var s = lire("luxguide.trouver.v1");
     if (!objet(s)) {
@@ -573,7 +577,9 @@
     var dl = el("dl", "ds-dl");
     ligne(dl, "Projet", PROJETS[s.projet] || "non précisé");
     ligne(dl, "Budget maximum", s.budget > 0 ? eur(s.budget) + (s.ecarter === false ? "" : ", les communes au-dessus sont écartées") : "aucun");
-    if (texte(s.travail) && s.travail) ligne(dl, "Lieu de travail", court(s.travail, 60));
+    if (texte(s.travail) && s.travail) ligne(dl, "Lieu de travail", lieuTravail(s.travail));
+    // Le second lieu n'existe que dans les sauvegardes récentes.
+    if (texte(s.travail2) && s.travail2) ligne(dl, "Second lieu de travail", lieuTravail(s.travail2));
     var corps = [dl], rangs = [3, 2, 1], aucun = true;
     var ul = el("ul", "ds-liste");
     rangs.forEach(function (poids) {

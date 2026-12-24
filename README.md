@@ -541,6 +541,13 @@ minutes » écarte les communes plus lointaines ou sans trajet et dit combien il
 carte peut se colorer par temps de trajet, en cinq classes d'un quart d'heure plus des hachures
 pour « aucun trajet trouvé ».
 
+Le lieu de travail est une commune ou l'un des quartiers que `cartes/trajets_kb.js` connaît comme
+destination (Kirchberg, Gare, Gasperich ; la liste est lue dans la base). Un **second lieu de
+travail** est facultatif (`travail2` dans `luxguide.trouver.v1`, absent des anciennes sauvegardes,
+qui se relisent telles quelles) : le critère et le filtre portent alors sur le plus long des deux
+trajets, la ligne dit lequel, et la ligne dépliée donne les deux. Une commune sans trajet vers un
+seul des deux lieux est rangée parmi les « sans trajet » : rien n'est estimé.
+
 ## Comprendre une commune
 
 Le site a quarante-huit chiffres par commune, mais un chiffre seul ne dit rien à qui arrive.
