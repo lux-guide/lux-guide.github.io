@@ -1,4 +1,4 @@
-// Accueil, bloc « Par où commencer ? » : quatre situations, et pour chacune un
+// Accueil, bloc « Par où commencer ? » : cinq situations, et pour chacune un
 // chemin de quelques étapes dans l'ordre.
 //
 // L'accueil présentait quatorze outils d'un coup. Qui arrive ne sait pas
@@ -79,6 +79,20 @@
         texte: "La déduction de la prévoyance-vieillesse et des autres postes, calculée sur votre situation. La rubrique vit dans sa propre page." },
       { panneau: "comparateur", titre: "Comparer mes contrats",
         texte: "Des contrats d'assurance habitation lus intégralement, sinistre par sinistre, clause citée, et des démonstrations sur l'auto, le mobile et l'électricité." }
+    ] },
+    // En dernier : l'ordre des quatre autres est celui de #accueil/chemin/1 à
+    // 4, une adresse déjà copiée doit garder son sens.
+    { id: "frontalier", icone: "frontiere", phrase: "Je travaille ici et j'habite de l'autre côté", pas: [
+      { fiche: "frontalier", titre: "Voir ce que la frontière change",
+        texte: "L'impôt, la classe d'un couple marié, les deux plafonds de télétravail, les soins et l'école : ce qui suit le travail et ce qui suit la résidence." },
+      { panneau: "simulateur", titre: "Calculer le salaire net",
+        texte: "Le net mensuel à partir du brut annuel, et sous le résultat ce qui ne vaut pas pour un non-résident." },
+      { panneau: "cartes", titre: "Regarder les communes voisines",
+        texte: "Choisissez le territoire « Zone frontalière d'un voisin » : temps de route, revenus et logement, en France, en Belgique et en Allemagne." },
+      { fiche: "transport", titre: "Savoir où s'arrête la gratuité",
+        texte: "Les transports publics sont gratuits au Luxembourg, y compris pour un frontalier, sur la partie luxembourgeoise du trajet." },
+      { fiche: "chomage", titre: "Savoir qui indemnise le chômage",
+        texte: "Un frontalier licencié s'adresse à son pays de résidence, avec le formulaire U1 établi ici." }
     ] }
   ];
 
@@ -87,6 +101,7 @@
     valise: '<rect x="3.5" y="7.5" width="17" height="12" rx="2.2"/><path d="M9 7.5V5.6A1.6 1.6 0 0 1 10.6 4h2.8A1.6 1.6 0 0 1 15 5.6v1.9M3.5 12.5h17"/>',
     maison: '<path d="M4 11.2 12 4.5l8 6.7"/><path d="M6.2 9.8V19.5h11.6V9.8"/><path d="M10.2 19.5v-5h3.6v5"/>',
     pieces: '<ellipse cx="12" cy="6.8" rx="6.5" ry="2.8"/><path d="M5.5 6.8v5.1c0 1.55 2.9 2.8 6.5 2.8s6.5-1.25 6.5-2.8V6.8"/><path d="M5.5 11.9V17c0 1.55 2.9 2.8 6.5 2.8s6.5-1.25 6.5-2.8v-5.1"/>',
+    frontiere: '<path d="M12 3.5v3M12 10.5v3M12 17.5v3"/><path d="M4 9h13.5M14.5 6l3 3-3 3M20 15.5H6.5M9.5 12.5l-3 3 3 3"/>',
     ciseaux: '<path d="M19 5 5 19"/><circle cx="7" cy="7" r="2.4"/><circle cx="17" cy="17" r="2.4"/>'
   };
   var COCHE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5.5 12.5 4.2 4.2 8.8-9.4"/></svg>';
@@ -110,7 +125,7 @@
     ".ch-carte{--t:var(--accent);position:relative;display:flex;align-items:center;gap:14px;width:100%;min-height:68px;padding:14px 16px;",
     "text-align:left;font:inherit;color:var(--text);cursor:pointer;background:var(--surface);border:1px solid var(--border);",
     "border-radius:var(--r-m);box-shadow:var(--ombre-s);transition:transform .25s cubic-bezier(.2,.7,.25,1),box-shadow .25s,border-color .25s}",
-    ".ch-carte:nth-child(2){--t:var(--accent-2)}.ch-carte:nth-child(3){--t:var(--accent-3)}.ch-carte:nth-child(4){--t:var(--ok)}",
+    ".ch-carte:nth-child(2){--t:var(--accent-2)}.ch-carte:nth-child(3){--t:var(--accent-3)}.ch-carte:nth-child(4){--t:var(--ok)}.ch-carte:nth-child(5){--t:var(--accent)}",
     ".ch-carte:hover{transform:translateY(-3px);box-shadow:var(--ombre-m);border-color:color-mix(in srgb,var(--t) 50%,var(--border))}",
     ".ch-carte:focus-visible,.ch-lien:focus-visible,.ch-btn:focus-visible,.ch-aussi:focus-visible{outline:2px solid var(--accent);outline-offset:3px}",
     ".ch-titre:focus{outline:none}",
@@ -125,7 +140,7 @@
 
     ".ch-chemin{--t:var(--accent);background:var(--surface);border:1px solid var(--border);border-radius:var(--r-l);",
     "box-shadow:var(--ombre-s);padding:20px 18px 6px;animation:ch-entree .35s cubic-bezier(.2,.7,.25,1)}",
-    ".ch-chemin.t2{--t:var(--accent-2)}.ch-chemin.t3{--t:var(--accent-3)}.ch-chemin.t4{--t:var(--ok)}",
+    ".ch-chemin.t2{--t:var(--accent-2)}.ch-chemin.t3{--t:var(--accent-3)}.ch-chemin.t4{--t:var(--ok)}.ch-chemin.t5{--t:var(--accent)}",
     ".ch-cartes + .ch-chemin{margin-top:16px}",
     "@keyframes ch-entree{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}",
     ".ch-haut{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;padding-bottom:18px;margin-bottom:20px;border-bottom:1px solid var(--border)}",
@@ -182,12 +197,18 @@
     ".ch-cartes{grid-template-columns:1fr 1fr;gap:16px}",
     ".ch-carte{flex-direction:column;align-items:flex-start;gap:16px;min-height:176px;padding:20px 20px 18px}",
     ".ch-phrase{font-size:22px}",
+    // La cinquième carte, seule sur sa rangée, la prend entière et se couche :
+    // une demi-rangée vide se lisait comme un oubli.
+    ".ch-carte:last-child:nth-child(odd){grid-column:1/-1;flex-direction:row;align-items:center;min-height:84px}",
+    ".ch-carte:last-child:nth-child(odd) .ch-pied{width:auto;margin:0}",
     ".ch-pied{margin-top:auto;width:100%;justify-content:space-between}",
     ".ch-chemin{padding:24px 26px 8px}",
     "}",
     "@container (min-width:980px){",
-    ".ch-cartes{grid-template-columns:repeat(4,1fr)}",
-    ".ch-carte{min-height:190px}",
+    ".ch-cartes{grid-template-columns:repeat(5,1fr);gap:14px}",
+    ".ch-carte,.ch-carte:last-child:nth-child(odd){grid-column:auto;flex-direction:column;align-items:flex-start;min-height:206px;padding:18px 17px 16px}",
+    ".ch-carte:last-child:nth-child(odd) .ch-pied{width:100%;margin-top:auto}",
+    ".ch-phrase{font-size:20px}",
     ".ch-chemin{padding:26px 30px 28px}",
     // Le chemin à l'horizontale : le trait relie les pastilles de gauche à droite.
     ".ch-pas{grid-template-columns:repeat(var(--n),minmax(0,1fr))}",

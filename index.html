@@ -79,7 +79,7 @@
     </div>
     <div class="grid" id="accueil-resultats"></div>
 
-    <!-- « Par où commencer ? » : quatre situations, chacune son chemin de
+    <!-- « Par où commencer ? » : cinq situations, chacune son chemin de
          quelques étapes. Écrit par app/chemins.js. -->
     <div id="accueil-chemins"></div>
 
@@ -260,6 +260,17 @@
       en classe 2 (le taux moyen mondial s'applique à la déclaration), déductions réelles supérieures
       aux forfaits, avantages en nature, crédits d'impôt. Plus la situation s'écarte du cas simple
       (un seul salaire, pas d'autre revenu), plus l'écart peut être grand.
+    </div>
+
+    <!-- Le calcul est celui d'un résident. Ce qui change pour un non-résident
+         tient en trois règles, lues sur la page de l'administration. -->
+    <div class="notice small" id="s-frontalier">
+      <strong>Vous habitez en France, en Belgique ou en Allemagne&nbsp;?</strong>
+      Un couple marié non résident est rangé d'office en classe 1 ; la classe 2 et le crédit d'impôt monoparental
+      demandent l'assimilation fiscale aux résidents. Et ce net suppose un salaire imposé en entier au Luxembourg :
+      dans le secteur privé, c'est le cas jusqu'à 34 jours par an travaillés hors du pays, télétravail compris.
+      <a href="#fiche/frontalier">Lire la fiche du frontalier</a> ·
+      <a href="https://impotsdirects.public.lu/fr/support/foire-aux-questions/faq-fr/non-residents.html" target="_blank" rel="noopener">Source : Administration des contributions directes</a>, page lue le 24 décembre 2026.
     </div>
 
     <!-- Le simulateur s'arrêtait au net, sans dire où aller ensuite : la suite
@@ -1108,7 +1119,7 @@
 
 <script src="app/bareme.js?v=40"></script>
 <script src="app/fiches/vehicule.js?v=3"></script>
-<script src="app/kb.js?v=47"></script>
+<script src="app/kb.js?v=48"></script>
 <script src="app/guide.js?v=2"></script>
 <script src="app/simulateur.js?v=42"></script>
 <script src="app/annee.js?v=1"></script>
@@ -1125,7 +1136,7 @@
 <script src="app/visuels.js?v=4"></script>
 <!-- Avant ui.js et hors du chargeur différé : le bloc « Par où commencer ? »
      est le deuxième écran de l'accueil, il doit être là au premier affichage. -->
-<script src="app/chemins.js?v=1"></script>
+<script src="app/chemins.js?v=2"></script>
 <script src="app/ui.js?v=62"></script>
 <!-- Les modules d'onglet ne servent pas au premier affichage de l'accueil :
      ils arrivent juste après, dans l'ordre, sans retenir la page. Une adresse
@@ -1148,6 +1159,6 @@
 })();
 </script>
 <!-- La recherche reste chargée d'emblée : son bouton et son raccourci doivent répondre à la première frappe. -->
-<script src="app/palette.js?v=7"></script>
+<script src="app/palette.js?v=8"></script>
 </body>
 </html>
