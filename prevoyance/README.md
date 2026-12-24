@@ -248,7 +248,7 @@ Ce que la vérification a donné, en plus des sources :
 
 1. **Le plafond de l'article 111 et celui de l'épargne-logement sont majorés de leur propre montant par enfant.** Le site demandait le nombre d'enfants et n'en faisait rien pour ces deux postes. À 35 ans avec deux enfants, l'épargne-logement passe de 1 344 à 4 032 €. Ils sont aussi majorés pour un conjoint imposé collectivement, que ce site ne demande pas : la condition le dit, le calcul ne le suppose pas.
 2. **Une fourchette a été retirée.** Les intérêts hypothécaires étaient annoncés « de 2 000 à 4 000 € » sans source vérifiée. La piste reste, le montant part.
-3. **Un communiqué de janvier 2026 annonce le passage de l'épargne-logement à 900 et 1 500 €.** La page de l'Administration porte toujours 672 et 1 344, et la page « nouveautés 2026 » du gouvernement ne mentionne pas cette mesure. On publie ce que la source établit, pas ce qu'une annonce laisse prévoir.
+3. **Un communiqué de janvier 2026 annonce le passage de l'épargne-logement à 900 et 1 500 €.** La page de l'Administration porte toujours 672 et 1 344, et la page « nouveautés 2026 » du gouvernement ne mentionne pas cette mesure. On publie ce que la source établit, pas ce qu'une annonce laisse prévoir. **Suite, 24 décembre 2026** : la loi du 18 novembre 2026 (Mémorial A562) fixe 1 344 € à tout âge à partir de l'année d'imposition 2027. La page a un choix 2026 ou 2027, réglé d'office sur la date du jour.
 
 ### Une contradiction publiée
 

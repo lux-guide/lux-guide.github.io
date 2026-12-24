@@ -86,6 +86,8 @@ window.PREVOYANCE = (function () {
         u: "https://impotsdirects.public.lu/fr/az/c/cotis_prim.html" },
       { t: "Administration des contributions directes, cotisations d'épargne-logement",
         u: "https://impotsdirects.public.lu/fr/az/c/cotis-epargne-logement.html" },
+      { t: "Legilux, loi du 18 novembre 2026, épargne-logement à partir de 2027",
+        u: "https://legilux.public.lu/eli/etat/leg/loi/2026/11/18/a562/jo" },
       { t: "Administration des contributions directes, prime unique",
         u: "https://impotsdirects.public.lu/fr/az/p/prime_uniq.html" }
     ]
@@ -124,7 +126,19 @@ window.PREVOYANCE = (function () {
     return base * (1 + Math.max(0, enfants || 0));
   }
 
-  function plafondEpargneLogement(age) {
+  // Les deux annees que cette page connait. Seule l'epargne-logement change en
+  // 2027 : la loi du 18 novembre 2026 (Memorial A562) supprime la condition
+  // d'age. Le 1er janvier decide, l'annee se passe en argument pour les tests et
+  // pour qui prepare la suite.
+  var ANNEES = [2026, 2027];
+
+  function anneePour(date) {
+    var a = (date ? new Date(date) : new Date()).getFullYear();
+    return Math.max(ANNEES[0], Math.min(ANNEES[ANNEES.length - 1], a));
+  }
+
+  function plafondEpargneLogement(age, annee) {
+    if ((annee || anneePour()) >= 2027) return 1344;
     return (age >= 18 && age <= 40) ? 1344 : 672;
   }
 
@@ -138,10 +152,12 @@ window.PREVOYANCE = (function () {
 
   // Entree : quatre faits, et pas un de plus.
   //   { age, enfants, pret, imposeLuxembourg }
+  // L'annee se passe a cote : c'est celle des regles, pas un fait de la personne.
   // L'age peut ne pas etre connu, et ce n'est pas un cas degrade : c'est
   // l'etat de depart. Un site pour tout le monde ne commence pas par supposer
   // un age, il commence par ce qui vaut pour tout le monde.
-  function simuler(e) {
+  function simuler(e, anneeChoisie) {
+    var annee = ANNEES.indexOf(Number(anneeChoisie)) !== -1 ? Number(anneeChoisie) : anneePour();
     var age = null;
     if (e.age !== null && e.age !== undefined && e.age !== "") {
       age = Math.max(TABLE.bornes.ageMin, Math.min(TABLE.bornes.ageMax, Number(e.age) || 0));
@@ -152,6 +168,7 @@ window.PREVOYANCE = (function () {
 
     var out = {
       entree: { age: age, enfants: enfants, pret: pret, imposeLuxembourg: impose },
+      annee: annee,
       lignes: [], pistes: [], refus: [],
       totalAnnuel: 0, totalPonctuel: 0,
       hypotheses: [], sources: TABLE.sources
@@ -195,18 +212,21 @@ window.PREVOYANCE = (function () {
     // Epargne-logement. Son plafond double avant 41 ans : sans age, il n'y a
     // pas de montant a afficher, seulement un montant a calculer. Choisir
     // l'une des deux valeurs reviendrait a supposer un age.
-    if (age === null) {
+    // A partir de 2027 l'age ne compte plus : le montant est le meme pour tous.
+    if (age === null && annee < 2027) {
       out.pistes.push({
         nom: "Épargne-logement",
         ordre: "de 672 à 1 344 € par an selon l'âge",
         manque: "votre âge : le plafond passe de 672 à 1 344 € de 18 à 40 ans accomplis"
       });
     } else {
-      var pelBase = plafondEpargneLogement(age);
+      var pelBase = plafondEpargneLogement(age, annee);
       out.lignes.push({
         nom: "Épargne-logement",
         plafond: parEnfant(pelBase, enfants), annuel: true,
-        calcul: (pelBase === 1344
+        calcul: (annee >= 2027
+          ? "Plafond de 1 344 € à tout âge à partir de l'année d'imposition 2027"
+          : pelBase === 1344
           ? "Plafond de 1 344 € de 18 à 40 ans accomplis"
           : "Plafond de 672 € au-delà de 40 ans")
           + (enfants > 0
@@ -312,6 +332,8 @@ window.PREVOYANCE = (function () {
   return {
     table: TABLE,
     simuler: simuler,
+    annees: ANNEES,
+    anneePour: anneePour,
     plafondSrd: plafondSrd,
     plafondEpargneLogement: plafondEpargneLogement,
     ageSortieEffectif: ageSortieEffectif

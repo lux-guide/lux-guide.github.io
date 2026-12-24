@@ -174,8 +174,22 @@
     } catch (e) { /* stockage indisponible : on garde la version d'origine */ }
     try {
       var p = localStorage.getItem(STORAGE_PARAMS);
-      if (p) window.SIM.setParams(JSON.parse(p));
+      if (p) poserParams(JSON.parse(p));
     } catch (e) { /* idem */ }
+  }
+
+  // Les paramètres modifiés, rangés par année : { "2027": { tauxPension: ... } }.
+  // Avant le 24 décembre 2026, tout le jeu était enregistré à plat, et c'était
+  // celui de 2026 : il reste appliqué à cette année-là. Son Bëllegen Akt de
+  // 40 000 euros y était recopié d'office, il ne masque pas la loi publiée depuis.
+  function poserParams(p) {
+    if (!p || typeof p !== "object") return;
+    if (p.ssmAnnuel !== undefined) {
+      if (p.bellegenAkt === 40000) delete p.bellegenAkt;
+      window.SIM.setParams(p, 2026);
+      return;
+    }
+    window.SIM.annees().forEach(function (a) { if (p[a]) window.SIM.setParams(p[a], a); });
   }
 
   function sauverKB() {
@@ -1349,7 +1363,7 @@
     ["Logement", ["choisir_commune", "recherche_logement", "bail", "lire_adresse", "emmenagement", "assurance_habitation", "energie", "logement_abordable", "achat", "frontalier"]],
     ["Travail", ["emploi", "contrat_travail", "conges", "independant", "chomage", "pension"]],
     ["Impots", ["impots_classes", "declaration_impot", "deductions", "interets", "conseil_fiscal", "impatries"]],
-    ["Finances", ["banque", "cout_vie"]],
+    ["Finances", ["banque", "cout_vie", "changements_2027"]],
     ["Sante", ["matricule", "sante_pratique", "assurance_sante", "maladie"]],
     ["Famille", ["couple", "conge_parental", "allocations", "garde", "ecole", "etudes"]],
     ["Mobilite", ["transport", "permis", "vehicule", "assurance_auto"]],
@@ -1957,7 +1971,7 @@
     var k = $("#s-kpis");
     k.innerHTML = "";
     // Le resultat change a chaque frappe : seul le net est dit, pas le tableau.
-    annoncer("Net mensuel estimé : " + eur(r.netMensuel), $("#panel-simulateur"));
+    annoncer("Net mensuel estimé : " + eur(r.netMensuel) + ", avec les règles de " + r.annee, $("#panel-simulateur"));
     [["Net mensuel estimé", eur(r.netMensuel), true],
      ["Net annuel", eur(r.netAnnuel), false],
      ["Impôt total", eur(r.impotTotal), false],
@@ -1992,10 +2006,16 @@
     // Les credits portes sur la fiche de paie, un par ligne quand il joue.
     if (r.cis > 0) lignes.push(["Crédit d'impôt pour salariés", "+ " + eur(r.cis)]);
     if (r.cico2 > 0) lignes.push(["Crédit d'impôt CO2", "+ " + eur(r.cico2)]);
-    if (r.cissm > 0) lignes.push(["Crédit d'impôt salaire social minimum", "+ " + eur(r.cissm)]);
+    // En 2027 le crédit change au 1er juillet : la ligne donne les deux
+    // montants du mois, le total de l'année les additionne.
+    if (r.cissm > 0) lignes.push(["Crédit d'impôt salaire social minimum" + (r.cissmMois1 !== r.cissmMois12
+      ? ", " + eur(r.cissmMois1) + " par mois jusqu'en juin, " + eur(r.cissmMois12) + " à partir de juillet" : ""), "+ " + eur(r.cissm)]);
     if (r.cim > 0) lignes.push(["Crédit d'impôt monoparental", "+ " + eur(r.cim)]);
     lignes.push(["Net annuel", eur(r.netAnnuel)]);
-    lignes.push(["Net sur " + r.mois + " mois", eur(r.netMensuel)]);
+    lignes.push(["Net sur " + r.mois + " mois" + (r.cissmMois1 !== r.cissmMois12 ? ", moyenne de l'année" : ""), eur(r.netMensuel)]);
+    // Hors du net : sept mois seulement, et plus rien en 2027.
+    if (r.cic > 0) lignes.push(["En plus de ce net, crédit d'impôt conjoncture, de juin à décembre 2026 seulement ("
+      + r.cicMois.toLocaleString("fr-FR", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + " € par mois)", "+ " + eur(r.cic)]);
     var tb = el("tbody");
     lignes.forEach(function (l) {
       var tr = el("tr");
@@ -2557,12 +2577,13 @@
   function rendreSourcesEmprunt() {
     var z = $("#e-sources");
     if (z.children.length) return;
-    z.appendChild(el("strong", null, "D'où viennent ces chiffres, vérifiés le 18 septembre 2026. "));
+    z.appendChild(el("strong", null, "D'où viennent ces chiffres, vérifiés le 18 septembre 2026 sauf mention contraire. "));
     z.appendChild(document.createTextNode(
       "Taux d'effort de 33 à 45 % : pratiques bancaires rapportées par myLIFE (BIL), mortgage.lu, carmoimmo.lu et switchr.lu, aucune "
-      + "n'ayant valeur de règle. Quotités : règlement CSSF 20-08 du 3 décembre 2020. Droits de 6 % et 1 %, Bëllegen Akt de 40 000 € : "
-      + "Administration de l'enregistrement, loi du 3 juillet 2025. Honoraires du notaire : barème par tranches des notaires, "
-      + "tarif des ventes de gré à gré, hors débours, que seul le décompte du notaire remplace. Aides : fiches Guichet.lu de février 2026 "
+      + "n'ayant valeur de règle. Quotités : règlement CSSF 20-08 du 3 décembre 2020. Droits de 6 % et 1 %, Bëllegen Akt de 45 000 € : "
+      + "Guichet.lu et loi du 18 décembre 2026, pour les actes signés depuis le 16 juillet 2026, lus le 24 décembre 2026. Honoraires du notaire : barème par tranches des notaires, "
+      + "tarif des ventes de gré à gré, hors débours, que seul le décompte du notaire remplace. Aides : fiches Guichet.lu de février 2026, "
+      + "dont les plafonds de revenu sont ceux de 2026, ceux de 2027 n'étant pas publiés au 24 décembre 2026, "
       + "et communiqué du gouvernement du 16 juillet 2026. Taux par défaut de 3,9 % : entre les taux fixes affichés en septembre 2026 "
       + "par la BIL (3,77 %), Spuerkeess (3,86 %), Raiffeisen (4,00 %) et BGL (4,16 %), relevés par switchr.lu. Pièces du dossier : "
       + "Spuerkeess et BIL. Rien ici ne remplace l'offre de la banque ni le décompte du notaire."));
@@ -2855,6 +2876,9 @@
   }
 
   function initSimulateur() {
+    // L'année change : tout ce qui sort du calcul est refait, l'accueil aussi,
+    // qui affiche le taux des cotisations.
+    document.addEventListener("sim:annee", function () { majSimulateur(); majEmprunt(); rendreAccueil(); });
     // Quatre sous-onglets : salaire net, capacite d'emprunt, classe d'impot,
     // et les simulateurs officiels que le guide ne refait pas.
     var vues = ["salaire", "emprunt", "classe", "officiels"];
@@ -5570,6 +5594,7 @@
       cisFin: "Crédit salarié, plus rien à partir de",
       cico2Plein: "Crédit CO2, montant plein",
       cissmMensuel: "Crédit salaire social minimum, par mois",
+      cissmMensuelS2: "Crédit salaire social minimum, par mois dès juillet",
       cissmBas: "Crédit SSM, brut mensuel minimum",
       cissmHaut: "Crédit SSM, plus rien à partir de",
       cimPlein: "Crédit monoparental, montant plein",
@@ -5585,28 +5610,42 @@
       subvMajorationEnfant: "Subvention d'intérêt, majoration par enfant",
       tvaLogementPlafond: "TVA logement, avantage maximal"
     };
-    var cont = $("#a-params");
-    cont.innerHTML = "";
-    var P = window.SIM.params();
-    Object.keys(libelles).forEach(function (k) {
-      var d = el("div");
-      var l = el("label", null, libelles[k]);
-      l.setAttribute("for", "p-" + k);
-      var i = el("input");
-      i.type = "number"; i.id = "p-" + k; i.step = "any"; i.value = P[k];
-      d.appendChild(l); d.appendChild(i); cont.appendChild(d);
-    });
+    // Une année n'a pas forcément toutes les lignes : le second montant du
+    // crédit salaire social minimum n'existe qu'en 2027.
+    function rendreParams() {
+      var cont = $("#a-params");
+      cont.innerHTML = "";
+      var P = window.SIM.params();
+      Object.keys(libelles).forEach(function (k) {
+        if (P[k] === undefined) return;
+        var d = el("div");
+        var l = el("label", null, libelles[k]);
+        l.setAttribute("for", "p-" + k);
+        var i = el("input");
+        i.type = "number"; i.id = "p-" + k; i.step = "any"; i.value = P[k];
+        d.appendChild(l); d.appendChild(i); cont.appendChild(d);
+      });
+    }
+    rendreParams();
+    document.addEventListener("sim:annee", rendreParams);
 
     $("#p-save").addEventListener("click", function () {
-      var patch = {};
+      // Seules les valeurs changées sont gardées, sous leur année : un jeu
+      // recopié en entier masquerait les corrections suivantes du site.
+      var patch = {}, P = window.SIM.params(), annee = window.SIM.annee(), garde = {};
       Object.keys(libelles).forEach(function (k) {
-        var v = Number($("#p-" + k).value);
-        if (!isNaN(v)) patch[k] = v;
+        var i = $("#p-" + k), v = i ? Number(i.value) : NaN;
+        if (!isNaN(v) && v !== P[k]) patch[k] = v;
       });
       window.SIM.setParams(patch);
-      try { localStorage.setItem(STORAGE_PARAMS, JSON.stringify(window.SIM.params())); } catch (e) {}
+      try {
+        garde = JSON.parse(localStorage.getItem(STORAGE_PARAMS) || "{}") || {};
+        if (garde.ssmAnnuel !== undefined) garde = { "2026": garde };
+        garde[annee] = Object.assign(garde[annee] || {}, patch);
+        localStorage.setItem(STORAGE_PARAMS, JSON.stringify(garde));
+      } catch (e) {}
       majSimulateur(); majEmprunt();
-      $("#p-status").textContent = "Paramètres enregistrés.";
+      $("#p-status").textContent = "Paramètres de " + annee + " enregistrés.";
       setTimeout(function () { $("#p-status").textContent = ""; }, 2500);
     });
 

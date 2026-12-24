@@ -364,7 +364,7 @@ window.KB = {
         { h: "La TVA à 3 % : conditionnelle et plafonnée" },
         "Le taux super-réduit de 3 %, au lieu de 17 %, est l'un des avantages les plus commentés du marché luxembourgeois. Il est aussi le plus mal compris. Il suppose d'abord une affectation à l'habitation principale pendant au moins deux ans, et l'accord préalable de l'Administration de l'enregistrement, d'où la mention « sous réserve d'acceptation » qui figure sur les annonces.",
         "Surtout, l'avantage est plafonné à 50 000 euros par logement. Comme l'écart entre 17 % et 3 % représente quatorze points, ce plafond couvre environ 357 000 euros de base hors taxe. Au-delà, la part restante repasse à 17 %. Sur un bien neuf à prix élevé, une fraction du prix supporte donc le taux plein, ce qui peut représenter plusieurs dizaines de milliers d'euros.",
-        "La question à poser au promoteur est donc précise : le prix affiché intègre-t-il déjà cette part à 17 %, ou suppose-t-il 3 % sur la totalité ? Certaines annonces mentionnent honnêtement « TVA à 3 % et 17 % comprises », d'autres non. Un crédit d'impôt sur les droits d'enregistrement, connu sous le nom de Bëllegen Akt, existe par ailleurs pour l'acquisition d'une habitation principale. Il était de 40 000 euros par personne ; la Chambre des députés l'a porté à 45 000 euros le 17 décembre 2026, avec effet pour les actes signés depuis le 16 juillet 2026. La publication de cette loi n'avait pas été trouvée au 24 décembre 2026 : demandez au notaire le montant qu'il applique."
+        "La question à poser au promoteur est donc précise : le prix affiché intègre-t-il déjà cette part à 17 %, ou suppose-t-il 3 % sur la totalité ? Certaines annonces mentionnent honnêtement « TVA à 3 % et 17 % comprises », d'autres non. Un crédit d'impôt sur les droits d'enregistrement, connu sous le nom de Bëllegen Akt, existe par ailleurs pour l'acquisition d'une habitation principale. Il est de 45 000 euros par personne pour les actes signés depuis le 16 juillet 2026, par une loi du 18 décembre 2026, et de 40 000 euros pour les actes signés avant. Si votre acte est postérieur au 16 juillet et a été compté à 40 000 euros, la différence se demande à l'Administration de l'enregistrement, avec le formulaire publié sur Guichet.lu."
       ],
       aRetenir: [
         "Primo-accédant : jusqu'à 100 % du prix, hors frais.",
@@ -373,7 +373,7 @@ window.KB = {
       ],
       sources: [
         { t: "Guichet.lu, TVA logement", u: "https://guichet.public.lu/fr/citoyens/aides/logement-construction/aides-indirectes/remboursement-tva-taux-reduit.html" },
-        { t: "Comité du risque systémique, quotités", u: "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2020/11-novembre/18-comite-risque-cssf.html" }, { t: "Gouvernement luxembourgeois, Bëllegen Akt porté à 45 000 euros, 17 décembre 2026 (page lue le 24 décembre 2026)", u: "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/17-roth-bellegen-akt.html" }, { t: "Chambre des députés, séance du 17 décembre 2026, Bëllegen Akt (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://www.chd.lu/fr/seance-publique-17-decembre-2026-Bellegen-Akt" }
+        { t: "Comité du risque systémique, quotités", u: "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2020/11-novembre/18-comite-risque-cssf.html" }, { t: "Legilux, loi du 18 décembre 2026, Bëllegen Akt (page lue le 24 décembre 2026)", u: "https://legilux.public.lu/eli/etat/leg/loi/2026/12/18/a676/jo" }, { t: "Guichet.lu, crédit d'impôt sur les actes notariés (page lue le 24 décembre 2026)", u: "https://guichet.public.lu/fr/citoyens/aides/logement-construction/aides-indirectes/credit-impot-actes-notaries.html" }, { t: "Gouvernement luxembourgeois, Bëllegen Akt porté à 45 000 euros, 17 décembre 2026 (page lue le 24 décembre 2026)", u: "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/17-roth-bellegen-akt.html" }, { t: "Chambre des députés, séance du 17 décembre 2026, Bëllegen Akt (page lue le 24 décembre 2026)", u: "https://www.chd.lu/fr/seance-publique-17-decembre-2026-Bellegen-Akt" }
       ]
     },
     {
@@ -436,7 +436,7 @@ window.KB = {
         "À l'impôt calculé s'ajoute une contribution au fonds pour l'emploi de 7 %, portée à 9 % au-delà de 150 000 euros de revenu imposable en classe 1 et 1a, ou 300 000 euros en classe 2. Par ailleurs, les revenus étrangers exonérés au Luxembourg sont malgré tout retenus pour déterminer le taux appliqué aux revenus luxembourgeois : c'est le taux moyen mondial, qui explique souvent l'écart entre la simulation et la première déclaration.",
         "Réclamez enfin votre fiche de retenue d'impôt dès l'arrivée, et vérifiez que l'employeur l'a bien reçue. Sans ce document, la retenue s'effectue au taux maximal, et la régularisation n'interviendra qu'à la déclaration suivante.",
         { h: "Le barème de 2027, puis la classe unique en 2028" },
-        "Jusqu'au 31 décembre 2026, le barème est celui en vigueur depuis 2025. À partir du 1er janvier 2027, la loi budgétaire du 18 décembre 2026 relève les tranches de revenu d'environ 2,5 %, sans changer les taux : en classe 1, la part non imposée passe de 13 230 à 13 565 euros par an. À salaire égal, l'impôt baisse donc un peu. Le simulateur de ce site applique toujours le barème et les cotisations de 2026.",
+        "Jusqu'au 31 décembre 2026, le barème est celui en vigueur depuis 2025. À partir du 1er janvier 2027, la loi budgétaire du 18 décembre 2026 relève les tranches de revenu d'environ 2,5 %, sans changer les taux : en classe 1, la part non imposée passe de 13 230 à 13 565 euros par an. À salaire égal, l'impôt baisse donc un peu. Le simulateur de ce site connaît les deux barèmes et applique celui de l'année choisie.",
         "Les trois classes restent en place pendant toute l'année 2027. Une loi du 18 novembre 2026 les remplace par une classe unique à partir du 1er janvier 2028. Les couples mariés avant cette date pourront garder le tarif de la classe 2 pendant vingt-cinq ans, ou choisir l'imposition individuelle, de façon définitive."
       ],
       aRetenir: [
@@ -445,9 +445,9 @@ window.KB = {
         "Les revenus étrangers exonérés influencent quand même le taux."
       ],
       sources: [{ t: "Administration des contributions directes, barèmes", u: "https://impotsdirects.public.lu/fr/baremes.html" },
-        { t: "Legilux, loi du 18 décembre 2026, budget 2027 (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://legilux.public.lu/eli/etat/leg/loi/2026/12/18/a673/jo" },
-        { t: "Chambre des députés, projet de loi 8800, tarif 2027 (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://wdocs-pub.chd.lu/docs/Dossier_Projet_de_loi8800/20261007_Depot.pdf" },
-        { t: "Legilux, loi du 18 novembre 2026, classe d'impôt unique (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://legilux.public.lu/eli/etat/leg/loi/2026/11/18/a568/jo" },
+        { t: "Legilux, loi du 18 décembre 2026, budget 2027 (page lue le 24 décembre 2026)", u: "https://legilux.public.lu/eli/etat/leg/loi/2026/12/18/a673/jo" },
+        { t: "Chambre des députés, projet de loi 8800, tarif 2027 (page lue le 24 décembre 2026)", u: "https://wdocs-pub.chd.lu/docs/Dossier_Projet_de_loi8800/20261007_Depot.pdf" },
+        { t: "Legilux, loi du 18 novembre 2026, classe d'impôt unique (page lue le 24 décembre 2026)", u: "https://legilux.public.lu/eli/etat/leg/loi/2026/11/18/a568/jo" },
         { t: "Gouvernement luxembourgeois, classe d'impôt unique à partir de 2028 (page lue le 24 décembre 2026)", u: "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/10-octobre/28-roth-classe-impot.html" }]
     },
     {
@@ -502,8 +502,8 @@ window.KB = {
       sources: [
         { t: "Guichet.lu, faire modifier la fiche de retenue d'impôt", u: "https://guichet.public.lu/fr/citoyens/fiscalite/declaration-impot-decompte/fiche-retenue-impot/demander-modifier-fiche-impot.html" },
         { t: "Guichet.lu, contrat de prévoyance-vieillesse", u: "https://guichet.public.lu/fr/citoyens/fiscalite/declaration-impot-decompte/depenses-deductibles/contrat-prevoyance-resident.html" },
-        { t: "Legilux, loi du 18 novembre 2026, crédits d'impôt et épargne-logement (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://legilux.public.lu/eli/etat/leg/loi/2026/11/18/a562/jo" },
-        { t: "Chambre des députés, dossier 8775 (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://wdocs-pub.chd.lu/docs/compilation/docpa/pdf/8775_Dossier_Complet.pdf" },
+        { t: "Legilux, loi du 18 novembre 2026, crédits d'impôt et épargne-logement (page lue le 24 décembre 2026)", u: "https://legilux.public.lu/eli/etat/leg/loi/2026/11/18/a562/jo" },
+        { t: "Chambre des députés, dossier 8775 (page lue le 24 décembre 2026)", u: "https://wdocs-pub.chd.lu/docs/compilation/docpa/pdf/8775_Dossier_Complet.pdf" },
         { t: "Guichet.lu, cotisations d'épargne-logement", u: "https://guichet.public.lu/fr/citoyens/fiscalite/immobilier/depenses-deductibles/epargne-logement-resident.html" }
       ]
     },
@@ -612,7 +612,7 @@ window.KB = {
       ],
       sources: [{ t: "Caisse pour l'avenir des enfants", u: "https://cae.public.lu/fr/allocations.html" },
         { t: "CAE, réforme de l'allocation familiale au 1er janvier 2027 (page lue le 24 décembre 2026)", u: "https://cae.public.lu/fr/actualites/2026/reform-alloc-fam.html" },
-        { t: "Legilux, loi du 10 novembre 2026, prestations familiales (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://legilux.public.lu/eli/etat/leg/loi/2026/11/10/a548/jo" }]
+        { t: "Legilux, loi du 10 novembre 2026, prestations familiales (page lue le 24 décembre 2026)", u: "https://legilux.public.lu/eli/etat/leg/loi/2026/11/10/a548/jo" }]
     },
     {
       id: "conges",
@@ -682,8 +682,8 @@ window.KB = {
         "Le Luxembourg applique une indexation automatique des salaires : dès que l'indice des prix progresse de 2,5 %, une tranche indiciaire est déclenchée et l'ensemble des salaires, pensions et minima sociaux est revalorisé d'autant. Ce mécanisme, rare en Europe, explique que les montants légaux changent plusieurs fois sur une même période et qu'une valeur trouvée en ligne soit vite obsolète.",
         "Le salaire social minimum figure parmi les plus élevés d'Europe et sert de référence à de nombreux plafonds sociaux et fiscaux, à commencer par le plafond cotisable, fixé à cinq fois son montant.",
         { h: "Ce qui change sur la fiche de paie en janvier 2027" },
-        "Jusqu'au 31 décembre 2026, le salaire social minimum d'un salarié non qualifié à temps plein est de 2 771,33 euros brut par mois. À partir du 1er janvier 2027, il est relevé de 3,8 %, à 2 876,60 euros, selon la CNAP et le gouvernement ; la loi publiée n'avait pas été trouvée au 24 décembre 2026. Cette hausse s'ajoute à l'indexation, elle n'en fait pas partie. Tout ce qui se calcule sur ce salaire suit, mais les nouveaux paramètres sociaux, dont le plafond cotisable en euros, n'avaient pas été trouvés au 24 décembre 2026.",
-        "Trois autres lignes bougent. Le crédit d'impôt salaire social minimum, réservé aux salaires de 1 800 à 3 600 euros brut par mois, passe de 81 à 179 euros par mois au plus à partir du 1er janvier 2027, puis à 200 euros à partir du 1er juillet 2027. Le crédit d'impôt conjoncture, rétabli pour la période du 1er juin au 31 décembre 2026, s'arrête à cette date. Enfin, le taux global de cotisation pour les soins de santé passe de 5,60 % à 5,85 % : la part prélevée sur votre salaire pour 2027 n'a pas été trouvée sur une page officielle.",
+        "Jusqu'au 31 décembre 2026, le salaire social minimum d'un salarié non qualifié à temps plein est de 2 771,33 euros brut par mois. À partir du 1er janvier 2027, il est relevé de 3,8 %, à 2 876,60 euros, par une loi du 18 décembre 2026. Un salarié qualifié ne peut pas gagner moins de 3 451,92 euros. Cette hausse s'ajoute à l'indexation, elle n'en fait pas partie. Tout ce qui se calcule sur ce salaire suit : le plafond cotisable, cinq fois ce salaire, passe de 13 856,63 à 14 383,01 euros par mois. Ce dernier montant est calculé ici, la sécurité sociale n'avait pas encore publié ses paramètres de 2027 au 24 décembre 2026.",
+        "D'autres lignes bougent. Le crédit d'impôt CO2 passe de 216 à 240 euros par an jusqu'à 40 000 euros de salaire brut annuel, puis diminue jusqu'à 80 000 euros. Le crédit d'impôt salaire social minimum, réservé aux salaires de 1 800 à 3 600 euros brut par mois, passe de 81 à 179 euros par mois au plus à partir du 1er janvier 2027, puis à 200 euros à partir du 1er juillet 2027. Le crédit d'impôt conjoncture, rétabli pour la période du 1er juin au 31 décembre 2026, s'arrête à cette date. Enfin, le taux global de cotisation pour les soins de santé passe de 5,60 % à 5,85 % : la part prélevée sur votre salaire en 2027 n'était pas publiée au 24 décembre 2026. La fiche « Ce qui change au 1er janvier 2027 » réunit tous les montants.",
         { h: "Où part l'avantage salarial" },
         "Le logement absorbe l'essentiel de l'écart de rémunération avec les régions voisines, ce qui explique qu'une part importante des salariés choisisse de résider de l'autre côté de la frontière. En contrepartie, les transports publics sont gratuits et la fiscalité des ménages, en particulier en classe 2, se révèle souvent plus favorable que chez les voisins.",
         "Un dernier point à vérifier avant de signer : le treizième mois est fréquent mais n'a rien d'une obligation légale. Il dépend du contrat ou de la convention collective. Comparez donc les offres sur le brut annuel total, et non sur le salaire mensuel affiché."
@@ -695,11 +695,102 @@ window.KB = {
       ],
       sources: [{ t: "STATEC", u: "https://statistiques.public.lu/fr.html" },
         { t: "CNAP, ce qui change au 1er janvier 2027 (page lue le 24 décembre 2026)", u: "https://cnap.public.lu/fr/actualites/2026/changements2027.html" },
-        { t: "Gouvernement luxembourgeois, budget 2027, 7 octobre 2026 (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/10-octobre/07-roth-budget.html" },
-        { t: "Legilux, loi du 18 novembre 2026, crédits d'impôt et épargne-logement (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://legilux.public.lu/eli/etat/leg/loi/2026/11/18/a562/jo" },
-        { t: "Chambre des députés, dossier 8775 (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://wdocs-pub.chd.lu/docs/compilation/docpa/pdf/8775_Dossier_Complet.pdf" },
-        { t: "CNS, budget 2027 de l'assurance maladie-maternité (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://cns.public.lu/dam-assets/publications/decompte-annuel/budget-amm-2027.pdf" },
-        { t: "Gouvernement luxembourgeois, comité quadripartite, 21 octobre 2026 (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/10-octobre/21-comite-quadripartite.html" }]
+        { t: "Legilux, loi du 18 décembre 2026, salaire social minimum (page lue le 24 décembre 2026)", u: "https://legilux.public.lu/eli/etat/leg/loi/2026/12/18/a668/jo" },
+        { t: "Legilux, loi du 18 décembre 2026, budget 2027 (page lue le 24 décembre 2026)", u: "https://legilux.public.lu/eli/etat/leg/loi/2026/12/18/a673/jo" },
+        { t: "Gouvernement luxembourgeois, budget 2027, 7 octobre 2026 (page lue le 24 décembre 2026)", u: "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/10-octobre/07-roth-budget.html" },
+        { t: "Legilux, loi du 18 novembre 2026, crédits d'impôt et épargne-logement (page lue le 24 décembre 2026)", u: "https://legilux.public.lu/eli/etat/leg/loi/2026/11/18/a562/jo" },
+        { t: "Chambre des députés, dossier 8775 (page lue le 24 décembre 2026)", u: "https://wdocs-pub.chd.lu/docs/compilation/docpa/pdf/8775_Dossier_Complet.pdf" },
+        { t: "CNS, budget 2027 de l'assurance maladie-maternité (page lue le 24 décembre 2026)", u: "https://cns.public.lu/dam-assets/publications/decompte-annuel/budget-amm-2027.pdf" },
+        { t: "Gouvernement luxembourgeois, comité quadripartite, 21 octobre 2026 (page lue le 24 décembre 2026)", u: "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/10-octobre/21-comite-quadripartite.html" }]
+    },
+    {
+      id: "changements_2027",
+      titre: "Ce qui change au 1er janvier 2027",
+      cat: "Finances",
+      resume: "Salaire minimum, impôt, crédits d'impôt, allocations familiales, complément de vie chère : les montants d'avant et d'après, sur les lois publiées.",
+      verifie: "2026-12-24",
+      tags: ["2027", "nouveau", "changement", "janvier", "réforme", "salaire minimum", "barème", "crédit d'impôt", "complément de vie chère", "allocation", "congé parental", "bëllegen akt"],
+      corps: [
+        "Cette fiche rassemble ce qui est adopté et publié pour 2027, et rien d'autre. Chaque montant a été lu dans la loi ou sur la page de l'administration, le 24 décembre 2026. Ce qui n'est pas encore publié est dit comme tel, à la fin.",
+        { h: "Sur la fiche de paie" },
+        "Le salaire social minimum augmente de 3,8 %. Le plafond des cotisations, qui vaut cinq fois ce salaire, monte avec lui. Les tranches de l'impôt sont relevées d'environ 2,5 % sans que les taux changent : à salaire égal, l'impôt baisse un peu. Le crédit d'impôt CO2 passe de 216 à 240 euros par an. Le crédit d'impôt salaire social minimum fait plus que doubler, en deux temps, en janvier puis en juillet. Le crédit d'impôt conjoncture, lui, s'arrête le 31 décembre 2026. Vous n'avez rien à demander : l'employeur applique tout cela.",
+        "Le simulateur de salaire net de ce site connaît les deux années. Vous pouvez déjà y choisir 2027.",
+        { h: "Le complément de vie chère, à demander" },
+        "C'est la nouveauté qui demande une démarche. Le complément de vie chère remplace l'allocation de vie chère et la prime énergie. Il s'adresse aux ménages à revenu modeste qui vivent au Luxembourg depuis au moins trois mois sans interruption. La demande se fait au Fonds national de solidarité, signée par tous les adultes du ménage. Elle ne se refait pas chaque année, et le versement a lieu par trimestre. Les bénéficiaires du Revis n'ont pas de demande à faire. La loi ne fixe pas de date limite. Au 24 décembre 2026, Guichet.lu n'avait encore ni page ni formulaire.",
+        "Le montant est entier jusqu'à une limite de revenu brut du ménage, puis il diminue, et il s'arrête à 1,4 fois cette limite. Le revenu retenu est la moyenne des deux mois les plus bas parmi les trois mois qui précèdent la demande. Les allocations familiales n'y entrent pas. À l'indice actuel, la limite est de 2 778,87 euros par mois pour une personne, plus 1 388,94 euros pour la deuxième et 833,38 euros pour chacune des suivantes. La loi la relève aussi avec le salaire social minimum : la limite de janvier sera donc un peu plus haute, son montant n'est pas encore publié.",
+        "Attention à l'aide de 2026 : l'allocation de vie chère et la prime énergie se demandent au plus tard le 31 décembre 2026.",
+        { h: "Pour les familles" },
+        "Les allocations familiales augmentent pour tous les enfants, sans démarche si vous les recevez déjà. Le minimum et le maximum de l'indemnité de congé parental suivent le salaire social minimum, et la caisse adapte les dossiers en cours.",
+        { h: "Pour le logement et l'épargne" },
+        "Le crédit d'impôt sur l'acte notarié, le Bëllegen Akt, est de 45 000 euros par personne, et cela dès les actes signés depuis le 16 juillet 2026. Si le vôtre a été compté à 40 000 euros, la différence se demande à l'Administration de l'enregistrement. La déduction d'épargne-logement est de 1 344 euros à tout âge. L'aide de l'État sur l'électricité et le gaz continue jusqu'au 31 décembre 2027.",
+        { h: "Ce qui n'est pas encore connu, ou pas encore voté" },
+        "Le taux global de cotisation pour les soins de santé passe de 5,60 à 5,85 %, mais la part prélevée sur le salaire n'était pas publiée au 24 décembre 2026. Les plafonds de revenu 2027 du logement abordable ne l'étaient pas non plus. La réforme du chèque-service accueil, le projet de loi 8686, était toujours en commission. Le doublement à 100 000 euros de l'avantage de TVA sur le logement attend l'accord de la Commission européenne : il reste de 50 000 euros.",
+        "La classe d'impôt unique ne commence pas en 2027 : elle est votée pour le 1er janvier 2028."
+      ],
+      tableaux: [{
+        titre: "Revenus et impôt",
+        colonnes: ["Quoi", "En 2026", "En 2027"],
+        lignes: [
+          ["Salaire social minimum non qualifié, brut par mois", "2 771,33 €", "2 876,60 €"],
+          ["Plafond des cotisations, brut par mois, calculé à cinq fois ce salaire", "13 856,63 €", "14 383,01 €"],
+          ["Revenu annuel sans impôt, classe 1", "13 230 €", "13 565 €"],
+          ["Crédit d'impôt CO2, au plus, par an", "216 €", "240 €"],
+          ["Crédit d'impôt salaire social minimum, au plus, par mois", "81 €", "179 € jusqu'au 30 juin, 200 € ensuite"],
+          ["Crédit d'impôt conjoncture", "de juin à décembre", "supprimé"],
+          ["Pensions", "", "+ 2,3 % brut"]
+        ]
+      }, {
+        titre: "Famille, logement, énergie",
+        colonnes: ["Quoi", "En 2026", "En 2027"],
+        lignes: [
+          ["Allocation familiale, moins de 6 ans, par mois", "315,04 €", "361,18 €"],
+          ["Allocation familiale, de 6 à 11 ans, par mois", "338,85 €", "384,99 €"],
+          ["Allocation familiale, 12 ans et plus, par mois", "374,48 €", "435,99 €"],
+          ["Congé parental à temps plein, brut par mois", "de 2 771,33 à 4 618,88 €", "de 2 876,60 à 4 794,34 €"],
+          ["Bëllegen Akt, par personne", "40 000 €, puis 45 000 € pour les actes signés depuis le 16 juillet", "45 000 €"],
+          ["Épargne-logement déductible, par an et par personne", "1 344 € de 18 à 40 ans, 672 € ensuite", "1 344 € à tout âge"],
+          ["Subvention de l'électricité, sous 25 000 kWh par an", "4 centimes par kWh, d'août à décembre", "4 centimes par kWh, toute l'année"],
+          ["Compensation sur le gaz des ménages", "15 centimes par m³, d'août à décembre", "15 centimes par m³, toute l'année"]
+        ]
+      }, {
+        titre: "Complément de vie chère, montants entiers par an, à l'indice de décembre 2026",
+        colonnes: ["Ménage", "Allocation de vie chère et prime énergie 2026", "Complément 2027"],
+        lignes: [
+          ["1 personne", "1 817 € + 600 €", "2 477,42 €"],
+          ["2 personnes", "2 272 € + 750 €", "3 097,57 €"],
+          ["3 personnes", "2 727 € + 900 €", "3 717,72 €"],
+          ["4 personnes", "3 182 € + 1 050 €", "4 337,87 €"],
+          ["5 personnes et plus", "3 637 € + 1 200 €", "4 958,02 €"],
+          ["En plus, enfant de 4 ou 5 ans", "", "307,50 €"],
+          ["En plus, enfant de 6 à 11 ans", "", "1 025,08 €"],
+          ["En plus, de 12 à 29 ans, en cours de scolarité", "", "3 075,05 €"],
+          ["En plus, première personne de 65 ans ou pensionnée", "2 400 € avec l'allocation, 1 200 € avec la prime seule", "2 460,06 €"],
+          ["En plus, chaque autre personne de 65 ans ou pensionnée", "1 200 € ou 600 €", "1 230,08 €"]
+        ]
+      }],
+      aRetenir: [
+        "Demander l'allocation de vie chère et la prime énergie de 2026 avant le 31 décembre 2026.",
+        "Demander le complément de vie chère au Fonds national de solidarité à partir de janvier 2027.",
+        "Salaire, crédits d'impôt et allocations en cours s'adaptent sans démarche."
+      ],
+      sources: [
+        { t: "Legilux, loi du 18 décembre 2026, salaire social minimum (page lue le 24 décembre 2026)", u: "https://legilux.public.lu/eli/etat/leg/loi/2026/12/18/a668/jo" },
+        { t: "Legilux, loi du 18 décembre 2026, budget 2027 (page lue le 24 décembre 2026)", u: "https://legilux.public.lu/eli/etat/leg/loi/2026/12/18/a673/jo" },
+        { t: "Legilux, loi du 18 novembre 2026, crédits d'impôt et épargne-logement (page lue le 24 décembre 2026)", u: "https://legilux.public.lu/eli/etat/leg/loi/2026/11/18/a562/jo" },
+        { t: "Legilux, loi du 18 décembre 2026, complément de vie chère (page lue le 24 décembre 2026)", u: "https://legilux.public.lu/eli/etat/leg/loi/2026/12/18/a666/jo" },
+        { t: "Guichet.lu, allocation de vie chère et prime énergie 2026 (page lue le 24 décembre 2026)", u: "https://guichet.public.lu/fr/citoyens/aides/famille-education/revenus-modestes/allocation-vie-chere.html" },
+        { t: "Legilux, loi du 10 novembre 2026, prestations familiales (page lue le 24 décembre 2026)", u: "https://legilux.public.lu/eli/etat/leg/loi/2026/11/10/a548/jo" },
+        { t: "CAE, montants du congé parental (page lue le 24 décembre 2026)", u: "https://cae.public.lu/fr/conge-parental/informations-generales/montants.html" },
+        { t: "CNAP, ce qui change au 1er janvier 2027 (page lue le 24 décembre 2026)", u: "https://cnap.public.lu/fr/actualites/2026/changements2027.html" },
+        { t: "Legilux, loi du 18 décembre 2026, Bëllegen Akt (page lue le 24 décembre 2026)", u: "https://legilux.public.lu/eli/etat/leg/loi/2026/12/18/a676/jo" },
+        { t: "Guichet.lu, crédit d'impôt sur les actes notariés (page lue le 24 décembre 2026)", u: "https://guichet.public.lu/fr/citoyens/aides/logement-construction/aides-indirectes/credit-impot-actes-notaries.html" },
+        { t: "Legilux, loi du 18 décembre 2026, contributions de l'État à l'électricité et au gaz (page lue le 24 décembre 2026)", u: "https://legilux.public.lu/eli/etat/leg/loi/2026/12/18/a662/jo" },
+        { t: "Gouvernement luxembourgeois, aides à l'énergie prolongées en 2027 (page lue le 24 décembre 2026)", u: "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/16-roth-resilienzpak.html" },
+        { t: "CNS, budget 2027 de l'assurance maladie-maternité (page lue le 24 décembre 2026)", u: "https://cns.public.lu/dam-assets/publications/decompte-annuel/budget-amm-2027.pdf" },
+        { t: "Chambre des députés, dossier 8686, chèque-service accueil (page lue le 24 décembre 2026)", u: "https://www.chd.lu/fr/dossier/8686" },
+        { t: "Accord tripartite de juin 2026, TVA logement (page lue le 24 décembre 2026)", u: "https://gouvernement.lu/dam-assets/images-documents/actualites/2026/06-juin/08-accord-tripartite/docs/accord-tripartite-final-juin-2026.pdf" },
+        { t: "Legilux, loi du 18 novembre 2026, classe d'impôt unique (page lue le 24 décembre 2026)", u: "https://legilux.public.lu/eli/etat/leg/loi/2026/11/18/a568/jo" }
+      ]
     },
     {
       id: "ecole",
@@ -735,7 +826,7 @@ window.KB = {
       corps: [
         "Le chèque-service accueil subventionne les heures de garde chez les prestataires conventionnés. Il s'obtient à la commune de résidence, sur présentation du certificat de résidence et des pièces d'identité, ce qui suppose d'avoir déjà effectué la déclaration d'arrivée. Le tarif horaire restant à votre charge dépend du revenu du ménage et du rang de l'enfant dans la fratrie, et certaines heures d'encadrement ainsi que des repas sont pris en charge dans des limites définies.",
         "Un point de vigilance domine tous les autres : vérifiez que la structure est bien conventionnée. Toutes les crèches privées ne le sont pas, et l'écart de coût entre une place conventionnée et une place qui ne l'est pas se chiffre en centaines d'euros par mois.",
-        "Une réforme du chèque-service, le projet de loi 8686, est en discussion. Elle visait d'abord le 1er janvier 2027, mais son vote n'avait pas été trouvé au 24 décembre 2026. Tant qu'elle n'est pas votée, les règles actuelles s'appliquent.",
+        "Une réforme du chèque-service, le projet de loi 8686, est en discussion. Elle visait d'abord le 1er janvier 2027, mais elle était toujours en commission à la Chambre des députés au 24 décembre 2026. Tant qu'elle n'est pas votée, les règles actuelles s'appliquent.",
         "Enfin, inscrivez-vous sur les listes d'attente très tôt, sans attendre d'avoir un logement définitif ni une date d'arrivée certaine. Dans les communes les plus demandées, les délais se comptent en mois, parfois davantage pour les tout-petits."
       ],
       aRetenir: [
@@ -744,7 +835,7 @@ window.KB = {
         "S'inscrire sur les listes d'attente le plus tôt possible."
       ],
       sources: [{ t: "Guichet.lu, famille et éducation", u: "https://guichet.public.lu/fr/citoyens/famille-education.html" },
-        { t: "Chambre des députés, dossier 8686, réforme du chèque-service accueil (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://www.chd.lu/fr/dossier/8686" }]
+        { t: "Chambre des députés, dossier 8686, réforme du chèque-service accueil (page lue le 24 décembre 2026)", u: "https://www.chd.lu/fr/dossier/8686" }]
     },
     {
       id: "sante_pratique",
@@ -1053,14 +1144,14 @@ window.KB = {
         "Chaque parent dispose de son propre congé parental pour chaque enfant, et il ne peut pas le céder à l'autre. Il existe sous plusieurs formes : à plein temps pendant quatre ou six mois, à mi-temps pendant huit ou douze mois, ou fractionné, soit en quatre périodes d'un mois réparties sur vingt mois au maximum, soit à raison d'un jour par semaine pendant vingt mois. Le plein temps est un droit. Les formes à temps partiel et fractionnées supposent l'accord de l'employeur et dépendent de votre durée de travail.",
         "Pour y avoir droit, il faut être affilié à la sécurité sociale luxembourgeoise sans interruption depuis au moins douze mois avant le début du congé, sur la base d'un contrat d'au moins dix heures par semaine. Les interruptions tolérées ne dépassent pas sept jours au total. Un changement d'employeur n'interrompt pas l'affiliation s'il se fait sans trou, mais une arrivée récente dans le pays peut vous priver du premier congé.",
         "L'un des parents prend le premier congé parental directement à la suite du congé de maternité. Il doit le demander à son employeur, par lettre recommandée avec accusé de réception, au moins deux mois avant le début du congé de maternité. L'autre parent prend le second congé plus tard, avant un âge limite de l'enfant, en prévenant son employeur au moins quatre mois avant le début souhaité. L'employeur ne peut pas refuser le premier congé demandé dans les délais, mais il peut reporter le second dans certains cas. La demande d'indemnité se dépose ensuite à la CAE, dans les quinze jours qui suivent la réponse de l'employeur.",
-        "L'indemnité est un revenu de remplacement, calculé sur la moyenne de vos revenus professionnels des douze mois qui précèdent le congé. Pour un plein temps, elle ne peut être inférieure au salaire social minimum ni dépasser cinq tiers de ce salaire, soit entre 2 771,33 et 4 618,88 euros brut par mois jusqu'au 31 décembre 2026. À partir du 1er janvier 2027, le salaire social minimum passe à 2 876,60 euros et la CAE adapte l'indemnité d'office, avec un premier versement majoré fin janvier ; le nouveau plafond en euros n'avait pas été trouvé au 24 décembre 2026. Les salaires élevés subissent donc une baisse sensible, qu'il faut chiffrer à l'avance. La CAE met un calculateur en ligne à votre disposition."
+        "L'indemnité est un revenu de remplacement, calculé sur la moyenne de vos revenus professionnels des douze mois qui précèdent le congé. Pour un plein temps, elle ne peut être inférieure au salaire social minimum ni dépasser cinq tiers de ce salaire, soit entre 2 771,33 et 4 618,88 euros brut par mois jusqu'au 31 décembre 2026. À partir du 1er janvier 2027, les deux limites passent à 2 876,60 et 4 794,34 euros, et la CAE adapte l'indemnité d'office, avec un premier versement majoré fin janvier. Les salaires élevés subissent donc une baisse sensible, qu'il faut chiffrer à l'avance. La CAE met un calculateur en ligne à votre disposition."
       ],
       aRetenir: [
         "Congé de paternité : prévenir l'employeur par écrit deux mois avant, sinon deux jours au lieu de dix.",
         "Premier congé parental : demande deux mois avant le début du congé de maternité, quatre mois avant pour le second.",
         "Douze mois d'affiliation continue sont exigés, et l'indemnité est plafonnée à cinq tiers du salaire minimum."
       ],
-      sources: [{ t: "CAE, revenu de remplacement du congé parental", u: "https://cae.public.lu/fr/conge-parental/informations-generales/montants.html" }, { t: "CAE, hausse du salaire social minimum au 1er janvier 2027 (page lue le 24 décembre 2026)", u: "https://cae.public.lu/fr/actualites/2026/hausse-salaire-minim.html" }, { t: "CNAP, ce qui change au 1er janvier 2027 (page lue le 24 décembre 2026)", u: "https://cnap.public.lu/fr/actualites/2026/changements2027.html" }, { t: "Guichet.lu, grossesse et congé de maternité", u: "https://guichet.public.lu/fr/citoyens/travail/conges-jours-feries/situation-personnelle/conge-maternite.html" }, { t: "Guichet.lu, congé de paternité", u: "https://guichet.public.lu/fr/entreprises/ressources-humaines/conges/situation-perso/conge-paternite.html" }]
+      sources: [{ t: "CAE, revenu de remplacement du congé parental (page lue le 24 décembre 2026)", u: "https://cae.public.lu/fr/conge-parental/informations-generales/montants.html" }, { t: "CAE, hausse du salaire social minimum au 1er janvier 2027 (page lue le 24 décembre 2026)", u: "https://cae.public.lu/fr/actualites/2026/hausse-salaire-minim.html" }, { t: "CNAP, ce qui change au 1er janvier 2027 (page lue le 24 décembre 2026)", u: "https://cnap.public.lu/fr/actualites/2026/changements2027.html" }, { t: "Guichet.lu, grossesse et congé de maternité", u: "https://guichet.public.lu/fr/citoyens/travail/conges-jours-feries/situation-personnelle/conge-maternite.html" }, { t: "Guichet.lu, congé de paternité", u: "https://guichet.public.lu/fr/entreprises/ressources-humaines/conges/situation-perso/conge-paternite.html" }]
     },
     {
       id: "declaration_impot",
@@ -1248,10 +1339,10 @@ window.KB = {
         "Le jour d'un déménagement, relevez vous-même l'index du compteur, photographiez-le et transmettez-le à votre fournisseur. C'est ce chiffre qui sépare votre consommation de celle du suivant. Le décompte final doit vous parvenir dans les six semaines suivant la résiliation. Sans relevé daté, la répartition se fait par estimation, rarement à votre avantage.",
         { h: "Ce que l'État prend en charge en 2026 et en 2027" },
         "Une partie de votre facture d'électricité est aujourd'hui payée par le budget de l'État, sans démarche de votre part. Depuis le 1er janvier 2026, et pour au moins trois ans, l'État finance une part importante des frais de réseau, et il prend en charge pour les ménages la contribution qui finançait auparavant les énergies renouvelables. S'y ajoute une subvention de 4 centimes par kilowattheure, toutes taxes comprises, pour les clients résidentiels consommant moins de 25 000 kilowattheures par an, appliquée du 1er août au 31 décembre 2026. Pour le gaz, une compensation de 15 centimes par mètre cube s'applique aux ménages sur la même période.",
-        "Ces deux subventions sont temporaires. La Chambre des députés a voté le 16 décembre 2026 leur prolongation, aux mêmes montants, du 1er janvier au 31 décembre 2027. Rien n'est prévu au-delà de cette date à ce jour. Toutes ces aides apparaissent directement sur la facture : si vous comparez des offres, vérifiez que les prix affichés sont présentés sur la même base.",
+        "Ces deux subventions sont temporaires. Une loi du 18 décembre 2026 les prolonge, aux mêmes montants, du 1er janvier au 31 décembre 2027. Rien n'est prévu au-delà de cette date à ce jour. Toutes ces aides apparaissent directement sur la facture : si vous comparez des offres, vérifiez que les prix affichés sont présentés sur la même base.",
         { h: "Rénovation, voiture électrique et passeport énergétique" },
         "Le régime Klimabonus subventionne la rénovation énergétique et les installations à énergie renouvelable. À titre d'ordre de grandeur, le remplacement d'une chaudière fossile par une pompe à chaleur air-eau dans un logement existant est aidé à hauteur de 10 000 euros, et une pompe géothermique dans une maison individuelle à hauteur de 12 000 euros, chaque montant étant majoré de 2 000 euros pour les commandes passées entre le 1er janvier 2026 et le 30 juin 2027. Une installation photovoltaïque est aidée selon sa puissance, jusqu'à 10 000 euros. La règle qui fait perdre le plus d'aides est une règle d'ordre : pour une rénovation, l'accord de principe se demande avant le début des travaux. L'agence publique de conseil en énergie oriente les particuliers et propose un simulateur des aides.",
-        "Pour la mobilité, le régime d'aides a été prolongé pour les véhicules achetés ou pris en leasing jusqu'au 30 juin 2030. Une voiture entièrement électrique donne droit à 6 000 ou 3 000 euros selon sa consommation d'énergie, les modèles les plus sobres recevant le montant le plus élevé, et une voiture électrique d'occasion d'au moins trois ans à 1 500 euros. L'aide pour un vélo, classique ou à assistance électrique, couvre la moitié du prix hors taxe dans la limite de 600 euros, mais elle est réservée aux ménages qui bénéficient de l'allocation de vie chère ou de la prime énergie. Or ces deux aides sont remplacées au 1er janvier 2027 par un complément de vie chère, et la condition qui s'appliquera alors au vélo n'a pas été trouvée. À partir du 1er janvier 2027, les concessionnaires participants peuvent déduire directement l'aide de la facture d'un véhicule neuf.",
+        "Pour la mobilité, le régime d'aides a été prolongé pour les véhicules achetés ou pris en leasing jusqu'au 30 juin 2030. Une voiture entièrement électrique donne droit à 6 000 ou 3 000 euros selon sa consommation d'énergie, les modèles les plus sobres recevant le montant le plus élevé, et une voiture électrique d'occasion d'au moins trois ans à 1 500 euros. L'aide pour un vélo, classique ou à assistance électrique, couvre la moitié du prix hors taxe dans la limite de 600 euros, mais elle est réservée aux ménages qui bénéficient de l'allocation de vie chère ou de la prime énergie. Or ces deux aides sont remplacées au 1er janvier 2027 par un complément de vie chère, et la condition qui s'appliquera alors au vélo n'était pas publiée au 24 décembre 2026. À partir du 1er janvier 2027, les concessionnaires participants peuvent déduire directement l'aide de la facture d'un véhicule neuf.",
         "Dernier document à connaître, le certificat de performance énergétique, appelé passeport énergétique. Il classe un logement de A+ à I, vaut dix ans, et le vendeur ou le bailleur doit communiquer les classes qu'il indique, qui figurent aussi dans les annonces. Demandez-le avant de signer un bail : entre deux logements au même loyer, c'est lui qui annonce l'écart de charges de chauffage."
       ],
       aRetenir: [
@@ -1259,7 +1350,7 @@ window.KB = {
         "Relever et photographier le compteur le jour de l'entrée et de la sortie.",
         "Rénovation aidée : demander l'accord de principe avant de commencer les travaux."
       ],
-      sources: [{ t: "Institut luxembourgeois de régulation, foire aux questions électricité", u: "https://www.ilr.lu/faq/electricite/" }, { t: "Ministère de l'Économie, aides étatiques pour alléger la facture d'électricité", u: "https://meco.gouvernement.lu/fr/domaines-activites/energie/marches-de-lenergie/subvention-electricite.html" }, { t: "Gouvernement luxembourgeois, aides à l'énergie prolongées en 2027, 16 décembre 2026 (page lue le 24 décembre 2026)", u: "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/16-roth-resilienzpak.html" }, { t: "Avenant à l'accord tripartite du 29 octobre 2026 (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://gouvernement.lu/dam-assets/images-documents/actualites/2026/10-octobre/29-suivi-tripartite/docs/avenant-accord-tripartite-29-oct-2026.pdf" }, { t: "Chambre des députés, derniers votes, projet de loi 8716 (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://www.chd.lu/fr" }, { t: "Guichet.lu, aide financière pour les installations techniques, Klimabonus régime 2026", u: "https://guichet.public.lu/fr/citoyens/aides/logement-construction/klimabonus-2026/aide-installations-techniques.html" }]
+      sources: [{ t: "Institut luxembourgeois de régulation, foire aux questions électricité", u: "https://www.ilr.lu/faq/electricite/" }, { t: "Ministère de l'Économie, aides étatiques pour alléger la facture d'électricité", u: "https://meco.gouvernement.lu/fr/domaines-activites/energie/marches-de-lenergie/subvention-electricite.html" }, { t: "Gouvernement luxembourgeois, aides à l'énergie prolongées en 2027, 16 décembre 2026 (page lue le 24 décembre 2026)", u: "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/16-roth-resilienzpak.html" }, { t: "Avenant à l'accord tripartite du 29 octobre 2026 (page lue le 24 décembre 2026)", u: "https://gouvernement.lu/dam-assets/images-documents/actualites/2026/10-octobre/29-suivi-tripartite/docs/avenant-accord-tripartite-29-oct-2026.pdf" }, { t: "Legilux, loi du 18 décembre 2026, contributions de l'État à l'électricité et au gaz (page lue le 24 décembre 2026)", u: "https://legilux.public.lu/eli/etat/leg/loi/2026/12/18/a662/jo" }, { t: "Legilux, loi du 18 décembre 2026, complément de vie chère (page lue le 24 décembre 2026)", u: "https://legilux.public.lu/eli/etat/leg/loi/2026/12/18/a666/jo" }, { t: "Guichet.lu, aide financière pour les installations techniques, Klimabonus régime 2026", u: "https://guichet.public.lu/fr/citoyens/aides/logement-construction/klimabonus-2026/aide-installations-techniques.html" }]
     }
   ],
 
@@ -1313,6 +1404,7 @@ window.KB = {
     { q: "Qui peut prétendre à un logement à coût modéré ?", a: "Il faut rester sous un plafond de revenu net du ménage et ne posséder aucun autre logement, au Luxembourg comme à l'étranger, au plus tard neuf mois après l'acte. Cette dernière condition vise aussi toutes les personnes vivant avec vous.", fiche: "logement_abordable" },
     { q: "Peut-on exercer une activité indépendante en plus d'un emploi salarié ?", a: "Déclarez-la au CCSS dans les huit jours. Si le revenu reste sous le tiers du salaire social minimum, demandez expressément la dispense pour revenu insignifiant. Vérifiez surtout si votre activité exige une autorisation d'établissement.", fiche: "independant" },
     { q: "Comment se fait l'inscription à l'école ?", a: "Commencez par là, avant même le logement. L'enregistrement à la commune précède l'inscription scolaire, et les sections les plus demandées se remplissent parfois un an à l'avance.", fiche: "ecole" },
+    { q: "Qu'est-ce qui change au 1er janvier 2027 au Luxembourg ?", a: "Le salaire social minimum passe à 2 876,60 euros, les tranches d'impôt sont relevées, le crédit d'impôt CO2 passe à 240 euros par an et les allocations familiales augmentent. Un complément de vie chère, à demander au Fonds national de solidarité, remplace l'allocation de vie chère et la prime énergie.", fiche: "changements_2027" },
     { q: "Existe-t-il une aide pour la crèche ?", a: "Oui, le chèque-service accueil, obtenu à la commune après l'enregistrement. Il subventionne les heures de garde chez les prestataires conventionnés, avec un reste à charge fonction du revenu.", fiche: "garde" },
     { q: "Quel est le montant des allocations familiales ?", a: "315,04 euros par mois et par enfant, plus 23,81 euros au-delà de six ans et 59,44 euros au-delà de douze ans, montants en vigueur du 1er juin au 31 décembre 2026. À partir du 1er janvier 2027, un enfant reçoit 361,18 euros par mois avant six ans, 384,99 euros de six à onze ans et 435,99 euros à partir de douze ans. L'allocation de rentrée, versée automatiquement en août, passe de 115 à 179,40 euros, et de 235 à 333,19 euros à partir de douze ans.", fiche: "allocations" },
     { q: "Combien de jours de congé donne la loi ?", a: "Vingt-six jours ouvrables de congé légal par an, plus onze jours fériés. Le droit s'ouvre après trois mois chez le même employeur, et les conventions collectives accordent souvent davantage.", fiche: "conges" },
@@ -1356,7 +1448,7 @@ window.KB = {
     { q: "Jusqu'à quand peut-on s'inscrire sur les listes électorales ?", a: "Au plus tard le cinquante-cinquième jour avant le scrutin, pour les communales comme pour les européennes. La demande se fait à la commune de résidence ou en ligne. L'inscription vaut ensuite pour les scrutins suivants, tant que vous ne demandez pas votre radiation.", fiche: "vote" },
     { q: "Le vote est-il vraiment obligatoire pour un étranger inscrit ?", a: "Oui, l'obligation vaut pour tout électeur inscrit, quelle que soit sa nationalité. Une abstention non justifiée est passible d'une amende de 100 à 250 euros, et de 500 à 1 000 euros en cas de récidive dans les cinq ans. Les électeurs de plus de soixante-quinze ans sont excusés d'office, et le vote par correspondance permet de voter en cas d'absence.", fiche: "vote" },
     { q: "Peut-on changer de fournisseur d'électricité, et est-ce payant ?", a: "Oui, librement et gratuitement. Le changement ne touche pas au raccordement, il se fait en vingt-quatre heures pour l'électricité depuis le 1er janvier 2026, et le nouveau fournisseur se charge en général de résilier l'ancien contrat. Seul un contrat à durée déterminée peut prévoir des pénalités en cas de sortie avant son terme.", fiche: "energie" },
-    { q: "Y a-t-il encore une prime pour acheter une voiture électrique ?", a: "Oui. Le régime a été prolongé pour les véhicules achetés ou pris en leasing jusqu'au 30 juin 2030, avec une aide de 6 000 ou 3 000 euros selon la consommation du modèle, et de 1 500 euros pour une occasion d'au moins trois ans. L'aide pour les vélos est en revanche réservée aux ménages bénéficiant de l'allocation de vie chère ou de la prime énergie, deux aides remplacées au 1er janvier 2027 : la condition applicable ensuite n'a pas été trouvée.", fiche: "energie" },
+    { q: "Y a-t-il encore une prime pour acheter une voiture électrique ?", a: "Oui. Le régime a été prolongé pour les véhicules achetés ou pris en leasing jusqu'au 30 juin 2030, avec une aide de 6 000 ou 3 000 euros selon la consommation du modèle, et de 1 500 euros pour une occasion d'au moins trois ans. L'aide pour les vélos est en revanche réservée aux ménages bénéficiant de l'allocation de vie chère ou de la prime énergie, deux aides remplacées au 1er janvier 2027 : la condition applicable ensuite n'était pas publiée au 24 décembre 2026.", fiche: "energie" },
     { q: "Que faire avec le compteur d'électricité quand on déménage ?", a: "Relevez l'index le jour même, photographiez-le et transmettez-le à votre fournisseur. Le décompte final doit vous parvenir dans les six semaines suivant la résiliation. Dans le nouveau logement, concluez un contrat rapidement : à défaut, vous êtes alimenté par le fournisseur par défaut, généralement plus cher et limité à six mois.", fiche: "energie" }
   ],
 

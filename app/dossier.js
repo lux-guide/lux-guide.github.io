@@ -490,7 +490,7 @@
       pr.setAttribute("data-v", r.reste.toFixed(2));
       corps.push(pr);
       corps.push(p((r.origineLoyer === "manque" ? "de reste avant loyer" : "de reste à vivre") +
-        " par mois : c'est le chiffre de Mon budget, calculé à l'instant par l'outil lui-même.", "ds-sous"));
+        " par mois : c'est le chiffre de Mon budget, calculé à l'instant par l'outil lui-même, avec les règles de " + r.annee + ".", "ds-sous"));
     } else if (cas === "attente") {
       corps.push(p("Reste à vivre : calcul en cours…", "ds-sous ds-attente"));
     }
@@ -554,6 +554,9 @@
     }
     voir();
   }
+
+  // L'année choisie dans le simulateur ou le budget vaut aussi ici.
+  document.addEventListener("sim:annee", function () { if (demarre) remplacerCarte("budget", carteBudget()); });
 
   function remplacerCarte(id, neuve) {
     var vieille = document.querySelector("#" + PANEL + ' [data-zone="' + id + '"]');

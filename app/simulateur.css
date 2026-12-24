@@ -327,3 +327,38 @@
   display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px;
   margin: 14px 0 4px; font-size: 14.5px; color: var(--text-2);
 }
+
+/* ---------- L'année des règles (app/annee.js) ----------
+   Au-dessus du résultat, dans le simulateur et dans Mon budget. Discret : ce
+   n'est pas une étape, c'est ce qui permet de lire le chiffre en dessous. */
+.annee-choix {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin: 16px 0;
+}
+.annee-choix p { margin: 0; }
+.annee-dit { font-size: 15px; font-weight: 600; }
+.annee-choix fieldset {
+  display: flex; align-items: center; gap: 0; margin: 0; padding: 0; border: 0; min-width: 0;
+}
+.annee-choix legend {
+  position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap;
+}
+.annee-choix label { position: relative; margin: 0; cursor: pointer; }
+.annee-choix input {
+  position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer;
+}
+.annee-choix label span {
+  display: grid; place-items: center; min-width: 72px; min-height: 44px; padding: 0 14px;
+  border: 1px solid var(--border-fort); background: var(--surface); color: var(--text-2);
+  font-size: 15px; font-weight: 500; font-variant-numeric: tabular-nums;
+}
+.annee-choix label:first-of-type span { border-radius: 11px 0 0 11px; }
+.annee-choix label:last-of-type span { border-radius: 0 11px 11px 0; }
+.annee-choix label + label span { margin-left: -1px; }
+.annee-choix label:hover span { background: var(--surface-2); }
+.annee-choix input:checked + span {
+  position: relative; border-color: var(--accent); background: var(--accent-soft); color: var(--accent); font-weight: 600;
+}
+.annee-choix input:focus-visible + span { outline: 3px solid var(--accent); outline-offset: 2px; position: relative; z-index: 1; }
+.annee-choix .annee-note { flex-basis: 100%; max-width: 75ch; font-size: 13.5px; line-height: 1.5; color: var(--text-2); }
+[data-annee="dit"] { font-size: 13.5px; color: var(--text-2); margin: 8px 0; }
+@media print { .annee-choix fieldset { display: none; } }

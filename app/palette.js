@@ -33,7 +33,7 @@
   // Les mêmes adresses que les modules qui chargent déjà ces fichiers, pour
   // que le cache du navigateur serve aux deux.
   var URL_COMMUNES = "cartes/communes_kb.js?v=5";
-  var URL_GUIDE = ["app/fiches/vehicule.js?v=3", "app/kb.js?v=46", "app/avantages.js?v=5"];
+  var URL_GUIDE = ["app/fiches/vehicule.js?v=3", "app/kb.js?v=47", "app/avantages.js?v=6"];
 
   var entete = document.getElementById("entete");
   var racine = entete ? (entete.getAttribute("data-racine") || "") : "";

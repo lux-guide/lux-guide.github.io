@@ -247,7 +247,7 @@
     { id: "bareme", th: "fis", nom: "Barème de l'impôt sur le revenu",
       quoi: "Les tranches officielles de l'impôt des personnes physiques, pour les classes 1, 1a et 2 : le calcul du salaire net en sort.",
       par: [ACD], lic: NR, lien: { t: "impotsdirects.public.lu, les barèmes", u: "https://impotsdirects.public.lu/fr/baremes.html" },
-      date: "barème 2025, toujours en vigueur en 2026",
+      date: "barème 2025, toujours en vigueur en 2026 ; pour 2027, tranches de la loi du 18 décembre 2026",
       compte: function () {
         var b = window.BAREME_2025, n = 0;
         if (!b) return null;
@@ -259,20 +259,20 @@
       quoi: "Le salaire social minimum, le maximum cotisable et l'abattement de la contribution dépendance, d'où sortent les cotisations.",
       par: ["Inspection générale de la sécurité sociale"], lic: NR,
       lien: { t: "guichet.lu, les paramètres sociaux", u: "https://guichet.public.lu/fr/citoyens/outils/parametres-sociaux.html" },
-      date: "valables au 1er juin 2026, indice 992,24",
+      date: "valables au 1er juin 2026, indice 992,24 ; pour 2027, salaire social minimum de la loi du 18 décembre 2026",
       outils: ["simulateur", "budget"] },
     { id: "credits_impot", th: "fis", nom: "Crédits d'impôt portés sur la fiche de paie",
       quoi: "Les règles du crédit d'impôt pour salariés, du crédit CO2, du crédit salaire social minimum et du crédit monoparental.",
       par: [ACD], lic: NR,
       lien: { t: "impotsdirects.public.lu, crédits d'impôt à partir de 2026", u: "https://impotsdirects.public.lu/fr/az/c/credit-impot-salaries/cis2026.html" },
-      date: "années d'imposition 2025 et 2026",
+      date: "années d'imposition 2025 et 2026 ; pour 2027, lois des 18 novembre et 18 décembre 2026",
       outils: ["simulateur", "budget"] },
     { id: "achat", th: "fis", nom: "Frais et aides à l'achat d'un logement",
       quoi: "Droits d'enregistrement et de transcription, crédit d'impôt sur l'acte notarié, subvention d'intérêt, TVA du logement, garantie de l'État.",
       par: ["Administration de l'enregistrement, des domaines et de la TVA", "Guichet.lu", "Ministère du Logement"], lic: NR,
       lien: { t: "pfi.public.lu, le crédit d'impôt sur l'acte", u: "https://pfi.public.lu/fr/citoyen/enregistrement/credit-impot.html" },
       liens: [{ t: "guichet.lu, la subvention d'intérêt", u: "https://guichet.public.lu/fr/citoyens/aides/logement-construction/aides-interet/subvention-interet.html" }],
-      date: "loi du 3 juillet 2025, communiqué du 16 juillet 2026",
+      date: "loi du 18 décembre 2026, communiqué du 16 juillet 2026",
       outils: ["simulateur"] },
 
     // ----- Démarches et pages officielles -----

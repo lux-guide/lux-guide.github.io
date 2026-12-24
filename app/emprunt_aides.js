@@ -69,9 +69,10 @@
                                  "Y rester au moins 2 ans de suite. Louer avant, même en partie, oblige à rembourser le crédit.",
                                  "Un minimum de 100 € de droits reste toujours perçu."] },
           { h: "Démarche", l: ["Rien à demander : le notaire l'inscrit dans l'acte et le déduit du décompte.",
-                               "Le gouvernement a annoncé le 16 juillet 2026 un passage à 45 000 € pour les actes signés depuis cette date. Tant que la loi n'est pas votée, le notaire applique 40 000 € et la différence se demande ensuite en remboursement à l'Administration de l'enregistrement."] }],
+                               "La loi du 18 décembre 2026 a porté le crédit de 40 000 à 45 000 € pour les actes signés depuis le 16 juillet 2026. Si votre acte, signé entre cette date et la publication de la loi, a été compté à 40 000 €, la différence se demande en remboursement à l'Administration de l'enregistrement."] }],
         liens: [{ t: "Guichet.lu, la fiche", u: "https://guichet.public.lu/fr/citoyens/aides/logement-construction/aides-indirectes/credit-impot-actes-notaries.html" },
                 { t: "Administration de l'enregistrement", u: "https://pfi.public.lu/fr/citoyen/enregistrement/credit-impot.html" },
+                { t: "Loi du 18 décembre 2026, 45 000 €", u: "https://legilux.public.lu/eli/etat/leg/loi/2026/12/18/a676/jo" },
                 { t: "Communiqué du 16 juillet 2026", u: COMMUNIQUE }] },
 
       { id: "plan",
