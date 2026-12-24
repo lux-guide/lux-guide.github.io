@@ -874,7 +874,140 @@
     if (adm) adm.addEventListener("click", function () { ouvrir("admin"); });
   }
 
+  // ---------- L'historique et le defilement ----------
+  //
+  // Un geste du visiteur (ouvrir un panneau, une fiche, une commune) cree une
+  // entree d'historique ; remettre un etat en place n'en cree pas. Chaque
+  // entree porte un numero dans history.state, et la position de lecture est
+  // retenue sous ce numero. Une entree qui revient avec son numero est donc un
+  // retour (boutons precedent et suivant, rechargement) : on rend la position.
+  // Sans numero, c'est une page nouvelle : elle s'ouvre en haut.
+  //
+  // window.HISTORIQUE sert aussi a app/portrait.js et a app/cartes.js.
+  var positions = {}, entree = null, cible = null, reprise = 0, enReprise = false, dernierGeste = 0;
+  var CLE_POSITIONS = "luxguide.defilement";
+
+  function numeroEntree() {
+    var e = history.state;
+    return e && typeof e === "object" && e.entree ? e.entree : null;
+  }
+  function numeroter() {
+    entree = Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
+    marquerEntree();
+  }
+  // D'autres modules remplacent l'adresse avec un etat vide : le numero est
+  // repose, sans toucher a l'adresse.
+  function marquerEntree() {
+    if (numeroEntree() === entree) return;
+    try { history.replaceState({ entree: entree }, ""); } catch (e) { /* file:// */ }
+  }
+  // Tant qu'un retour n'est pas en place, la page n'est pas a sa position : la
+  // valeur deja retenue reste la bonne.
+  function retenirPosition(y) {
+    if (entree && !enReprise && cible === null) positions[entree] = y === undefined ? window.pageYOffset : y;
+  }
+  // y : la position lue avant que le panneau ne change, si l'appelant l'a deja
+  // change. Une page raccourcie aurait remonte d'elle-meme.
+  function pousser(h, y) {
+    retenirPosition(y);
+    marquerEntree();
+    arreterReprise();
+    cible = null;
+    try { history.pushState(null, "", h); } catch (e) { return; /* file:// */ }
+    numeroter();
+  }
+
+  // La feuille de style anime tout defilement (scroll-behavior: smooth). Changer
+  // de page n'est pas un trajet : on y arrive d'un coup, sans quoi la nouvelle
+  // page deroule sa hauteur sous les yeux du visiteur.
+  function sauter(y) {
+    try { window.scrollTo({ top: y, left: 0, behavior: "instant" }); } catch (e) { window.scrollTo(0, y); }
+  }
+
+  function arreterReprise() { reprise++; enReprise = false; }
+  // Les panneaux s'ecrivent apres coup, une fois leur base lue, et se
+  // redessinent : la position est rendue des que la page est assez longue,
+  // puis tenue jusqu'a ce que sa hauteur ne bouge plus. Si le visiteur defile
+  // ou touche une touche avant, on le laisse ou il est.
+  function rendrePosition(y) {
+    var n = ++reprise, debut = Date.now(), calme = 0, haut = -1;
+    enReprise = true;
+    (function essai() {
+      if (n !== reprise) return;
+      if (dernierGeste > debut || Date.now() - debut > 10000 || calme > 10) { enReprise = false; return; }
+      var h = document.documentElement.scrollHeight;
+      if (y <= h - window.innerHeight + 1) {
+        if (Math.abs(window.pageYOffset - y) > 1) sauter(y);
+        calme = h === haut ? calme + 1 : 0;
+      }
+      haut = h;
+      window.setTimeout(essai, 100);
+    })();
+  }
+
+  function reprendre() {
+    if (cible === null) return;
+    var y = cible;
+    cible = null;
+    rendrePosition(y);
+  }
+
+  // Amene un resultat sous l'en-tete collant et donne le focus a son titre.
+  // Sans animation, donc sans rien a changer pour qui a demande « moins
+  // d'animations ».
+  function arriver(titre) {
+    if (!titre) return;
+    arreterReprise();
+    titre.setAttribute("tabindex", "-1");
+    try { titre.focus({ preventScroll: true }); } catch (e) { titre.focus(); }
+    sauter(Math.max(0, titre.getBoundingClientRect().top + window.pageYOffset - hauteurEntete() - 16));
+  }
+
+  window.HISTORIQUE = {
+    pousser: pousser,
+    arriver: arriver,
+    // Vrai pendant qu'un retour se dessine : le module ne deplace pas la page.
+    retour: function () { return cible !== null; },
+    // Le visiteur a-t-il agi depuis cet instant (Date.now()) ?
+    gesteDepuis: function (t) { return dernierGeste > t; }
+  };
+
+  function initHistorique() {
+    // Le navigateur rendrait la position avant que le panneau ne soit ecrit.
+    try { history.scrollRestoration = "manual"; } catch (e) { /* navigateur ancien */ }
+    // Un rechargement, ou le retour depuis une autre page du site.
+    try { positions = JSON.parse(sessionStorage.getItem(CLE_POSITIONS) || "{}") || {}; } catch (e) { positions = {}; }
+    entree = numeroEntree();
+    if (entree) cible = positions[entree] === undefined ? null : positions[entree];
+    else numeroter();
+    window.addEventListener("pagehide", function () {
+      retenirPosition();
+      marquerEntree();
+      try { sessionStorage.setItem(CLE_POSITIONS, JSON.stringify(positions)); } catch (e) { /* stockage refuse */ }
+    });
+    // popstate passe avant hashchange, et la page est encore celle que l'on
+    // quitte : c'est le moment de retenir sa position.
+    window.addEventListener("popstate", function () {
+      retenirPosition();
+      arreterReprise();
+      var id = numeroEntree();
+      cible = id && positions[id] !== undefined ? positions[id] : null;
+      if (id) entree = id; else numeroter();
+      // Deux entrees a la meme ancre : hashchange ne passera pas.
+      if (cible !== null) window.setTimeout(reprendre, 250);
+    });
+    ["wheel", "touchmove", "pointerdown", "keydown", "click"].forEach(function (t) {
+      window.addEventListener(t, function (e) {
+        // Alt + fleche est le raccourci du retour, pas un geste dans la page.
+        if (t === "keydown" && (e.altKey || e.ctrlKey || e.metaKey || e.key === "Shift")) return;
+        dernierGeste = Date.now();
+        marquerEntree();
+      }, { passive: true, capture: true });
+    });
+  }
+
   function ouvrir(nom, sansHash) {
+    var yAvant = window.pageYOffset;
     if (PANNEAUX.indexOf(nom) === -1) nom = "accueil";
     // Au chargement de la page le focus n'est nulle part, et doit le rester :
     // la premiere tabulation commence par le lien d'evitement.
@@ -926,12 +1059,16 @@
         rendreFiches();
       }
     }
-    if (!sansHash && window.location.hash !== "#" + nom) {
+    // Le portrait complete son adresse (#portrait/Mersch) : rouvrir son onglet
+    // quand il est deja affiche ne change rien, donc pas d'entree.
+    var dejaLa = nom === "portrait" && courante && courante.id === "panel-portrait" && window.location.hash.indexOf("#portrait/") === 0;
+    if (!sansHash && !dejaLa && window.location.hash !== "#" + nom) {
       // pushState et non replaceState : chaque vue devient une entree
       // d'historique, le bouton retour du navigateur fonctionne.
-      try { history.pushState(null, "", "#" + nom); } catch (e) { /* file:// */ }
+      pousser("#" + nom, yAvant);
     }
-    window.scrollTo(0, 0);
+    // Un retour garde sa position : ouvrirDepuisHash la rend.
+    if (cible === null || !sansHash) sauter(0);
     // Le bouton qui a ouvert le panneau a pu disparaitre avec le precedent
     // (une tuile, une entree de menu qui se referme) : le focus tomberait sur
     // <body>. Il va alors au titre du panneau. Un onglet de la barre, lui,
@@ -949,6 +1086,12 @@
   //   #simulateur        ouvre un onglet
   //   #fiche/bail        ouvre directement une fiche, lien partageable
   function ouvrirDepuisHash() {
+    suivreHash();
+    // Apres les autres ecouteurs de hashchange, qui redessinent leur panneau.
+    if (cible !== null) window.setTimeout(reprendre, 0);
+  }
+
+  function suivreHash() {
     var h = (window.location.hash || "").replace("#", "");
     if (!h) { ouvrir("accueil", true); return; }
     if (h.indexOf("fiche/") === 0) {
@@ -1360,8 +1503,8 @@
   // de la liste se range a la fin de son theme, sans disparaitre.
   var ORDRE_FICHES = [
     ["Administratif", ["arrivee", "administration", "luxtrust", "vote", "nationalite", "quitter"]],
-    ["Logement", ["choisir_commune", "recherche_logement", "bail", "lire_adresse", "emmenagement", "assurance_habitation", "energie", "logement_abordable", "achat", "frontalier"]],
-    ["Travail", ["emploi", "contrat_travail", "conges", "independant", "chomage", "pension"]],
+    ["Logement", ["choisir_commune", "recherche_logement", "bail", "lire_adresse", "emmenagement", "assurance_habitation", "energie", "logement_abordable", "achat"]],
+    ["Travail", ["emploi", "contrat_travail", "conges", "frontalier", "independant", "chomage", "pension"]],
     ["Impots", ["impots_classes", "declaration_impot", "deductions", "interets", "conseil_fiscal", "impatries"]],
     ["Finances", ["banque", "cout_vie", "changements_2027"]],
     ["Sante", ["matricule", "sante_pratique", "assurance_sante", "maladie"]],
@@ -1415,7 +1558,7 @@
     var f = window.KB.fiches.filter(function (x) { return x.id === id; })[0];
     if (!f) { rendreFiches(); return; }
     if (!sansHash && window.location.hash !== "#fiche/" + id) {
-      try { history.pushState(null, "", "#fiche/" + id); } catch (e) { /* file:// */ }
+      pousser("#fiche/" + id);
     }
     var d = $("#fiche-detail");
     d.innerHTML = "";
@@ -1433,7 +1576,7 @@
 
     var back = el("button", "back", "← Toutes les fiches");
     back.addEventListener("click", function () {
-      try { history.pushState(null, "", "#fiches"); } catch (e) {}
+      pousser("#fiches");
       rendreFiches();
       // Le focus revient a la carte d'ou l'on venait : la liste se reprend
       // la ou on l'avait quittee, pas a son debut.
@@ -1537,7 +1680,7 @@
 
     $("#fiches-liste").hidden = true;
     d.hidden = false;
-    window.scrollTo(0, 0);
+    sauter(0);
     // La carte qu'on vient d'activer est masquee avec la liste : le focus va
     // au titre de la fiche. Pas au chargement par l'adresse, ou rien n'avait
     // le focus.
@@ -1953,9 +2096,20 @@
 
   var dernierNetSim = null;
 
+  // Le même brut, au mois : « Mon budget » demande un montant mensuel, ce
+  // simulateur un montant annuel, et personne ne devrait diviser de tête.
+  function direAuMois(id, annuel, mois) {
+    var z = document.getElementById(id);
+    if (!z) return;
+    z.hidden = !(annuel > 0);
+    z.textContent = annuel > 0 ? "Par an. Soit " + eur(annuel / mois) + " par mois, sur " + mois + " mois." : "";
+  }
+
   function majSimulateur() {
     var brut = Number($("#s-brut").value) || 0;
     var mois = Number($("#s-mois").value) || 12;
+    direAuMois("s-brut-mois", brut, mois);
+    direAuMois("s-brut2-mois", Number($("#s-brut2") ? $("#s-brut2").value : 0) || 0, mois);
     var r = window.SIM.calcul({
       brut: brut,
       classe: $("#s-classe").value,
@@ -1993,7 +2147,9 @@
     // pas deductible et se retranche apres l'impot.
     var lignes = [
       ["Brut annuel", eur(r.brut)],
-      ["Cotisations sociales (" + pct(r.tauxCotisations) + ", plafonnées)", "- " + eur(r.cotisations)],
+      // Deux décimales : « 11,6 % » ici et « 11,55 % » sur l'accueil passaient
+      // pour deux taux.
+      ["Cotisations sociales (" + (r.tauxCotisations * 100).toFixed(2).replace(".", ",") + " %, plafonnées)", "- " + eur(r.cotisations)],
       ["Semi-net, base de l'impôt", eur(r.semiNet)]
     ];
     if (r.exoneration > 0) lignes.push(["Exonération impatriés", "- " + eur(r.exoneration)]);
@@ -2181,7 +2337,7 @@
     if (vue === "officiels") rendreOutilsOfficiels();
     var h = vue === "salaire" ? "#simulateur" : "#simulateur/" + vue;
     if (!sansHash && window.location.hash !== h) {
-      try { history.pushState(null, "", h); } catch (e) { /* file:// */ }
+      pousser(h);
     }
   }
 
@@ -5715,6 +5871,7 @@
   initChat();
   initComparateur();
   initAdmin();
+  initHistorique();
   ouvrirDepuisHash();
   window.addEventListener("hashchange", ouvrirDepuisHash);
   initRattrapageFocus();

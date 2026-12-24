@@ -236,6 +236,7 @@
       ".ct-fitbl td{padding:8px 10px;border-top:1px solid var(--border,#e6eaef);vertical-align:middle}",
       ".ct-fitbl td.n{text-align:right;white-space:nowrap}",
       ".ct-fitbl td small{display:block;color:var(--muted,#6a7583);font-size:12px;margin-left:19px}",
+      ".ct-fitbl td.n small{margin-left:0}",
       ".ct-fitbl td.jg{width:120px}",
       // Sur un téléphone, la ligne valeur, rang, jauge ne tient pas en un
       // seul rang : le rang passe à la ligne et la jauge se raccourcit.
@@ -330,6 +331,7 @@
       // l'orange en dur tombaient sous 4,5 de contraste sur fond sombre.
       ".ct-gr .moins{color:var(--ok,#0c6b3e);font-weight:600}",
       ".ct-gr .plus{color:var(--warn,#96570a);font-weight:600}",
+      "#ct-titre-vue{margin:22px 0 12px;font-size:20px;line-height:1.3}#ct-titre-vue:focus{outline:none}",
       ".ct-cmpc{margin-top:18px}",
       ".ct-cmpc .tete{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}",
       ".ct-cmpc table{width:100%;border-collapse:collapse;font-size:13.5px;",
@@ -344,6 +346,12 @@
       "  text-transform:uppercase;letter-spacing:.06em;color:var(--muted,#6a7583);font-weight:600}",
       ".ct-cmpc td b{font-weight:600}",
       ".ct-cmpc td small{color:var(--muted,#6a7583);font-size:11.5px;margin-left:5px;white-space:nowrap}",
+      ".ct-cmpc tr.ind td:first-child small{display:block;margin-left:0;white-space:normal}",
+      ".ct-cmpc thead th.ct-sens{font-weight:400;font-size:11.5px;line-height:1.35;color:var(--muted,#6a7583);max-width:130px}",
+      // Tableau large : le rang passe sous le chiffre, la colonne reste étroite.
+      ".ct-cmpc.large tr.ind td small{display:block;margin-left:0}",
+      ".ct-cmpc.large thead th:not(:first-child) .col{width:118px;margin-left:auto}.ct-cmpc.large thead th small{white-space:normal;overflow-wrap:anywhere}",
+      ".ct-cmpc .ct-cle-mieux{flex:1 1 100%;margin:0}",
       ".ct-cmpc td svg{vertical-align:middle;margin-left:8px}",
       ".ct-cmpc td.meilleur b{color:var(--accent,#2563eb)}",
       // L'en-tête reste collé sous la barre du site pendant qu'on descend :
@@ -553,6 +561,14 @@
     if (fmt === "pct") return v.toLocaleString("fr-FR", { maximumFractionDigits: 1 }) + " %";
     if (fmt === "dec") return v.toLocaleString("fr-FR", { maximumFractionDigits: 2 });
     return Math.round(v).toLocaleString("fr-FR");
+  }
+
+  // La valeur d'un indicateur avec ce qu'il faut pour la lire. Les loyers au
+  // m² sont publiés avec une décimale, donc au format « dec », qui n'écrit pas
+  // l'euro : « 46,7 » ne disait pas de quoi.
+  function valeur(v, ind) {
+    var t = nf(v, ind.fmt);
+    return ind.fmt === "dec" && v !== undefined && v !== null && /^€/.test(ind.unite || "") ? t + " €" : t;
   }
 
   // Quantiles : chaque classe reçoit à peu près le même nombre de communes.
@@ -1061,7 +1077,7 @@
         poly.unbindTooltip();
         poly.bindTooltip('<span class="ct-tip">' + esc(c.nom) +
           (estFrontalier() ? ' <span class="muted">' + esc(c.region || c.canton) + "</span>" : "") +
-          "<small>" + esc(ind.nom) + " : " + nf(v, ind.fmt) + "</small></span>", { sticky: true });
+          "<small>" + esc(ind.nom) + " : " + valeur(v, ind) + "</small></span>", { sticky: true });
       });
     });
     if (selection) surligner(selection, true);
@@ -1318,21 +1334,25 @@
     }
   }
 
-  // Le premier du classement est le meilleur, pas le plus grand. Pour un loyer
-  // ou une distance, « meilleur » veut dire plus petit : l'indicateur porte le
-  // sens, et le classement le suit.
-  function croissant(id) {
-    var ind = listeIndic().filter(function (i) { return i.id === id; })[0];
-    return !!(ind && ind.sens < 0);
-  }
+  // Un seul sens de classement pour tout le site : le 1er rang est le chiffre
+  // le plus élevé, jamais « le meilleur ». C'est la règle du portrait
+  // (app/portrait.js), et deux zones au même chiffre y ont le même rang : la
+  // même commune se lit donc au même rang dans les deux outils. SENS_RANG est
+  // écrit à côté des rangs.
+  var SENS_RANG = "du plus élevé au plus bas";
 
   function rang(id, nom) {
-    var sgn = croissant(id) ? -1 : 1;
-    var l = zones().filter(function (c) { return c.i[id] !== undefined; })
-      .sort(function (a, b) { return sgn * (b.i[id] - a.i[id]); });
-    for (var i = 0; i < l.length; i++) if (l[i].nom === nom) return [i + 1, l.length];
-    return null;
+    var c = communeDe(nom), v = c ? c.i[id] : undefined, plus = 0, n = 0;
+    if (v === undefined || v === null) return null;
+    zones().forEach(function (z) {
+      var x = z.i[id];
+      if (x === undefined || x === null) return;
+      n++;
+      if (x > v) plus++;
+    });
+    return [plus + 1, n];
   }
+  function ordinal(r) { return r + (r === 1 ? "er" : "e"); }
 
   // Où se place une valeur dans le pays, de 0 à 1. Sert la barre de position :
   // un rang sur cent ne dit pas si la commune est au milieu du peloton ou
@@ -1468,6 +1488,7 @@
 
   function fiche() {
     var k = document.getElementById("ct-fiche");
+    suivreTitreCarte();
     if (!k) return;
     if (mode === "deux") { k.innerHTML = ""; return; }
     if (mode === "carte") { ficheIndicateur(); return; }
@@ -1479,7 +1500,10 @@
     var h = '<div class="card ct-cmpc' + (large ? " large" : "") + '"><div class="tete">' +
       '<h3 style="margin:0 8px 0 0">' + (liste.length > 1 ? liste.length + " " + motZone(true) +
       " côte à côte" : esc(liste[0].nom) + ", toutes ses données") + "</h3>";
-    h += '</div><div class="defil"><table><thead><tr><th></th>';
+    // La couleur ne juge pas toute seule : ce qu'elle marque est écrit.
+    if (liste.length > 1) h += '<p class="hint ct-cle-mieux">En couleur, le chiffre le plus favorable des ' + motZone(true) +
+      (couche_nom === "quartiers" ? " comparés" : " comparées") + ", quand il y en a un : un loyer bas, un salaire élevé. Le rang, lui, va toujours " + SENS_RANG + ".</p>";
+    h += '</div><div class="defil"><table><thead><tr><th class="ct-sens">Rang ' + SENS_RANG + "</th>";
     // Chaque colonne porte ses commandes : la déplacer d'un cran, la retirer.
     // La couleur suit la position, sur la carte comme ici.
     liste.forEach(function (c, j) {
@@ -1508,11 +1532,13 @@
           if (best === null || (ind.sens > 0 ? v > vals[best] : v < vals[best])) best = i;
         });
       }
-      var r = '<tr class="ind" data-ind="' + ind.id + '"><td>' + esc(ind.nom) + "</td>";
+      // L'unité suit le nom de la ligne, sauf quand le chiffre la porte déjà.
+      var u = ind.unite && !/^[%×€]$/.test(ind.unite) ? "<small>" + esc(ind.unite) + "</small>" : "";
+      var r = '<tr class="ind" data-ind="' + ind.id + '"><td>' + esc(ind.nom) + u + "</td>";
       liste.forEach(function (c, i) {
         var v = vals[i], rg = v === undefined ? null : rang(ind.id, c.nom);
-        r += '<td class="' + (i === best ? "meilleur" : "") + '"><b>' + nf(v, ind.fmt) + "</b>" +
-          (rg ? "<small>" + rg[0] + "e/" + rg[1] + "</small>" : "") +
+        r += '<td class="' + (i === best ? "meilleur" : "") + '"><b>' + valeur(v, ind) + "</b>" +
+          (rg ? "<small>" + ordinal(rg[0]) + " sur " + rg[1] + "</small>" : "") +
           (serieDe(ind.id) ? courbe(c, ind.id) : "") + "</td>";
       });
       return r + "</tr>";
@@ -1828,8 +1854,8 @@
       var v = c.i[champ], rg = v === undefined ? null : rang(champ, c.nom), p = position(champ, v);
       h += '<tr><td><i class="pt" style="background:' + CAT[j] + '"></i>' + esc(ind.nom) +
         (ind.unite ? "<small>en " + esc(ind.unite) + "</small>" : "") +
-        '</td><td class="n"><b>' + nf(v, ind.fmt) + "</b></td>" +
-        '<td class="n muted">' + (rg ? rg[0] + "e sur " + rg[1] + " " + motZone(true) : "") + "</td>" +
+        '</td><td class="n"><b>' + valeur(v, ind) + "</b></td>" +
+        '<td class="n muted">' + (rg ? ordinal(rg[0]) + " sur " + rg[1] + " " + motZone(true) + "<small>" + SENS_RANG + "</small>" : "") + "</td>" +
         '<td class="jg" title="Position entre la plus basse et la plus haute valeur"><div class="ct-jauge"><i style="width:' +
         (p === null ? 0 : Math.max(2, 100 * p)).toFixed(1) + "%;background:" + CAT[j] + '"></i></div></td></tr>';
     });
@@ -1958,7 +1984,7 @@
       var bas = i === 0 ? mini : br[i - 1];
       var haut = i === RAMPE.length - 1 ? maxi : br[i];
       h += '<div class="lg"><b style="background:' + RAMPE[i] + '"></b><span>' +
-        nf(bas, ind.fmt) + (i === RAMPE.length - 1 ? " et +" : "") + "</span></div>";
+        valeur(bas, ind) + (i === RAMPE.length - 1 ? " et +" : "") + "</span></div>";
     }
     if (manquantes) h += '<div class="na"><i></i>' + manquantes + " " +
       motZone(manquantes > 1) + " sans donnée</div>";
@@ -1986,12 +2012,11 @@
         "</b>" + h.slice(h.indexOf('<div class="ct-legende">'), h.indexOf('<p class="hint"'));
     }
 
-    var sgn = croissant(courant) ? -1 : 1;
     var tri = zones().slice().sort(function (a, b) {
       var x = a.i[courant], y = b.i[courant];
       if (x === undefined) return 1;
       if (y === undefined) return -1;
-      return sgn * (y - x);
+      return y - x;
     });
     tableauRangs(tri, ind, courant, function (v) { return RAMPE[classe(v, br)]; });
   }
@@ -2007,14 +2032,17 @@
     // page, sous la carte : ici la colonne alignait « 17,1 », « 18,8 » sans
     // dire de quoi. Ils sont rappelés dans le titre du classement.
     var t = "<h3>Classement des " + zones().length + " " + motZone(true) +
-      (ind && ind.nom ? '<span class="ct-rang-de">' + esc(ind.nom) + (ind.unite ? ", en " + esc(ind.unite) : "") + "</span>" : "") + "</h3>" +
+      (ind && ind.nom ? '<span class="ct-rang-de">' + esc(ind.nom) + (ind.unite ? ", en " + esc(ind.unite) : "") + ", " + SENS_RANG + "</span>" : "") + "</h3>" +
       '<div class="ct-scroll"><table class="ct-tbl" aria-label="Classement, ' + esc(ind.nom || "") + '"><tbody id="ct-rangs">';
+    // Deux zones au même chiffre portent le même rang, comme dans la fiche.
+    var rg = 0, avant;
     tri.forEach(function (c, idx) {
       var v = c.i[champ];
+      if (v !== avant) { rg = idx + 1; avant = v; }
       var part = v === undefined ? 0 : Math.max(2, 100 * (v - mini) / (maxi - mini || 1));
       t += '<tr tabindex="0" data-nom="' + esc(c.nom) + '"><td class="n muted" style="width:26px">' +
-        (v === undefined ? "" : idx + 1) + '</td><td role="rowheader">' + esc(c.nom) +
-        '</td><td class="n">' + nf(v, ind.fmt) + '</td><td style="width:64px"><div class="ct-jauge"><i style="width:' +
+        (v === undefined ? "" : rg) + '</td><td role="rowheader">' + esc(c.nom) +
+        '</td><td class="n">' + valeur(v, ind) + '</td><td style="width:64px"><div class="ct-jauge"><i style="width:' +
         part.toFixed(1) + "%;background:" + (v === undefined ? SANS : couleurDe(v, c)) +
         '"></i></div></td></tr>';
     });
@@ -2380,7 +2408,7 @@
       if (!k) return;
       var ind = kb.indicateurs.filter(function (x) { return x.id === indCmp[i]; })[0];
       if (!ind) return;
-      k.innerHTML = esc(nom) + " : " + nf(c.i[ind.id], ind.fmt) +
+      k.innerHTML = esc(nom) + " : " + valeur(c.i[ind.id], ind) +
         ' <span>' + esc(ind.unite || "") + "</span>";
     });
   }
@@ -2398,7 +2426,7 @@
         poly.setStyle({ fillColor: ok ? RAMPE[classe(v, br)] : SANS, fillOpacity: ok ? .68 : .35 });
         poly.unbindTooltip();
         poly.bindTooltip('<span class="ct-tip">' + esc(c.nom) + "<small>" +
-          esc(ind.nom) + " : " + nf(v, ind.fmt) + "</small></span>", { sticky: true });
+          esc(ind.nom) + " : " + valeur(v, ind) + "</small></span>", { sticky: true });
       });
     });
     var lg = document.getElementById("ct-lg-" + i);
@@ -2407,7 +2435,7 @@
       for (j = 0; j < RAMPE.length; j++) {
         var bas = j === 0 ? Math.min.apply(null, vals) : br[j - 1];
         h += '<div class="lg"><b style="background:' + RAMPE[j] + '"></b><span>' +
-          nf(bas, ind.fmt) + (j === RAMPE.length - 1 ? " et +" : "") + "</span></div>";
+          valeur(bas, ind) + (j === RAMPE.length - 1 ? " et +" : "") + "</span></div>";
       }
       lg.innerHTML = h;
     }
@@ -2868,7 +2896,7 @@
   // panier reste celui de cet onglet, plus large (dix zones, quartiers et
   // voisins compris) et jamais enregistré : la sélection le remplit à la
   // demande, elle ne le remplace pas et n'en reçoit rien.
-  var demandee = null, demandeesPanier = null;
+  var demandee = null, demandeesPanier = null, demandeLe = 0;
   function servirPanier() {
     if (!demandeesPanier || !map || !kb) return;
     var noms = demandeesPanier;
@@ -2881,6 +2909,33 @@
     selection = noms[0];
     if (mode !== "communes") changerMode("communes");
     else { boutons(); dessinerChoix(); fiche(); }
+    arriverSurCarte(noms);
+  }
+
+  // « Les voir sur la carte » arrive sur la carte, et non sur le chapeau et les
+  // réglages qui la précèdent. La carte n'avait pas de titre : celui-ci nomme
+  // les communes demandées et reçoit le focus. Il est retiré dès que la
+  // comparaison change, parce qu'il ne serait plus vrai. Si le visiteur a
+  // défilé pendant le chargement, on ne le déplace pas.
+  function arriverSurCarte(noms) {
+    var vue = document.querySelector("#panel-cartes .ct-vue");
+    retirerTitreCarte();
+    if (!vue || document.getElementById(PANEL).hidden) return;
+    var t = document.createElement("h2");
+    t.id = "ct-titre-vue";
+    t.textContent = (noms.length > 1 ? noms.slice(0, -1).join(", ") + " et " : "") + noms[noms.length - 1] + " sur la carte";
+    vue.parentNode.insertBefore(t, vue);
+    titreDe = noms.join("|");
+    if (!window.HISTORIQUE.gesteDepuis(demandeLe)) window.HISTORIQUE.arriver(t);
+  }
+  var titreDe = null;
+  function retirerTitreCarte() {
+    var t = document.getElementById("ct-titre-vue");
+    if (t) t.parentNode.removeChild(t);
+    titreDe = null;
+  }
+  function suivreTitreCarte() {
+    if (titreDe !== null && (mode !== "communes" || panierCommunes.join("|") !== titreDe)) retirerTitreCarte();
   }
   function servirDemande() {
     servirPanier();
@@ -2892,7 +2947,7 @@
   }
   window.CARTES = {
     montrer: function (nom) { demandee = nom; setTimeout(servirDemande, 200); },
-    comparer: function (noms) { demandee = null; demandeesPanier = (noms || []).slice(); setTimeout(servirDemande, 200); }
+    comparer: function (noms) { demandee = null; demandeesPanier = (noms || []).slice(); demandeLe = Date.now(); setTimeout(servirDemande, 200); }
   };
 
   function init() {

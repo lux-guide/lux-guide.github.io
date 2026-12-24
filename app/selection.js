@@ -283,18 +283,13 @@
     if (cible) { try { cible.focus({ preventScroll: true }); } catch (e) { cible.focus(); } }
   }
 
+  // La comparaison s'ouvre sur son résultat, pas en haut du panneau : le
+  // portrait s'en charge, il sait quand elle est écrite.
   function comparer(noms) {
     if (noms.length < 2) return;
-    window.location.hash = "#portrait/comparer/" + noms.slice(0, MAX_COMPARER).map(encodeURIComponent).join("/");
-    // Le bouton cliqué vient de disparaître avec son panneau : le focus va au
-    // titre de la comparaison dès qu'il est écrit. Le portrait le fait déjà
-    // quand il est ouvert ; à sa première ouverture, c'est ici que cela se joue.
-    var essais = 0;
-    (function viser() {
-      var t = document.getElementById("pt-c-titre"), p = document.getElementById("panel-portrait");
-      if (t && p && !p.hidden) { try { t.focus({ preventScroll: true }); } catch (e) { t.focus(); } return; }
-      if (essais++ < 40) window.setTimeout(viser, 100);
-    })();
+    var l = noms.slice(0, MAX_COMPARER);
+    if (window.PORTRAIT && window.PORTRAIT.comparer) window.PORTRAIT.comparer(l);
+    else window.location.hash = "#portrait/comparer/" + l.map(encodeURIComponent).join("/");
   }
 
   function clicBarre(t, hote) {

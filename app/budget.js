@@ -536,8 +536,69 @@
 
   function champ(id, lib, valeur, extra) {
     return '<div><label for="' + id + '">' + lib + '</label><input type="number" inputmode="decimal" id="' + id + '" min="0" step="' +
-      (extra && extra.pas || 50) + '" value="' + esc(valeur) + '"' + (extra && extra.vide ? ' placeholder="' + esc(extra.vide) + '"' : "") + ">" +
-      (extra && extra.aide ? '<p class="aide-champ">' + extra.aide + "</p>" : "") + "</div>";
+      (extra && extra.pas || 50) + '" value="' + esc(valeur) + '"' + (extra && extra.vide ? ' placeholder="' + esc(extra.vide) + '"' : "") +
+      (extra && extra.aide ? ' aria-describedby="' + id + '-aide"' : "") + ">" +
+      (extra && extra.aide ? '<p class="aide-champ" id="' + id + '-aide">' + extra.aide + "</p>" : "") + "</div>";
+  }
+
+  // ---------- Ce que le simulateur a déjà ----------
+
+  // Le salaire que la personne a tapé dans le simulateur, ramené au mois. Lu
+  // dans ses champs, comme versSimulateur() y écrit. Le brut d'origine n'est
+  // le salaire de personne : tant qu'il n'a pas changé, il n'y a rien à
+  // proposer. C'est le test que fait aussi la carte de Mon dossier.
+  function saisieSimulateur() {
+    var b = document.getElementById("s-brut"), b2 = document.getElementById("s-brut2"),
+        cl = document.getElementById("s-classe"), m = document.getElementById("s-mois"), mono = document.getElementById("s-monoparental");
+    if (!b || !cl || !m || b.value === b.defaultValue || !(nombre(b.value) > 0)) return null;
+    var mois = Number(m.value) === 13 ? 13 : 12;
+    // Au centime : c'est ce qui rend, une fois remultiplié, le même brut annuel.
+    function auMois(v) { return Math.round(nombre(v) / mois * 100) / 100; }
+    function coche(id) { var e = document.getElementById(id); return !!(e && e.checked); }
+    return { an1: nombre(b.value), an2: b2 ? nombre(b2.value) : 0,
+             brut1: auMois(b.value), brut2: b2 && nombre(b2.value) > 0 ? auMois(b2.value) : 0,
+             classe: cl.value, mois: mois, mono: !!(mono && mono.checked),
+             // Deux options du simulateur que ce budget n'a pas : le net y sera
+             // différent, autant le dire avant.
+             impatrie: coche("s-impatrie"), sansForfaits: !coche("s-forfaits") };
+  }
+
+  // Une ligne et un bouton, seulement quand il n'y a aucun salaire ici. Rien
+  // n'est écrit tant que la personne n'a pas cliqué.
+  function reprise() {
+    if (nombre(etat.brut1) > 0 || nombre(etat.brut2) > 0) return "";
+    var s = saisieSimulateur();
+    if (!s) return "";
+    var cl = CLASSES.filter(function (c) { return c[0] === s.classe; })[0];
+    return '<div class="bg-reprise"><p>Dans le simulateur, vous avez saisi <b>' + eur(s.an1) + " brut par an</b>, soit " + eur(s.brut1) + " par mois" +
+      (s.brut2 ? ", et " + eur(s.an2) + " pour le conjoint" : "") + " (" + (cl ? cl[1].toLowerCase() + ", " : "") + s.mois + " mois)." +
+      (s.impatrie || s.sansForfaits ? " Le net sera différent ici : ce budget compte toujours les forfaits, jamais le régime des impatriés." : "") +
+      '</p><button type="button" class="btn ghost petit" id="bg-reprendre">Reprendre ce salaire ici</button></div>';
+  }
+
+  function majReprise() {
+    var z = $("#bg-reprise");
+    if (!z) return;
+    var h = reprise();
+    // Réécrite seulement si elle change : le bouton peut avoir le focus.
+    if (z.getAttribute("data-dit") !== h) { z.innerHTML = h; z.setAttribute("data-dit", h); }
+  }
+
+  function reprendreSimulateur() {
+    var s = saisieSimulateur();
+    if (!s) return;
+    etat.brut1 = String(s.brut1); etat.brut2 = s.brut2 ? String(s.brut2) : "";
+    if (CLASSES.some(function (c) { return c[0] === s.classe; })) etat.classe = s.classe;
+    etat.mois = s.mois; etat.mono = s.mono;
+    garder(); redessinerFormulaire(); resultat();
+    var b = $("#bg-brut1");
+    if (b) b.focus();
+  }
+
+  // Le même brut, à l'année : le simulateur demande l'autre.
+  function direAlAnnee(v) {
+    var mois = etat.mois === 13 ? 13 : 12;
+    return nombre(v) > 0 ? "Par mois. Soit " + eur(nombre(v) * mois) + " par an, sur " + mois + " mois." : "Le montant d'un mois.";
   }
 
   // Le texte sous le champ du loyer : il dépend de la commune et de ce qui est
@@ -594,9 +655,10 @@
     var h = '<div class="card bg-form">';
 
     h += "<h2>Votre salaire</h2>";
+    h += '<div id="bg-reprise">' + reprise() + "</div>";
     h += '<div class="bg-champs deux">' +
-      champ("bg-brut1", "Brut mensuel, en euros", etat.brut1, { pas: 100, vide: "Votre brut" }) +
-      champ("bg-brut2", "Brut mensuel du conjoint", etat.brut2, { pas: 100, vide: "Vide si une seule paie" }) +
+      champ("bg-brut1", "Brut mensuel, en euros", etat.brut1, { pas: 100, vide: "Votre brut", aide: direAlAnnee(etat.brut1) }) +
+      champ("bg-brut2", "Brut mensuel du conjoint", etat.brut2, { pas: 100, vide: "Vide si une seule paie", aide: direAlAnnee(etat.brut2) }) +
       '<div><label for="bg-classe">Classe d\'impôt</label><select id="bg-classe">' +
       CLASSES.map(function (k) { return '<option value="' + k[0] + '"' + (k[0] === etat.classe ? " selected" : "") + ">" + k[1] + "</option>"; }).join("") +
       '</select><p class="aide-champ">Un doute ? <button type="button" class="bg-lien" id="bg-vers-classe">Ma classe d\'impôt</button></p></div>' +
@@ -683,6 +745,8 @@
     var a = $("#bg-loyer-aide"); if (a) a.innerHTML = aideLoyer();
     var b = $("#bg-aide-alloc"); if (b) b.innerHTML = aideAllocations();
     var s = $("#bg-aide-salaire"); if (s) s.innerHTML = aideSalaire();
+    ["brut1", "brut2"].forEach(function (k) { var z = $("#bg-" + k + "-aide"); if (z) z.textContent = direAlAnnee(etat[k]); });
+    majReprise();
     var m = $("#bg-mono-ligne"); if (m) m.hidden = nombre(etat.brut1) > 0 && nombre(etat.brut2) > 0;
   }
 
@@ -730,6 +794,7 @@
         try { localStorage.removeItem(STOCKAGE); } catch (err) { /* rien à effacer */ }
         etat = origine(); redessinerFormulaire(); resultat(); return;
       }
+      if (t.id === "bg-reprendre") { reprendreSimulateur(); return; }
       if (t.id === "bg-vers-sim") { versSimulateur(); return; }
       if (t.id === "bg-vers-classe") {
         aller("simulateur");
@@ -824,6 +889,8 @@
       ".bg-form h2:not(:first-child){margin-top:28px;padding-top:24px;border-top:1px solid var(--border)}",
       ".bg-champs{display:grid;gap:18px}.bg-champs.deux{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}",
       ".bg-form input[type=number],.bg-form input[type=text],.bg-form select{width:100%;min-height:44px}",
+      ".bg-reprise{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:0 0 18px;padding:14px 16px;border:1px solid var(--border-fort);border-radius:12px;background:var(--accent-soft)}",
+      ".bg-reprise p{flex:1 1 240px;margin:0;font-size:14px;line-height:1.5;color:var(--text-2)}.bg-reprise .btn{flex:none}",
       ".bg-coche{display:flex;align-items:center;gap:10px;min-height:44px;margin:12px 0 0;font-size:14px;line-height:1.4;cursor:pointer;text-transform:none;letter-spacing:0;color:var(--text-2);font-weight:400}",
       ".bg-coche input{width:18px;height:18px;flex:none;margin:0;padding:0;accent-color:var(--accent)}",
       ".bg-aide-large{margin-top:10px}",
@@ -969,6 +1036,8 @@
     function suivre() {
       document.body.classList.toggle("bg-imprime-budget", !p.hidden);
       if (!p.hidden) init();
+      // Le simulateur a pu recevoir un salaire depuis la dernière visite.
+      if (!p.hidden && kb) majReprise();
     }
     var obs = new MutationObserver(suivre);
     obs.observe(p, { attributes: true, attributeFilter: ["hidden"] });

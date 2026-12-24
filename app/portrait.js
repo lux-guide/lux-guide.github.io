@@ -251,6 +251,11 @@
 
   function ordinal(r) { return r + (r === 1 ? "er" : "e"); }
 
+  // Le sens du rang, écrit à côté de lui. Les mêmes mots que dans « Les
+  // communes, chiffre par chiffre » (SENS_RANG de app/cartes.js).
+  var SENS_RANG = "du plus élevé au plus bas";
+  function phraseSens() { return '<p class="pt-sens">Tous les rangs vont ' + SENS_RANG + " : le 1er est le chiffre le plus grand, pas le « meilleur ».</p>"; }
+
   function rangTxt(niv, id, v) {
     var s = stat(niv, id);
     return ordinal(rang(niv, id, v)) + " rang sur " +
@@ -593,7 +598,7 @@
     });
     var h = "Après la luxembourgeoise, la nationalité la plus présente est " + la(c0) + " : <b>" +
       nombre(n[c0], "ent") + "</b> inscrits, soit <b>" + nombre(part, "pct") + "</b> du registre " +
-      (niv === C ? "de la commune" : "du quartier") + " (" + ordinal(plus + 1) + " rang sur " + connus + " pour cette part)";
+      (niv === C ? "de la commune" : "du quartier") + " (" + ordinal(plus + 1) + " rang sur " + connus + " pour cette part, " + SENS_RANG + ")";
     if (l.length > 1) {
       h += ". Viennent ensuite " + l.slice(1).map(function (c) { return la(c) + " (" + nombre(n[c], "ent") + ")"; }).join(" et ");
     }
@@ -814,7 +819,7 @@
       var v = val(niv, i, id), d = def(niv, id), s = stat(niv, id), u = d.fmt === "pct" ? "" : ((DIRE[id] || {}).u || "");
       h += '<div class="pt-b' + (v === null ? " vide" : "") + '"><div class="pt-b-tete"><span>' + esc(l[1]) + "</span><b>" +
         (v === null ? "non publié" : nombre(v, d.fmt, id) + u) + "</b></div>" +
-        '<div class="pt-b-axe"' + (v === null ? "" : ' title="' + esc(rangTxt(niv, id, v)) + '"') + '><i class="pt-b-med"></i>' +
+        '<div class="pt-b-axe"' + (v === null ? "" : ' title="' + esc(rangTxt(niv, id, v) + ", " + SENS_RANG) + '"') + '><i class="pt-b-med"></i>' +
         (v === null ? "" : '<i class="pt-b-pt" style="left:' + (position(niv, id, v) * 100).toFixed(1) + '%"></i>') + "</div>" +
         '<div class="pt-b-bornes"><span>' + nombre(s.min, d.fmt, id) + "</span><span>médiane " + nombre(s.med, d.fmt, id) + "</span><span>" + nombre(s.max, d.fmt, id) + "</span></div></div>";
     });
@@ -865,7 +870,7 @@
 
     h += '<div class="pt-grille"><article class="pt-texte" id="pt-texte"><header><h2>' + esc(z.nom) + '</h2><p class="pt-canton">' + canton(z.canton, true) +
       " · un portrait en phrases, écrit à partir des chiffres publiés</p>" +
-      outils(boutonGarder(z.nom, false) + '<button type="button" class="btn ghost petit" id="pt-vers-cmp">Comparer avec…</button>') + "</header>" +
+      outils(boutonGarder(z.nom, false) + '<button type="button" class="btn ghost petit" id="pt-vers-cmp">Comparer avec…</button>') + "</header>" + phraseSens() +
       rendreParas(portraitCommune(i)) + semblables(z.nom) + comparerAvec(z.nom) +
       '<section class="pt-para pt-ecran"><h3>Aller plus loin avec cette commune</h3><p class="pt-actions">' +
       '<button type="button" class="btn ghost petit" data-vers="trouver">La classer selon mes critères</button>' +
@@ -1102,7 +1107,9 @@
 
   function ligneCmp(x) {
     var id = x.id, d = def(NC, id), s = stat(NC, id), dire = DIRE[id] || {}, u = d.fmt === "pct" ? "" : (dire.u || "");
-    var h = '<div class="pt-c-l" data-ligne="' + id + '"><h4>' + esc(dire.nom || d.nom) + '</h4><ul class="pt-c-vals">';
+    // La distance et le trajet disent leur sens dans le rang même (« 3e plus proche »).
+    var sens = CMP[id].dist || CMP[id].tp ? "" : ' <span class="pt-c-sens">rang ' + SENS_RANG + "</span>";
+    var h = '<div class="pt-c-l" data-ligne="' + id + '"><h4>' + esc(dire.nom || d.nom) + sens + '</h4><ul class="pt-c-vals">';
     x.L.forEach(function (c, k) {
       h += '<li><i class="pt-c-pt ' + MARQUES[k] + '" aria-hidden="true"></i><span class="pt-c-nom">' + esc(c.nom) + "</span>" +
         (c.v === null ? '<span class="pt-c-v vide">' + (CMP[id].dist || CMP[id].tp ? "sans objet" : "non publié") + "</span>" :
@@ -1233,15 +1240,17 @@
     return h;
   }
 
-  function comparer(noms) {
+  // surPlace : un champ de la comparaison vient de changer. La page se réécrit
+  // sans bouger, et c'est le champ qui reprend le focus.
+  function comparer(noms, surPlace) {
     var l = nettoyerCmp(noms);
     if (l.length < 2) return false;
     etat.cmp = l; etat.vue = "comparer";
-    garder(); corps(); poserAdresse();
-    var t = $("#pt-c-titre"), p = document.getElementById(PANEL);
-    if (p && p.scrollIntoView) p.scrollIntoView({ block: "start" });
-    // Le titre reçoit le focus : un lecteur d'écran annonce la nouvelle page.
-    if (t) { try { t.focus({ preventScroll: true }); } catch (e) { t.focus(); } }
+    montrerVue();
+    // L'écran arrive sur le résultat, et non sur le chapeau et le formulaire
+    // qui le précèdent. Le titre reçoit le focus : un lecteur d'écran annonce
+    // la nouvelle page.
+    if (!surPlace) window.HISTORIQUE.arriver($("#pt-c-titre"));
     return true;
   }
 
@@ -1327,20 +1336,18 @@
     return h;
   }
 
-  function comparerQ(noms) {
+  function comparerQ(noms, surPlace) {
     var l = nettoyerCmpQ(noms);
     if (l.length < 2) return false;
     etat.cmpq = l; etat.vue = "cmpq"; etat.commune = "Luxembourg";
-    garder(); corps(); poserAdresse();
-    var t = $("#pt-c-titre"), p = document.getElementById(PANEL);
-    if (p && p.scrollIntoView) p.scrollIntoView({ block: "start" });
-    if (t) { try { t.focus({ preventScroll: true }); } catch (e) { t.focus(); } }
+    montrerVue();
+    if (!surPlace) window.HISTORIQUE.arriver($("#pt-c-titre"));
     return true;
   }
 
   function ouvrirQuartier(nom) {
     etat.vue = "portrait"; etat.commune = "Luxembourg"; etat.quartier = nom;
-    garder(); corps(); poserAdresse(); viser("#pt-q-detail");
+    montrerVue(); viser("#pt-q-detail");
   }
 
   // Le pied de page de l'impression : les sources, numérotées dans l'ordre
@@ -1403,7 +1410,7 @@
       "la taille des ménages, la part de maisons et la densité ne figurent dans la base qu'à l'échelle de la commune : pour ces chiffres, le portrait de Luxembourg ci-dessus vaut pour toute la ville. " +
       "Par quartier, la base contient les loyers et les prix annoncés (Observatoire de l'Habitat), et la population, les âges et les nationalités (comptage de la Ville).</div>";
 
-    h += '<div class="pt-q-grille"><div class="card pt-q-rang"><h3>Les quartiers classés</h3><div class="pt-q-choix" role="group" aria-label="Chiffre du classement">';
+    h += '<div class="pt-q-grille"><div class="card pt-q-rang"><h3>Les quartiers classés, ' + SENS_RANG + '</h3><div class="pt-q-choix" role="group" aria-label="Chiffre du classement">';
     Q_CLASSEMENTS.forEach(function (c) {
       if (!Q.inds[c[0]]) return;
       h += '<button type="button" class="chip' + (c[0] === id ? " actif" : "") + '" aria-pressed="' + (c[0] === id) + '" data-qind="' + c[0] + '">' + esc(c[1]) + "</button>";
@@ -1434,7 +1441,7 @@
         carte(Q, function () { return ""; }, function (j) { return Q.zones[j].nom; }, "Carte des quartiers de Luxembourg-Ville") + "</div>";
     } else {
       var z = Q.zones[qi];
-      h += '<article class="card pt-texte"><header><h2>' + esc(z.nom) + '</h2><p class="pt-canton">Quartier de Luxembourg-Ville</p></header>' +
+      h += '<article class="card pt-texte"><header><h2>' + esc(z.nom) + '</h2><p class="pt-canton">Quartier de Luxembourg-Ville</p></header>' + phraseSens() +
         '<div class="pt-q-carte">' + carte(Q, function (j) { return j === qi ? "sel" : ""; }, function (j) { return Q.zones[j].nom; },
           "Carte des quartiers de Luxembourg-Ville, " + z.nom + " mis en avant") + "</div>" +
         rendreParas(portraitQuartier(qi)) +
@@ -1862,6 +1869,7 @@
     refs = [];
     z.innerHTML = etat.vue === "chercher" ? vueChercher() : (etat.vue === "comparer" ? vueComparer() : (etat.vue === "cmpq" ? vueComparerQ() : vuePortrait()));
     if (etat.vue !== "chercher") z.insertAdjacentHTML("beforeend", pied());
+    z.setAttribute("data-lu", adresse());
     majTitre();
     var p = document.getElementById(PANEL);
     // La vue affichée, lisible par la feuille d'impression : sur le papier,
@@ -1926,9 +1934,32 @@
       (etat.quartier && etat.commune === "Luxembourg" ? "/" + encodeURIComponent(etat.quartier) : ""));
   }
 
-  function poserAdresse() {
+  // geste vaut true quand le visiteur a choisi ce qui s'affiche : l'adresse
+  // devient une entrée d'historique, et le bouton retour la retrouve. Remettre
+  // un état en place ne fait que compléter l'entrée où l'on est.
+  // Ni l'un ni l'autre ne déclenche « hashchange » : pas de boucle possible.
+  function poserAdresse(geste) {
     var h = adresse();
-    try { if (window.location.hash !== h) history.replaceState(null, "", h); } catch (e) { /* file:// */ }
+    if (window.location.hash === h) return;
+    if (geste) { window.HISTORIQUE.pousser(h); return; }
+    try { history.replaceState(history.state, "", h); } catch (e) { /* file:// */ }
+  }
+
+  // L'onglet s'ouvre sous l'adresse « #portrait », sur la dernière lecture :
+  // l'adresse la nomme aussitôt, sinon un retour ne saurait pas la retrouver.
+  function completerAdresse() {
+    if (kb && $("#pt-corps") && window.location.hash === "#portrait") poserAdresse();
+  }
+
+  // Une commune, un quartier ou une comparaison ouverts par un geste. L'entrée
+  // est créée avant le dessin : le titre de l'onglet et la hauteur de la page
+  // sont encore ceux de la lecture que l'on quitte.
+  function montrerVue() {
+    if (etat.vue === "comparer") {
+      etat.cmp = nettoyerCmp(etat.cmp);
+      if (etat.cmp.length < 2) etat.cmp = nettoyerCmp(etat.cmp.concat(paireParDefaut()));
+    }
+    garder(); poserAdresse(true); corps();
   }
 
   function lireAdresse() {
@@ -1972,7 +2003,7 @@
     if (!c) return;
     if (c.nom !== etat.commune) etat.quartier = "";
     etat.commune = c.nom; etat.vue = "portrait";
-    garder(); corps(); poserAdresse();
+    montrerVue();
     if (!sansDefiler) {
       var p = document.getElementById(PANEL);
       if (p && p.scrollIntoView) p.scrollIntoView({ block: "start" });
@@ -2010,8 +2041,7 @@
         if (txt) txt.hidden = ouvert;
         return;
       }
-      // garder() passe après le dessin : c'est lui qui choisit la paire quand il n'y en a pas encore.
-      if (t.dataset.vue) { etat.vue = t.dataset.vue; corps(); garder(); poserAdresse(); return; }
+      if (t.dataset.vue) { etat.vue = t.dataset.vue; montrerVue(); return; }
       if (t.dataset.outil === "imprimer") { window.print(); return; }
       if (t.dataset.outil === "copier") { copierLien(t); return; }
       if (t.id === "pt-vers-cmp") {
@@ -2044,12 +2074,12 @@
       if (t.dataset.qind) { etat.qInd = t.dataset.qind; garder(); corps(); viser("#pt-quartiers .pt-q-rang"); return; }
       if (t.dataset.quartier) {
         etat.quartier = etat.quartier === t.dataset.quartier ? "" : t.dataset.quartier;
-        garder(); corps(); poserAdresse(); viser("#pt-q-detail");
+        montrerVue(); viser("#pt-q-detail");
         return;
       }
       if (t.tagName.toLowerCase() === "path" && t.dataset.zone) {
         if (etat.vue === "cmpq") ouvrirQuartier(t.dataset.zone);
-        else if (t.closest(".pt-quartiers")) { etat.quartier = t.dataset.zone; garder(); corps(); poserAdresse(); viser("#pt-q-detail"); }
+        else if (t.closest(".pt-quartiers")) { etat.quartier = t.dataset.zone; montrerVue(); viser("#pt-q-detail"); }
         else montrerCommune(t.dataset.zone, etat.vue === "portrait");
         return;
       }
@@ -2112,7 +2142,7 @@
         // réécrit, et la liste retrouve le focus.
         var ks = Number(t.dataset.qslot), lq = etat.cmpq.slice();
         if (!t.value) lq = lq.slice(0, 2); else lq[Math.min(ks, lq.length)] = t.value;
-        comparerQ(lq);
+        comparerQ(lq, true);
         var encore = document.getElementById("pt-cq-" + ks);
         if (encore) encore.focus();
         return;
@@ -2148,14 +2178,35 @@
       else if (e.target.dataset && e.target.dataset.slot) { e.preventDefault(); changerSlot(e.target, true); }
     });
     window.addEventListener("hashchange", function () {
+      completerAdresse();
+      // L'adresse nomme déjà ce qui est dessiné (un retour depuis un autre
+      // onglet) : rien à refaire, une source dépliée reste dépliée.
+      var avant = adresse();
       if (!lireAdresse()) return;
-      garder(); corps();
-      // Une comparaison ouverte par un lien (la barre « Ma sélection », par
-      // exemple) : le titre reçoit le focus, comme quand on la lance d'ici.
+      if (adresse() !== avant || $("#pt-corps").getAttribute("data-lu") !== avant) { garder(); corps(); }
+      // Une comparaison ouverte par un lien : le titre reçoit le focus, comme
+      // quand on la lance d'ici.
       var t = etat.vue === "comparer" || etat.vue === "cmpq" ? $("#pt-c-titre") : null;
       if (t) { try { t.focus({ preventScroll: true }); } catch (e) { t.focus(); } }
+      arriverComparaison();
     });
     if (window.SELECTION) window.SELECTION.surChangement(majSelection);
+  }
+
+  // « Comparer » dans la barre de la sélection, depuis n'importe quel onglet :
+  // l'écran arrive sur le résultat. À la première ouverture, il attend que la
+  // base soit lue ; si le visiteur a défilé entre-temps, on ne le déplace pas.
+  var comparaisonDemandee = 0;
+  function demanderComparaison(noms) {
+    var h = "#portrait/comparer/" + noms.map(encodeURIComponent).join("/");
+    comparaisonDemandee = Date.now();
+    if (window.location.hash === h) arriverComparaison(); else window.location.hash = h;
+  }
+  function arriverComparaison() {
+    var quand = comparaisonDemandee;
+    comparaisonDemandee = 0;
+    if (!quand || etat.vue !== "comparer" || document.getElementById(PANEL).hidden || window.HISTORIQUE.gesteDepuis(quand)) return;
+    window.HISTORIQUE.arriver($("#pt-c-titre"));
   }
 
   // Depuis un portrait : le nom tapé dans « Comparer avec… ».
@@ -2169,7 +2220,7 @@
   // pendant la frappe, pour ne pas reprocher un nom qui n'est pas fini.
   function changerSlot(champ, dire) {
     var k = Number(champ.dataset.slot), aide = $("#pt-c-aide"), c = trouverCommune(champ.value), l = etat.cmp.slice();
-    if (!champ.value.trim() && k === 2) { if (l.length > 2) comparer(l.slice(0, 2)); return; }
+    if (!champ.value.trim() && k === 2) { if (l.length > 2) comparer(l.slice(0, 2), true); return; }
     if (c && c.nom === l[k]) return;
     if (!c || l.indexOf(c.nom) >= 0) {
       if (dire && aide) aide.textContent = c ? c.nom + " est déjà dans la comparaison." : "Ce nom ne désigne pas une commune, ou en désigne plusieurs : choisissez dans la liste.";
@@ -2177,7 +2228,7 @@
     }
     if (k > l.length) k = l.length;
     l[k] = c.nom;
-    comparer(l);
+    comparer(l, true);
     var again = document.getElementById("pt-c-" + k);
     if (again) again.focus();
   }
@@ -2330,6 +2381,7 @@
       "#pt-c-titre:focus{outline:none}",
       ".pt-c-l{padding:16px 0;border-top:1px solid var(--border)}.pt-c-theme h3+.pt-c-l{border-top:0;padding-top:4px}",
       ".pt-c-l h4{margin:0 0 8px;font-size:15px;line-height:1.35;font-weight:650;color:var(--text)}",
+      ".pt-c-sens{font-size:12.5px;font-weight:400;color:var(--muted);margin-left:6px}@media(max-width:640px){.pt-c-sens{display:block;margin:0}}.pt-sens{margin:16px 0 0;font-size:13px;line-height:1.55;color:var(--muted)}",
       ".pt-c-vals{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:6px 18px}",
       ".pt-c-vals li{display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-areas:\"m n\" \". v\" \". r\";column-gap:8px;align-items:center;font-size:14px;line-height:1.4;min-width:0}",
       ".pt-c-vals .pt-c-pt{grid-area:m}.pt-c-nom{grid-area:n;color:var(--text-2);overflow-wrap:anywhere}",
@@ -2475,6 +2527,8 @@
       if (etat.vue === "cmpq" && etat.cmpq.length < 2) etat.vue = "portrait";
       ecrire();
       brancher();
+      completerAdresse();
+      arriverComparaison();
       chargerAppoints();
     }, function () {
       p.innerHTML = "<h1>Comprendre une commune</h1><div class=\"notice\">La base des communes n'a pas pu être chargée. Rechargez la page.</div>";
@@ -2488,7 +2542,7 @@
     // panneau que l'on imprime ; le titre de l'onglet suit le même signal.
     function suivre() {
       document.documentElement.classList.toggle("pt-imprime", !p.hidden);
-      if (!p.hidden) init();
+      if (!p.hidden) { init(); completerAdresse(); }
       majTitre();
     }
     var obs = new MutationObserver(suivre);
@@ -2500,6 +2554,7 @@
   // toucher à l'écran, et ouvrir un portrait.
   window.PORTRAIT = {
     ouvrir: function (nom) { if (kb) montrerCommune(nom); else window.location.hash = "#portrait/" + encodeURIComponent(nom); },
+    comparer: demanderComparaison,
     comprendre: function (q) { return kb ? comprendre(q) : null; }
   };
 

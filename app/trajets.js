@@ -65,6 +65,26 @@
     return { min: z.t[i], corr: z.c[i], n: z.n[i], de: T.poles[i], a: z.pole };
   }
 
+  // Toutes les destinations de la base : les cent communes, et les quartiers
+  // de la capitale où l'on travaille sans être près de son arrêt principal.
+  // La liste est lue dans la base : un quartier ajouté par _outils/trajets.js
+  // apparaît ici sans rien toucher.
+  function quartiers() { var T = base(); return T && T.quartiers ? Object.keys(T.quartiers) : []; }
+
+  // De la commune a à une destination, commune ou quartier. Mêmes réponses
+  // qu'entre() : undefined, null, ou le trajet.
+  function jusqua(a, dest) {
+    return quartiers().indexOf(dest) >= 0 ? versQuartier(a, dest) : entre(a, dest);
+  }
+
+  // « jusqu'à Mersch », mais « jusqu'au Kirchberg » et « jusqu'à la gare de
+  // Luxembourg » : « Gare » seul ne dirait pas laquelle.
+  function vers(dest) {
+    if (dest === "Kirchberg") return "jusqu'au Kirchberg";
+    if (dest === "Gare") return "jusqu'à la gare de Luxembourg";
+    return "jusqu'à " + dest;
+  }
+
   function heure(s) {
     var h = Math.floor(s / 3600), m = Math.round(s % 3600 / 60);
     return h + " h" + (m ? " " + (m < 10 ? "0" : "") + m : "");
@@ -96,11 +116,11 @@
   }
   // « 34 min en transport public jusqu'à Luxembourg, 1 correspondance, un
   // départ toutes les 15 min environ entre 6 h et 8 h 30 »
-  function phrase(r, vers) {
+  function phrase(r, dest) {
     if (r === undefined) return "";
-    if (r === null) return "aucun trajet en transport public trouvé jusqu'à " + vers + " " + fenetre();
+    if (r === null) return "aucun trajet en transport public trouvé " + vers(dest) + " " + fenetre();
     if (r.place) return "sur place";
-    return duree(r.min) + " en transport public jusqu'à " + vers + ", " + correspondances(r.corr) + ", " + frequence(r);
+    return duree(r.min) + " en transport public " + vers(dest) + ", " + correspondances(r.corr) + ", " + frequence(r);
   }
 
   function date(iso) { return String(iso || "").split("-").reverse().join("/"); }
@@ -149,6 +169,7 @@
     pret: function () { return !!base(); },
     echec: function () { return etat === "echec"; },
     entre: entre, versQuartier: versQuartier,
+    quartiers: quartiers, jusqua: jusqua, vers: vers,
     phrase: phrase, frequence: frequence, duree: duree, correspondances: correspondances,
     fenetre: fenetre, source: source, limites: limites
   };

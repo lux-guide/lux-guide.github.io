@@ -541,6 +541,13 @@ minutes » écarte les communes plus lointaines ou sans trajet et dit combien il
 carte peut se colorer par temps de trajet, en cinq classes d'un quart d'heure plus des hachures
 pour « aucun trajet trouvé ».
 
+Le lieu de travail est une commune ou l'un des quartiers que `cartes/trajets_kb.js` connaît comme
+destination (Kirchberg, Gare, Gasperich ; la liste est lue dans la base). Un **second lieu de
+travail** est facultatif (`travail2` dans `luxguide.trouver.v1`, absent des anciennes sauvegardes,
+qui se relisent telles quelles) : le critère et le filtre portent alors sur le plus long des deux
+trajets, la ligne dit lequel, et la ligne dépliée donne les deux. Une commune sans trajet vers un
+seul des deux lieux est rangée parmi les « sans trajet » : rien n'est estimé.
+
 ## Comprendre une commune
 
 Le site a quarante-huit chiffres par commune, mais un chiffre seul ne dit rien à qui arrive.
@@ -879,6 +886,10 @@ les communes pour le loyer, les avantages pour le reste, et l'addition restait �
    s'ajoute, loyer, chaque dépense. Chaque ligne porte son libellé, son signe, son montant et
    son origine (calculé, moyenne d'annonces, votre saisie) : la couleur regroupe, elle ne dit
    rien à elle seule.
+   Quand il n'y a aucun salaire ici et que le simulateur porte une saisie du visiteur (un brut
+   différent de sa valeur d'origine), une ligne et un bouton proposent de la reprendre : le brut au
+   mois, celui du conjoint, la classe, le nombre de mois et le crédit monoparental. Rien n'est écrit
+   sans le clic. Chaque champ de brut donne aussi l'autre lecture, par mois ou par an.
 5. **Le loyer face au net** : la part, la règle du tiers que demandent souvent les bailleurs,
    et le renvoi vers la subvention de loyer quand le loyer dépasse le quart du net.
 6. **Le même budget ailleurs** : trois communes, où seul le loyer change. Proposées d'abord,
@@ -1316,7 +1327,7 @@ lux_guide/
     entete.css          son apparence
     palette.js          la recherche de tout le site, Ctrl+K
     accueil.css         le premier écran de l'accueil
-    chemins.js          Par où commencer : quatre situations sur l'accueil, chacune son chemin de quelques étapes
+    chemins.js          Par où commencer : cinq situations sur l'accueil, chacune son chemin de quelques étapes
     visuels.js          un dessin par outil, pour les tuiles de l'accueil
     visuels.css         leurs couleurs et la grille des familles
     bareme.js           barème officiel ACD, extrait de la source, et barème 2027 construit sur la loi
@@ -1339,7 +1350,7 @@ lux_guide/
     emprunt_etapes.js   le parcours en étapes de la capacité d'emprunt : frise, boutons, résumés
     emprunt_bilan.js    son panneau de résultat : le prix, ce qu'il coûte, qui le paie, la mensualité
     emprunt_aides.js    ses aides de l'État : une ligne de résumé par aide (montant, plafond de revenu, où la demander), le détail dessous
-    simulateur.css      la tête de la rubrique Simulateurs et ce parcours
+    simulateur.css      la tête du panneau Simulateur et ce parcours
     chat.js             profil, recherche, appel au modèle
     ui.js               rendu des panneaux, comparateur, carte, widget, administration
     styles.css          thème clair et sombre, mise en page du guide
@@ -1385,13 +1396,13 @@ Les photos restent là où elles ont du sens : le premier écran et le bandeau d
 
 ## Par où commencer
 
-L'accueil présentait quatorze outils d'un coup, et qui arrive ne sait pas lequel ouvrir. Entre le premier écran et les tuiles, `app/chemins.js` pose quatre phrases dans la voix du lecteur : « J'arrive dans les prochaines semaines », « Je cherche où habiter », « Je veux savoir ce qu'il me restera à la fin du mois », « Je vis ici et je veux payer moins ». En choisir une déplie sur place un chemin de quatre ou cinq étapes, dans l'ordre : un titre qui commence par un verbe, une phrase sur ce que l'on obtient, et le bouton qui ouvre l'outil ou la fiche.
+L'accueil présentait quatorze outils d'un coup, et qui arrive ne sait pas lequel ouvrir. Entre le premier écran et les tuiles, `app/chemins.js` pose cinq phrases dans la voix du lecteur : « J'arrive dans les prochaines semaines », « Je cherche où habiter », « Je veux savoir ce qu'il me restera à la fin du mois », « Je vis ici et je veux payer moins », « Je travaille ici et j'habite de l'autre côté ». En choisir une déplie sur place un chemin de quatre ou cinq étapes, dans l'ordre : un titre qui commence par un verbe, une phrase sur ce que l'on obtient, et le bouton qui ouvre l'outil ou la fiche.
 
 Rien n'est inventé. Une étape renvoie à un panneau ou à une fiche qui existe, et le nom affiché est lu dans le menu (`window.Entete.familles`) ou dans la base (`window.KB.fiches`) : une cible retirée du site retire l'étape au lieu de laisser un lien mort. Les phrases ne portent aucun chiffre. Pour ajouter ou réordonner une étape, modifier `SITUATIONS` en tête du fichier.
 
 Le choix et les étapes déjà ouvertes se gardent dans ce navigateur, sous `luxguide.chemin.v1`, que « Mes données » liste et efface. La coche se pose au clic sur le bouton, et vaut pour la cible : « Mon budget » ouvert depuis un chemin est coché dans l'autre. Un chemin entièrement ouvert se replie en une ligne au retour sur l'accueil, avec de quoi le rouvrir ou changer de situation. `#accueil/chemin/2` ouvre directement le deuxième chemin.
 
-Le module est un script ordinaire, placé avant `app/ui.js` et hors du chargeur différé des onglets : le bloc est le deuxième écran de l'accueil, il doit être là au premier affichage. Les largeurs se règlent sur celle du bloc (requêtes de conteneur) et non sur celle de la fenêtre, parce que l'assistant ouvert en panneau rétrécit la page : quatre cartes sur une ligne, puis deux par deux, puis empilées ; le chemin à l'horizontale, puis à la verticale.
+Le module est un script ordinaire, placé avant `app/ui.js` et hors du chargeur différé des onglets : le bloc est le deuxième écran de l'accueil, il doit être là au premier affichage. Les largeurs se règlent sur celle du bloc (requêtes de conteneur) et non sur celle de la fenêtre, parce que l'assistant ouvert en panneau rétrécit la page : cinq cartes sur une ligne, puis deux par deux avec la dernière couchée sur sa rangée, puis empilées ; le chemin à l'horizontale, puis à la verticale.
 
 ## L'image de partage et l'icône
 
@@ -1403,7 +1414,9 @@ Un lien vers le site n'affichait qu'une adresse nue. Chaque page a maintenant sa
 
 Ctrl+K (Cmd+K sur Mac), la touche « / » hors d'un champ, ou la loupe de la barre : une seule recherche atteint les outils, les fiches, les questions, les cent communes et les avantages, et propose l'assistant en dernière ligne. Elle ignore les accents, exige tous les mots, tolère un pluriel ou une lettre finale manquante, et classe un titre avant un corps de texte. Elle rattrape une faute de frappe : une lettre manquante, en trop, changée, ou deux lettres voisines inversées (« loyr », « comune », « impto »). La correction ne se cherche que si le mot tapé ne commence aucun mot du site, dans le vocabulaire du site lui-même, pour un mot visé de cinq lettres au moins et dont la première lettre est juste. Un mot corrigé ne compte que dans un titre, un résumé ou un mot-clé, et passe après tout mot trouvé tel quel ; il n'est cherché dans les corps de texte que si la liste resterait vide. Le terme raccourci d'une lettre (« fiscale » trouve « fiscal ») ne vaut plus que pour un mot de sa taille : « impot » rencontrait et coloriait « imposé ». Les outils sont lus dans le menu (`window.Entete.familles`) : un outil ajouté au menu y apparaît seul.
 
-Le module est `app/palette.js`. Sur `prevoyance/` et `immatriculation/`, il charge la base à la première ouverture ; si le chargement échoue, il se limite aux outils et renvoie la recherche au guide par `#chercher/<mots>`. Les versions des fichiers qu'il charge sont écrites en dur dans `palette.js` : à suivre quand on change celles de `kb.js`, `avantages.js` ou `communes_kb.js`. Les cinq derniers résultats ouverts restent dans le navigateur (`luxguide.palette.v1`).
+Le nom exact d'une commune fait passer son groupe devant tout le reste. « Impôt » trouve aussi « imposé », « imposable » et « imposition », par une courte liste de mots entiers (`PARENTS`), dans les titres, résumés et mots-clés seulement. Les 906 communes frontalières y sont, mais leur base (410 Ko, 120 compressés) n'est demandée que si un mot de quatre lettres au moins n'existe nulle part sur le site, ou s'il nomme un lieu cité par la fiche du frontalier (Thionville, Metz, Arlon, Trèves). Un résultat ouvre la carte chiffrée sur le pays, puis sur la commune, par les boutons de la carte elle-même.
+
+Le module est `app/palette.js`. Sur `prevoyance/` et `immatriculation/`, il charge la base à la première ouverture ; si le chargement échoue, il se limite aux outils et renvoie la recherche au guide par `#chercher/<mots>`. Les versions des fichiers qu'il charge sont écrites en dur dans `palette.js` : à suivre quand on change celles de `kb.js`, `avantages.js`, `communes_kb.js` ou `frontaliers_kb.js`. Les cinq derniers résultats ouverts restent dans le navigateur (`luxguide.palette.v1`).
 
 ## Relu en visiteur, d'un outil à l'autre
 
@@ -1415,7 +1428,7 @@ Trois parcours suivis au clic, sur téléphone et sur écran large (ticket 024),
 4. **Un chiffre porte son unité là où il s'affiche** : « élèves par classe » et « €/m² à l'achat » dans les pastilles de « Trouver ma commune », l'indicateur et son unité sous le titre du classement de la carte chiffrée.
 5. **« Canton d'Esch-sur-Alzette »** : l'élision est faite partout où un canton s'écrit, pas seulement dans le portrait.
 
-Ce qui reste est en tickets : l'historique et la position au retour (025), le sens du rang entre le portrait et la carte chiffrée (026), un second lieu de travail (027), le frontalier (028), les saisies entre le simulateur et « Mon budget » (029).
+Ce qui reste est en tickets : l'historique et la position au retour (025), le sens du rang entre le portrait et la carte chiffrée (026). Traités depuis : un second lieu de travail (027), le frontalier (028), les saisies entre le simulateur et « Mon budget » (029).
 
 ## Accessibilité : clavier et lecteur d'écran
 

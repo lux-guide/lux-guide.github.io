@@ -20,7 +20,7 @@
 // Deux ancres sont lues par ce fichier quand on arrive sur le guide :
 //   #chercher/<mots>          ouvre la recherche sur ces mots ;
 //   #aller/<nature>/<id>      ouvre directement un résultat choisi depuis une
-//                             autre page (question, commune, avantage,
+//                             autre page (question, commune, frontalier, avantage,
 //                             assistant), ce que ui.js ne sait pas faire seul.
 
 (function () {
@@ -33,7 +33,10 @@
   // Les mêmes adresses que les modules qui chargent déjà ces fichiers, pour
   // que le cache du navigateur serve aux deux.
   var URL_COMMUNES = "cartes/communes_kb.js?v=5";
-  var URL_GUIDE = ["app/fiches/vehicule.js?v=3", "app/kb.js?v=47", "app/avantages.js?v=6"];
+  // Les 906 communes de l'autre côté de la frontière : 120 Ko une fois
+  // compressées, donc jamais demandées d'avance (voir frontaliersVoulus).
+  var URL_FRONTALIERS = "cartes/frontaliers_kb.js?v=1";
+  var URL_GUIDE = ["app/fiches/vehicule.js?v=3", "app/kb.js?v=48", "app/avantages.js?v=6"];
 
   var entete = document.getElementById("entete");
   var racine = entete ? (entete.getAttribute("data-racine") || "") : "";
@@ -46,9 +49,10 @@
   // La même règle que la recherche des fiches (normaliser, dans app/chat.js) :
   // minuscules, sans accent, et tout ce qui n'est ni lettre ni chiffre devient
   // une espace. Recopiée ici parce que chat.js n'est pas chargé dans les
-  // rubriques à part.
+  // rubriques à part. En plus : les lettres liées, que la décomposition
+  // Unicode ne défait pas. Jœuf devenait « j uf », et Ließem « lie em ».
   function normaliser(s) {
-    return String(s || "").toLowerCase()
+    return String(s || "").toLowerCase().replace(/œ/g, "oe").replace(/æ/g, "ae").replace(/ß/g, "ss")
       .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
       .replace(/[^a-z0-9\s]/g, " ").replace(/\s+/g, " ").trim();
   }
@@ -73,6 +77,19 @@
     return t;
   }
 
+  var MARQUE_IMPOSE = "imposefiscal";
+  // Les mots d'une même idée que ni le début de mot ni le singulier ne
+  // rapprochent : on tape « impôt », la fiche écrit « imposé ». Une liste
+  // courte et des mots entiers, pas une troncature : « impo » ramenait
+  // « important ». Ils ne comptent que dans un titre, un résumé ou un mot-clé,
+  // comme un mot corrigé (voir qualite).
+  // « imposé » a sa marque à lui, posée par champ() : le mot nu ramenait la
+  // fiche du véhicule (« un ordre imposé »).
+  var IMPOSE = [MARQUE_IMPOSE, "imposee", "imposees", "imposable", "imposables", "imposition"];
+  // Dans un seul sens : « imposition » trouve déjà ses fiches, et y ajouter
+  // toutes celles qui disent « impôt » les noyait.
+  var PARENTS = { impot: IMPOSE };
+
   // Un terme et ses variantes, de la plus exacte à la plus tolérante. « c »
   // retire la dernière lettre : un accord ou un pluriel que la règle ci-dessus
   // ne connaît pas (« fiscale » trouve « fiscal ») ne doit pas vider la liste.
@@ -84,7 +101,7 @@
     if (pleins.length) mots = pleins;
     return mots.map(function (t) {
       var s = singulier(t);
-      return { t: t, s: s !== t ? s : null, c: t.length >= 5 ? t.slice(0, -1) : null };
+      return { t: t, s: s !== t ? s : null, v: PARENTS.hasOwnProperty(s) ? PARENTS[s] : null, c: t.length >= 5 ? t.slice(0, -1) : null };
     });
   }
 
@@ -114,6 +131,8 @@
   // Sous l'exact (1), le début de mot (0,9), le singulier (0,8) et l'accord
   // (0,55) : un mot corrigé passe toujours après un mot trouvé tel quel.
   var Q_FAUTE = 0.45;
+  // Un mot de la même idée : entre l'accord et la faute rattrapée.
+  var Q_PARENT = 0.5;
   var MAX_VOISINS = 4;
   var vocabulaire = null, corrections = {};
   // Levé par chercher() quand la correction n'a rien donné dans les titres,
@@ -125,6 +144,9 @@
   function lireVocabulaire() {
     var v = {};
     Object.keys(index).forEach(function (g) {
+      // Neuf cents noms de villages ne doivent ni corriger une faute sur un
+      // mot du site, ni faire croire qu'un mot mal tapé existe.
+      if (g === "frontalier") return;
       index[g].forEach(function (e) {
         e.champs.forEach(function (c) {
           c[0].split(" ").forEach(function (m) { if (m) v[m] = (v[m] || 0) + 1; });
@@ -201,6 +223,9 @@
     if (champ.indexOf(" " + terme.t) !== -1) return 0.9;
     if (terme.s && champ.indexOf(" " + terme.s) !== -1) return 0.8;
     if (terme.c && debutCourt(champ, terme.c)) return 0.55;
+    if (terme.v && !faible) {
+      for (var j = 0; j < terme.v.length; j++) if (champ.indexOf(" " + terme.v[j] + " ") !== -1) return Q_PARENT;
+    }
     if (terme.f && (!faible || fautePartout)) {
       for (var k = 0; k < terme.f.length; k++) if (champ.indexOf(" " + terme.f[k]) !== -1) return Q_FAUTE;
     }
@@ -246,7 +271,7 @@
     while ((m = re.exec(texte))) {
       var mot = m[0], n = normaliser(mot), debut = -1, long = 0, i, k, cands, p;
       for (i = 0; i < termes.length; i++) {
-        cands = [termes[i].t, termes[i].s, termes[i].c].concat(termes[i].f || []);
+        cands = [termes[i].t, termes[i].s, termes[i].c].concat(termes[i].f || [], termes[i].v || []);
         for (k = 0; k < cands.length; k++) {
           if (!cands[k]) continue;
           p = n.indexOf(cands[k]);
@@ -309,7 +334,7 @@
   function meilleurePhrase(liste, termes) {
     var best = null, bn = 0, i, j, n, c;
     for (i = 0; i < liste.length; i++) {
-      n = " " + normaliser(liste[i]) + " ";
+      n = champ(liste[i], 0)[0];
       c = 0;
       for (j = 0; j < termes.length; j++) c += qualite(termes[j], n);
       // 0,4 est un bout de mot : pas de quoi préférer cette phrase au résumé.
@@ -323,7 +348,13 @@
   var CATS = { "Sante": "Santé", "Impots": "Impôts", "Mobilite": "Mobilité" };
   function libelleCat(c) { return CATS[c] || c || ""; }
 
-  function champ(texte, poids) { return [" " + normaliser(texte) + " ", poids]; }
+  // Un salaire, un revenu, un couple « imposé » : le participe et son nom, pas
+  // le verbe ni « un ordre imposé ».
+  function champ(texte, poids) {
+    var n = " " + normaliser(texte) + " ";
+    if (n.indexOf(" impose ") !== -1 && /(salaire|revenus?|couple|contribuable|personne|reste|restent|est|sont) imposés?(?![a-zà-ÿ])/i.test(texte)) n += MARQUE_IMPOSE + " ";
+    return [n, poids];
+  }
 
   // Toutes les chaînes d'un objet, pour les fiches guidées dont le contenu
   // n'est pas une liste de paragraphes.
@@ -362,7 +393,7 @@
     return liste;
   }
 
-  var index = { outil: [], fiche: [], question: [], commune: [], avantage: [] };
+  var index = { outil: [], fiche: [], question: [], commune: [], frontalier: [], avantage: [] };
   var signature = "";
 
   // L'index se refait à l'ouverture quand les données ont changé : les fiches
@@ -413,6 +444,20 @@
     }
   }
 
+  // Les communes frontalières, une fois leur base chargée. Le pays entre dans
+  // l'identifiant : la carte a un territoire par pays, il faut savoir lequel ouvrir.
+  var AUTRES_NOMS = { Trier: "Trèves" };
+  function indexerFrontaliers() {
+    var F = window.FRONTALIERS;
+    if (!F || !F.zones || index.frontalier.length) return;
+    index.frontalier = F.zones.map(function (z) {
+      var pays = (F.pays && F.pays[z.pays]) || z.canton || "", autre = AUTRES_NOMS[z.nom] || "";
+      return { g: "frontalier", id: String(z.pays).toLowerCase() + "/" + z.nom, titre: z.nom, autre: autre,
+        sous: pays + (autre ? ", " + autre + " en français" : "") + ". Ses chiffres sur la carte de la zone frontalière", meta: "",
+        champs: [champ(z.nom, 10), champ(autre, 9), champ(pays, 3)] };
+    });
+  }
+
   // ---------- Chargement des données ----------
 
   function charger(url, ok, ko) {
@@ -447,6 +492,28 @@
     suite();
   }
 
+  // La base des voisins n'est demandée que si la saisie en a besoin : un mot
+  // que rien ne commence sur le site (« villerupt »), ou un lieu que la fiche
+  // du frontalier nomme (« thionville », « metz »). « caution » ne la charge
+  // jamais, un mot mal tapé que le site sait corriger non plus.
+  var frontaliers = "non";
+  function frontaliersVoulus(termes) {
+    // Tant que le guide et les communes ne sont pas lus, tout mot est inconnu.
+    if (!window.KB || !window.COMMUNES || !index.commune.length) return false;
+    var f = (window.KB.fiches || []).filter(function (x) { return x.id === "frontalier"; })[0];
+    var lieux = ((f && f.tags) || []).filter(function (t) { return /^[A-ZÀ-Ý][a-zà-ÿ]{3}/.test(t); }).map(normaliser);
+    return termes.some(function (x) {
+      return x.t.length >= 4 && !/[0-9]/.test(x.t) && (voisins(x.t) === null || lieux.indexOf(x.t) !== -1);
+    });
+  }
+  function chargerFrontaliers() {
+    if (frontaliers !== "non") return;
+    function pret() { frontaliers = "oui"; indexerFrontaliers(); if (ouvert) rendre(); }
+    if (window.FRONTALIERS) { pret(); return; }
+    frontaliers = "encours";
+    charger(URL_FRONTALIERS, pret, function () { frontaliers = "echec"; if (ouvert) rendre(); });
+  }
+
   // ---------- Récents ----------
 
   function lireRecents() {
@@ -472,8 +539,21 @@
 
   var GROUPES = [
     ["outil", "Outils"], ["fiche", "Fiches"], ["question", "Questions"],
-    ["commune", "Communes"], ["avantage", "Avantages"]
+    ["commune", "Communes"], ["frontalier", "Communes frontalières"], ["avantage", "Avantages"]
   ];
+
+  // La saisie est-elle le nom d'une commune ? « esch sur alzette » se compare
+  // en entier, petits mots compris : une fois retirés, « esch alzette » ne se
+  // trouvait plus dans le nom, et une fiche passait devant. « mondorf » et
+  // « esch sur al » valent aussi, pour les cent communes du pays : le début
+  // du nom, coupé entre deux mots ou déjà long de deux.
+  function estLeNom(e, dit) {
+    if (e.g !== "commune" && e.g !== "frontalier") return false;
+    var n = normaliser(e.titre);
+    if (n === dit || (e.autre && normaliser(e.autre) === dit)) return true;
+    if (e.g !== "commune") return false;
+    return (dit.length >= 5 && n.indexOf(dit + " ") === 0) || (dit.indexOf(" ") > 0 && n.indexOf(dit) === 0);
+  }
 
   // Rend les groupes à afficher : [{ titre, items: [{ e, titreH, sousH }] }].
   function chercher(q) {
@@ -489,21 +569,22 @@
       }) });
       return groupes;
     }
-    var phrase = termes.map(function (t) { return t.t; }).join(" ");
+    var phrase = termes.map(function (t) { return t.t; }).join(" "), dit = normaliser(q);
     var corrige = termes.some(function (t) { return t.f; });
     fautePartout = false;
     function passe() {
       GROUPES.forEach(function (g) {
-        var notes = [];
+        var notes = [], nomme = false;
         index[g[0]].forEach(function (e, i) {
           var s = noter(e, termes, phrase);
+          if (s > 0 && estLeNom(e, dit)) { s += 20; nomme = true; }
           if (s > 0) notes.push({ e: e, s: s, i: i });
         });
         if (!notes.length) return;
         // À note égale, le titre le plus court : il est le plus proche de ce
         // qui a été tapé.
         notes.sort(function (a, b) { return b.s - a.s || a.e.titre.length - b.e.titre.length || a.i - b.i; });
-        groupes.push({ titre: g[1], total: notes.length, items: notes.slice(0, MAX_GROUPE).map(function (x) {
+        groupes.push({ titre: g[1], total: notes.length, nomme: nomme, items: notes.slice(0, MAX_GROUPE).map(function (x) {
           var e = x.e, sous = e.sous;
           // La phrase qui contient les mots cherchés, quand il y en a une : on
           // voit pourquoi la fiche est là avant de l'ouvrir.
@@ -517,7 +598,9 @@
     }
     passe();
     if (!groupes.length && corrige) { fautePartout = true; passe(); fautePartout = false; }
-    return groupes;
+    // Qui tape le nom exact d'une commune la cherche elle : son groupe passe
+    // devant les outils et les fiches qui la citent. Les autres ne bougent pas.
+    return groupes.filter(function (g) { return g.nomme; }).concat(groupes.filter(function (g) { return !g.nomme; }));
   }
 
   // ---------- Ouvrir un résultat ----------
@@ -616,6 +699,46 @@
     viserPanneau();
   }
 
+  // Une commune de l'autre côté de la frontière : la carte chiffrée, sur son
+  // territoire. window.CARTES.montrer ne connaît que les communes du pays ; on
+  // passe donc par les commandes de la carte elle-même, le bouton du pays puis
+  // la ligne de la commune, comme le ferait la personne. Si la ligne ne vient
+  // pas, on reste sur le bon territoire.
+  function ouvrirFrontalier(id) {
+    var i = id.indexOf("/"), pays = id.slice(0, i), nom = id.slice(i + 1), relance = false;
+    if (i !== 2 || ["fr", "be", "de"].indexOf(pays) === -1) return;
+    aller("cartes");
+    viserPanneau();
+    function bouton(code) { return document.querySelector('#panel-cartes [data-couche="' + code + '"]'); }
+    function rangee() {
+      var l = document.querySelectorAll("#panel-cartes tr[data-nom]"), k;
+      for (k = 0; k < l.length; k++) if (l[k].getAttribute("data-nom") === nom) return l[k];
+      return null;
+    }
+    function choisirPays() {
+      attendre(function () { return bouton(pays) || bouton("fr") || bouton("be") || bouton("de"); }, function (b) {
+        b.click();
+        // Le bouton « Zone frontalière » mène au dernier pays vu : les trois
+        // pays ne s'affichent qu'une fois la frontière passée.
+        attendre(function () { return bouton("fr") && bouton("be") && bouton("de") ? bouton(pays) : null; }, function (p) {
+          if (!p.classList.contains("actif")) p.click();
+          choisirLigne(0);
+        }, -80);
+      }, -80);
+    }
+    function choisirLigne(n) {
+      var tr = rangee();
+      if (tr) { tr.click(); return; }
+      if (n < 20) { setTimeout(function () { choisirLigne(n + 1); }, 80); return; }
+      // Déjà sur ce pays, mais une région y était filtrée : on repart du pays entier.
+      if (relance || !bouton("communes")) return;
+      relance = true;
+      bouton("communes").click();
+      choisirPays();
+    }
+    choisirPays();
+  }
+
   // Deuxième action d'une commune : la voir dans le classement de « Trouver
   // ma commune ». Ce module n'expose rien, mais un clic sur le contour de la
   // commune dans sa carte fait exactement cela.
@@ -665,6 +788,7 @@
       viserPanneau();
     } else if (e.g === "question") ouvrirQuestion(e.id);
     else if (e.g === "commune") { if (second) classerCommune(e.id); else ouvrirCommune(e.id); }
+    else if (e.g === "frontalier") ouvrirFrontalier(e.id);
     else if (e.g === "avantage") ouvrirAvantage(e.id);
     else if (e.g === "assistant") demander(e.q);
   }
@@ -677,6 +801,7 @@
     fiche: '<path d="M7 3.5h7l4 4V19a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 6 19V5A1.5 1.5 0 0 1 7.5 3.5z"/><path d="M14 3.5V8h4M9 12.5h6M9 16h4"/>',
     question: '<circle cx="12" cy="12" r="8.5"/><path d="M9.6 9.6a2.5 2.5 0 1 1 3.6 2.3c-.8.4-1.2 1-1.2 1.9"/><path d="M12 16.9v.1"/>',
     commune: '<path d="M12 21s6.5-5.6 6.5-10.5a6.5 6.5 0 0 0-13 0C5.5 15.4 12 21 12 21z"/><circle cx="12" cy="10.5" r="2.3"/>',
+    frontalier: '<path d="M12 21s6.5-5.6 6.5-10.5a6.5 6.5 0 0 0-13 0C5.5 15.4 12 21 12 21z"/><path d="M8.8 10.5h6.4M12.8 8l2.4 2.5-2.4 2.5"/>',
     avantage: '<circle cx="12" cy="12" r="8.5"/><path d="M14.8 9.2a3.4 3.4 0 1 0 0 5.6M7.5 11h5M7.5 13.2h5"/>',
     assistant: '<path d="M12 3.5l1.7 4.8 4.8 1.7-4.8 1.7L12 16.5l-1.7-4.8-4.8-1.7 4.8-1.7z"/><path d="M18.5 15.5l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z"/>',
     guide: '<circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/>',
@@ -687,7 +812,7 @@
       (ICONES[nom] || ICONES.outil) + "</svg>";
   }
 
-  var NATURES = { outil: "Outil", fiche: "Fiche", question: "Question", commune: "Commune", avantage: "Avantage" };
+  var NATURES = { outil: "Outil", fiche: "Fiche", question: "Question", commune: "Commune", frontalier: "Commune frontalière", avantage: "Avantage" };
 
   var CSS = [
     // Le bouton de l'en-tête est stylé dans entete.css : il existe avant ce script.
@@ -889,6 +1014,11 @@
   function rendre() {
     var q = champSaisie.value, qn = q.trim();
     var groupes = chercher(q), h = "", n = 0;
+    if (frontaliers === "non" && qn && frontaliersVoulus(termesDe(q))) {
+      chargerFrontaliers();
+      // Déjà sur la page (la carte l'avait chargée) : la liste vient d'être réécrite.
+      if (frontaliers === "oui") return;
+    }
     lignes = [];
     groupes.forEach(function (g, gi) {
       h += '<div class="pal-g" role="group" aria-labelledby="pal-g-' + gi + '"><div class="pal-gt" id="pal-g-' + gi + '">' + esc(g.titre) +
@@ -902,7 +1032,7 @@
       h += "</div>";
     });
     if (qn && !n) {
-      h += '<div class="pal-vide"><b>Rien ne correspond à « ' + esc(qn) + " »</b>" +
+      h += frontaliers === "encours" ? '<div class="pal-vide">Recherche parmi les communes frontalières…</div>' : '<div class="pal-vide"><b>Rien ne correspond à « ' + esc(qn) + " »</b>" +
         (horsLigne ? "Les fiches du guide n'ont pas pu être chargées ici." : "Essayez un autre mot, ou posez la question en entier à l'assistant.") + "</div>";
     }
     // Dans une rubrique à part dont les données ne sont pas arrivées, la
@@ -929,7 +1059,7 @@
     // présélectionner permet Entrée tout de suite. Avec une saisie sans
     // résultat, c'est l'assistant qui est sélectionné.
     activer(lignes.length ? 0 : -1, false);
-    var chargement = demande && !horsLigne && (!window.COMMUNES || !window.KB);
+    var chargement = (demande && !horsLigne && (!window.COMMUNES || !window.KB)) || frontaliers === "encours";
     etat.textContent = chargement ? "Chargement des données…" : (qn ? (n ? n + (n > 1 ? " résultats" : " résultat") : "Aucun résultat") : "");
     // L'annonce vocale attend la fin de la frappe, pour ne pas lire chaque lettre.
     var c = ++compteur;
@@ -1119,6 +1249,7 @@
     try { history.replaceState(null, "", window.location.pathname + window.location.search); } catch (e) { /* adresse inchangée */ }
     if (nature === "question") ouvrirQuestion(v);
     else if (nature === "commune") ouvrirCommune(v);
+    else if (nature === "frontalier") ouvrirFrontalier(v);
     else if (nature === "classer") classerCommune(v);
     else if (nature === "avantage") ouvrirAvantage(v);
     else if (nature === "assistant") demander(v);
