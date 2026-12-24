@@ -2096,9 +2096,20 @@
 
   var dernierNetSim = null;
 
+  // Le même brut, au mois : « Mon budget » demande un montant mensuel, ce
+  // simulateur un montant annuel, et personne ne devrait diviser de tête.
+  function direAuMois(id, annuel, mois) {
+    var z = document.getElementById(id);
+    if (!z) return;
+    z.hidden = !(annuel > 0);
+    z.textContent = annuel > 0 ? "Par an. Soit " + eur(annuel / mois) + " par mois, sur " + mois + " mois." : "";
+  }
+
   function majSimulateur() {
     var brut = Number($("#s-brut").value) || 0;
     var mois = Number($("#s-mois").value) || 12;
+    direAuMois("s-brut-mois", brut, mois);
+    direAuMois("s-brut2-mois", Number($("#s-brut2") ? $("#s-brut2").value : 0) || 0, mois);
     var r = window.SIM.calcul({
       brut: brut,
       classe: $("#s-classe").value,
@@ -2136,7 +2147,9 @@
     // pas deductible et se retranche apres l'impot.
     var lignes = [
       ["Brut annuel", eur(r.brut)],
-      ["Cotisations sociales (" + pct(r.tauxCotisations) + ", plafonnées)", "- " + eur(r.cotisations)],
+      // Deux décimales : « 11,6 % » ici et « 11,55 % » sur l'accueil passaient
+      // pour deux taux.
+      ["Cotisations sociales (" + (r.tauxCotisations * 100).toFixed(2).replace(".", ",") + " %, plafonnées)", "- " + eur(r.cotisations)],
       ["Semi-net, base de l'impôt", eur(r.semiNet)]
     ];
     if (r.exoneration > 0) lignes.push(["Exonération impatriés", "- " + eur(r.exoneration)]);

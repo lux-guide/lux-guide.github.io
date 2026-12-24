@@ -886,6 +886,10 @@ les communes pour le loyer, les avantages pour le reste, et l'addition restait �
    s'ajoute, loyer, chaque dépense. Chaque ligne porte son libellé, son signe, son montant et
    son origine (calculé, moyenne d'annonces, votre saisie) : la couleur regroupe, elle ne dit
    rien à elle seule.
+   Quand il n'y a aucun salaire ici et que le simulateur porte une saisie du visiteur (un brut
+   différent de sa valeur d'origine), une ligne et un bouton proposent de la reprendre : le brut au
+   mois, celui du conjoint, la classe, le nombre de mois et le crédit monoparental. Rien n'est écrit
+   sans le clic. Chaque champ de brut donne aussi l'autre lecture, par mois ou par an.
 5. **Le loyer face au net** : la part, la règle du tiers que demandent souvent les bailleurs,
    et le renvoi vers la subvention de loyer quand le loyer dépasse le quart du net.
 6. **Le même budget ailleurs** : trois communes, où seul le loyer change. Proposées d'abord,
@@ -1346,7 +1350,7 @@ lux_guide/
     emprunt_etapes.js   le parcours en étapes de la capacité d'emprunt : frise, boutons, résumés
     emprunt_bilan.js    son panneau de résultat : le prix, ce qu'il coûte, qui le paie, la mensualité
     emprunt_aides.js    ses aides de l'État : une ligne de résumé par aide (montant, plafond de revenu, où la demander), le détail dessous
-    simulateur.css      la tête de la rubrique Simulateurs et ce parcours
+    simulateur.css      la tête du panneau Simulateur et ce parcours
     chat.js             profil, recherche, appel au modèle
     ui.js               rendu des panneaux, comparateur, carte, widget, administration
     styles.css          thème clair et sombre, mise en page du guide
