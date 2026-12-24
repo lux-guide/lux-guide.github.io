@@ -147,7 +147,7 @@
       sources: [
         { t: "Guichet.lu, crédit d'impôt sur les actes notariés", u: "https://guichet.public.lu/fr/citoyens/aides/logement-construction/aides-indirectes/credit-impot-actes-notaries.html" },
         { t: "Gouvernement luxembourgeois, nouvelles modalités des avantages fiscaux en matière de logement, 2 juin 2025", u: "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2025/06-juin/02-roth-avantages-fiscaux.html" },
-        { t: "Gouvernement luxembourgeois, Bëllegen Akt porté à 45 000 euros, 17 décembre 2026 (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/17-roth-bellegen-akt.html" },
+        { t: "Gouvernement luxembourgeois, Bëllegen Akt porté à 45 000 euros, 17 décembre 2026 (page lue le 24 décembre 2026)", u: "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/17-roth-bellegen-akt.html" },
         { t: "Chambre des députés, séance du 17 décembre 2026, Bëllegen Akt (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://www.chd.lu/fr/seance-publique-17-decembre-2026-Bellegen-Akt" }
       ],
       verifie: "18 septembre 2026",
@@ -220,11 +220,11 @@
     {
       id: "allocations", moment: "famille", mode: "demande",
       titre: "Allocations familiales",
-      chiffre: "315,04 €", sous: "par mois et par enfant, 360,04 € à partir du 1er janvier 2027",
-      texte: "Toute famille dont l'enfant réside au Luxembourg reçoit une allocation de 315,04 euros par mois et par enfant, majorée de 23,81 euros au-delà de six ans et de 59,44 euros au-delà de douze ans, valeurs du 1er juin au 31 décembre 2026. À partir du 1er janvier 2027, l'allocation est de 360,04 euros par mois avant six ans, 383,85 euros de six à onze ans et 434,48 euros à partir de douze ans. Il n'y a aucune condition de nationalité. Une allocation de rentrée scolaire s'y ajoute chaque année en août, sans démarche.",
+      chiffre: "315,04 €", sous: "par mois et par enfant, 361,18 € à partir du 1er janvier 2027",
+      texte: "Toute famille dont l'enfant réside au Luxembourg reçoit une allocation de 315,04 euros par mois et par enfant, majorée de 23,81 euros au-delà de six ans et de 59,44 euros au-delà de douze ans, valeurs du 1er juin au 31 décembre 2026. À partir du 1er janvier 2027, l'allocation est de 361,18 euros par mois avant six ans, 384,99 euros de six à onze ans et 435,99 euros à partir de douze ans. Il n'y a aucune condition de nationalité. Une allocation de rentrée scolaire s'y ajoute chaque année en août, sans démarche.",
       savoir: "Seule la première demande est à faire, auprès de la Caisse pour l'avenir des enfants. Les montants suivent l'indexation, ils sont revalorisés à chaque tranche indiciaire.",
       sources: [{ t: "Caisse pour l'avenir des enfants, montants de l'allocation", u: "https://cae.public.lu/fr/allocations/allocation-pour-lavenir-des-enfants/montants.html" },
-        { t: "CAE, réforme de l'allocation familiale au 1er janvier 2027 (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://cae.public.lu/fr/actualites/2026/reform-alloc-fam.html" },
+        { t: "CAE, réforme de l'allocation familiale au 1er janvier 2027 (page lue le 24 décembre 2026)", u: "https://cae.public.lu/fr/actualites/2026/reform-alloc-fam.html" },
         { t: "Legilux, loi du 10 novembre 2026, prestations familiales (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://legilux.public.lu/eli/etat/leg/loi/2026/11/10/a548/jo" }],
       verifie: "18 septembre 2026",
       lien: { fiche: "allocations", texte: "Fiche « Allocations familiales »" }
@@ -247,8 +247,8 @@
       texte: "Chaque parent peut prendre un congé parental indemnisé par la Caisse pour l'avenir des enfants, en remplacement du salaire. À temps plein, l'indemnité est calculée sur le revenu des douze mois précédents, avec une limite inférieure de 2 771,33 euros et une limite supérieure de 4 618,88 euros par mois, montants publiés par la caisse en mai 2026 et valables jusqu'au 31 décembre. À partir du 1er janvier 2027, le salaire social minimum, qui sert de limite inférieure, passe à 2 876,60 euros et la caisse adapte l'indemnité d'office ; la nouvelle limite supérieure n'avait pas été trouvée au 24 décembre 2026. L'indemnité est soumise aux cotisations et à l'impôt, la caisse figurant comme employeur sur la fiche de retenue.",
       savoir: "Le congé se demande à l'employeur puis à la caisse, avec des délais qui dépendent du moment choisi. Le calculateur officiel donne le montant sur votre revenu.",
       sources: [{ t: "Caisse pour l'avenir des enfants, montants du congé parental", u: "https://cae.public.lu/fr/conge-parental/informations-generales/montants.html" },
-        { t: "CAE, hausse du salaire social minimum au 1er janvier 2027 (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://cae.public.lu/fr/actualites/2026/hausse-salaire-minim.html" },
-        { t: "CNAP, ce qui change au 1er janvier 2027 (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://cnap.public.lu/fr/actualites/2026/changements2027.html" }],
+        { t: "CAE, hausse du salaire social minimum au 1er janvier 2027 (page lue le 24 décembre 2026)", u: "https://cae.public.lu/fr/actualites/2026/hausse-salaire-minim.html" },
+        { t: "CNAP, ce qui change au 1er janvier 2027 (page lue le 24 décembre 2026)", u: "https://cnap.public.lu/fr/actualites/2026/changements2027.html" }],
       verifie: "18 septembre 2026",
       lien: { fiche: "conges", texte: "Fiche « Congés et jours fériés »" }
     },

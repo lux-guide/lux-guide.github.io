@@ -373,7 +373,7 @@ window.KB = {
       ],
       sources: [
         { t: "Guichet.lu, TVA logement", u: "https://guichet.public.lu/fr/citoyens/aides/logement-construction/aides-indirectes/remboursement-tva-taux-reduit.html" },
-        { t: "Comité du risque systémique, quotités", u: "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2020/11-novembre/18-comite-risque-cssf.html" }, { t: "Gouvernement luxembourgeois, Bëllegen Akt porté à 45 000 euros, 17 décembre 2026 (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/17-roth-bellegen-akt.html" }, { t: "Chambre des députés, séance du 17 décembre 2026, Bëllegen Akt (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://www.chd.lu/fr/seance-publique-17-decembre-2026-Bellegen-Akt" }
+        { t: "Comité du risque systémique, quotités", u: "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2020/11-novembre/18-comite-risque-cssf.html" }, { t: "Gouvernement luxembourgeois, Bëllegen Akt porté à 45 000 euros, 17 décembre 2026 (page lue le 24 décembre 2026)", u: "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/17-roth-bellegen-akt.html" }, { t: "Chambre des députés, séance du 17 décembre 2026, Bëllegen Akt (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://www.chd.lu/fr/seance-publique-17-decembre-2026-Bellegen-Akt" }
       ]
     },
     {
@@ -448,7 +448,7 @@ window.KB = {
         { t: "Legilux, loi du 18 décembre 2026, budget 2027 (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://legilux.public.lu/eli/etat/leg/loi/2026/12/18/a673/jo" },
         { t: "Chambre des députés, projet de loi 8800, tarif 2027 (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://wdocs-pub.chd.lu/docs/Dossier_Projet_de_loi8800/20261007_Depot.pdf" },
         { t: "Legilux, loi du 18 novembre 2026, classe d'impôt unique (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://legilux.public.lu/eli/etat/leg/loi/2026/11/18/a568/jo" },
-        { t: "Gouvernement luxembourgeois, classe d'impôt unique à partir de 2028 (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/10-octobre/28-roth-classe-impot.html" }]
+        { t: "Gouvernement luxembourgeois, classe d'impôt unique à partir de 2028 (page lue le 24 décembre 2026)", u: "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/10-octobre/28-roth-classe-impot.html" }]
     },
     {
       id: "deductions",
@@ -590,28 +590,28 @@ window.KB = {
       corps: [
         "Les prestations familiales sont versées par la Caisse pour l'avenir des enfants, et elles sont dues pour tout enfant résidant au Luxembourg, sans condition de nationalité. C'est la résidence qui compte, pas le passeport, ce qui en fait l'une des aides les plus simples à obtenir pour un nouvel arrivant.",
         "Le montant de base s'élève à 315,04 euros par mois et par enfant, majoré de 23,81 euros au-delà de six ans et de 59,44 euros au-delà de douze ans, valeurs applicables au 1er juin 2026. S'y ajoute chaque année, en août, une allocation de rentrée scolaire de 115 euros pour un enfant de plus de six ans et de 235 euros au-delà de douze ans, versée automatiquement, sans aucune demande.",
-        "Ces montants valent jusqu'au 31 décembre 2026. À partir du 1er janvier 2027, la loi du 10 novembre 2026 relève le montant de base de 45 euros par mois et la majoration des douze ans et plus de 15 euros. Un enfant de moins de six ans reçoit alors 360,04 euros par mois, un enfant de six à onze ans 383,85 euros, un enfant de douze ans et plus 434,48 euros. L'allocation de rentrée d'août passe à 175 euros à partir de six ans et à 325 euros à partir de douze ans.",
+        "Ces montants valent jusqu'au 31 décembre 2026. À partir du 1er janvier 2027, la loi du 10 novembre 2026 relève le montant de base et la majoration des douze ans et plus. Un enfant de moins de six ans reçoit alors 361,18 euros par mois, un enfant de six à onze ans 384,99 euros, un enfant de douze ans et plus 435,99 euros. L'allocation de rentrée d'août passe à 179,40 euros à partir de six ans et à 333,19 euros à partir de douze ans, et suit désormais l'indexation des salaires.",
         "Seule la demande initiale nécessite une démarche, auprès de la caisse, en ligne via MyGuichet ou par formulaire. Ces montants suivent l'indexation générale : ils sont revalorisés à chaque tranche indiciaire, ce qui explique qu'un montant lu il y a un an ne corresponde plus."
       ],
       tableaux: [{
         titre: "Montants par enfant, suppléments d'âge compris",
         colonnes: ["Situation", "Jusqu'au 31 décembre 2026", "À partir du 1er janvier 2027"],
         lignes: [
-          ["Moins de 6 ans, par mois", "315,04 €", "360,04 €"],
-          ["De 6 à 11 ans, par mois", "338,85 €", "383,85 €"],
-          ["12 ans et plus, par mois", "374,48 €", "434,48 €"],
-          ["Rentrée scolaire, dès 6 ans, en août", "115 €", "175 €"],
-          ["Rentrée scolaire, dès 12 ans, en août", "235 €", "325 €"]
+          ["Moins de 6 ans, par mois", "315,04 €", "361,18 €"],
+          ["De 6 à 11 ans, par mois", "338,85 €", "384,99 €"],
+          ["12 ans et plus, par mois", "374,48 €", "435,99 €"],
+          ["Rentrée scolaire, dès 6 ans, en août", "115 €", "179,40 €"],
+          ["Rentrée scolaire, dès 12 ans, en août", "235 €", "333,19 €"]
         ]
       }],
       aRetenir: [
         "Aucune condition de nationalité, seule la résidence compte.",
         "L'allocation de rentrée est automatique.",
         "Montants revalorisés à chaque tranche indiciaire.",
-        "Hausse de 45 euros par mois et par enfant au 1er janvier 2027, de 60 euros à partir de douze ans."
+        "Hausse de 46,14 euros par mois et par enfant au 1er janvier 2027, de 61,51 euros à partir de douze ans."
       ],
       sources: [{ t: "Caisse pour l'avenir des enfants", u: "https://cae.public.lu/fr/allocations.html" },
-        { t: "CAE, réforme de l'allocation familiale au 1er janvier 2027 (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://cae.public.lu/fr/actualites/2026/reform-alloc-fam.html" },
+        { t: "CAE, réforme de l'allocation familiale au 1er janvier 2027 (page lue le 24 décembre 2026)", u: "https://cae.public.lu/fr/actualites/2026/reform-alloc-fam.html" },
         { t: "Legilux, loi du 10 novembre 2026, prestations familiales (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://legilux.public.lu/eli/etat/leg/loi/2026/11/10/a548/jo" }]
     },
     {
@@ -694,7 +694,7 @@ window.KB = {
         "Comparer les offres sur le brut annuel, treizième mois compris."
       ],
       sources: [{ t: "STATEC", u: "https://statistiques.public.lu/fr.html" },
-        { t: "CNAP, ce qui change au 1er janvier 2027 (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://cnap.public.lu/fr/actualites/2026/changements2027.html" },
+        { t: "CNAP, ce qui change au 1er janvier 2027 (page lue le 24 décembre 2026)", u: "https://cnap.public.lu/fr/actualites/2026/changements2027.html" },
         { t: "Gouvernement luxembourgeois, budget 2027, 7 octobre 2026 (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/10-octobre/07-roth-budget.html" },
         { t: "Legilux, loi du 18 novembre 2026, crédits d'impôt et épargne-logement (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://legilux.public.lu/eli/etat/leg/loi/2026/11/18/a562/jo" },
         { t: "Chambre des députés, dossier 8775 (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://wdocs-pub.chd.lu/docs/compilation/docpa/pdf/8775_Dossier_Complet.pdf" },
@@ -947,7 +947,7 @@ window.KB = {
         "Les années cotisées ailleurs dans l'Union ouvrent le droit, mais chaque pays paie sa part.",
         "Le départ à 60 ans exige des mois supplémentaires depuis juillet 2026, jusqu'à huit en 2030."
       ],
-      sources: [{ t: "CNAP, adaptation du régime de pension en 2026", u: "https://cnap.public.lu/fr/actualites/2026/informationsreforme202601.html" }, { t: "CNAP, ce qui change au 1er janvier 2027 (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://cnap.public.lu/fr/actualites/2026/changements2027.html" }, { t: "CNAP, pension de vieillesse à 65 ans : conditions d'attribution", u: "https://cnap.public.lu/fr/pensions/pension-vieillesse-65/pension-vieillesse-65.html" }, { t: "CNAP, carrière d'assurance dans l'Union européenne", u: "https://cnap.public.lu/fr/carriere-assurance/carriere-assurance-etranger/union-europeenne.html" }]
+      sources: [{ t: "CNAP, adaptation du régime de pension en 2026", u: "https://cnap.public.lu/fr/actualites/2026/informationsreforme202601.html" }, { t: "CNAP, ce qui change au 1er janvier 2027 (page lue le 24 décembre 2026)", u: "https://cnap.public.lu/fr/actualites/2026/changements2027.html" }, { t: "CNAP, pension de vieillesse à 65 ans : conditions d'attribution", u: "https://cnap.public.lu/fr/pensions/pension-vieillesse-65/pension-vieillesse-65.html" }, { t: "CNAP, carrière d'assurance dans l'Union européenne", u: "https://cnap.public.lu/fr/carriere-assurance/carriere-assurance-etranger/union-europeenne.html" }]
     },
     {
       id: "chomage",
@@ -1060,7 +1060,7 @@ window.KB = {
         "Premier congé parental : demande deux mois avant le début du congé de maternité, quatre mois avant pour le second.",
         "Douze mois d'affiliation continue sont exigés, et l'indemnité est plafonnée à cinq tiers du salaire minimum."
       ],
-      sources: [{ t: "CAE, revenu de remplacement du congé parental", u: "https://cae.public.lu/fr/conge-parental/informations-generales/montants.html" }, { t: "CAE, hausse du salaire social minimum au 1er janvier 2027 (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://cae.public.lu/fr/actualites/2026/hausse-salaire-minim.html" }, { t: "CNAP, ce qui change au 1er janvier 2027 (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://cnap.public.lu/fr/actualites/2026/changements2027.html" }, { t: "Guichet.lu, grossesse et congé de maternité", u: "https://guichet.public.lu/fr/citoyens/travail/conges-jours-feries/situation-personnelle/conge-maternite.html" }, { t: "Guichet.lu, congé de paternité", u: "https://guichet.public.lu/fr/entreprises/ressources-humaines/conges/situation-perso/conge-paternite.html" }]
+      sources: [{ t: "CAE, revenu de remplacement du congé parental", u: "https://cae.public.lu/fr/conge-parental/informations-generales/montants.html" }, { t: "CAE, hausse du salaire social minimum au 1er janvier 2027 (page lue le 24 décembre 2026)", u: "https://cae.public.lu/fr/actualites/2026/hausse-salaire-minim.html" }, { t: "CNAP, ce qui change au 1er janvier 2027 (page lue le 24 décembre 2026)", u: "https://cnap.public.lu/fr/actualites/2026/changements2027.html" }, { t: "Guichet.lu, grossesse et congé de maternité", u: "https://guichet.public.lu/fr/citoyens/travail/conges-jours-feries/situation-personnelle/conge-maternite.html" }, { t: "Guichet.lu, congé de paternité", u: "https://guichet.public.lu/fr/entreprises/ressources-humaines/conges/situation-perso/conge-paternite.html" }]
     },
     {
       id: "declaration_impot",
@@ -1259,7 +1259,7 @@ window.KB = {
         "Relever et photographier le compteur le jour de l'entrée et de la sortie.",
         "Rénovation aidée : demander l'accord de principe avant de commencer les travaux."
       ],
-      sources: [{ t: "Institut luxembourgeois de régulation, foire aux questions électricité", u: "https://www.ilr.lu/faq/electricite/" }, { t: "Ministère de l'Économie, aides étatiques pour alléger la facture d'électricité", u: "https://meco.gouvernement.lu/fr/domaines-activites/energie/marches-de-lenergie/subvention-electricite.html" }, { t: "Gouvernement luxembourgeois, aides à l'énergie prolongées en 2027, 16 décembre 2026 (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/16-roth-resilienzpak.html" }, { t: "Avenant à l'accord tripartite du 29 octobre 2026 (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://gouvernement.lu/dam-assets/images-documents/actualites/2026/10-octobre/29-suivi-tripartite/docs/avenant-accord-tripartite-29-oct-2026.pdf" }, { t: "Chambre des députés, derniers votes, projet de loi 8716 (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://www.chd.lu/fr" }, { t: "Guichet.lu, aide financière pour les installations techniques, Klimabonus régime 2026", u: "https://guichet.public.lu/fr/citoyens/aides/logement-construction/klimabonus-2026/aide-installations-techniques.html" }]
+      sources: [{ t: "Institut luxembourgeois de régulation, foire aux questions électricité", u: "https://www.ilr.lu/faq/electricite/" }, { t: "Ministère de l'Économie, aides étatiques pour alléger la facture d'électricité", u: "https://meco.gouvernement.lu/fr/domaines-activites/energie/marches-de-lenergie/subvention-electricite.html" }, { t: "Gouvernement luxembourgeois, aides à l'énergie prolongées en 2027, 16 décembre 2026 (page lue le 24 décembre 2026)", u: "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/16-roth-resilienzpak.html" }, { t: "Avenant à l'accord tripartite du 29 octobre 2026 (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://gouvernement.lu/dam-assets/images-documents/actualites/2026/10-octobre/29-suivi-tripartite/docs/avenant-accord-tripartite-29-oct-2026.pdf" }, { t: "Chambre des députés, derniers votes, projet de loi 8716 (extrait de recherche du 24 décembre 2026, page non ouverte)", u: "https://www.chd.lu/fr" }, { t: "Guichet.lu, aide financière pour les installations techniques, Klimabonus régime 2026", u: "https://guichet.public.lu/fr/citoyens/aides/logement-construction/klimabonus-2026/aide-installations-techniques.html" }]
     }
   ],
 
@@ -1314,7 +1314,7 @@ window.KB = {
     { q: "Peut-on exercer une activité indépendante en plus d'un emploi salarié ?", a: "Déclarez-la au CCSS dans les huit jours. Si le revenu reste sous le tiers du salaire social minimum, demandez expressément la dispense pour revenu insignifiant. Vérifiez surtout si votre activité exige une autorisation d'établissement.", fiche: "independant" },
     { q: "Comment se fait l'inscription à l'école ?", a: "Commencez par là, avant même le logement. L'enregistrement à la commune précède l'inscription scolaire, et les sections les plus demandées se remplissent parfois un an à l'avance.", fiche: "ecole" },
     { q: "Existe-t-il une aide pour la crèche ?", a: "Oui, le chèque-service accueil, obtenu à la commune après l'enregistrement. Il subventionne les heures de garde chez les prestataires conventionnés, avec un reste à charge fonction du revenu.", fiche: "garde" },
-    { q: "Quel est le montant des allocations familiales ?", a: "315,04 euros par mois et par enfant, plus 23,81 euros au-delà de six ans et 59,44 euros au-delà de douze ans, montants en vigueur du 1er juin au 31 décembre 2026. À partir du 1er janvier 2027, un enfant reçoit 360,04 euros par mois avant six ans, 383,85 euros de six à onze ans et 434,48 euros à partir de douze ans. L'allocation de rentrée, versée automatiquement en août, passe de 115 à 175 euros, et de 235 à 325 euros à partir de douze ans.", fiche: "allocations" },
+    { q: "Quel est le montant des allocations familiales ?", a: "315,04 euros par mois et par enfant, plus 23,81 euros au-delà de six ans et 59,44 euros au-delà de douze ans, montants en vigueur du 1er juin au 31 décembre 2026. À partir du 1er janvier 2027, un enfant reçoit 361,18 euros par mois avant six ans, 384,99 euros de six à onze ans et 435,99 euros à partir de douze ans. L'allocation de rentrée, versée automatiquement en août, passe de 115 à 179,40 euros, et de 235 à 333,19 euros à partir de douze ans.", fiche: "allocations" },
     { q: "Combien de jours de congé donne la loi ?", a: "Vingt-six jours ouvrables de congé légal par an, plus onze jours fériés. Le droit s'ouvre après trois mois chez le même employeur, et les conventions collectives accordent souvent davantage.", fiche: "conges" },
     { q: "Combien de temps pour avoir internet ?", a: "Deux à trois semaines en période normale, mais nettement plus de juin à septembre, saison des déménagements. Réclamez une solution 4G provisoire : plusieurs opérateurs en prêtent une, rarement sans qu'on la demande.", fiche: "telecom" },
     { q: "Faut-il apprendre le luxembourgeois ?", a: "Pas pour travailler : l'anglais et le français suffisent dans beaucoup de secteurs. En revanche, oui pour la naturalisation et pour de nombreux emplois publics. Des cours subventionnés existent.", fiche: "langues" },
