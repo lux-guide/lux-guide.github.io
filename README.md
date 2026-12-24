@@ -522,9 +522,10 @@ chargées après le premier affichage, `cartes/ecoles_kb.js` et `lignes/lignes_k
    d'oiseau entre centres de communes ; les arrêts et les lignes d'une commune, un arrêt étant compté
    dans la zone dont le contour contient son point (règle pair-impair sur les anneaux de `g`) ; les
    gares, qui sont les arrêts où passe une ligne de type train dans le GTFS du jour de référence.
-   Ce jour-là, la base ne contient aucun train au nord d'Ettelbruck ni vers Wasserbillig : le texte
-   dit donc « aucun train ne s'arrête dans la commune dans les horaires du… », jamais « aucune gare »,
-   et signale les arrêts nommés « Gare » ou « Gare routière ».
+   Une ligne peut être en travaux ce jour-là : le texte dit donc « aucun train ne s'arrête dans la
+   commune dans les horaires du… », jamais « aucune gare », et signale les arrêts nommés « Gare » ou
+   « Gare routière ». Les lignes comptées sont celles que tout le monde peut prendre : les lignes
+   scolaires réservées aux élèves ne sont pas dans la base.
 5. **Les quartiers de Luxembourg-Ville** : la même lecture sur `COMMUNES.quartiers` (24 quartiers),
    avec ce que la base contient à cette échelle : loyers et prix annoncés, population, âges,
    nationalités, plus les écoles et les arrêts rattachés par leur point. Un classement des quartiers
@@ -620,19 +621,23 @@ trajet entre les cent communes et écrit `cartes/trajets_kb.js` (`window.TRAJETS
 `app/trajets.js` le lit pour « Trouver ma commune » et « Comprendre une commune », et ne le
 demande qu'à l'ouverture de l'un des deux : la page d'accueil ne le charge pas.
 
-**Le jour.** `lignes/lignes_kb.js` ne contient qu'un jour de service, le mardi 08/09/2026, dans
-le fichier GTFS valable du 02/09/2026 au 12/12/2026 : il n'y avait pas de jour à choisir, et
-samedi, dimanche et soirée ne sont pas calculables. Ce jour-là, aucun train ne roule au nord
-d'Ettelbruck ni vers Wasserbillig dans ces horaires ; des bus (lignes L14 à L17, L30 à L34) y
-roulent à la place. Les temps du nord et de l'est en dépendent, et la page le dit.
+**Le jour.** `lignes/lignes_kb.js` ne contient qu'un jour de service, le mardi 2 février 2027, dans
+le fichier GTFS valable du 23/12/2026 au 02/07/2027 ; samedi, dimanche et soirée ne sont pas
+calculables. Le choix du jour et ce que la base contient sont dans la section « La base des
+lignes ». Les trains y roulent partout, au nord jusqu'à Troisvierges et à l'est jusqu'à
+Wasserbillig, ce qui n'était pas le cas de la base d'avant (08/09/2026, jour de vacances et de
+travaux) : Wincrange est passé de 2 h 13 à 1 h 38 du centre de la capitale, Troisvierges de
+1 h 44 à 1 h 18, Clervaux de 1 h 41 à 1 h 22. À l'inverse, une vingtaine de communes desservies par bus
+ont pris de une à sept minutes (Berdorf, Consdorf, Remich), surtout parce que la base d'avant
+donnait au bus de 7 h 30 le temps médian de toute la journée.
 
 **Les règles**, toutes en tête du script et recopiées dans `meta.regles` :
 
 1. **Fenêtre** : départ à partir de 6 h, arrivée au plus tard à 8 h 30.
 2. **D'où à où** : du pôle de la commune de départ à celui de la commune d'arrivée. Le pôle est
    l'arrêt de la commune autour duquel il passe le plus de véhicules dans la journée, en comptant
-   les arrêts à 400 m (Luxembourg : Amélie, au centre ; Esch-sur-Alzette : place de l'Hôtel de
-   Ville ; Mersch : Stäereplaz). Un arrêt appartient à la commune dont le contour contient son
+   les arrêts à 400 m (Luxembourg : Amélie, au centre ; Esch-sur-Alzette : gare
+   routière ; Mersch : Stäereplaz). Un arrêt appartient à la commune dont le contour contient son
    point, la règle du portrait. Prendre « n'importe quel arrêt de la commune » aux deux bouts
    donnait une ou deux minutes entre communes voisines, d'un arrêt de limite à l'autre.
 3. **Marche** : jusqu'à 800 m à chaque bout, comptée à 75 m par minute à vol d'oiseau, les deux
@@ -649,15 +654,20 @@ heure de départ possible. La vue des lignes directes de l'onglet « Bus, tram e
 pas ici : elle ne connaît que les trajets sans changement et ne lit pas l'heure. L'itinéraire du
 même onglet, lui, reprend ce calcul (section suivante).
 
-**Les comptes** : 9 900 paires ordonnées, 9 503 avec un trajet, 397 sans. Toutes en ont un si
+**Les comptes** : 9 900 paires ordonnées, 9 728 avec un trajet, 172 sans. Toutes en ont un si
 l'on part dès 4 h pour arriver avant 10 h avec cinq correspondances : « aucun trajet trouvé »
 veut dire aucun dans la fenêtre et sous ces règles, et la page l'écrit ainsi. Ce temps-là n'est
 jamais estimé. Dans « Trouver ma commune », une commune sans trajet est rangée après toutes les
 autres pour le critère, pas au milieu : on sait qu'aucun trajet n'arrive à l'heure. Vers le
 centre de la capitale, les 99 communes ont un trajet : 15 min au plus court (Strassen), 45 min à
-la médiane, 2 h 13 au plus long (Wincrange).
+la médiane, 1 h 38 au plus long (Wincrange).
 
-**Contrôles** : les mêmes 523 paires recalculées par un second algorithme écrit à part
+**Contrôles sur la base du 02/02/2027** : 215 paires tirées au sort, recalculées par un second
+algorithme qui lit les heures brutes du fichier officiel sans passer par la base des lignes. 204
+sont égales, 10 s'écartent d'une minute et une de deux, l'effet du regroupement des courses à une
+minute près.
+
+**Contrôles de la première version** (base du 08/09/2026) : les mêmes 523 paires recalculées par un second algorithme écrit à part
 (Dijkstra sur les états arrêt, véhicules pris) donnent exactement les mêmes temps,
 correspondances et départs ; 18 trajets directs comparés à la recherche de l'onglet des lignes
 (égaux, ou plus courts d'une à trois minutes côté onglet, qui s'arrête au premier arrêt du
@@ -666,8 +676,8 @@ d'une ligne. Aucun trajet ne dépasse 53 km/h à vol d'oiseau.
 
 **Limites**, écrites partout où un temps est affiché (`TRAJET.limites()`) : un seul jour, un
 matin de semaine ; d'arrêt à arrêt plus la marche, pas de porte à porte ; ni retard ni
-correspondance manquée ; la base range les courses par suite d'arrêts avec un seul jeu de temps
-de parcours, une heure de passage peut donc s'écarter un peu de l'horaire officiel ; les
+correspondance manquée ; heures de passage à une minute près de l'horaire officiel ; lignes
+scolaires réservées aux élèves non comptées ; les
 transports publics sont gratuits (fiche « Transports publics gratuits », source mobiliteit.lu).
 
 **Dans le portrait**, « Se déplacer sans voiture » donne le temps jusqu'au centre de la capitale
@@ -679,10 +689,8 @@ travail, et ne permet donc pas de classer des pôles d'emploi. La comparaison re
 « à moins de X min de telle commune en transport public », que le texte libre comprend aussi
 (« à moins de 30 min d'Esch-sur-Alzette »).
 
-**Après de nouveaux horaires** : reconstruire `lignes/lignes_kb.js`, lancer
-`node _outils/trajets.js`, relire les comptes affichés, monter le `?v=` de `KB` dans
-`app/trajets.js`, et corriger les comptes de cette section. `_outils/LISEZ-MOI.md` décrit les
-options de contrôle (`--trace Mersch Luxembourg` redit un trajet étape par étape).
+**Après de nouveaux horaires** : suivre les commandes de `_outils/LISEZ-MOI.md`, puis relire et
+corriger les comptes de cette section. Le même fichier décrit les options de contrôle (`--trace Mersch Luxembourg` redit un trajet étape par étape).
 
 ## Un itinéraire dans « Bus, tram et train »
 
@@ -730,11 +738,13 @@ l'arrêt le plus proche et sa distance), plus aucun départ après l'heure deman
 dernier de la journée, que l'on peut afficher), aucune arrivée avant l'heure demandée (avec le
 premier), ou aucune liaison sous les règles. Aucun temps n'est estimé.
 
-**Les limites**, écrites sous la carte : un seul jour d'horaires, le mardi 8 septembre 2026,
+**Les limites**, écrites sous la carte : un seul jour d'horaires, le mardi 2 février 2027,
 que la page nomme aussi dans le formulaire (l'heure se lit sur ce mardi, pas sur aujourd'hui) ;
-ni temps réel, ni retard, ni correspondance manquée ; pas de train au nord d'Ettelbruck ni vers
-Wasserbillig ce jour-là (constat lu dans la base, pas écrit en dur) ; un seul jeu de temps de
-parcours par suite d'arrêts ; marche à vol d'oiseau.
+ni temps réel, ni retard, ni correspondance manquée ; lignes scolaires réservées aux élèves non
+proposées ; heures à une minute près ; quelques arrêts où un bus transfrontalier ne fait que
+déposer ou que prendre, ce que la base ne sait pas ; marche à vol d'oiseau. Si aucun train ne
+roulait au nord d'Ettelbruck ou vers Wasserbillig le jour de référence, la page le dirait
+(constat lu dans la base, pas écrit en dur).
 
 **Le lien** : `#lignes/de/<départ>/a/<arrivée>`, suivi de `/h/0742` (partir à 7 h 42) ou de
 `/avant/0830` (arriver avant 8 h 30). L'adresse de la page suit la recherche sans ajouter
@@ -940,10 +950,9 @@ champs rendus par les services réels (`category`, `label`, `area`) n'ont donc p
 
 ### Les horaires dont la période est finie
 
-`app/lignes.js` lit la fin de période dans le nom du fichier source (`gtfs-20260902-20261212.zip`,
-soit le 12 décembre 2026). Passé ce jour, l'onglet « Bus, tram et train » l'écrit en tête, avec
+`app/lignes.js` lit la fin de période dans le nom du fichier source (`gtfs-20261223-20270702.zip`,
+soit le 2 juillet 2027). Passé ce jour, l'onglet « Bus, tram et train » l'écrit en tête, avec
 le lien vers mobiliteit.lu et vers le jeu de données GTFS national. Avant, rien ne s'affiche.
-Reconstruire `lignes/lignes_kb.js` depuis le GTFS en vigueur reste à faire.
 
 ### Les crédits des fonds de carte
 
@@ -980,6 +989,43 @@ Ce que la base contient aujourd'hui :
 1. **Quarante-huit indicateurs** par commune, rangés en dix familles : louer, acheter,
    salaires, écarts de salaire, population, qui arrive qui part, nationalités, emploi,
    écoles, ménages et logements. Les familles sont décrites par le script et non par
+### La base des lignes
+
+`_outils/lignes.py` (Python, bibliothèque standard) lit le fichier d'horaires officiel, le GTFS
+national publié sur data.public.lu, et écrit `lignes/lignes_kb.js` (`window.LIGNES`, 1,39 Mo,
+355 Ko compressés). Le script d'origine avait été retiré du dépôt en septembre 2026 ; il est
+revenu ici. Contrôle de reprise : sur le fichier du 02/09/2026 et le jour 08/09/2026, il redonne
+la base d'alors à l'octet près, date de construction mise à part.
+
+**Le jour**, mardi 2 février 2027 : un mardi ordinaire compte environ 15 200 courses, un mardi de
+vacances scolaires environ 14 000 (9 février, 30 mars, 6 avril, 1er juin). Parmi les mardis
+ordinaires, le 19 et le 26 janvier et les 16 et 23 février ont moins de trains au nord (133 au
+lieu de 152 au nord de 49,9° nord) ; le 23 mars, les trains du nord changent à Ettelbruck et à
+Mersch ; du 13 avril au 25 mai, les trains d'Arlon s'arrêtent à Bertrange et ceux d'Athus à
+Howald. Le 2 février, toutes les lignes de train roulent entières. `--mardis` refait ce tableau.
+
+**Ce qu'elle contient** : 2 519 arrêts, 265 lignes (259 de bus, 5 de train, le tram), 14 126
+courses. **Ce qu'elle laisse de côté** : 418 lignes scolaires du RGTR (1 085 courses), réservées
+aux élèves d'après mobiliteit.lu, qui précise que celles de la Ville de Luxembourg (AVL, 19
+lignes, gardées) sont ouvertes à tous. Le fichier ne les signale pas : ce sont les lignes qui
+roulent le 2 février et pas le 9 février, jour de vacances ; la liste est la même face au 30 mars
+et au 6 avril. La phrase de mobiliteit.lu a été lue dans un moteur de recherche, la page n'étant
+pas accessible depuis l'environnement de travail : **à relire sur la page**. Sont écartés aussi
+les points de frontière où un train passe sans que l'on puisse monter ni descendre.
+
+**Les heures.** La base d'avant donnait à toutes les courses d'une même suite d'arrêts le même
+temps de parcours, le médian de la journée. Mesuré sur le fichier du 2 février, l'écart à
+l'horaire officiel était nul à la médiane mais de 241 secondes au 95e centile et de 53 minutes au
+pire, et une heure sur neuf était fausse de plus de deux minutes. Les courses sont maintenant
+rangées par temps de parcours (`--tolerance`) : aucune heure ne s'écarte de plus de 60 secondes.
+Une halte d'une minute ou plus s'écrit en répétant l'arrêt, une fois à l'arrivée, une fois au
+départ : sans cela, un train qui attend cinq minutes à Luxembourg passait pour déjà parti. La vue
+des lignes directes, qui ne lit pas l'heure, réunit ces groupes et donne leur temps médian.
+
+**Limite** : 15 lignes de bus transfrontalières (323, 401, 403, 405, 406, 407, 503, 504, 505,
+507, 604, 606, 607, 608, 703) ont au Luxembourg des arrêts où l'on ne peut que descendre, ou que monter, environ 1 % des passages.
+Le format de la base ne le garde pas ; la page le dit sous l'itinéraire, sans nommer les arrêts.
+
    l'interface : ajouter un indicateur au script suffit pour qu'il apparaisse.
 2. **Douze séries annuelles**, jusqu'à 1821 pour la population et la densité, 1987 pour
    les naissances et les décès, 1990 pour les arrivées et les départs. Un curseur déroule

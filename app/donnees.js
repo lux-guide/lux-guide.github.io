@@ -38,7 +38,7 @@
     ["CAMPUS", "cartes/campus_kb.js?v=1", true],
     ["EMPRISES", "cartes/emprises_kb.js?v=1", true],
     ["FRONTALIERS", "cartes/frontaliers_kb.js?v=1", true],
-    ["LIGNES", "lignes/lignes_kb.js?v=2", true]
+    ["LIGNES", "lignes/lignes_kb.js?v=3", true]
   ];
   // Le mois où les liens et les licences de la seconde partie ont été notés.
   var RELEVE = "décembre 2026";
@@ -226,11 +226,11 @@
 
     // ----- Transports -----
     { id: "gtfs", th: "tra", nom: "Horaires des transports publics, fichier GTFS national",
-      quoi: "Tous les arrêts, toutes les lignes et toutes les courses d'un jour ordinaire : bus RGTR et AVL, tram, trains CFL.",
+      quoi: "Les arrêts, les lignes et les courses d'un seul jour : bus RGTR, AVL et TICE, tram, trains CFL. Les lignes scolaires réservées aux élèves n'y sont pas.",
       par: ["Transports publics du Luxembourg, fichier GTFS national"], lic: NR,
       lien: { t: "data.public.lu, horaires et arrêts des transports publics", u: "https://data.public.lu/fr/datasets/horaires-et-arrets-des-transport-publics-gtfs/" },
       liens: [{ t: "mobiliteit.lu, qui fait foi pour un horaire", u: "https://www.mobiliteit.lu/" }],
-      date: function () { var l = window.LIGNES; return l ? "fichier " + l.meta.source + ", jour de référence " + l.meta.jour : null; },
+      date: function () { var l = window.LIGNES; return l ? "fichier " + l.meta.source + ", jour de référence " + String(l.meta.jour).split("-").reverse().join("/") : null; },
       compte: function () {
         var l = window.LIGNES;
         if (!l) return null;

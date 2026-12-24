@@ -28,7 +28,7 @@
   var PANEL = "panel-portrait";
   var KB = "cartes/communes_kb.js?v=5";
   var KB_ECOLES = "cartes/ecoles_kb.js?v=2";
-  var KB_LIGNES = "lignes/lignes_kb.js?v=2";
+  var KB_LIGNES = "lignes/lignes_kb.js?v=3";
   var STOCKAGE = "luxguide.portrait.v1";
   var LAU_CAPITALE = "0304";
   var MONTRES = 12;
@@ -530,7 +530,8 @@
     });
     var jour = String(L.meta.jour || "").split("-").reverse().join("/");
     transports = { C: parC, Q: parQ, gares: gares, jour: jour };
-    var src = "Horaires et arrêts des transports publics, GTFS national, data.public.lu, horaires du " + jour + ". Calcul du site : un arrêt est compté dans la zone dont le contour contient son point";
+    var src = "Horaires et arrêts des transports publics, GTFS national, data.public.lu, horaires du " + jour + ". Calcul du site : un arrêt est compté dans la zone dont le contour contient son point" +
+      (L.meta.scolaires_ecartees ? " ; les lignes scolaires réservées aux élèves ne sont pas comptées" : "");
     [[C, parC], [Q, parQ]].forEach(function (x) {
       if (!x[0]) return;
       x[0].extra.arrets = { d: { id: "arrets", nom: "Arrêts de transport public", fmt: "ent", source: src }, v: x[1].map(function (z) { return z.arrets; }) };

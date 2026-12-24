@@ -3,6 +3,46 @@
 Ce dossier commence par un tiret bas : GitHub Pages ne le publie pas. Il contient les scripts
 qui fabriquent des données du site, à relancer à la main quand leur source change.
 
+## Quand de nouveaux horaires paraissent
+
+Le fichier est publié chaque semaine ou presque sur
+<https://data.public.lu/fr/datasets/horaires-et-arrets-des-transport-publics-gtfs/>. Il n'est utile
+de reconstruire que si la période de la base est finie, ou si le réseau a changé. Garder le nom
+du fichier tel quel (`gtfs-AAAAMMJJ-AAAAMMJJ.zip`) : les pages y lisent la période.
+
+    # 1. Voir les mardis de la période, courses et trains par ligne
+    python3 -I _outils/lignes.py chemin/gtfs-AAAAMMJJ-AAAAMMJJ.zip --mardis
+
+    # 2. Construire lignes/lignes_kb.js
+    python3 -I _outils/lignes.py chemin/gtfs-AAAAMMJJ-AAAAMMJJ.zip --date AAAA-MM-JJ --vacances AAAA-MM-JJ
+
+    # 3. Recalculer cartes/trajets_kb.js
+    node _outils/trajets.js
+
+- `--date` : un mardi scolaire ordinaire, avec le plus de trains sur chaque ligne (une ligne en
+  travaux se voit à son compte qui baisse). Base actuelle : `--date 2027-02-02`.
+- `--vacances` : un mardi de vacances scolaires, reconnaissable à ses mille courses de moins. Il
+  sert à reconnaître et à écarter les lignes réservées aux élèves. Base actuelle :
+  `--vacances 2027-02-09`.
+
+Puis, dans le site :
+
+1. monter le `?v=` de `lignes_kb.js` dans `app/lignes.js`, `app/portrait.js` et `app/donnees.js`
+   (le même partout, sinon le navigateur charge la base deux fois), celui de `trajets_kb.js` dans
+   `app/trajets.js`, et celui de ces quatre scripts dans le chargeur en fin d'`index.html` :
+   `grep -rn "lignes_kb.js?v=\|trajets_kb.js?v=" app index.html` ;
+2. relire les chiffres du README, sections « Temps de trajet en transport public » et « La base
+   des lignes ». Les pages, elles, lisent le jour, la période et les comptes dans la base.
+
+## lignes.py
+
+Écrit `lignes/lignes_kb.js` (`window.LIGNES`) depuis le fichier d'horaires officiel, en quelques
+secondes. Python 3, sans dépendance. L'en-tête du script décrit le format et toutes les options.
+Il affiche l'écart entre les heures de la base et l'horaire officiel : il ne doit pas dépasser la
+tolérance, une minute. Contrôle de reprise : avec `--tolerance 0 --attente 0
+--points-non-desservis --date 2026-09-08`, le fichier `gtfs-20260902-20261212.zip` redonne la
+première base du site, à la date de construction près.
+
 ## trajets.js
 
 Calcule le temps de trajet en transport public entre les cent communes, un matin de semaine,
@@ -11,9 +51,7 @@ et écrit `cartes/trajets_kb.js` (`window.TRAJETS`), que lit `app/trajets.js`.
     node _outils/trajets.js
 
 Une minute de calcul, aucune dépendance. Il lit `lignes/lignes_kb.js` et
-`cartes/communes_kb.js` : après un changement d'horaires, reconstruire d'abord
-`lignes/lignes_kb.js`, puis relancer ce script, puis monter le `?v=` de `KB` dans
-`app/trajets.js`.
+`cartes/communes_kb.js` : après un changement d'horaires, suivre l'ordre donné plus haut.
 
 Options, pour les contrôles :
 
