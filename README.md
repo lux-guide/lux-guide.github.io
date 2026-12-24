@@ -474,7 +474,8 @@ l'électricité et le gaz n'était qu'un projet de loi au 20 novembre 2026, la f
 « Les communes, chiffre par chiffre » répond à « combien vaut cet indicateur ici ». La question
 que l'on se pose avant de chercher un logement est l'inverse : avec mon budget, mon lieu de
 travail et ce que je veux autour de moi, où regarder. `app/trouver.js` y répond, en module
-autonome, sur la seule base `cartes/communes_kb.js` : aucune donnée de plus, aucun appel réseau.
+autonome, sur la base `cartes/communes_kb.js` et, pour le lieu de travail, sur les temps de trajet
+de `cartes/trajets_kb.js` (section « Temps de trajet en transport public ») : aucun appel réseau.
 
 1. **Le projet** (louer, acheter un appartement, acheter une maison) fixe l'indicateur de coût
    et celui du budget. Quand la source ne publie pas le premier pour une commune, le rang vient
@@ -489,8 +490,14 @@ autonome, sur la seule base `cartes/communes_kb.js` : aucune donnée de plus, au
 5. Chaque ligne se déplie : le chiffre et le rang de chaque critère, les cinq communes au
    profil le plus proche, et un renvoi vers la fiche chiffrée (`window.CARTES.montrer`).
 
-Limites écrites sous le résultat : distances à vol d'oiseau entre centres de communes, loyers
-publiés pour 35 communes seulement, prix annoncés et non signés.
+Limites écrites sous le résultat : loyers publiés pour 35 communes seulement, prix annoncés et
+non signés, et pour le lieu de travail celles des temps de trajet. « Près de mon lieu de
+travail » se compte en minutes de transport public ; la distance à vol d'oiseau entre centres
+de communes n'est plus donnée qu'en second, et ne reprend le classement que si la base des
+trajets n'a pas pu être lue, ce que la page dit alors. Un filtre « à moins de 30, 45 ou 60
+minutes » écarte les communes plus lointaines ou sans trajet et dit combien il en laisse, et la
+carte peut se colorer par temps de trajet, en cinq classes d'un quart d'heure plus des hachures
+pour « aucun trajet trouvé ».
 
 ## Comprendre une commune
 
@@ -604,6 +611,77 @@ chiffrée (`window.CARTES.montrer`) et la comparaison d'adresses. La recherche d
 ouvre désormais le portrait d'une commune en première action. Le titre d'un portrait porte le
 bouton « Garder », et chaque résultat de la recherche par critères aussi : voir « Ma sélection de
 communes ».
+
+## Temps de trajet en transport public
+
+« Près de mon lieu de travail » se mesurait à vol d'oiseau, alors que le site a les horaires
+officiels. `_outils/trajets.js` (node, sans dépendance, une minute) calcule une fois le temps de
+trajet entre les cent communes et écrit `cartes/trajets_kb.js` (`window.TRAJETS`, 80 Ko).
+`app/trajets.js` le lit pour « Trouver ma commune » et « Comprendre une commune », et ne le
+demande qu'à l'ouverture de l'un des deux : la page d'accueil ne le charge pas.
+
+**Le jour.** `lignes/lignes_kb.js` ne contient qu'un jour de service, le mardi 08/09/2026, dans
+le fichier GTFS valable du 02/09/2026 au 12/12/2026 : il n'y avait pas de jour à choisir, et
+samedi, dimanche et soirée ne sont pas calculables. Ce jour-là, aucun train ne roule au nord
+d'Ettelbruck ni vers Wasserbillig dans ces horaires ; des bus (lignes L14 à L17, L30 à L34) y
+roulent à la place. Les temps du nord et de l'est en dépendent, et la page le dit.
+
+**Les règles**, toutes en tête du script et recopiées dans `meta.regles` :
+
+1. **Fenêtre** : départ à partir de 6 h, arrivée au plus tard à 8 h 30.
+2. **D'où à où** : du pôle de la commune de départ à celui de la commune d'arrivée. Le pôle est
+   l'arrêt de la commune autour duquel il passe le plus de véhicules dans la journée, en comptant
+   les arrêts à 400 m (Luxembourg : Amélie, au centre ; Esch-sur-Alzette : place de l'Hôtel de
+   Ville ; Mersch : Stäereplaz). Un arrêt appartient à la commune dont le contour contient son
+   point, la règle du portrait. Prendre « n'importe quel arrêt de la commune » aux deux bouts
+   donnait une ou deux minutes entre communes voisines, d'un arrêt de limite à l'autre.
+3. **Marche** : jusqu'à 800 m à chaque bout, comptée à 75 m par minute à vol d'oiseau, les deux
+   chiffres de l'onglet « Bus, tram et train ». La marche fait partie du temps affiché.
+4. **Correspondances** : trois au plus, deux minutes de battement avant de remonter, une seule
+   marche de 300 m au plus entre deux véhicules.
+5. **Le temps** est le plus court des trajets de la fenêtre, attente au départ non comptée,
+   arrondi à la minute supérieure ; **les correspondances** sont celles de ce trajet ; **la
+   fréquence** est le nombre de départs distincts qui mettent au plus dix minutes de plus (un
+   départ plus tôt qui n'arrive pas plus tôt n'en est pas un).
+
+**L'algorithme** est RAPTOR, une recherche exacte de l'arrivée au plus tôt, lancée pour chaque
+heure de départ possible. La recherche de l'onglet « Bus, tram et train » ne sert pas ici : elle
+ne connaît que les trajets sans changement et ne lit pas l'heure.
+
+**Les comptes** : 9 900 paires ordonnées, 9 503 avec un trajet, 397 sans. Toutes en ont un si
+l'on part dès 4 h pour arriver avant 10 h avec cinq correspondances : « aucun trajet trouvé »
+veut dire aucun dans la fenêtre et sous ces règles, et la page l'écrit ainsi. Ce temps-là n'est
+jamais estimé. Dans « Trouver ma commune », une commune sans trajet est rangée après toutes les
+autres pour le critère, pas au milieu : on sait qu'aucun trajet n'arrive à l'heure. Vers le
+centre de la capitale, les 99 communes ont un trajet : 15 min au plus court (Strassen), 45 min à
+la médiane, 2 h 13 au plus long (Wincrange).
+
+**Contrôles** : les mêmes 523 paires recalculées par un second algorithme écrit à part
+(Dijkstra sur les états arrêt, véhicules pris) donnent exactement les mêmes temps,
+correspondances et départs ; 18 trajets directs comparés à la recherche de l'onglet des lignes
+(égaux, ou plus courts d'une à trois minutes côté onglet, qui s'arrête au premier arrêt du
+voisinage sans compter la marche jusqu'au pôle) ; trois refaits à la main depuis les passages
+d'une ligne. Aucun trajet ne dépasse 53 km/h à vol d'oiseau.
+
+**Limites**, écrites partout où un temps est affiché (`TRAJET.limites()`) : un seul jour, un
+matin de semaine ; d'arrêt à arrêt plus la marche, pas de porte à porte ; ni retard ni
+correspondance manquée ; la base range les courses par suite d'arrêts avec un seul jeu de temps
+de parcours, une heure de passage peut donc s'écarter un peu de l'horaire officiel ; les
+transports publics sont gratuits (fiche « Transports publics gratuits », source mobiliteit.lu).
+
+**Dans le portrait**, « Se déplacer sans voiture » donne le temps jusqu'au centre de la capitale
+avec le rang de la commune, jusqu'au Kirchberg, jusqu'à Esch-sur-Alzette et jusqu'à la plus
+rapide à joindre d'Ettelbruck et de Diekirch. Ces destinations sont un choix du site, dit sous
+le paragraphe : la base compte les habitants qui ont un emploi, pas les emplois par lieu de
+travail, et ne permet donc pas de classer des pôles d'emploi. La comparaison reçoit la ligne
+« Trajet en transport public jusqu'au centre de la capitale », et la recherche par critères
+« à moins de X min de telle commune en transport public », que le texte libre comprend aussi
+(« à moins de 30 min d'Esch-sur-Alzette »).
+
+**Après de nouveaux horaires** : reconstruire `lignes/lignes_kb.js`, lancer
+`node _outils/trajets.js`, relire les comptes affichés, monter le `?v=` de `KB` dans
+`app/trajets.js`, et corriger les comptes de cette section. `_outils/LISEZ-MOI.md` décrit les
+options de contrôle (`--trace Mersch Luxembourg` redit un trajet étape par étape).
 
 ## Ma sélection de communes
 

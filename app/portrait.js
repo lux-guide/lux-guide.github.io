@@ -86,7 +86,8 @@
     eleves_classe: { nom: "Élèves par classe à l'école fondamentale", u: " élèves", h: "où les classes comptent le plus d'élèves", b: "où les classes comptent le moins d'élèves" },
     dist_cap: { nom: "Distance au centre de la capitale", u: " km", h: "les plus éloignées de la capitale", b: "les plus proches de la capitale" },
     arrets: { nom: "Arrêts de transport public", u: " arrêts", h: "qui comptent le plus d'arrêts", b: "qui comptent le moins d'arrêts" },
-    lignes_n: { nom: "Lignes de transport public", u: " lignes", h: "où passent le plus de lignes", b: "où passent le moins de lignes" }
+    lignes_n: { nom: "Lignes de transport public", u: " lignes", h: "où passent le plus de lignes", b: "où passent le moins de lignes" },
+    tp_cap: { nom: "Trajet en transport public jusqu'au centre de la capitale", u: " min", h: "d'où le trajet vers la capitale est le plus long", b: "d'où le trajet vers la capitale est le plus court" }
   };
 
   // Les chiffres parmi lesquels on cherche « ce qui la distingue » : des
@@ -136,6 +137,7 @@
       commune: "Luxembourg", quartier: "", vue: "portrait", qInd: "loyer_appt", cmp: [], cmpq: [],
       f: {
         loyer: { on: false, v: 0 }, prix: { on: false, v: 0 }, dist: { on: false, km: 10, lieu: "Luxembourg" },
+        tp: { on: false, min: 45, lieu: "Luxembourg" },
         gare: { on: false }, tram: { on: false }, ecole: { on: false }, maisons: { on: false },
         classes: { on: false, v: 15 }, dense: { on: false }, calme: { on: false }, enfants: { on: false }
       }
@@ -171,6 +173,7 @@
         etat.f[id].on = a.on === true;
         if (a.v > 0) etat.f[id].v = Number(a.v);
         if (a.km > 0) etat.f[id].km = Number(a.km);
+        if (a.min > 0) etat.f[id].min = Number(a.min);
         if (typeof a.lieu === "string") etat.f[id].lieu = a.lieu;
         if (typeof a.mot === "string") etat.f[id].mot = a.mot;
       });
@@ -440,6 +443,51 @@
     };
   }
 
+  // Le temps de trajet en transport public jusqu'au centre de la capitale,
+  // rangé comme un chiffre de plus : il reçoit ainsi son rang, sa bande et sa
+  // ligne de comparaison comme les autres. Il n'existe qu'une fois la base des
+  // trajets lue (app/trajets.js), et pas pour la capitale elle-même.
+  function trajetsLus() { return !!(window.TRAJET && window.TRAJET.pret()); }
+  function calculerTrajets() {
+    if (!trajetsLus() || C.extra.tp_cap) return;
+    C.extra.tp_cap = {
+      d: { id: "tp_cap", nom: "Trajet en transport public jusqu'au centre de la capitale", fmt: "ent", source: window.TRAJET.source() },
+      v: C.zones.map(function (z) { var r = window.TRAJET.entre(z.nom, "Luxembourg"); return r && !r.place ? r.min : null; })
+    };
+    delete C.cache.tp_cap;
+  }
+  // Les lieux de travail lus dans le portrait. La base ne compte pas les
+  // emplois par lieu de travail (elle compte les habitants qui ont un emploi) :
+  // la liste est donc un choix du site, écrit sous le paragraphe, et non un
+  // classement. Le centre de la capitale et le Kirchberg, Esch-sur-Alzette, et
+  // pour le nord la plus rapide à joindre d'Ettelbruck et de Diekirch.
+  function phrasesTrajets(nom) {
+    var T = window.TRAJET, src = T.source(), ph = [];
+    function une(r, vers, suite) {
+      if (r === undefined || (r && r.place)) return;
+      if (r === null) { ph.push('<span class="pt-ph pt-absent">' + cap(esc(T.phrase(null, vers))) + "." + marque(src) + "</span>"); return; }
+      ph.push('<span class="pt-ph"><b>' + esc(T.duree(r.min)) + "</b> en transport public jusqu'à " + esc(vers) + ", " + esc(T.correspondances(r.corr)) + ", " +
+        esc(T.frequence(r)) + (suite || "") + "." + marque(src) + "</span>");
+    }
+    var cap_ = T.entre(nom, "Luxembourg"), suite = "";
+    if (cap_ && !cap_.place) {
+      var s = stat(C, "tp_cap"), r = rangProche("tp_cap", cap_.min);
+      suite = " : " + (r === 1 ? "1re" : r + "e") + " commune la plus rapide à joindre le centre de la capitale sur " + s.n + ", " + motBande(C, "tp_cap", position(C, "tp_cap", cap_.min));
+    }
+    une(cap_, "au centre de Luxembourg (arrêt " + (cap_ && cap_.a ? cap_.a.replace(/^Luxembourg, /, "") : "") + ")", suite);
+    var k = T.versQuartier(nom, "Kirchberg");
+    une(k, "au Kirchberg (arrêt " + (k && k.a ? k.a.replace(/^Kirchberg, /, "") : "") + ")");
+    une(T.entre(nom, "Esch-sur-Alzette"), "Esch-sur-Alzette");
+    var e = T.entre(nom, "Ettelbruck"), d = T.entre(nom, "Diekirch"), nord = null, ou = "";
+    [[e, "Ettelbruck"], [d, "Diekirch"]].forEach(function (x) {
+      if (x[0] && !x[0].place && (!nord || x[0].min < nord.min)) { nord = x[0]; ou = x[1]; }
+    });
+    if (nord) une(nord, ou, e && d && !e.place && !d.place ? ", la plus rapide à joindre d'Ettelbruck et de Diekirch" : "");
+    else if (e === null && d === null) une(null, "Ettelbruck ou Diekirch");
+    // Les phrases écrivent « jusqu'à au centre » : la préposition se contracte ici, une fois.
+    return ph.map(function (h) { return h.replace(/jusqu'à au /g, "jusqu'au "); });
+  }
+
   // Les arrêts et les lignes de chaque commune et de chaque quartier. Un
   // arrêt appartient à la zone dont le contour contient son point : c'est la
   // méthode, écrite sous le paragraphe. Une ligne passe dans une zone quand
@@ -621,6 +669,16 @@
     else p.ph.push(constat("Le tram n'a aucun arrêt dans " + ou + ".", src));
     p.note = "Un arrêt est compté ici quand son point tombe à l'intérieur du contour " + (niv === C ? "de la commune" : "du quartier") + " ; chaque quai compte pour un arrêt. " +
       "Pour un trajet précis et sa durée, l'onglet « Bus, tram et train » part de l'adresse.";
+    if (niv === C) {
+      if (trajetsLus()) {
+        p.ph = p.ph.concat(phrasesTrajets(z.nom));
+        p.note2 = "Les destinations sont un choix du site : la base ne compte pas les emplois par lieu de travail, seulement les habitants qui ont un emploi. " + window.TRAJET.limites();
+      } else if (window.TRAJET && window.TRAJET.echec()) {
+        p.ph.push('<span class="pt-ph pt-absent">Les temps de trajet en transport public n\'ont pas pu être chargés : rechargez la page pour les lire.</span>');
+      } else if (window.TRAJET) {
+        p.ph.push('<span class="pt-ph pt-absent">Lecture des temps de trajet…</span>');
+      }
+    }
     return p;
   }
 
@@ -736,7 +794,7 @@
       if (!ph.length) return "";
       return '<section class="pt-para"><h3>' + esc(p.titre) + "</h3>" +
         (p.liste ? '<ol class="pt-trois">' + ph.map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</ol>" : '<div class="pt-phs">' + ph.join("") + "</div>") +
-        (p.note ? '<p class="pt-note">' + esc(p.note) + "</p>" : "") + "</section>";
+        (p.note ? '<p class="pt-note">' + esc(p.note) + "</p>" : "") + (p.note2 ? '<p class="pt-note pt-limites">' + esc(p.note2) + "</p>" : "") + "</section>";
     }).join("");
   }
 
@@ -855,7 +913,7 @@
     ["Le travail et les revenus", ["sal_med", "chomage", "dist_cap"],
       "Le STATEC recommande la prudence sur le chômage par commune : les personnes sont rattachées par code postal, et certains codes couvrent plusieurs communes."],
     ["Les enfants et les écoles", ["part_moins15", "eleves_classe"]],
-    ["Se déplacer sans voiture", ["arrets", "lignes_n"],
+    ["Se déplacer sans voiture", ["arrets", "lignes_n", "tp_cap"],
       "Un arrêt est compté quand son point tombe à l'intérieur du contour de la commune ; chaque quai compte pour un arrêt."]
   ];
 
@@ -883,7 +941,9 @@
     part_moins15: { s: "La part des moins de 15 ans", f: 1 },
     eleves_classe: { s: "Le nombre d'élèves par classe à l'école fondamentale", u: [" élève", " élèves"] },
     arrets: { s: "Le nombre d'arrêts de transport public", u: [" arrêt", " arrêts"], pc: 1 },
-    lignes_n: { s: "Le nombre de lignes de transport public", u: [" ligne", " lignes"], pc: 1 }
+    lignes_n: { s: "Le nombre de lignes de transport public", u: [" ligne", " lignes"], pc: 1 },
+    // tp : un temps de trajet. « Plus court », « plus long », et sans objet pour la capitale.
+    tp_cap: { s: "Le trajet en transport public jusqu'au centre de la capitale", u: [" min", " min"], tp: 1 }
   };
 
   // Deux communes portent un article dans leur nom : « au Lac de la
@@ -936,7 +996,7 @@
   }
 
   function absents(id, noms) {
-    if (CMP[id].dist) return "sans objet pour Luxembourg, qui est la capitale";
+    if (CMP[id].dist || CMP[id].tp) return "sans objet pour Luxembourg, qui est la capitale";
     return (CMP[id].f ? "non publiée " : "non publié ") + noms.map(function (n) { return lieu(n, "pour"); }).join(" ni ");
   }
 
@@ -952,6 +1012,12 @@
       return "Le centre de la capitale est " + (A.v < B.v ? "plus proche" : "plus éloigné") + " de <b>" + cmpEcart(id, e) + "</b> " + lieu(A.nom, "depuis") +
         " (" + va + ") " + que(lieu(B.nom, "depuis")) + " (" + vb + "), à vol d'oiseau.";
     }
+    if (c.tp) {
+      var matin = ", un matin de semaine, d'arrêt à arrêt.";
+      if (e === 0) return c.s + " prend le même temps " + lieu(A.nom, "depuis") + " et " + lieu(B.nom, "depuis") + " : " + va + matin;
+      return c.s + " est " + (A.v < B.v ? "plus court" : "plus long") + " de <b>" + cmpEcart(id, e) + "</b> " + lieu(A.nom, "depuis") +
+        " (" + va + ") " + que(lieu(B.nom, "depuis")) + " (" + vb + ")" + matin;
+    }
     var meme = c.f ? "la même" : "le même";
     if (e === 0) return c.s + " est " + meme + " " + lieu(A.nom, "a") + " et " + lieu(B.nom, "a") + " : " + cmpVal(id, A.v) + ".";
     if (proche(id, A.v, B.v)) {
@@ -963,13 +1029,17 @@
 
   // Pour trois communes, la phrase les range, puis dit l'écart entre les deux bouts.
   function dire3(id, L) {
-    var c = CMP[id], t = L.slice().sort(function (x, y) { return c.dist ? x.v - y.v : y.v - x.v; });
-    var haut = c.dist ? t[2] : t[0], bas = c.dist ? t[0] : t[2], e = ecartDe(id, haut.v, bas.v);
+    var c = CMP[id], court = c.dist || c.tp, t = L.slice().sort(function (x, y) { return court ? x.v - y.v : y.v - x.v; });
+    var haut = court ? t[2] : t[0], bas = court ? t[0] : t[2], e = ecartDe(id, haut.v, bas.v);
     // Pour des quartiers, le mot « quartier » n'est dit qu'une fois, en tête de l'énumération.
     function enum_(prep) {
       return t.map(function (x, k) { return (NC === Q && k ? esc(x.nom) : lieu(x.nom, prep)) + " (" + cmpVal(id, x.v, true) + ")"; });
     }
     var lesTrois = NC === Q ? "les trois quartiers" : "les trois communes";
+    if (c.tp) {
+      if (e === 0) return c.s + " prend le même temps depuis les trois communes : " + cmpVal(id, haut.v) + ", un matin de semaine, d'arrêt à arrêt.";
+      return c.s + " est le plus court " + enum_("depuis").join(", puis ") + " : <b>" + cmpEcart(id, e) + "</b> d'écart entre la première et la dernière, un matin de semaine, d'arrêt à arrêt.";
+    }
     if (c.dist) {
       if (proche(id, haut.v, bas.v)) return "Le centre de la capitale est à peu près à la même distance des trois communes : " + listeEt(L.map(function (x) { return esc(x.nom) + " (" + cmpVal(id, x.v) + ")"; })) + ", à vol d'oiseau.";
       return "Le centre de la capitale est le plus proche " + enum_("depuis").join(", puis ") + " : <b>" + cmpEcart(id, e) + "</b> d'écart entre la première et la dernière, à vol d'oiseau.";
@@ -991,7 +1061,7 @@
     var la = L.filter(function (x) { return x.v !== null; }), sans = L.filter(function (x) { return x.v === null; }).map(function (x) { return x.nom; });
     var c = CMP[id];
     if (!la.length) {
-      if (L.length > 2 && !c.dist) return { compare: false, html: c.s + " n'est " + (c.f ? "publiée" : "publié") + " pour " + (NC === Q ? "aucun des trois quartiers" : "aucune des trois communes") + "." };
+      if (L.length > 2 && !c.dist && !c.tp) return { compare: false, html: c.s + " n'est " + (c.f ? "publiée" : "publié") + " pour " + (NC === Q ? "aucun des trois quartiers" : "aucune des trois communes") + "." };
       return { compare: false, html: c.s + " : " + absents(id, sans) + "." };
     }
     if (la.length === 1) {
@@ -1004,9 +1074,9 @@
 
   // Le rang écrit court, sous le chiffre. Pour la distance, on compte depuis
   // la plus proche : « 3e rang » d'une distance ne dirait rien à personne.
-  function rangProche(v) { var r = 1; stat(C, "dist_cap").tri.forEach(function (x) { if (x < v) r++; }); return r; }
+  function rangProche(id, v) { var r = 1; stat(C, id).tri.forEach(function (x) { if (x < v) r++; }); return r; }
   function rangCourt(id, v) {
-    if (CMP[id].dist) { var r = rangProche(v); return (r === 1 ? "1re" : r + "e") + " plus proche sur " + stat(C, id).n; }
+    if (CMP[id].dist || CMP[id].tp) { var r = rangProche(id, v); return (r === 1 ? "1re" : r + "e") + (CMP[id].tp ? " plus rapide sur " : " plus proche sur ") + stat(C, id).n; }
     return ordinal(rang(NC, id, v)) + " rang sur " + stat(NC, id).n;
   }
 
@@ -1016,6 +1086,8 @@
       t[1].forEach(function (id) {
         // Les arrêts et les lignes n'existent qu'une fois la base des horaires lue.
         if ((id === "arrets" || id === "lignes_n") && !transports) return;
+        // Le temps de trajet n'existe qu'une fois sa base lue, et pour les communes seulement.
+        if (id === "tp_cap" && (NC !== C || !C.extra.tp_cap)) return;
         l.push({ id: id, theme: t[0], L: idx.map(function (i) {
           var v = val(NC, i, id);
           return { nom: NC.zones[i].nom, v: v === null ? null : arrondi(v, id) };
@@ -1032,7 +1104,7 @@
     var h = '<div class="pt-c-l" data-ligne="' + id + '"><h4>' + esc(dire.nom || d.nom) + '</h4><ul class="pt-c-vals">';
     x.L.forEach(function (c, k) {
       h += '<li><i class="pt-c-pt ' + MARQUES[k] + '" aria-hidden="true"></i><span class="pt-c-nom">' + esc(c.nom) + "</span>" +
-        (c.v === null ? '<span class="pt-c-v vide">' + (CMP[id].dist ? "sans objet" : "non publié") + "</span>" :
+        (c.v === null ? '<span class="pt-c-v vide">' + (CMP[id].dist || CMP[id].tp ? "sans objet" : "non publié") + "</span>" :
           '<b class="pt-c-v">' + nombre(c.v, d.fmt, id) + u + '</b><span class="pt-c-rg">' + rangCourt(id, c.v) + "</span>") + "</li>";
     });
     h += "</ul>";
@@ -1059,7 +1131,7 @@
     var l = [];
     lignes.forEach(function (x, ordre) {
       if (x.L.some(function (c) { return c.v === null; })) return;
-      var r = x.L.map(function (c) { return CMP[x.id].dist ? rangProche(c.v) : rang(NC, x.id, c.v); });
+      var r = x.L.map(function (c) { return CMP[x.id].dist || CMP[x.id].tp ? rangProche(x.id, c.v) : rang(NC, x.id, c.v); });
       l.push({ x: x, r: r, e: Math.max.apply(null, r) - Math.min.apply(null, r), ordre: ordre });
     });
     var n = l.length;
@@ -1138,7 +1210,8 @@
         h += '<p class="pt-absent">' + (echecLignes ? "La base des lignes n'a pas pu être chargée : rechargez la page pour lire ces lignes." : "Lecture des arrêts et des lignes…") + "</p></section>";
         return;
       }
-      h += l.map(ligneCmp).join("") + (t[2] ? '<p class="pt-note">' + esc(t[2]) + "</p>" : "") + "</section>";
+      h += l.map(ligneCmp).join("") + (t[2] ? '<p class="pt-note">' + esc(t[2]) + "</p>" : "") +
+        (t[1].indexOf("tp_cap") >= 0 && C.extra.tp_cap ? '<p class="pt-note pt-limites">' + esc(window.TRAJET.limites()) + "</p>" : "") + "</section>";
     });
     h += '<section class="pt-para pt-c-suite pt-ecran"><h3>Lire chaque commune en entier</h3><p class="pt-note">Les écoles, les gares et les nationalités ne se comparent pas en une ligne : elles sont dans le portrait de chaque commune.</p><div class="pt-liens">' +
       noms.map(function (n) { return '<button type="button" class="pt-lien" data-commune="' + esc(n) + '"><b>' + esc(n) + "</b><span>son portrait</span></button>"; }).join("") +
@@ -1405,6 +1478,20 @@
         return [d === null ? "" : (d < 1 ? "sur place" : Math.round(d) + " km " + de(f.lieu)), null];
       }
     },
+    tp: {
+      dire: function (f) { return "à moins de " + f.min + " min " + de(f.lieu) + " en transport public, un matin de semaine, d'arrêt à arrêt"; },
+      // Base pas encore lue : on ne sait pas. Aucun trajet trouvé : on sait, et c'est non.
+      test: function (f, i) {
+        if (!trajetsLus()) return null;
+        var r = window.TRAJET.entre(C.zones[i].nom, f.lieu);
+        return r === undefined ? null : (r === null ? false : r.min < f.min);
+      },
+      chiffre: function (f, i) {
+        if (!trajetsLus()) return ["", null];
+        var r = window.TRAJET.entre(C.zones[i].nom, f.lieu);
+        return [r === undefined ? "" : (r === null ? "aucun trajet trouvé" : (r.place ? "sur place" : window.TRAJET.duree(r.min) + " " + de(f.lieu) + " en transport public")), null];
+      }
+    },
     gare: {
       dire: function () { return "avec une gare où un train s'arrête" + (transports ? " dans les horaires du " + transports.jour : ""); },
       // Un arrêt nommé « Gare » sans train ce jour-là : on ne sait pas, et on
@@ -1452,7 +1539,7 @@
       chiffre: function () { return ["Moins de 15 ans", "part_moins15"]; }
     }
   };
-  var ORDRE = ["loyer", "prix", "dist", "gare", "tram", "ecole", "maisons", "classes", "calme", "dense", "enfants"];
+  var ORDRE = ["loyer", "prix", "dist", "tp", "gare", "tram", "ecole", "maisons", "classes", "calme", "dense", "enfants"];
 
   function actifs() { return ORDRE.filter(function (id) { return etat.f[id].on; }); }
 
@@ -1483,7 +1570,7 @@
   // critère de la rangée, et la pastille affichée dit lequel. Ce qui n'est
   // pas reconnu est listé tel quel, pour que rien ne soit ignoré en silence.
 
-  var VIDES = ("a au aux avec bien c ce cette chercher cherche dans de des du d en est et il j je l la le les lieu endroit commune communes " +
+  var VIDES = ("transport transports public publics bus a au aux avec bien c ce cette chercher cherche dans de des du d en est et il j je l la le les lieu endroit commune communes " +
     "ma mon mes moins ne nous on ou où par pas plus plutot pour pres proche proximite que qui quartier quartiers sans sous sur tres trop un une " +
     "veux veut voudrais vouloir vivre habiter trouver y loyer prix max maximum environ km euros euro eur mois coin " +
     "appartement appartements logement logements louer acheter location achat eleves eleve").split(" ");
@@ -1521,6 +1608,8 @@
       pris.classes = { v: Math.round(stat(C, "eleves_classe").med), mot: m.mot };
     });
 
+    var minLu = null, motMin = "";
+    prendre(new RegExp(" (?:a )?(?:moins de |max(?:imum)? )?" + NB + " ?(?:min|mn|minutes?) "), function (m) { minLu = nb(m[1]); motMin = m.mot; });
     var kmLu = null, motKm = "";
     prendre(new RegExp(" (?:a )?(?:moins de |max(?:imum)? )?" + NB + " ?(?:km|kilometres?) "), function (m) { kmLu = nb(m[1]); motKm = m.mot; });
 
@@ -1531,7 +1620,11 @@
       return prendre(new RegExp(" (?:(?:tout )?pres |proche |a cote |autour |vers |a proximite )?(?:de la |du |de l |de |d |des |a |au )?" +
         l[0].replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + " "), function (m) { lieu = l[1]; motLieu = m.mot; });
     });
-    if (lieu || kmLu !== null) {
+    // Des minutes désignent un trajet, des kilomètres une distance : le lieu
+    // nommé va au critère dont l'unité a été écrite.
+    if (minLu !== null) {
+      pris.tp = { min: minLu, lieu: lieu || etat.f.tp.lieu || "Luxembourg", mot: (motMin + " " + motLieu).trim() };
+    } else if (lieu || kmLu !== null) {
       pris.dist = { km: kmLu !== null ? kmLu : 10, lieu: lieu || etat.f.dist.lieu || "Luxembourg", mot: (motKm + " " + motLieu).trim() };
     }
 
@@ -1586,6 +1679,7 @@
       f.mot = p.mot;
       if (p.v !== undefined) f.v = p.v;
       if (p.km !== undefined) f.km = p.km;
+      if (p.min !== undefined) f.min = p.min;
       if (p.lieu) f.lieu = p.lieu;
       if (id === "calme") etat.f.dense.on = false;
       if (id === "dense") etat.f.calme.on = false;
@@ -1594,7 +1688,7 @@
     return r;
   }
 
-  var EXEMPLES = ["pas cher près du Kirchberg", "calme avec gare", "famille maison", "moins de 1 800 € de loyer à moins de 20 km de Luxembourg"];
+  var EXEMPLES = ["pas cher près du Kirchberg", "calme avec gare", "famille maison", "moins de 1 800 € de loyer à moins de 20 km de Luxembourg", "à moins de 30 min d'Esch-sur-Alzette"];
 
   function champNb(id, cle, v, pas, lib) {
     return '<input type="number" inputmode="numeric" min="0" step="' + pas + '" data-f="' + id + '" data-cle="' + cle + '" value="' + (v || "") + '" aria-label="' + esc(lib) + '">';
@@ -1612,6 +1706,10 @@
       '<select data-f="dist" data-cle="lieu" aria-label="Commune de travail">' + noms.map(function (n) {
         return '<option value="' + esc(n) + '"' + (n === f.dist.lieu ? " selected" : "") + ">" + esc(n) + "</option>";
       }).join("") + "</select></div>";
+    h += '<div class="pt-f">' + b("tp", "À moins de") + champNb("tp", "min", f.tp.min, 5, "Temps de trajet maximum en transport public, en minutes") + "<span>min de</span>" +
+      '<select data-f="tp" data-cle="lieu" aria-label="Commune à joindre en transport public">' + noms.map(function (n) {
+        return '<option value="' + esc(n) + '"' + (n === f.tp.lieu ? " selected" : "") + ">" + esc(n) + "</option>";
+      }).join("") + "</select><span>en transport public</span></div>";
     h += '<div class="pt-f">' + b("classes", "Classes de moins de") + champNb("classes", "v", f.classes.v, 1, "Nombre maximum d'élèves par classe") + "<span>élèves</span></div>";
     h += '<div class="pt-f pt-f-simples">' + b("gare", "Avec une gare") + b("tram", "Avec un arrêt de tram") + b("ecole", "Avec une école fondamentale") +
       b("maisons", "Plus de maisons que d'appartements") + b("calme", "Moins dense que la médiane") + b("dense", "Plus dense que la médiane") +
@@ -1631,6 +1729,11 @@
     h += "</div>";
     if (etat.f.calme.on && etat.f.calme.mot) {
       h += '<p class="pt-note">Le site n\'a pas de mesure du calme par commune : le mot est lu comme une faible densité. Le bruit se lit adresse par adresse, dans « Comparer des logements ».</p>';
+    }
+    if (etat.f.tp.on) {
+      h += '<p class="pt-note pt-limites">' + (trajetsLus() ? esc(window.TRAJET.limites())
+        : (window.TRAJET && window.TRAJET.echec() ? "Les temps de trajet en transport public n'ont pas pu être chargés : ce critère ne peut juger aucune commune. Rechargez la page."
+          : "Lecture des temps de trajet…")) + "</p>";
     }
     if (nonCompris.length) {
       h += '<p class="pt-note pt-non">Non compris, donc ignoré : ' + nonCompris.map(function (w) { return "« " + esc(w) + " »"; }).join(", ") +
@@ -1685,9 +1788,9 @@
     r.oui.forEach(function (i) { etats[i] = "oui"; });
     r.manque.forEach(function (m) { etats[m.i] = "manque"; });
     var lib = { oui: "correspond", manque: "ne peut pas être jugée, un chiffre n'est pas publié", non: "ne correspond pas" };
-    var attente = (!transports && !echecLignes && (etat.f.gare.on || etat.f.tram.on)) || (!ecoles && !echecEcoles && etat.f.ecole.on);
+    var attente = (etat.f.tp.on && window.TRAJET && !trajetsLus() && !window.TRAJET.echec()) || (!transports && !echecLignes && (etat.f.gare.on || etat.f.tram.on)) || (!ecoles && !echecEcoles && etat.f.ecole.on);
     var h = resumeActifs() + '<div class="pt-res-haut"><div class="card pt-res-carte"><h2>' +
-      (attente ? "Lecture des arrêts et des écoles…" : r.oui.length + " commune" + (r.oui.length > 1 ? "s correspondent" : " correspond")) + "</h2>" +
+      (attente ? "Lecture des arrêts, des écoles et des trajets…" : r.oui.length + " commune" + (r.oui.length > 1 ? "s correspondent" : " correspond")) + "</h2>" +
       '<p class="hint">' + r.non.length + " ne correspond" + (r.non.length > 1 ? "ent" : "") + " pas" +
       (r.manque.length ? ", et " + r.manque.length + " ne peu" + (r.manque.length > 1 ? "vent" : "t") + " pas être jugée" + (r.manque.length > 1 ? "s" : "") +
         " : un chiffre demandé n'y est pas publié. Elles ne sont pas comptées parmi les réponses." : ".") + "</p>" +
@@ -2311,6 +2414,8 @@
       // Le rattachement des 2 600 arrêts passe après le dessin en cours.
       setTimeout(function () { calculerTransports(); rafraichir(); }, 0);
     }, function () { echecLignes = true; rafraichir(); });
+    // Les temps de trajet : demandés ici, à l'ouverture du portrait, jamais avant.
+    if (window.TRAJET) window.TRAJET.charger(function () { calculerTrajets(); rafraichir(); });
   }
 
   // Redessine sans faire perdre la saisie en cours ni la position de lecture.
@@ -2363,6 +2468,7 @@
       lireAdresse();
       if (!communeDe(etat.commune)) etat.commune = "Luxembourg";
       if (!communeDe(etat.f.dist.lieu)) etat.f.dist.lieu = "Luxembourg";
+      if (!communeDe(etat.f.tp.lieu)) etat.f.tp.lieu = "Luxembourg";
       etat.cmp = nettoyerCmp(etat.cmp);
       etat.cmpq = nettoyerCmpQ(etat.cmpq);
       if (etat.vue === "cmpq" && etat.cmpq.length < 2) etat.vue = "portrait";
