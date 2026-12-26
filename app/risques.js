@@ -67,7 +67,7 @@
         aide: "Une chance sur cent chaque année.",
         plus: "Soit environ une chance sur quatre en trente ans de prêt." },
       { id: "crueext", nom: "Crue extrême", url: NZ, couche: "NZ.HazardArea_FloodHazardExtreme.Default", par: AGE, licence: "CC0 1.0", annee: 2021,
-        page: "https://data.public.lu/fr/datasets/inspire-annex-iii-theme-natural-risk-zones-flood-hazard-maps-extreme-flood-3/",
+        page: "https://data.public.lu/fr/datasets/inspire-annex-iii-theme-natural-risk-zones-flood-hazard-maps-extreme-3/",
         dedans: "dans la zone d'une crue extrême", hors: "hors de la zone de crue extrême", lire: true,
         aide: "Le scénario le plus large qui soit cartographié." },
       { id: "pluies", nom: "Fortes pluies", url: GP, couche: "2045", par: AGE, licence: "CC0 1.0", annee: 2021,
