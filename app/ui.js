@@ -5134,17 +5134,21 @@
         blocs.push(rq + "(around:" + rayon + "," + adr.lat + "," + adr.lon + ");");
       });
     });
-    var q = "[out:json][timeout:25];(" + blocs.join("") + ");out center 400;";
+    // Le plafond ne sert que de garde-fou. À 400, il coupait en silence : 494
+    // lieux dans 2 km autour de la place d'Armes, et les derniers de la liste,
+    // hôpitaux et supermarchés dessinés en bâtiments, disparaissaient.
+    var q = "[out:json][timeout:10];(" + blocs.join("") + ");out center 5000;";
     // Overpass répond souvent 504 quand il est chargé, et 429 quand on l'a
     // trop sollicité. On retente une fois, plus longuement sur un 429, et on
     // borne l'attente : une requête qui traîne ne doit pas figer le tableau.
-    // Deux serveurs publics, le second en secours : le premier renvoie des 504
-    // par périodes entières, et l'onglet restait alors à moitié vide.
-    var SERVEURS = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter"];
+    // Deux serveurs publics, le second en secours. Le français d'abord : mesuré
+    // le 26/12/2026, il répond en moins d'une seconde, quand l'allemand renvoie
+    // des 504 ou coupe la connexion par périodes entières.
+    var SERVEURS = ["https://overpass.openstreetmap.fr/api/interpreter", "https://overpass-api.de/api/interpreter"];
     var essai = 0;
     function appel() {
       var stop = new AbortController();
-      var minuteur = setTimeout(function () { stop.abort(); }, 30000);
+      var minuteur = setTimeout(function () { stop.abort(); }, 12000);
       return fetch(SERVEURS[essai++ % SERVEURS.length], {
         method: "POST",
         headers: { "Content-Type": "application/x-www-form-urlencoded" },

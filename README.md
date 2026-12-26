@@ -1001,6 +1001,28 @@ muet, parcelle avec numéro et surface) : **la lecture en direct sur le géoport
 vérifier dans un navigateur**, l'environnement de travail n'y avait pas accès. Les noms des
 champs rendus par les services réels (`category`, `label`, `area`) n'ont donc pas été constatés.
 
+### La rue : animée ou calme, relue sur le vrai service
+
+`app/animation.js` a été essayé le 26 décembre 2026 sur `overpass.openstreetmap.fr`, avec sa vraie
+requête, à six endroits : place d'Armes (5 points sur 5, animée), rue de l'Alzette à Esch
+(4, animée), centre de Mersch (2, intermédiaire), bureaux du Kirchberg, rue de Belair et Consdorf
+(1, 1 et 0, calmes). Réponse en 0,7 à 1,2 seconde, de 21 à 375 Ko, avec
+`access-control-allow-origin: *`. Ce qui a changé :
+
+- **l'ordre des serveurs** : le français d'abord, l'allemand ensuite, 12 secondes au plus pour
+  chacun au lieu de 30, et l'adresse suivante commence par celui qui vient de répondre ;
+- **le compte des arrêts** : le même arrêt porte deux noms selon le poteau (« Esch/Alzette, Rue de
+  l'Alzette » et « Rue de l'Alzette »), un numéro de quai, ou aucun nom sur le quai du tram. Ils ne
+  comptent plus que pour un. Au Kirchberg, cinq arrêts dans 200 m en étaient deux, et le verdict
+  passait à tort d'un cran ;
+- **le plus grand axe** dans 200 m demande au moins une rue de liaison : près de la rue de l'Alzette,
+  piétonne, le tableau citait une rue résidentielle.
+
+Un compte refait par le serveur lui-même (`out count`) tombe juste à Belair et à Consdorf, à une aire
+de jeux près, et donne 281 commerces place d'Armes au lieu de 272 : le serveur retient un bâtiment
+dont le mur touche le cercle, le site celui dont le centre est dedans. Le serveur allemand n'a pas
+pu être joint ce jour-là.
+
 ### La base des lignes
 
 `_outils/lignes.py` (Python, bibliothèque standard) lit le fichier d'horaires officiel, le GTFS
