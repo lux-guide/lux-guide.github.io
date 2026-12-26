@@ -64,7 +64,7 @@
         { t: "Legilux, loi du 18 décembre 2026, budget 2027 (page lue le 24 décembre 2026)", u: "https://legilux.public.lu/eli/etat/leg/loi/2026/12/18/a673/jo" },
         { t: "Legilux, loi du 18 novembre 2026, crédits d'impôt et épargne-logement (page lue le 24 décembre 2026)", u: "https://legilux.public.lu/eli/etat/leg/loi/2026/11/18/a562/jo" },
         { t: "Chambre des députés, dossier 8775 (page lue le 24 décembre 2026)", u: "https://wdocs-pub.chd.lu/docs/compilation/docpa/pdf/8775_Dossier_Complet.pdf" }],
-      verifie: "18 septembre 2026",
+      verifie: "26 décembre 2026",
       lien: { panneau: "simulateur", texte: "Voir le simulateur de salaire net" }
     },
     {
@@ -74,17 +74,17 @@
       texte: "La distance entre le domicile et le lieu de travail se compte en unités d'éloignement, et chaque unité donne droit à une déduction forfaitaire de 99 euros par an, jusqu'à 26 unités, soit 2 574 euros. Les quatre premières unités ne sont pas prises en compte. Le forfait est inscrit sur la fiche de retenue d'impôt, sans justificatif.",
       savoir: "Chaque salarié bénéficie en plus, d'office, d'un minimum forfaitaire de 540 euros par an pour ses frais d'obtention. Des frais réels plus élevés se déclarent.",
       sources: [{ t: "Administration des contributions directes, frais d'obtention du salarié", u: "https://impotsdirects.public.lu/fr/az/f/frais_salar.html" }],
-      verifie: "18 septembre 2026",
+      verifie: "26 décembre 2026",
       lien: { fiche: "deductions", texte: "Fiche « Ce qui réduit votre impôt »" }
     },
     {
       id: "heures-sup", moment: "salaire", mode: "employeur",
       titre: "Heures supplémentaires exemptées",
       chiffre: "0 %", sous: "d'impôt sur la part de base et sur la majoration de 40 %",
-      texte: "La rémunération des heures supplémentaires est exemptée d'impôt sur le revenu, et l'exemption vaut aussi bien pour la part non majorée, c'est-à-dire le salaire de base de l'heure, que pour la majoration de 40 %. Les deux parts sont également exemptées de cotisations sociales, côté salarié comme côté employeur.",
+      texte: "La rémunération des heures supplémentaires est exemptée d'impôt sur le revenu, et l'exemption vaut aussi bien pour la part non majorée, c'est-à-dire le salaire de base de l'heure, que pour la majoration de 40 %. La majoration de 40 % est aussi exemptée de cotisations sociales. La part de base l'est également, sauf pour l'assurance maladie des soins de santé et l'assurance dépendance.",
       savoir: "L'employeur doit déclarer les heures supplémentaires à part du salaire brut, avec leur nombre. Vérifiez qu'elles apparaissent sur une ligne distincte de la fiche de paie.",
       sources: [{ t: "Guichet.lu, demander le paiement des heures supplémentaires", u: "https://guichet.public.lu/fr/citoyens/travail/conditions-travail/duree-travail/paiement-heures-supplementaires.html" }],
-      verifie: "18 septembre 2026",
+      verifie: "26 décembre 2026",
       lien: { fiche: "cout_vie", texte: "Fiche « Salaire, coût de la vie et indexation »" }
     },
     {
@@ -94,7 +94,7 @@
       texte: "Depuis le 1er janvier 2024, la valeur maximale exemptée d'un chèque-repas est de 12,20 euros. Avec la participation du salarié de 2,80 euros, la valeur d'un chèque atteint 15 euros. Jusqu'à cinq chèques peuvent être utilisés par jour, et ils servent aussi bien au restaurant que pour des achats alimentaires chez les commerçants affiliés.",
       savoir: "Ce n'est pas une obligation légale : l'avantage existe seulement si l'employeur le propose. C'est un point à regarder dans une offre, à côté du brut.",
       sources: [{ t: "Gouvernement luxembourgeois, le nouveau régime des chèques-repas", u: "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2023/06-juin/09-backes-cheques-repas.html" }],
-      verifie: "18 septembre 2026",
+      verifie: "26 décembre 2026",
       lien: { fiche: "cout_vie", texte: "Fiche « Salaire, coût de la vie et indexation »" }
     },
     {
@@ -104,7 +104,7 @@
       texte: "Une prime que l'employeur verse en fonction de son résultat positif est exemptée d'impôt à hauteur de 50 %, dans la limite de 25 % du montant brut de la rémunération annuelle du salarié. L'employeur doit réaliser un bénéfice, tenir une comptabilité régulière et déclarer nominativement les bénéficiaires.",
       savoir: "L'exemption dépend de conditions du côté de l'employeur, pas du salarié. Une prime ordinaire, hors de ce cadre, est imposée en entier.",
       sources: [{ t: "Administration des contributions directes, prime participative", u: "https://impotsdirects.public.lu/fr/az/p/prime-participative.html" }],
-      verifie: "18 septembre 2026"
+      verifie: "26 décembre 2026"
     },
     {
       id: "prime-jeune", moment: "salaire", mode: "employeur",
@@ -113,7 +113,7 @@
       texte: "Depuis l'année d'imposition 2025, un employeur peut verser une prime dont 75 % est exemptée d'impôt, à trois conditions cumulatives : avoir moins de 30 ans au début de l'année, être dans son premier contrat à durée indéterminée, et que la première prime remonte à moins de cinq ans. La prime est plafonnée à 5 000 euros par an jusqu'à 50 000 euros de rémunération brute, 3 750 euros jusqu'à 75 000, 2 500 euros jusqu'à 100 000, et rien au-delà.",
       savoir: "Seuls les contrats à durée indéterminée signés à partir de 2025 ouvrent droit à l'exemption.",
       sources: [{ t: "Administration des contributions directes, prime jeune salarié", u: "https://impotsdirects.public.lu/fr/az/p/prime-jeune-salarie.html" }],
-      verifie: "18 septembre 2026",
+      verifie: "26 décembre 2026",
       lien: { fiche: "emploi", texte: "Fiche « Chercher un emploi »" }
     },
     {
@@ -122,8 +122,8 @@
       chiffre: "50 %", sous: "de la rémunération brute exonérés, jusqu'à 400 000 €",
       texte: "Un salarié recruté à l'étranger pour un poste au Luxembourg peut voir la moitié de sa rémunération brute annuelle exonérée d'impôt, dans la limite de 400 000 euros de rémunération, à condition de gagner au moins 75 000 euros bruts fixes par an et de remplir des conditions d'éloignement les cinq années précédentes. Le régime court sur l'année d'arrivée et les huit suivantes.",
       savoir: "Il s'éteint. Un prêt sur vingt-cinq ans se calcule sur le revenu d'après, pas sur celui d'aujourd'hui.",
-      sources: [{ t: "Guichet.lu, régime fiscal des salariés hautement qualifiés et spécialisés", u: "https://guichet.public.lu/fr/citoyens/immigration/plus-3-mois/ressortissant-tiers/hautement-qualifie/exoneration-hautement-qualifie.html" }],
-      verifie: "18 septembre 2026",
+      sources: [{ t: "Guichet.lu, régime fiscal des salariés hautement qualifiés et spécialisés", u: "https://guichet.public.lu/fr/citoyens/immigration/vivre/non-luxembourg/autres/exoneration-hautement-qualifie.html" }],
+      verifie: "26 décembre 2026",
       lien: { fiche: "impatries", texte: "Fiche « Régime des impatriés »" }
     },
     {
@@ -133,7 +133,7 @@
       texte: "Quand les deux conjoints ou partenaires imposés collectivement réalisent chacun un revenu d'une activité professionnelle et sont affiliés personnellement à la sécurité sociale, un abattement de 4 500 euros par an est retranché du revenu imposable du ménage, soit 375 euros par mois entier d'assujettissement.",
       savoir: "Il est accordé dans le cadre de l'imposition collective, qui elle-même suppose une déclaration commune : c'est là qu'il apparaît.",
       sources: [{ t: "Administration des contributions directes, abattement extra-professionnel", u: "https://impotsdirects.public.lu/fr/az/a/abat_extrapro.html" }],
-      verifie: "18 septembre 2026",
+      verifie: "26 décembre 2026",
       lien: { fiche: "impots_classes", texte: "Fiche « Classes d'impôt »" }
     },
 
@@ -160,10 +160,10 @@
       titre: "TVA à 3 % sur la construction et la rénovation",
       chiffre: "3 %", sous: "au lieu du taux normal, jusqu'à 50 000 € d'avantage par logement",
       texte: "Les travaux de création ou de rénovation d'un logement affecté à l'habitation principale relèvent du taux super-réduit de TVA de 3 %. Soit l'artisan facture directement à 3 % après agrément de l'Administration de l'enregistrement, soit le propriétaire demande le remboursement de la différence avec le taux normal. L'avantage total ne peut pas dépasser 50 000 euros par logement créé ou rénové. L'accord tripartite de juin 2026 annonce un doublement à 100 000 euros, sous réserve de l'accord de la Commission européenne : il n'est pas adopté, le plafond reste de 50 000 euros.",
-      savoir: "Le logement doit rester la résidence principale pendant deux ans à partir de l'achèvement. Le remboursement se demande au plus tard cinq ans après le 31 décembre de l'année concernée.",
+      savoir: "Le logement doit rester la résidence principale pendant deux ans, comptés à partir du 1er janvier qui suit l'achèvement. Le remboursement se demande au plus tard cinq ans après le 31 décembre de l'année concernée.",
       sources: [{ t: "Guichet.lu, remboursement de la TVA ou application directe du taux super-réduit", u: "https://guichet.public.lu/fr/citoyens/aides/logement-construction/aides-indirectes/remboursement-tva-taux-reduit.html" },
         { t: "Accord tripartite de juin 2026 (page lue le 24 décembre 2026)", u: "https://gouvernement.lu/dam-assets/images-documents/actualites/2026/06-juin/08-accord-tripartite/docs/accord-tripartite-final-juin-2026.pdf" }],
-      verifie: "18 septembre 2026",
+      verifie: "26 décembre 2026",
       lien: { fiche: "achat", texte: "Fiche « Acheter un logement »" }
     },
     {
@@ -173,27 +173,27 @@
       texte: "Les intérêts d'un prêt qui finance le logement occupé se déduisent : en entier les deux premières années, puis dans la limite de 4 000 euros par an pendant quatre ans, 3 000 euros pendant cinq ans, 2 000 euros ensuite. Chaque plafond est majoré de son propre montant pour le conjoint imposé collectivement et pour chaque enfant ouvrant droit à une modération d'impôt.",
       savoir: "Résidence principale uniquement, et les subventions d'intérêt reçues de l'État réduisent d'autant la dépense déductible.",
       sources: [{ t: "Administration des contributions directes, habitation personnelle du propriétaire", u: "https://impotsdirects.public.lu/fr/az/h/habit_pers.html" }],
-      verifie: "18 septembre 2026",
+      verifie: "26 décembre 2026",
       lien: { fiche: "interets", texte: "Fiche « Déduire les intérêts d'emprunt »" }
     },
     {
       id: "prime-accession", moment: "logement", mode: "demande",
       titre: "Prime d'accession à la propriété",
       chiffre: "500 à 10 000 €", sous: "selon le revenu et la composition du ménage",
-      texte: "Qui contracte un prêt hypothécaire pour acheter ou construire son habitation principale peut recevoir une prime en capital, entre 500 et 10 000 euros selon le revenu et la composition de la communauté domestique. Le logement doit rester l'habitation principale et permanente pendant au moins deux ans, et aucun membre du ménage ne doit posséder plus d'un tiers d'un autre logement. L'ensemble des aides en capital est plafonné à 35 000 euros par bénéficiaire.",
+      texte: "Qui contracte un prêt hypothécaire pour acheter ou construire son habitation principale peut recevoir une prime en capital, entre 500 et 10 000 euros selon le revenu et la composition de la communauté domestique. Le logement doit rester l'habitation principale et permanente pendant au moins deux ans après le versement de la prime, et aucun membre du ménage ne doit posséder plus d'un tiers d'un autre logement. L'ensemble des aides en capital est plafonné à 35 000 euros par bénéficiaire.",
       savoir: "La demande se fait dans l'année qui suit l'acte notarié ou le début des travaux, au Guichet unique des aides au logement. Passé ce délai, la prime est perdue.",
       sources: [{ t: "Guichet.lu, prime d'accession à la propriété", u: "https://guichet.public.lu/fr/citoyens/aides/logement-construction/aides-capital/prime-construction-acquisition.html" }],
-      verifie: "18 septembre 2026",
+      verifie: "26 décembre 2026",
       lien: { fiche: "achat", texte: "Fiche « Acheter un logement »" }
     },
     {
       id: "subvention-loyer", moment: "logement", mode: "demande",
       titre: "Subvention de loyer",
       chiffre: "10 à 520 €", sous: "par mois, si le loyer dépasse le quart du revenu",
-      texte: "Un locataire dont le loyer mensuel hors charges dépasse 25 % du revenu net du ménage peut recevoir une subvention de loyer, entre 10 et 520 euros par mois selon la composition et le revenu du ménage. Aucun membre du ménage ne doit être propriétaire d'un logement, au Luxembourg ou à l'étranger, et le logement loué doit être la résidence principale.",
+      texte: "Un locataire dont le loyer mensuel hors charges dépasse 25 % du revenu net du ménage peut recevoir une subvention de loyer, entre 10 et 520 euros par mois selon la composition et le revenu du ménage. Le logement doit être loué sur le marché privé et servir de résidence principale. Le revenu du ménage doit rester sous la limite légale, et aucun membre ne doit posséder plus d'un tiers d'un autre logement, au Luxembourg ou à l'étranger.",
       savoir: "La demande se dépose à tout moment de l'année au Guichet unique des aides au logement, et un simulateur officiel donne une estimation avant de la remplir.",
       sources: [{ t: "Guichet.lu, subvention de loyer", u: "https://guichet.public.lu/fr/citoyens/aides/logement-construction/aides-logement/subvention-loyer.html" }],
-      verifie: "18 septembre 2026",
+      verifie: "26 décembre 2026",
       lien: { fiche: "bail", texte: "Fiche « Signer un bail »" }
     },
     {
@@ -201,9 +201,9 @@
       titre: "Garantie locative financée par l'État",
       chiffre: "2 mois", sous: "de loyer au plus, garantis par le ministère du Logement",
       texte: "Quand un propriétaire demande une garantie locative que le locataire ne peut pas avancer, le ministère du Logement et de l'Aménagement du territoire peut se porter garant à sa place, dans la limite de deux mois de loyer hors charges. En contrepartie, le locataire s'engage à épargner le montant de la garantie sur trois ans. Le revenu du ménage doit rester sous les limites fixées par la loi et le loyer ne peut pas dépasser la moitié du revenu.",
-      savoir: "Il faut des revenus réguliers depuis au moins trois mois, un droit de séjour de plus de trois mois, et ne posséder aucun logement.",
+      savoir: "Il faut des revenus réguliers depuis au moins trois mois, un droit de séjour de plus de trois mois, et ne pas posséder plus d'un tiers d'un logement.",
       sources: [{ t: "Guichet.lu, aide étatique au financement d'une garantie locative", u: "https://guichet.public.lu/fr/citoyens/aides/logement-construction/aides-logement/garantie-locative.html" }],
-      verifie: "18 septembre 2026",
+      verifie: "26 décembre 2026",
       lien: { fiche: "bail", texte: "Fiche « Signer un bail »" }
     },
     {
@@ -211,9 +211,9 @@
       titre: "Klimabonus, la rénovation énergétique",
       chiffre: "2026 à 2035", sous: "les factures de cette période ouvrent droit à l'aide",
       texte: "L'Administration de l'environnement subventionne la rénovation énergétique d'un logement, sur la base d'un conseil en énergie ou, pour un seul élément, sans conseil, ainsi que les installations techniques à énergie renouvelable. Le régime 2026 vaut pour des factures datées du 1er janvier 2026 au 31 décembre 2035. Les montants dépendent des travaux, la page officielle les détaille.",
-      savoir: "L'accord de principe se demande avant de commencer les travaux, entre le 1er janvier 2026 et le 31 décembre 2030. Des travaux engagés sans cet accord ne sont pas aidés.",
+      savoir: "L'accord de principe se demande avant de commencer les travaux, entre le 1er janvier 2026 et le 31 décembre 2030. Des travaux engagés sans cet accord ne sont pas aidés. Pour une facture établie à partir du 1er janvier 2027, une entreprise inscrite au registre prévu peut déduire l'aide directement de sa facture.",
       sources: [{ t: "Guichet.lu, aide financière pour la rénovation énergétique d'un logement, Klimabonus 2026", u: "https://guichet.public.lu/fr/citoyens/aides/logement-construction/klimabonus-2026/renovation-energetique-logement.html" }],
-      verifie: "18 septembre 2026",
+      verifie: "26 décembre 2026",
       lien: { fiche: "emmenagement", texte: "Fiche « Emménager et meubler »" }
     },
 
@@ -230,7 +230,7 @@
       sources: [{ t: "Caisse pour l'avenir des enfants, montants de l'allocation", u: "https://cae.public.lu/fr/allocations/allocation-pour-lavenir-des-enfants/montants.html" },
         { t: "CAE, réforme de l'allocation familiale au 1er janvier 2027 (page lue le 24 décembre 2026)", u: "https://cae.public.lu/fr/actualites/2026/reform-alloc-fam.html" },
         { t: "Legilux, loi du 10 novembre 2026, prestations familiales (page lue le 24 décembre 2026)", u: "https://legilux.public.lu/eli/etat/leg/loi/2026/11/10/a548/jo" }],
-      verifie: "18 septembre 2026",
+      verifie: "26 décembre 2026",
       lien: { fiche: "allocations", texte: "Fiche « Allocations familiales »" }
     },
     {
@@ -241,7 +241,7 @@
       savoir: "L'adhésion se fait à la commune de résidence, ce qui suppose d'avoir déjà déclaré son arrivée. Le tarif restant dépend du revenu du ménage et du rang de l'enfant.",
       sources: [{ t: "Guichet.lu, bénéficier du chèque-service pour l'accueil d'un enfant", u: "https://guichet.public.lu/fr/citoyens/famille-education/parents/garde-enfants/cheque-service.html" },
         { t: "Chambre des députés, dossier 8686, réforme du chèque-service accueil (page lue le 24 décembre 2026)", u: "https://www.chd.lu/fr/dossier/8686" }],
-      verifie: "18 septembre 2026",
+      verifie: "26 décembre 2026",
       lien: { fiche: "garde", texte: "Fiche « Garde d'enfants et chèque-service »" }
     },
     {
@@ -253,7 +253,7 @@
       sources: [{ t: "Caisse pour l'avenir des enfants, montants du congé parental (page lue le 24 décembre 2026)", u: "https://cae.public.lu/fr/conge-parental/informations-generales/montants.html" },
         { t: "CAE, hausse du salaire social minimum au 1er janvier 2027 (page lue le 24 décembre 2026)", u: "https://cae.public.lu/fr/actualites/2026/hausse-salaire-minim.html" },
         { t: "CNAP, ce qui change au 1er janvier 2027 (page lue le 24 décembre 2026)", u: "https://cnap.public.lu/fr/actualites/2026/changements2027.html" }],
-      verifie: "18 septembre 2026",
+      verifie: "26 décembre 2026",
       lien: { fiche: "conges", texte: "Fiche « Congés et jours fériés »" }
     },
     {
@@ -263,7 +263,7 @@
       texte: "Un parent en classe d'impôt 1a qui élève seul au moins un enfant ouvrant droit à la modération d'impôt reçoit, sur demande, un crédit d'impôt de 3 504 euros par an quand le revenu imposable ajusté est inférieur à 60 000 euros. Il décroît ensuite jusqu'à 750 euros au-delà de 105 000 euros. Il n'est pas accordé quand les deux parents partagent une habitation avec l'enfant.",
       savoir: "Le crédit est réduit de la moitié des allocations que reçoit l'enfant au-delà de 2 712 euros par an, les pensions alimentaires par exemple.",
       sources: [{ t: "Administration des contributions directes, crédit d'impôt monoparental à partir de 2025", u: "https://impotsdirects.public.lu/fr/az/c/cim/cim2025.html" }],
-      verifie: "18 septembre 2026",
+      verifie: "26 décembre 2026",
       lien: { fiche: "impots_classes", texte: "Fiche « Classes d'impôt »" }
     },
     {
@@ -289,7 +289,7 @@
         { t: "Administration des contributions directes, prévoyance-vieillesse", u: "https://impotsdirects.public.lu/fr/az/p/prevoyance_vieillesse.html" },
         { t: "Gouvernement luxembourgeois, nouveautés 2026", u: "https://gouvernement.lu/fr/actualites/toutes_actualites/articles/2025/12-decembre/nouveautes-2026.html" }
       ],
-      verifie: "18 septembre 2026",
+      verifie: "26 décembre 2026",
       lien: { url: "prevoyance/", texte: "Ouvrir le site Épargne et retraite" }
     },
     {
@@ -301,7 +301,7 @@
       sources: [{ t: "Administration des contributions directes, cotisations d'épargne-logement", u: "https://impotsdirects.public.lu/fr/az/c/cotis-epargne-logement.html" },
         { t: "Legilux, loi du 18 novembre 2026, crédits d'impôt et épargne-logement (page lue le 24 décembre 2026)", u: "https://legilux.public.lu/eli/etat/leg/loi/2026/11/18/a562/jo" },
         { t: "Chambre des députés, dossier 8775 (page lue le 24 décembre 2026)", u: "https://wdocs-pub.chd.lu/docs/compilation/docpa/pdf/8775_Dossier_Complet.pdf" }],
-      verifie: "18 septembre 2026",
+      verifie: "26 décembre 2026",
       lien: { url: "prevoyance/", texte: "Ouvrir le site Épargne et retraite" }
     },
     {
@@ -314,7 +314,7 @@
         { t: "Administration des contributions directes, cotisations et primes d'assurance", u: "https://impotsdirects.public.lu/fr/az/c/cotis_prim.html" },
         { t: "Administration des contributions directes, prime unique", u: "https://impotsdirects.public.lu/fr/az/p/prime_uniq.html" }
       ],
-      verifie: "18 septembre 2026",
+      verifie: "26 décembre 2026",
       lien: { url: "prevoyance/", texte: "Ouvrir le site Épargne et retraite" }
     },
     {
@@ -327,7 +327,7 @@
         { t: "Administration des contributions directes, revenu net provenant de capitaux mobiliers", u: "https://impotsdirects.public.lu/fr/az/d/deter_capit_mobil.html" },
         { t: "Guichet.lu, identifier et déclarer les dividendes perçus", u: "https://guichet.public.lu/fr/citoyens/fiscalite/declaration-impot-decompte/capitaux-mobiliers/banque-dividende-interets/identifier-declarer-dividendes.html" }
       ],
-      verifie: "18 septembre 2026",
+      verifie: "26 décembre 2026",
       lien: { fiche: "banque", texte: "Fiche « Banque et moyens de paiement »" }
     },
     {
@@ -337,7 +337,7 @@
       texte: "Les dons en argent à des organismes reconnus d'utilité publique, au Fonds culturel national et à des organismes comparables de l'Union européenne se déduisent comme dépenses spéciales, dès que leur total annuel atteint 120 euros. La déduction ne peut pas dépasser 20 % du total des revenus nets ni 1 000 000 euros, et l'excédent se reporte sur les deux années suivantes.",
       savoir: "Les listes officielles des organismes admis sont publiées par l'administration. Un don à un organisme absent des listes n'est pas déductible.",
       sources: [{ t: "Administration des contributions directes, libéralités et dons", u: "https://impotsdirects.public.lu/fr/az/l/libera_dons.html" }],
-      verifie: "18 septembre 2026",
+      verifie: "26 décembre 2026",
       lien: { fiche: "deductions", texte: "Fiche « Ce qui réduit votre impôt »" }
     },
 
