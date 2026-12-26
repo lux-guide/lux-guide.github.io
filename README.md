@@ -662,6 +662,34 @@ ouvre désormais le portrait d'une commune en première action. Le titre d'un po
 bouton « Garder », et chaque résultat de la recherche par critères aussi : voir « Ma sélection de
 communes ».
 
+## Le trafic sur les grandes routes
+
+Un paragraphe du portrait d'une commune, et une ligne de « La rue : animée ou calme ». Source :
+jeu `pch-comptage-trafic` de l'Administration des Ponts et Chaussées (data.public.lu, CC0), fichier
+2025 : une ligne par poste, jour, sens et classe de véhicule, avec 24 heures. Les coordonnées y
+sont (LUREF). `_outils/trafic.py` en tire `cartes/trafic_kb.js` (`window.TRAFIC`, 27 Ko), chargé à
+l'ouverture d'un portrait, de la page « Données publiques » ou au premier appui sur « Lire la rue »,
+jamais par l'accueil.
+
+- **Retenus** : 260 postes qui comptent les deux sens. Onze bretelles d'échangeur à un seul sens et
+  un poste compté 77 jours sont écartés.
+- **Un jour compte s'il est entier** : trois heures de suite à zéro entre 6 h et 21 h, sur une route
+  de 500 véhicules par jour ou plus, l'écartent. Il faut 120 jours ; sous 270, la page écrit sur
+  combien de jours le chiffre repose (18 postes).
+- **Jour ouvré** : du lundi au vendredi, hors jours fériés légaux, vacances scolaires comprises.
+- **La commune** vient des coordonnées et des limites administratives officielles, pas du nom : 254
+  postes, 84 communes. Six postes à moins de 25 m de deux communes ne sont donnés à aucune (Biergerkräiz,
+  Kopstal vers Mamer, Selz, Bereldange, Heischtergronn, A6 à la frontière belge) ; ils sont dans
+  `meta.sans_commune`. Les autres communes lisent « aucun poste », jamais « peu de trafic ».
+- **La position** a été recoupée avec OpenStreetMap : 250 postes sur 261 tombent sur une route du même
+  numéro, à 4 m en médiane. Les onze autres ne servent pas à mesurer une distance à une adresse.
+- **« Utilitaires »** est le mot de la légende du fichier, qui ne donne pas de seuil de poids. Le site
+  n'écrit donc pas « poids lourds ».
+
+Contrôle : six postes recalculés par un second script (expressions régulières sur le XML brut) tombent
+juste ; de 2024 à 2025, l'écart médian est de 1,6 %, et 225 postes sur 257 bougent de moins de 10 %.
+Les plus gros écarts restants sont de petites routes ou des déplacements de trafic d'une année à l'autre.
+
 ## Temps de trajet en transport public
 
 « Près de mon lieu de travail » se mesurait à vol d'oiseau, alors que le site a les horaires
@@ -914,7 +942,7 @@ Le site repose sur des dizaines de jeux de données et de services publics, et c
 1. **La licence est celle que le site écrit déjà** dans ses bases (`meta.sources`), sous ses cartes ou dans `app/risques.js`. Quand il n'en écrit aucune, la carte porte « licence non relevée ». C'est le cas du STATEC : la base ne donne pas sa licence, et un commentaire de `app/cartes.js` qui la range parmi les sources CC0 n'a pas été repris faute de l'avoir relu à la source.
 2. **Les nombres sont comptés** sur les bases chargées : communes, indicateurs par source, séries, nationalités, quartiers, arrêts, lignes, courses, fiches, pages citées et sites, tranches du barème, photos. Les bases lourdes sont chargées une à une après l'affichage, et pas du tout quand le navigateur demande d'économiser les données.
 3. **Les couches de risque ne sont pas recopiées** : elles sont lues dans `window.RISQUES.couches`. Une couche ajoutée dans `app/risques.js` apparaît sur la page.
-4. **Une seconde partie, « Publiques, et pas encore dans le site »**, liste quinze jeux ouverts utiles au choix d'un logement (bruit de nuit, comptages de trafic, chantiers, LiDAR, occupation du sol, PAG, Seveso, bornes de recharge...), avec ce que chacun apporterait. Liens et licences y ont été notés en décembre 2026 **sans que les pages aient pu être ouvertes** depuis l'environnement de travail : la page le dit, et ils restent à relire. Deux jeux de cette liste étaient en fait déjà utilisés (les prix par quartier de la capitale, les adresses géoréférencées) et figurent dans la première partie.
+4. **Une seconde partie, « Publiques, et pas encore dans le site »**, liste quatorze jeux ouverts utiles au choix d'un logement (bruit de nuit, chantiers, LiDAR, occupation du sol, PAG, Seveso, bornes de recharge...), avec ce que chacun apporterait. Liens et licences y ont été notés en décembre 2026 **sans que les pages aient pu être ouvertes** depuis l'environnement de travail : la page le dit, et ils restent à relire. Deux jeux de cette liste étaient en fait déjà utilisés (les prix par quartier de la capitale, les adresses géoréférencées) et figurent dans la première partie.
 5. **Ce que nous n'avons pas trouvé en donnée ouverte** est écrit comme tel, et non comme une certitude : radon, îlots de chaleur, stationnement résidentiel, secteurs scolaires, délinquance par quartier.
 
 Ajouter un jeu : une entrée dans `CATALOGUE` (thème, nom, phrase, producteurs, licence, millésime, lien, outils, et une fonction `compte` si un nombre se lit dans une base).
@@ -1016,7 +1044,8 @@ requête, à six endroits : place d'Armes (5 points sur 5, animée), rue de l'Al
   comptent plus que pour un. Au Kirchberg, cinq arrêts dans 200 m en étaient deux, et le verdict
   passait à tort d'un cran ;
 - **le plus grand axe** dans 200 m demande au moins une rue de liaison : près de la rue de l'Alzette,
-  piétonne, le tableau citait une rue résidentielle.
+  piétonne, le tableau citait une rue résidentielle ;
+- **le poste de comptage de trafic** le plus proche, dans 500 m, est écrit sans compter dans le verdict.
 
 Un compte refait par le serveur lui-même (`out count`) tombe juste à Belair et à Consdorf, à une aire
 de jeux près, et donne 281 commerces place d'Armes au lieu de 272 : le serveur retient un bâtiment
@@ -1366,7 +1395,7 @@ lux_guide/
     donnees.js          Données publiques : chaque jeu de données du site, son producteur, sa licence, son millésime, l'outil qui s'en sert
     dossier.js          Mon dossier : tout ce qui est saisi, résumé sur une page, à télécharger dans un fichier, à reprendre depuis ce fichier, à imprimer
     risques.js          cartes officielles (crues, bruit, projets) sur la carte des logements
-    animation.js        la rue animée ou calme : commerces, bars, arrêts et rang de la rue autour d'une adresse, par OpenStreetMap
+    animation.js        la rue animée ou calme : commerces, bars, arrêts et rang de la rue autour d'une adresse, par OpenStreetMap, et le poste de comptage de trafic voisin
     simulateur.js       calcul du net et de la capacité d'emprunt
     emprunt_champs.js   ses champs : une liste courte devient une rangée de boutons, un petit nombre un compteur
     emprunt_etapes.js   le parcours en étapes de la capacité d'emprunt : frise, boutons, résumés

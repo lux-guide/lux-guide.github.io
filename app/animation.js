@@ -25,6 +25,7 @@
   var CLE_CARTE = "luxguide.carte.v1";
   // v2 : les arrêts ne sont plus comptés de la même façon.
   var CLE_CACHE = "luxguide.animation.v2:";
+  var KB_TRAFIC = "cartes/trafic_kb.js?v=1";
   // Deux serveurs publics, essayés dans l'ordre. Le français d'abord : mesuré le
   // 26/12/2026, il répond en une seconde environ, quand l'allemand renvoie des
   // 504 ou coupe la connexion par périodes entières. DELAI : passé ce temps, on
@@ -325,6 +326,45 @@
       function () { return interroger(lat, lon, i + 1); });
   }
 
+  // Les postes de comptage des Ponts et Chaussées, demandés au premier appui et
+  // jamais avant. Le même fichier que lit le portrait d'une commune.
+  var traficDemande = false, traficEchec = false;
+  function chargerTrafic() {
+    if (traficDemande || window.TRAFIC) return;
+    traficDemande = true;
+    var s = document.createElement("script");
+    s.src = KB_TRAFIC;
+    s.onload = function () { traficEchec = !window.TRAFIC; rendre(); };
+    s.onerror = function () { traficEchec = true; rendre(); };
+    document.head.appendChild(s);
+  }
+
+  // Le poste le plus proche à moins de 500 m. Ceux dont la position n'a pas pu
+  // être recoupée avec le tracé de leur route sont laissés de côté.
+  function posteProche(T, lat, lon) {
+    var c = {}, mieux = null;
+    T.meta.champs.forEach(function (n, k) { c[n] = k; });
+    T.postes.forEach(function (p) {
+      if (!p[c.position_sure]) return;
+      var d = metres(lat, lon, p[c.lat], p[c.lon]);
+      if (d <= LARGE && (!mieux || d < mieux.d)) {
+        mieux = { d: Math.round(d), route: p[c.route], lieu: p[c.lieu], ouvre: p[c.ouvre], heure: p[c.heure], jours: p[c.jours] };
+      }
+    });
+    return mieux;
+  }
+
+  function celluleTrafic(p) {
+    var T = window.TRAFIC;
+    if (!T) return '<td class="an-inconnu">' + (traficEchec ? "pas lu" : "lecture en cours…") + "</td>";
+    var x = posteProche(T, p.lat, p.lon);
+    if (!x) return '<td><span class="an-vide">aucun poste à moins de 500 m</span></td>';
+    var pas = x.ouvre >= 1000 ? 100 : 10;
+    return "<td>" + esc(x.route) + ", " + esc(x.lieu) + '<span class="an-sous">à ' + metresTexte(x.d) + " : " + (Math.round(x.ouvre / pas) * pas).toLocaleString("fr-FR") +
+      " véhicules par jour ouvré en " + T.meta.annee + ", surtout de " + x.heure + "\u00a0h à " + (x.heure + 1) + "\u00a0h" +
+      (x.jours < T.meta.jours_plein ? " (" + x.jours + " jours mesurés)" : "") + "</span></td>";
+  }
+
   // Les cartes de bruit de l'État au point de l'adresse, par risques.js. Trois
   // états par carte, comme là-bas : dans la zone, hors zone, pas lue.
   function lireBruit(lat, lon) {
@@ -431,6 +471,7 @@
 
   function lireTout() {
     demande = true;
+    chargerTrafic();
     cibles().forEach(demander);
     rendre();
     avancer();
@@ -478,6 +519,7 @@
     vise = false;
     pointChoisi = { nom: "Point choisi sur la carte", lat: e.latlng.lat, lon: e.latlng.lng, num: "+", choisi: true };
     demande = true;
+    chargerTrafic();
     demander(pointChoisi);
     rendre();
     avancer();
@@ -550,7 +592,7 @@
     function ligne(titre, f, classe) {
       h += "<tr" + (classe ? ' class="' + classe + '"' : "") + "><th>" + titre + "</th>" + liste.map(function (p) {
         var e = etats[cleDe(p)];
-        return e.etat === "ok" ? f(e.a, e) : '<td class="an-inconnu">pas lu</td>';
+        return e.etat === "ok" ? f(e.a, e, p) : '<td class="an-inconnu">pas lu</td>';
       }).join("") + "</tr>";
     }
 
@@ -586,6 +628,9 @@
       if (!a.axe) return '<td><span class="an-vide">' + (rang(a.rue.highway) <= rang("tertiary") ? "la rue elle-même" : "aucun") + "</span></td>";
       return "<td>" + esc(a.axe.nom || a.axe.ref || "sans nom") + '<span class="an-sous">' + esc(nomRang(a.axe.highway)) + ", à " + metresTexte(a.axe.d) + "</span></td>";
     });
+
+    ligne('Comptage de trafic le plus proche<span class="an-source">poste permanent des Ponts et Chaussées, dans 500 m ; ne compte pas dans le verdict</span>',
+      function (a, e, p) { return celluleTrafic(p); });
 
     groupe("Combien autour", "dans 200 m, puis dans 500 m");
     FAMILLES.forEach(function (f) {
@@ -711,7 +756,8 @@
       "<li>Aucun horaire d'ouverture n'est lu : « animée » ne dit rien de la nuit à lui seul. Trois bars ouverts jusqu'à une heure et trois salons de thé comptent pareil.</li>" +
       "<li>Les rayons sont à vol d'oiseau : une voie ferrée ou une rivière à traverser n'y change rien.</li>" +
       "<li>Le point est celui où le géocodage a placé l'adresse. Pour un quartier ou une commune, c'est son centre, et à un angle la rue la plus proche peut être celle d'à côté.</li></ul>" +
-      '<p class="an-credit">Données : <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© les contributeurs d\'OpenStreetMap, ODbL</a>, lues par Overpass au moment où vous appuyez.</p>';
+      '<p class="an-credit">Données : <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© les contributeurs d\'OpenStreetMap, ODbL</a>, lues par Overpass au moment où vous appuyez. ' +
+      'Trafic : <a href="https://data.public.lu/fr/datasets/pch-comptage-trafic/" target="_blank" rel="noopener">Administration des Ponts et Chaussées, comptages de trafic, CC0</a>.</p>';
     // Juste après « Ce que l'adresse subit » : l'un dit ce que l'adresse
     // reçoit, l'autre ce qui vit autour.
     var voisin = hote.parentNode.querySelector(".rq-bloc");
@@ -742,7 +788,7 @@
 
   // Pour les essais : les calculs, sans réseau.
   window.ANIMATION = {
-    distanceSegment: distanceSegment, metres: metres, minutesAPied: minutesAPied, famillesDe: famillesDe,
+    distanceSegment: distanceSegment, metres: metres, minutesAPied: minutesAPied, famillesDe: famillesDe, posteProche: posteProche,
     analyser: analyser, verdict: verdict, requete: requete, decibels: decibels, serveurs: SERVEURS
   };
 })();

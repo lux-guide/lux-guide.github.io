@@ -43,6 +43,20 @@ tolérance, une minute. Contrôle de reprise : avec `--tolerance 0 --attente 0
 --points-non-desservis --date 2026-09-08`, le fichier `gtfs-20260902-20261212.zip` redonne la
 première base du site, à la date de construction près.
 
+## trafic.py
+
+Écrit `cartes/trafic_kb.js` (`window.TRAFIC`), les comptages de trafic par poste, à refaire une fois
+par an. Télécharger le tableur de l'année sur <https://data.public.lu/fr/datasets/pch-comptage-trafic/>
+(150 Mo) et `limadmin.geojson` sur
+<https://data.public.lu/fr/datasets/limites-administratives-du-grand-duche-de-luxembourg/>, puis :
+
+    python3 -I _outils/trafic.py donneestrafic-AAAA.xlsx limadmin.geojson
+
+Une à deux minutes. Le script affiche les postes écartés, ceux à couverture partielle et ceux qu'il ne
+rattache à aucune commune : les relire, ainsi que les noms nouveaux. Monter ensuite le `?v=` de
+`trafic_kb.js` dans `app/portrait.js`, `app/animation.js` et `app/donnees.js` (le même partout), et
+celui de ces trois scripts en fin d'`index.html`. L'année affichée est lue dans le fichier.
+
 ## trajets.js
 
 Calcule le temps de trajet en transport public entre les cent communes, un matin de semaine,

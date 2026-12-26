@@ -29,6 +29,10 @@
   var KB = "cartes/communes_kb.js?v=5";
   var KB_ECOLES = "cartes/ecoles_kb.js?v=2";
   var KB_LIGNES = "lignes/lignes_kb.js?v=3";
+  var KB_TRAFIC = "cartes/trafic_kb.js?v=1";
+  // Au-delà, une commune traversée par tout le réseau n'aurait plus un
+  // paragraphe mais un relevé : les plus chargés, et le compte des autres.
+  var POSTES_MONTRES = 4;
   var STOCKAGE = "luxguide.portrait.v1";
   var LAU_CAPITALE = "0304";
   var MONTRES = 12;
@@ -117,6 +121,7 @@
 
   var kb = null, demarre = false, C = null, Q = null;
   var ecoles = null, transports = null, echecLignes = false, echecEcoles = false;
+  var trafic = null, echecTrafic = false;
   var toutes = false, nonCompris = [];
   // Les communes cochées dans les résultats de la recherche, pour les comparer.
   var coches = [];
@@ -688,6 +693,50 @@
     return p;
   }
 
+  // Les postes de comptage de la base, avec un nom pour chaque colonne : le
+  // fichier les range en tableaux pour ne pas répéter quinze noms 260 fois.
+  function lireTrafic() {
+    var T = window.TRAFIC;
+    if (!T || trafic) return;
+    trafic = { meta: T.meta, parLau: {} };
+    T.postes.forEach(function (l) {
+      var p = {};
+      T.meta.champs.forEach(function (c, k) { p[c] = l[k]; });
+      if (p.lau) (trafic.parLau[p.lau] = trafic.parLau[p.lau] || []).push(p);
+    });
+    Object.keys(trafic.parLau).forEach(function (k) { trafic.parLau[k].sort(function (a, b) { return b.ouvre - a.ouvre; }); });
+  }
+
+  // « la N7 », « le CR102 », « l'A7 ».
+  function route(r) { return (/^A/.test(r) ? "l'" : /^C/.test(r) ? "le " : "la ") + r; }
+  // Une moyenne sur l'année n'est pas exacte à l'unité : on l'écrit à la
+  // centaine, et à la dizaine sur les petites routes.
+  function vehicules(v) { return nombre(v >= 1000 ? Math.round(v / 100) * 100 : Math.round(v / 10) * 10, "ent"); }
+
+  function paraTrafic(i) {
+    var p = { titre: "Le trafic sur les grandes routes", ph: [], note: "" };
+    if (echecTrafic) { p.ph.push('<span class="pt-ph pt-absent">Les comptages de trafic n\'ont pas pu être chargés : rechargez la page pour lire ce paragraphe.</span>'); return p; }
+    if (!trafic) { p.ph.push('<span class="pt-ph pt-absent">Lecture des comptages de trafic…</span>'); return p; }
+    var l = trafic.parLau[C.zones[i].lau] || [], m = trafic.meta;
+    if (!l.length) {
+      p.ph.push('<span class="pt-ph pt-absent">Aucun poste de comptage permanent retenu dans cette commune : le trafic de ses routes n\'est pas connu ici, ce qui ne veut pas dire qu\'il est faible.' + marque(m.source) + "</span>");
+      return p;
+    }
+    l.slice(0, POSTES_MONTRES).forEach(function (x) {
+      var lieu_ = /^Tunnel /.test(x.lieu) ? "au tunnel " + x.lieu.slice(7) : "à " + x.lieu;
+      p.ph.push(constat("Sur " + route(x.route) + " " + esc(lieu_) + ", entre " + esc(x.de) + " et " + esc(x.vers) + "\u00a0: <b>" + vehicules(x.ouvre) +
+        "</b> véhicules par jour ouvré en " + m.annee + ", l'heure la plus chargée est de " + x.heure + "\u00a0h à " + (x.heure + 1) + "\u00a0h" +
+        (x.utilitaires === null ? "" : ", <b>" + nombre(x.utilitaires, "dec") + "\u00a0%</b> d'utilitaires") +
+        (x.jours < m.jours_plein ? " (mesuré sur " + x.jours + " jours seulement)" : "") + ".", m.source));
+    });
+    if (l.length > POSTES_MONTRES) {
+      p.ph.push(constat("La commune compte " + pl(l.length, "poste", "postes") + " en tout : ce sont ici les " + POSTES_MONTRES + " plus chargés.", m.source));
+    }
+    p.note = "Les deux sens réunis, moyenne des jours ouvrés mesurés. Ces postes sont posés sur les routes de l'État : ils ne disent rien d'une rue de quartier, et un chantier ou une déviation change la moyenne d'une année. " +
+      "« Utilitaires » est le mot du fichier, qui ne dit pas à partir de quel poids. Un poste placé sur la limite de deux communes n'est donné à aucune.";
+    return p;
+  }
+
   // Les trois chiffres les plus éloignés du milieu du classement. À égalité
   // de rang, celui dont la valeur s'écarte le plus de la médiane, mesurée en
   // écarts interquartiles, passe devant.
@@ -763,6 +812,7 @@
     }
     P.push(ecole);
     P.push(paraTransports(C, i, "la commune"));
+    P.push(paraTrafic(i));
     P.push(paraDistingue(C, i, DISTINCTS, "Ce qui la distingue des autres communes"));
     return P;
   }
@@ -2467,6 +2517,11 @@
       // Le rattachement des 2 600 arrêts passe après le dessin en cours.
       setTimeout(function () { calculerTransports(); rafraichir(); }, 0);
     }, function () { echecLignes = true; rafraichir(); });
+    charger(KB_TRAFIC, function () { return !!window.TRAFIC; }, function () {
+      lireTrafic();
+      if (!trafic) echecTrafic = true;
+      rafraichir();
+    }, function () { echecTrafic = true; rafraichir(); });
     // Les temps de trajet : demandés ici, à l'ouverture du portrait, jamais avant.
     if (window.TRAJET) window.TRAJET.charger(function () { calculerTrajets(); rafraichir(); });
   }
