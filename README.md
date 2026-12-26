@@ -1390,6 +1390,8 @@ Ces paramètres sont modifiables dans l'onglet Administration, sans toucher au c
 
 Deux grands blocs se suivaient en haut de l'accueil, la recherche puis la photo, et le titre du site arrivait en second. Ils n'en font plus qu'un : la photo porte le titre, la recherche, les questions rapides, les chiffres et deux portes d'entrée. Le voile sombre part de la gauche, où est le texte, et laisse la ville lisible à droite. Ces règles sont dans `app/accueil.css`.
 
+La barre de recherche de l'accueil propose aussi les communes, celles de l'autre côté de la frontière et les outils, sous la saisie, à la place des questions d'exemple. Elle les demande à la recherche universelle (`window.PALETTE.lieux`), avec le même classement que Ctrl+K ; les bases ne se chargent qu'à la première saisie. Entrée ouvre la commune quand son nom est tapé en entier, et pose la question à l'assistant dans tous les autres cas.
+
 Les tuiles des outils portaient les photos de catégorie : neuf photos pour douze outils, le même sapin deux fois dans une rangée, une cascade pour l'épargne. Aucune ne disait ce que fait l'outil. Chaque outil a maintenant son dessin, une miniature de ce qu'il affiche (`app/visuels.js`, `app/visuels.css`), coloré par les variables du thème pour suivre le clair et le sombre. Le contour du pays vient de `lignes/lu_polygon.json`, simplifié et figé dans le fichier. La grille ne laisse plus de tuile seule sur une ligne, et « Où jouer avec les enfants », absent de l'accueil, a sa tuile. Son compte de lieux est écrit en dur dans `rendreSections` : à mettre à jour avec `app/jeux.js`.
 
 Les photos restent là où elles ont du sens : le premier écran et le bandeau d'une fiche ouverte.

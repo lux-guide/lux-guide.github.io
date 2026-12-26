@@ -839,6 +839,7 @@ body.rail-ouvert .onglets-internes { z-index: 4; }
 .ask .chips { margin-top: 14px; }
 .ask .chip { background: color-mix(in srgb, var(--surface) 72%, transparent); }
 #accueil-resultats:not(:empty) { margin-top: 20px; }
+.accueil-lieu-quoi { margin-left: 5px; font-weight: 400; opacity: .82; }
 @media (max-width: 560px) {
   .ask { padding: 24px 18px 20px; }
   .ask-bar { flex-direction: column; }

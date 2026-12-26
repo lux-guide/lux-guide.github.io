@@ -1796,17 +1796,63 @@
     }
 
     // Barre de l'accueil : fiches et questions de la FAQ, puis l'assistant.
+    // Les communes et les outils viennent de la recherche universelle : « Mersch »
+    // ou « comparer des logements » ne menaient ici qu'à un aveu d'échec, alors
+    // que Ctrl+K les trouvait.
+    // Elles se posent sous la barre, à la place des questions d'exemple : la
+    // liste des fiches, elle, est plus bas que l'image et ne se voit pas.
+    function poserLieux(lieux) {
+      var exemples = $("#ask-chips"), c = $("#accueil-lieux");
+      if (!exemples) return;
+      if (!c) {
+        c = el("div", exemples.className);
+        c.id = "accueil-lieux";
+        c.setAttribute("role", "group");
+        c.setAttribute("aria-label", "Communes et outils trouvés");
+        exemples.parentNode.insertBefore(c, exemples);
+      }
+      c.innerHTML = "";
+      c.hidden = !lieux.liste.length;
+      exemples.hidden = !c.hidden;
+      lieux.liste.forEach(function (x) {
+        var k = el("button", "chip", x.titre + (x.autre ? " (" + x.autre + ")" : ""));
+        k.type = "button";
+        // Le nom seul ne dit pas de quoi il s'agit : le canton, le pays ou le
+        // rôle de l'outil suivent, en plus discret.
+        var quoi = x.g === "frontalier" ? String(x.sous).split(/[.,]/)[0] : x.g === "outil" ? "Outil" : x.sous;
+        if (quoi) k.appendChild(el("span", "accueil-lieu-quoi", " " + quoi));
+        k.addEventListener("click", function () { window.PALETTE.suivre(x); });
+        c.appendChild(k);
+      });
+      if (lieux.liste.length) annoncer(lieux.liste.length > 1 ? lieux.liste.length + " communes ou outils sous la barre" : lieux.liste[0].titre + ", sous la barre", c.parentNode);
+    }
+
     var qa = $("#q-accueil");
-    if (qa) qa.addEventListener("input", function (e) {
-      var q = e.target.value.trim();
+    // Le nom de commune saisi en entier, s'il y en a un : Entrée y mène.
+    function lieuNomme(q) {
+      var l = window.PALETTE ? window.PALETTE.lieux(q, 3, null) : null;
+      return l && l.nomme ? l.liste[0] : null;
+    }
+    function chercherAccueil() {
+      var q = qa.value.trim();
       var g = $("#accueil-resultats");
       g.innerHTML = "";
-      if (q.length < 2) { direResultats(""); return; }
+      if (q.length < 2) { direResultats(""); poserLieux({ liste: [] }); return; }
 
       var hits = window.CHAT.rechercher(q, 6);
       var qfaq = chercherFaqListe(q, 3);
+      var lieux = window.PALETTE ? window.PALETTE.lieux(q, 3, function () {
+        // Une base vient d'arriver : ne redessiner que si la saisie est encore
+        // celle-là, et sans retirer un résultat où le clavier est posé.
+        var la = $("#accueil-lieux"), ici = document.activeElement;
+        if (qa.value.trim() === q && !g.contains(ici) && !(la && la.contains(ici))) chercherAccueil();
+      }) : { nomme: false, liste: [] };
+      var nl = lieux.liste.length;
+      poserLieux(lieux);
 
       if (!hits.length && !qfaq.length) {
+        // Une commune ou un outil suffit : rien ne manque, donc rien à avouer.
+        if (nl) { direResultats(""); return; }
         g.appendChild(el("p", "muted",
           "Aucune fiche ni question enregistrée ne correspond à ces mots. " +
           "L'assistant peut chercher autrement, ou dire qu'il ne sait pas."));
@@ -1835,16 +1881,21 @@
         g.appendChild(boutonAssistant(q, "Poser cette question à l'assistant"));
       }
       activerApparition(g);
-    });
-    qa.addEventListener("keydown", function (e) {
+    }
+    if (qa) qa.addEventListener("input", chercherAccueil);
+    if (qa) qa.addEventListener("keydown", function (e) {
       if (e.key !== "Enter") return;
       var q = qa.value.trim();
       if (q.length < 2) return;
+      // Le nom d'une commune, tapé seul, demande cette commune.
+      var lieu = lieuNomme(q);
+      if (lieu) { window.PALETTE.suivre(lieu); return; }
       // Entree = je veux une reponse : l'assistant prend la main.
       demanderAssistant(q);
       qa.value = "";
       $("#accueil-resultats").innerHTML = "";
       direResultats("");
+      poserLieux({ liste: [] });
     });
 
     // Bouton Demander : meme comportement que la touche Entree.
@@ -1856,6 +1907,7 @@
         qa.value = "";
         $("#accueil-resultats").innerHTML = "";
         direResultats("");
+        poserLieux({ liste: [] });
       }
     });
 
