@@ -469,6 +469,11 @@
 
   var demande = false, horsLigne = false;
 
+  // La barre de l'accueil cherche aussi ici (window.PALETTE.lieux), sans ouvrir
+  // la boîte : elle est prévenue quand une base arrive, pour se redessiner.
+  var suiveur = null;
+  function prevenir() { if (suiveur) suiveur(); }
+
   // Sur le guide, il ne manque que les communes, que les cartes chargent à
   // leur première ouverture. Dans une rubrique à part, il manque tout : on le
   // charge dans l'ordre (kb.js lit la fiche véhicule), et un échec n'empêche
@@ -485,6 +490,7 @@
     if (!window.COMMUNES) file.push(URL_COMMUNES);
     function suite() {
       if (ouvert) { indexer(); rendre(); }
+      prevenir();
       if (!file.length) return;
       var u = file.shift();
       charger(u, suite, function () { horsLigne = true; suite(); });
@@ -508,7 +514,7 @@
   }
   function chargerFrontaliers() {
     if (frontaliers !== "non") return;
-    function pret() { frontaliers = "oui"; indexerFrontaliers(); if (ouvert) rendre(); }
+    function pret() { frontaliers = "oui"; indexerFrontaliers(); if (ouvert) rendre(); prevenir(); }
     if (window.FRONTALIERS) { pret(); return; }
     frontaliers = "encours";
     charger(URL_FRONTALIERS, pret, function () { frontaliers = "echec"; if (ouvert) rendre(); });
@@ -1264,6 +1270,25 @@
   window.PALETTE = {
     ouvrir: function (q) { ouvrir(q || ""); },
     fermer: function () { fermer(true); },
-    chercher: function (q) { indexer(); return chercher(q); }
+    chercher: function (q) { indexer(); return chercher(q); },
+    // Les communes et les outils qui répondent à la saisie, pour la barre de
+    // l'accueil : elle cherche elle-même dans les fiches et les questions.
+    // Même classement que la boîte ; les bases viennent à la première saisie.
+    lieux: function (q, max, redessiner) {
+      suiveur = redessiner || null;
+      chargerDonnees();
+      indexer();
+      if (frontaliersVoulus(termesDe(q))) chargerFrontaliers();
+      var nomme = false, r = [];
+      chercher(q).forEach(function (g) {
+        if (g.recents || !g.items.length) return;
+        var nature = g.items[0].e.g;
+        if (nature !== "commune" && nature !== "frontalier" && nature !== "outil") return;
+        if (g.nomme) nomme = true;
+        g.items.slice(0, max).forEach(function (x) { r.push(x.e); });
+      });
+      return { nomme: nomme, liste: r };
+    },
+    suivre: function (e) { executer(e); }
   };
 })();
