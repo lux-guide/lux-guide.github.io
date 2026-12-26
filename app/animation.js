@@ -23,10 +23,17 @@
   "use strict";
 
   var CLE_CARTE = "luxguide.carte.v1";
-  var CLE_CACHE = "luxguide.animation.v1:";
-  // Deux serveurs publics, essayés dans l'ordre : le premier renvoie des 504
-  // par périodes entières.
-  var SERVEURS = ["https://overpass-api.de/api/interpreter", "https://overpass.openstreetmap.fr/api/interpreter"];
+  // v2 : les arrêts ne sont plus comptés de la même façon.
+  var CLE_CACHE = "luxguide.animation.v2:";
+  var KB_TRAFIC = "cartes/trafic_kb.js?v=1";
+  // Deux serveurs publics, essayés dans l'ordre. Le français d'abord : mesuré le
+  // 26/12/2026, il répond en une seconde environ, quand l'allemand renvoie des
+  // 504 ou coupe la connexion par périodes entières. DELAI : passé ce temps, on
+  // essaie l'autre ; dix fois la réponse ordinaire, sans faire attendre une
+  // demi-minute devant un serveur muet.
+  var SERVEURS = ["https://overpass.openstreetmap.fr/api/interpreter", "https://overpass-api.de/api/interpreter"];
+  var DELAI = 12000;
+  var premier = 0;       // le serveur qui a répondu en dernier : les adresses suivantes commencent par lui
   var PAUSE = 1500;      // entre deux adresses : Overpass refuse les rafales
   var PRES = 200, LARGE = 500, LOIN = 1500;
   var BRUITS = ["bruit_route", "bruit_rail", "bruit_air", "bruit_agglo"];
@@ -146,17 +153,31 @@
     return null;
   }
 
+  // Le nom d'un arrêt, réduit à ce qui le distingue. OpenStreetMap écrit le même
+  // arrêt « Esch/Alzette, Rue de l’Alzette » d'un côté de la rue et « Rue de
+  // l'Alzette » de l'autre, ou ajoute le quai : « Luxembourg, Hamilius Q.1 ».
+  function nomArret(nom) {
+    var n = String(nom || "").toLowerCase().replace(/\u2019/g, "'").replace(/[\s,]*\bq(?:uai)?\.?\s*\d+\s*$/, "");
+    return n.slice(n.lastIndexOf(",") + 1).replace(/\s+/g, " ").trim();
+  }
+
   // Un arrêt de bus a un poteau par sens, un arrêt de tram un quai et un point
   // d'arrêt : comptés un par un, deux arrêts en feraient quatre ou six. Deux
-  // objets du même nom à moins de 100 m l'un de l'autre sont un seul arrêt.
-  // Sans nom, on ne peut rien rapprocher : chacun compte.
+  // objets du même nom à moins de 150 m l'un de l'autre sont un seul arrêt (le
+  // long d'une avenue, les deux sens ne se font pas face). Un
+  // objet sans nom est le plus souvent le quai d'un arrêt nommé à côté (les
+  // quais du tram au Kirchberg) : à moins de 100 m d'un autre, il n'ajoute rien.
+  // La liste arrive triée : c'est la distance du poteau le plus proche qui reste.
   function arretsDistincts(liste) {
     var gardes = [];
     liste.forEach(function (p) {
-      var double = p.nom && gardes.some(function (g) { return g.nom === p.nom && metres(g.lat, g.lon, p.lat, p.lon) < 100; });
-      if (!double) gardes.push(p);
+      var n = nomArret(p.nom), meme = gardes.filter(function (g) {
+        return (!n || !g.cle || g.cle === n) && metres(g.p.lat, g.p.lon, p.lat, p.lon) < (n && g.cle ? 150 : 100);
+      })[0];
+      if (!meme) gardes.push({ cle: n, p: { lat: p.lat, lon: p.lon, nom: p.nom, d: p.d } });
+      else if (!meme.cle && n) { meme.cle = n; meme.p.nom = p.nom; }
     });
-    return gardes;
+    return gardes.map(function (g) { return g.p; });
   }
 
   function rang(h) { return RANGS.indexOf(String(h || "").replace(/_link$/, "")); }
@@ -205,9 +226,11 @@
     rues.sort(function (x, y) { return x.d - y.d; });
     a.rue = rues[0] || null;
     // Le plus grand axe des environs, quand ce n'est pas la rue elle-même :
-    // une ruelle calme à quarante mètres d'une nationale, cela se dit.
+    // une ruelle calme à quarante mètres d'une nationale, cela se dit. Une rue
+    // résidentielle à côté d'une rue piétonne n'est pas un « grand axe » (rue
+    // de l'Alzette, à Esch) : il faut au moins une rue de liaison.
     var grands = rues.filter(function (r) { return r.d <= PRES; }).sort(function (x, y) { return rang(x.highway) - rang(y.highway) || x.d - y.d; });
-    if (grands[0] && a.rue && rang(grands[0].highway) < rang(a.rue.highway)) a.axe = grands[0];
+    if (grands[0] && a.rue && rang(grands[0].highway) <= rang("tertiary") && rang(grands[0].highway) < rang(a.rue.highway)) a.axe = grands[0];
     return a;
   }
 
@@ -248,7 +271,7 @@
   function requete(lat, lon) {
     function autour(r) { return "(around:" + r + "," + lat + "," + lon + ")"; }
     var m = autour(LARGE), l = autour(LOIN);
-    return "[out:json][timeout:25];(" +
+    return "[out:json][timeout:10];(" +
       "nwr" + m + '[amenity~"^(bar|pub|nightclub|restaurant|cafe|fast_food|marketplace)$"];' +
       "nwr" + m + "[shop];" +
       "nwr" + m + "[highway=bus_stop];nwr" + m + "[public_transport=platform];nwr" + m + "[railway=tram_stop];" +
@@ -281,7 +304,7 @@
 
   function appel(url, corps) {
     var stop = window.AbortController ? new AbortController() : null;
-    var minuteur = setTimeout(function () { if (stop) stop.abort(); }, 30000);
+    var minuteur = setTimeout(function () { if (stop) stop.abort(); }, DELAI);
     return fetch(url, { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: corps, signal: stop ? stop.signal : undefined })
       .then(function (r) {
         if (!r.ok) throw new Error("http " + r.status);
@@ -298,7 +321,48 @@
   function interroger(lat, lon, i) {
     i = i || 0;
     if (i >= SERVEURS.length) return Promise.reject(new Error("aucun serveur n'a répondu"));
-    return appel(SERVEURS[i], "data=" + encodeURIComponent(requete(lat, lon))).catch(function () { return interroger(lat, lon, i + 1); });
+    var s = (premier + i) % SERVEURS.length;
+    return appel(SERVEURS[s], "data=" + encodeURIComponent(requete(lat, lon))).then(function (e) { premier = s; return e; },
+      function () { return interroger(lat, lon, i + 1); });
+  }
+
+  // Les postes de comptage des Ponts et Chaussées, demandés au premier appui et
+  // jamais avant. Le même fichier que lit le portrait d'une commune.
+  var traficDemande = false, traficEchec = false;
+  function chargerTrafic() {
+    if (traficDemande || window.TRAFIC) return;
+    traficDemande = true;
+    var s = document.createElement("script");
+    s.src = KB_TRAFIC;
+    s.onload = function () { traficEchec = !window.TRAFIC; rendre(); };
+    s.onerror = function () { traficEchec = true; rendre(); };
+    document.head.appendChild(s);
+  }
+
+  // Le poste le plus proche à moins de 500 m. Ceux dont la position n'a pas pu
+  // être recoupée avec le tracé de leur route sont laissés de côté.
+  function posteProche(T, lat, lon) {
+    var c = {}, mieux = null;
+    T.meta.champs.forEach(function (n, k) { c[n] = k; });
+    T.postes.forEach(function (p) {
+      if (!p[c.position_sure]) return;
+      var d = metres(lat, lon, p[c.lat], p[c.lon]);
+      if (d <= LARGE && (!mieux || d < mieux.d)) {
+        mieux = { d: Math.round(d), route: p[c.route], lieu: p[c.lieu], ouvre: p[c.ouvre], heure: p[c.heure], jours: p[c.jours] };
+      }
+    });
+    return mieux;
+  }
+
+  function celluleTrafic(p) {
+    var T = window.TRAFIC;
+    if (!T) return '<td class="an-inconnu">' + (traficEchec ? "pas lu" : "lecture en cours…") + "</td>";
+    var x = posteProche(T, p.lat, p.lon);
+    if (!x) return '<td><span class="an-vide">aucun poste à moins de 500 m</span></td>';
+    var pas = x.ouvre >= 1000 ? 100 : 10;
+    return "<td>" + esc(x.route) + ", " + esc(x.lieu) + '<span class="an-sous">à ' + metresTexte(x.d) + " : " + (Math.round(x.ouvre / pas) * pas).toLocaleString("fr-FR") +
+      " véhicules par jour ouvré en " + T.meta.annee + ", surtout de " + x.heure + "\u00a0h à " + (x.heure + 1) + "\u00a0h" +
+      (x.jours < T.meta.jours_plein ? " (" + x.jours + " jours mesurés)" : "") + "</span></td>";
   }
 
   // Les cartes de bruit de l'État au point de l'adresse, par risques.js. Trois
@@ -407,6 +471,7 @@
 
   function lireTout() {
     demande = true;
+    chargerTrafic();
     cibles().forEach(demander);
     rendre();
     avancer();
@@ -454,6 +519,7 @@
     vise = false;
     pointChoisi = { nom: "Point choisi sur la carte", lat: e.latlng.lat, lon: e.latlng.lng, num: "+", choisi: true };
     demande = true;
+    chargerTrafic();
     demander(pointChoisi);
     rendre();
     avancer();
@@ -526,7 +592,7 @@
     function ligne(titre, f, classe) {
       h += "<tr" + (classe ? ' class="' + classe + '"' : "") + "><th>" + titre + "</th>" + liste.map(function (p) {
         var e = etats[cleDe(p)];
-        return e.etat === "ok" ? f(e.a, e) : '<td class="an-inconnu">pas lu</td>';
+        return e.etat === "ok" ? f(e.a, e, p) : '<td class="an-inconnu">pas lu</td>';
       }).join("") + "</tr>";
     }
 
@@ -559,9 +625,12 @@
     rue("Revêtement", function (r) { return ou(SURFACES[r.surface] || r.surface); });
     ligne('Plus grand axe dans 200 m<span class="an-source">ne compte pas dans le verdict</span>', function (a) {
       if (!a.rue) return '<td class="an-inconnu">aucune rue dans 200 m</td>';
-      if (!a.axe) return '<td><span class="an-vide">la rue elle-même</span></td>';
+      if (!a.axe) return '<td><span class="an-vide">' + (rang(a.rue.highway) <= rang("tertiary") ? "la rue elle-même" : "aucun") + "</span></td>";
       return "<td>" + esc(a.axe.nom || a.axe.ref || "sans nom") + '<span class="an-sous">' + esc(nomRang(a.axe.highway)) + ", à " + metresTexte(a.axe.d) + "</span></td>";
     });
+
+    ligne('Comptage de trafic le plus proche<span class="an-source">poste permanent des Ponts et Chaussées, dans 500 m ; ne compte pas dans le verdict</span>',
+      function (a, e, p) { return celluleTrafic(p); });
 
     groupe("Combien autour", "dans 200 m, puis dans 500 m");
     FAMILLES.forEach(function (f) {
@@ -673,7 +742,7 @@
       "Une rue piétonne compte aussi, si elle a 10 commerces ou plus dans 200 m.</li>" +
       "<li>10 commerces ou plus dans 200 m.</li>" +
       "<li>3 bars, pubs ou boîtes de nuit, ou plus, dans 200 m.</li>" +
-      "<li>3 arrêts de bus ou de tram, ou plus, dans 200 m. Deux poteaux du même nom, un par sens, sont un seul arrêt.</li>" +
+      "<li>3 arrêts de bus ou de tram, ou plus, dans 200 m. Deux poteaux du même nom à moins de 150 m l'un de l'autre, un par sens, sont un seul arrêt ; un quai sans nom est rattaché à l'arrêt voisin.</li>" +
       "<li>5 restaurants, cafés ou points de restauration rapide, ou plus, dans 200 m.</li></ol>" +
       "<p><b>3 points ou plus : animée. 2 points : intermédiaire. 0 ou 1 point : calme.</b> Les seuils sont un choix de ce site, pas une norme : " +
       "ils se discutent, c'est pourquoi chaque compte reste visible.</p>" +
@@ -687,7 +756,8 @@
       "<li>Aucun horaire d'ouverture n'est lu : « animée » ne dit rien de la nuit à lui seul. Trois bars ouverts jusqu'à une heure et trois salons de thé comptent pareil.</li>" +
       "<li>Les rayons sont à vol d'oiseau : une voie ferrée ou une rivière à traverser n'y change rien.</li>" +
       "<li>Le point est celui où le géocodage a placé l'adresse. Pour un quartier ou une commune, c'est son centre, et à un angle la rue la plus proche peut être celle d'à côté.</li></ul>" +
-      '<p class="an-credit">Données : <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© les contributeurs d\'OpenStreetMap, ODbL</a>, lues par Overpass au moment où vous appuyez.</p>';
+      '<p class="an-credit">Données : <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© les contributeurs d\'OpenStreetMap, ODbL</a>, lues par Overpass au moment où vous appuyez. ' +
+      'Trafic : <a href="https://data.public.lu/fr/datasets/pch-comptage-trafic/" target="_blank" rel="noopener">Administration des Ponts et Chaussées, comptages de trafic, CC0</a>.</p>';
     // Juste après « Ce que l'adresse subit » : l'un dit ce que l'adresse
     // reçoit, l'autre ce qui vit autour.
     var voisin = hote.parentNode.querySelector(".rq-bloc");
@@ -718,7 +788,7 @@
 
   // Pour les essais : les calculs, sans réseau.
   window.ANIMATION = {
-    distanceSegment: distanceSegment, metres: metres, minutesAPied: minutesAPied, famillesDe: famillesDe,
+    distanceSegment: distanceSegment, metres: metres, minutesAPied: minutesAPied, famillesDe: famillesDe, posteProche: posteProche,
     analyser: analyser, verdict: verdict, requete: requete, decibels: decibels, serveurs: SERVEURS
   };
 })();
