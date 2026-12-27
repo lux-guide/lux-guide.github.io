@@ -3414,8 +3414,14 @@
   }
 
   function demarrerChat() {
-    bulle("Écrivez un sujet ci-dessous : caution, permis, congé parental... Ce n'est pas un chatbot : la recherche affiche la fiche la plus proche. Vous pouvez aussi répondre à ces quelques questions, facultatives, pour trier ce qui vous concerne.", "bot");
-    setTimeout(poserProchaineQuestion, 250);
+    // Le site est statique : le dire d'abord, montrer ensuite ce qui marche. Les
+    // questions sur la situation ne partent plus toutes seules : elles poussaient
+    // ce message hors de vue sur un telephone.
+    bulle("Le chatbot n'est pas actif sur ce site, mais vous pouvez poser votre question : " +
+      "la réponse déjà rédigée la plus proche s'affichera. Par exemple :", "bot", [],
+      ["Quelle caution pour un bail ?", "Mon permis étranger est-il valable ?", "Combien dure le congé parental ?"].map(function (q) {
+        return { label: q, action: function () { envoyer(q); } };
+      }).concat([{ label: "Dire d'abord ma situation", action: poserProchaineQuestion }]));
   }
 
   // Au-dela de cette largeur, l'assistant s'ancre en panneau lateral et pousse

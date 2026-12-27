@@ -767,6 +767,8 @@ details.e-autres summary { cursor: pointer; color: var(--accent); font-weight: 6
   #widget { right: 8px; bottom: 8px; height: min(80vh, 580px); }
 }
 #widget[hidden], #widget-btn[hidden] { display: none; }
+/* Pas de panneau lateral possible sur un petit ecran : pas de bouton pour l'ouvrir. */
+@media (max-width: 700px) { #assistant-ancrer { display: none; } }
 
 /* ---------- Sous-onglets du simulateur ---------- */
 

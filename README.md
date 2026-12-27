@@ -1319,12 +1319,13 @@ salaires, qui existe vraiment à la commune, et la courbe du Gini national de 20
 est posée à côté, avec ce qui les sépare : revenu disponible après impôts et transferts
 d'un côté, salaires avant impôt de l'autre.
 
-## « Poser une question » : une FAQ, pas un chatbot
+## « Poser une question » : une démonstration, pas un chatbot
 
 Depuis le 27 décembre 2026, plus rien à l'écran ne s'appelle « assistant ». Le site publié est
 statique : aucun modèle de langue n'y répond, l'outil compare les mots saisis aux questions et aux
 fiches et affiche le texte le plus proche. Il le dit en toutes lettres, sur sa page et dans son
-premier message. Sont partis avec le nom : l'attente de « réflexion » simulée, le texte écrit mot à
+premier message : le chatbot n'est pas actif faute de serveur, et les questions posées reçoivent, en
+démonstration, la réponse déjà rédigée la plus proche. Sont partis avec le nom : l'attente de « réflexion » simulée, le texte écrit mot à
 mot et la relance « Peux-tu détailler ». Les identifiants du code (`#assistant`, `luxguide.chat.v1`)
 restent, pour ne casser ni les liens ni les données gardées. Les sections plus anciennes de ce fichier
 emploient encore l'ancien nom.
