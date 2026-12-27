@@ -244,6 +244,27 @@
    "empreinte": "280de6113b03",
    "modifiee": "2023-03-16"
   },
+  "https://cnap.public.lu/fr/support/faq/montantpension/calculmontantbrutpension.html": {
+   "depuis": "2026-12-27",
+   "titre": "CNAP, calcul du montant brut de la pension",
+   "ou": [
+    "fiche/pension"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "a21e70ea5419",
+   "modifiee": "2023-12-18"
+  },
+  "https://cnap.public.lu/fr/support/faq/paiementpension/paiementetranger.html": {
+   "depuis": "2026-12-27",
+   "titre": "CNAP, paiement sur un compte à l'étranger",
+   "ou": [
+    "fiche/pension"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "vide": true
+  },
   "https://cns.public.lu/dam-assets/publications/decompte-annuel/budget-amm-2027.pdf": {
    "depuis": "2026-12-27",
    "titre": "CNS, budget 2027 de l'assurance maladie-maternité",
@@ -380,7 +401,7 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "89fc776f10ff",
+   "empreinte": "a3ffaf520a2f",
    "modifiee": "2022-10-03",
    "precedente": "89fc776f10ff",
    "relue": "2026-12-27",
@@ -452,7 +473,7 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "7e8037e5e123",
+   "empreinte": "d2b32e650b95",
    "modifiee": "2026-12-17",
    "instable": true,
    "precedente": "7e8037e5e123"
@@ -466,7 +487,7 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "f84c9add7f1d",
+   "empreinte": "340672b296a2",
    "modifiee": "2026-04-27",
    "instable": true,
    "precedente": "f84c9add7f1d"
@@ -479,7 +500,7 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "de8df643dab4",
+   "empreinte": "eda02822af39",
    "modifiee": "2026-12-17",
    "precedente": "de8df643dab4",
    "relue": "2026-12-27",
@@ -1573,11 +1594,10 @@
    "ou": [
     "fiche/deces"
    ],
-   "code": 0,
+   "code": 200,
    "vueLe": "2026-12-27",
    "empreinte": "68432c9cf4af",
-   "modifiee": "2019-04-09",
-   "echecs": 1
+   "modifiee": "2019-04-09"
   },
   "https://guichet.public.lu/fr/citoyens/sante/fin-vie/deces/declaration-succession.html": {
    "depuis": "2026-12-27",
@@ -1745,6 +1765,17 @@
    "vueLe": "2026-12-27",
    "empreinte": "deb6e232fb43",
    "modifiee": "2026-12-07"
+  },
+  "https://guichet.public.lu/fr/citoyens/travail/conditions-travail/contrat-jeunes-actifs/contrat-etudiant.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, contrat d'étudiant pendant les vacances",
+   "ou": [
+    "fiche/etudes"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "deef5fe5729e",
+   "modifiee": "2026-02-13"
   },
   "https://guichet.public.lu/fr/citoyens/travail/conditions-travail/duree-travail/paiement-heures-supplementaires.html": {
    "depuis": "2026-12-27",
@@ -2768,9 +2799,9 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "4ffbe100fb41",
+   "empreinte": "0091e41b303b",
    "instable": true,
-   "precedente": "1e77a90b512f"
+   "precedente": "4ffbe100fb41"
   },
   "https://www.caa.lu/fr/consommateurs/resolution-extrajudiciaire-des-litiges": {
    "depuis": "2026-12-27",
@@ -2781,9 +2812,9 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "2645e5fdb483",
+   "empreinte": "13a64defc083",
    "instable": true,
-   "precedente": "54d2ae90fc4c"
+   "precedente": "2645e5fdb483"
   },
   "https://www.caa.lu/uploads/documents/files/Loi_ContratAssurance_1997-07-27_coord_2025-11-25.pdf": {
    "depuis": "2026-12-27",
@@ -2962,8 +2993,8 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "7718a862d3dc",
-   "precedente": "650f254ec52b",
+   "empreinte": "cf7140739689",
+   "precedente": "7718a862d3dc",
    "relue": "2026-12-27",
    "instable": true
   },

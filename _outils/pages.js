@@ -394,8 +394,8 @@ function ficheEn(id) {
 function sommaireEn() {
   var ids = Object.keys(EN), themes = [];
   ids.forEach(function (id) { if (themes.indexOf(EN[id].theme) < 0) themes.push(EN[id].theme); });
-  var titre = "Moving to Luxembourg: ten practical guides in English", desc = "Registering with your commune, renting a home, tax classes, schools, driving licence, car, healthcare: ten practical guides to Luxembourg, each with its official sources.";
-  var h = '<main id="contenu" class="fp">\n<h1>Moving to Luxembourg</h1>\n<p class="lead">Ten practical guides: what to do, in what order, by when. Each one cites its official sources.</p>\n' +
+  var titre = "Moving to Luxembourg: eleven practical guides in English", desc = "Registering with your commune, renting a home, tax classes, schools, driving licence, car, healthcare: eleven practical guides to Luxembourg, each with its official sources.";
+  var h = '<main id="contenu" class="fp">\n<h1>Moving to Luxembourg</h1>\n<p class="lead">Eleven practical guides: what to do, in what order, by when. Each one cites its official sources.</p>\n' +
     themes.map(function (th) { return "<section><h2>" + esc(th) + '</h2>\n<ul class="fp-liste">\n' + ids.filter(function (id) { return EN[id].theme === th; }).map(function (id) {
       return '<li><a href="' + EN[id].fichier + '.html">' + esc(EN[id].titre) + "</a><p>" + esc(EN[id].resume) + "</p></li>"; }).join("\n") + "\n</ul></section>\n"; }).join("") +
     '<section><h2>Useful tools</h2>\n<p class="lead">The rest of the site is in French, but these tools are mostly figures and maps.</p>\n<ul class="fp-liste">\n' +

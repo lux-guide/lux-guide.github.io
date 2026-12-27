@@ -295,3 +295,7 @@
 {"le":"2026-12-27","type":"passage","u":"","ok":247,"changees":0,"cassees":0,"muettes":1,"inconnues":21}
 {"le":"2026-12-27","type":"ajoutée","u":"https://guichet.public.lu/fr/citoyens/sante/aides-domicile/aides-personnes-agees-dependantes.html","ou":["fiche/sante_pratique"]}
 {"le":"2026-12-27","type":"passage","u":"","ok":248,"changees":0,"cassees":0,"muettes":1,"inconnues":21}
+{"le":"2026-12-27","type":"ajoutée","u":"https://cnap.public.lu/fr/support/faq/montantpension/calculmontantbrutpension.html","ou":["fiche/pension"]}
+{"le":"2026-12-27","type":"ajoutée","u":"https://cnap.public.lu/fr/support/faq/paiementpension/paiementetranger.html","ou":["fiche/pension"]}
+{"le":"2026-12-27","type":"ajoutée","u":"https://guichet.public.lu/fr/citoyens/travail/conditions-travail/contrat-jeunes-actifs/contrat-etudiant.html","ou":["fiche/etudes"]}
+{"le":"2026-12-27","type":"passage","u":"","ok":252,"changees":0,"cassees":0,"muettes":0,"inconnues":21}
