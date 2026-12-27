@@ -2317,6 +2317,29 @@
     z.textContent = annuel > 0 ? "Par an. Soit " + eur(annuel / mois) + " par mois, sur " + mois + " mois." : "";
   }
 
+  // Le bandeau du net, au téléphone : caché tant que le résultat est visible, ou
+  // déjà passé vers le haut.
+  var barreADeux = false;
+  function direBarreNet(nom, net, aDeux) {
+    barreADeux = aDeux;
+    $("#s-barre-nom").textContent = nom;
+    $("#s-barre-net").textContent = eur(net);
+  }
+  function initBarreNet() {
+    var barre = $("#s-barre"), k = $("#s-kpis");
+    $("#s-barre-voir").addEventListener("click", function () {
+      // À deux salaires, le montant du bandeau est celui de l'autre onglet.
+      var t = barreADeux && $('#sim-salaire [data-vue="menage"]');
+      if (t) t.click();
+      (t || k).scrollIntoView({ block: "start" });
+    });
+    if (!("IntersectionObserver" in window)) { barre.hidden = true; return; }
+    new IntersectionObserver(function (l) {
+      var e = l[l.length - 1];
+      barre.classList.toggle("vue", !e.isIntersecting && e.boundingClientRect.top > 0);
+    }, { rootMargin: "0px 0px -110px 0px" }).observe(k);
+  }
+
   function majSimulateur() {
     var brut = Number($("#s-brut").value) || 0;
     var mois = Number($("#s-mois").value) || 12;
@@ -2334,6 +2357,7 @@
     dernierNetSim = { net1: r.netMensuel, net2: 0, texte: "le net d'une paie sur " + mois + " mois" };
     majBoutonReprendre();
 
+    direBarreNet("Net par mois", r.netMensuel, false);
     var k = $("#s-kpis");
     k.innerHTML = "";
     // Le resultat change a chaque frappe : seul le net est dit, pas le tableau.
@@ -2443,6 +2467,7 @@
           forfaits: $("#s-forfaits").checked
         });
 
+        direBarreNet("À deux, par mois", m.netMensuelPrincipal + m.netMensuelSecondaire, true);
         dernierNetSim = { net1: m.netMensuelPrincipal, net2: m.netMensuelSecondaire,
           texte: "les deux paies telles qu'elles sont retenues" };
         majBoutonReprendre();
@@ -3292,6 +3317,7 @@
       majEmprunt(); sauverSimulateur();
     });
     majBoutonReprendre();
+    initBarreNet();
     majSimulateur();
     majEmprunt();
   }
