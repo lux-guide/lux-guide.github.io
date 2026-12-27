@@ -498,7 +498,8 @@ Quarante-huit fiches, quatre-vingt-onze questions, trois étapes de plus au parc
 Chaque fiche porte `verifie: "2026-12"`, que la fiche ouverte affiche sous ses sources : la
 mention « vérifié en août 2026 » de l'accueil ne vaut pas pour elles.
 
-**À relire par une personne avant de s'y fier.** Les chiffres ont été relevés dans les extraits
+**Relues sur les pages officielles les 26 et 27 décembre 2026** (ticket 033) ; ce qui n'a pas pu l'être
+est dans le ticket 035. Ce qui suit décrit l'état d'avant cette relecture. Les chiffres avaient été relevés dans les extraits
 des pages officielles que rend un moteur de recherche, les pages elles-mêmes n'étant pas
 joignables depuis l'environnement de travail. Sont écrits d'après la règle connue, sans extrait
 officiel relu : la clause d'essai écrite au plus tard à l'entrée en service, la fin du contrat

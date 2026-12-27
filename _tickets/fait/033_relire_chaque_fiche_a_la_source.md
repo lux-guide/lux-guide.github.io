@@ -45,4 +45,26 @@ Constat : les sites officiels sont accessibles depuis le 24 décembre 2026. Deux
 
 Tranché ensuite : l'aide aux voitures électriques court bien jusqu'au 30 juin 2030 (communiqué du 11 novembre 2026 et page de Guichet sur le préfinancement, lus) ; seuils de consommation et bornes de recharge ajoutés à la fiche Énergie. Lien mort de la crue extrême et « taux maximal » corrigés aussi dans `app/risques.js` et `app/communaute.js`.
 
-Reste à faire : les lignes « non » et « en partie » ci-dessus, dont les sites sont refusés par le réseau de la session : ITM, SNCA, SNCT, douanes, ILR, meco, logement.public.lu, mengstudien, mobiliteit, STATEC, CAA, elections.
+## 27-12-2026 : fini sur les sites accessibles
+
+Quatorze sites de plus ouverts (mobiliteit.lu, ITM, ADEM, SNCA, douanes, ILR, Commissariat aux assurances, éducation nationale, aide aux études, logement, STATEC, élections).
+
+| Fiche ou carte | Relue | Résultat |
+|---|---|---|
+| Véhicule | oui, sauf pièces du vendeur étranger | douanes du nord à Ettelbruck (avant : Diekirch), code postal d'Esch, occasion luxembourgeoise à immatriculer, TVA |
+| Permis | oui | pièces propres à l'échange et à la transcription |
+| Transport | oui, sauf parkings relais | trajet hors du pays payant, tarifs 2026 |
+| Réclamation | oui, sauf site du Médiateur | ILR aussi pour l'énergie et la poste ; assurances après 90 jours ; CSSF pour les banques |
+| Assurance auto et habitation | en partie | résiliation annuelle, 30 jours avant l'échéance |
+| Énergie | en partie | changement de fournisseur en 24 h, fin de la fourniture par défaut, bornes, vélo, occasion jamais immatriculée à l'étranger |
+| Télécom, santé pratique, animaux | en partie | délais des opérateurs, libre choix du médecin et voyage dans l'Union non relus |
+| Banque, déchets | non | sites refusés par le réseau |
+| Bail | oui | juge de paix jusqu'à 10 000 euros, tribunal d'arrondissement au-delà |
+| Chômage, congés, contrat de travail | oui | plafond en prolongation, CATP, maladie pendant l'essai |
+| Maladie | oui | une seule des deux formalités déclenche la protection, limitée à trois jours sans certificat (avant : les deux exigées) |
+| Études, vote, partenariat, emploi | oui | demande sans LuxTrust possible, amendes confirmées, délais du vote par correspondance, règle des trois ans confirmée |
+| École | en partie | langues d'alphabétisation, réforme ALPHA, rentrée le 15 septembre, service SIA |
+| Langues, LuxTrust | en partie | dix langues à l'INLL ; carte d'identité électronique et eIDAS acceptés ; prix non vérifiés |
+| Logement abordable, garde, coût de la vie, achat | en partie | voir le ticket 035 |
+
+Ce qui n'a pas pu être relu est dans le ticket 035.

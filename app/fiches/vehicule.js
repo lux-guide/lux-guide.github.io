@@ -2,9 +2,10 @@
 // Sortie de kb.js le 3 octobre 2026 : kb.js la reprend par window.FICHES.vehicule.
 // Le rendu est dans app/guide.js, le format du guide y est décrit.
 //
-// Sources vérifiées le 3 octobre 2026 : Guichet.lu, page « déménagement
+// Sources vérifiées le 27 décembre 2026 : Guichet.lu, page « déménagement
 // transfrontalier » mise à jour le 16.04.2026 (ordre des étapes, plaques,
-// montants, adresses SNCA et douanes) ; SNCT, prix au 02.05.2025.
+// montants) ; SNCA et douanes (adresses) ; SNCT, prix au 02.05.2025.
+// Pages des vendeurs (France, Belgique, Allemagne) : pas relues à cette date.
 
 window.FICHES = window.FICHES || {};
 
@@ -28,7 +29,7 @@ window.FICHES.vehicule = {
       titre: "Votre cas",
       items: [
         { t: "Mon véhicule vient d'un pays de l'Union", d: "La procédure complète, ci-dessous.", actif: true },
-        { t: "J'achète une occasion déjà immatriculée au Luxembourg", d: "Le vendeur vous remet les deux parties du certificat et un document-facture. Vous assurez le véhicule." },
+        { t: "J'achète une occasion déjà immatriculée au Luxembourg", d: "Le vendeur vous remet les deux parties du certificat et un document-facture. Vous l'assurez, puis vous le faites immatriculer à votre nom à la SNCA : rendez-vous, timbre de 50 € et contrôle technique valable." },
         { t: "J'achète neuf chez un concessionnaire", d: "Il immatricule pour vous. Il vous reste l'assurance." }
       ]
     },
@@ -64,7 +65,7 @@ window.FICHES.vehicule = {
               t: "Obtenir la vignette 705 aux douanes",
               d: "Exigée pour tout véhicule venu d'un autre État membre, même quand aucune TVA n'est due. Le véhicule doit être présenté s'il a plus de six mois et plus de 6 000 km.",
               ou: ["Centre douanier Luxembourg-Howald, 1 rue in Bouler (Croix de Gasperich), L-1350 Luxembourg, (+352) 281 84 499",
-                   "Centre douanier Nord, 2 rue Clairefontaine, L-9290 Diekirch, (+352) 81 70 45 1",
+                   "Guichet Accises Nord, 67 avenue des Alliés, L-9012 Ettelbruck, (+352) 28 18 44 11",
                    "Lundi à vendredi, 8 h à 17 h"],
               apportez: "Le véhicule, le certificat d'immatriculation étranger, la facture ou le contrat de vente, une pièce d'identité",
               obtenez: "La vignette 705"
@@ -73,7 +74,7 @@ window.FICHES.vehicule = {
               t: "Déposer le dossier à la SNCA",
               d: "Sur rendez-vous, dans le centre de votre choix. Vérifiez avant que le contrôle technique tient la durée luxembourgeoise.",
               ou: ["Sandweiler, 11 rue de Luxembourg, L-5230 Sandweiler",
-                   "Esch-sur-Alzette, 22 rue Jos Kieffer, L-4149 Esch-sur-Alzette",
+                   "Esch-sur-Alzette, 22 rue Jos Kieffer, L-4176 Esch-sur-Alzette",
                    "Fridhaff, 8 rue Fridhaff, L-9379 Diekirch",
                    "(+352) 26 62 64 00, lundi à vendredi, 7 h 30 à 16 h 30"],
               apportez: "Le dossier complet et les plaques",
@@ -152,7 +153,7 @@ window.FICHES.vehicule = {
               ["Transfert d'un numéro personnalisé", "+ 24 €"],
               ["Plaques", "prix du fabricant"],
               ["Contrôle technique au Luxembourg, si nécessaire", "98,50 €"],
-              ["TVA", "seulement si le véhicule est neuf au sens fiscal"],
+              ["TVA", "17 %, seulement si le véhicule est neuf au sens fiscal : six mois au plus, ou 6 000 km au plus"],
               ["Taxe sur les véhicules", "selon le véhicule, facturée par les douanes"]
             ]
           } },
@@ -191,6 +192,8 @@ window.FICHES.vehicule = {
     { t: "Guichet.lu, immatriculer un véhicule lors d'un déménagement", u: "https://guichet.public.lu/fr/citoyens/transport/transports-individuels/vehicule-motorise/immatriculer-vehicule/vehicule-demenagement-transfrontalier.html" },
     { t: "SNCA, véhicule d'occasion immatriculé dans l'Union", u: "https://snca.public.lu/fr/vehicules/immatriculation/immatriculer-vehicule-occasion/vehicule-immatricule-eu.html" },
     { t: "Douanes, émission de la vignette 705", u: "https://douanes.public.lu/fr/vehicules/Emission_vignette_705.html" },
+    { t: "Douanes, nouvelle adresse dans le nord", u: "https://douanes.public.lu/fr/actualites/2026/info-nouvelle-adresse.html" },
+    { t: "Guichet.lu, TVA sur un véhicule acheté dans l'Union", u: "https://guichet.public.lu/fr/citoyens/transport/transports-individuels/vehicule-motorise/immatriculer-vehicule/payer-taxe-vehicule-ue.html" },
     { t: "Douanes, questions sur les véhicules", u: "https://douanes.public.lu/fr/support/faq/faq-vehicules.html" },
     { t: "Guichet.lu, acheter un véhicule immatriculé au Luxembourg", u: "https://guichet.public.lu/fr/citoyens/transport/transports-individuels/vehicule-motorise/immatriculer-vehicule/acheter-vehicule-luxembourg.html" },
     { t: "Guichet.lu, conformité du véhicule", u: "https://guichet.public.lu/fr/citoyens/transport/transports-individuels/vehicule-motorise/immatriculer-vehicule/conformite-vehicule.html" },
