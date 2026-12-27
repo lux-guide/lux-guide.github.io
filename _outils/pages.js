@@ -95,7 +95,7 @@ function tete(o) {
     (o.en ? ENTETE_EN : '<header class="top" id="entete" data-racine="../"></header>\n<script src="../' + v("app/entete.js") + '"></script>\n\n');
 }
 var PIED = '\n<footer class="fp-pied"><p>Guide indépendant, sans lien avec l\'État luxembourgeois. Seules les pages officielles citées en source font foi.</p>\n' +
-  '<p><a href="../">Accueil</a> <a href="../fiches/">Toutes les fiches</a> <a href="../communes/">Toutes les communes</a> <a href="../salaire-net/">Du brut au net</a> <a href="../lettres/">Lettres prêtes</a> <a href="../echeances/">Mes échéances</a> <a href="../loyer-maximal/">Loyer maximal</a> <a href="../frontaliers/">Frontaliers</a> <a href="../actualites/">Ce qui change</a> <a href="../#donnees">Données publiques</a> <a href="#" data-cookies>Cookies</a></p></footer>\n\n' +
+  '<p><a href="../">Accueil</a> <a href="../fiches/">Toutes les fiches</a> <a href="../communes/">Toutes les communes</a> <a href="../salaire-net/">Du brut au net</a> <a href="../lettres/">Lettres prêtes</a> <a href="../echeances/">Mes échéances</a> <a href="../loyer-maximal/">Loyer maximal</a> <a href="../lois/">Les lois</a> <a href="../frontaliers/">Frontaliers</a> <a href="../actualites/">Ce qui change</a> <a href="../#donnees">Données publiques</a> <a href="#" data-cookies>Cookies</a></p></footer>\n\n' +
   '<script src="../' + v("app/palette.js") + '"></script>\n</body>\n</html>\n';
 
 function fil(etapes) {
@@ -519,6 +519,30 @@ function pageLoyer() {
   } };
 }
 
+// ---------- Les lois ----------
+// Les textes viennent de _outils/lois.js, la recherche est dans app/lois.js.
+// Sans script, la page donne la liste des lois et leur lien officiel.
+function pageLois() {
+  var I = JSON.parse(fs.readFileSync(path.join(RACINE, "lois/textes/index.json"), "utf8")), themes = [];
+  Object.keys(I).forEach(function (k) { if (themes.indexOf(I[k].theme) < 0) themes.push(I[k].theme); });
+  var total = Object.keys(I).reduce(function (n, k) { return n + I[k].articles; }, 0), n = Object.keys(I).length;
+  function jour(d) { var x = d.split("-"); return (+x[2] === 1 ? "1er" : +x[2]) + " " + ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"][x[1] - 1] + " " + x[0]; }
+  var desc = "Cherchez dans les lois du Luxembourg avec vos mots : bail, travail, séjour, nationalité, consommation. Le texte officiel, article par article, avec son lien.";
+  var corps = '<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> Chercher dans les lois</nav>\n<h1>Ce que dit la loi</h1>\n<p class="chapo">Écrivez votre question avec vos mots. Vous obtenez les articles eux-mêmes, en version à jour, sans résumé ni interprétation.</p>\n' +
+    '<div id="lois" hidden><form role="search"><input type="search" aria-label="Votre recherche" placeholder="Ex. rendre la garantie locative" autocomplete="off" enterkeyhint="search"><select aria-label="Dans quelles lois"><option value="">Toutes les lois</option>' +
+    themes.map(function (t) { var l = Object.keys(I).filter(function (k) { return I[k].theme === t; }); return '<optgroup label="' + esc(t) + '">' + (l.length > 1 ? '<option value="' + esc(t) + '">Tout : ' + esc(t.toLowerCase()) + "</option>" : "") + l.map(function (k) { return '<option value="' + k + '">' + esc(I[k].nom) + "</option>"; }).join("") + "</optgroup>"; }).join("") +
+    '</select><button type="submit" class="btn">Chercher</button></form>' +
+    '<p class="lo-ex">Par exemple : <button type="button" data-ex>augmentation du loyer</button><button type="button" data-ex>préavis de licenciement</button><button type="button" data-ex>congé parental</button><button type="button" data-ex>délai de rétractation</button></p>' +
+    '<p class="lo-etat" role="status"></p><section class="lo-res" aria-label="Articles trouvés"></section></div>\n' +
+    '<div class="lo-liste"><h2>' + n + " lois, " + total.toLocaleString("fr-FR") + " articles</h2>" + themes.map(function (t) {
+      return "<h3>" + esc(t) + "</h3><ul>" + Object.keys(I).filter(function (k) { return I[k].theme === t; }).map(function (k) { return "<li>" + lien(I[k].lien, I[k].titre) + " <span>" + I[k].articles + " articles, version du " + jour(I[k].date) + "</span></li>"; }).join("") + "</ul>";
+    }).join("") +
+    '<h3>À savoir</h3><p>Une loi se lit rarement seule : un règlement, une convention collective ou un juge peuvent la préciser. Pour un cas réel, demandez conseil. Ces textes ont une valeur d\'information : seul le Journal officiel fait foi. Le Code de la sécurité sociale et la loi sur l\'impôt n\'y sont pas encore.</p><p class="hint">Textes : ' + lien("https://data.public.lu/fr/datasets/legilux-journal-officiel-du-grand-duche-de-luxembourg-1/", "Legilux, Journal officiel du Grand-Duché de Luxembourg") + ", données ouvertes sous licence CC BY. Votre recherche se fait dans votre navigateur et n'est envoyée nulle part.</p></div>\n</main>\n<script src=\"../app/lois.js?v=1\"></script>\n";
+  return { fichier: "lois/index.html", corps: corps, rendre: function () {
+    return tete({ titre: "Chercher dans les lois du Luxembourg : bail, travail, séjour", desc: desc, url: SITE + "lois/", type: "website", css: "lois.css?v=1", ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Chercher dans les lois", "lois/"]])] } }) + corps + PIED;
+  } };
+}
+
 // ---------- Les frontaliers ----------
 // Le texte est dans _outils/frontaliers.js. Les trois pays sont écrits à la suite ;
 // app/frontaliers.js n'en montre qu'un et pose le calcul du télétravail.
@@ -560,7 +584,7 @@ function ecrire(f, s) {
   fs.writeFileSync(path.join(RACINE, f), s);
 }
 var plan = [["", null], ["prevoyance/", null], ["immatriculation/", null]];
-var pages = [sommaire()].concat(KB.fiches.map(fiche), [salaires(), sommaireCommunes(), tableauCommunes()], PORTRAITS.communes.map(commune), [pageLettres(), pageEcheances(), pageLoyer(), pageActualites(), pageFrontaliers(), pageSources(), sommaireEn()], Object.keys(EN).map(ficheEn));
+var pages = [sommaire()].concat(KB.fiches.map(fiche), [salaires(), sommaireCommunes(), tableauCommunes()], PORTRAITS.communes.map(commune), [pageLettres(), pageEcheances(), pageLoyer(), pageLois(), pageActualites(), pageFrontaliers(), pageSources(), sommaireEn()], Object.keys(EN).map(ficheEn));
 pages.forEach(function (p) {
   var adr = p.fichier.replace(/index\.html$/, ""), meme = existant(p.fichier).indexOf(p.corps) !== -1;
   var date = (meme && dateDe(SITE + adr)) || jour;

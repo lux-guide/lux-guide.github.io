@@ -27,7 +27,8 @@
     window.dataLayer = window.dataLayer || [];
     window.gtag = function () { dataLayer.push(arguments); };
     gtag("js", new Date());
-    gtag("config", ID, { anonymize_ip: true });
+    // Sans ce qui suit le « # » : une question posée au site ne part pas avec la visite.
+    gtag("config", ID, { anonymize_ip: true, page_location: location.href.split("#")[0] });
   }
   // Un refus après un accord arrête la mesure et retire les cookies déjà posés.
   function arreter() {

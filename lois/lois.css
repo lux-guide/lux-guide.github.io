@@ -1,0 +1,25 @@
+#lois { margin: 26px 0 0; scroll-margin-top: calc(var(--h-top, 70px) + 16px); }
+#lois form { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 10px; padding: clamp(14px, 2.4vw, 22px); border-radius: 22px; background: var(--accent-soft); }
+#lois input, #lois select { width: 100%; min-width: 0; min-height: 52px; padding: 8px 14px; border: 1px solid var(--border-fort); border-radius: 12px; background: var(--surface); color: var(--text); font: inherit; font-size: 16.5px; }
+#lois select { max-width: 260px; font-size: 15.5px; }
+#lois form .btn { min-height: 52px; }
+.lo-ex { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; margin: 10px 0 0; font-size: 15px; color: var(--text-2); }
+.lo-ex button { min-height: 40px; padding: 0; border: 0; background: none; color: var(--accent); font: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.lo-etat { min-height: 24px; margin: 22px 0 0; color: var(--text-2); }
+.lo-res ol { margin: 0; padding: 0; list-style: none; }
+.lo-res li { max-width: 48em; padding: 24px 0; border-top: 1px solid var(--border); }
+.lo-res li:first-child { border-top: 0; }
+#lois .lo-loi { margin: 0; font-size: 14px; font-weight: 600; color: var(--accent); }
+#lois .lo-res h3 { margin: 2px 0 4px; font-family: var(--serif); font-size: 28px; font-weight: 400; }
+#lois .lo-chemin { margin: 0 0 10px; font-size: 14px; color: var(--text-2); }
+#lois blockquote { margin: 0; padding: 0; border: 0; font-size: 16.5px; line-height: 1.6; color: var(--text); }
+#lois mark { padding: 0 2px; border-radius: 3px; background: var(--warn-soft); color: inherit; font-weight: 600; }
+#lois summary { display: inline-flex; align-items: center; min-height: 44px; color: var(--accent); font-weight: 600; cursor: pointer; }
+.lo-texte p { margin: 0 0 10px; line-height: 1.6; overflow-wrap: break-word; color: var(--text); }
+#lois .lo-liens { display: flex; flex-wrap: wrap; align-items: center; gap: 0 20px; margin: 6px 0 0; font-size: 14.5px; color: var(--text-2); }
+.lo-liens a { display: inline-flex; align-items: center; min-height: 40px; }
+.lo-liste { margin-top: 60px; }
+.lo-liste ul { margin: 0; padding: 0; list-style: none; }
+.lo-liste li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 20px; margin: 0; padding: 12px 0; border-top: 1px solid var(--border); }
+.lo-liste li span { color: var(--text-2); font-size: 14.5px; }
+@media (max-width: 700px) { #lois form { grid-template-columns: minmax(0, 1fr) auto; } #lois form input { grid-column: 1 / -1; } #lois select { max-width: none; } }
