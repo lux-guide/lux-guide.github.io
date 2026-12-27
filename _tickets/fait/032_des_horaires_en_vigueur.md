@@ -10,7 +10,7 @@ Constat : `lignes/lignes_kb.js` vient d'un fichier d'horaires qui a pris fin le 
 
 - `_outils/lignes.py` : le script d'origine, retrouvé dans l'historique git, réécrit et complété. Sur l'ancien fichier et le 8 septembre 2026, il redonne l'ancienne base à l'octet près, date de construction mise à part.
 - Jour de référence : mardi 2 février 2027, en période scolaire, toutes les lignes de train entières. Le 19 janvier, d'abord envisagé, a moins de trains au nord d'Ettelbruck.
-- 418 lignes scolaires du RGTR, réservées aux élèves, sont écartées ; les 19 de la Ville de Luxembourg, ouvertes à tous, restent. La règle vient de mobiliteit.lu, lue dans un moteur de recherche : **la page elle-même reste à relire**.
+- 418 lignes scolaires du RGTR, réservées aux élèves, sont écartées ; les 19 de la Ville de Luxembourg, ouvertes à tous, restent. La règle vient de mobiliteit.lu, page « Transport scolaire », relue le 27 décembre 2026.
 - Heures à une minute près de l'horaire officiel, contre 241 secondes au 95e centile avec l'ancienne méthode. Les haltes d'une minute et plus sont comptées.
 - `cartes/trajets_kb.js` recalculé : 9 728 paires avec un trajet (9 503 avant). Wincrange gagne 35 minutes vers la capitale, Troisvierges 26, Clervaux 19 ; une vingtaine de communes perdent de une à sept minutes.
 - Textes du site : jour, période, comptes et trains manquants sont lus dans la base. Commandes à relancer : `_outils/LISEZ-MOI.md`.

@@ -1072,8 +1072,8 @@ courses. **Ce qu'elle laisse de côté** : 418 lignes scolaires du RGTR (1 085 c
 aux élèves d'après mobiliteit.lu, qui précise que celles de la Ville de Luxembourg (AVL, 19
 lignes, gardées) sont ouvertes à tous. Le fichier ne les signale pas : ce sont les lignes qui
 roulent le 2 février et pas le 9 février, jour de vacances ; la liste est la même face au 30 mars
-et au 6 avril. La phrase de mobiliteit.lu a été lue dans un moteur de recherche, la page n'étant
-pas accessible depuis l'environnement de travail : **à relire sur la page**. Sont écartés aussi
+et au 6 avril. La règle a été relue le 27 décembre 2026 sur la page « Transport scolaire » de
+mobiliteit.lu. Sont écartés aussi
 les points de frontière où un train passe sans que l'on puisse monter ni descendre.
 
 **Les heures.** La base d'avant donnait à toutes les courses d'une même suite d'arrêts le même
