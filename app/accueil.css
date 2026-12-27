@@ -357,6 +357,7 @@ article.car-vue > .car-note { margin: -4px 28px 16px; font-size: 12.5px; }
   .acc-pied { grid-template-columns: 1fr; margin-top: 48px; }
 }
 @media (max-width: 360px) {
+  .acc-outil p .acc-outil-compte { white-space: normal; }
   .hero-ask .btn { padding: 0 11px; font-size: 14.5px; }
   .hero-ask input, .hero-ask input:focus { padding: 0 4px 0 10px; }
   .acc-dire #ask-chips .chip:nth-child(5) { display: none; }

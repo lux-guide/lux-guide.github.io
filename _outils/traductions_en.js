@@ -1,0 +1,240 @@
+// Les dix fiches en anglais, publiées dans en/ par _outils/pages.js.
+//
+// Le texte français fait foi. « empreinte » est celle du français au moment de la
+// traduction : dès que la fiche française bouge, pages.js échoue en nommant la fiche.
+// Relire alors le français, corriger ici, puis reporter la nouvelle empreinte
+// (node _outils/pages.js --empreintes). Ne jamais la reporter sans avoir relu : elle
+// n'existe que pour empêcher un montant de vieillir dans une seule langue.
+//
+// corps : un paragraphe, { h: intertitre } ou { l: [liste] }. faq : dans l'ordre du
+// français, une par question. sources : les noms, dans l'ordre ; les adresses et les
+// dates de lecture viennent du français.
+"use strict";
+module.exports = {
+  arrivee: {
+    fichier: "arrival", titre: "Your first eight days", seo: "Moving to Luxembourg: what to do in your first eight days", theme: "Settling in",
+    resume: "Everything starts at your commune (town hall). Without this registration: no national ID number, no social security, no bank account, no school.",
+    corps: [
+      "Your first step after moving in is neither the bank nor your employer: it is the commune, the local authority. You have eight days to declare your arrival at the population office, often called the Biergercenter. It takes about twenty minutes, and the rest of your move depends on it.",
+      "You leave with two documents you will be asked for everywhere: the certificate of residence (certificat de résidence) and, for EU nationals staying more than three months, the registration certificate (attestation d'enregistrement).",
+      { h: "Three deadlines, not one" },
+      "The eight-day deadline applies to the declaration of arrival at the population office. Two other deadlines come on top, and missing them costs more than missing the first.",
+      "A non-EU national has three days, not eight, from the day of arrival in the country to make this same declaration. It is short, and it runs from the day you enter Luxembourg, not from the day you move in.",
+      "The declaration of arrival is not enough on its own. An EU citizen staying more than three months must also complete a registration declaration at the same commune within ninety days of arrival. A non-EU national must apply for a residence permit within ninety days of arrival. Both are separate from the first step and have their own deadline.",
+      { h: "The matricule, the key to everything else" },
+      "The certificate shows your national identification number, known as the matricule. It has thirteen digits: your date of birth as year, month, day, followed by five digits. Social security, the tax office, your bank, the school and the commune will all ask for it. Write it down as soon as you have it.",
+      { h: "What to bring" },
+      "Bring the original identity documents of everyone in the household, the signed lease or the deed of purchase and, depending on your family situation, birth and marriage certificates. Some communes want recent or translated documents: check before you go, it can save you a second appointment.",
+      "Most communes now work by appointment, booked online. Slots go quickly around the start of the school year, which can be enough to make you miss the eight days. Book before you even have the keys."
+    ],
+    aRetenir: ["Eight days after you move in, not after you sign the lease. Only three days for a non-EU national.", "Your matricule comes from the commune, not from social security.", "Book your appointment online before you arrive."],
+    faq: [
+      ["Are the deadlines the same for people from outside the EU?", "No, the deadline is shorter. You must declare your arrival at the commune within three days of entering the country, not eight. You must then apply for a residence permit within ninety days of arrival."],
+      ["Is the declaration at the commune enough?", "No, a second step follows. An EU citizen staying more than three months must complete a registration declaration at the commune within ninety days of arrival. A non-EU national must apply for a residence permit within the same ninety days. These are separate from the declaration of arrival and have their own deadline."],
+      ["How long do I have to register with the commune?", "Eight days after moving in. The declaration gives you the certificate of residence and the matricule, which you need for everything that follows. Book an appointment online before you even have the keys."],
+      ["How do I get a matricule?", "It is assigned when you register at the commune and is printed on the certificate of residence as the identification number. It has thirteen digits: your date of birth as year, month, day, followed by five digits."]
+    ],
+    sources: ["Guichet.lu, declaring arrival and departure at the commune", "Legilux, law of 19 June 2013 on the register of natural persons, article 21"],
+    empreinte: "0613e98f93e0"
+  },
+  matricule: {
+    fichier: "social-security", titre: "Social security and refunds", seo: "Social security and healthcare refunds in Luxembourg", theme: "Health",
+    resume: "Employees are registered automatically. In most cases you pay first and are refunded afterwards.",
+    corps: [
+      "Once you have a matricule, you do not need to do anything to join social security if you are an employee: your employer declares you to the Joint Social Security Centre (Centre commun de la sécurité sociale, CCSS). Your card then arrives by post, and doctors and pharmacies will ask for it. Self-employed people must declare their activity themselves, within eight days.",
+      { h: "Pay first, get refunded later" },
+      "This often surprises newcomers: as a rule you pay the full price of the consultation, then the National Health Fund (Caisse nationale de santé, CNS) refunds 88% of the official rate for an adult, 80% for a home visit by a doctor, and 100% for a child under 18. If the doctor uses direct immediate payment (paiement immédiat direct), you only pay your own share on the spot. To be refunded, the CNS needs your bank details, which you give with your first claim. Any change of account must then be reported in writing, quoting your matricule.",
+      "In practice, keep some cash aside for the first weeks, until refunds start to flow. A family with several medical visits on arrival may have to advance several hundred euros before the first refund.",
+      { h: "Do you need top-up insurance?" },
+      "Compulsory cover leaves part of the bill to you for a private hospital room, major dental work and glasses. Private top-up insurance is therefore common, sold by local insurers and by some mutual societies. Compare the yearly limits rather than the premiums alone: that is where policies really differ."
+    ],
+    aRetenir: ["Employee: nothing to do, your employer takes care of it.", "Self-employed: declare to the CCSS within eight days.", "Keep some cash aside: you pay first."],
+    faq: [["Who registers me with social security?", "Your employer, if you are an employee: they declare you to the Joint Social Security Centre and you have nothing to do. Your card then arrives by post. Self-employed people declare their activity themselves, within eight days."]],
+    sources: ["Joint Social Security Centre (CCSS)", "CNS, refund of medical care"],
+    empreinte: "79e37551cb66"
+  },
+  banque: {
+    fichier: "bank-account", titre: "Bank account and payments", seo: "Opening a bank account in Luxembourg", theme: "Settling in",
+    resume: "A local account is not compulsory, but it unlocks the rental guarantee and your digital identity.",
+    corps: [
+      "By law, a European IBAN is enough to receive a salary and pay rent: refusing an account from another SEPA country is forbidden. In practice, two obstacles still make a Luxembourg account worthwhile. The first is the rental guarantee, which foreign banks generally do not issue. The second is LuxTrust, the digital identity used to sign in and sign online: local banks often include it for their customers, and it is paid for if you order it directly.",
+      "To open an account you need an identity document, proof of address and, most of the time, your employment contract. The main high-street banks are Spuerkeess, the state savings bank, as well as BIL, BGL BNP Paribas, ING and Banque Raiffeisen.",
+      "Compare price lists before you choose, because they vary widely from one bank to another. Look beyond the account fee: check the cost of cards and transfers, and whether fees are waived when your salary is paid in."
+    ],
+    aRetenir: ["A foreign SEPA IBAN cannot be refused for your salary.", "In practice you need a local account for the rental guarantee.", "Open the account before you sign a lease."],
+    faq: [
+      ["Can I receive my salary in a foreign bank account?", "Yes, an IBAN from the SEPA area cannot be refused for a salary or for rent. In practice, two things still push people to open a local account: the rental guarantee, which foreign banks generally do not issue, and LuxTrust, which Luxembourg banks often include for their customers."],
+      ["What do I need to open a bank account?", "An identity document, proof of address and, most of the time, your employment contract. Compare price lists before you choose: account fees, cards and transfers vary widely from one bank to another."],
+      ["Do I have to have a Luxembourg bank account?", "Not by law: a European IBAN is enough for salary and rent. In practice, a local account is still needed to issue a rental guarantee, and it often makes LuxTrust free."]
+    ],
+    sources: ["luxembourg.public.lu, living in Luxembourg"],
+    empreinte: "41a47e717f00"
+  },
+  recherche_logement: {
+    fichier: "finding-a-home", titre: "Finding a home to rent", seo: "Finding a flat to rent in Luxembourg", theme: "Housing",
+    resume: "The market is tight: a complete file and a guarantee that is ready to go make the difference.",
+    corps: [
+      "The rental market is tight, especially in the capital and the communes around it. Good homes go within days, and the person chosen is not always the one who pays most: it is often the one whose file is complete and ready to use.",
+      { h: "Prepare your file before you visit" },
+      "Put together a single file in advance: identity documents, employment contract or job offer, last three payslips and bank details. If you already have it, add confirmation that your bank can issue the rental guarantee. This is precisely where foreign applicants get stuck, and what will set you apart.",
+      { h: "Where to look" },
+      "General property websites hold most of the listings, but part of the market moves through estate agents, expat groups and word of mouth among employers. Large companies and institutions often have a relocation service or provider: ask for it, it is frequently part of the hiring package.",
+      { h: "Look beyond the capital" },
+      "Prices drop clearly as you move away from Luxembourg City, but what matters is not distance: it is transport. A commune twenty kilometres away on a railway line can be quicker to reach than a poorly connected one ten kilometres away. Check real timetables from the nearest stop, at the times you will travel, before you decide.",
+      "Finally, plan for the chain of steps: bank account, then guarantee, then signature, then inventory of fixtures. Between the first visit and the keys, it rarely takes less than three to four weeks."
+    ],
+    aRetenir: ["Have a complete file ready before the first visit.", "The bank guarantee is where foreign applicants get stuck.", "Judge a commune by its transport links, not by its distance."],
+    faq: [["How do you find a home in Luxembourg?", "By having your complete file ready before the first visit and, above all, by already being able to provide a bank guarantee. That, more than the rent you offer, is what separates applicants."]],
+    sources: ["Logement.lu, finding a home"],
+    empreinte: "763993951593"
+  },
+  bail: {
+    fichier: "signing-a-lease", titre: "Signing a lease", seo: "Signing a lease in Luxembourg: deposit, agency fees, inventory", theme: "Housing",
+    resume: "Since the reform of 1 August 2024, the deposit is capped at two months' rent and agency fees are shared.",
+    corps: [
+      "The law has become clearly better for tenants. The lease reform in force since 1 August 2024 caps the rental guarantee at two months' rent, down from three, and splits agency fees equally between landlord and tenant, when the tenant used to pay all of them. On a rent of 2,000 euros, the combined saving easily exceeds 3,000 euros when you move in.",
+      { h: "The bank guarantee: a timing trap" },
+      "The guarantee is usually a bank guarantee, which in practice only a Luxembourg bank will issue. A foreign IBAN, even a European one, is generally not enough. And opening an account itself takes time and paperwork. Plan for this chain of steps, or you will lose the home to someone better prepared.",
+      { h: "The inventory decides what happens to your deposit" },
+      "An inventory of fixtures (état des lieux) signed by both parties is compulsory when you move in, as soon as the landlord asks for a guarantee. Compared with the one made when you leave, it decides whether you get your guarantee back two or three years later. Photograph every room, including what looks trivial, and keep the meter readings. Those fifteen minutes can be worth several thousand euros when you leave.",
+      { h: "Read what is forbidden before you buy furniture" },
+      "Many leases forbid drilling and alterations, subletting and pets without the landlord's written consent. Reading them first avoids buying wall-mounted furniture you cannot install. These clauses rarely ban drilling as such: they require written consent, and an email is often enough to get it.",
+      "If you disagree about the rent or charges, write to the landlord first: you can bring the matter to the commune's rent commission (commission des loyers) one month later, and no earlier than six months after the lease began. Other disputes go to the justice of the peace (juge de paix) up to 10,000 euros, and to the district court above that."
+    ],
+    aRetenir: ["Deposit: two months' rent at most since 1 August 2024.", "Agency fees are split equally.", "Photograph the move-in inventory, without exception."],
+    faq: [["How much deposit can a landlord ask for?", "Two months' rent at most since the reform of 1 August 2024, down from three. Agency fees are also split equally between landlord and tenant."]],
+    sources: ["Logement.lu, residential leases", "Guichet.lu, signing a lease", "Guichet.lu, inventory of fixtures", "Guichet.lu, disputes over the rent"],
+    empreinte: "593a0bd6891c"
+  },
+  impots_classes: {
+    fichier: "tax-classes", titre: "Tax classes", seo: "Luxembourg tax classes 1, 1a and 2 explained", theme: "Money and tax",
+    resume: "There are only three classes: 1, 1a and 2. There is no class 1b. On the same income, the gap between class 1 and class 2 is often more than a thousand euros a month.",
+    corps: [
+      "There are three tax classes, and only three: class 1b does not exist, nor do sub-classes such as 1a/1 or 2/2, which disappeared in 2008. Your class weighs more on your take-home pay than many salary negotiations.",
+      "Class 2 applies to spouses and partners who are taxed jointly, with a splitting method that greatly reduces the tax. It also applies, for a transition period of three years, to people whose marriage has ended through death, divorce or separation.",
+      "Class 1a covers three situations, provided class 2 does not apply: widowed people, people who receive a tax reduction for children, and people who were already 64 at the start of the tax year. It uses an intermediate scale whose advantage shrinks as income rises. Note the second case: it is not limited to single parents, it covers anyone who receives the reduction for a child in their household.",
+      "Class 1 is everyone else: people who belong to neither class 1a nor class 2. It is the class of most single people without children, and of a couple when one spouse still lives abroad.",
+      { h: "When both spouses work" },
+      "This is the most common case, and the least understood. A household taxed jointly receives only one main tax card, usually attached to the higher and more stable salary. The second salary gets an additional card, on which the tax office writes a fixed rate: 15% in class 2, 21% in class 1a, 33% in class 1.",
+      "The key point: this rate depends only on the tax class, never on the household's real income. Your employer therefore does not know your spouse's salary and cannot work it out from the rate. They simply apply what the tax office sends them, now electronically.",
+      "The direct result: this flat rate often takes too little, sometimes by several thousand euros a year. The gap shows up in the joint tax return, which recalculates the tax really due on the combined income.",
+      { h: "Do not leave everything to the final settlement" },
+      "Two mechanisms spare you from waiting for the tax return. If too much is withheld, you can ask for a reduced rate: apply in writing, enclosing both spouses' payslips for the last three months. If too little is withheld, a higher rate cannot be written on an additional card: the difference is then collected as quarterly advance payments set by the tax office.",
+      "In other words, the first year is generally settled in one go, then advance payments smooth things out. Plan for that first bill: it is the most common bad surprise for households with two incomes.",
+      { h: "When one spouse does not live in Luxembourg" },
+      "A couple in which one spouse still lives abroad falls into class 1 by default, which is clearly less favourable. You can apply together for joint taxation, provided the resident spouse earns at least 90% of the household's professional income in Luxembourg during the year. Do the maths first: depending on each income, it can be worth several thousand euros a year, one way or the other.",
+      { h: "Two mechanisms that surprise people" },
+      "A contribution to the employment fund (fonds pour l'emploi) is added to the tax: 7%, rising to 9% above 150,000 euros of taxable income in classes 1 and 1a, or 300,000 euros in class 2. Also, foreign income that is exempt in Luxembourg still counts when setting the rate applied to your Luxembourg income: this worldwide average rate often explains the gap between a simulation and your first tax return.",
+      "Finally, check that your tax card (fiche de retenue d'impôt) really exists. It is issued automatically within about thirty working days and sent electronically to your employer: if nothing arrives, contact the RTS office. Without a card, your employer withholds tax as class 1, never below 33%, and the correction comes later.",
+      { h: "The 2027 scale, then a single class in 2028" },
+      "Until 31 December 2026, the scale is the one in force since 2025. From 1 January 2027, the budget law of 18 December 2026 raises the income bands by about 2.5% without changing the rates: in class 1, the untaxed part goes from 13,230 to 13,565 euros a year. On the same salary, tax therefore falls slightly. The simulator on this site knows both scales and applies the one for the year you choose.",
+      "The three classes remain in place throughout 2027. A law of 18 November 2026 replaces them with a single class from 1 January 2028. Couples married before that date can keep the class 2 scale for twenty-five years, or choose individual taxation, permanently."
+    ],
+    aRetenir: ["On a high income, class 2 changes everything.", "No tax card after thirty working days: contact the RTS office.", "Exempt foreign income still affects your rate."],
+    faq: [
+      ["How is tax withheld when both of us work?", "The household's class applies to the first salary and a fixed rate to the second. The rate written on the additional card depends only on the tax class: 15% in class 2, 21% in class 1a, 33% in class 1. It says nothing about the household's income."],
+      ["Why does the tax return often end with a bill?", "Because the flat rate on the second salary often takes too little. The joint return recalculates the tax really due on the combined income. In later years, the tax office smooths the gap through quarterly advance payments."],
+      ["Is there a tax class 1b?", "No. There are only three classes: 1, 1a and 2. Sub-classes such as 1a/1, 1a/2 or 2/3 disappeared in 2008, when the tax reduction for children stopped acting directly on the class."],
+      ["Who is in class 1a?", "Three situations, provided class 2 does not apply: widowed people, people who receive a tax reduction for children, and people who were already 64 at the start of the tax year. The second case is not limited to single parents."],
+      ["Does my tax class change straight away after a divorce or a death?", "No. For a transition period of three years, people who are divorced or separated, or whose spouse has died, stay in class 2. The move to class 1 or 1a comes afterwards, depending on the situation."],
+      ["What is the difference between class 1 and class 2?", "Class 2 applies splitting to couples taxed jointly, which greatly reduces the tax on the same income. On a high income, the gap is often more than a thousand euros a month. The simulator gives the exact figure."]
+    ],
+    sources: ["Luxembourg Inland Revenue (ACD), tax scales", "ACD, tax classes for resident taxpayers", "Legilux, law of 18 December 2026, 2027 budget", "Chamber of Deputies, bill 8800, 2027 scale", "Legilux, law of 18 November 2026, single tax class", "Luxembourg Government, single tax class from 2028"],
+    empreinte: "f937c5c05d04"
+  },
+  ecole: {
+    fichier: "schools", titre: "School for your children", seo: "Schools in Luxembourg: public, European and international", theme: "Family",
+    resume: "Three possible routes, and a choice to prepare well before the move.",
+    corps: [
+      "This is the longest and most constrained step of the whole move, and the one to start first, even before looking for a home. There are three very different routes.",
+      { h: "Public school: free and multilingual" },
+      "Luxembourgish is the language spoken in cycle 1, from the age of four. In cycles 2 to 4, children learn to read and write in German; French starts orally in cycle 2, then in writing in cycle 3. A reform called ALPHA now lets parents choose German or French for learning to read and write. It starts in cycle 1.2 in 2026/2027, reaches cycle 2.1 in 2027/2028 and extends to all primary education by 2032/2033.",
+      "Public schools integrate children who arrive young remarkably well. For a later arrival, however, the language barrier is real and must be weighed honestly, according to the child's age and schooling so far.",
+      { h: "European and international schools" },
+      "European Schools teach by language section and lead to the European Baccalaureate. Children of EU institution staff have priority; other families are admitted if places are available, and pay school fees. There are also six public European schools, free of charge, with English, French or German sections, which are in high demand. Finally, private schools offer the International Baccalaureate or foreign programmes, with substantial fees.",
+      { h: "Plan ahead, and bring the right papers" },
+      "Registering with the commune generally comes before registering at school, and places in the most popular sections sometimes go a year in advance. For a child over four arriving from abroad, book an appointment with the school integration and reception service (Service de l'intégration et de l'accueil scolaires, SIA): it informs and guides pupils up to the age of 22, and the meeting can take place by video call before you even arrive.",
+      "Check that the language section you want has places, not just the school. Before you leave your country, ask the current school for a leaving certificate and the reports of the last few years, which are harder to get once you have left. From the age of twelve, the ministry asks for the reports of the last two years. School starts in mid-September: on 15 September in both 2026 and 2027."
+    ],
+    aRetenir: ["Start with school, even before housing.", "Check the language section, not just the school.", "Get the leaving certificate and school reports before you move."],
+    faq: [["How do I register my child at school?", "Start there, even before housing. Registering with the commune comes before registering at school, and the most popular sections sometimes fill up a year in advance."]],
+    sources: ["Ministry of Education, languages at school", "Ministry of Education, ALPHA reform", "Ministry of Education, registering your child at school", "Guichet.lu, school integration and reception service", "Ministry of Education, international schools", "Ministry of Education, school holidays", "European Schools"],
+    empreinte: "0d870bf97b9b"
+  },
+  transport: {
+    fichier: "public-transport", titre: "Free public transport", seo: "Free public transport in Luxembourg: what is free, what is not", theme: "Getting around",
+    resume: "Free across the country since February 2020, but services vary a lot from one commune to another.",
+    corps: [
+      "Since 29 February 2020, public transport has been free for everyone across the whole country: buses, trams and second-class trains, with no ticket to buy. Cross-border commuters benefit too, but only on the Luxembourg part of their journey. Two things still cost money: first class on trains, and travel beyond the border.",
+      "First class costs 3 euros for two hours, 6 euros a day, 60 euros a month or 500 euros a year. RegioZone cross-border buses cost 3 euros for two hours, 5 euros a day, 40 euros a month or 360 euros a year. Buy the ticket before you board, in the CFL go app or at CFL machines. By train, second class stays free as far as Athus, Audun-le-Tiche and Volmerange-les-Mines.",
+      "Free transport matters more than you might think in a family budget, and can be a good reason not to buy a second car. The service has to be there, though: the network is dense around the capital and along the railway lines, but much thinner in rural areas, where a car is often still essential.",
+      "Before you choose a commune, check the actual timetable from the nearest stop, at the times you will travel, and not only that a line exists. Free park-and-ride sites on the outskirts also let you combine car and train, and avoid parking in the city, which is expensive and limited."
+    ],
+    aRetenir: ["Free across the country in second class, no ticket needed.", "You pay for first class and for travel beyond the border.", "Check the real service before you choose a commune.", "It may save you a second car."],
+    faq: [["Is public transport really free?", "Yes, since February 2020, across the whole country and for everyone, including cross-border commuters on the Luxembourg part of the journey. First class on trains and travel beyond the border still cost money."]],
+    sources: ["mobiliteit.lu, free travel and fares", "mobiliteit.lu, cross-border commuters", "Ministerial regulation of 18 December 2025, public transport fares"],
+    empreinte: "6aa4f4e5f975"
+  },
+  permis: {
+    fichier: "driving-licence", titre: "Driving licence", seo: "Using or exchanging a foreign driving licence in Luxembourg", theme: "Getting around",
+    resume: "A European licence is recognised as long as it is valid, and registering it is optional and free. A licence from another country must be converted within twelve months.",
+    corps: [
+      "A licence issued by a country of the European Economic Area is recognised in Luxembourg as long as it is valid. Registering it is optional, and so is exchanging it, except in three cases: adding a category, a restriction written on the licence, or getting it back after a driving ban or withdrawal. Both are possible after 185 days of residence.",
+      "A licence issued outside the European Economic Area must be converted into a Luxembourg licence. You apply after 185 days of residence and within twelve months of settling here. After that, the foreign licence is no longer valid in Luxembourg and you must pass a theory and practical test.",
+      "Registering your licence with the national road traffic company (Société nationale de circulation automobile, SNCA) still has a practical benefit: if it is lost or stolen, the authorities already have its details and can quickly issue a duplicate. Without it, you must go back to the authority that issued the licence, often from abroad, which can take weeks.",
+      { h: "How to apply" },
+      "Send your application by post to the driving licence department, or hand it in at the Guichet.lu reception desk. It cannot be done by email or through MyGuichet: the only licence procedure available online is booking the theory test.",
+      { l: ["For registration: the form for conversion, exchange or registration, a legible copy of both sides of the licence, and a copy of a valid identity document.", "For an exchange or a conversion, add: an ID photo and a Luxembourg criminal record extract no. 4 (bulletin n° 4) less than three months old.", "For a conversion, also add: a medical certificate and a criminal record extract from your country of origin, both less than three months old. The licence must still be valid."] },
+      "Registration is free. An exchange or a conversion costs 30 euros."
+    ],
+    aRetenir: ["A European licence is recognised as long as it is valid, with no duty to register it.", "Registration is free, by post or at the desk.", "Licence from outside the European Economic Area: conversion is compulsory within twelve months."],
+    faq: [["Is my European driving licence still valid?", "Yes, as long as it has not expired, and you do not have to register it. An exchange is compulsory only in a few cases, such as adding a category. Registration, which is free and possible after 185 days of residence, helps you get a duplicate quickly. A licence issued outside the European Economic Area, however, must be converted within twelve months of settling here."]],
+    sources: ["Guichet.lu, foreign driving licences"],
+    empreinte: "3ff435402a44"
+  },
+  vehicule: {
+    fichier: "registering-a-car", titre: "Registering your car", seo: "Registering a foreign car in Luxembourg, step by step", theme: "Getting around",
+    resume: "A set order, one document to obtain at each step, and six months after your declaration of arrival to finish.",
+    corps: [
+      { l: ["Deadline: 6 months after declaring your arrival at the commune.", "Cost: €50 registration duty (droit de chancellerie), not counting plates and inspection.", "Where: the SNCA, by appointment, with your plates already made."] },
+      { h: "Your situation" },
+      { l: ["My car comes from an EU country: follow the full procedure below.", "I am buying a used car already registered in Luxembourg: the seller gives you both parts of the registration certificate and a document that serves as an invoice. You insure the car, then register it in your name at the SNCA with an appointment, the €50 stamp and a valid roadworthiness test.", "I am buying new from a dealer: the dealer registers it for you. You only need insurance."] },
+      { h: "The five steps" },
+      "In this order: each step gives you a document the next one requires, and the SNCA refuses an incomplete file.",
+      { h: "1. Reserve a number, then have the plates made" },
+      "Choose a number from the current series or a personalised one. As soon as it is confirmed, have the plates made by an approved manufacturer in Luxembourg: you need them at the appointment. Reserve online on MyGuichet.lu, or contact nplaques@snca.lu, (+352) 26 62 64 00. No extra cost for the current series, €200 for a personalised number.",
+      { h: "2. Insure the car" },
+      "You need third-party liability cover from an insurer approved in Luxembourg. The insurance certificate is part of the file, so insurance comes before the appointment.",
+      { h: "3. Pay the registration duty" },
+      "Pay €50 at a counter of the Registration Duties, Estates and VAT Authority (AED) or by bank transfer to AED-GUICHET UNIQUE-TIMBRES, IBAN LU76 0019 5955 4404 7000, BIC BCEELULL. The stamp is also sold at the SNCA, with a €3 fee.",
+      "The transfer reference must carry five items: surname, first name, reason, registration number and chassis number. Many banks cut this field at around fifty characters, so leave out unnecessary words, for example SURNAME FIRSTNAME TIMBRE IMMAT followed by the registration number and the chassis number.",
+      { h: "4. Get the 705 sticker from customs" },
+      "The vignette 705 is required for any vehicle coming from another Member State, even when no VAT is due. You must bring the vehicle itself if it is more than six months old and has done more than 6,000 km. Bring the foreign registration certificate, the invoice or contract of sale, and an identity document.",
+      { l: ["Customs centre Luxembourg-Howald, 1 rue in Bouler (Croix de Gasperich), L-1350 Luxembourg, (+352) 281 84 499", "Guichet Accises Nord, 67 avenue des Alliés, L-9012 Ettelbruck, (+352) 28 18 44 11", "Monday to Friday, 8 am to 5 pm"] },
+      { h: "5. Hand in your file at the SNCA" },
+      "By appointment, at the centre of your choice. First check that your roadworthiness test is still valid under Luxembourg rules. Bring the complete file and the plates. You leave with a registration certificate in your name and a provisional 30-day tax sticker. Customs then bill you for the vehicle tax; the provisional sticker covers the wait.",
+      { l: ["Sandweiler, 11 rue de Luxembourg, L-5230 Sandweiler", "Esch-sur-Alzette, 22 rue Jos Kieffer, L-4176 Esch-sur-Alzette", "Fridhaff, 8 rue Fridhaff, L-9379 Diekirch", "(+352) 26 62 64 00, Monday to Friday, 7.30 am to 4.30 pm"] },
+      { h: "Your file" },
+      "One document decides what your certificate will say: the invoice or the contract of sale. Without it, you are recorded as the holder (titulaire), not as the owner (propriétaire).",
+      { l: ["Form « Demande en obtention d'un certificat d'immatriculation », signed", "Registration duty: the stamp or proof of transfer", "Valid insurance certificate", "705 sticker", "Complete foreign registration certificate: in the EU, it generally has two parts", "European certificate of conformity, if the car was first registered after 1 February 2016", "Valid roadworthiness certificate, if the vehicle needs one", "Invoice or contract of sale", "Identity document. If someone goes for you: a written authorisation and a copy of your identity document", "Luxembourg plates, made before the appointment"] },
+      { h: "What the seller must give you" },
+      "The Luxembourg procedure is the same everywhere. What changes is which documents the seller gives you and what they must do in their own country. If they forget, your file is incomplete, or they keep receiving the fines.",
+      { l: ["France. You receive: the registration certificate (carte grise) crossed out and marked « vendu le », with date, time and signature; the transfer certificate, Cerfa 15776, in two copies; the transfer code; an administrative status certificate less than 15 days old; the roadworthiness test, less than 6 months old, if the car is over 4 years old. The seller declares the transfer online within 15 days, which produces the transfer code.", "Belgium. You receive: both parts of the registration certificate; the certificate of conformity; the compulsory Car-Pass, which records the mileage; the roadworthiness test for sale. The seller keeps the plate, which is personal, and has it cancelled by the DIV.", "Germany. You receive: both parts of the certificate, Zulassungsbescheinigung Teil I and Teil II; the report of the last roadworthiness test. The seller hands in the German plates, or applies for an export plate to drive here, with no prior deregistration."] },
+      { h: "What it costs" },
+      { l: ["Registration duty: €50", "Stamp bought at the SNCA: + €3", "Number from the current series: no extra cost", "Personalised number: + €200", "Transfer of a personalised number: + €24", "Plates: manufacturer's price", "Roadworthiness test in Luxembourg, if needed: €98.50, that is €77 for a car plus a €21.50 administrative fee for an imported vehicle (SNCT, prices at 2 May 2025)", "VAT: 17%, only if the car is new for tax purposes: no more than six months old, or no more than 6,000 km", "Vehicle tax: depends on the car, billed by customs"] },
+      { h: "Special cases" },
+      "The certificate is not in the seller's name. A contract of sale signed by both parties, dated and showing the chassis number, establishes ownership. So does an invoice from a dealer. If the certificate carries someone else's name, ask for the full chain: the contract between the registered person and your seller, then yours. Without any of these, the SNCA records you as the holder, and the certificate states that you are not identified as the owner. You can drive, insure and pay the tax, but resale and disputes become harder.",
+      "A roadworthiness test passed abroad. A certificate from another Member State or Switzerland remains valid, but for the period set by Luxembourg law: first test 4 years after first registration, the next 2 years later, then every year. For example, a car over six years old tested in France more than a year ago must be tested again. The easiest way is to do it in the country of origin before you hand in the file. A Luxembourg centre may refuse a car still on foreign plates: one such refusal was recorded in September 2026.",
+      "Driving before registration. With plates carrying your future number and third-party insurance, you may drive the car to the place of registration, and to a garage or a roadworthiness test."
+    ],
+    aRetenir: ["The order: number and plates, insurance, registration duty, 705 sticker, SNCA.", "Have the plates made before the SNCA appointment.", "The 705 sticker is required even when there is no VAT to pay.", "Without a contract of sale, you are the holder, not the owner.", "Six months after your declaration of arrival."],
+    faq: [
+      ["The registration certificate is not in the seller's name. Is that a problem?", "Not necessarily: a contract of sale settles it. A contract signed by both parties, dated and identifying the car by its chassis number, establishes ownership; when the certificate is in a third person's name, ask for the full chain of contracts, from the registered person to you. Without any proof, the SNCA records you as the holder, but the certificate states that the holder is not identified as the owner."],
+      ["Do I need a new roadworthiness test when I arrive in Luxembourg?", "Not if the foreign test is still valid. A certificate from another Member State or Switzerland remains valid, but for the period set by Luxembourg law: first test four years after first registration, the second two years later, then every year."],
+      ["How long do I have to register a car I bring with me?", "Six months from your declaration of arrival at the commune. Before the SNCA, you need the registration number, Luxembourg insurance and the 705 sticker from customs, which is required even when no VAT is due."],
+      ["How do I register an imported car?", "It depends on your situation. Import: number and plates, insurance, €50 registration duty, 705 sticker from customs, then an appointment at the SNCA with a valid roadworthiness test. Buying from a dealer: they take care of it. Buying from a private seller: it is up to you, with both parts of the certificate."]
+    ],
+    sources: ["Guichet.lu, registering a vehicle when you move", "SNCA, used vehicle registered in the EU", "Customs, issuing the 705 sticker", "Customs, new address in the north", "Guichet.lu, VAT on a vehicle bought in the EU", "Customs, questions about vehicles", "Guichet.lu, buying a vehicle registered in Luxembourg", "Guichet.lu, vehicle conformity", "Guichet.lu, roadworthiness test", "SNCT, price of the roadworthiness test", "France, declaring the transfer of a vehicle", "France, transfer certificate Cerfa 15776", "Belgium, exporting a vehicle", "Belgium, Car-Pass", "Germany, export plate, Berlin service"],
+    empreinte: "44d7137e497b"
+  }
+};
