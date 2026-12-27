@@ -1045,7 +1045,8 @@
    "depuis": "2026-12-27",
    "titre": "Guichet.lu, conclure un contrat de bail",
    "ou": [
-    "fiche/bail"
+    "fiche/bail",
+    "fiche/demenager"
    ],
    "code": 200,
    "vueLe": "2026-12-27",
@@ -1846,12 +1847,17 @@
   "https://logement.public.lu/dam-assets/documents/legislation/lois/bl-loi-modifiee-du-21-09-2006-accessible.pdf": {
    "depuis": "2026-12-27",
    "titre": "Ministère du Logement, loi du 21 septembre 2006 sur le bail à usage d'habitation, texte à jour",
-   "ou": [
-    "fiche/demenager"
-   ],
+   "ou": [],
    "code": 200,
    "vueLe": "2026-12-27",
    "empreinte": "b0d659e511b2"
+  },
+  "https://logement.public.lu/dam-assets/documents/legislation/lois/bl-loi-modifiee-du-21-09-2006.pdf": {
+   "depuis": "2026-12-27",
+   "titre": "Ministère du Logement, loi du 21 septembre 2006 sur le bail à usage d'habitation, texte à jour",
+   "ou": [
+    "fiche/demenager"
+   ]
   },
   "https://logement.public.lu/fr/locataire/bail-loyer.html": {
    "depuis": "2026-12-27",
