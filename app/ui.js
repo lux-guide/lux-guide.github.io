@@ -4982,10 +4982,10 @@
     if (window.L) return cb();
     var css = el("link");
     css.rel = "stylesheet";
-    css.href = "https://unpkg.com/leaflet@1.9.4/dist/leaflet.css";
+    css.href = "assets/leaflet/leaflet.css";
     document.head.appendChild(css);
     var s = el("script");
-    s.src = "https://unpkg.com/leaflet@1.9.4/dist/leaflet.js";
+    s.src = "assets/leaflet/leaflet.js";
     s.onload = cb;
     s.onerror = function () {
       statsCarteMessage("La bibliothèque de carte n'a pas pu être chargée (accès réseau requis).");

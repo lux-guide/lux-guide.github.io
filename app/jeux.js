@@ -19,8 +19,8 @@
 
   var PANEL = "panel-jeux";
   var RELEVE = "26 octobre 2026";
-  var LEAFLET_CSS = "https://unpkg.com/leaflet@1.9.4/dist/leaflet.css";
-  var LEAFLET_JS = "https://unpkg.com/leaflet@1.9.4/dist/leaflet.js";
+  var LEAFLET_CSS = "assets/leaflet/leaflet.css";
+  var LEAFLET_JS = "assets/leaflet/leaflet.js";
 
   // min et max en années révolues, max null = pas de limite affichée.
   // Un lieu entre dans une tranche dès qu'il la recoupe, même en partie.

@@ -28,7 +28,7 @@
   // pays, elle tient aussi ce qu'on y fait une fois installé. Une famille de
   // plus pour une seule entrée aurait allongé la barre sans rien ranger.
   var FAMILLES = [
-    { id: "guide", libelle: "Guide d'installation", items: [
+    { id: "guide", libelle: "Guide d'installation", court: "Guide", items: [
       { panneau: "fiches", nom: "Fiches pratiques", aide: "Chaque fiche est autonome, avec ses sources officielles" },
       { panneau: "parcours", nom: "Parcours d'installation", aide: "Les démarches dans l'ordre, celles qui conditionnent les autres d'abord" },
       { panneau: "faq", nom: "Questions et réponses", aide: "Toutes les questions recensées, chaque réponse adossée à une fiche" },
@@ -80,6 +80,21 @@
     '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true">' +
     '<circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg>';
 
+  // Sur telephone, la barre passe en bas de l'ecran, sous le pouce, et chaque
+  // entree porte un dessin et un mot court (entete.css). Ailleurs, ni l'un ni
+  // l'autre ne s'affichent.
+  function dessin(d) {
+    return '<svg class="onglet-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true">' + d + "</svg>";
+  }
+  var DESSINS = {
+    accueil: dessin('<path d="M4 11 12 4.5 20 11v8.5h-5.5V14h-5v5.5H4z"/>'),
+    guide: dessin('<path d="M5 4.5h11l3 3v12H5z"/><path d="M8.5 11h7M8.5 14.5h7M8.5 7.8h3.5"/>'),
+    budget: dessin('<path d="M17.5 6.5A7 7 0 1 0 17.5 17.5"/><path d="M4 10.5h9M4 13.5h8"/>'),
+    lieu: dessin('<path d="M12 20.5s6.5-5.9 6.5-11a6.5 6.5 0 0 0-13 0c0 5.1 6.5 11 6.5 11z"/><circle cx="12" cy="9.5" r="2.3"/>'),
+    question: dessin('<path d="M4.5 5h15v11h-8l-4 3.5V16h-3z"/><path d="M9 10.5h6"/>')
+  };
+  function mot(long, court) { return '<span class="lg">' + esc(long) + '</span><span class="ct" aria-hidden="true">' + esc(court) + "</span>"; }
+
   var entete = document.getElementById("entete");
   if (!entete) return;
   var racine = entete.getAttribute("data-racine") || "";
@@ -122,7 +137,7 @@
   function famille(f) {
     var actif = f.items.some(function (it) { return it.rubrique && it.rubrique === courant; });
     return '<div class="grp"><button class="grp-btn' + (actif ? " actif" : "") + '" id="grp-' + f.id +
-      '" aria-haspopup="true" aria-expanded="false" aria-controls="menu-' + f.id + '">' + esc(f.libelle) +
+      '" aria-haspopup="true" aria-expanded="false" aria-controls="menu-' + f.id + '" aria-label="' + esc(f.libelle) + '">' + DESSINS[f.id] + mot(f.libelle, f.court || f.libelle) +
       '<span class="chev" aria-hidden="true"></span></button>' +
       '<div class="menu" id="menu-' + f.id + '" role="menu" aria-labelledby="grp-' + f.id + '" hidden>' +
       f.items.map(item).join("") + "</div></div>";
@@ -138,19 +153,18 @@
 
   h += '<nav class="tabs" id="' + (guide ? "tabs" : "entete-tabs") + '" aria-label="Sections du guide">';
   h += guide
-    ? '<button id="tab-accueil" data-panel="accueil" aria-controls="panel-accueil">Accueil</button>'
-    : '<a class="entree" href="' + esc(racine) + '">Accueil</a>';
+    ? '<button id="tab-accueil" data-panel="accueil" aria-controls="panel-accueil">' + DESSINS.accueil + "Accueil</button>"
+    : '<a class="entree" href="' + esc(racine) + '">' + DESSINS.accueil + "Accueil</a>";
   h += FAMILLES.map(famille).join("");
+  var QUESTION = DESSINS.question + '<span class="tab-pt" aria-hidden="true"></span>' + mot("Une question ?", "Question");
   // L'assistant : celui du guide, ou celui de la rubrique quand elle a le sien.
   // Il est au meme endroit sur toutes les pages, et repond sur ce qu'on lit.
   if (guide) {
-    h += '<button id="tab-assistant" data-panel="assistant" aria-controls="panel-assistant" class="tab-assistant">' +
-      '<span class="tab-pt" aria-hidden="true"></span>Une question ?</button>';
+    h += '<button id="tab-assistant" data-panel="assistant" aria-controls="panel-assistant" class="tab-assistant" aria-label="Une question ?">' + QUESTION + "</button>";
   } else if (volet) {
-    h += '<button id="assistant-btn" class="tab-assistant" aria-expanded="false" aria-controls="' + esc(volet) + '">' +
-      '<span class="tab-pt" aria-hidden="true"></span>Une question ?</button>';
+    h += '<button id="assistant-btn" class="tab-assistant" aria-expanded="false" aria-label="Une question ?" aria-controls="' + esc(volet) + '">' + QUESTION + "</button>";
   } else {
-    h += '<a class="entree tab-assistant" href="' + esc(racine) + '#assistant"><span class="tab-pt" aria-hidden="true"></span>Une question ?</a>';
+    h += '<a class="entree tab-assistant" href="' + esc(racine) + '#assistant" aria-label="Une question ?">' + QUESTION + "</a>";
   }
   h += "</nav>";
 
@@ -220,6 +234,8 @@
     nav.setAttribute("data-defile", g && d ? "deux" : (g ? "gauche" : "droite"));
   }
 
+  function enBas() { return !!(window.matchMedia && window.matchMedia("(max-width: 879px)").matches); }
+
   function menuDe(b) { return document.getElementById(b.getAttribute("aria-controls")); }
 
   function fermerMenus(sauf) {
@@ -235,6 +251,8 @@
   // un menu pose dedans y serait coupe. On le colle sous son bouton, sans le
   // laisser sortir de l'ecran par la droite.
   function placerMenu(b, m) {
+    // En bas de l'ecran, c'est la feuille de style qui pose le menu.
+    if (enBas()) { m.style.top = m.style.left = ""; return; }
     var r = b.getBoundingClientRect();
     m.style.top = Math.round(r.bottom + 7) + "px";
     m.style.left = "0px";
@@ -296,7 +314,13 @@
     fermerMenus();
   });
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") fermerMenus(); });
-  window.addEventListener("resize", function () { fermerMenus(); majDefilement(); });
+  // Seule la largeur compte : sur telephone, la barre d'adresse qui se replie
+  // change la hauteur et refermait le menu qu'on venait d'ouvrir.
+  var largeur = window.innerWidth;
+  window.addEventListener("resize", function () {
+    if (window.innerWidth !== largeur) { largeur = window.innerWidth; fermerMenus(); }
+    majDefilement();
+  });
 
   // Le defilement de la page ne ferme pas les menus : l'en-tete reste en haut,
   // le menu sous son bouton. Seul le defilement horizontal de la bande les

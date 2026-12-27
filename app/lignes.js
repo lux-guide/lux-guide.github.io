@@ -13,8 +13,8 @@
 
   var PANEL = "panel-lignes";
   var KB = "lignes/lignes_kb.js?v=3";
-  var LEAFLET_CSS = "https://unpkg.com/leaflet@1.9.4/dist/leaflet.css";
-  var LEAFLET_JS = "https://unpkg.com/leaflet@1.9.4/dist/leaflet.js";
+  var LEAFLET_CSS = "assets/leaflet/leaflet.css";
+  var LEAFLET_JS = "assets/leaflet/leaflet.js";
 
   var demarre = false, map = null, cur = null, masquees = {};
   var couchesLignes = {}, coucheArrets = null, coucheDest = null, coucheLog = null;
