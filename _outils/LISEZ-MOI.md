@@ -138,3 +138,13 @@ Des journaux, on ne donne que le lien : leur texte leur appartient.
 
 `app/echeances.js` tient les délais (`REGLES`) : `e` l'événement, `quand` le délai en clair, `d` le calcul, `s` la page
 officielle lue. Un délai qui change dans une fiche se change aussi là, et dans `app/lettres.js` s'il concerne une lettre.
+
+## Les questions des gens : l'assistant répond-il juste ?
+
+`node _outils/questions.js` pose à l'assistant une trentaine de questions écrites comme on les
+dit, et vérifie la fiche ouverte. Trois d'entre elles n'ont pas de réponse dans le guide :
+l'assistant doit alors le dire. À relancer après toute modification de `app/kb.js` ou de
+`app/chat.js`, et à compléter dès qu'une question réelle reçoit une réponse à côté.
+
+Une question de la base peut porter un champ `mots` : des synonymes que la recherche lit, et
+que personne ne voit.
