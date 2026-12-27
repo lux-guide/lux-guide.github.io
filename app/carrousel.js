@@ -1,14 +1,14 @@
-// Accueil : ce que fait le site, en six vues à la place de la seule carte.
+// Accueil : six messages qui défilent, un par chose que le site sait faire.
 //
-// La première vue est la carte (app/accueil.js). Les cinq autres sont des
-// aperçus : une photo, quatre lignes vraies, un lien vers l'outil. Aucun chiffre
-// n'est écrit ici, tous viennent des mêmes bases que les outils : un montant
-// corrigé là-bas l'est aussi sur l'accueil.
+// Le titre, le texte, le bouton et l'aperçu de droite changent ensemble : une
+// photo qui change seule ne dit rien de plus. La recherche, elle, ne bouge pas,
+// on peut taper pendant que le reste défile. Le premier aperçu est la carte
+// (app/accueil.js) ; les autres sont une photo et quatre lignes vraies, lues dans
+// les bases des outils : un montant corrigé là-bas l'est aussi ici.
 //
-// Le défilement fait un seul tour, puis revient à la carte et s'arrête : assez
-// pour montrer qu'il y a autre chose, sans bouger pendant toute la lecture. Il
-// attend sous la souris, au focus, hors de l'écran ; un choix ou un balayage du
-// doigt l'arrête. Qui a demandé moins d'animations n'en a pas.
+// Le défilement tourne tant qu'on le laisse. Il attend quand la souris est sur
+// l'aperçu, au focus, hors de l'écran ; un choix, un balayage ou une recherche
+// l'arrête, et un bouton aussi. Qui a demandé moins d'animations n'en a pas.
 
 (function () {
   "use strict";
@@ -17,6 +17,7 @@
   if (!boite) return;
   var piste = boite.querySelector(".car-piste"), vues = [].slice.call(piste.children);
   var nav = boite.querySelector(".car-nav"), onglets = [].slice.call(nav.querySelectorAll("[data-vue]"));
+  var dits = [].slice.call(boite.querySelectorAll(".car-dit"));
   var lecture = nav.querySelector(".car-lecture"), ici = 0;
   var calme = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -82,6 +83,8 @@
     onglets.forEach(function (o, k) { if (k === i) o.setAttribute("aria-current", "true"); else o.removeAttribute("aria-current"); });
     // Une vue hors cadre ne se tabule pas et ne se lit pas.
     vues.forEach(function (v, k) { v.inert = k !== i; });
+    // Le message sort du côté d'où l'on vient, comme l'aperçu.
+    dits.forEach(function (d, k) { d.classList.toggle("ici", k === i); d.classList.toggle("avant", k < i); });
     photo(i); photo(i + 1);
   }
   function aller(i, sec) {
@@ -105,18 +108,27 @@
   // fait avancer : ce que l'on voit et ce qui se passe ne peuvent pas diverger.
   function jouer(oui) {
     boite.classList.toggle("joue", oui);
-    lecture.setAttribute("aria-label", oui ? "Arrêter le défilement" : "Faire défiler les vues");
+    lecture.setAttribute("aria-label", oui ? "Arrêter le défilement" : "Faire défiler les messages");
     lecture.title = lecture.getAttribute("aria-label");
   }
   nav.addEventListener("animationend", function (e) {
     if (e.animationName !== "car-avance") return;
-    var fini = ici === vues.length - 1;
-    aller(fini ? 0 : ici + 1);
-    if (fini) jouer(false);
+    aller((ici + 1) % vues.length);
   });
   onglets.forEach(function (o, i) { o.addEventListener("click", function () { jouer(false); aller(i); }); });
   lecture.addEventListener("click", function () { jouer(!boite.classList.contains("joue")); });
   piste.addEventListener("touchstart", function () { jouer(false); }, { passive: true });
+  piste.addEventListener("pointerenter", function (e) { if (e.pointerType === "mouse") boite.classList.add("attend"); });
+  piste.addEventListener("pointerleave", function () { boite.classList.remove("attend"); });
+  // Le message se balaie aussi : au doigt, c'est lui qu'on a sous le pouce.
+  var bloc = boite.querySelector(".car-dits"), x0 = null, y0 = 0;
+  bloc.addEventListener("touchstart", function (e) { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+  bloc.addEventListener("touchend", function (e) {
+    var dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0, i = ici + (dx < 0 ? 1 : -1);
+    if (Math.abs(dx) < 45 || Math.abs(dx) < 1.5 * Math.abs(dy)) return;
+    jouer(false);
+    if (vues[i]) aller(i);
+  }, { passive: true });
   piste.addEventListener("wheel", function (e) { if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) jouer(false); }, { passive: true });
 
   // Une commune tapée dans la recherche s'allume sur la carte : il faut la voir.
@@ -132,7 +144,7 @@
   else {
     if ("IntersectionObserver" in window) new IntersectionObserver(function (l) {
       boite.classList.toggle("loin", !l[l.length - 1].isIntersecting);
-    }, { threshold: .4 }).observe(piste);
+    }, { threshold: .3 }).observe(boite);
     // Après le chargement : la carte finit d'abord de se remplir.
     if (document.readyState === "complete") jouer(true);
     else window.addEventListener("load", function () { jouer(true); });

@@ -26,12 +26,24 @@
 
 .acc-haut {
   display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.04fr);
-  gap: 0 clamp(24px, 4vw, 64px); align-items: center;
+  gap: 0 clamp(24px, 4vw, 64px); align-items: center; overflow-x: clip;
 }
 .acc-dire { position: relative; z-index: 2; }
-.acc-dire h1 { font-size: clamp(46px, 6.1vw, 82px); line-height: .98; letter-spacing: -.022em; margin: 0 0 22px; text-wrap: balance; }
-.acc-dire h1 em { display: block; color: var(--accent); }
-.acc-dire > p { margin: 0 0 28px; font-size: 18px; line-height: 1.6; max-width: 46ch; }
+/* Les six messages occupent la même case : la place est celle du plus long, la
+   recherche dessous ne bouge pas quand le message change. */
+.car-dits { display: grid; overflow: hidden; margin-bottom: 26px; }
+.car-dit {
+  grid-area: 1 / 1; display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-end;
+  visibility: hidden; opacity: 0; transform: translateX(64px);
+  transition: opacity .3s, transform .55s cubic-bezier(.2, .7, .2, 1), visibility 0s .3s;
+}
+.car-dit.avant { transform: translateX(-64px); }
+.car-dit.ici { visibility: visible; opacity: 1; transform: none; transition-delay: .12s, .08s, 0s; }
+.car-dit :is(h1, h2) { font-size: clamp(42px, 5.3vw, 72px); line-height: 1; letter-spacing: -.022em; margin: 0 0 18px; text-wrap: balance; }
+.car-dit em { display: block; color: var(--accent); }
+.car-dit > p { margin: 0 0 20px; font-size: 18px; line-height: 1.55; max-width: 46ch; }
+.car-agir { display: inline-flex; align-items: center; gap: 9px; min-height: 50px; padding: 0 24px; border-radius: 13px; font-size: 16.5px; text-decoration: none; }
+.car-agir::after { content: "\2192"; }
 
 /* Un seul cadre pour le champ et son bouton : deux formes côte à côte faisaient
    deux objets pour un seul geste. */
@@ -162,16 +174,16 @@
 
 /* ---------- Le carrousel ---------- */
 
-.car-nav { display: flex; align-items: stretch; gap: 8px; margin-bottom: 14px; }
-.car-nav button { min-height: 44px; border: 0; background: none; cursor: pointer; color: var(--muted); font: 550 14px/1.2 var(--sans); }
-.car-nav [data-vue] { position: relative; flex: 1 1 auto; padding: 0 2px; white-space: nowrap; transition: color .15s; }
+.car-nav { grid-column: 1 / -1; display: flex; align-items: stretch; gap: 14px; margin-bottom: 20px; }
+.car-nav button { min-height: 44px; border: 0; background: none; cursor: pointer; color: var(--muted); font: 550 15px/1.2 var(--sans); }
+.car-nav [data-vue] { position: relative; flex: 1 1 0; padding: 0 2px; text-align: left; white-space: nowrap; transition: color .15s; }
 .car-nav [data-vue]:hover, .car-nav [aria-current] { color: var(--accent); }
 .car-nav [data-vue]::before, .car-nav [data-vue]::after { content: ""; position: absolute; left: 0; right: 0; bottom: 4px; height: 3px; border-radius: 3px; background: var(--border); }
 .car-nav [data-vue]::after { background: var(--accent); transform: scaleX(0); transform-origin: left; }
 .car-nav [aria-current]::after { transform: none; }
 /* La fin de cette animation fait passer à la vue suivante. */
-.joue .car-nav [aria-current]::after { animation: car-avance 6s linear both; }
-.joue:hover .car-nav [aria-current]::after, .joue:focus-within .car-nav [aria-current]::after, .joue.loin .car-nav [aria-current]::after { animation-play-state: paused; }
+.joue .car-nav [aria-current]::after { animation: car-avance 7s linear both; }
+.joue.attend .car-nav [aria-current]::after, .joue:focus-within .car-nav [aria-current]::after, .joue.loin .car-nav [aria-current]::after { animation-play-state: paused; }
 @keyframes car-avance { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 .car-lecture { flex: none; display: grid; place-items: center; width: 44px; margin-right: -12px; padding: 0; }
 .car-lecture:hover { color: var(--accent); }
@@ -191,9 +203,9 @@ article.car-vue::before { content: ""; position: absolute; z-index: -1; inset: 0
 article.car-vue { z-index: 0; }
 .car-vue img { display: block; flex: 1 1 0; min-height: 120px; width: 100%; height: 0; object-fit: cover; border-radius: 22px 22px 0 0; background: var(--surface-2); }
 article.car-vue > :not(img) { margin-left: 28px; margin-right: 28px; }
-.car-vue h2 { margin-top: 22px; margin-bottom: 4px; font-size: clamp(27px, 2.6vw, 34px); line-height: 1.08; }
+article.car-vue > .car-titre { margin-top: 18px; font-weight: 600; color: var(--text); }
 article.car-vue > p { margin-top: 0; margin-bottom: 0; font-size: 15.5px; line-height: 1.5; color: var(--text-2); }
-.car-vue ul { list-style: none; margin-top: 10px; margin-bottom: 0; padding: 0; }
+.car-vue ul { list-style: none; margin-top: 6px; margin-bottom: 14px; padding: 0; }
 .car-vue li + li { border-top: 1px solid var(--border-fort); }
 .car-vue li a, .car-vue li button {
   display: flex; align-items: center; justify-content: space-between; gap: 16px; width: 100%; min-height: 46px; padding: 5px 0; box-sizing: border-box;
@@ -202,10 +214,8 @@ article.car-vue > p { margin-top: 0; margin-bottom: 0; font-size: 15.5px; line-h
 .car-vue li small { display: block; font-size: 13px; font-weight: 400; color: var(--text-2); }
 .car-vue li b { flex: none; font-family: var(--serif); font-weight: 400; font-size: 23px; line-height: 1; color: var(--accent); white-space: nowrap; }
 .car-vue li a:hover span, .car-vue li button:hover span { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
-article.car-vue > .car-note { margin-top: 6px; font-size: 12.5px; }
-.car-suite { display: inline-flex; align-self: flex-start; align-items: center; gap: 7px; min-height: 44px; margin-top: 6px; margin-bottom: 14px; font-size: 15.5px; font-weight: 600; text-decoration: none; }
-.car-suite::after { content: "\2192"; }
-.car-suite:hover { text-decoration: underline; }
+article.car-vue > .car-note { margin: -4px 28px 16px; font-size: 12.5px; }
+@media (prefers-reduced-motion: reduce) { .car-dit { transform: none; transition: none; } }
 
 /* ---------- Ce que contient le site ---------- */
 
@@ -281,7 +291,7 @@ article.car-vue > .car-note { margin-top: 6px; font-size: 12.5px; }
 
 @media (min-width: 900px) and (max-height: 860px) {
   /* Un portable : la carte et sa légende tiennent dans la hauteur. */
-  .pays-scene { max-width: min(660px, calc(100vh - 290px)); }
+  .pays-scene { max-width: min(660px, calc(100vh - 300px)); }
   #panel-accueil { padding-top: 14px; }
 }
 @media (max-width: 1040px) {
@@ -297,9 +307,6 @@ article.car-vue > .car-note { margin-top: 6px; font-size: 12.5px; }
   .hero-ask .btn { padding: 0 18px; }
   .pays-nom b { font-size: 18px; }
   .pays-nom { font-size: 12px; }
-  .car-nav { gap: 5px; }
-  .car-nav button { font-size: 12px; }
-  .car-lecture { width: 30px; margin-right: -8px; }
   .car-vue li small { font-size: 12px; }
   article.car-vue > :not(img) { margin-left: 20px; margin-right: 20px; }
 }
@@ -307,11 +314,11 @@ article.car-vue > .car-note { margin-top: 6px; font-size: 12.5px; }
   .acc-haut { display: block; }
   #panel-accueil { padding-top: 20px; }
   /* Deux lignes de titre, pas quatre : la promesse tient sur la sienne. */
-  .acc-dire h1 { font-size: clamp(36px, 11.4vw, 64px); line-height: 1; margin-bottom: 10px; white-space: nowrap; }
-  .acc-dire h1 em { font-size: .73em; line-height: 1.15; }
-  .acc-dire > p { font-size: 16px; line-height: 1.45; margin-bottom: 14px; }
-  .acc-dire > p span { display: none; }
-  .acc-dire > p::first-letter { text-transform: uppercase; }
+  .car-dit :is(h1, h2) { font-size: clamp(32px, 10.4vw, 60px); line-height: 1; margin-bottom: 10px; white-space: nowrap; }
+  .car-dit em { font-size: .78em; line-height: 1.15; }
+  .car-dit > p { font-size: 16px; line-height: 1.42; margin-bottom: 12px; }
+  .car-agir { min-height: 46px; padding: 0 18px; font-size: 15.5px; }
+  .car-dits { margin-bottom: 14px; }
   .acc-dire #ask-chips { margin-top: 6px; gap: 0 18px; }
   /* Une seule ligne de sujets : la carte doit se voir dès l'ouverture. */
   .acc-dire #ask-chips .chip:nth-child(3), .acc-dire #ask-chips .chip:nth-child(6) { display: none; }
@@ -321,16 +328,21 @@ article.car-vue > .car-note { margin-top: 6px; font-size: 12.5px; }
   .pays-large { display: none; }
   .pays-scene { max-width: 350px; }
   .car-piste { --bord: 16px; }
-  .car-nav { gap: 6px; margin-bottom: 8px; }
-  .car-nav button { font-size: 12.5px; }
-  .car-lecture { width: 32px; margin-right: -8px; }
+  /* Six mots ne tiennent pas : chacun devient un trait, son nom reste lu. */
+  .car-nav { gap: 6px; margin: -12px 0 6px; }
+  .car-nav [data-vue] { font-size: 0; }
+  .car-nav [data-vue]::before, .car-nav [data-vue]::after { bottom: 20px; height: 4px; }
+  .car-lecture { width: 36px; margin-right: -10px; }
   article.car-vue > :not(img) { margin-left: 18px; margin-right: 18px; }
-  .car-vue h2 { margin-top: 14px; font-size: 25px; }
+  article.car-vue > .car-titre { margin-top: 14px; }
+  /* Une photo basse : ce sont les chiffres qu'il faut voir sans défiler. */
+  article.car-vue { align-self: flex-start; }
+  .car-vue img { flex: none; height: 120px; }
+  article.car-vue > .car-note { margin-left: 18px; margin-right: 18px; }
   article.car-vue > p { font-size: 14.5px; line-height: 1.4; }
   .car-vue li a, .car-vue li button { min-height: 44px; font-size: 14.5px; }
   .car-vue li small { font-size: 12px; }
   .car-vue li b { font-size: 20px; }
-  .car-suite { margin-bottom: 6px; }
   .acc-contenu { margin-top: 52px; }
   .acc-fam { padding-top: 24px; }
   .acc-fam-tete { flex-wrap: wrap; gap: 2px 12px; margin-bottom: 14px; }
@@ -345,9 +357,6 @@ article.car-vue > .car-note { margin-top: 6px; font-size: 12.5px; }
   .acc-pied { grid-template-columns: 1fr; margin-top: 48px; }
 }
 @media (max-width: 360px) {
-  .car-nav { gap: 4px; }
-  .car-nav button { font-size: 11px; }
-  .car-lecture { width: 26px; }
   .hero-ask .btn { padding: 0 11px; font-size: 14.5px; }
   .hero-ask input, .hero-ask input:focus { padding: 0 4px 0 10px; }
   .acc-dire #ask-chips .chip:nth-child(5) { display: none; }
