@@ -143,13 +143,16 @@ window.CHAT = (function () {
     if (!termes.length) return null;
     var best = null, bestScore = 0;
     window.KB.faq.forEach(function (item) {
-      var hay = normaliser(item.q + " " + item.a);
-      var s = 0;
-      termes.forEach(function (t) { if (hay.indexOf(t) !== -1) s += 1; });
-      s = s / Math.max(1, termes.length);
-      if (s > bestScore) { bestScore = s; best = item; }
+      // Un mot dans la question compte double : « permis etranger » tombait sur
+      // le controle technique, dont la reponse cite les memes mots en passant.
+      var titre = normaliser(item.q), corps = normaliser(item.a), s = 0, vus = 0;
+      termes.forEach(function (t) {
+        if (titre.indexOf(t) !== -1) { s += 2; vus++; }
+        else if (corps.indexOf(t) !== -1) { s += 1; vus++; }
+      });
+      if (vus / termes.length >= 0.5 && s > bestScore) { bestScore = s; best = item; }
     });
-    return bestScore >= 0.5 ? best : null;
+    return best;
   }
 
   // Petites phrases de conversation, pour que l'echange reste naturel.
@@ -189,7 +192,10 @@ window.CHAT = (function () {
         var n = normaliser(ph), s = 0;
         termes.forEach(function (t) { if (n.indexOf(t) !== -1) s += 1; });
         // A egalite, la premiere : la fiche pose ses regles avant ses cas particuliers.
-        if (s && (!mieux || s > mieux.s)) mieux = { s: s, texte: phrases.slice(i).join(" ") };
+        if (!s || (mieux && s <= mieux.s)) return;
+        // « Il integre bien les enfants » ne se comprend pas sans la phrase d'avant.
+        var de = i && /^\s*(Il|Elle|Ils|Elles|Ce|Cet|Cette|Ces|Celui|Celle|Pour|Mais|Or|Ainsi|En revanche|Dans ce)\b/.test(ph) ? i - 1 : i;
+        mieux = { s: s, texte: phrases.slice(de).map(function (x) { return x.trim(); }).join(" ") };
       });
     });
     return mieux ? mieux.texte : paras.join(" ");
@@ -243,7 +249,9 @@ window.CHAT = (function () {
     }
 
     var parts = [];
-    if (faq) parts.push(faq.a);
+    // La question retrouvee est montree : la reponse est ecrite pour elle, et le
+    // visiteur juge lui-meme si elle ressemble a la sienne.
+    if (faq) parts.push("Question la plus proche : « " + faq.q + " »\n" + faq.a);
 
     var principale = pertinent ? hits[0].fiche : null;
     if (principale && (!faq || faq.fiche !== principale.id)) {
