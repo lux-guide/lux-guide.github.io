@@ -74,11 +74,11 @@ function tete(o) {
     '<link rel="stylesheet" href="../' + v("app/styles.css") + '">\n<link rel="stylesheet" href="../' + v("app/entete.css") + '">\n' +
     '<link rel="stylesheet" href="../fiches/page.css?v=1">\n' +
     '<script type="application/ld+json">' + JSON.stringify(o.ld).replace(/</g, "\\u003c") + "</script>\n" +
-    '<script src="../app/mesure.js" defer></script>\n</head>\n<body>\n\n' +
+    '<script src="../' + v("app/mesure.js") + '" defer></script>\n</head>\n<body>\n\n' +
     '<header class="top" id="entete" data-racine="../"></header>\n<script src="../' + v("app/entete.js") + '"></script>\n\n';
 }
 var PIED = '\n<footer class="fp-pied"><p>Guide indépendant, sans lien avec l\'État luxembourgeois. Seules les pages officielles citées en source font foi.</p>\n' +
-  '<p><a href="../">Accueil</a> <a href="../fiches/">Toutes les fiches</a> <a href="../communes/">Toutes les communes</a> <a href="../#donnees">Données publiques</a></p></footer>\n\n' +
+  '<p><a href="../">Accueil</a> <a href="../fiches/">Toutes les fiches</a> <a href="../communes/">Toutes les communes</a> <a href="../#donnees">Données publiques</a> <a href="#" data-cookies>Cookies</a></p></footer>\n\n' +
   '<script src="../' + v("app/palette.js") + '"></script>\n</body>\n</html>\n';
 
 function fil(etapes) {
