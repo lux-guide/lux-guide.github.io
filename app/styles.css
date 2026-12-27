@@ -510,8 +510,9 @@ details.e-autres summary { cursor: pointer; color: var(--accent); font-weight: 6
 
 /* ---------- Assistant ---------- */
 
-.chat-wrap { display: flex; flex-direction: column; height: min(72vh, 660px); padding: 0; overflow: hidden; }
-.chat-log { flex: 1; overflow-y: auto; padding: 24px; display: flex; flex-direction: column; gap: 15px; }
+/* .card devant : sinon la marge des cartes sur telephone s'ajoutait a celle des messages. */
+.card.chat-wrap { display: flex; flex-direction: column; height: min(72vh, 660px); padding: 0; overflow: hidden; }
+.chat-log { flex: 1; overflow-y: auto; padding: 16px; display: flex; flex-direction: column; gap: 15px; }
 .msg {
   max-width: 74%; padding: 14px 18px; border-radius: 19px;
   white-space: pre-wrap; font-size: 15px; line-height: 1.62;
@@ -660,6 +661,9 @@ details.e-autres summary { cursor: pointer; color: var(--accent); font-weight: 6
 
 @media (max-width: 720px) {
   .msg { max-width: 92%; }
+  .chat-wrap .msg.bot { max-width: 100%; }
+  .chat-wrap .chat-log { padding: 12px; }
+  .chat-wrap .chat-bar { padding: 12px; }
   .hero { min-height: 500px; border-radius: 0 0 var(--r-m) var(--r-m); }
   .hero-in { padding: 60px 24px 34px; }
   .hero-stats { gap: 26px; }

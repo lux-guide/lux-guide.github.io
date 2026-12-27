@@ -254,6 +254,16 @@ window.CHAT = (function () {
     if (faq) parts.push("Question la plus proche : « " + faq.q + " »\n" + faq.a);
 
     var principale = pertinent ? hits[0].fiche : null;
+    // La question retrouvee renvoie a sa propre fiche : c'est elle qui porte ses
+    // sources, pas la fiche la mieux notee, qui peut parler d'autre chose.
+    if (faq) {
+      var sienne = window.KB.fiches.filter(function (f) { return f.id === faq.fiche; })[0];
+      if (sienne) {
+        principale = sienne;
+        hits = [{ fiche: sienne }].concat(hits.filter(function (h) { return h.fiche !== sienne && h.score >= 5; }));
+        pertinent = true;
+      }
+    }
     if (principale && (!faq || faq.fiche !== principale.id)) {
       // Le corps peut contenir des sous-titres { h: ... } : on ne garde que les paragraphes.
       // Reponse courte : l'essentiel tient dans une bulle, la fiche donne le detail.
@@ -266,7 +276,7 @@ window.CHAT = (function () {
     }
 
     var srcs = [];
-    if (principale && principale.sources) srcs = principale.sources.slice();
+    if (principale && principale.sources) srcs = principale.sources.slice(0, 4); // les autres sont sur la fiche, ouverte par le bouton
 
     var r = {
       texte: parts.join("\n\n"),
