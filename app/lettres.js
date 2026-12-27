@@ -19,6 +19,8 @@
     bail: { t: "Guichet.lu, résilier ou céder un bail (page lue le 27 décembre 2026)", u: G + "logement/location/contrat-litige/resiliation-bail.html" },
     loi: { t: "Loi modifiée du 21 septembre 2006 sur le bail à usage d'habitation (texte lu le 27 décembre 2026)", u: "https://logement.public.lu/dam-assets/documents/legislation/lois/bl-loi-modifiee-du-21-09-2006.pdf" },
     loyers: { t: "Guichet.lu, litige sur le loyer ou les charges (page lue le 27 décembre 2026)", u: G + "logement/location/contrat-litige/regler-litige-fixation-loyer.html" },
+    salaire: { t: "ITM, réagir à un salaire non payé (page lue le 27 décembre 2026)", u: "https://itm.public.lu/fr/questions-reponses/droit-travail/remuneration/a/a11.html" },
+    paie: { t: "ITM, date de paiement du salaire (page lue le 27 décembre 2026)", u: "https://itm.public.lu/fr/questions-reponses/droit-travail/remuneration/a/a9.html" },
     demission: { t: "Guichet.lu, démissionner avec préavis (page lue le 27 décembre 2026)", u: G + "travail/fin-contrat/demission/resiliation-contrat-preavis.html" },
     motifs: { t: "Guichet.lu, demander les motifs d'un licenciement (page lue le 27 décembre 2026)", u: G + "travail/fin-contrat/licenciement/motifs-licenciement.html" },
     certificat: { t: "Guichet.lu, demander un certificat de travail (page lue le 27 décembre 2026)", u: G + "travail/fin-contrat/demission/certificat-travail.html" },
@@ -160,6 +162,22 @@
       },
       regles: ["Cette lettre est obligatoire : sans elle, la commission refuse la demande.", "Il faut ensuite attendre un mois, et que la location ait commencé depuis au moins six mois.", "La demande se dépose au collège des bourgmestre et échevins, avec le bail et une copie de cette lettre."],
       envoi: "De préférence en recommandé avec avis de réception. Vous joindrez la copie à votre dossier.", sources: [S.loyers], fiche: ["bail", "Louer un logement"] },
+
+    { id: "salaire-impaye", groupe: "Travail", titre: "Réclamer un salaire non payé", court: "Mise en demeure de l'employeur",
+      a: "L'employeur", quand: "Le dernier jour du mois est passé et votre salaire n'est pas arrivé.",
+      champs: [["mois", "Salaire de quel mois", "texte"], ["montant", "Somme due, en euros", "nombre"], ["jours", "Délai laissé à l'employeur", "choix", [["8", "8 jours"], ["15", "15 jours"]]], ["envoi", "Date d'envoi", "date"]],
+      delai: function (g) {
+        var e = lire(g("envoi")); if (!e) return null;
+        return { t: "Sans paiement le " + dit(jours(e, Number(g("jours")) || 8)) + ", vous pourrez porter plainte à l'ITM ou saisir le tribunal du travail." };
+      },
+      objet: function () { return "Mise en demeure : salaire non payé"; },
+      corps: function (v, g) {
+        return ["Je n'ai pas reçu mon salaire de " + v("mois") + ", soit " + v("montant") + ". Selon l'article L. 221-1 du Code du travail, il devait être payé au plus tard le dernier jour du mois.",
+          "Je vous mets en demeure de me verser cette somme dans un délai de " + (Number(g("jours")) || 8) + " jours à partir de la date de cette lettre.",
+          "Sans paiement dans ce délai, je porterai plainte à l'Inspection du travail et des mines ou je saisirai le tribunal du travail."];
+      },
+      regles: ["Le salaire est dû chaque mois, au plus tard le dernier jour du mois. À la fin du contrat, le solde est dû dans les 5 jours.", "Laissez un délai de 8 ou 15 jours avant d'aller plus loin.", "Vous avez trois ans pour réclamer un salaire. La lettre n'arrête pas ce délai : seule une action en justice le fait."],
+      envoi: RECOMMANDE, sources: [S.salaire, S.paie], fiche: ["contrat_travail", "Contrat, essai et préavis"] },
 
     { id: "demission", groupe: "Travail", titre: "Démissionner", court: "CDI, avec préavis",
       a: "L'employeur", quand: "Vous quittez un contrat à durée indéterminée, après la période d'essai.",

@@ -34,6 +34,7 @@
       { panneau: "faq", nom: "Questions et réponses", aide: "Toutes les questions recensées, chaque réponse adossée à une fiche" },
       { rubrique: "lettres", page: "lettres/", nom: "Lettres prêtes à envoyer", aide: "Congé du bail, garantie, démission, facture : la lettre et son délai" },
       { rubrique: "echeances", page: "echeances/", nom: "Mes échéances", aide: "Vos dates, les délais à ne pas manquer, dans votre agenda" },
+      { rubrique: "loyer", page: "loyer-maximal/", nom: "Loyer maximal", aide: "Le plafond légal de votre loyer, et comment le contester" },
       { rubrique: "actualites", page: "actualites/", nom: "Ce qui change", aide: "Lois votées, aides, impôts : les nouvelles utiles, résumées, avec la source" },
       // Ce que l'on a saisi dans tout le site, sur une page : rangé avec le
       // parcours, parce que c'est là que l'on revient voir où l'on en est.

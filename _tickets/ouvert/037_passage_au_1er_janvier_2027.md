@@ -11,3 +11,5 @@ conge_parental, animaux, vote, energie, et trois questions. Voir aussi app/avant
 - Relire sur les pages officielles ce qui n'était « pas encore publié » (plafonds du logement
   abordable, taux de cotisation définitif, règles d'aide au vélo).
 - Puis `node _outils/pages.js`.
+
+- Le tableau des coefficients de `app/loyer.js` (ANNEE, COEF) : prendre celui de 2027 dès que logement.public.lu publie sa calculatrice à jour.

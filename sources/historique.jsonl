@@ -293,3 +293,5 @@
 {"le":"2026-12-27","type":"ajoutée","u":"https://guichet.public.lu/fr/citoyens/immigration/vivre/luxembourg/renouvellement-sejour/titre-sejour/salarie/renouvellement-titre-salarie.html","ou":["fiche/titre_sejour"]}
 {"le":"2026-12-27","type":"ajoutée","u":"https://guichet.public.lu/fr/citoyens/immigration/vivre/luxembourg/apres-5-ans/ressortissant-tiers/statut-resident-longue-duree-ressortissant-pays-tiers.html","ou":["fiche/titre_sejour"]}
 {"le":"2026-12-27","type":"passage","u":"","ok":247,"changees":0,"cassees":0,"muettes":1,"inconnues":21}
+{"le":"2026-12-27","type":"ajoutée","u":"https://guichet.public.lu/fr/citoyens/sante/aides-domicile/aides-personnes-agees-dependantes.html","ou":["fiche/sante_pratique"]}
+{"le":"2026-12-27","type":"passage","u":"","ok":248,"changees":0,"cassees":0,"muettes":1,"inconnues":21}

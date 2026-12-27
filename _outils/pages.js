@@ -95,7 +95,7 @@ function tete(o) {
     (o.en ? ENTETE_EN : '<header class="top" id="entete" data-racine="../"></header>\n<script src="../' + v("app/entete.js") + '"></script>\n\n');
 }
 var PIED = '\n<footer class="fp-pied"><p>Guide indépendant, sans lien avec l\'État luxembourgeois. Seules les pages officielles citées en source font foi.</p>\n' +
-  '<p><a href="../">Accueil</a> <a href="../fiches/">Toutes les fiches</a> <a href="../communes/">Toutes les communes</a> <a href="../salaire-net/">Du brut au net</a> <a href="../lettres/">Lettres prêtes</a> <a href="../echeances/">Mes échéances</a> <a href="../frontaliers/">Frontaliers</a> <a href="../actualites/">Ce qui change</a> <a href="../#donnees">Données publiques</a> <a href="#" data-cookies>Cookies</a></p></footer>\n\n' +
+  '<p><a href="../">Accueil</a> <a href="../fiches/">Toutes les fiches</a> <a href="../communes/">Toutes les communes</a> <a href="../salaire-net/">Du brut au net</a> <a href="../lettres/">Lettres prêtes</a> <a href="../echeances/">Mes échéances</a> <a href="../loyer-maximal/">Loyer maximal</a> <a href="../frontaliers/">Frontaliers</a> <a href="../actualites/">Ce qui change</a> <a href="../#donnees">Données publiques</a> <a href="#" data-cookies>Cookies</a></p></footer>\n\n' +
   '<script src="../' + v("app/palette.js") + '"></script>\n</body>\n</html>\n';
 
 function fil(etapes) {
@@ -419,7 +419,7 @@ function pageLettres() {
     h.push('<section class="lt" id="' + l.id + '"><h2 tabindex="-1">' + esc(l.titre) + "</h2><p>" + esc(l.quand) + '</p>\n<div class="lt-grille"><div class="lt-form"></div>\n<article class="lt-papier" aria-label="La lettre">' + L.papier(l, {}) + '</article>\n<div class="lt-regles"><h3>À savoir</h3><ul>' +
       l.regles.map(function (r) { return "<li>" + esc(r) + "</li>"; }).join("") + "</ul><h3>Comment l'envoyer</h3><p>" + esc(l.envoi) + '</p><p class="lt-sources">' + l.sources.map(function (s) { return lien(s.u, s.t); }).join("\n") + '<a href="../fiches/' + l.fiche[0].replace(/_/g, "-") + '.html">La fiche : ' + esc(l.fiche[1]) + "</a></p></div></div></section>\n");
   });
-  h.push('</div>\n<p class="hint" style="margin-top:34px">Ce sont des modèles, pas un conseil juridique. En cas de litige, relisez votre contrat et demandez conseil avant d\'envoyer.</p>\n</main>\n<script src="../app/lettres.js?v=1"></script>\n');
+  h.push('</div>\n<p class="hint" style="margin-top:34px">Ce sont des modèles, pas un conseil juridique. En cas de litige, relisez votre contrat et demandez conseil avant d\'envoyer.</p>\n</main>\n<script src="../app/lettres.js?v=2"></script>\n');
   var corps = h.join("");
   return { fichier: "lettres/index.html", corps: corps, rendre: function () {
     return tete({ titre: "Lettres types au Luxembourg : bail, garantie, démission", desc: desc, url: SITE + "lettres/", type: "website", css: "lettres.css?v=1", ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Lettres", "lettres/"]])] } }) + corps + PIED;
@@ -491,6 +491,34 @@ function pageEcheances() {
   } };
 }
 
+// ---------- Le loyer maximal ----------
+// Le calcul est dans app/loyer.js. Sans script, la page donne la règle et un exemple.
+function pageLoyer() {
+  var titre = "Mon loyer dépasse-t-il le plafond légal ?", L = "https://logement.public.lu/";
+  var desc = "Au Luxembourg, un loyer ne peut pas dépasser 5 % du capital investi par an. Calculez le plafond de votre logement et sachez comment contester.";
+  function champ(nom, texte, aide, ex) {
+    return '<label>' + texte + (aide ? " <small>" + aide + "</small>" : "") + '<input name="' + nom + '" inputmode="decimal" autocomplete="off"' + (ex ? ' placeholder="' + ex + '"' : "") + "></label>";
+  }
+  var corps = '<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> Loyer maximal</nav>\n<h1>' + titre + '</h1>\n<p class="chapo">La loi limite le loyer à 5 % par an de ce que le propriétaire a investi. Peu de locataires le savent, et peu le vérifient.</p>\n' +
+    '<div id="lm" hidden><form aria-label="Votre logement">' +
+    champ("loyer", "Votre loyer par mois", "Sans les charges ni les meubles. En colocation, le total payé par tous.", "ex. 1 800") +
+    champ("prix", "Prix payé par le propriétaire", "Achat ou construction, terrain et frais compris.", "ex. 450 000") +
+    '<div class="duo">' + champ("construction", "Année de construction", "", "ex. 1998") + champ("achat", "Année d'achat", "", "si différente") + "</div>" +
+    "<details><summary>Travaux, terrain, meubles</summary>" + champ("terrain", "Prix du terrain", "Vide : compté à 20 % du prix, comme la loi le permet.") +
+    '<div class="duo">' + champ("travaux", "Travaux d'amélioration", "") + champ("travauxAn", "Année", "") + champ("entretien", "Entretien et réparations", "") + champ("entretienAn", "Année", "") +
+    champ("supplement", "Supplément meubles payé par mois", "") + champ("meubles", "Factures des meubles", "De moins de dix ans.") + "</div></details>" +
+    '<p class="hint">Vos montants restent sur cet appareil, sans compte à créer. <button type="button" class="lm-vider">Tout effacer</button></p></form><section class="lm-res" aria-label="Résultat" aria-live="polite"></section></div>\n' +
+    '<div class="lm-texte"><h2>La règle, en clair</h2><ul><li>Le loyer d\'une année ne dépasse pas <b>5 % du capital investi</b> : le prix du logement et du terrain, plus les travaux d\'amélioration.</li><li>Ce capital est <b>réévalué</b> avec un tableau officiel, pour suivre l\'inflation.</li><li>Il <b>baisse de 2 % tous les deux ans</b> quand le logement a plus de quinze ans, sauf pour le terrain et sauf si le propriétaire prouve des frais d\'entretien.</li><li>Pour un logement acheté, le prix écrit dans l\'acte et les frais servent de départ, à la date de l\'achat.</li><li>Les <b>meubles</b> se paient à part : au plus 1,5 % par mois du total des factures de moins de dix ans.</li><li>En colocation, la somme des loyers respecte le même plafond.</li></ul>' +
+    '<h2>Un exemple</h2><p>Une maison construite en 1970 pour 50 000 euros, sans travaux depuis. Avec le coefficient 5,95, elle vaut 297 500 euros. L\'usure retire 40 % hors terrain, soit 95 200 euros. Il reste 202 300 euros : le loyer ne peut pas dépasser 843 euros par mois.</p>' +
+    "<h2>Quand on ne connaît pas le prix</h2><p>C'est le cas de la plupart des locataires. Demandez-le : la preuve du capital investi est à la charge du propriétaire. S'il n'a pas les pièces et que vous n'êtes pas d'accord, un expert assermenté peut évaluer le logement, et la commission des loyers peut trancher.</p>" +
+    "<p>Ces règles ne valent pas pour une résidence secondaire, une chambre d'hôtel, ni pour un logement locatif abordable, qui a son propre calcul. Ce résultat est une estimation, pas un avis juridique.</p>" +
+    '<h2>Sources</h2><p>' + [[L + "fr/locataire/bail-loyer.html", "Ministère du Logement, bail à loyer et calculatrice officielle"], [L + "dam-assets/documents/legislation/lois/bl-loi-modifiee-du-21-09-2006.pdf", "Loi modifiée du 21 septembre 2006, article 3"], [L + "dam-assets/documents/publications/bail/Brochure-capital-investi-Calcul-du-plafond-legal-du-loyer.pdf", "Brochure, comment déterminer le capital investi"]].map(function (s) { return lien(s[0], s[1]); }).join("<br>") + '</p><p class="hint">Pages lues le 27 décembre 2026.</p>' +
+    '<p><a href="../fiches/bail.html">Fiche : louer un logement</a></p></div>\n</main>\n<script src="../app/loyer.js?v=1"></script>\n';
+  return { fichier: "loyer-maximal/index.html", corps: corps, rendre: function () {
+    return tete({ titre: "Loyer maximal au Luxembourg : calculer le plafond légal de 5 %", desc: desc, url: SITE + "loyer-maximal/", type: "website", css: "loyer.css?v=1", ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Loyer maximal", "loyer-maximal/"]])] } }) + corps + PIED;
+  } };
+}
+
 // ---------- Les frontaliers ----------
 // Le texte est dans _outils/frontaliers.js. Les trois pays sont écrits à la suite ;
 // app/frontaliers.js n'en montre qu'un et pose le calcul du télétravail.
@@ -532,7 +560,7 @@ function ecrire(f, s) {
   fs.writeFileSync(path.join(RACINE, f), s);
 }
 var plan = [["", null], ["prevoyance/", null], ["immatriculation/", null]];
-var pages = [sommaire()].concat(KB.fiches.map(fiche), [salaires(), sommaireCommunes(), tableauCommunes()], PORTRAITS.communes.map(commune), [pageLettres(), pageEcheances(), pageActualites(), pageFrontaliers(), pageSources(), sommaireEn()], Object.keys(EN).map(ficheEn));
+var pages = [sommaire()].concat(KB.fiches.map(fiche), [salaires(), sommaireCommunes(), tableauCommunes()], PORTRAITS.communes.map(commune), [pageLettres(), pageEcheances(), pageLoyer(), pageActualites(), pageFrontaliers(), pageSources(), sommaireEn()], Object.keys(EN).map(ficheEn));
 pages.forEach(function (p) {
   var adr = p.fichier.replace(/index\.html$/, ""), meme = existant(p.fichier).indexOf(p.corps) !== -1;
   var date = (meme && dateDe(SITE + adr)) || jour;

@@ -380,7 +380,7 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "a3ffaf520a2f",
+   "empreinte": "89fc776f10ff",
    "modifiee": "2022-10-03",
    "precedente": "89fc776f10ff",
    "relue": "2026-12-27",
@@ -424,7 +424,7 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "17951557276c",
+   "empreinte": "c438a99a2c7d",
    "modifiee": "2026-11-10",
    "precedente": "c438a99a2c7d",
    "relue": "2026-12-27",
@@ -439,9 +439,10 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "eb0140c10c1f",
+   "empreinte": "bad1405d8837",
    "modifiee": "2026-11-10",
-   "instable": true
+   "instable": true,
+   "precedente": "eb0140c10c1f"
   },
   "https://data.public.lu/fr/datasets/loyers-annonces-des-logements-a-luxembourg-ville-par-quartier/": {
    "depuis": "2026-12-27",
@@ -1544,6 +1545,17 @@
    "vueLe": "2026-12-27",
    "vide": true
   },
+  "https://guichet.public.lu/fr/citoyens/sante/aides-domicile/aides-personnes-agees-dependantes.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, aides à domicile pour les personnes âgées ou dépendantes",
+   "ou": [
+    "fiche/sante_pratique"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "5dbd2f526304",
+   "modifiee": "2012-09-04"
+  },
   "https://guichet.public.lu/fr/citoyens/sante/fin-vie/deces/deces.html": {
    "depuis": "2026-12-27",
    "titre": "Guichet.lu, impôt après le décès du conjoint",
@@ -1561,10 +1573,11 @@
    "ou": [
     "fiche/deces"
    ],
-   "code": 200,
+   "code": 0,
    "vueLe": "2026-12-27",
    "empreinte": "68432c9cf4af",
-   "modifiee": "2019-04-09"
+   "modifiee": "2019-04-09",
+   "echecs": 1
   },
   "https://guichet.public.lu/fr/citoyens/sante/fin-vie/deces/declaration-succession.html": {
    "depuis": "2026-12-27",
@@ -2218,7 +2231,8 @@
    "depuis": "2026-12-27",
    "titre": "ITM, réagir à un salaire non payé",
    "ou": [
-    "fiche/contrat_travail"
+    "fiche/contrat_travail",
+    "lettres/salaire-impaye"
    ],
    "code": 200,
    "vueLe": "2026-12-27",
@@ -2228,7 +2242,8 @@
    "depuis": "2026-12-27",
    "titre": "ITM, date de paiement du salaire",
    "ou": [
-    "fiche/contrat_travail"
+    "fiche/contrat_travail",
+    "lettres/salaire-impaye"
    ],
    "code": 200,
    "vueLe": "2026-12-27",
@@ -2683,10 +2698,9 @@
    "ou": [
     "fiche/vehicule"
    ],
-   "code": 0,
+   "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "e78eb228aa51",
-   "echecs": 1
+   "empreinte": "e78eb228aa51"
   },
   "https://snca.public.lu/fr/vehicules/immatriculation/immatriculer-vehicule-occasion/vehicule-immatricule-eu.html": {
    "depuis": "2026-12-27",
@@ -2754,9 +2768,9 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "1e77a90b512f",
+   "empreinte": "4ffbe100fb41",
    "instable": true,
-   "precedente": "e2b33ff46d20"
+   "precedente": "1e77a90b512f"
   },
   "https://www.caa.lu/fr/consommateurs/resolution-extrajudiciaire-des-litiges": {
    "depuis": "2026-12-27",
@@ -2767,9 +2781,9 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "54d2ae90fc4c",
+   "empreinte": "2645e5fdb483",
    "instable": true,
-   "precedente": "8df562afdee0"
+   "precedente": "54d2ae90fc4c"
   },
   "https://www.caa.lu/uploads/documents/files/Loi_ContratAssurance_1997-07-27_coord_2025-11-25.pdf": {
    "depuis": "2026-12-27",
@@ -2823,9 +2837,10 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "edd18edfd9b9",
+   "empreinte": "adbef2f56a35",
    "precedente": "adbef2f56a35",
-   "relue": "2026-12-27"
+   "relue": "2026-12-27",
+   "instable": true
   },
   "https://www.chd.lu/fr/seance-publique-16-decembre-2026-debats-et-vote-budget-2027": {
    "depuis": "2026-12-27",
@@ -2907,7 +2922,7 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "d947a3203342",
+   "empreinte": "a01f36de3d3d",
    "instable": true,
    "relue": "2026-12-27",
    "precedente": "a01f36de3d3d"
@@ -2947,8 +2962,8 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "650f254ec52b",
-   "precedente": "758b2adee819",
+   "empreinte": "7718a862d3dc",
+   "precedente": "650f254ec52b",
    "relue": "2026-12-27",
    "instable": true
   },
