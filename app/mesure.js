@@ -54,13 +54,15 @@
       st.id = "mesure-style";
       st.textContent =
         // Une bande fine : une ligne sur ordinateur, deux sur téléphone. Elle ne doit rien cacher d'utile.
-        ".mesure{position:fixed;z-index:58;left:0;right:0;bottom:calc(var(--h-bas,0px) + env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:center;gap:4px 18px;" +
+        ".mesure{position:fixed;z-index:58;left:0;right:0;bottom:calc(var(--h-bas,0px) + env(safe-area-inset-bottom));display:flex;align-items:center;flex-wrap:wrap;justify-content:center;gap:0 18px;" +
         "padding:5px 16px;background:var(--surface,#fff);color:var(--text-2,#3a4452);border-top:1px solid var(--border,#e6eaef);font:13.5px/1.35 var(--sans,system-ui,sans-serif)}" +
         ".mesure p{margin:0;color:inherit;font-size:inherit;line-height:inherit}" +
         ".mesure div{display:flex;flex:none}" +
+        "#mesure-plus{flex:1 0 100%;max-width:62em;padding:0 0 8px}#mesure-plus[hidden]{display:none}" +
+        ".mesure .plus{padding:0 4px;font-weight:500}" +
         ".mesure button{min-height:44px;padding:0 10px;border:0;background:none;color:var(--accent,#0a4fa8);font:600 13.5px var(--sans,system-ui,sans-serif);cursor:pointer;text-decoration:underline;text-underline-offset:3px}" +
         ".mesure button:hover{color:var(--text,#0b0f16)}" +
-        "@media (max-width:600px){.mesure{justify-content:space-between;padding:3px 6px 3px 14px;font-size:13px}.mesure button{padding:0 8px;font-size:13px}}" +
+        "@media (max-width:600px){.mesure{justify-content:space-between;padding:3px 6px 3px 14px;font-size:13px}.mesure button{padding:0 8px;font-size:13px}.mesure p:first-child{flex:1 1 0}.mesure .plus{min-height:24px;padding:0}#mesure-plus{padding-right:8px}}" +
         "@media print{.mesure{display:none}}";
       document.head.appendChild(st);
     }
@@ -68,9 +70,17 @@
     bandeau.className = "mesure";
     var en = document.documentElement.lang === "en";
     bandeau.setAttribute("aria-label", "Cookies");
-    bandeau.innerHTML = "<p>" + (en ? "Google Analytics cookies, to count visits." : "Cookies Google Analytics, pour compter les visites.") + "</p>" +
-      '<div><button type="button" data-c="non">' + (en ? "Decline" : "Refuser") + '</button><button type="button" data-c="oui">' + (en ? "Accept" : "Accepter") + '</button></div>';
-    bandeau.addEventListener("click", function (e) { var c = e.target.getAttribute("data-c"); if (c) choisir(c); });
+    bandeau.innerHTML = "<p>" + (en ? "This site uses cookies. " : "Ce site utilise des cookies. ") + '<button type="button" class="plus" aria-expanded="false" aria-controls="mesure-plus">' + (en ? "Details" : "Détails") + "</button></p>" +
+      '<div><button type="button" data-c="non">' + (en ? "Decline" : "Refuser") + '</button><button type="button" data-c="oui">' + (en ? "Accept" : "Accepter") + '</button></div>' +
+      // Le détail dit à qui vont les cookies de visite, et ce qui ne dépend pas de la réponse.
+      '<p id="mesure-plus" hidden>' + (en ? "If you accept, Google Analytics counts visits. What you enter, such as your salary or your commune, is kept on your device either way, so you do not have to fill it in again. You can erase it in the settings, under “Mes données”."
+        : "Si vous acceptez, Google Analytics compte les visites. Ce que vous remplissez, comme votre salaire ou votre commune, reste sur votre appareil dans tous les cas, pour ne pas avoir à le saisir de nouveau. Vous pouvez l'effacer dans les réglages, « Mes données ».") + "</p>";
+    bandeau.addEventListener("click", function (e) { var c = e.target.getAttribute("data-c"); if (c) choisir(c);
+      if (e.target.className === "plus") {
+        var d = document.getElementById("mesure-plus"); d.hidden = !d.hidden;
+        e.target.setAttribute("aria-expanded", String(!d.hidden));
+      }
+    });
     document.body.appendChild(bandeau);
   }
 

@@ -645,7 +645,7 @@
   // « session » (disparaît avec l'onglet).
   var STOCKAGE_FAMILLES = [
     ["guide:", "Les cases cochées dans les listes à préparer des fiches", "local"],
-    ["luxguide.mesure.", "Votre réponse sur les cookies de mesure d'audience", "local"],
+    ["luxguide.mesure.", "Votre réponse sur les cookies (mesure des visites par Google Analytics)", "local"],
     ["prevoyance.", "Sur la page Épargne et retraite : le panneau de questions ouvert ou non, sa largeur, son accueil déjà vu", "local"],
     ["luxguide.animation.v1:", "Les trajets déjà calculés de la carte animée, gardés le temps de l'onglet", "session"],
     ["luxguide.dossier.rapport", "Le compte rendu d'un import de Mon dossier, gardé le temps d'un rechargement", "session"]
