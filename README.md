@@ -1458,6 +1458,8 @@ Le premier écran ne montre plus de photo. À gauche le titre, la recherche et q
 
 « Économies et avantages fiscaux » s'ouvre sur « À quoi ai-je droit » (`app/droits.js`) : cinq questions, et les avantages de `app/avantages.js` qui peuvent concerner le lecteur, rangés par ce qu'il y a à faire, chacun avec la condition à vérifier. Un avantage ajouté au catalogue doit recevoir sa règle dans `REGLES`.
 
+**Lettres prêtes** (`lettres/`, `app/lettres.js`) : douze modèles, un formulaire, un délai calculé, une source. `_outils/pages.js` écrit les modèles à trous dans la page, le script les remplit dans le navigateur. Rien n'est envoyé ni gardé.
+
 Toutes les pages officielles citées sont dans un registre (`sources/`, page publique `sources/index.html`). `node _outils/sources.js` les ouvre une par une, dit lesquelles ont changé et quelles fiches en dépendent, et garde l'historique. La marche à suivre est dans `_outils/LISEZ-MOI.md`.
 
 Dix fiches existent en anglais dans `en/`, avec leur propre barre ; « EN », en haut de chaque page, y mène. Le français fait foi : `_outils/pages.js` refuse de passer quand une fiche traduite a changé sans que l'anglais suive.
