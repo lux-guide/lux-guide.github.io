@@ -31,3 +31,22 @@
 .fp-portrait summary { cursor: pointer; padding: 8px 0; }
 .fp-sources { padding-left: 24px; font-size: 13.5px; color: var(--muted); }
 .fp-sources li { margin: 6px 0; overflow-wrap: anywhere; scroll-margin-top: 90px; }
+/* Les tableaux de salaire et de communes */
+.detail-texte ul { padding-left: 20px; }
+.detail-texte > ul li, .fp > ul li { margin: 7px 0; line-height: 1.6; }
+.fp > ul { max-width: 76ch; padding-left: 20px; }
+/* Le tableau défile dans son cadre, titres et noms de communes restent en vue. */
+.fp-large { max-height: 78vh; overflow: auto; }
+.fp-large table { border-collapse: separate; border-spacing: 0; }
+.fp-large thead th { position: sticky; top: 0; z-index: 2; padding: 0; text-transform: none; letter-spacing: 0; font-size: 13.5px; white-space: nowrap; }
+.fp-large thead th:first-child { left: 0; z-index: 3; }
+.fp-large thead button { width: 100%; min-height: 48px; padding: 6px 16px; border: 0; background: none; color: inherit; font: inherit; text-align: inherit; cursor: pointer; }
+.fp-large thead button:hover, .fp-large [aria-sort] { color: var(--accent); }
+.fp-large [aria-sort="ascending"] button::after { content: " \2191"; }
+.fp-large [aria-sort="descending"] button::after { content: " \2193"; }
+.fp-large tbody th { position: sticky; left: 0; z-index: 1; padding: 0; background: var(--surface); color: var(--text); font-size: 14.5px; text-transform: none; letter-spacing: 0; }
+.fp-large tbody th a { display: flex; align-items: center; min-height: 44px; padding: 0 16px; }
+.fp-large td { padding: 0 16px; white-space: nowrap; }
+.fp-large .vide { color: var(--muted); font-size: 13px; }
+@media (max-width: 700px) { .fp-large tbody th a { max-width: 128px; padding: 4px 10px; } .fp-large td { padding: 0 12px; } .fp-large thead button { padding: 6px 12px; } .fp .table-wrap:not(.fp-large) :is(th, td) { padding: 11px 9px; letter-spacing: 0; } }
+@media print { .fp-large { max-height: none; } }

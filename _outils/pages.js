@@ -1,5 +1,6 @@
 // Fabrique une page web par fiche (fiches/<id>.html), une par commune
-// (communes/<nom>.html), leurs deux sommaires, sitemap.xml et robots.txt.
+// (communes/<nom>.html), leurs deux sommaires, deux tableaux (salaire-net/ et
+// communes/loyers-et-trajets.html), sitemap.xml et robots.txt.
 //
 // Pourquoi : dans le guide, une fiche s'ouvre derrière un # (/#fiche/bail). Un
 // moteur de recherche ignore ce qui suit le # et ne voyait donc qu'une seule
@@ -22,7 +23,8 @@ function existant(f) { try { return lire(f); } catch (e) { return ""; } }
 // ---------- La base, chargée comme dans le navigateur ----------
 var w = {}; w.window = w;
 var ctx = vm.createContext({ window: w, document: { getElementById: function () { return null; }, addEventListener: function () {} } });
-["app/fiches/vehicule.js", "app/kb.js", "app/guide.js"].forEach(function (f) { vm.runInContext(lire(f), ctx, { filename: f }); });
+["app/fiches/vehicule.js", "app/kb.js", "app/guide.js", "app/bareme.js", "app/simulateur.js", "app/avantages.js",
+  "cartes/communes_kb.js", "cartes/trajets_kb.js", "app/trajets.js"].forEach(function (f) { vm.runInContext(lire(f), ctx, { filename: f }); });
 var KB = w.KB;
 
 // Les versions des fichiers partagés sont celles de l'accueil, lues et non recopiées.
@@ -72,13 +74,13 @@ function tete(o) {
     '<link rel="preload" href="../assets/polices/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>\n' +
     '<link rel="preload" href="../assets/polices/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>\n' +
     '<link rel="stylesheet" href="../' + v("app/styles.css") + '">\n<link rel="stylesheet" href="../' + v("app/entete.css") + '">\n' +
-    '<link rel="stylesheet" href="../fiches/page.css?v=1">\n' +
+    '<link rel="stylesheet" href="../fiches/page.css?v=2">\n' +
     '<script type="application/ld+json">' + JSON.stringify(o.ld).replace(/</g, "\\u003c") + "</script>\n" +
     '<script src="../' + v("app/mesure.js") + '" defer></script>\n</head>\n<body>\n\n' +
     '<header class="top" id="entete" data-racine="../"></header>\n<script src="../' + v("app/entete.js") + '"></script>\n\n';
 }
 var PIED = '\n<footer class="fp-pied"><p>Guide indépendant, sans lien avec l\'État luxembourgeois. Seules les pages officielles citées en source font foi.</p>\n' +
-  '<p><a href="../">Accueil</a> <a href="../fiches/">Toutes les fiches</a> <a href="../communes/">Toutes les communes</a> <a href="../#donnees">Données publiques</a> <a href="#" data-cookies>Cookies</a></p></footer>\n\n' +
+  '<p><a href="../">Accueil</a> <a href="../fiches/">Toutes les fiches</a> <a href="../communes/">Toutes les communes</a> <a href="../salaire-net/">Du brut au net</a> <a href="../#donnees">Données publiques</a> <a href="#" data-cookies>Cookies</a></p></footer>\n\n' +
   '<script src="../' + v("app/palette.js") + '"></script>\n</body>\n</html>\n';
 
 function fil(etapes) {
@@ -187,7 +189,7 @@ function commune(c) {
   h.push('<h2>Sources</h2>\n<ol class="fp-sources">' + refs.map(function (n, i) { return '<li id="s' + (i + 1) + '">' + esc(PORTRAITS.textes[n]) + "</li>"; }).join("\n") + "</ol>\n</article>\n");
   var ancre = encodeURIComponent(c.nom), voisines = PORTRAITS.communes.filter(function (x) { return x.canton === c.canton && x !== c; });
   function liens(l) { return l.map(function (n) { return '<a href="' + fichierCommune(n) + '">' + esc(n) + "</a>"; }).join("\n"); }
-  h.push('<aside class="detail-cote">\n<div class="bloc"><h2>Aller plus loin</h2><a href="../#portrait/' + ancre + '">Voir la carte et comparer avec une autre commune</a><a href="../#trouver">La classer selon mon budget et mon travail</a><a href="../#carte">Comparer des adresses précises</a><a href="../fiches/recherche-logement.html">Trouver un logement</a><a href="../fiches/arrivee.html">Les huit premiers jours</a></div>\n');
+  h.push('<aside class="detail-cote">\n<div class="bloc"><h2>Aller plus loin</h2><a href="../#portrait/' + ancre + '">Voir la carte et comparer avec une autre commune</a><a href="../#trouver">La classer selon mon budget et mon travail</a><a href="loyers-et-trajets.html">Les cent communes en un tableau</a><a href="../#carte">Comparer des adresses précises</a><a href="../fiches/recherche-logement.html">Trouver un logement</a><a href="../fiches/arrivee.html">Les huit premiers jours</a></div>\n');
   if (c.proches.length) h.push('<div class="bloc"><h2>Les communes qui lui ressemblent</h2>' + liens(c.proches) + '<p class="hint">Par les salaires, la densité, l\'âge, les ménages et les prix.</p></div>\n');
   if (voisines.length) h.push('<div class="bloc"><h2>' + esc(c.canton) + "</h2>" + liens(voisines.map(function (x) { return x.nom; })) + "</div>\n");
   h.push("</aside>\n</div>\n</main>\n");
@@ -205,7 +207,7 @@ function sommaireCommunes() {
   PORTRAITS.communes.forEach(function (c) { if (cantons.indexOf(c.canton) < 0) cantons.push(c.canton); });
   cantons.sort(function (x, y) { return x.replace(/^Canton d(e |')/, "").localeCompare(y.replace(/^Canton d(e |')/, ""), "fr"); });
   var h = '<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a></nav>\n<h1>Les cent communes du Luxembourg</h1>\n' +
-    '<p class="lead">Habitants, loyers, écoles et trajets : un portrait par commune. Pour les classer selon votre budget et votre lieu de travail, passez par <a href="../#trouver">Trouver ma commune</a>.</p>\n' +
+    '<p class="lead">Habitants, loyers, écoles et trajets : un portrait par commune. Pour les classer selon votre budget et votre lieu de travail, passez par <a href="../#trouver">Trouver ma commune</a>. Pour les comparer d\'un coup d\'œil, ouvrez <a href="loyers-et-trajets.html">le tableau des loyers et des trajets</a>.</p>\n' +
     cantons.map(function (k) {
       return "<section><h2>" + esc(k) + '</h2>\n<ul class="fp-liste">\n' + PORTRAITS.communes.filter(function (c) { return c.canton === k; }).map(function (c) {
         var d = reperes(c).map(function (r) { return r[2]; }).join(", ");
@@ -215,6 +217,85 @@ function sommaireCommunes() {
   var titre = "Où vivre au Luxembourg : les cent communes, loyers et trajets", desc = "Les cent communes du Luxembourg, canton par canton : habitants, loyer moyen annoncé, prix au m² et temps de trajet jusqu'à la capitale, avec les sources.";
   return { fichier: "communes/index.html", corps: h, rendre: function () {
     return tete({ titre: titre, desc: desc, url: SITE + "communes/", type: "website", ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Communes", "communes/"]])] } }) + h + PIED;
+  } };
+}
+
+// ---------- Les deux tableaux ----------
+function eur(n) { return String(Math.round(n)).replace(/\B(?=(\d{3})+$)/g, "\u00a0") + "\u00a0€"; }
+function lien(u, t) { return '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(t) + "</a>"; }
+function graphe(titre, desc, url, date, chemin) {
+  return { "@context": "https://schema.org", "@graph": [
+    { "@type": "Article", headline: titre, description: desc, inLanguage: "fr", url: url, dateModified: date, publisher: { "@type": "Organization", name: "Vivre au Luxembourg", url: SITE } }, fil(chemin)] };
+}
+
+// Du brut au net : les chiffres sortent du simulateur, jamais recopiés. Les
+// années qu'il connaît y passent toutes, la plus récente d'abord.
+function salaires() {
+  var S = w.SIM, annees = S.annees().slice().reverse(), url = SITE + "salaire-net/", h = [];
+  var BRUTS = []; for (var b = 3000; b < 6000; b += 250) BRUTS.push(b); for (; b <= 12000; b += 500) BRUTS.push(b);
+  function net(brut, classe) { return S.calcul({ brut: brut * 12, classe: classe, mois: 12, forfaits: true }).netMensuel; }
+  function tableau(an) {
+    S.choisirAnnee(an);
+    return table({ titre: "Net par mois, règles de " + an, colonnes: ["Brut par mois", "Classe 1", "Classe 1a", "Classe 2"],
+      lignes: BRUTS.map(function (b) { return [eur(b)].concat(["classe1", "classe1a", "classe2"].map(function (c) { return eur(net(b, c)); })); }) }).replace("<h3>", "<h2>").replace("</h3>", "</h2>");
+  }
+  var tables = annees.map(tableau), an = annees[0];
+  S.choisirAnnee(an);
+  var x = S.calcul({ brut: 60000, classe: "classe1", mois: 12, forfaits: true }), manque = S.nonPublie(), net5 = eur(x.netMensuel);
+  // Chaque ligne est arrondie : la somme peut différer d'un euro, on le dit.
+  var detail = table({ titre: "D'où vient ce net : 5\u00a0000\u00a0€ brut, classe 1, en " + an, colonnes: ["Par mois", ""], lignes: [
+    ["Salaire brut", eur(5000)], ["Cotisations maladie et pension", "- " + eur(x.cotisations / 12)], ["Assurance dépendance", "- " + eur(x.dependance / 12)],
+    ["Impôt, fonds pour l'emploi compris", "- " + eur(x.impotTotal / 12)], ["Crédits d'impôt", "+ " + eur(x.credits / 12)], ["Net", net5]
+  ] }).replace("<h3>", "<h2>").replace("</h3>", "</h2>");
+  var titre = "Du brut au net au Luxembourg : le tableau " + an, desc = "Combien reste-t-il d'un salaire brut au Luxembourg en " + an + " ? Le net mensuel de 3\u00a0000 à 12\u00a0000\u00a0€ brut, en classe 1, 1a et 2. En classe 1, 5\u00a0000\u00a0€ brut donnent environ " + net5 + " net.";
+  var loi = w.AVANTAGES.liste.filter(function (a) { return a.id === "cis"; })[0].sources.concat(KB.fiches.filter(function (f) { return f.id === "cout_vie"; })[0].sources).filter(function (s, i, l) {
+    return /legilux/.test(s.u) && l.map(function (x) { return x.u; }).indexOf(s.u) === i; });
+  h.push('<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> <a href="../#simulateur">Simulateur</a></nav>\n<h1>Du brut au net</h1>\n<div class="detail-corps">\n<article class="detail-texte">\n');
+  h.push('<p class="chapo">Avec les règles de ' + an + ", 5\u00a0000\u00a0€ brut par mois donnent environ <b>" + net5 + " net</b> à une personne en classe 1. Voici les autres salaires, par classe d'impôt.</p>\n");
+  h.push(tables[0]);
+  h.push('<p class="hint">Classe 2 : le couple est imposé ensemble et ce salaire est son seul revenu. Avec deux salaires, l\'impôt est plus élevé : le <a href="../#simulateur">simulateur</a> fait le calcul à deux.</p>\n');
+  h.push(detail + '<p class="hint">Chaque ligne est arrondie à l\'euro, la somme peut donc s\'écarter d\'un euro.</p>\n');
+  tables.slice(1).forEach(function (t) { h.push(t); });
+  h.push("<h2>Ce que ces chiffres supposent</h2>\n<ul><li>Un salaire payé sur 12 mois, sans prime ni avantage en nature.</li><li>Un salarié du secteur privé, sans crédit d'impôt monoparental.</li><li>Les deux forfaits de base : 540\u00a0€ de frais d'obtention et 480\u00a0€ de dépenses spéciales par an.</li>" + (S.params().cissmMoisS2 ? "<li>Pour les salaires les plus bas, une moyenne sur l'année : un crédit d'impôt change en cours d'année " + an + ".</li>" : "") + "</ul>\n");
+  h.push("<p>C'est une estimation, elle ne remplace ni une fiche de paie ni un calcul de l'administration." + (manque ? " " + esc(manque) : "") + "</p>\n");
+  h.push('</article>\n<aside class="detail-cote">\n<div class="bloc cle"><h2>Votre cas exact</h2><a href="../#simulateur"><b>Ouvrir le simulateur</b></a><p class="hint">Deux salaires, treizième mois, régime des impatriés, parent seul.</p><a href="../#budget"><b>Mon budget</b></a><p class="hint">Ce qui reste après le loyer, dans la commune de votre choix.</p></div>\n');
+  h.push('<div class="bloc"><h2>Sources officielles</h2>' + lien("https://impotsdirects.public.lu/fr/baremes.html", "Administration des contributions directes, barèmes") + "\n" + loi.map(function (s) { return lien(s.u, s.t); }).join("\n") + "</div>\n");
+  h.push('<div class="bloc"><h2>À lire ensuite</h2><a href="../fiches/impots-classes.html">Classes d\'impôt</a><a href="../fiches/deductions.html">Ce qui réduit votre impôt</a><a href="../fiches/cout-vie.html">Salaire, coût de la vie et indexation</a><a href="../communes/loyers-et-trajets.html">Loyers et trajets des cent communes</a></div>\n</aside>\n</div>\n</main>\n');
+  var corps = h.join("");
+  return { fichier: "salaire-net/index.html", corps: corps, rendre: function (date) {
+    return tete({ titre: titre, desc: desc, url: url, type: "article", ld: graphe(titre, desc, url, date, [["Accueil", ""], ["Du brut au net", "salaire-net/"]]) }) + corps + PIED;
+  } };
+}
+
+// Les cent communes côte à côte. Lisible sans script ; communes/tri.js ajoute le tri.
+function tableauCommunes() {
+  var C = w.COMMUNES, T = w.TRAJET, url = SITE + "communes/loyers-et-trajets.html";
+  var COLS = [["Loyer", "Loyer annoncé d'un appartement, par mois"], ["Appartement, le m²", "Prix annoncé d'un appartement, le m²"], ["Maison, le m²", "Prix annoncé d'une maison, le m²"], ["Vers la capitale", "Transport public jusqu'au centre de Luxembourg"], ["Vers le Kirchberg", "Transport public jusqu'au Kirchberg"]];
+  function min(r) { return r && !r.place ? r.min : null; }
+  var l = C.communes.map(function (c) {
+    var cap = T.entre(c.nom, "Luxembourg");
+    return { nom: c.nom, canton: c.canton, sur: cap && cap.place, v: [c.i.loyer_appt, c.i.prix_appt_m2, c.i.prix_maison_m2, min(cap), min(T.versQuartier(c.nom, "Kirchberg"))] };
+  });
+  // La capitale en tête, puis de la plus proche à la plus lointaine.
+  l.sort(function (x, y) { return (x.sur ? -1 : x.v[3] === null ? 999 : x.v[3]) - (y.sur ? -1 : y.v[3] === null ? 999 : y.v[3]) || x.nom.localeCompare(y.nom, "fr"); });
+  var publies = l.filter(function (x) { return x.v[0] != null; }).length;
+  function cel(x, i) {
+    var n = x.v[i];
+    if (i === 3 && x.sur) return '<td class="num" data-v="0">sur place</td>';
+    if (n == null) return '<td class="num vide">' + (i < 3 ? "non publié" : "non trouvé") + "</td>";
+    return '<td class="num" data-v="' + n + '">' + (i < 3 ? eur(n) : T.duree(n)) + "</td>";
+  }
+  var h = '<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> <a href="./">Communes</a></nav>\n<h1>Loyers et trajets des cent communes</h1>\n' +
+    '<p class="lead">Ce que coûte un logement, et le temps pour rejoindre la capitale en transport public. Touchez un titre de colonne pour trier.</p>\n' +
+    '<div class="table-wrap fp-large" tabindex="0" role="region" aria-label="Tableau des cent communes"><table id="tab-communes"><thead><tr><th>Commune</th>' +
+    COLS.map(function (c) { return '<th class="num" title="' + esc(c[1]) + '">' + esc(c[0]) + "</th>"; }).join("") + "</tr></thead><tbody>\n" +
+    l.map(function (x) { return '<tr><th scope="row"><a href="' + fichierCommune(x.nom) + '">' + esc(x.nom) + "</a></th>" + x.v.map(function (_, i) { return cel(x, i); }).join("") + "</tr>"; }).join("\n") +
+    "\n</tbody></table></div>\n<h2>Comment lire ce tableau</h2>\n<ul><li>Les loyers et les prix sont ceux des annonces, pas des contrats signés. Le loyer est celui d'un appartement, hors charges, toutes tailles confondues : une commune où l'on loue surtout des studios paraît moins chère.</li><li>Le loyer n'est publié que pour " + publies + " communes sur 100. Ailleurs il y a trop peu d'annonces, et le tableau l'écrit au lieu d'estimer.</li><li>" + "Les trajets sont calculés d'arrêt à arrêt, un matin de semaine, d'après les horaires officiels. La marche depuis chez vous s'ajoute.</li></ul>\n" +
+    '<p class="hint">Sources : ' + ["loyer_appt", "prix_appt_m2", "prix_maison_m2"].map(function (id) { return esc(C.indicateurs.filter(function (i) { return i.id === id; })[0].source); }).join(" ; ") + ". " + esc(T.source()) + "</p>\n" +
+    '<p><a href="../#trouver"><b>Classer les communes selon mon budget et mon travail</b></a></p>\n</main>\n<script src="tri.js?v=1"></script>\n';
+  var titre = "Loyers et trajets des cent communes du Luxembourg", desc = "Loyer annoncé, prix au m² et temps de transport public jusqu'à la capitale et au Kirchberg, pour les cent communes du Luxembourg, dans un tableau à trier.";
+  return { fichier: "communes/loyers-et-trajets.html", corps: h, rendre: function (date) {
+    return tete({ titre: titre, desc: desc, url: url, type: "article", ld: graphe(titre, desc, url, date, [["Accueil", ""], ["Communes", "communes/"], ["Loyers et trajets", "communes/loyers-et-trajets.html"]]) }) + h + PIED;
   } };
 }
 
@@ -230,7 +311,7 @@ function ecrire(f, s) {
   fs.writeFileSync(path.join(RACINE, f), s);
 }
 var plan = [["", null], ["prevoyance/", null], ["immatriculation/", null]];
-var pages = [sommaire()].concat(KB.fiches.map(fiche), [sommaireCommunes()], PORTRAITS.communes.map(commune));
+var pages = [sommaire()].concat(KB.fiches.map(fiche), [salaires(), sommaireCommunes(), tableauCommunes()], PORTRAITS.communes.map(commune));
 pages.forEach(function (p) {
   var adr = p.fichier.replace(/index\.html$/, ""), meme = existant(p.fichier).indexOf(p.corps) !== -1;
   var date = (meme && dateDe(SITE + adr)) || jour;

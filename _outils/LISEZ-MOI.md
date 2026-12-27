@@ -7,6 +7,9 @@ qui fabriquent des données du site, à relancer à la main quand leur source ch
 
     node _outils/pages.js
 
+Le même script fabrique `salaire-net/` (à relancer après un changement de barème ou de simulateur) et
+`communes/loyers-et-trajets.html` (après un changement de `cartes/communes_kb.js` ou `cartes/trajets_kb.js`).
+
 Refait les pages `fiches/*.html` et `communes/*.html`, `sitemap.xml` et `robots.txt` depuis `app/kb.js`. À relancer
 quand une fiche ou une question change, et quand le `?v=` de `styles.css`, `entete.css`,
 `entete.js` ou `palette.js` monte dans `index.html`. `--verifier` n'écrit rien et échoue si une
