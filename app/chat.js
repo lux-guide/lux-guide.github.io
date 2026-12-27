@@ -113,46 +113,98 @@ window.CHAT = (function () {
     });
   }
 
-  function scoreFiche(fiche, termes) {
-    var corpsTexte = (fiche.corps || []).map(function (p) {
-      return typeof p === "string" ? p : (p && p.h) || "";
-    }).join(" ");
-    var hay = normaliser([fiche.titre, fiche.resume, (fiche.tags || []).join(" "),
-      corpsTexte, fiche.cat].join(" "));
-    var titre = normaliser(fiche.titre + " " + (fiche.tags || []).join(" "));
-    var s = 0;
+  // ---------- Retrouver la bonne page ----------
+  // Trois regles, apres cinquante questions reelles dont la moitie tombait a cote :
+  // un mot se compare entier, ramene a sa racine (« passeport » n'est pas « port ») ;
+  // un mot rare compte plus qu'un mot present partout ; et une question dont les
+  // mots importants restent sans echo recoit « je ne sais pas », pas la moins
+  // mauvaise fiche.
+
+  // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
+  // et les textes. L'ordre compte, les expressions longues d'abord.
+  var PROCHES = [
+    [/\b(mere|pere|maman|papa) (celibataire|seule?|solo)\b|\bparents? seuls?\b|\bfamille monoparentale\b/g, "monoparental"],
+    [/\bcarte grise\b/g, "immatriculation"], [/\bcaution\b|\bgarantie bancaire\b|\bdepot de garantie\b/g, "garantie locative"],
+    [/\b(job|boulot|taf|poste|metier)\b/g, "emploi"], [/\b(patron|boss|chef|entreprise)\b/g, "employeur"], [/\b(proprio|proprietaire|loueur)s?\b/g, "bailleur"],
+    [/\b(vire|viree|renvoye|renvoyee|licencie|licenciee)\b/g, "licenciement"], [/\bdemissionn\w+/g, "demission"],
+    [/\b(femme|mari|epoux|epouse|compagne|compagnon)\b/g, "conjoint"], [/\b(fils|fille|gosses?|bebes?|gamins?)\b/g, "enfant"],
+    [/\b(pediatre|docteur|generaliste|toubib)s?\b/g, "medecin"], [/\b(nounou|garderie|creche|maison relais|assistante parentale)s?\b/g, "creche garde"],
+    [/\b(voiture|auto|bagnole)s?\b/g, "vehicule"], [/\b(appart|appartement|maison|studio|chambre)s?\b/g, "logement"], [/\b(poubelle|ordure)s?\b/g, "dechet"],
+    [/\bretraites?\b/g, "pension"], [/\b(maladies?|malades?)\b/g, "maladie"], [/\bimpots?\b|\bimpose[es]?\b|\bfiscal\w*/g, "impot"], [/\bcelibataires?\b/g, "celibataire"],
+    [/\bacheter\b|\bachete\b|\bacquerir\b|\bachats?\b/g, "achat"], [/\bvendre\b|\bventes?\b/g, "vente"], [/\b(louer|loue|location)\b/g, "location"], [/\b(emprunt|credit immobilier|pret immobilier|prets?)s?\b/g, "pret"],
+    [/\b(augmente|augmenter|augmentation|hausse)\b/g, "hausse"], [/\bemmenag\w+|\bdemenag\w+/g, "demenagement"], [/\b(deces|decede|decedee|mort|morte|mourir)\b/g, "deces"], [/\bdivorc\w+/g, "divorce"],
+    [/\b(bourses?|aidefi)\b/g, "bourse"], [/\b(etudiante?s?|universite|fac)\b/g, "etudiant etudes"], [/\b(patente|auto entrepreneur|freelance|a mon compte)\b/g, "independant"], [/\bheures sup\b/g, "heures supplementaires"],
+    [/\b(frontaliere?s?)\b/g, "frontalier"], [/\bgratuite?s?\b/g, "gratuit"], [/\bmutuelle\b/g, "complementaire sante"], [/\brembours\w+/g, "remboursement"], [/\b(toubib)\b/g, "medecin"], [/\b(paye|paie|paient|payer|payes)\b/g, "payer"],
+    [/\b(perdue?s?|perte|vole|volee)\b/g, "perte"], [/\bvisas?\b/g, "visa sejour"], [/\brend(re|s|u|ue|ent)?\b/g, "rendre"], [/\bcout\w*\b|\bprix\b|\btarifs?\b/g, "prix"], [/\baides?\b/g, "aide"], [/\bpapa\b/g, "pere"]
+  ];
+  var VIDES2 = ("quel quelle quels quelles lequel laquelle est ce cest quest quoi ai as avez avons ont suis sommes etes etait serait sera sont fait faire fais font faites faudra veux veut voudrais vouloir pouvoir puisse pouvez doivent devoir " +
+    "aller vais vas ici luxembourg luxembourgeois luxembourgeoise pays moi toi lui leur leurs notre nos votre vos se me te ne pas plus moins tres trop bien encore deja aussi alors donc si sans sous chez vers entre apres avant pendant depuis lors tout tous toute toutes " +
+    "chose passe passer arrive arriver viens venir obtenir trouver savoir sait besoin mettre prendre donner demander arrete jamais rien gens personne personnes type sorte existe avoir eu cela ca cet car comme meme autre autres beaucoup peu").split(" ");
+  function racine(m) {
+    var r = m.replace(/(.{3})[sx]$/, "$1").replace(/(.{4})(issement|ement|ation|ition|ateur|ateurs|ante|ables?|ibles?|euse|eur|ive|if|ment|ees?|er|ir|ent|ant|e)$/, "$1");
+    return r.replace(/([lnmtsrp])\1$/, "$1");
+  }
+  function racines(texte) {
+    var t = normaliser(texte);
+    PROCHES.forEach(function (p) { t = t.replace(p[0], p[1]); });
+    return t.split(" ").filter(function (m) { return (m.length > 2 || /^(1a|1b|a1|u1|s1|ue|cv|tva)$/.test(m)) && VIDES.indexOf(m) === -1 && VIDES2.indexOf(m) === -1; }).map(racine);
+  }
+
+  // L'index : pour chaque texte, ses racines et leur poids. Refait si la base change.
+  var INDEX = null, SEUIL = 4.5;
+  function indexer() {
+    var K = window.KB, sig = K.fiches.length + "/" + K.faq.length;
+    if (INDEX && INDEX.sig === sig && INDEX.K === K) return INDEX;
+    var df = {}, n = 0;
+    function doc(o, champs) {
+      var p = {};
+      champs.forEach(function (c) { racines(c[0]).forEach(function (r) { if (!(p[r] >= c[1])) p[r] = c[1]; }); });
+      Object.keys(p).forEach(function (r) { df[r] = (df[r] || 0) + 1; }); n++;
+      return { o: o, p: p };
+    }
+    INDEX = { sig: sig, K: K,
+      faq: K.faq.map(function (q) { return doc(q, [[q.q + " " + (q.mots || ""), 1], [q.a, .35]]); }),
+      fiches: K.fiches.map(function (f) {
+        return doc(f, [[f.titre + " " + (f.tags || []).join(" "), 1], [f.resume, .7], [(f.corps || []).map(function (p) { return typeof p === "string" ? "" : (p && p.h) || ""; }).join(" "), .6],
+          [(f.corps || []).filter(function (p) { return typeof p === "string"; }).join(" ") + " " + (f.aRetenir || []).join(" "), .4]]);
+      }) };
+    INDEX.poids = function (r) { return Math.log(1 + n / ((df[r] || 0) + .5)); };
+    return INDEX;
+  }
+
+  // La part de la question retrouvee dans un texte, de 0 a 1, chaque mot pesant
+  // selon sa rarete. Un mot inconnu du guide pese le plus lourd : c'est lui qui dit
+  // que l'on ne sait pas.
+  function couverture(p, termes, I, exact) {
+    var a = 0, b = 0;
     termes.forEach(function (t) {
-      if (titre.indexOf(t) !== -1) s += 5;
-      else if (hay.indexOf(t) !== -1) s += 2;
+      var w = I.poids(t), v = p[t] || 0;
+      // Un mot en cours de frappe, « immatri », vaut le mot entier dans une liste.
+      if (!v && !exact && t.length > 3) for (var k in p) if (k.indexOf(t) === 0 && p[k] * .8 > v) v = p[k] * .8;
+      a += w * v; b += w;
     });
-    return s;
+    return b ? a / b : 0;
   }
 
   function rechercher(question, limite) {
-    var termes = mots(question);
+    var I = indexer(), termes = racines(question);
     if (!termes.length) return [];
-    var res = window.KB.fiches.map(function (f) {
-      return { fiche: f, score: scoreFiche(f, termes) };
-    }).filter(function (x) { return x.score > 0; });
+    var res = I.fiches.map(function (d) { return { fiche: d.o, score: couverture(d.p, termes, I) * 10 }; }).filter(function (x) { return x.score > 1.2; });
     res.sort(function (a, b) { return b.score - a.score; });
+    if (res.length) { var h = res[0].score * .3; res = res.filter(function (x) { return x.score >= h; }); }
     return res.slice(0, limite || 3);
   }
 
   function chercherFaq(question) {
-    var termes = mots(question);
+    var I = indexer(), termes = racines(question), best = null, bestScore = 0;
     if (!termes.length) return null;
-    var best = null, bestScore = 0;
-    window.KB.faq.forEach(function (item) {
-      // Un mot dans la question compte double : « permis etranger » tombait sur
-      // le controle technique, dont la reponse cite les memes mots en passant.
-      var titre = normaliser(item.q), corps = normaliser(item.a), s = 0, vus = 0;
-      termes.forEach(function (t) {
-        if (titre.indexOf(t) !== -1) { s += 2; vus++; }
-        else if (corps.indexOf(t) !== -1) { s += 1; vus++; }
-      });
-      if (vus / termes.length >= 0.5 && s > bestScore) { bestScore = s; best = item; }
+    I.faq.forEach(function (d) {
+      // Une question courte et proche passe devant une longue qui contient tout.
+      var titre = racines(d.o.q), mienne = titre.concat(racines(d.o.mots || "")), communs = titre.filter(function (r) { return termes.indexOf(r) !== -1; }).length;
+      var s = couverture(d.p, termes, I, true) + .12 * (titre.length ? communs / titre.length : 0);
+      if (s > bestScore && termes.some(function (t) { return mienne.indexOf(t) !== -1; })) { bestScore = s; best = d.o; }
     });
-    return best;
+    return bestScore >= .6 ? { item: best, score: bestScore } : null;
   }
 
   // Petites phrases de conversation, pour que l'echange reste naturel.
@@ -189,8 +241,8 @@ window.CHAT = (function () {
     paras.forEach(function (p) {
       var phrases = String(p).match(/[^.!?]+(?:[.!?](?!\s+[A-ZÀ-Ý«])[^.!?]*)*[.!?]*/g) || [String(p)];
       phrases.forEach(function (ph, i) {
-        var n = normaliser(ph), s = 0;
-        termes.forEach(function (t) { if (n.indexOf(t) !== -1) s += 1; });
+        var n = racines(ph), s = 0;
+        termes.forEach(function (t) { if (n.indexOf(t) !== -1) s += indexer().poids(t); });
         // A egalite, la premiere : la fiche pose ses regles avant ses cas particuliers.
         if (!s || (mieux && s <= mieux.s)) return;
         // « Il integre bien les enfants » ne se comprend pas sans la phrase d'avant.
@@ -229,21 +281,23 @@ window.CHAT = (function () {
       }
     }
 
-    var faq = chercherFaq(question);
+    var trouvee = chercherFaq(question), faq = trouvee && trouvee.item;
     var hits = rechercher(question, 3);
-    var pertinent = hits.length && hits[0].score >= 5;
+    var pertinent = hits.length && hits[0].score >= SEUIL;
+    // La fiche couvre toute la question, la question voisine la moitie : la fiche.
+    if (faq && pertinent && hits[0].score > trouvee.score * 10 + 2) faq = null;
 
     var toucheContrats = window.CONTRATS_KB &&
       /(assur|contrat|couvert|couverture|sinistre|franchise|indemnis|vole?\b|degat)/.test(q);
 
     if (!faq && !pertinent) {
-      var suggestions = fichesPourProfil(profil).slice(0, 4)
-        .map(function (f) { return f.titre; }).join(", ");
+      // Dire que l'on ne sait pas, et donner ou chercher, plutot qu'une reponse a cote.
       return {
-        texte: "Aucune fiche du guide ne correspond à ces mots.\n\n" +
-          "Sujets couverts qui vous concernent : " + suggestions + ".\n" +
-          "Essayez un mot plus simple, ou parcourez les fiches.",
-        sources: [], fiches: [],
+        texte: "Le guide n'a pas de réponse sûre à cette question.\n\n" +
+          (hits.length ? "Les fiches les plus proches sont proposées ci-dessous. " : "Essayez avec un ou deux mots simples. ") +
+          "Pour une démarche officielle, le moteur de recherche de Guichet.lu couvre tous les sujets.",
+        sources: [{ t: "Guichet.lu, toutes les démarches", u: "https://guichet.public.lu/fr/citoyens.html" }],
+        fiches: hits.map(function (h) { return h.fiche.id; }),
         comparateur: toucheContrats
       };
     }
@@ -260,7 +314,7 @@ window.CHAT = (function () {
       var sienne = window.KB.fiches.filter(function (f) { return f.id === faq.fiche; })[0];
       if (sienne) {
         principale = sienne;
-        hits = [{ fiche: sienne }].concat(hits.filter(function (h) { return h.fiche !== sienne && h.score >= 5; }));
+        hits = [{ fiche: sienne }].concat(hits.filter(function (h) { return h.fiche !== sienne && h.score >= SEUIL; }));
         pertinent = true;
       }
     }
@@ -268,7 +322,7 @@ window.CHAT = (function () {
       // Le corps peut contenir des sous-titres { h: ... } : on ne garde que les paragraphes.
       // Reponse courte : l'essentiel tient dans une bulle, la fiche donne le detail.
       var paras = (principale.corps || []).filter(function (p) { return typeof p === "string"; });
-      parts.push("D'après la fiche « " + principale.titre + " » : " + resumer(passage(paras, mots(question)), 420));
+      parts.push("D'après la fiche « " + principale.titre + " » : " + resumer(passage(paras, racines(question)), 420));
     }
     if (principale && principale.aRetenir && principale.aRetenir.length) {
       parts.push("À retenir :\n" + principale.aRetenir.slice(0, 2)

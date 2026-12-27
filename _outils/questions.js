@@ -1,0 +1,53 @@
+// Pose à l'assistant de vraies questions, écrites comme les gens les disent, et
+// vérifie qu'il ouvre la bonne fiche. « null » : le guide n'a pas la réponse,
+// et l'assistant doit le dire plutôt que d'en proposer une à côté.
+//   node _outils/questions.js
+var fs = require("fs"), vm = require("vm"), path = require("path"), R = path.join(__dirname, "..");
+var ATTENDU = {
+  "Comment inscrire mon fils à l'école en cours d'année ?": "ecole",
+  "Mes enfants ne parlent pas français, comment ça se passe ?": "ecole",
+  "Où trouver un pédiatre ?": "sante_pratique",
+  "Combien coûte la crèche ?": "garde",
+  "Qui garde mon enfant après l'école ?": "garde",
+  "Mon propriétaire augmente le loyer, est-ce qu'il a le droit ?": "bail",
+  "Qui paie les frais d'agence ?": "bail",
+  "Est-ce que je peux quitter mon appartement avant la fin du bail ?": "demenager|bail",
+  "Le propriétaire ne me rend pas ma caution": "bail",
+  "Combien d'apport pour acheter un appartement ?": "achat",
+  "C'est quoi le Bëllegen Akt ?": "achat",
+  "Est-ce qu'il y a des aides de l'État pour acheter ?": "achat",
+  "Le père ne paie pas la pension alimentaire": "coup_dur",
+  "Quelle classe d'impôt pour un parent seul ?": "impots_classes",
+  "Mon enfant est malade, puis-je rester à la maison ?": "maladie",
+  "Je suis étudiant, puis-je travailler ?": "etudes",
+  "Comment avoir une bourse ?": "etudes",
+  "Combien de jours de télétravail en Belgique ?": "frontalier",
+  "Où se faire rembourser le médecin quand on habite en France ?": "frontalier",
+  "Le train est-il gratuit depuis Thionville ?": "transport",
+  "À quel âge je peux partir à la retraite ?": "pension",
+  "Je viens d'être licencié, que faire ?": "chomage",
+  "Combien de temps je touche le chômage ?": "chomage",
+  "Qu'est-ce que le REVIS ?": "coup_dur",
+  "Je n'arrive plus à payer mon loyer": "coup_dur",
+  "Comment refaire ma carte d'identité ?": "papiers",
+  "Comment faire un passeport ?": "papiers",
+  "J'ai perdu mon portefeuille": "papiers",
+  "Comment divorcer ?": "separation",
+  "Un proche est décédé, que faut-il faire ?": "deces",
+  "C'est quoi la carte bleue européenne ?": null,
+  "Mon diplôme est-il reconnu au Luxembourg ?": null,
+  "Comment obtenir une carte d'invalidité ?": null
+};
+var w = { location: { hostname: "x" } }; w.window = w;
+var c = vm.createContext({ window: w, document: {}, localStorage: { getItem: function () { return null; } }, Promise: Promise, setTimeout: setTimeout, console: console });
+["app/fiches/vehicule.js", "app/kb.js", "app/chat.js"].forEach(function (f) {
+  vm.runInContext(fs.readFileSync(path.join(R, f), "utf8").replace(/^\ufeff/, ""), c);
+});
+var ratees = 0, qs = Object.keys(ATTENDU);
+Promise.all(qs.map(function (q) {
+  return w.CHAT.repondre(q, w.CHAT.profilVide(), []).then(function (r) {
+    var sur = !/pas de réponse sûre/.test(r.texte), eu = sur ? (r.fiches || [])[0] || "rien" : null, veut = ATTENDU[q];
+    if (veut === null ? eu === null : veut.split("|").indexOf(eu) !== -1) return;
+    ratees++; console.log("RATÉ  " + q + "\n      attendu " + (veut || "aucune réponse sûre") + ", obtenu " + (eu || "aucune réponse sûre"));
+  });
+})).then(function () { console.log(qs.length - ratees + " questions justes sur " + qs.length); process.exit(ratees ? 1 : 0); });

@@ -1186,11 +1186,12 @@ window.KB = {
         "La CNS peut vous contrôler dès le premier jour, à votre domicile, entre 8 heures et 21 heures. Si vous séjournez à une autre adresse pendant l'arrêt, déclarez-la. Un séjour à l'étranger suppose une autorisation préalable de la caisse, accordée dans des cas limités et à demander au moins une semaine avant le départ. Partir se reposer dans sa famille sans autorisation expose à la suspension de l'indemnité, et c'est une erreur fréquente chez les expatriés."
       ],
       aRetenir: [
+        "Enfant malade : 12 jours par enfant avant 4 ans, 18 jours de 4 à 12 ans, avec un certificat médical.",
         "Prévenir l'employeur le premier jour, certificat chez lui au plus tard le troisième.",
         "Salaire maintenu jusqu'à la fin du mois du 77e jour, puis indemnité versée par la CNS.",
         "Pas de sortie les cinq premiers jours, et pas de séjour à l'étranger sans accord de la CNS."
       ],
-      sources: [{ t: "ITM, délai pour informer l'employeur de sa maladie (page lue le 27 décembre 2026)", u: "https://itm.public.lu/fr/questions-reponses/droit-travail/maladie/a/a1.html" }, { t: "ITM, l'employeur n'a pas été informé de la maladie (page lue le 27 décembre 2026)", u: "https://itm.public.lu/fr/questions-reponses/droit-travail/maladie/a/a7.html" }, { t: "CNS, déclaration d'incapacité de travail des salariés (page lue le 26 décembre 2026)", u: "https://cns.public.lu/fr/assure/droits-demarches/dossiers-thematiques/salaries-independants/declaration-incapacite-salarie.html" }, { t: "CNS, indemnité de maladie des salariés", u: "https://cns.public.lu/fr/assure/droits-demarches/dossiers-thematiques/salaries-independants/indemnite-maladie-salaries.html" }, { t: "CNS, sorties autorisées en maladie", u: "https://cns.public.lu/fr/assure/droits-demarches/dossiers-thematiques/salaries-independants/sorties-autorisees-maladie.html" }, { t: "Guichet.lu, déclaration d'une incapacité de travail", u: "https://guichet.public.lu/fr/citoyens/travail/conditions-travail/visite-medicale/incapacite-travail-reclassement/declaration-incapacite-travail.html" }]
+      sources: [{ t: "Guichet.lu, congé en cas de maladie de son enfant (page lue le 27 décembre 2026)", u: "https://guichet.public.lu/fr/citoyens/travail/conges-jours-feries/situation-personnelle/conge-maladie-enfant.html" }, { t: "ITM, délai pour informer l'employeur de sa maladie (page lue le 27 décembre 2026)", u: "https://itm.public.lu/fr/questions-reponses/droit-travail/maladie/a/a1.html" }, { t: "ITM, l'employeur n'a pas été informé de la maladie (page lue le 27 décembre 2026)", u: "https://itm.public.lu/fr/questions-reponses/droit-travail/maladie/a/a7.html" }, { t: "CNS, déclaration d'incapacité de travail des salariés (page lue le 26 décembre 2026)", u: "https://cns.public.lu/fr/assure/droits-demarches/dossiers-thematiques/salaries-independants/declaration-incapacite-salarie.html" }, { t: "CNS, indemnité de maladie des salariés", u: "https://cns.public.lu/fr/assure/droits-demarches/dossiers-thematiques/salaries-independants/indemnite-maladie-salaries.html" }, { t: "CNS, sorties autorisées en maladie", u: "https://cns.public.lu/fr/assure/droits-demarches/dossiers-thematiques/salaries-independants/sorties-autorisees-maladie.html" }, { t: "Guichet.lu, déclaration d'une incapacité de travail", u: "https://guichet.public.lu/fr/citoyens/travail/conditions-travail/visite-medicale/incapacite-travail-reclassement/declaration-incapacite-travail.html" }]
     },
     {
       id: "conge_parental",
@@ -1333,6 +1334,125 @@ window.KB = {
       sources: [{ t: "Guichet.lu, déclaration d'arrivée et de départ à la commune (page lue le 26 décembre 2026)", u: "https://guichet.public.lu/fr/citoyens/citoyennete/changement-adresse/depart-arrivee-commune.html" }, { t: "Administration des contributions directes, informations pour les non-résidents", u: "https://impotsdirects.public.lu/fr/support/foire-aux-questions/faq-fr/non-residents.html" }, { t: "Guichet.lu, mise hors circulation définitive d'un véhicule", u: "https://guichet.public.lu/fr/citoyens/transport/transports-individuels/vehicule-motorise/vendre-retirer-vehicule/mise-hors-circulation-definitive.html" }]
     },
     {
+      id: "papiers",
+      titre: "Carte d'identité, passeport, papiers perdus",
+      cat: "Administratif",
+      verifie: "2026-12-27",
+      resume: "Où les demander, combien cela coûte, et les gestes à faire tout de suite en cas de perte ou de vol.",
+      tags: ["carte d'identité", "passeport", "perte", "vol", "portefeuille", "papiers", "police", "renouvellement"],
+      corps: [
+        "Le Luxembourg délivre une carte d'identité ou un passeport à ses ressortissants. Si vous avez une autre nationalité, c'est le consulat ou l'ambassade de votre pays qui renouvelle vos papiers, même quand vous habitez ici.",
+        { h: "La carte d'identité luxembourgeoise" },
+        "Elle est obligatoire à partir de 15 ans pour un Luxembourgeois qui réside au pays. Elle se demande en personne à la commune, à l'accueil de Guichet.lu, 33 avenue de la Gare à Luxembourg, ou dans son bus itinérant. Comptez 10 jours ouvrés, ou 3 jours en procédure accélérée.",
+        { h: "Le passeport luxembourgeois" },
+        "Il se demande à la commune et coûte 50 euros pour un adulte, avec une validité de 10 ans. Le délai est de 7 jours ouvrables, ou de 3 jours en urgence, pour 150 euros. Chaque enfant a son propre passeport. Certains pays exigent encore six mois de validité : vérifiez avant de réserver un voyage.",
+        { h: "Papiers perdus ou volés" },
+        "Déclarez la perte ou le vol à la police, dans un commissariat ou en ligne sur MyGuichet. Vous recevez une attestation, nécessaire pour refaire la carte. Prévenez aussi votre commune. Avec une carte luxembourgeoise, avertissez l'accueil de Guichet.lu, qui la suspend : vous avez 7 jours ouvrables pour la retrouver avant qu'elle soit annulée pour de bon.",
+        "Si votre portefeuille contenait aussi vos cartes bancaires, appelez d'abord votre banque pour les bloquer."
+      ],
+      tableaux: [{ titre: "Prix et délais", colonnes: ["Document", "Prix", "Délai"], lignes: [["Carte d'identité, plus de 15 ans", "14 €", "10 jours ouvrés"], ["Carte d'identité, 4 à 15 ans", "10 €", "10 jours ouvrés"], ["Carte d'identité, moins de 4 ans", "5 €", "10 jours ouvrés"], ["Carte d'identité en accéléré", "45 €", "3 jours ouvrés"], ["Passeport d'adulte, 10 ans", "50 €", "7 jours ouvrables"], ["Passeport en urgence", "150 €, ou 90 € avant 4 ans", "3 jours ouvrables"]] }],
+      aRetenir: [
+        "Papiers perdus : police, puis commune, puis nouvelle demande.",
+        "Étranger, renouvelez vos papiers auprès de votre consulat.",
+        "Un enfant a son propre passeport."
+      ],
+      sources: [
+        { t: "Guichet.lu, demander une carte d'identité (page lue le 27 décembre 2026)", u: "https://guichet.public.lu/fr/citoyens/citoyennete/papiers-identite/carte-identite/demande-carte-identite.html" },
+        { t: "Guichet.lu, perte ou vol de la carte d'identité (page lue le 27 décembre 2026)", u: "https://guichet.public.lu/fr/citoyens/citoyennete/papiers-identite/carte-identite/perte-vol.html" },
+        { t: "Guichet.lu, passeport d'un résident (page lue le 27 décembre 2026)", u: "https://guichet.public.lu/fr/citoyens/citoyennete/papiers-identite/titre-voyage/passeport-biometrique-resident.html" }
+      ]
+    },
+    {
+      id: "coup_dur",
+      titre: "Quand l'argent manque",
+      cat: "Finances",
+      verifie: "2026-12-27",
+      resume: "Loyer en retard, dettes, pension alimentaire impayée : à qui s'adresser, et quelles aides existent.",
+      tags: ["revis", "aide sociale", "office social", "dettes", "surendettement", "loyer impayé", "pension alimentaire", "difficultés", "revenu"],
+      corps: [
+        "N'attendez pas d'avoir plusieurs mois de retard. Le premier interlocuteur est l'office social de votre commune : il regarde à quoi vous avez droit, aide à remplir les demandes et peut avancer une aide si une prestation tarde.",
+        { h: "L'office social" },
+        "Toute personne qui séjourne légalement au Luxembourg a en principe droit à l'aide sociale. Elle peut prendre la forme d'un accompagnement, d'une aide financière ou matérielle, et au besoin d'un hébergement d'urgence. Un citoyen de l'Union qui n'a pas d'emploi n'a pas droit à l'aide en argent pendant ses trois premiers mois, ni tant qu'il cherche un premier emploi.",
+        { h: "Le REVIS, revenu d'inclusion sociale" },
+        "Il complète les revenus d'un ménage qui passe sous un seuil. Il faut en général avoir au moins 25 ans, habiter légalement au Luxembourg et être inscrit à l'ADEM si l'on peut travailler. Une personne d'un pays hors de l'Union doit en principe y avoir résidé cinq ans au cours des vingt dernières années. La demande se fait au Fonds national de solidarité.",
+        { h: "Une pension alimentaire qui n'arrive pas" },
+        "Si un jugement fixe la pension et que les moyens légaux n'ont rien donné, le Fonds national de solidarité peut avancer les sommes et les réclamer ensuite à l'autre parent. Il faut résider au Luxembourg depuis cinq ans sans interruption et être dans une situation économique difficile.",
+        { h: "Trop de dettes" },
+        "Une procédure de surendettement existe pour les particuliers domiciliés au Luxembourg. Elle commence par une phase amiable devant la Commission de médiation, puis passe devant le juge de paix si aucun accord n'est trouvé. Ne prenez pas de nouveau crédit entre-temps : cela peut vous en faire exclure."
+      ],
+      aRetenir: [
+        "Premier réflexe : l'office social de votre commune.",
+        "REVIS et pension alimentaire impayée : Fonds national de solidarité.",
+        "Loyer en retard : écrivez au propriétaire et proposez un calendrier avant qu'il n'agisse."
+      ],
+      sources: [
+        { t: "Guichet.lu, aide sociale et offices sociaux (page lue le 27 décembre 2026)", u: "https://guichet.public.lu/fr/citoyens/aides/famille-education/aides-sociales/aide-sociale.html" },
+        { t: "Guichet.lu, REVIS (page lue le 27 décembre 2026)", u: "https://guichet.public.lu/fr/citoyens/aides/famille-education/revenus-modestes/revenu-inclusion-sociale-revis.html" },
+        { t: "Guichet.lu, avance d'une pension alimentaire (page lue le 27 décembre 2026)", u: "https://guichet.public.lu/fr/citoyens/aides/famille-education/revenus-modestes/avance-recouvrement-pension-alimentaire.html" },
+        { t: "Guichet.lu, surendettement d'un particulier (page lue le 27 décembre 2026)", u: "https://guichet.public.lu/fr/citoyens/justice/surendettement/surendettement.html" }
+      ]
+    },
+    {
+      id: "separation",
+      titre: "Se séparer ou divorcer",
+      cat: "Famille",
+      verifie: "2026-12-27",
+      resume: "Deux formes de divorce, un avocat presque toujours nécessaire, et des mesures provisoires possibles dès le début.",
+      tags: ["divorce", "séparation", "séparation de corps", "avocat", "garde des enfants", "juge aux affaires familiales", "médiation"],
+      corps: [
+        "Le Luxembourg connaît deux formes de divorce. Le choix dépend d'une seule question : êtes-vous d'accord sur tout ?",
+        { h: "D'accord sur tout : le consentement mutuel" },
+        "Aucune condition d'âge ni de durée du mariage. Un notaire fait l'inventaire et le partage des biens, s'il y en a. Un avocat à la Cour ou un notaire rédige ensuite une convention : logement de chacun, autorité parentale, résidence des enfants, contributions et pensions.",
+        { h: "Pas d'accord : la rupture irrémédiable" },
+        "L'un des conjoints, ou les deux, saisit le juge aux affaires familiales par un avocat à la Cour. Les époux sont convoqués dans les 15 jours qui suivent le dépôt des pièces, à une audience fixée au plus tard un mois et huit jours après. Les actes étrangers doivent être récents et traduits par un traducteur assermenté, et légalisés s'ils viennent d'une autorité étrangère.",
+        { h: "En attendant le jugement" },
+        "Le tribunal peut, à tout moment, fixer des mesures provisoires : qui garde le logement, où vivent les enfants, quelle pension est versée. Une médiation familiale est possible, et le juge peut accorder un délai d'un mois au plus pour s'y renseigner.",
+        "La séparation de corps met fin à l'obligation de vivre ensemble, mais pas au mariage. Pensez aussi à l'impôt : un divorce change la classe, mais pas tout de suite."
+      ],
+      aRetenir: [
+        "Accord complet : convention par avocat ou notaire.",
+        "Désaccord : avocat à la Cour et juge aux affaires familiales.",
+        "Des mesures provisoires peuvent protéger dès le début."
+      ],
+      sources: [
+        { t: "Guichet.lu, divorce par consentement mutuel (page lue le 27 décembre 2026)", u: "https://guichet.public.lu/fr/citoyens/famille-education/vie-conjugale/separation-divorce/divorce-consentement-mutuel.html" },
+        { t: "Guichet.lu, divorce pour rupture irrémédiable (page lue le 27 décembre 2026)", u: "https://guichet.public.lu/fr/citoyens/famille-education/vie-conjugale/separation-divorce/divorce-rupture-irremediable-relations-conjugales.html" }
+      ]
+    },
+    {
+      id: "deces",
+      titre: "Après le décès d'un proche",
+      cat: "Famille",
+      verifie: "2026-12-27",
+      resume: "Ce qui se fait dans les premiers jours, qui prévenir ensuite, et les aides qu'il faut demander.",
+      tags: ["décès", "mort", "obsèques", "succession", "héritage", "pension de survie", "indemnité funéraire", "veuf", "veuve"],
+      corps: [
+        "Vous n'avez pas à tout faire seul : l'entreprise de pompes funèbres peut déclarer le décès à votre place.",
+        { h: "Les premiers jours" },
+        "Le médecin établit une attestation. Le décès se déclare à la commune où il a eu lieu, avec cette attestation et les papiers du défunt. La commune remet l'acte de décès et les permis pour le transport et l'inhumation. Demandez plusieurs exemplaires de l'acte : presque tous les organismes en veulent un.",
+        "Un salarié a droit à un congé extraordinaire : 3 jours pour un conjoint, un partenaire, un parent, un beau-parent ou un enfant, 5 jours pour un enfant mineur, 1 jour pour un grand-parent, un petit-enfant, un frère ou une sœur.",
+        { h: "Qui prévenir" },
+        "La caisse de maladie, la caisse de pension, l'employeur, la banque, les assurances, l'école des enfants, et le consulat si la personne était étrangère. Pour la banque et pour un véhicule à son nom, un notaire doit établir un acte de notoriété.",
+        { h: "Ce qu'il faut demander" },
+        "L'indemnité funéraire est de 1 289,91 euros à l'indice actuel, dans la limite des frais payés. Envoyez les factures acquittées à la caisse de maladie du défunt, avec un extrait de l'acte de décès. La pension de survie du conjoint ou du partenaire n'est pas automatique : elle se demande à la Caisse nationale d'assurance pension, sous conditions.",
+        { h: "La succession" },
+        "La déclaration de succession se dépose à l'Administration de l'enregistrement dans les 6 mois d'un décès au Luxembourg. Le délai est de 8 mois si le décès a eu lieu dans un autre pays d'Europe, et plus long au-delà. Côté impôt, un veuf ou une veuve garde la classe 2 pendant trois ans, puis passe en classe 1a."
+      ],
+      aRetenir: [
+        "Déclarer à la commune du lieu du décès, avec l'attestation du médecin.",
+        "Pension de survie et indemnité funéraire : il faut les demander.",
+        "Déclaration de succession : 6 mois pour un décès au Luxembourg."
+      ],
+      sources: [
+        { t: "Guichet.lu, déclarer un décès (page lue le 27 décembre 2026)", u: "https://guichet.public.lu/fr/citoyens/sante/fin-vie/deces/declaration-deces.html" },
+        { t: "Guichet.lu, congé extraordinaire (page lue le 27 décembre 2026)", u: "https://guichet.public.lu/fr/citoyens/travail/conges-jours-feries/situation-personnelle/conge-extraordinaire.html" },
+        { t: "Guichet.lu, indemnité funéraire (page lue le 27 décembre 2026)", u: "https://guichet.public.lu/fr/citoyens/sante/fin-vie/prestations-survivants/indemnite-funeraire.html" },
+        { t: "Guichet.lu, pension de survie (page lue le 27 décembre 2026)", u: "https://guichet.public.lu/fr/citoyens/sante/fin-vie/prestations-survivants/pension-survie.html" },
+        { t: "Guichet.lu, déclaration de succession (page lue le 27 décembre 2026)", u: "https://guichet.public.lu/fr/citoyens/sante/fin-vie/deces/declaration-succession.html" },
+        { t: "Guichet.lu, impôt après le décès du conjoint (page lue le 27 décembre 2026)", u: "https://guichet.public.lu/fr/citoyens/sante/fin-vie/deces/deces.html" }
+      ]
+    },
+    {
       id: "animaux",
       titre: "Chiens et animaux de compagnie",
       cat: "Quotidien",
@@ -1423,6 +1543,31 @@ window.KB = {
 
   // `une` : les trois questions montrées d'abord dans chaque thème.
   faq: [
+    { q: "Qui peut garder mon enfant avant et après l'école ?", a: "Les maisons relais, les crèches et les assistants parentaux. Le chèque-service accueil réduit le prix chez les prestataires conventionnés, pour les enfants de moins de douze ans. Il se demande à votre commune. Inscrivez-vous tôt : les listes d'attente se comptent souvent en mois.", fiche: "garde", mots: "garderie périscolaire maison relais soir garder après école" },
+    { q: "Comment trouver un médecin ou un pédiatre ?", a: "Vous choisissez librement votre médecin, et vous pouvez voir un spécialiste sans passer par un généraliste. Les places pour de nouveaux patients sont parfois rares : cherchez dès votre arrivée, surtout pour un pédiatre ou un gynécologue. En urgence, le 112 est gratuit.", fiche: "sante_pratique", mots: "pédiatre docteur généraliste trouver chercher gynécologue" },
+    { q: "Mon enfant ne parle ni français ni luxembourgeois, comment se passe l'école ?", a: "Prenez rendez-vous avec le Service de l'intégration et de l'accueil scolaires, le SIA : il oriente les élèves qui arrivent de l'étranger, même en visioconférence avant l'arrivée. Le luxembourgeois domine à partir de quatre ans, puis viennent l'allemand et le français. Des écoles publiques européennes existent aussi.", fiche: "ecole", mots: "enfants langue parlent anglais accueil" },
+    { q: "Le train est-il gratuit depuis Thionville, Arlon ou Trèves ?", a: "Seulement sur la partie luxembourgeoise du trajet, en seconde classe. Vous payez la partie située hors du pays. Les trains de seconde classe restent gratuits jusqu'à Athus, Audun-le-Tiche et Volmerange-les-Mines.", fiche: "transport", mots: "frontalier frontière gratuit metz france belgique allemagne" },
+    { q: "Je suis frontalier, puis-je voir un médecin dans mon pays ?", a: "Oui. Demandez à la CNS le document S1, ou le formulaire BL1 si vous habitez en Belgique. Il vous inscrit à la caisse de votre pays de résidence : vous êtes alors couvert des deux côtés de la frontière.", fiche: "frontalier", mots: "rembourser remboursement médecin habite france allemagne belgique soigner" },
+    { q: "Un étudiant qui travaille garde-t-il son aide financière ?", a: "Oui, jusqu'à une limite. Si son revenu dépasse en moyenne 80 % du salaire social minimum non qualifié pendant le semestre, l'aide n'est plus versée que sous forme de prêt.", fiche: "etudes", mots: "travailler job étudiant étudier emploi salaire" },
+    { q: "Combien coûtent les frais d'inscription à l'université ?", a: "Ils varient selon le programme, et l'Université du Luxembourg demande la même somme aux étudiants étrangers. L'aide de l'État prend en charge jusqu'à 3 800 euros de frais par année, pour moitié en bourse et pour moitié en prêt.", fiche: "etudes", mots: "coûte prix inscription université" },
+    { q: "Je viens d'être licencié, que faire en premier ?", a: "Inscrivez-vous à l'ADEM dès le lendemain de la fin du contrat : la demande d'indemnité se fait dans les quatre semaines. Vous pouvez aussi demander par écrit les motifs du licenciement, une lettre prête est sur le site. Un frontalier s'inscrit dans son pays de résidence.", fiche: "chomage", mots: "licenciement viré perdu emploi travail démarches" },
+    { q: "Le propriétaire ne me rend pas ma garantie locative, que faire ?", a: "La première moitié est due au plus tard un mois après la remise des clés, si l'état des lieux de sortie est conforme et qu'aucun loyer n'est dû. Passé ce délai, envoyez une mise en demeure en recommandé : la lettre est prête sur le site. Sans réponse, la justice de paix tranche.", fiche: "bail", mots: "caution rendre récupérer bloquée retard" },
+    { q: "J'ai perdu mon portefeuille ou mes papiers, que faire ?", a: "Appelez d'abord votre banque pour bloquer les cartes. Déclarez ensuite la perte ou le vol à la police, au commissariat ou sur MyGuichet : l'attestation reçue sert à refaire vos papiers. Prévenez aussi votre commune. Étranger, adressez-vous à votre consulat pour une nouvelle carte ou un passeport.", fiche: "papiers", mots: "perte vol portefeuille carte papiers" },
+    { q: "Comment obtenir ou renouveler une carte d'identité ?", a: "Un Luxembourgeois la demande en personne à sa commune ou à l'accueil de Guichet.lu. Elle coûte 14 euros à partir de 15 ans et arrive en 10 jours ouvrés, ou en 3 jours pour 45 euros. Si vous avez une autre nationalité, c'est votre consulat qui délivre la vôtre.", fiche: "papiers", mots: "refaire carte identité perdue" },
+    { q: "Comment faire un passeport ?", a: "Un Luxembourgeois le demande au bureau de la population de sa commune. Il coûte 50 euros pour un adulte et arrive en 7 jours ouvrables, ou en 3 jours pour 150 euros. Si vous avez une autre nationalité, adressez-vous à votre consulat.", fiche: "papiers", mots: "refaire renouveler passeport enfant prix" },
+    { q: "Je n'arrive plus à payer mon loyer, qui peut m'aider ?", a: "L'office social de votre commune : il vérifie vos droits, aide à faire les demandes et peut avancer une aide. Prévenez aussi le propriétaire et proposez un calendrier de paiement par écrit. Regardez enfin si vous avez droit à la subvention de loyer.", fiche: "coup_dur", mots: "loyer impayé retard difficulté argent aide payer" },
+    { q: "Qu'est-ce que le REVIS et qui y a droit ?", a: "Le revenu d'inclusion sociale complète les revenus d'un ménage sous un certain seuil. Il faut en général avoir au moins 25 ans, habiter légalement au Luxembourg et être inscrit à l'ADEM si l'on peut travailler. La demande se fait au Fonds national de solidarité.", fiche: "coup_dur", mots: "revis rmg minimum social revenu" },
+    { q: "L'autre parent ne paie pas la pension alimentaire, que faire ?", a: "Si un jugement la fixe et que la saisie n'a rien donné, le Fonds national de solidarité peut avancer les sommes, puis les réclamer à l'autre parent. Il faut habiter au Luxembourg depuis cinq ans sans interruption et être dans une situation économique difficile.", fiche: "coup_dur", mots: "pension alimentaire impayée père mère enfant" },
+    { q: "J'ai trop de dettes, existe-t-il une procédure ?", a: "Oui, la procédure de surendettement, pour les particuliers domiciliés au Luxembourg. Elle commence à l'amiable devant la Commission de médiation, puis passe devant le juge de paix sans accord. Évitez tout nouveau crédit pendant ce temps.", fiche: "coup_dur", mots: "dettes surendettement crédit faillite" },
+    { q: "Comment divorcer au Luxembourg ?", a: "Si vous êtes d'accord sur tout, un avocat ou un notaire rédige une convention de divorce par consentement mutuel. Sinon, un avocat à la Cour saisit le juge aux affaires familiales. Le tribunal peut fixer des mesures provisoires pour le logement, les enfants et les pensions.", fiche: "separation", mots: "divorce séparation avocat" },
+    { q: "Un proche est décédé, que faut-il faire ?", a: "Déclarez le décès à la commune où il a eu lieu, avec l'attestation du médecin. Les pompes funèbres peuvent le faire pour vous. Demandez plusieurs exemplaires de l'acte, puis prévenez la caisse de maladie, la caisse de pension, l'employeur et la banque.", fiche: "deces", mots: "mort décès déclarer proche" },
+    { q: "Combien de jours de congé pour un décès ?", a: "Trois jours pour un conjoint, un partenaire, un parent, un beau-parent ou un enfant. Cinq jours pour un enfant mineur. Un jour pour un grand-parent, un petit-enfant, un frère ou une sœur. Ces jours ne se retirent pas de vos congés ordinaires.", fiche: "deces", mots: "congé extraordinaire décès enterrement jours" },
+    { q: "Mon enfant est malade, puis-je rester à la maison ?", a: "Oui, avec un certificat médical, si personne d'autre ne peut le garder. Chaque parent dispose de 12 jours par enfant de moins de 4 ans, puis de 18 jours de 4 à 12 ans. De 13 à 17 ans, ce sont 5 jours, seulement si l'enfant est hospitalisé. Les deux parents ne peuvent pas les prendre en même temps.", fiche: "maladie", mots: "congé raisons familiales enfant malade garder" },
+    { q: "Mon propriétaire augmente le loyer, en a-t-il le droit ?", a: "Oui, mais une hausse ne peut pas dépasser 10 %. Si elle vous paraît trop forte, écrivez-lui d'abord. Sans accord après un mois, la commission des loyers de la commune peut être saisie, au plus tôt six mois après le début du bail.", fiche: "bail", mots: "hausse augmentation loyer droit limite" },
+    { q: "Qui paie les frais d'agence d'une location ?", a: "Le propriétaire et le locataire, par moitié chacun, depuis le 1er août 2024.", fiche: "bail", mots: "frais agence location payer locataire" },
+    { q: "Combien d'apport faut-il pour acheter un logement ?", a: "Pour un premier achat, une banque peut financer jusqu'à 100 % de la valeur du bien. Elle n'y est pas obligée, et les frais d'acte restent à payer avec votre épargne. Si vous êtes déjà propriétaire, la limite est de 90 %. Pour un logement à louer, elle est de 80 %.", fiche: "achat", mots: "apport achat appartement maison prêt épargne" },
+    { q: "C'est quoi le Bëllegen Akt ?", a: "Un crédit d'impôt sur les frais d'acte quand vous achetez votre habitation principale. Il est de 45 000 euros par personne pour un acte signé depuis le 16 juillet 2026, et de 40 000 euros avant cette date.", fiche: "achat", mots: "bellegen akt aides état acheter frais notaire droits enregistrement" },
+    { q: "Quelle classe d'impôt pour un parent seul ?", a: "La classe 1a, si l'enfant fait partie de votre ménage. Le crédit d'impôt monoparental peut s'y ajouter, sur demande. Un frontalier doit d'abord demander l'assimilation aux résidents pour y avoir droit.", fiche: "impots_classes", mots: "monoparental mère célibataire aides impôt" },
     { q: "Faut-il un relevé d'information pour assurer sa voiture au Luxembourg ?", a: "Il n'est pas exigé, ni pour assurer ni pour immatriculer : il ne joue que sur le prix. Si vous avez eu un contrat à votre nom, réclamez-le, c'est un droit : votre assureur doit le fournir dans les quinze jours et il couvre au moins cinq ans. Sans contrat à votre nom, il n'y a rien à demander, et vous entrez au degré neutre de l'échelle luxembourgeoise, le degré 11 sur une échelle qui va de -3 à 22.", fiche: "assurance_auto" },
     { q: "J'ai conduit la voiture d'un proche sans être inscrit au contrat, est-ce que ça compte ?", a: "Pas automatiquement. Le relevé appartient au preneur d'assurance et ne nomme que les conducteurs désignés au contrat : celui de votre proche ne vous mentionne pas. Vous pouvez demander à son assureur une attestation écrite disant que vous conduisiez sans sinistre, mais aucun assureur luxembourgeois n'est tenu de l'accepter. Se faire inscrire comme conducteur désigné évite le problème pour la suite.", fiche: "assurance_auto" },
     { q: "La carte grise n'est pas au nom du vendeur, est-ce bloquant ?", a: "Non, et un acte de vente règle la question. Un contrat signé des deux parties, daté, désignant le véhicule par son numéro de châssis, établit la propriété ; quand le certificat est à un troisième nom, demandez la chaîne complète des actes, de la personne inscrite jusqu'à vous. Sans aucune preuve, la SNCA vous inscrit comme titulaire, mais le certificat porte la mention que le titulaire n'est pas identifié comme propriétaire.", fiche: "vehicule" },
