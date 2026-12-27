@@ -32,7 +32,7 @@
 <link rel="alternate" hreflang="en" href="https://lux-guide.github.io/en/">
 <link rel="stylesheet" href="app/entete.css?v=6">
 <link rel="stylesheet" href="app/visuels.css?v=3">
-<link rel="stylesheet" href="app/accueil.css?v=8">
+<link rel="stylesheet" href="app/accueil.css?v=9">
 <script src="app/mesure.js?v=3" defer></script>
 </head>
 <body>
@@ -40,7 +40,7 @@
 <!-- La barre, ses menus et leur comportement sont communs a tout le site :
      app/entete.js les ecrit ici, avant que les autres scripts ne les cherchent. -->
 <header class="top" id="entete" data-racine=""></header>
-<script src="app/entete.js?v=12"></script>
+<script src="app/entete.js?v=14"></script>
 
 <main id="contenu">
 
@@ -150,6 +150,15 @@
 
     <div id="accueil-reprise"></div>
 
+    <!-- nouvelles : écrit par _outils/pages.js depuis actualites/nouvelles.json -->
+    <section class="acc-nouvelles" aria-labelledby="nouvelles-titre">
+      <h2 id="nouvelles-titre">Ce qui change en ce moment</h2>
+      <ul><li data-fin="2026-12-31"><a href="actualites/#declaration-2025"><small>Jusqu'au 31 décembre 2026, impôts</small><b>Déclaration d'impôt 2025 : dernier jour le 31 décembre</b></a></li><li><a href="actualites/#vie-chere-2027"><small>18 décembre 2026, argent</small><b>Un seul complément de vie chère à partir de 2027</b></a></li><li><a href="actualites/#energie-2027"><small>17 décembre 2026, argent</small><b>Électricité, gaz, mazout : les aides continuent en 2027</b></a></li></ul>
+      <p><a href="actualites/">Toutes les nouvelles utiles</a></p>
+      <script>(function(){var d=new Date(),j=d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2);[].forEach.call(document.querySelectorAll("[data-fin]"),function(e){if(e.getAttribute("data-fin")<j)e.hidden=true})})()</script>
+    </section>
+    <!-- /nouvelles -->
+
     <h2 class="acc-contenu">Ce que contient le site</h2>
     <div id="accueil-sections"></div>
 
@@ -166,6 +175,8 @@
         <li><a href="fiches/">Toutes les fiches, chacune sur sa page</a></li>
         <li><a href="communes/">Les cent communes, chacune sur sa page</a></li>
         <li><a href="en/" lang="en" hreflang="en">Ten guides in English</a></li>
+        <li><a href="frontaliers/">Le guide des frontaliers</a></li>
+        <li><a href="actualites/">Ce qui change : les actualités utiles</a></li>
         <li><a href="lettres/">Lettres prêtes à envoyer : bail, garantie, démission</a></li>
         <li><a href="salaire-net/">Du brut au net, en un tableau</a></li>
         <li><a href="sources/">Les sources du guide, vérifiées chaque jour</a></li>
@@ -1231,7 +1242,7 @@
 <script src="comparateur/offres_kb.js?v=39"></script>
 <script src="app/chat.js?v=44"></script>
 <script src="app/avantages.js?v=9"></script>
-<script src="app/droits.js?v=1"></script>
+<script src="app/droits.js?v=2"></script>
 <!-- Avant ui.js : ils ecoutent le plan que ui.js envoie des son premier calcul. -->
 <script src="app/emprunt_champs.js?v=1"></script>
 <script src="app/emprunt_etapes.js?v=4"></script>
@@ -1240,8 +1251,8 @@
 <script src="app/visuels.js?v=4"></script>
 <!-- Avant ui.js et hors du chargeur différé : le bloc « Par où commencer ? »
      est le deuxième écran de l'accueil, il doit être là au premier affichage. -->
-<script src="app/chemins.js?v=4"></script>
-<script src="app/ui.js?v=74"></script>
+<script src="app/chemins.js?v=5"></script>
+<script src="app/ui.js?v=75"></script>
 <script src="app/carrousel.js?v=3"></script>
 <!-- Les modules d'onglet ne servent pas au premier affichage de l'accueil :
      ils arrivent juste après, dans l'ordre, sans retenir la page. Une adresse

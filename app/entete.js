@@ -33,6 +33,7 @@
       { panneau: "parcours", nom: "Parcours d'installation", aide: "Les démarches dans l'ordre, celles qui conditionnent les autres d'abord" },
       { panneau: "faq", nom: "Questions et réponses", aide: "Toutes les questions recensées, chaque réponse adossée à une fiche" },
       { rubrique: "lettres", page: "lettres/", nom: "Lettres prêtes à envoyer", aide: "Congé du bail, garantie, démission, facture : la lettre et son délai" },
+      { rubrique: "actualites", page: "actualites/", nom: "Ce qui change", aide: "Lois votées, aides, impôts : les nouvelles utiles, résumées, avec la source" },
       // Ce que l'on a saisi dans tout le site, sur une page : rangé avec le
       // parcours, parce que c'est là que l'on revient voir où l'on en est.
       { panneau: "dossier", nom: "Mon dossier", aide: "Tout ce que vous avez saisi, sur une page, à télécharger et à reprendre" },
@@ -55,7 +56,8 @@
       { panneau: "carte", nom: "Comparer des logements", aide: "Écoles, crèches et transports autour de chaque adresse" },
       { panneau: "lignes", nom: "Bus, tram et train", aide: "Les arrêts d'où l'on rejoint le travail sans changement" },
       { panneau: "cartes", nom: "Les communes, chiffre par chiffre", aide: "Loyers, salaires, écoles et nationalités, au Luxembourg et chez les trois voisins" },
-      { panneau: "jeux", nom: "Où jouer avec les enfants", aide: "Aires de jeux couvertes et parcs, filtrés par l'âge de l'enfant" }
+      { panneau: "jeux", nom: "Où jouer avec les enfants", aide: "Aires de jeux couvertes et parcs, filtrés par l'âge de l'enfant" },
+      { rubrique: "frontaliers", page: "frontaliers/", nom: "Frontaliers", aide: "France, Belgique, Allemagne : impôt, télétravail, soins, allocations" }
     ] }
   ];
 

@@ -112,7 +112,7 @@
           return '<li><a href="#avantages/' + v.id + '"><span class="dr-nom">' + esc(v.titre) + '</span><span class="dr-val">' + esc(v.chiffre) + '</span><span class="dr-si"><b>' + esc(unite(v)) + ".</b> " + esc(x.si) + "</span></a></li>";
         }).join("") + "</ul></details>";
     });
-    if (R.vivre === "front") h += '<p class="dr-note">Avec l\'assimilation fiscale, un non-résident déduit aussi comme un résident : <a href="#fiche/frontalier">ce que la frontière change</a>.</p>';
+    if (R.vivre === "front") h += '<p class="dr-note">Avec l\'assimilation fiscale, un non-résident déduit aussi comme un résident : <a href="frontaliers/">le guide des frontaliers</a>.</p>';
     h += '<p class="dr-pied"><button type="button" class="dr-vider">Effacer mes réponses</button></p>';
     res.innerHTML = h;
   }

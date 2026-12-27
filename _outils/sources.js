@@ -44,6 +44,8 @@ function relever() {
   });
   w.AVANTAGES.liste.forEach(function (a) { a.sources.forEach(function (s) { noter(s.u, s.t, "avantages/" + a.id); }); });
   w.LETTRES.liste.forEach(function (l) { l.sources.forEach(function (s) { noter(s.u, s.t, "lettres/" + l.id); }); });
+  require("./frontaliers.js").SOURCES.forEach(function (s) { noter(s[1], s[0], "frontaliers/"); });
+  JSON.parse(fs.readFileSync(path.join(RACINE, "actualites/nouvelles.json"), "utf8")).forEach(function (n) { noter(n.source[1], n.source[0], "actualites/" + n.id); });
   // Et le reste du site : barèmes, lois, jeux de données cités dans les outils.
   var OFFICIEL = /https?:\/\/[^"'\\ )<>]*(?:\.public\.lu|gouvernement\.lu|chd\.lu|legilux[^"'\\ )<>]*|\/\/(?:www\.)?(?:caa|ilr|mobiliteit|snct)\.lu)[^"'\\ )<>{}]*/g;
   ["app", "prevoyance", "immatriculation", "comparateur", "recrutement-ia"].forEach(function (d) {
@@ -97,6 +99,9 @@ function ouvrir(u, fini) {
 }
 
 // ---------- 3. Comparer et écrire ----------
+// Ces pages affichent un compteur de visites ou les nouvelles du jour : leur texte bouge
+// sans que l'information change. On ne les juge que sur la date qu'elles affichent.
+var MOUVANTES = /^https:\/\/data\.public\.lu\/fr\/datasets\/|^https:\/\/www\.mobiliteit\.lu\/$/;
 function lireJSON(f, d) { return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, "utf8")) : d; }
 var R = lireJSON(REG, { pages: {} }), evenements = [];
 function noterEvt(type, u, detail) { evenements.push(JSON.stringify(Object.assign({ le: JOUR, type: type, u: u }, detail || {}))); }
@@ -165,6 +170,7 @@ if (args[0] === "--historique") {
           // Un texte déjà vu qui revient : deux serveurs, deux versions. Instable aussi.
           if (r.empreinte && r.empreinte === p.precedente && r.empreinte !== p.empreinte) { p.instable = true; delete p.aRelire; }
           else if (r.empreinte && p.empreinte && r.empreinte !== p.empreinte) p.precedente = p.empreinte;
+          if (MOUVANTES.test(u)) p.instable = true;
           var autre = p.instable ? r.modifiee && p.modifiee && r.modifiee !== p.modifiee : r.empreinte && p.empreinte && r.empreinte !== p.empreinte;
           if (autre) {
             bilan.changees++; p.aRelire = p.aRelire || JOUR;

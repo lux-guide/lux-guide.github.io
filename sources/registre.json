@@ -99,6 +99,36 @@
    "vueLe": "2026-12-27",
    "empreinte": "b53db96792c9"
   },
+  "https://cae.public.lu/fr/allocations/frontalier/demande-prestation-a-introduire-pays-residence.html": {
+   "depuis": "2026-12-27",
+   "titre": "CAE, demande dans le pays de résidence",
+   "ou": [
+    "frontaliers/"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "261b66c5f35e"
+  },
+  "https://cae.public.lu/fr/allocations/frontalier/paiement-complement-differentiel.html": {
+   "depuis": "2026-12-27",
+   "titre": "CAE, paiement du complément différentiel",
+   "ou": [
+    "frontaliers/"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "014ed6c6ee52"
+  },
+  "https://cae.public.lu/fr/allocations/frontalier/regles-de-priorite.html": {
+   "depuis": "2026-12-27",
+   "titre": "CAE, règles de priorité entre pays",
+   "ou": [
+    "frontaliers/"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "e5f87e7420fa"
+  },
   "https://cae.public.lu/fr/conge-parental/calculateur--revenu-nouveau-conge-parental-.html": {
    "depuis": "2026-12-27",
    "titre": "",
@@ -132,6 +162,28 @@
    "vueLe": "2026-12-27",
    "empreinte": "35ce5bf5a456",
    "modifiee": "2026-12-11"
+  },
+  "https://ccss.public.lu/fr/employeurs/secteur-prive/activite-etranger/accord-teletravail.html": {
+   "depuis": "2026-12-27",
+   "titre": "CCSS, accord-cadre sur le télétravail",
+   "ou": [
+    "frontaliers/"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "3a6a4effa027",
+   "modifiee": "2025-08-13"
+  },
+  "https://ccss.public.lu/fr/employeurs/secteur-prive/activite-etranger/accord-teletravail/notice-teletravail.html": {
+   "depuis": "2026-12-27",
+   "titre": "CCSS, notice et exemples sur le télétravail",
+   "ou": [
+    "frontaliers/"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "a9541008e66d",
+   "modifiee": "2024-03-27"
   },
   "https://ccss.public.lu/fr/independants/commencer-arreter-activite/affilier.html": {
    "depuis": "2026-12-27",
@@ -218,7 +270,8 @@
    "depuis": "2026-12-27",
    "titre": "CNS, frontaliers et formulaires S1 et BL1",
    "ou": [
-    "fiche/frontalier"
+    "fiche/frontalier",
+    "frontaliers/"
    ],
    "code": 200,
    "vueLe": "2026-12-27",
@@ -287,7 +340,8 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "vide": true
+   "vide": true,
+   "instable": true
   },
   "https://data.public.lu/fr/datasets/adresses-georeferencees-bd-adresses/": {
    "depuis": "2026-12-27",
@@ -298,7 +352,8 @@
    "code": 200,
    "vueLe": "2026-12-27",
    "empreinte": "5009e247834c",
-   "modifiee": "2026-12-21"
+   "modifiee": "2026-12-21",
+   "instable": true
   },
   "https://data.public.lu/fr/datasets/environmental-noise-strategic-noise-maps/": {
    "depuis": "2026-12-27",
@@ -310,7 +365,10 @@
    "code": 200,
    "vueLe": "2026-12-27",
    "empreinte": "0a85d68e21f2",
-   "modifiee": "2025-07-24"
+   "modifiee": "2025-07-24",
+   "precedente": "0a85d68e21f2",
+   "relue": "2026-12-27",
+   "instable": true
   },
   "https://data.public.lu/fr/datasets/flashflood-hazard-map/": {
    "depuis": "2026-12-27",
@@ -321,8 +379,11 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "89fc776f10ff",
-   "modifiee": "2022-10-03"
+   "empreinte": "a3ffaf520a2f",
+   "modifiee": "2022-10-03",
+   "precedente": "89fc776f10ff",
+   "relue": "2026-12-27",
+   "instable": true
   },
   "https://data.public.lu/fr/datasets/horaires-et-arrets-des-transport-publics-gtfs/": {
    "depuis": "2026-12-27",
@@ -335,7 +396,8 @@
    "code": 200,
    "vueLe": "2026-12-27",
    "empreinte": "10dfecc79f74",
-   "modifiee": "2026-12-24"
+   "modifiee": "2026-12-24",
+   "instable": true
   },
   "https://data.public.lu/fr/datasets/inspire-annex-iii-theme-natural-risk-zones-flood-hazard-maps-10-year-flood-3/": {
    "depuis": "2026-12-27",
@@ -346,8 +408,10 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "3eca9a31f64b",
-   "modifiee": "2026-11-10"
+   "empreinte": "73e4c26c9a5b",
+   "modifiee": "2026-11-10",
+   "precedente": "3eca9a31f64b",
+   "instable": true
   },
   "https://data.public.lu/fr/datasets/inspire-annex-iii-theme-natural-risk-zones-flood-hazard-maps-100-year-flood-3/": {
    "depuis": "2026-12-27",
@@ -359,7 +423,10 @@
    "code": 200,
    "vueLe": "2026-12-27",
    "empreinte": "c438a99a2c7d",
-   "modifiee": "2026-11-10"
+   "modifiee": "2026-11-10",
+   "precedente": "c438a99a2c7d",
+   "relue": "2026-12-27",
+   "instable": true
   },
   "https://data.public.lu/fr/datasets/inspire-annex-iii-theme-natural-risk-zones-flood-hazard-maps-extreme-3/": {
    "depuis": "2026-12-27",
@@ -371,7 +438,8 @@
    "code": 200,
    "vueLe": "2026-12-27",
    "empreinte": "eb0140c10c1f",
-   "modifiee": "2026-11-10"
+   "modifiee": "2026-11-10",
+   "instable": true
   },
   "https://data.public.lu/fr/datasets/loyers-annonces-des-logements-a-luxembourg-ville-par-quartier/": {
    "depuis": "2026-12-27",
@@ -382,7 +450,8 @@
    "code": 200,
    "vueLe": "2026-12-27",
    "empreinte": "7e8037e5e123",
-   "modifiee": "2026-12-17"
+   "modifiee": "2026-12-17",
+   "instable": true
   },
   "https://data.public.lu/fr/datasets/pch-comptage-trafic/": {
    "depuis": "2026-12-27",
@@ -394,7 +463,8 @@
    "code": 200,
    "vueLe": "2026-12-27",
    "empreinte": "f84c9add7f1d",
-   "modifiee": "2026-04-27"
+   "modifiee": "2026-04-27",
+   "instable": true
   },
   "https://data.public.lu/fr/datasets/prix-annonces-des-logements-a-luxembourg-ville-par-quartier/": {
    "depuis": "2026-12-27",
@@ -404,8 +474,11 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "de8df643dab4",
-   "modifiee": "2026-12-17"
+   "empreinte": "eda02822af39",
+   "modifiee": "2026-12-17",
+   "precedente": "de8df643dab4",
+   "relue": "2026-12-27",
+   "instable": true
   },
   "https://douanes.public.lu/fr/actualites/2026/info-nouvelle-adresse.html": {
    "depuis": "2026-12-27",
@@ -633,16 +706,39 @@
    "empreinte": "cbadb97fba9f",
    "modifiee": "2026-11-11"
   },
+  "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/16-conseil-gouvernement.html": {
+   "depuis": "2026-12-27",
+   "titre": "Conseil de gouvernement du 16 décembre 2026",
+   "ou": [
+    "actualites/silence-vaut-accord"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "1149faa9b9bb",
+   "modifiee": "2026-12-16"
+  },
   "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/16-roth-resilienzpak.html": {
    "depuis": "2026-12-27",
    "titre": "Gouvernement luxembourgeois, aides à l'énergie prolongées en 2027",
    "ou": [
     "fiche/changements_2027",
-    "fiche/energie"
+    "fiche/energie",
+    "actualites/energie-2027"
    ],
    "code": 200,
    "vueLe": "2026-12-27",
    "empreinte": "2285913191f8",
+   "modifiee": "2026-12-17"
+  },
+  "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/17-rapports-logement.html": {
+   "depuis": "2026-12-27",
+   "titre": "Observatoire de l'Habitat, communiqué du 17 décembre 2026",
+   "ou": [
+    "actualites/prix-logement"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "dceaad1550e9",
    "modifiee": "2026-12-17"
   },
   "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/17-roth-bellegen-akt.html": {
@@ -650,12 +746,68 @@
    "titre": "Gouvernement luxembourgeois, Bëllegen Akt porté à 45 000 euros, 17 décembre 2026",
    "ou": [
     "fiche/achat",
-    "avantages/bellegen-akt"
+    "avantages/bellegen-akt",
+    "actualites/bellegen-akt"
    ],
    "code": 200,
    "vueLe": "2026-12-27",
    "empreinte": "a2ef0949a2df",
    "modifiee": "2026-12-17"
+  },
+  "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/18-feu-vert-projets.html": {
+   "depuis": "2026-12-27",
+   "titre": "Ministère de la Mobilité, communiqué du 17 décembre 2026",
+   "ou": [
+    "actualites/hollerich"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "efe7399472cf",
+   "modifiee": "2026-12-21"
+  },
+  "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/21-evolution-chomage.html": {
+   "depuis": "2026-12-27",
+   "titre": "ADEM, communiqué du 21 décembre 2026",
+   "ou": [
+    "actualites/chomage-novembre"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "fc4996360477",
+   "modifiee": "2026-12-21"
+  },
+  "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/21-urgences-fetes.html": {
+   "depuis": "2026-12-27",
+   "titre": "Ministère de la Santé, communiqué du 21 décembre 2026",
+   "ou": [
+    "actualites/urgences-fetes"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "1229270c1a76",
+   "modifiee": "2026-12-21"
+  },
+  "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/22-augmentation-pensions.html": {
+   "depuis": "2026-12-27",
+   "titre": "Ministère de la Sécurité sociale, communiqué du 22 décembre 2026",
+   "ou": [
+    "actualites/pensions-2027"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "5d74d0113697",
+   "modifiee": "2026-12-22"
+  },
+  "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/23-cerc-act.html": {
+   "depuis": "2026-12-27",
+   "titre": "Gouvernement, communiqué du 23 décembre 2026",
+   "ou": [
+    "actualites/geoportail"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "19d6e886034c",
+   "modifiee": "2026-12-23"
   },
   "https://guichet.public.lu/dam-assets/catalogue-formulaires/logement-aides/application-tva/demande-application-fr.pdf": {
    "depuis": "2026-12-27",
@@ -699,6 +851,39 @@
    "vueLe": "2026-12-27",
    "empreinte": "0f13a3507b4b",
    "modifiee": "2026-12-23"
+  },
+  "https://guichet.public.lu/fr/citoyens/actualites/2026/decembre/15-declaration-impots.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, 15 décembre 2026",
+   "ou": [
+    "actualites/declaration-2025"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "4c275e8c84f6",
+   "modifiee": "2026-12-15"
+  },
+  "https://guichet.public.lu/fr/citoyens/actualites/2026/novembre/12-phishing.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, 12 novembre 2026",
+   "ou": [
+    "actualites/faux-messages"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "cee28ccfaa42",
+   "modifiee": "2026-11-12"
+  },
+  "https://guichet.public.lu/fr/citoyens/actualites/2026/novembre/13-pneus-hiver.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, 13 novembre 2026",
+   "ou": [
+    "actualites/pneus-hiver"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "fa8e3cc2c464",
+   "modifiee": "2026-11-13"
   },
   "https://guichet.public.lu/fr/citoyens/aides/famille-education/aides-etudes/aide-financiere.html": {
    "depuis": "2026-12-27",
@@ -913,7 +1098,8 @@
    "titre": "Guichet.lu, chèque-service accueil",
    "ou": [
     "fiche/garde",
-    "avantages/cheque-service"
+    "avantages/cheque-service",
+    "frontaliers/"
    ],
    "code": 200,
    "vueLe": "2026-12-27",
@@ -1069,7 +1255,8 @@
    "depuis": "2026-12-27",
    "titre": "Guichet.lu, litige sur la fixation du loyer",
    "ou": [
-    "fiche/bail"
+    "fiche/bail",
+    "lettres/contester-loyer"
    ],
    "code": 200,
    "vueLe": "2026-12-27",
@@ -1080,7 +1267,10 @@
    "depuis": "2026-12-27",
    "titre": "Guichet.lu, résilier ou céder un bail",
    "ou": [
-    "fiche/demenager"
+    "fiche/demenager",
+    "lettres/conge-bail",
+    "lettres/depart-accord",
+    "lettres/quitter-colocation"
    ],
    "code": 200,
    "vueLe": "2026-12-27",
@@ -1319,18 +1509,42 @@
    "depuis": "2026-12-27",
    "titre": "Guichet.lu, congé parental",
    "ou": [
-    "fiche/conge_parental"
+    "fiche/conge_parental",
+    "lettres/conge-parental"
    ],
    "code": 200,
    "vueLe": "2026-12-27",
    "empreinte": "e47bf1fae1cd",
    "modifiee": "2023-03-06"
   },
+  "https://guichet.public.lu/fr/citoyens/travail/fin-contrat/demission/certificat-travail.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, demander un certificat de travail",
+   "ou": [
+    "lettres/certificat-travail"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "64a230d6a0ec",
+   "modifiee": "2012-09-19"
+  },
+  "https://guichet.public.lu/fr/citoyens/travail/fin-contrat/demission/resiliation-contrat-preavis.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, démissionner avec préavis",
+   "ou": [
+    "lettres/demission"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "642b597b77cb",
+   "modifiee": "2020-04-01"
+  },
   "https://guichet.public.lu/fr/citoyens/travail/fin-contrat/licenciement/motifs-licenciement.html": {
    "depuis": "2026-12-27",
    "titre": "Guichet.lu, demander les motifs d'un licenciement avec préavis",
    "ou": [
-    "fiche/contrat_travail"
+    "fiche/contrat_travail",
+    "lettres/motifs-licenciement"
    ],
    "code": 200,
    "vueLe": "2026-12-27",
@@ -1610,7 +1824,8 @@
    "titre": "Administration des contributions directes, questions des non-résidents : classe d'impôt, assimilation, 34 jours",
    "ou": [
     "fiche/frontalier",
-    "fiche/quitter"
+    "fiche/quitter",
+    "frontaliers/"
    ],
    "code": 200,
    "vueLe": "2026-12-27",
@@ -1791,7 +2006,8 @@
    "ou": [
     "fiche/changements_2027",
     "fiche/energie",
-    "avantages/vie-chere"
+    "avantages/vie-chere",
+    "actualites/vie-chere-2027"
    ],
    "code": 200,
    "vueLe": "2026-12-27",
@@ -1856,8 +2072,14 @@
    "depuis": "2026-12-27",
    "titre": "Ministère du Logement, loi du 21 septembre 2006 sur le bail à usage d'habitation, texte à jour",
    "ou": [
-    "fiche/demenager"
-   ]
+    "fiche/demenager",
+    "lettres/quitter-colocation",
+    "lettres/garantie",
+    "lettres/hausse-loyer"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "6f1e9e206beb"
   },
   "https://logement.public.lu/fr/locataire/bail-loyer.html": {
    "depuis": "2026-12-27",
@@ -2198,26 +2420,30 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "bf1c1a6b2803",
-   "instable": true
+   "empreinte": "2b2a764091c5",
+   "instable": true,
+   "precedente": "5b3b46a6db0a"
   },
   "https://www.caa.lu/fr/consommateurs/resolution-extrajudiciaire-des-litiges": {
    "depuis": "2026-12-27",
    "titre": "Commissariat aux assurances, résolution extrajudiciaire des litiges",
    "ou": [
-    "fiche/reclamation"
+    "fiche/reclamation",
+    "lettres/contester-facture"
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "efd58b506ac0",
-   "instable": true
+   "empreinte": "a568ed5a9c57",
+   "instable": true,
+   "precedente": "0adeb2a20bb9"
   },
   "https://www.caa.lu/uploads/documents/files/Loi_ContratAssurance_1997-07-27_coord_2025-11-25.pdf": {
    "depuis": "2026-12-27",
    "titre": "Loi modifiée du 27 juillet 1997 sur le contrat d'assurance, articles 38 et 39",
    "ou": [
     "fiche/assurance_habitation",
-    "fiche/assurance_auto"
+    "fiche/assurance_auto",
+    "lettres/resilier-assurance"
    ],
    "code": 200,
    "vueLe": "2026-12-27",
@@ -2263,6 +2489,17 @@
    "code": 200,
    "vueLe": "2026-12-27",
    "empreinte": "adbef2f56a35"
+  },
+  "https://www.chd.lu/fr/seance-publique-16-decembre-2026-debats-et-vote-budget-2027": {
+   "depuis": "2026-12-27",
+   "titre": "Chambre des députés, séance du 16 décembre 2026",
+   "ou": [
+    "actualites/budget-2027"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "6c3943ff4768",
+   "modifiee": "2026-12-17"
   },
   "https://www.chd.lu/fr/seance-publique-17-decembre-2026-Bellegen-Akt": {
    "depuis": "2026-12-27",
@@ -2328,13 +2565,15 @@
    "titre": "ILR, service de médiation",
    "ou": [
     "fiche/reclamation",
-    "fiche/telecom"
+    "fiche/telecom",
+    "lettres/contester-facture"
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "814ac756eca1",
+   "empreinte": "a01f36de3d3d",
    "instable": true,
-   "relue": "2026-12-27"
+   "relue": "2026-12-27",
+   "precedente": "814ac756eca1"
   },
   "https://www.inll.lu/": {
    "depuis": "2026-12-27",
@@ -2371,7 +2610,21 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "a2685e6688fa"
+   "empreinte": "6ce0e324e755",
+   "precedente": "a2685e6688fa",
+   "relue": "2026-12-27",
+   "instable": true
+  },
+  "https://www.mobiliteit.lu/fr/frontaliers/": {
+   "depuis": "2026-12-27",
+   "titre": "mobiliteit.lu, venir depuis la France, la Belgique ou l'Allemagne",
+   "ou": [
+    "frontaliers/"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "25e816c45829",
+   "relue": "2026-12-27"
   },
   "https://www.mobiliteit.lu/fr/tarifs-et-infos-pratiques/frontaliers/": {
    "depuis": "2026-12-27",
@@ -2381,7 +2634,8 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "25e816c45829"
+   "empreinte": "25e816c45829",
+   "relue": "2026-12-27"
   },
   "https://www.mobiliteit.lu/fr/tarifs-et-infos-pratiques/gratuite-et-tarifs/": {
    "depuis": "2026-12-27",
@@ -2392,7 +2646,8 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "9cbda07956e6"
+   "empreinte": "9cbda07956e6",
+   "relue": "2026-12-27"
   }
  },
  "passage": "2026-12-27"

@@ -121,3 +121,15 @@ Quand une page a changé :
 
 `node _outils/sources.js --historique <morceau de l'adresse>` montre tout ce qui est arrivé à une page.
 La page publique `sources/index.html` est refaite par `node _outils/pages.js`.
+
+## Les actualités : trier, résumer, publier
+
+    node _outils/actualites.js          # les annonces officielles pas encore triées
+    node _outils/actualites.js --lu     # une fois le tri fait
+
+`actualites/nouvelles.json` tient nos résumés : `date`, `theme`, `titre`, `resume` (deux phrases), `change` (ce que ça
+change pour le lecteur), `source` (titre et adresse du texte officiel lu), `fiche` si l'une en parle, `etat` pour une loi
+(En projet, Voté, Publié), `fin` pour le dernier jour utile, `une` pour l'accueil (trois lignes). `node _outils/pages.js`
+écrit ensuite la page, le flux RSS et le bloc de l'accueil.
+
+Des journaux, on ne donne que le lien : leur texte leur appartient.
