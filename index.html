@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="app/simulateur.css?v=7">
 <link rel="stylesheet" href="app/entete.css?v=5">
 <link rel="stylesheet" href="app/visuels.css?v=3">
-<link rel="stylesheet" href="app/accueil.css?v=5">
+<link rel="stylesheet" href="app/accueil.css?v=6">
 <script src="app/mesure.js?v=2" defer></script>
 </head>
 <body>
@@ -45,13 +45,52 @@
   <!-- Accueil -->
   <section class="panel" role="region" aria-labelledby="tab-accueil" id="panel-accueil">
 
-    <!-- Le premier écran : le titre et la recherche à gauche, la carte du pays
-         à droite. La carte remplace une photo sombre : elle montre le sujet du
-         site, et chacune de ses cent communes mène à sa page. -->
-    <div class="acc-haut">
+    <!-- Le premier écran : six messages qui défilent (app/carrousel.js), un par
+         chose que le site sait faire. Le titre, le texte, le bouton et l'aperçu
+         changent ensemble ; la recherche, elle, ne bouge pas. -->
+    <section class="acc-haut" id="carrousel" aria-label="Ce que le site fait pour vous, en six messages">
+      <div class="car-nav">
+        <button type="button" data-vue="0">S'installer</button>
+        <button type="button" data-vue="1">Où vivre</button>
+        <button type="button" data-vue="2">Salaire</button>
+        <button type="button" data-vue="3">Impôts et aides</button>
+        <button type="button" data-vue="4">Démarches</button>
+        <button type="button" data-vue="5">Questions</button>
+        <button type="button" class="car-lecture" aria-label="Faire défiler les messages"><span aria-hidden="true"></span></button>
+      </div>
       <div class="acc-dire">
-        <h1>Vivre au Luxembourg, <em>chaque réponse avec sa source</em></h1>
-        <p><span>Démarches, salaire net, logement, transports&nbsp;: </span>cherchez une fiche, une commune, ou posez votre question.</p>
+        <div class="car-dits">
+          <div class="car-dit ici">
+            <h1>Vivre au Luxembourg, <em>chaque réponse avec sa source</em></h1>
+            <p>Démarches, salaire, logement, impôts, écoles : tout pour s'installer et bien vivre ici, au même endroit.</p>
+            <a class="btn car-agir" href="#parcours">Commencer mon installation</a>
+          </div>
+          <div class="car-dit">
+            <h2>Trouvez la commune <em>qui vous ressemble</em></h2>
+            <p>Votre budget, votre lieu de travail, ce qui compte pour vous : les cent communes se classent selon vos réponses.</p>
+            <a class="btn car-agir" href="#trouver">Trouver ma commune</a>
+          </div>
+          <div class="car-dit">
+            <h2>Que vous restera-t-il <em>à la fin du mois&nbsp;?</em></h2>
+            <p>Votre salaire net à partir du brut, puis le loyer et les dépenses, avec les règles officielles de l'année.</p>
+            <a class="btn car-agir" href="#simulateur">Calculer mon salaire net</a>
+          </div>
+          <div class="car-dit">
+            <h2>Impôts et aides, <em>ne laissez rien passer</em></h2>
+            <p>Classe d'impôt, déductions, allocations, aides au logement : le montant, la condition, et s'il faut le demander.</p>
+            <a class="btn car-agir" href="#avantages">Voir ce à quoi j'ai droit</a>
+          </div>
+          <div class="car-dit">
+            <h2>Chaque démarche, <em>expliquée pas à pas</em></h2>
+            <p>Arrivée, bail, banque, école, voiture : quoi faire, dans quel ordre, avec quels papiers et dans quels délais.</p>
+            <a class="btn car-agir" href="#fiches">Lire les fiches</a>
+          </div>
+          <div class="car-dit">
+            <h2>Vous avez une question, <em>la réponse est là</em></h2>
+            <p>Fiscalité, travail, santé, famille : des réponses courtes, chacune reliée à une fiche et à ses sources officielles.</p>
+            <a class="btn car-agir" href="#faq">Voir toutes les questions</a>
+          </div>
+        </div>
         <div class="ask-bar hero-ask">
           <label class="sr-only" for="q-accueil">Chercher dans le guide ou poser une question</label>
           <input type="search" id="q-accueil" placeholder="Question ou commune" autocomplete="off">
@@ -59,67 +98,44 @@
         </div>
         <div class="chips" id="ask-chips" role="group" aria-label="Sujets souvent demandés"></div>
       </div>
-      <!-- Ce que fait le site, en six vues (app/carrousel.js) : la carte, puis un
-           aperçu par outil. Les chiffres viennent des bases, aucun n'est écrit ici. -->
-      <section class="acc-carte" id="carrousel" aria-label="Ce que fait le site, en six vues">
-        <div class="car-nav">
-          <button type="button" data-vue="0">Carte</button>
-          <button type="button" data-vue="1">Où vivre</button>
-          <button type="button" data-vue="2">Salaire</button>
-          <button type="button" data-vue="3">Aides</button>
-          <button type="button" data-vue="4">Conseils</button>
-          <button type="button" data-vue="5">Questions</button>
-          <button type="button" class="car-lecture" aria-label="Faire défiler les vues"><span aria-hidden="true"></span></button>
-        </div>
+      <!-- Les chiffres des aperçus viennent des bases, aucun n'est écrit ici. -->
+      <div class="acc-carte">
         <div class="car-piste">
-            <div class="car-vue car-carte">
-              <!-- Dessinée par app/accueil.js depuis app/carte_accueil.js. -->
-              <figure class="carte-acc" id="carte-accueil"></figure>
-              <p class="acc-portes"><a href="communes/">Les cent communes</a><a href="#trouver">Trouver la mienne</a></p>
-            </div>
-            <article class="car-vue">
-              <img data-src="assets/mobilite.jpg" alt="" width="1000" height="563">
-              <h2>Moins cher, sans être loin</h2>
-              <p>Loyer moyen annoncé d'un appartement, à 45&nbsp;minutes au plus de la capitale.</p>
-              <ul data-lignes="vivre"></ul>
-              <p class="car-note">Trajet en transport public. Loyers : Observatoire de l'Habitat.</p>
-              <a class="car-suite" href="#trouver">Trouver ma commune</a>
-            </article>
-            <article class="car-vue">
-              <img data-src="assets/travail.jpg" alt="" width="1000" height="563">
-              <h2>Votre salaire, en net</h2>
-              <p>Ce qui arrive sur le compte chaque mois, en classe&nbsp;1.</p>
-              <ul data-lignes="salaire"></ul>
-              <p class="car-note">Estimation, règles de <span data-an></span>, sur 12&nbsp;mois.</p>
-              <a class="car-suite" href="#simulateur">Calculer le mien</a>
-            </article>
-            <article class="car-vue">
-              <img data-src="assets/famille.jpg" alt="" width="1000" height="563">
-              <h2>Des aides à connaître</h2>
-              <p>Quatre parmi d'autres, chacune avec ses conditions.</p>
-              <ul data-lignes="aides"></ul>
-              
-              <a class="car-suite" href="#avantages">Voir tous les avantages</a>
-            </article>
-            <article class="car-vue">
-              <img data-src="assets/administratif.jpg" alt="" width="1000" height="563">
-              <h2>Des conseils, étape par étape</h2>
-              <p>Une fiche par sujet : quoi faire, dans quel ordre, avec les sources officielles.</p>
-              <ul data-lignes="conseils"></ul>
-              
-              <a class="car-suite" href="#fiches">Voir toutes les fiches</a>
-            </article>
-            <article class="car-vue">
-              <img data-src="assets/quotidien.jpg" alt="" width="1000" height="563">
-              <h2>Une question, une réponse</h2>
-              <p>Touchez une question pour lire sa réponse.</p>
-              <ul data-lignes="questions"></ul>
-              
-              <a class="car-suite" href="#faq">Toutes les questions</a>
-            </article>
+          <div class="car-vue car-carte">
+            <!-- Dessinée par app/accueil.js depuis app/carte_accueil.js. -->
+            <figure class="carte-acc" id="carte-accueil"></figure>
+            <p class="acc-portes"><a href="communes/">Les cent communes</a><a href="communes/loyers-et-trajets.html">Loyers et trajets</a></p>
+          </div>
+          <article class="car-vue">
+            <img data-src="assets/mobilite.jpg" alt="" width="1000" height="563">
+            <p class="car-titre">Les loyers les plus bas, à 45&nbsp;minutes au plus de la capitale</p>
+            <ul data-lignes="vivre"></ul>
+            <p class="car-note">Loyer moyen annoncé d'un appartement, Observatoire de l'Habitat. Trajet en transport public.</p>
+          </article>
+          <article class="car-vue">
+            <img data-src="assets/travail.jpg" alt="" width="1000" height="563">
+            <p class="car-titre">Net par mois, en classe&nbsp;1</p>
+            <ul data-lignes="salaire"></ul>
+            <p class="car-note">Estimation, règles de <span data-an></span>, sur 12&nbsp;mois.</p>
+          </article>
+          <article class="car-vue">
+            <img data-src="assets/famille.jpg" alt="" width="1000" height="563">
+            <p class="car-titre">Quatre aides parmi d'autres, chacune avec ses conditions</p>
+            <ul data-lignes="aides"></ul>
+          </article>
+          <article class="car-vue">
+            <img data-src="assets/administratif.jpg" alt="" width="1000" height="563">
+            <p class="car-titre">Pour commencer</p>
+            <ul data-lignes="conseils"></ul>
+          </article>
+          <article class="car-vue">
+            <img data-src="assets/quotidien.jpg" alt="" width="1000" height="563">
+            <p class="car-titre">Touchez une question pour lire sa réponse</p>
+            <ul data-lignes="questions"></ul>
+          </article>
         </div>
-      </section>
-    </div>
+      </div>
+    </section>
     <!-- Ici et non en fin de page : la carte se dessine avant que les outils,
          bien plus lourds, ne soient lus. -->
     <script src="app/carte_accueil.js?v=1"></script>
@@ -1219,7 +1235,7 @@
      est le deuxième écran de l'accueil, il doit être là au premier affichage. -->
 <script src="app/chemins.js?v=3"></script>
 <script src="app/ui.js?v=71"></script>
-<script src="app/carrousel.js?v=1"></script>
+<script src="app/carrousel.js?v=2"></script>
 <!-- Les modules d'onglet ne servent pas au premier affichage de l'accueil :
      ils arrivent juste après, dans l'ordre, sans retenir la page. Une adresse
      qui ouvre directement un de leurs onglets les charge tout de suite.
