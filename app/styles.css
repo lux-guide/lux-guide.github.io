@@ -962,6 +962,22 @@ h2.faq-groupe:first-child { margin-top: 24px; }
 .faq-corps { padding: 14px 18px 16px; }
 .faq-corps p { margin: 0 0 6px; color: var(--text-2); font-size: 14.5px; line-height: 1.65; }
 .faq-corps .chips { margin-top: 10px; }
+/* Le net pendant la saisie, au téléphone. Sans hauteur propre : il flotte sur la
+   page et ne laisse pas de trou quand il s'efface. */
+.sim-barre { display: none; }
+@media (max-width: 899px) {
+  #s-kpis, #sim-salaire [data-vue] { scroll-margin-top: calc(var(--h-top) + 14px); }
+  .sim-barre { display: block; position: sticky; bottom: calc(var(--h-bas, 0px) + env(safe-area-inset-bottom) + 10px); z-index: 5; height: 0; visibility: hidden; }
+  .sim-barre.vue { visibility: visible; }
+  .sim-barre > div { position: absolute; left: 0; right: 0; bottom: 0; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 8px 8px 8px 16px; border: 1px solid var(--border-fort); border-radius: 14px; background: var(--surface); box-shadow: var(--ombre-m); }
+  .sim-barre span { font-size: 14px; color: var(--text-2); }
+  .sim-barre b { margin-left: 4px; font-size: 19px; color: var(--accent); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .sim-barre button { flex: none; min-height: 44px; padding: 0 14px; border: 0; border-radius: 10px; background: var(--accent); color: var(--surface); font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
+}
+.faq-item[hidden] { display: none; }
+#faq-themes { margin: 16px 0 0; scroll-margin-top: 90px; }
+#faq-themes .chip { font-variant-numeric: tabular-nums; }
+.faq-plus { display: block; margin: 12px 0 0; }
 .faq-sources { font-size: 12.5px; color: var(--muted); margin-top: 10px; }
 
 /* Suggestions de questions sous la recherche de l'accueil */
