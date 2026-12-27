@@ -20,7 +20,7 @@ module.exports = {
       { h: "Three deadlines, not one" },
       "The eight-day deadline applies to the declaration of arrival at the population office. Two other deadlines come on top, and missing them costs more than missing the first.",
       "A non-EU national has three days, not eight, from the day of arrival in the country to make this same declaration. It is short, and it runs from the day you enter Luxembourg, not from the day you move in.",
-      "The declaration of arrival is not enough on its own. An EU citizen staying more than three months must also complete a registration declaration at the same commune within ninety days of arrival. A non-EU national must apply for a residence permit within ninety days of arrival. Both are separate from the first step and have their own deadline.",
+      "The declaration of arrival is not enough on its own. An EU citizen staying more than three months must also complete a registration declaration at the same commune within ninety days of arrival. A non-EU national must apply for a residence permit at least three months before their D visa expires. Both are separate from the first step and have their own deadline.",
       { h: "The matricule, the key to everything else" },
       "The certificate shows your national identification number, known as the matricule. It has thirteen digits: your date of birth as year, month, day, followed by five digits. Social security, the tax office, your bank, the school and the commune will all ask for it. Write it down as soon as you have it.",
       { h: "What to bring" },
@@ -29,13 +29,13 @@ module.exports = {
     ],
     aRetenir: ["Eight days after you move in, not after you sign the lease. Only three days for a non-EU national.", "Your matricule comes from the commune, not from social security.", "Book your appointment online before you arrive."],
     faq: [
-      ["Are the deadlines the same for people from outside the EU?", "No, the deadline is shorter. You must declare your arrival at the commune within three days of entering the country, not eight. You must then apply for a residence permit within ninety days of arrival."],
-      ["Is the declaration at the commune enough?", "No, a second step follows. An EU citizen staying more than three months must complete a registration declaration at the commune within ninety days of arrival. A non-EU national must apply for a residence permit within the same ninety days. These are separate from the declaration of arrival and have their own deadline."],
+      ["Are the deadlines the same for people from outside the EU?", "No, the deadline is shorter. You must declare your arrival at the commune within three days of entering the country, not eight. You must then apply for a residence permit at least three months before your D visa expires."],
+      ["Is the declaration at the commune enough?", "No, a second step follows. An EU citizen staying more than three months must complete a registration declaration at the commune within ninety days of arrival. A non-EU national must apply for a residence permit at least three months before their D visa expires. These are separate from the declaration of arrival and have their own deadline."],
       ["How long do I have to register with the commune?", "Eight days after moving in. The declaration gives you the certificate of residence and the matricule, which you need for everything that follows. Book an appointment online before you even have the keys."],
       ["How do I get a matricule?", "It is assigned when you register at the commune and is printed on the certificate of residence as the identification number. It has thirteen digits: your date of birth as year, month, day, followed by five digits."]
     ],
     sources: ["Guichet.lu, declaring arrival and departure at the commune", "Legilux, law of 19 June 2013 on the register of natural persons, article 21"],
-    empreinte: "0613e98f93e0"
+    empreinte: "8154025efa7c"
   },
   matricule: {
     fichier: "social-security", titre: "Social security and refunds", seo: "Social security and healthcare refunds in Luxembourg", theme: "Health",
