@@ -1391,6 +1391,7 @@ lux_guide/
     palette.js          la recherche de tout le site, Ctrl+K
     accueil.css         le premier écran de l'accueil
     accueil.js          la carte du pays : dessin, étiquette, recherche d'une commune
+    carrousel.js        les six vues à droite du titre : la carte, puis un aperçu vrai de chaque famille d'outils
     carte_accueil.js    ses contours et ses temps de trajet, fabriqués par _outils/carte_accueil.js
     chemins.js          Par où commencer : cinq situations sur l'accueil, chacune son chemin de quelques étapes
     visuels.js          un dessin par outil, pour les tuiles de l'accueil
@@ -1454,6 +1455,8 @@ Ces paramètres sont modifiables dans l'onglet Administration, sans toucher au c
 ## L'accueil : un premier écran, puis les outils dessinés
 
 Le premier écran ne montre plus de photo. À gauche le titre, la recherche et quelques mots à toucher ; à droite la carte du pays, cent communes colorées selon leur temps de trajet vers la capitale en transport public, chacune menant à sa page `communes/`. La carte est dessinée par `app/accueil.js` depuis `app/carte_accueil.js` (25 Ko, fabriqué par `_outils/carte_accueil.js`), sans charger la base des communes. Elle ne prend aucun arrêt de tabulation : deux liens dessous mènent à la liste et à « Trouver ma commune ».
+
+La carte est la première de six vues (`app/carrousel.js`) : où vivre, salaire, aides, conseils, questions. Chaque aperçu lit la base de l'outil qu'il annonce, aucun chiffre n'y est recopié. Les vues défilent un seul tour puis s'arrêtent sur la carte ; elles attendent sous la souris et au focus, un choix ou un balayage les arrête, et rien ne bouge pour qui a demandé moins d'animations.
 
 La barre de recherche de l'accueil propose aussi les communes, celles de l'autre côté de la frontière et les outils, sous la saisie, à la place des questions d'exemple. Elle les demande à la recherche universelle (`window.PALETTE.lieux`), avec le même classement que Ctrl+K ; les bases ne se chargent qu'à la première saisie. Entrée ouvre la commune quand son nom est tapé en entier, et pose la question à l'assistant dans tous les autres cas.
 
