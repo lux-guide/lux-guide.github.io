@@ -1044,7 +1044,7 @@
     if (!liste.length) {
       var v = el("div", "notice");
       v.appendChild(document.createTextNode("Aucune question ne correspond. "));
-      var b2 = el("button", "chip", "Poser la question à l'assistant");
+      var b2 = el("button", "chip", "Chercher dans les réponses");
       b2.addEventListener("click", function () {
         ouvrir("assistant");
         var i = $("#as-input");
@@ -1389,8 +1389,8 @@
   function demarrerAssistant() {
     var p = $("#as-perimetre");
     if (p && !p.children.length) {
-      [["sait", "Ce que je sais", Q.perimetre.sait],
-       ["pas", "Ce que je ne sais pas", Q.perimetre.neSaitPas]].forEach(function (b) {
+      [["sait", "Couvert", Q.perimetre.sait],
+       ["pas", "Non couvert", Q.perimetre.neSaitPas]].forEach(function (b) {
         var d = el("div", "per-bloc " + b[0]);
         d.appendChild(el("h3", null, b[1]));
         var ul = el("ul");

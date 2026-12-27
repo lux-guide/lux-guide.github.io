@@ -385,7 +385,7 @@
           panneau: it.panneau || null, page: it.page || null, rubrique: it.rubrique || null });
       });
     });
-    liste.push({ g: "outil", id: "assistant", titre: "Assistant", sous: "Posez votre question, la réponse cite ses fiches", meta: "", panneau: "assistant" });
+    liste.push({ g: "outil", id: "assistant", titre: "Poser une question", sous: "Vos mots sont comparés aux fiches et aux questions du guide", meta: "", panneau: "assistant" });
     liste.push({ g: "outil", id: "admin", titre: "Paramètres", sous: "Thème, profil, vos données enregistrées", meta: "", panneau: "admin" });
     liste.forEach(function (o) {
       o.champs = [champ(o.titre, 10), champ(o.sous, 4), champ(o.meta, 3)];
@@ -1039,7 +1039,7 @@
     });
     if (qn && !n) {
       h += frontaliers === "encours" ? '<div class="pal-vide">Recherche parmi les communes frontalières…</div>' : '<div class="pal-vide"><b>Rien ne correspond à « ' + esc(qn) + " »</b>" +
-        (horsLigne ? "Les fiches du guide n'ont pas pu être chargées ici." : "Essayez un autre mot, ou posez la question en entier à l'assistant.") + "</div>";
+        (horsLigne ? "Les fiches du guide n'ont pas pu être chargées ici." : "Essayez un autre mot, ou cherchez dans le corps des fiches.") + "</div>";
     }
     // Dans une rubrique à part dont les données ne sont pas arrivées, la
     // saisie n'est pas perdue : le guide la reprend.
@@ -1052,9 +1052,9 @@
     // Dernière ligne, toujours : la recherche par mots a ses limites, la
     // question entière a sa place.
     if (qn.length >= 2) {
-      h += '<div class="pal-g pal-ass" role="group" aria-label="Assistant">';
-      var la = { e: { g: "assistant", id: "assistant", q: qn, titre: "Demander à l'assistant" },
-        titreH: "Demander à l'assistant : <b>" + esc(qn) + "</b>", sousH: "" };
+      h += '<div class="pal-g pal-ass" role="group" aria-label="Chercher dans le texte des fiches">';
+      var la = { e: { g: "assistant", id: "assistant", q: qn, titre: "Chercher dans le texte des fiches" },
+        titreH: "Chercher dans le texte des fiches : <b>" + esc(qn) + "</b>", sousH: "" };
       h += ligne(la, lignes.length); lignes.push(la);
       h += "</div>";
     }
@@ -1071,7 +1071,7 @@
     var c = ++compteur;
     setTimeout(function () {
       if (c !== compteur || !ouvert) return;
-      vocal.textContent = qn ? (n ? n + (n > 1 ? " résultats" : " résultat") : "Aucun résultat, l'assistant est proposé") : "";
+      vocal.textContent = qn ? (n ? n + (n > 1 ? " résultats" : " résultat") : "Aucun résultat, une recherche dans le texte des fiches est proposée") : "";
     }, 500);
   }
 

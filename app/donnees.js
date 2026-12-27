@@ -559,7 +559,7 @@
 
   // ---------- Les outils du site ----------
 
-  var NOMS = { accueil: "Accueil", assistant: "Assistant" };
+  var NOMS = { accueil: "Accueil", assistant: "Poser une question" };
   function nomOutil(o) {
     if (typeof o !== "string") return o.nom;
     if (NOMS[o]) return NOMS[o];

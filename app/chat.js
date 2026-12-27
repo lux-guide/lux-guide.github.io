@@ -1,4 +1,5 @@
-// Moteur du chatbot.
+// Poser une question : une recherche dans les fiches, pas un chatbot. Le site publie
+// est statique, seul le mode local y existe.
 // Deux modes :
 //   - local  : recherche dans la base de connaissances, aucune dependance reseau.
 //   - api    : appel au serveur local (server/server.js), qui relaie vers Azure OpenAI.
@@ -156,8 +157,8 @@ window.CHAT = (function () {
     var q = normaliser(question);
     if (/^(bonjour|salut|hello|bonsoir|coucou|hey|bjr)\b/.test(q) && q.length < 30) {
       return {
-        texte: "Bonjour. Posez-moi une question sur votre installation : démarches, logement, " +
-          "impôts, école, véhicule... Je réponds à partir des fiches du guide, avec leurs sources.",
+        texte: "Bonjour. Écrivez le sujet qui vous intéresse : démarches, logement, " +
+          "impôts, école, véhicule... La recherche affiche la fiche la plus proche, avec ses sources.",
         sources: [], fiches: []
       };
     }
@@ -175,6 +176,23 @@ window.CHAT = (function () {
       };
     }
     return null;
+  }
+
+  // Le passage d'une fiche a montrer : celui qui contient les mots cherches, a
+  // partir de la phrase ou ils apparaissent. Montrer le debut de la fiche
+  // repondait a « caution » par l'historique de la reforme du bail.
+  function passage(paras, termes) {
+    var mieux = null;
+    paras.forEach(function (p) {
+      var phrases = String(p).match(/[^.!?]+(?:[.!?](?!\s+[A-ZÀ-Ý«])[^.!?]*)*[.!?]*/g) || [String(p)];
+      phrases.forEach(function (ph, i) {
+        var n = normaliser(ph), s = 0;
+        termes.forEach(function (t) { if (n.indexOf(t) !== -1) s += 1; });
+        // A egalite, la premiere : la fiche pose ses regles avant ses cas particuliers.
+        if (s && (!mieux || s > mieux.s)) mieux = { s: s, texte: phrases.slice(i).join(" ") };
+      });
+    });
+    return mieux ? mieux.texte : paras.join(" ");
   }
 
   // Reponse locale, avec sources.
@@ -216,9 +234,9 @@ window.CHAT = (function () {
       var suggestions = fichesPourProfil(profil).slice(0, 4)
         .map(function (f) { return f.titre; }).join(", ");
       return {
-        texte: "Je n'ai pas d'élément sur ce point dans la base. Je préfère le dire plutôt que d'inventer.\n\n" +
+        texte: "Aucune fiche du guide ne correspond à ces mots.\n\n" +
           "Sujets couverts qui vous concernent : " + suggestions + ".\n" +
-          "Reformulez, ou consultez directement les fiches.",
+          "Essayez un mot plus simple, ou parcourez les fiches.",
         sources: [], fiches: [],
         comparateur: toucheContrats
       };
@@ -232,7 +250,7 @@ window.CHAT = (function () {
       // Le corps peut contenir des sous-titres { h: ... } : on ne garde que les paragraphes.
       // Reponse courte : l'essentiel tient dans une bulle, la fiche donne le detail.
       var paras = (principale.corps || []).filter(function (p) { return typeof p === "string"; });
-      parts.push("D'après la fiche « " + principale.titre + " » : " + resumer(paras.join(" "), 320));
+      parts.push("D'après la fiche « " + principale.titre + " » : " + resumer(passage(paras, mots(question)), 420));
     }
     if (principale && principale.aRetenir && principale.aRetenir.length) {
       parts.push("À retenir :\n" + principale.aRetenir.slice(0, 2)

@@ -38,8 +38,7 @@ import argparse, collections, csv, datetime, io, json, math, os, statistics, sys
 RACINE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 # Les lignes scolaires sont réservées aux élèves, sauf celles de la Ville de
 # Luxembourg (AVL), ouvertes à tous : c'est ce qu'écrit mobiliteit.lu, page
-# « Transport scolaire » (citée par un moteur de recherche le 24/12/2026 ; la
-# page elle-même n'a pas pu être ouverte ce jour-là). Les garder toutes
+# « Transport scolaire » (lue le 27/12/2026). Les garder toutes
 # proposerait à un adulte un bus où il ne peut pas monter. Le fichier ne les
 # signale pas : on les reconnaît à ce qu'elles ne roulent pas en vacances, et
 # l'exploitant (agency_id) dit si elles sont ouvertes. 1 : RGTR.
