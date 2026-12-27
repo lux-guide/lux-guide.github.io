@@ -19,6 +19,9 @@ d'abord les portraits dans le site lui-même (il faut Playwright) :
     python3 -m http.server 8941 &
     node _outils/portraits.js && node _outils/pages.js
 
+Puis la carte de l'accueil, qui lit les mêmes portraits : `node _outils/carte_accueil.js`, et monter
+le `?v=` d'`app/carte_accueil.js` dans `index.html`.
+
 ## Quand de nouveaux horaires paraissent
 
 Le fichier est publié chaque semaine ou presque sur

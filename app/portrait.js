@@ -1962,8 +1962,7 @@
     if (!p) return;
     p.innerHTML =
       "<h1>Comprendre une commune</h1>" +
-      '<p class="lead">Cent communes, et des noms qui ne disent rien à qui arrive. Ici chaque commune est racontée en quelques paragraphes, ' +
-      "chaque phrase avec son chiffre, sa place parmi les cent et sa source. Et si vous ne savez pas laquelle regarder, dites ce que vous voulez y trouver.</p>" +
+      '<p class="lead">Une commune racontée en phrases : chaque chiffre avec sa place parmi les cent et sa source.</p>' +
       '<div data-sel-barre="portrait" hidden></div>' +
       '<div class="pt-vues" role="group" aria-label="Trois façons d\'entrer">' +
       '<button type="button" data-vue="portrait" aria-pressed="true">Le portrait d\'une commune</button>' +
@@ -2451,9 +2450,11 @@
       ".pt-vues button:focus-visible,.pt-lien:focus-visible,.pt-q-l:focus-visible,.pt-ligne:focus-visible,.pt-pris:focus-visible{outline:2px solid var(--accent);outline-offset:2px}",
       "@media (max-width:980px){.pt-grille{grid-template-columns:1fr}.pt-cote{position:static;grid-template-columns:minmax(0,300px) minmax(0,1fr);order:-1}.pt-q-grille,.pt-res-haut{grid-template-columns:1fr}.pt-res-carte .pt-carte{max-width:320px;margin:0 auto}}",
       // Au téléphone la carte passe avant le texte, petite, et la bande de profil après : on lit d'abord où l'on est.
-      "@media (max-width:680px){.pt-vues{display:grid}.pt-vues button{padding:8px 10px;font-size:14px}.pt-cote{display:contents}.pt-carte-bloc{order:-1}.pt-carte-bloc .pt-carte{max-width:230px;margin:0 auto}" +
+      "@media (max-width:680px){.pt-vues{display:grid}.pt-vues button{padding:8px 10px;font-size:14px}.pt-cote{display:contents}.pt-carte-bloc{order:-1}.pt-carte-bloc .pt-carte{max-width:180px;margin:0 auto}" +
         ".pt-texte header h2{font-size:36px}.pt-para p,.pt-phs,.pt-trois{font-size:15.5px}.pt-actions .btn{flex:1 1 100%;text-align:center}.pt-choix-l .btn{flex:1 1 100%}.pt-f input{width:92px}.pt-f select{flex:1 1 100%}.pt-l-va{display:none}" +
-        ".pt-c-champs{grid-template-columns:1fr}.pt-outils .btn{flex:1 1 auto;justify-content:center}}",
+        ".pt-c-champs{grid-template-columns:1fr}.pt-choix-l .btn,.pt-actions .btn{justify-content:center}" +
+        // Deux colonnes égales : en largeur libre, quatre boutons de tailles différentes formaient un tas.
+        ".pt-outils{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.pt-outils .btn,.pt-outils .sel-garder{width:100%;min-height:44px;margin:0;padding:8px 10px;justify-content:center;text-align:center;border-radius:12px;font-size:14px;line-height:1.25}.pt-outils .pt-copie,.pt-outils .pt-lien-champ{grid-column:1 / -1}}",
       // Au téléphone, une ligne de comparaison s'empile : le nom du chiffre, puis une ligne par commune, le trait, la phrase.
       "@media (max-width:560px){.pt-c-vals{grid-template-columns:1fr}.pt-c-vals li{grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:\"m n v\" \". r r\"}.pt-c-v{font-size:16px;text-align:right}}",
       // L'impression d'un portrait ou d'une comparaison : le texte seul, noir sur blanc quel que soit le thème,

@@ -117,34 +117,34 @@
   // plus étroite que l'écran. Sans ces requêtes, un navigateur ancien garde
   // la disposition empilée du téléphone, qui se lit partout.
   var CSS = [
-    ".ch{margin-top:44px;container-type:inline-size}",
-    ".ch-tete h2{margin:0 0 18px}",
+    ".ch{margin-top:34px;container-type:inline-size}",
+    "@media (min-width:720px){.ch{margin-top:64px}}",
+    ".ch-tete h2{margin:0 0 18px;font-size:clamp(30px,3.6vw,44px)}",
     ".ch-tete h2:not(:last-child){margin-bottom:8px}",
-    ".ch-tete p{margin:0 0 22px;color:var(--muted);font-size:17px}",
-    ".ch-cartes{display:grid;grid-template-columns:1fr;gap:12px}",
-    ".ch-carte{--t:var(--accent);position:relative;display:flex;align-items:center;gap:14px;width:100%;min-height:68px;padding:14px 16px;",
-    "text-align:left;font:inherit;color:var(--text);cursor:pointer;background:var(--surface);border:1px solid var(--border);",
-    "border-radius:var(--r-m);box-shadow:var(--ombre-s);transition:transform .25s cubic-bezier(.2,.7,.25,1),box-shadow .25s,border-color .25s}",
-    ".ch-carte:nth-child(2){--t:var(--accent-2)}.ch-carte:nth-child(3){--t:var(--accent-3)}.ch-carte:nth-child(4){--t:var(--ok)}.ch-carte:nth-child(5){--t:var(--accent)}",
-    ".ch-carte:hover{transform:translateY(-3px);box-shadow:var(--ombre-m);border-color:color-mix(in srgb,var(--t) 50%,var(--border))}",
+    ".ch-tete p{margin:0 0 14px;color:var(--muted);font-size:16.5px;line-height:1.55}",
+    // Cinq phrases à lire, une par ligne, et non cinq cartes : ce sont des
+    // phrases que l'on compare, elles se lisent mieux l'une sous l'autre.
+    ".ch-cartes{border-bottom:1px solid var(--border)}",
+    ".ch-carte{--t:var(--accent);position:relative;display:flex;align-items:center;gap:14px;width:100%;min-height:62px;padding:10px 2px;",
+    "text-align:left;font:inherit;color:var(--text);cursor:pointer;background:none;border:0;border-top:1px solid var(--border);",
+    "transition:color .2s,background .2s,padding .25s cubic-bezier(.2,.7,.25,1)}",
+    ".ch-carte:hover{color:var(--accent);background:color-mix(in srgb,var(--accent-soft) 60%,transparent)}",
     ".ch-carte:focus-visible,.ch-lien:focus-visible,.ch-btn:focus-visible,.ch-aussi:focus-visible{outline:2px solid var(--accent);outline-offset:3px}",
     ".ch-titre:focus{outline:none}",
-    ".ch-carte[aria-pressed=true]{border-color:var(--t);box-shadow:0 0 0 1px var(--t),var(--ombre-s)}",
-    ".ch-ico{flex:none;display:grid;place-items:center;width:42px;height:42px;border-radius:12px;color:var(--t);",
-    "background:color-mix(in srgb,var(--t) 12%,var(--surface))}",
-    ".ch-ico svg{width:23px;height:23px}",
-    ".ch-phrase{flex:1;font-family:var(--serif);font-size:20px;line-height:1.2;letter-spacing:-.2px}",
-    ".ch-pied{flex:none;display:flex;align-items:center;gap:8px;color:var(--muted);font-size:13px;font-weight:550;white-space:nowrap}",
-    ".ch-pied svg{width:17px;height:17px;color:var(--t);transition:transform .25s}",
-    ".ch-carte:hover .ch-pied svg{transform:translateX(3px)}",
+    ".ch-carte[aria-pressed=true]{color:var(--accent)}",
+    ".ch-ico{flex:none;display:grid;place-items:center;width:28px;color:var(--t)}",
+    ".ch-ico svg{width:26px;height:26px}",
+    ".ch-phrase{flex:1;font-family:var(--serif);font-size:22px;line-height:1.12;letter-spacing:-.1px}",
+    ".ch-pied{flex:none;display:flex;align-items:center;gap:12px;color:var(--muted);font-size:13.5px;white-space:nowrap}",
+    ".ch-pied svg{width:19px;height:19px;color:var(--t);transition:transform .25s}",
+    ".ch-carte:hover .ch-pied svg{transform:translateX(4px)}",
 
     ".ch-chemin{--t:var(--accent);background:var(--surface);border:1px solid var(--border);border-radius:var(--r-l);",
     "box-shadow:var(--ombre-s);padding:20px 18px 6px;animation:ch-entree .35s cubic-bezier(.2,.7,.25,1)}",
     ".ch-chemin.t2{--t:var(--accent-2)}.ch-chemin.t3{--t:var(--accent-3)}.ch-chemin.t4{--t:var(--ok)}.ch-chemin.t5{--t:var(--accent)}",
-    ".ch-cartes + .ch-chemin{margin-top:16px}",
     "@keyframes ch-entree{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}",
     ".ch-haut{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;padding-bottom:18px;margin-bottom:20px;border-bottom:1px solid var(--border)}",
-    ".ch-haut .ch-ico{width:46px;height:46px}",
+    ".ch-haut .ch-ico{width:34px}.ch-haut .ch-ico svg{width:32px;height:32px}",
     ".ch-nom{flex:1 1 240px;min-width:0}",
     ".ch-sur{display:block;font-size:var(--micro);font-weight:620;letter-spacing:.8px;text-transform:uppercase;color:var(--muted);margin-bottom:3px}",
     ".ch-titre{margin:0;font-family:var(--serif);font-weight:400;font-size:clamp(22px,2.6vw,28px);line-height:1.15;letter-spacing:-.3px}",
@@ -194,21 +194,15 @@
     ".ch-fini p b{color:var(--text);font-weight:600}",
 
     "@container (min-width:600px){",
-    ".ch-cartes{grid-template-columns:1fr 1fr;gap:16px}",
-    ".ch-carte{flex-direction:column;align-items:flex-start;gap:16px;min-height:176px;padding:20px 20px 18px}",
-    ".ch-phrase{font-size:22px}",
-    // La cinquième carte, seule sur sa rangée, la prend entière et se couche :
-    // une demi-rangée vide se lisait comme un oubli.
-    ".ch-carte:last-child:nth-child(odd){grid-column:1/-1;flex-direction:row;align-items:center;min-height:84px}",
-    ".ch-carte:last-child:nth-child(odd) .ch-pied{width:auto;margin:0}",
-    ".ch-pied{margin-top:auto;width:100%;justify-content:space-between}",
+    ".ch-carte{min-height:72px;gap:20px}",
+    ".ch-carte:hover{padding-left:12px;padding-right:12px}",
+    ".ch-phrase{font-size:27px}",
     ".ch-chemin{padding:24px 26px 8px}",
     "}",
     "@container (min-width:980px){",
-    ".ch-cartes{grid-template-columns:repeat(5,1fr);gap:14px}",
-    ".ch-carte,.ch-carte:last-child:nth-child(odd){grid-column:auto;flex-direction:column;align-items:flex-start;min-height:206px;padding:18px 17px 16px}",
-    ".ch-carte:last-child:nth-child(odd) .ch-pied{width:100%;margin-top:auto}",
-    ".ch-phrase{font-size:20px}",
+    // Le titre à gauche, les phrases à droite : la question, puis les réponses.
+    ".ch-choix{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:0 44px}",
+    ".ch-choix .ch-tete p{max-width:30ch}",
     ".ch-chemin{padding:26px 30px 28px}",
     // Le chemin à l'horizontale : le trait relie les pastilles de gauche à droite.
     ".ch-pas{grid-template-columns:repeat(var(--n),minmax(0,1fr))}",
@@ -224,7 +218,7 @@
     "}",
     "@media (prefers-reduced-motion:reduce){",
     ".ch-carte,.ch-pied svg,.ch-lien,.ch-jauge i,.ch-btn{transition:none}",
-    ".ch-carte:hover,.ch-lien:hover{transform:none}.ch-carte:hover .ch-pied svg{transform:none}",
+    ".ch-lien:hover,.ch-carte:hover .ch-pied svg{transform:none}",
     ".ch-chemin{animation:none}",
     "}"
   ].join("");
@@ -441,15 +435,20 @@
     tete.appendChild(h2);
     var montrerCartes = !sit || choisir;
     if (montrerCartes) {
-      tete.appendChild(el("p", null, "Choisissez la phrase qui vous ressemble : le site vous propose quelques étapes, dans l'ordre."));
+      tete.appendChild(el("p", null, "Choisissez la phrase qui vous ressemble : quelques étapes suivent, dans l'ordre."));
     }
     bloc.appendChild(tete);
 
     if (montrerCartes) {
+      // Un bloc de plus autour du titre et des phrases : une requête de
+      // conteneur ne peut pas mettre en page le conteneur lui-même.
+      var choix = el("div", "ch-choix");
+      choix.appendChild(tete);
+      bloc.appendChild(choix);
       var g = el("div", "ch-cartes");
       g.id = "ch-cartes";
       SITUATIONS.forEach(function (s) { if (pasValides(s).length) g.appendChild(carte(s)); });
-      bloc.appendChild(g);
+      choix.appendChild(g);
     } else {
       var ch = el("div", "ch-chemin t" + rang);
       var haut = el("div", "ch-haut");
