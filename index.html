@@ -32,7 +32,7 @@
 <link rel="alternate" hreflang="en" href="https://lux-guide.github.io/en/">
 <link rel="stylesheet" href="app/entete.css?v=6">
 <link rel="stylesheet" href="app/visuels.css?v=3">
-<link rel="stylesheet" href="app/accueil.css?v=7">
+<link rel="stylesheet" href="app/accueil.css?v=8">
 <script src="app/mesure.js?v=3" defer></script>
 </head>
 <body>
@@ -52,43 +52,43 @@
          changent ensemble ; la recherche, elle, ne bouge pas. -->
     <section class="acc-haut" id="carrousel" aria-label="Ce que le site fait pour vous, en six messages">
       <div class="car-nav">
-        <button type="button" data-vue="0">S'installer</button>
-        <button type="button" data-vue="1">Où vivre</button>
-        <button type="button" data-vue="2">Salaire</button>
-        <button type="button" data-vue="3">Impôts et aides</button>
-        <button type="button" data-vue="4">Démarches</button>
+        <button type="button" data-vue="0">Le guide</button>
+        <button type="button" data-vue="1">Se loger</button>
+        <button type="button" data-vue="2">Travailler</button>
+        <button type="button" data-vue="3">Économiser</button>
+        <button type="button" data-vue="4">S'installer</button>
         <button type="button" data-vue="5">Questions</button>
         <button type="button" class="car-lecture" aria-label="Faire défiler les messages"><span aria-hidden="true"></span></button>
       </div>
       <div class="acc-dire">
         <div class="car-dits">
           <div class="car-dit ici">
-            <h1>Vivre au Luxembourg, <em>chaque réponse avec sa source</em></h1>
-            <p>Démarches, salaire, logement, impôts, écoles : tout pour s'installer et bien vivre ici, au même endroit.</p>
-            <a class="btn car-agir" href="#parcours">Commencer mon installation</a>
+            <h1>Vivre au Luxembourg, <em>le guide qui cite ses sources</em></h1>
+            <p>Pour ceux qui arrivent, et pour ceux qui vivent déjà ici et veulent changer : logement, travail, impôts, famille.</p>
+            <a class="btn car-agir" href="#fiches">Ouvrir le guide</a>
           </div>
           <div class="car-dit">
-            <h2>Trouvez la commune <em>qui vous ressemble</em></h2>
-            <p>Votre budget, votre lieu de travail, ce qui compte pour vous : les cent communes se classent selon vos réponses.</p>
+            <h2>Se loger au Luxembourg, <em>la commune qui vous va</em></h2>
+            <p>Premier logement ou envie de déménager : les cent communes se classent selon votre budget, votre travail et vos envies.</p>
             <a class="btn car-agir" href="#trouver">Trouver ma commune</a>
           </div>
           <div class="car-dit">
-            <h2>Que vous restera-t-il <em>à la fin du mois&nbsp;?</em></h2>
+            <h2>Travailler au Luxembourg, <em>ce qu'il vous restera</em></h2>
             <p>Votre salaire net à partir du brut, puis le loyer et les dépenses, avec les règles officielles de l'année.</p>
             <a class="btn car-agir" href="#simulateur">Calculer mon salaire net</a>
           </div>
           <div class="car-dit">
-            <h2>Impôts et aides, <em>ne laissez rien passer</em></h2>
+            <h2>Économiser au Luxembourg, <em>sans rien laisser passer</em></h2>
             <p>Classe d'impôt, déductions, allocations, aides au logement : le montant, la condition, et s'il faut le demander.</p>
             <a class="btn car-agir" href="#avantages">Voir ce à quoi j'ai droit</a>
           </div>
           <div class="car-dit">
-            <h2>Chaque démarche, <em>expliquée pas à pas</em></h2>
-            <p>Arrivée, bail, banque, école, voiture : quoi faire, dans quel ordre, avec quels papiers et dans quels délais.</p>
-            <a class="btn car-agir" href="#fiches">Lire les fiches</a>
+            <h2>S'installer au Luxembourg, <em>une étape après l'autre</em></h2>
+            <p>Commune, banque, bail, école, voiture : quoi faire, dans quel ordre, avec quels papiers et dans quels délais.</p>
+            <a class="btn car-agir" href="#parcours">Suivre les étapes</a>
           </div>
           <div class="car-dit">
-            <h2>Vous avez une question, <em>la réponse est là</em></h2>
+            <h2>Une question ? <em>la réponse est là</em></h2>
             <p>Fiscalité, travail, santé, famille : des réponses courtes, chacune reliée à une fiche et à ses sources officielles.</p>
             <a class="btn car-agir" href="#faq">Voir toutes les questions</a>
           </div>
@@ -167,6 +167,7 @@
         <li><a href="communes/">Les cent communes, chacune sur sa page</a></li>
         <li><a href="en/" lang="en" hreflang="en">Ten guides in English</a></li>
         <li><a href="salaire-net/">Du brut au net, en un tableau</a></li>
+        <li><a href="sources/">Les sources du guide, vérifiées chaque jour</a></li>
         <li><a href="communes/loyers-et-trajets.html">Loyers et trajets des cent communes, en un tableau</a></li>
         <li><a href="#donnees">Les données publiques et leurs licences</a></li>
         <li><a href="#accueil" data-cookies>Cookies : changer mon choix</a></li>
@@ -1219,7 +1220,7 @@
 
 <script src="app/bareme.js?v=40"></script>
 <script src="app/fiches/vehicule.js?v=4"></script>
-<script src="app/kb.js?v=50"></script>
+<script src="app/kb.js?v=51"></script>
 <script src="app/guide.js?v=2"></script>
 <script src="app/simulateur.js?v=42"></script>
 <script src="app/annee.js?v=1"></script>
@@ -1236,9 +1237,9 @@
 <script src="app/visuels.js?v=4"></script>
 <!-- Avant ui.js et hors du chargeur différé : le bloc « Par où commencer ? »
      est le deuxième écran de l'accueil, il doit être là au premier affichage. -->
-<script src="app/chemins.js?v=3"></script>
-<script src="app/ui.js?v=71"></script>
-<script src="app/carrousel.js?v=2"></script>
+<script src="app/chemins.js?v=4"></script>
+<script src="app/ui.js?v=72"></script>
+<script src="app/carrousel.js?v=3"></script>
 <!-- Les modules d'onglet ne servent pas au premier affichage de l'accueil :
      ils arrivent juste après, dans l'ordre, sans retenir la page. Une adresse
      qui ouvre directement un de leurs onglets les charge tout de suite.
@@ -1260,6 +1261,6 @@
 })();
 </script>
 <!-- La recherche reste chargée d'emblée : son bouton et son raccourci doivent répondre à la première frappe. -->
-<script src="app/palette.js?v=13"></script>
+<script src="app/palette.js?v=14"></script>
 </body>
 </html>

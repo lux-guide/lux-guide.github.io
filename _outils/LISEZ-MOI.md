@@ -105,3 +105,19 @@ Options, pour les contrôles :
 Les règles (fenêtre horaire, marche, correspondances) sont en tête du script et recopiées dans
 `meta.regles` du fichier produit : la page les lit là, elle ne les réécrit pas. La méthode et
 ses limites sont dans le README, section « Temps de trajet en transport public ».
+
+## Les sources : vérifier, savoir quoi relire, garder l'historique
+
+`node _outils/sources.js` ouvre toutes les pages officielles que le site cite (une minute environ) et tient trois
+fichiers dans `sources/` : `registre.json` (l'état de chaque page et les fiches qui en dépendent), `historique.jsonl`
+(une ligne par événement, jamais effacée) et `A_RELIRE.md` (le travail à faire).
+
+Quand une page a changé :
+
+1. Ouvrir `sources/A_RELIRE.md` : il nomme la page et les fiches, questions ou cartes qui s'en servent.
+2. Comparer chaque chiffre et chaque condition, corriger, mettre à jour « page lue le ».
+3. Augmenter le `?v=` du fichier corrigé, lancer `node _outils/pages.js`. S'il nomme une traduction, la reprendre aussi.
+4. `node _outils/sources.js --lu <morceau de l'adresse>` retire la page de la liste et l'écrit dans l'historique.
+
+`node _outils/sources.js --historique <morceau de l'adresse>` montre tout ce qui est arrivé à une page.
+La page publique `sources/index.html` est refaite par `node _outils/pages.js`.

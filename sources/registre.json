@@ -1,0 +1,2393 @@
+{
+ "pages": {
+  "https://adem.public.lu/fr/demandeurs-demploi/consulter-offres-demploi.html": {
+   "depuis": "2026-12-27",
+   "titre": "ADEM, consulter les offres d'emploi",
+   "ou": [
+    "fiche/emploi"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "21d28a6a4c81",
+   "modifiee": "2025-06-10"
+  },
+  "https://adem.public.lu/fr/demandeurs-demploi/demander-indemnites-chomage/frontaliers/frontaliers-salaries.html": {
+   "depuis": "2026-12-27",
+   "titre": "ADEM, frontaliers salariés",
+   "ou": [
+    "fiche/chomage"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "310a0bcc7e2c",
+   "modifiee": "2026-10-23"
+  },
+  "https://adem.public.lu/fr/demandeurs-demploi/demander-indemnites-chomage/residents/salaries.html": {
+   "depuis": "2026-12-27",
+   "titre": "ADEM, demander l'indemnité de chômage complet en tant que salarié",
+   "ou": [
+    "fiche/chomage"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "d7b68646e2e8",
+   "modifiee": "2026-02-02"
+  },
+  "https://adem.public.lu/fr/demandeurs-demploi/sinscrire-a-ladem.html": {
+   "depuis": "2026-12-27",
+   "titre": "ADEM, s'inscrire comme demandeur d'emploi",
+   "ou": [
+    "fiche/emploi"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "eff1c4d8a0d1",
+   "modifiee": "2025-10-19"
+  },
+  "https://adem.public.lu/fr/employeurs/declarer-poste-vacant.html": {
+   "depuis": "2026-12-27",
+   "titre": "ADEM, déclarer un poste vacant",
+   "ou": [
+    "fiche/emploi"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "94ef0ac59cc4",
+   "modifiee": "2026-04-17"
+  },
+  "https://cae.public.lu/fr/actualites/2026/hausse-salaire-minim.html": {
+   "depuis": "2026-12-27",
+   "titre": "CAE, hausse du salaire social minimum au 1er janvier 2027",
+   "ou": [
+    "fiche/conge_parental",
+    "avantages/conge-parental"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "47fa06d42bf6"
+  },
+  "https://cae.public.lu/fr/actualites/2026/reform-alloc-fam.html": {
+   "depuis": "2026-12-27",
+   "titre": "CAE, réforme de l'allocation familiale au 1er janvier 2027",
+   "ou": [
+    "fiche/allocations",
+    "avantages/allocations"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "719319e8169e"
+  },
+  "https://cae.public.lu/fr/allocations.html": {
+   "depuis": "2026-12-27",
+   "titre": "Caisse pour l'avenir des enfants, allocations",
+   "ou": [
+    "fiche/frontalier",
+    "fiche/allocations"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "vide": true
+  },
+  "https://cae.public.lu/fr/allocations/allocation-pour-lavenir-des-enfants/montants.html": {
+   "depuis": "2026-12-27",
+   "titre": "Caisse pour l'avenir des enfants, montants de l'allocation",
+   "ou": [
+    "avantages/allocations",
+    "avantages/indexation"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "b53db96792c9"
+  },
+  "https://cae.public.lu/fr/conge-parental/calculateur--revenu-nouveau-conge-parental-.html": {
+   "depuis": "2026-12-27",
+   "titre": "",
+   "ou": [
+    "app/ui.js"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "a015e50d1c99"
+  },
+  "https://cae.public.lu/fr/conge-parental/informations-generales/montants.html": {
+   "depuis": "2026-12-27",
+   "titre": "CAE, montants du congé parental",
+   "ou": [
+    "fiche/changements_2027",
+    "fiche/conge_parental",
+    "avantages/conge-parental"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "daf0ed5a5f6e"
+  },
+  "https://ccss.public.lu/fr.html": {
+   "depuis": "2026-12-27",
+   "titre": "Centre commun de la sécurité sociale",
+   "ou": [
+    "fiche/matricule",
+    "fiche/frontalier"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "35ce5bf5a456",
+   "modifiee": "2026-12-11"
+  },
+  "https://ccss.public.lu/fr/independants/commencer-arreter-activite/affilier.html": {
+   "depuis": "2026-12-27",
+   "titre": "CCSS, s'affilier comme indépendant",
+   "ou": [
+    "fiche/independant"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "2c82fca5893b",
+   "modifiee": "2025-08-18"
+  },
+  "https://cnap.public.lu/fr/actualites/2026/changements2027.html": {
+   "depuis": "2026-12-27",
+   "titre": "CNAP, ce qui change au 1er janvier 2027",
+   "ou": [
+    "fiche/cout_vie",
+    "fiche/changements_2027",
+    "fiche/pension",
+    "fiche/conge_parental",
+    "avantages/conge-parental"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "34c5d6c2101f",
+   "modifiee": "2026-12-09"
+  },
+  "https://cnap.public.lu/fr/actualites/2026/informationsreforme202601.html": {
+   "depuis": "2026-12-27",
+   "titre": "CNAP, adaptation du régime de pension en 2026",
+   "ou": [
+    "fiche/pension"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "88a9df63c7fa",
+   "modifiee": "2026-02-25"
+  },
+  "https://cnap.public.lu/fr/carriere-assurance/carriere-assurance-etranger/union-europeenne.html": {
+   "depuis": "2026-12-27",
+   "titre": "CNAP, carrière d'assurance dans l'Union européenne",
+   "ou": [
+    "fiche/pension"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "9afe3e45f44c",
+   "modifiee": "2025-03-28"
+  },
+  "https://cnap.public.lu/fr/pensions/pension-vieillesse-65/pension-vieillesse-65.html": {
+   "depuis": "2026-12-27",
+   "titre": "CNAP, pension de vieillesse à 65 ans : conditions d'attribution",
+   "ou": [
+    "fiche/pension"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "280de6113b03",
+   "modifiee": "2023-03-16"
+  },
+  "https://cns.public.lu/dam-assets/publications/decompte-annuel/budget-amm-2027.pdf": {
+   "depuis": "2026-12-27",
+   "titre": "CNS, budget 2027 de l'assurance maladie-maternité",
+   "ou": [
+    "fiche/cout_vie",
+    "fiche/changements_2027"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "e6a5f0abd668"
+  },
+  "https://cns.public.lu/fr.html": {
+   "depuis": "2026-12-27",
+   "titre": "Caisse nationale de santé",
+   "ou": [
+    "fiche/assurance_sante"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "9cc6d4ba9e3c",
+   "modifiee": "2026-12-21"
+  },
+  "https://cns.public.lu/fr/assure/droits-demarches/dossiers-thematiques/frontaliers.html": {
+   "depuis": "2026-12-27",
+   "titre": "CNS, frontaliers et formulaires S1 et BL1",
+   "ou": [
+    "fiche/frontalier"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "4bfd55b7ad2f",
+   "modifiee": "2026-11-25"
+  },
+  "https://cns.public.lu/fr/assure/droits-demarches/dossiers-thematiques/salaries-independants/declaration-incapacite-salarie.html": {
+   "depuis": "2026-12-27",
+   "titre": "CNS, déclaration d'incapacité de travail des salariés",
+   "ou": [
+    "fiche/maladie"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "a248bb627904",
+   "modifiee": "2026-11-04"
+  },
+  "https://cns.public.lu/fr/assure/droits-demarches/dossiers-thematiques/salaries-independants/indemnite-maladie-salaries.html": {
+   "depuis": "2026-12-27",
+   "titre": "CNS, indemnité de maladie des salariés",
+   "ou": [
+    "fiche/maladie"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "7ac61d63c798",
+   "modifiee": "2026-07-14"
+  },
+  "https://cns.public.lu/fr/assure/droits-demarches/dossiers-thematiques/salaries-independants/sorties-autorisees-maladie.html": {
+   "depuis": "2026-12-27",
+   "titre": "CNS, sorties autorisées en maladie",
+   "ou": [
+    "fiche/maladie"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "7f085b756ecb",
+   "modifiee": "2026-07-14"
+  },
+  "https://cns.public.lu/fr/assure/remboursements/prestations-remboursees/prestations-medicales/medecins.html": {
+   "depuis": "2026-12-27",
+   "titre": "CNS, remboursement des soins médicaux",
+   "ou": [
+    "fiche/matricule"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "327552897e07",
+   "modifiee": "2026-12-01"
+  },
+  "https://data.public.lu/fr/": {
+   "depuis": "2026-12-27",
+   "titre": "",
+   "ou": [
+    "app/donnees.js"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "43a98d43ef6a"
+  },
+  "https://data.public.lu/fr/datasets/": {
+   "depuis": "2026-12-27",
+   "titre": "",
+   "ou": [
+    "app/donnees.js"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "vide": true
+  },
+  "https://data.public.lu/fr/datasets/adresses-georeferencees-bd-adresses/": {
+   "depuis": "2026-12-27",
+   "titre": "",
+   "ou": [
+    "app/donnees.js"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "5009e247834c",
+   "modifiee": "2026-12-21"
+  },
+  "https://data.public.lu/fr/datasets/environmental-noise-strategic-noise-maps/": {
+   "depuis": "2026-12-27",
+   "titre": "Administration de l'environnement, cartes stratégiques du bruit",
+   "ou": [
+    "fiche/lire_adresse",
+    "app/risques.js"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "0a85d68e21f2",
+   "modifiee": "2025-07-24"
+  },
+  "https://data.public.lu/fr/datasets/flashflood-hazard-map/": {
+   "depuis": "2026-12-27",
+   "titre": "Administration de la gestion de l'eau, carte des dangers liés aux fortes pluies",
+   "ou": [
+    "fiche/lire_adresse",
+    "app/risques.js"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "89fc776f10ff",
+   "modifiee": "2022-10-03"
+  },
+  "https://data.public.lu/fr/datasets/horaires-et-arrets-des-transport-publics-gtfs/": {
+   "depuis": "2026-12-27",
+   "titre": "",
+   "ou": [
+    "app/donnees.js",
+    "app/lignes.js",
+    "app/risques.js"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "10dfecc79f74",
+   "modifiee": "2026-12-24"
+  },
+  "https://data.public.lu/fr/datasets/inspire-annex-iii-theme-natural-risk-zones-flood-hazard-maps-10-year-flood-3/": {
+   "depuis": "2026-12-27",
+   "titre": "Administration de la gestion de l'eau, zones inondables, crue décennale",
+   "ou": [
+    "fiche/lire_adresse",
+    "app/risques.js"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "3eca9a31f64b",
+   "modifiee": "2026-11-10"
+  },
+  "https://data.public.lu/fr/datasets/inspire-annex-iii-theme-natural-risk-zones-flood-hazard-maps-100-year-flood-3/": {
+   "depuis": "2026-12-27",
+   "titre": "Administration de la gestion de l'eau, zones inondables, crue centennale",
+   "ou": [
+    "fiche/lire_adresse",
+    "app/risques.js"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "c438a99a2c7d",
+   "modifiee": "2026-11-10"
+  },
+  "https://data.public.lu/fr/datasets/inspire-annex-iii-theme-natural-risk-zones-flood-hazard-maps-extreme-3/": {
+   "depuis": "2026-12-27",
+   "titre": "Administration de la gestion de l'eau, zones inondables, crue extrême",
+   "ou": [
+    "fiche/lire_adresse",
+    "app/risques.js"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "eb0140c10c1f",
+   "modifiee": "2026-11-10"
+  },
+  "https://data.public.lu/fr/datasets/loyers-annonces-des-logements-a-luxembourg-ville-par-quartier/": {
+   "depuis": "2026-12-27",
+   "titre": "",
+   "ou": [
+    "app/donnees.js"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "7e8037e5e123",
+   "modifiee": "2026-12-17"
+  },
+  "https://data.public.lu/fr/datasets/pch-comptage-trafic/": {
+   "depuis": "2026-12-27",
+   "titre": "",
+   "ou": [
+    "app/animation.js",
+    "app/donnees.js"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "f84c9add7f1d",
+   "modifiee": "2026-04-27"
+  },
+  "https://data.public.lu/fr/datasets/prix-annonces-des-logements-a-luxembourg-ville-par-quartier/": {
+   "depuis": "2026-12-27",
+   "titre": "",
+   "ou": [
+    "app/donnees.js"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "de8df643dab4",
+   "modifiee": "2026-12-17"
+  },
+  "https://douanes.public.lu/fr/actualites/2026/info-nouvelle-adresse.html": {
+   "depuis": "2026-12-27",
+   "titre": "Douanes, nouvelle adresse dans le nord",
+   "ou": [
+    "fiche/vehicule"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "46ddebcc7670"
+  },
+  "https://douanes.public.lu/fr/support/faq/faq-vehicules.html": {
+   "depuis": "2026-12-27",
+   "titre": "Douanes, questions sur les véhicules",
+   "ou": [
+    "fiche/vehicule"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "176d8aa53485"
+  },
+  "https://douanes.public.lu/fr/vehicules/Emission_vignette_705.html": {
+   "depuis": "2026-12-27",
+   "titre": "Douanes, émission de la vignette 705",
+   "ou": [
+    "fiche/vehicule"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "2940f8f86681"
+  },
+  "https://elections.public.lu/fr/elections-communales.html": {
+   "depuis": "2026-12-27",
+   "titre": "Site officiel des élections, élections communales",
+   "ou": [
+    "fiche/vote"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "e636043f2189"
+  },
+  "https://elections.public.lu/fr/systeme-electoral/legislatives-mode-emploi/conditions.html": {
+   "depuis": "2026-12-27",
+   "titre": "Site officiel des élections, conditions de l'électorat aux législatives",
+   "ou": [
+    "fiche/vote"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "5a32b7f0371d"
+  },
+  "https://environnement.public.lu/fr.html": {
+   "depuis": "2026-12-27",
+   "titre": "Portail de l'environnement",
+   "ou": [
+    "fiche/dechets"
+   ],
+   "code": -1,
+   "vueLe": "2026-12-27"
+  },
+  "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A32021L2118": {
+   "depuis": "2026-12-27",
+   "titre": "Directive européenne 2021/2118, relevé de sinistres",
+   "ou": [
+    "fiche/assurance_auto"
+   ],
+   "code": -1,
+   "vueLe": "2026-12-27"
+  },
+  "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32002L0049": {
+   "depuis": "2026-12-27",
+   "titre": "Directive 2002/49/CE relative à l'évaluation et à la gestion du bruit dans l'environnement",
+   "ou": [
+    "fiche/lire_adresse"
+   ],
+   "code": -1,
+   "vueLe": "2026-12-27"
+  },
+  "https://europa.eu/youreurope/citizens/travel/carry/pets-and-other-animals/index_fr.htm": {
+   "depuis": "2026-12-27",
+   "titre": "Your Europe, voyager avec des animaux de compagnie dans l'Union",
+   "ou": [
+    "fiche/animaux"
+   ],
+   "code": -1,
+   "vueLe": "2026-12-27"
+  },
+  "https://fns.public.lu/fr/avc/calculateur.html": {
+   "depuis": "2026-12-27",
+   "titre": "",
+   "ou": [
+    "app/ui.js"
+   ],
+   "code": -1,
+   "vueLe": "2026-12-27"
+  },
+  "https://gouvernement.lu/dam-assets/images-documents/actualites/2026/06-juin/08-accord-tripartite/docs/accord-tripartite-final-juin-2026.pdf": {
+   "depuis": "2026-12-27",
+   "titre": "Accord tripartite de juin 2026, TVA logement",
+   "ou": [
+    "fiche/changements_2027",
+    "avantages/tva-3"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "578a52bce3e2"
+  },
+  "https://gouvernement.lu/dam-assets/images-documents/actualites/2026/10-octobre/29-suivi-tripartite/docs/avenant-accord-tripartite-29-oct-2026.pdf": {
+   "depuis": "2026-12-27",
+   "titre": "Avenant à l'accord tripartite du 29 octobre 2026",
+   "ou": [
+    "fiche/energie"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "b97df89e728a"
+  },
+  "https://gouvernement.lu/fr/actualites/toutes_actualites/articles/2025/12-decembre/nouveautes-2026.html": {
+   "depuis": "2026-12-27",
+   "titre": "Gouvernement luxembourgeois, nouveautés 2026",
+   "ou": [
+    "avantages/prevoyance"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "5ba1337818db",
+   "modifiee": "2026-01-07"
+  },
+  "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2020/11-novembre/18-comite-risque-cssf.html": {
+   "depuis": "2026-12-27",
+   "titre": "Comité du risque systémique, quotités",
+   "ou": [
+    "fiche/achat"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "728a058af8c8",
+   "modifiee": "2020-11-18"
+  },
+  "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2023/06-juin/09-backes-cheques-repas.html": {
+   "depuis": "2026-12-27",
+   "titre": "Gouvernement luxembourgeois, le nouveau régime des chèques-repas",
+   "ou": [
+    "avantages/cheques-repas"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "a0eb98bea0c6",
+   "modifiee": "2023-06-09"
+  },
+  "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2025/06-juin/02-roth-avantages-fiscaux.html": {
+   "depuis": "2026-12-27",
+   "titre": "Gouvernement luxembourgeois, nouvelles modalités des avantages fiscaux en matière de logement, 2 juin 2025",
+   "ou": [
+    "avantages/bellegen-akt"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "6bb30830a591",
+   "modifiee": "2025-06-02"
+  },
+  "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/02-fevrier/27-mifa-cvc.html": {
+   "depuis": "2026-12-27",
+   "titre": "Gouvernement luxembourgeois, complément de vie chère, 27 février 2026",
+   "ou": [
+    "avantages/vie-chere"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "2ac62abbde35",
+   "modifiee": "2026-02-27"
+  },
+  "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/07-juillet/16-meisch-roth-booster-wunnengsbau2.html": {
+   "depuis": "2026-12-27",
+   "titre": "",
+   "ou": [
+    "app/emprunt_aides.js"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "8fa98f5da5ce",
+   "modifiee": "2026-07-17"
+  },
+  "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/10-octobre/07-roth-budget.html": {
+   "depuis": "2026-12-27",
+   "titre": "Gouvernement luxembourgeois, budget 2027, 7 octobre 2026",
+   "ou": [
+    "fiche/cout_vie"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "7a22cf5847c5",
+   "modifiee": "2026-10-07"
+  },
+  "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/10-octobre/21-comite-quadripartite.html": {
+   "depuis": "2026-12-27",
+   "titre": "Gouvernement luxembourgeois, comité quadripartite, 21 octobre 2026",
+   "ou": [
+    "fiche/cout_vie"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "b577cf5718b6",
+   "modifiee": "2026-10-22"
+  },
+  "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/10-octobre/28-roth-classe-impot.html": {
+   "depuis": "2026-12-27",
+   "titre": "Gouvernement luxembourgeois, classe d'impôt unique à partir de 2028",
+   "ou": [
+    "fiche/impots_classes"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "5cedce5e1659",
+   "modifiee": "2026-10-28"
+  },
+  "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/11-novembre/11-wilmes-klimabonus.html": {
+   "depuis": "2026-12-27",
+   "titre": "Gouvernement luxembourgeois, Klimabonus Mobilitéit 2026-2030, communiqué du 11 novembre 2026",
+   "ou": [
+    "fiche/energie"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "cbadb97fba9f",
+   "modifiee": "2026-11-11"
+  },
+  "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/16-roth-resilienzpak.html": {
+   "depuis": "2026-12-27",
+   "titre": "Gouvernement luxembourgeois, aides à l'énergie prolongées en 2027",
+   "ou": [
+    "fiche/changements_2027",
+    "fiche/energie"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "2285913191f8",
+   "modifiee": "2026-12-17"
+  },
+  "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/17-roth-bellegen-akt.html": {
+   "depuis": "2026-12-27",
+   "titre": "Gouvernement luxembourgeois, Bëllegen Akt porté à 45 000 euros, 17 décembre 2026",
+   "ou": [
+    "fiche/achat",
+    "avantages/bellegen-akt"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "a2ef0949a2df",
+   "modifiee": "2026-12-17"
+  },
+  "https://guichet.public.lu/dam-assets/catalogue-formulaires/logement-aides/application-tva/demande-application-fr.pdf": {
+   "depuis": "2026-12-27",
+   "titre": "",
+   "ou": [
+    "app/emprunt_aides.js"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "26910ddce8f6"
+  },
+  "https://guichet.public.lu/dam-assets/catalogue-formulaires/logement-aides/remboursement-tva/remboursement-tva-fr.pdf": {
+   "depuis": "2026-12-27",
+   "titre": "",
+   "ou": [
+    "app/emprunt_aides.js"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "2b4c2dd56374"
+  },
+  "https://guichet.public.lu/dam-assets/catalogue-pdf/reglement-extrajudiciaire/liste-entites-qualifiees/liste-entites-qualifiees-reglement-extraordinaire-litiges-consommation-fr.pdf": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, liste des organismes de médiation agréés, novembre 2022",
+   "ou": [
+    "fiche/reclamation"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "836ec2efd321"
+  },
+  "https://guichet.public.lu/fr/citoyens.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu",
+   "ou": [
+    "fiche/administration",
+    "app/donnees.js",
+    "app/ui.js"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "0f13a3507b4b",
+   "modifiee": "2026-12-23"
+  },
+  "https://guichet.public.lu/fr/citoyens/aides/famille-education/aides-etudes/aide-financiere.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, aide financière de l'État pour études supérieures (AideFi)",
+   "ou": [
+    "fiche/etudes"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "1949208c2ef2",
+   "modifiee": "2026-07-29"
+  },
+  "https://guichet.public.lu/fr/citoyens/aides/famille-education/revenus-modestes/allocation-vie-chere.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, allocation de vie chère et prime énergie 2026",
+   "ou": [
+    "fiche/changements_2027",
+    "avantages/vie-chere"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "9e107d2bf17a",
+   "modifiee": "2026-06-04"
+  },
+  "https://guichet.public.lu/fr/citoyens/aides/logement-construction/aides-capital/garantie-etat.html": {
+   "depuis": "2026-12-27",
+   "titre": "",
+   "ou": [
+    "app/emprunt_aides.js"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "8781d97e7110",
+   "modifiee": "2026-02-17"
+  },
+  "https://guichet.public.lu/fr/citoyens/aides/logement-construction/aides-capital/prime-construction-acquisition.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, prime d'accession à la propriété",
+   "ou": [
+    "avantages/prime-accession",
+    "app/emprunt_aides.js"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "25253be6e794",
+   "modifiee": "2026-02-18"
+  },
+  "https://guichet.public.lu/fr/citoyens/aides/logement-construction/aides-indirectes/credit-impot-actes-notaries.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, crédit d'impôt sur les actes notariés",
+   "ou": [
+    "fiche/achat",
+    "fiche/changements_2027",
+    "avantages/bellegen-akt",
+    "app/emprunt_aides.js"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "2526572bcb80",
+   "modifiee": "2026-12-23"
+  },
+  "https://guichet.public.lu/fr/citoyens/aides/logement-construction/aides-indirectes/remboursement-tva-taux-reduit.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, TVA logement",
+   "ou": [
+    "fiche/achat",
+    "avantages/tva-3",
+    "app/emprunt_aides.js"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "e6b9487a4ca7",
+   "modifiee": "2025-11-10"
+  },
+  "https://guichet.public.lu/fr/citoyens/aides/logement-construction/aides-interet/subvention-interet.html": {
+   "depuis": "2026-12-27",
+   "titre": "",
+   "ou": [
+    "app/donnees.js",
+    "app/emprunt_aides.js"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "0ecbce49995f",
+   "modifiee": "2026-02-19"
+  },
+  "https://guichet.public.lu/fr/citoyens/aides/logement-construction/aides-logement/garantie-locative.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, aide étatique au financement d'une garantie locative",
+   "ou": [
+    "avantages/garantie-locative"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "a77214db4152",
+   "modifiee": "2026-02-17"
+  },
+  "https://guichet.public.lu/fr/citoyens/aides/logement-construction/aides-logement/subvention-loyer.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, subvention de loyer",
+   "ou": [
+    "avantages/subvention-loyer"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "8c0837e498f6",
+   "modifiee": "2026-02-19"
+  },
+  "https://guichet.public.lu/fr/citoyens/aides/logement-construction/klimabonus-2026/aide-installations-techniques.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, aide financière pour les installations techniques, Klimabonus régime 2026",
+   "ou": [
+    "fiche/energie"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "fea73cccfbde",
+   "modifiee": "2026-08-11"
+  },
+  "https://guichet.public.lu/fr/citoyens/aides/logement-construction/klimabonus-2026/renovation-energetique-logement.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, aide financière pour la rénovation énergétique d'un logement, Klimabonus 2026",
+   "ou": [
+    "avantages/klimabonus"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "983c445a6a70",
+   "modifiee": "2026-08-10"
+  },
+  "https://guichet.public.lu/fr/citoyens/citoyennete/changement-adresse/depart-arrivee-commune.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, déclaration d'arrivée et de départ à la commune",
+   "ou": [
+    "fiche/arrivee",
+    "fiche/demenager",
+    "fiche/quitter"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "e6c4a400dbbd",
+   "modifiee": "2023-12-07"
+  },
+  "https://guichet.public.lu/fr/citoyens/citoyennete/elections/elections-communales/inscription-listes-electorales-communales.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, s'inscrire sur les listes électorales pour les élections communales",
+   "ou": [
+    "fiche/vote"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "f2aeb97b7fd3",
+   "modifiee": "2023-12-11"
+  },
+  "https://guichet.public.lu/fr/citoyens/citoyennete/nationalite-luxembourgeoise/acquisition-recouvrement/conditions-prealables.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, conditions de langue et cours",
+   "ou": [
+    "fiche/nationalite"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "0aa30f99b4cc",
+   "modifiee": "2025-10-15"
+  },
+  "https://guichet.public.lu/fr/citoyens/citoyennete/nationalite-luxembourgeoise/acquisition-recouvrement/naturalisation.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, naturalisation",
+   "ou": [
+    "fiche/nationalite"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "1d53cd55c5e6",
+   "modifiee": "2022-03-21"
+  },
+  "https://guichet.public.lu/fr/citoyens/citoyennete/papiers-identite/carte-identite/demande-carte-identite.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, demander une carte d'identité",
+   "ou": [
+    "fiche/luxtrust"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "efc44bcf44fe",
+   "modifiee": "2026-11-30"
+  },
+  "https://guichet.public.lu/fr/citoyens/famille-education/animaux/detention-chien.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, identification et déclaration d'un chien",
+   "ou": [
+    "fiche/animaux"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "18f1f3483db3",
+   "modifiee": "2026-07-24"
+  },
+  "https://guichet.public.lu/fr/citoyens/famille-education/enseignement-secondaire/jeune-recemment-arrive-pays/service-scolarisation-enfants-etrangers.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, Service de l'intégration et de l'accueil scolaires",
+   "ou": [
+    "fiche/ecole"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "ab55c4fb5b99",
+   "modifiee": "2026-05-28"
+  },
+  "https://guichet.public.lu/fr/citoyens/famille-education/parents/garde-enfants/cheque-service.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, chèque-service accueil",
+   "ou": [
+    "fiche/garde",
+    "avantages/cheque-service"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "e0bc96a50b5f",
+   "modifiee": "2024-02-08"
+  },
+  "https://guichet.public.lu/fr/citoyens/famille-education/vie-conjugale/mariage/preparation-mariage.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, préparation du mariage civil au Luxembourg",
+   "ou": [
+    "fiche/couple"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "c57df10ba05f",
+   "modifiee": "2026-02-17"
+  },
+  "https://guichet.public.lu/fr/citoyens/famille-education/vie-conjugale/partenariat-pacs/declaration-partenariat.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, déclaration de partenariat (PACS)",
+   "ou": [
+    "fiche/couple"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "cf017c8b2e94",
+   "modifiee": "2026-02-17"
+  },
+  "https://guichet.public.lu/fr/citoyens/famille-education/vie-conjugale/partenariat-pacs/inscription-partenariat-etranger.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, inscription d'un partenariat étranger",
+   "ou": [
+    "fiche/couple"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "3e035845c31a",
+   "modifiee": "2026-04-22"
+  },
+  "https://guichet.public.lu/fr/citoyens/fiscalite/declaration-impot-decompte/capitaux-mobiliers/banque-dividende-interets/identifier-declarer-dividendes.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, identifier et déclarer les dividendes perçus",
+   "ou": [
+    "avantages/capitaux"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "2fa5b1396e7a",
+   "modifiee": "2013-01-21"
+  },
+  "https://guichet.public.lu/fr/citoyens/fiscalite/declaration-impot-decompte/decompte/decompte-annuel-resident.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, régulariser l'impôt sur les salaires par décompte annuel",
+   "ou": [
+    "fiche/declaration_impot"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "b186cd3d5fff",
+   "modifiee": "2026-04-07"
+  },
+  "https://guichet.public.lu/fr/citoyens/fiscalite/declaration-impot-decompte/depenses-deductibles/contrat-prevoyance-resident.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, contrat de prévoyance-vieillesse",
+   "ou": [
+    "fiche/conseil_fiscal"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "788ee289e9a3",
+   "modifiee": "2021-03-09"
+  },
+  "https://guichet.public.lu/fr/citoyens/fiscalite/declaration-impot-decompte/fiche-retenue-impot/demander-modifier-fiche-impot.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, faire modifier la fiche de retenue d'impôt",
+   "ou": [
+    "fiche/conseil_fiscal"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "eedb8179b89b",
+   "modifiee": "2025-01-17"
+  },
+  "https://guichet.public.lu/fr/citoyens/fiscalite/heritage-donation/succession/droits-succession-heritage.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, droits de succession",
+   "ou": [
+    "fiche/couple"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "0ef5006fc320",
+   "modifiee": "2019-10-22"
+  },
+  "https://guichet.public.lu/fr/citoyens/fiscalite/immobilier/depenses-deductibles/epargne-logement-resident.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, cotisations d'épargne-logement",
+   "ou": [
+    "fiche/conseil_fiscal"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "77889adf89f1",
+   "modifiee": "2026-11-19"
+  },
+  "https://guichet.public.lu/fr/citoyens/immigration/vivre/non-luxembourg/autres/exoneration-hautement-qualifie.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, régime fiscal des salariés hautement qualifiés",
+   "ou": [
+    "fiche/impatries",
+    "avantages/impatries"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "ea40651190a5",
+   "modifiee": "2026-10-01"
+  },
+  "https://guichet.public.lu/fr/citoyens/logement/location.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, bail à loyer",
+   "ou": [
+    "fiche/emmenagement"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "vide": true
+  },
+  "https://guichet.public.lu/fr/citoyens/logement/location/contrat-litige/conclure-contrat-bail-location.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, conclure un contrat de bail",
+   "ou": [
+    "fiche/bail"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "3fd031b32d07",
+   "modifiee": "2025-06-26"
+  },
+  "https://guichet.public.lu/fr/citoyens/logement/location/contrat-litige/etat-lieux-bail-loyer.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, état des lieux",
+   "ou": [
+    "fiche/bail",
+    "fiche/demenager"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "49285893e9d0",
+   "modifiee": "2025-06-19"
+  },
+  "https://guichet.public.lu/fr/citoyens/logement/location/contrat-litige/regler-litige-fixation-loyer.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, litige sur la fixation du loyer",
+   "ou": [
+    "fiche/bail"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "51d7e1c7e607",
+   "modifiee": "2025-06-19"
+  },
+  "https://guichet.public.lu/fr/citoyens/logement/location/contrat-litige/resiliation-bail.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, résilier ou céder un bail",
+   "ou": [
+    "fiche/demenager"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "cd2f2e1b07f2",
+   "modifiee": "2025-08-26"
+  },
+  "https://guichet.public.lu/fr/citoyens/outils.html": {
+   "depuis": "2026-12-27",
+   "titre": "",
+   "ou": [
+    "app/ui.js"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "211d445577b5",
+   "modifiee": "2026-01-05"
+  },
+  "https://guichet.public.lu/fr/citoyens/outils/calendrier-scolaire.html": {
+   "depuis": "2026-12-27",
+   "titre": "",
+   "ou": [
+    "app/ui.js"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "6ffcf43b8f19",
+   "modifiee": "2026-06-09"
+  },
+  "https://guichet.public.lu/fr/citoyens/outils/garantie-locative.html": {
+   "depuis": "2026-12-27",
+   "titre": "",
+   "ou": [
+    "app/ui.js"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "vide": true
+  },
+  "https://guichet.public.lu/fr/citoyens/outils/parametres-sociaux.html": {
+   "depuis": "2026-12-27",
+   "titre": "",
+   "ou": [
+    "app/donnees.js",
+    "app/ui.js"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "5cf9296f90cc",
+   "modifiee": "2026-06-04"
+  },
+  "https://guichet.public.lu/fr/citoyens/outils/subvention-loyer.html": {
+   "depuis": "2026-12-27",
+   "titre": "",
+   "ou": [
+    "app/ui.js"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "vide": true
+  },
+  "https://guichet.public.lu/fr/citoyens/sante/services-urgence.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, services d'urgence et de garde",
+   "ou": [
+    "fiche/sante_pratique"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "vide": true
+  },
+  "https://guichet.public.lu/fr/citoyens/support/aide/myguichet.html": {
+   "depuis": "2026-12-27",
+   "titre": "MyGuichet.lu",
+   "ou": [
+    "fiche/luxtrust"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "c30570f67d9b",
+   "modifiee": "2024-04-24"
+  },
+  "https://guichet.public.lu/fr/citoyens/support/aide/myguichet/enregistrement.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, s'enregistrer sur MyGuichet.lu",
+   "ou": [
+    "fiche/luxtrust"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "b7be5872cd91",
+   "modifiee": "2026-11-30"
+  },
+  "https://guichet.public.lu/fr/citoyens/transport/transports-individuels/permis-conduire/international/transcription-enregistrement-permis.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, permis étranger",
+   "ou": [
+    "fiche/permis"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "ac02cc92d1a0",
+   "modifiee": "2026-11-16"
+  },
+  "https://guichet.public.lu/fr/citoyens/transport/transports-individuels/vehicule-motorise/controle-technique-pneumatiques/controle-technique-obligatoire-vehicule.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, contrôle technique",
+   "ou": [
+    "fiche/vehicule"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "b7a05cf95aa9",
+   "modifiee": "2021-08-16"
+  },
+  "https://guichet.public.lu/fr/citoyens/transport/transports-individuels/vehicule-motorise/immatriculer-vehicule/acheter-vehicule-luxembourg.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, acheter un véhicule immatriculé au Luxembourg",
+   "ou": [
+    "fiche/vehicule"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "96f1fdaea4c4",
+   "modifiee": "2026-04-16"
+  },
+  "https://guichet.public.lu/fr/citoyens/transport/transports-individuels/vehicule-motorise/immatriculer-vehicule/conformite-vehicule.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, conformité du véhicule",
+   "ou": [
+    "fiche/vehicule"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "9fca502b4f02",
+   "modifiee": "2026-10-22"
+  },
+  "https://guichet.public.lu/fr/citoyens/transport/transports-individuels/vehicule-motorise/immatriculer-vehicule/payer-taxe-vehicule-ue.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, TVA sur un véhicule acheté dans l'Union",
+   "ou": [
+    "fiche/vehicule"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "57a11013d589",
+   "modifiee": "2023-07-18"
+  },
+  "https://guichet.public.lu/fr/citoyens/transport/transports-individuels/vehicule-motorise/immatriculer-vehicule/vehicule-demenagement-transfrontalier.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, immatriculer un véhicule lors d'un déménagement",
+   "ou": [
+    "fiche/vehicule"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "f1ce1600a791",
+   "modifiee": "2026-04-16"
+  },
+  "https://guichet.public.lu/fr/citoyens/transport/transports-individuels/vehicule-motorise/vendre-retirer-vehicule/mise-hors-circulation-definitive.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, mise hors circulation définitive d'un véhicule",
+   "ou": [
+    "fiche/quitter"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "cda71149a510",
+   "modifiee": "2026-04-16"
+  },
+  "https://guichet.public.lu/fr/citoyens/travail.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, travail et emploi",
+   "ou": [
+    "fiche/frontalier"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "vide": true
+  },
+  "https://guichet.public.lu/fr/citoyens/travail/chomage/indemnites-chomage/residents/salarie.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, indemnité de chômage complet en tant que salarié",
+   "ou": [
+    "fiche/chomage"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "deb6e232fb43",
+   "modifiee": "2026-12-07"
+  },
+  "https://guichet.public.lu/fr/citoyens/travail/conditions-travail/duree-travail/paiement-heures-supplementaires.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, demander le paiement des heures supplémentaires",
+   "ou": [
+    "avantages/heures-sup"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "0d0b7f8ada74",
+   "modifiee": "2012-09-17"
+  },
+  "https://guichet.public.lu/fr/citoyens/travail/conditions-travail/visite-medicale/incapacite-travail-reclassement/declaration-incapacite-travail.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, déclaration d'une incapacité de travail",
+   "ou": [
+    "fiche/maladie"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "057c88ea20fa",
+   "modifiee": "2023-04-03"
+  },
+  "https://guichet.public.lu/fr/citoyens/travail/conges-jours-feries/annuel/conge-legal-annuel.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, congé légal annuel",
+   "ou": [
+    "fiche/conges"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "69e3848fffb7",
+   "modifiee": "2019-04-26"
+  },
+  "https://guichet.public.lu/fr/citoyens/travail/conges-jours-feries/situation-personnelle/conge-maternite.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, grossesse et congé de maternité",
+   "ou": [
+    "fiche/conge_parental"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "c4b7fef28e59",
+   "modifiee": "2022-10-06"
+  },
+  "https://guichet.public.lu/fr/citoyens/travail/conges-jours-feries/situation-personnelle/conge-parental.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, congé parental",
+   "ou": [
+    "fiche/conge_parental"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "e47bf1fae1cd",
+   "modifiee": "2023-03-06"
+  },
+  "https://guichet.public.lu/fr/citoyens/travail/fin-contrat/licenciement/motifs-licenciement.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, demander les motifs d'un licenciement avec préavis",
+   "ou": [
+    "fiche/contrat_travail"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "5cdde0cf14bb",
+   "modifiee": "2015-03-01"
+  },
+  "https://guichet.public.lu/fr/entreprises/ressources-humaines/conges/situation-perso/conge-paternite.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, congé de paternité",
+   "ou": [
+    "fiche/conge_parental"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "a59e88dda3e5",
+   "modifiee": "2024-06-06"
+  },
+  "https://guichet.public.lu/fr/entreprises/ressources-humaines/fin-relation-travail/licenciement-resiliation/licencier-preavis.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, licenciement avec préavis",
+   "ou": [
+    "fiche/contrat_travail"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "5a99aac2fb26",
+   "modifiee": "2020-04-01"
+  },
+  "https://immatriculation.ants.gouv.fr/": {
+   "depuis": "2026-12-27",
+   "titre": "France, déclarer la cession d'un véhicule",
+   "ou": [
+    "fiche/vehicule"
+   ],
+   "code": -1,
+   "vueLe": "2026-12-27"
+  },
+  "https://impotsdirects.public.lu/dam-assets/fr/legislation/legi22/2022-04-27-lir-111bis-1-111ter-1-du-2742022.pdf": {
+   "depuis": "2026-12-27",
+   "titre": "",
+   "ou": [
+    "app/donnees.js"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "47e01ceb07a1"
+  },
+  "https://impotsdirects.public.lu/fr/az.html": {
+   "depuis": "2026-12-27",
+   "titre": "ACD, index des matières",
+   "ou": [
+    "fiche/deductions"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "0a2575a57eed"
+  },
+  "https://impotsdirects.public.lu/fr/az/a/abat_extrapro.html": {
+   "depuis": "2026-12-27",
+   "titre": "Administration des contributions directes, abattement extra-professionnel",
+   "ou": [
+    "avantages/extra-pro"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "f2460dae9e55"
+  },
+  "https://impotsdirects.public.lu/fr/az/c/cim/cim2025.html": {
+   "depuis": "2026-12-27",
+   "titre": "Administration des contributions directes, crédit d'impôt monoparental à partir de 2025",
+   "ou": [
+    "avantages/cim"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "e48db2782e4b"
+  },
+  "https://impotsdirects.public.lu/fr/az/c/class_resid.html": {
+   "depuis": "2026-12-27",
+   "titre": "ACD, classes d'impôt des contribuables résidents",
+   "ou": [
+    "fiche/impots_classes"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "c0613ba2cd4e"
+  },
+  "https://impotsdirects.public.lu/fr/az/c/cotis-epargne-logement.html": {
+   "depuis": "2026-12-27",
+   "titre": "Administration des contributions directes, cotisations d'épargne-logement",
+   "ou": [
+    "avantages/epargne-logement"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "01d468383c7c"
+  },
+  "https://impotsdirects.public.lu/fr/az/c/cotis_prim.html": {
+   "depuis": "2026-12-27",
+   "titre": "Administration des contributions directes, cotisations et primes d'assurance",
+   "ou": [
+    "avantages/primes-assurance"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "a34c32510014"
+  },
+  "https://impotsdirects.public.lu/fr/az/c/credit-impot-salaries/cis2026.html": {
+   "depuis": "2026-12-27",
+   "titre": "Administration des contributions directes, CIS et CI-CO2 salarié à partir de 2026",
+   "ou": [
+    "avantages/cis",
+    "app/donnees.js"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "b2488f986b00"
+  },
+  "https://impotsdirects.public.lu/fr/az/d/delais/recours.html": {
+   "depuis": "2026-12-27",
+   "titre": "ACD, délais des différentes voies de recours",
+   "ou": [
+    "fiche/declaration_impot"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "30310c4ef1b7"
+  },
+  "https://impotsdirects.public.lu/fr/az/d/deter_capit_mobil.html": {
+   "depuis": "2026-12-27",
+   "titre": "Administration des contributions directes, revenu net provenant de capitaux mobiliers",
+   "ou": [
+    "avantages/capitaux"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "157d42bbb97c"
+  },
+  "https://impotsdirects.public.lu/fr/az/f/frais_salar.html": {
+   "depuis": "2026-12-27",
+   "titre": "Administration des contributions directes, frais d'obtention du salarié",
+   "ou": [
+    "avantages/deplacement"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "ee3430b813ac"
+  },
+  "https://impotsdirects.public.lu/fr/az/h/habit_pers.html": {
+   "depuis": "2026-12-27",
+   "titre": "ACD, habitation personnelle du propriétaire",
+   "ou": [
+    "fiche/interets",
+    "avantages/interets"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "ddccb9dc1609"
+  },
+  "https://impotsdirects.public.lu/fr/az/i/inter_debit.html": {
+   "depuis": "2026-12-27",
+   "titre": "",
+   "ou": [
+    "app/emprunt_aides.js"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "02ea154077f2"
+  },
+  "https://impotsdirects.public.lu/fr/az/l/libera_dons.html": {
+   "depuis": "2026-12-27",
+   "titre": "Administration des contributions directes, libéralités et dons",
+   "ou": [
+    "avantages/dons"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "9b62583cea95"
+  },
+  "https://impotsdirects.public.lu/fr/az/p/partenariat.html": {
+   "depuis": "2026-12-27",
+   "titre": "Administration des contributions directes, partenariat",
+   "ou": [
+    "fiche/couple"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "856e5e5f5949"
+  },
+  "https://impotsdirects.public.lu/fr/az/p/prevoyance_vieillesse.html": {
+   "depuis": "2026-12-27",
+   "titre": "ACD, prévoyance-vieillesse, plafond de 4 500 euros",
+   "ou": [
+    "fiche/conseil_fiscal",
+    "avantages/prevoyance"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "3725b99d6e90"
+  },
+  "https://impotsdirects.public.lu/fr/az/p/prime-jeune-salarie.html": {
+   "depuis": "2026-12-27",
+   "titre": "Administration des contributions directes, prime jeune salarié",
+   "ou": [
+    "avantages/prime-jeune"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "d4ef966481b7"
+  },
+  "https://impotsdirects.public.lu/fr/az/p/prime-participative.html": {
+   "depuis": "2026-12-27",
+   "titre": "Administration des contributions directes, prime participative",
+   "ou": [
+    "avantages/prime-participative"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "6b10f0649716"
+  },
+  "https://impotsdirects.public.lu/fr/az/p/prime_uniq.html": {
+   "depuis": "2026-12-27",
+   "titre": "Administration des contributions directes, prime unique",
+   "ou": [
+    "avantages/primes-assurance"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "e9fd416bcb33"
+  },
+  "https://impotsdirects.public.lu/fr/az/t/teletravail.html": {
+   "depuis": "2026-12-27",
+   "titre": "Administration des contributions directes, télétravail",
+   "ou": [
+    "fiche/frontalier"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "3e5c3e8ed5f8"
+  },
+  "https://impotsdirects.public.lu/fr/baremes.html": {
+   "depuis": "2026-12-27",
+   "titre": "Administration des contributions directes, barèmes",
+   "ou": [
+    "fiche/impots_classes",
+    "app/bareme.js",
+    "app/chat.js",
+    "app/donnees.js",
+    "app/ui.js"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "5742ae3545a0"
+  },
+  "https://impotsdirects.public.lu/fr/conventions.html": {
+   "depuis": "2026-12-27",
+   "titre": "Administration des contributions directes, conventions fiscales",
+   "ou": [
+    "fiche/frontalier"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "261b269398d3"
+  },
+  "https://impotsdirects.public.lu/fr/echanges_electroniques/mirrorNL_03102017.html": {
+   "depuis": "2026-12-27",
+   "titre": "",
+   "ou": [
+    "app/ui.js"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "98078dbbf2dc"
+  },
+  "https://impotsdirects.public.lu/fr/support/foire-aux-questions/faq-fr/non-residents.html": {
+   "depuis": "2026-12-27",
+   "titre": "Administration des contributions directes, questions des non-résidents : classe d'impôt, assimilation, 34 jours",
+   "ou": [
+    "fiche/frontalier",
+    "fiche/quitter"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "f1bfec1fcc24"
+  },
+  "https://impotsdirects.public.lu/fr/support/foire-aux-questions/faq-fr/residents.html": {
+   "depuis": "2026-12-27",
+   "titre": "ACD, informations pour les résidents",
+   "ou": [
+    "fiche/declaration_impot",
+    "app/ui.js"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "403948accb18"
+  },
+  "https://itm.public.lu/fr/conditions-travail/conges.html": {
+   "depuis": "2026-12-27",
+   "titre": "Inspection du travail et des mines",
+   "ou": [
+    "fiche/conges"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "6f5cbfd93c05"
+  },
+  "https://itm.public.lu/fr/questions-reponses/droit-travail/maladie/a/a1.html": {
+   "depuis": "2026-12-27",
+   "titre": "ITM, délai pour informer l'employeur de sa maladie",
+   "ou": [
+    "fiche/maladie"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "433d51fa75ee"
+  },
+  "https://itm.public.lu/fr/questions-reponses/droit-travail/maladie/a/a7.html": {
+   "depuis": "2026-12-27",
+   "titre": "ITM, l'employeur n'a pas été informé de la maladie",
+   "ou": [
+    "fiche/maladie"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "63eda7987446"
+  },
+  "https://itm.public.lu/fr/questions-reponses/droit-travail/periode-essai/a/a3.html": {
+   "depuis": "2026-12-27",
+   "titre": "ITM, durée de la période d'essai",
+   "ou": [
+    "fiche/contrat_travail"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "20f6538e3e13"
+  },
+  "https://itm.public.lu/fr/questions-reponses/droit-travail/periode-essai/a/a6.html": {
+   "depuis": "2026-12-27",
+   "titre": "ITM, période d'essai et maladie",
+   "ou": [
+    "fiche/contrat_travail"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "4149c37d1cb8"
+  },
+  "https://itm.public.lu/fr/questions-reponses/droit-travail/periode-essai/b/b3.html": {
+   "depuis": "2026-12-27",
+   "titre": "ITM, préavis en cas de résiliation pendant la période d'essai",
+   "ou": [
+    "fiche/contrat_travail"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "213bb15c0ef2"
+  },
+  "https://legilux.public.lu/eli/etat/leg/loi/2003/02/18/n2/jo": {
+   "depuis": "2026-12-27",
+   "titre": "Legilux, loi électorale du 18 février 2003, article 90",
+   "ou": [
+    "fiche/vote"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "vide": true
+  },
+  "https://legilux.public.lu/eli/etat/leg/loi/2008/05/09/n2/jo": {
+   "depuis": "2026-12-27",
+   "titre": "Legilux, loi du 9 mai 2008 relative aux chiens",
+   "ou": [
+    "fiche/animaux"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "vide": true
+  },
+  "https://legilux.public.lu/eli/etat/leg/loi/2013/06/19/n3/jo": {
+   "depuis": "2026-12-27",
+   "titre": "Legilux, loi du 19 juin 2013 sur le registre des personnes physiques, article 21",
+   "ou": [
+    "fiche/arrivee"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "vide": true
+  },
+  "https://legilux.public.lu/eli/etat/leg/loi/2026/11/10/a548/jo": {
+   "depuis": "2026-12-27",
+   "titre": "Legilux, loi du 10 novembre 2026, prestations familiales",
+   "ou": [
+    "fiche/allocations",
+    "fiche/changements_2027",
+    "avantages/allocations"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "vide": true
+  },
+  "https://legilux.public.lu/eli/etat/leg/loi/2026/11/18/a562/jo": {
+   "depuis": "2026-12-27",
+   "titre": "Legilux, loi du 18 novembre 2026, crédits d'impôt et épargne-logement",
+   "ou": [
+    "fiche/conseil_fiscal",
+    "fiche/cout_vie",
+    "fiche/changements_2027",
+    "avantages/cis",
+    "avantages/epargne-logement"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "vide": true
+  },
+  "https://legilux.public.lu/eli/etat/leg/loi/2026/11/18/a568/jo": {
+   "depuis": "2026-12-27",
+   "titre": "Legilux, loi du 18 novembre 2026, classe d'impôt unique",
+   "ou": [
+    "fiche/impots_classes",
+    "fiche/changements_2027"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "vide": true
+  },
+  "https://legilux.public.lu/eli/etat/leg/loi/2026/12/08/a603/jo": {
+   "depuis": "2026-12-27",
+   "titre": "Legilux, loi du 8 décembre 2026, aides aux bornes de recharge",
+   "ou": [
+    "fiche/energie"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "vide": true
+  },
+  "https://legilux.public.lu/eli/etat/leg/loi/2026/12/08/a635/jo": {
+   "depuis": "2026-12-27",
+   "titre": "Legilux, loi du 8 décembre 2026, aides aux véhicules à zéro émission et aux cycles",
+   "ou": [
+    "fiche/energie"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "vide": true
+  },
+  "https://legilux.public.lu/eli/etat/leg/loi/2026/12/18/a662/jo": {
+   "depuis": "2026-12-27",
+   "titre": "Legilux, loi du 18 décembre 2026, contributions de l'État à l'électricité et au gaz",
+   "ou": [
+    "fiche/changements_2027",
+    "fiche/energie"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "vide": true
+  },
+  "https://legilux.public.lu/eli/etat/leg/loi/2026/12/18/a666/jo": {
+   "depuis": "2026-12-27",
+   "titre": "Legilux, loi du 18 décembre 2026, complément de vie chère",
+   "ou": [
+    "fiche/changements_2027",
+    "fiche/energie",
+    "avantages/vie-chere"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "vide": true
+  },
+  "https://legilux.public.lu/eli/etat/leg/loi/2026/12/18/a668/jo": {
+   "depuis": "2026-12-27",
+   "titre": "Legilux, loi du 18 décembre 2026, salaire social minimum",
+   "ou": [
+    "fiche/cout_vie",
+    "fiche/changements_2027"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "vide": true
+  },
+  "https://legilux.public.lu/eli/etat/leg/loi/2026/12/18/a673/jo": {
+   "depuis": "2026-12-27",
+   "titre": "Legilux, loi du 18 décembre 2026, budget 2027",
+   "ou": [
+    "fiche/impots_classes",
+    "fiche/cout_vie",
+    "fiche/changements_2027",
+    "avantages/cis"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "vide": true
+  },
+  "https://legilux.public.lu/eli/etat/leg/loi/2026/12/18/a676/jo": {
+   "depuis": "2026-12-27",
+   "titre": "Legilux, loi du 18 décembre 2026, Bëllegen Akt",
+   "ou": [
+    "fiche/achat",
+    "fiche/changements_2027",
+    "avantages/bellegen-akt",
+    "app/emprunt_aides.js"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "vide": true
+  },
+  "https://legilux.public.lu/eli/etat/leg/rmin/2025/12/18/a626/jo": {
+   "depuis": "2026-12-27",
+   "titre": "Règlement ministériel du 18 décembre 2025, tarifs des transports publics",
+   "ou": [
+    "fiche/transport"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "vide": true
+  },
+  "https://logement.public.lu/dam-assets/documents/legislation/lois/bl-loi-modifiee-du-21-09-2006-accessible.pdf": {
+   "depuis": "2026-12-27",
+   "titre": "Ministère du Logement, loi du 21 septembre 2006 sur le bail à usage d'habitation, texte à jour",
+   "ou": [
+    "fiche/demenager"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "b0d659e511b2"
+  },
+  "https://logement.public.lu/fr/locataire/bail-loyer.html": {
+   "depuis": "2026-12-27",
+   "titre": "Logement.lu, bail à loyer",
+   "ou": [
+    "fiche/bail"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "8d69e147afef",
+   "modifiee": "2026-11-06"
+  },
+  "https://logement.public.lu/fr/locataire/trouver-un-logement.html": {
+   "depuis": "2026-12-27",
+   "titre": "Logement.lu, trouver un logement",
+   "ou": [
+    "fiche/recherche_logement"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "1a63fbd88e29"
+  },
+  "https://logement.public.lu/fr/observatoire-habitat.html": {
+   "depuis": "2026-12-27",
+   "titre": "",
+   "ou": [
+    "app/ui.js"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "5dbf7982797e",
+   "modifiee": "2024-03-27"
+  },
+  "https://logement.public.lu/fr/observatoire-habitat/prix-de-location/simulateur.html": {
+   "depuis": "2026-12-27",
+   "titre": "",
+   "ou": [
+    "app/ui.js"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "22532bcc551c",
+   "modifiee": "2026-12-16"
+  },
+  "https://logement.public.lu/fr/proprietaire/obtenir-aide-achat-construction/certificat-eligibilite-logabo.html": {
+   "depuis": "2026-12-27",
+   "titre": "Logement.lu, certificat d'éligibilité",
+   "ou": [
+    "fiche/logement_abordable"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "96a37c99e44e",
+   "modifiee": "2026-03-23"
+  },
+  "https://logement.public.lu/fr/proprietaire/obtenir-aide-achat-construction/prime-accession-propriete.html": {
+   "depuis": "2026-12-27",
+   "titre": "",
+   "ou": [
+    "app/emprunt_aides.js"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "b6388253615a",
+   "modifiee": "2026-11-30"
+  },
+  "https://luxembourg.public.lu/fr/vivre.html": {
+   "depuis": "2026-12-27",
+   "titre": "luxembourg.public.lu, vivre au Luxembourg",
+   "ou": [
+    "fiche/banque"
+   ],
+   "code": -1,
+   "vueLe": "2026-12-27"
+  },
+  "https://maison-orientation.public.lu/fr/etudes/portes-ouvertes-des-lycees-luxembourg/lycees-offre-internationale-luxembourg.html": {
+   "depuis": "2026-12-27",
+   "titre": "",
+   "ou": [
+    "app/donnees.js"
+   ],
+   "code": -1,
+   "vueLe": "2026-12-27"
+  },
+  "https://map.geoportail.lu": {
+   "depuis": "2026-12-27",
+   "titre": "Géoportail national, la carte officielle",
+   "ou": [
+    "fiche/lire_adresse"
+   ],
+   "code": -1,
+   "vueLe": "2026-12-27"
+  },
+  "https://meco.gouvernement.lu/fr/domaines-activites/energie/marches-de-lenergie/subvention-electricite.html": {
+   "depuis": "2026-12-27",
+   "titre": "Ministère de l'Économie, aides étatiques pour alléger la facture d'électricité",
+   "ou": [
+    "fiche/energie"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "092590ec6f3e",
+   "modifiee": "2026-12-17"
+  },
+  "https://men.public.lu/fr/grands-dossiers/systeme-educatif/offre-internationale/fr.html": {
+   "depuis": "2026-12-27",
+   "titre": "Ministère de l'Éducation nationale, offre scolaire internationale",
+   "ou": [
+    "fiche/ecole"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "d0c8fae34cbc"
+  },
+  "https://men.public.lu/fr/systeme-educatif/fondamental/alpha-langue-alphabetisation.html": {
+   "depuis": "2026-12-27",
+   "titre": "Ministère de l'Éducation nationale, réforme ALPHA",
+   "ou": [
+    "fiche/ecole"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "b7ed0b65f3ea"
+  },
+  "https://men.public.lu/fr/systeme-educatif/formation-adultes.html": {
+   "depuis": "2026-12-27",
+   "titre": "Ministère de l'Éducation nationale, formation des adultes",
+   "ou": [
+    "fiche/langues"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "6e8a48060a93"
+  },
+  "https://men.public.lu/fr/systeme-educatif/formation-adultes/Institut-national-des-langues.html": {
+   "depuis": "2026-12-27",
+   "titre": "Ministère de l'Éducation nationale, Institut national des langues Luxembourg",
+   "ou": [
+    "fiche/langues"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "0b464da8427e"
+  },
+  "https://men.public.lu/fr/systeme-educatif/langues-ecole-luxembourgeoise.html": {
+   "depuis": "2026-12-27",
+   "titre": "Ministère de l'Éducation nationale, les langues à l'école",
+   "ou": [
+    "fiche/ecole"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "1cdadd9e08a2"
+  },
+  "https://men.public.lu/fr/systeme-educatif/scolarisation-eleves-etrangers/inscrire-enfant-ecole.html": {
+   "depuis": "2026-12-27",
+   "titre": "Ministère de l'Éducation nationale, inscrire son enfant à l'école",
+   "ou": [
+    "fiche/ecole"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "03ae0fb5ea2f"
+  },
+  "https://men.public.lu/fr/systeme-educatif/secondaire/offre-scolaire-organisation/offre-scolaire.html": {
+   "depuis": "2026-12-27",
+   "titre": "",
+   "ou": [
+    "app/donnees.js"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "b9a94626a6b4"
+  },
+  "https://men.public.lu/fr/vacances-scolaires.html": {
+   "depuis": "2026-12-27",
+   "titre": "Ministère de l'Éducation nationale, vacances scolaires",
+   "ou": [
+    "fiche/ecole"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "6dcb0fbc9a5a"
+  },
+  "https://mengstudien.public.lu/fr/aides-financieres/aidefi.html": {
+   "depuis": "2026-12-27",
+   "titre": "MengStudien.lu, aide financière de l'État, AideFi",
+   "ou": [
+    "fiche/etudes"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "e78bb0bf2907",
+   "modifiee": "2026-12-14"
+  },
+  "https://mengstudien.public.lu/fr/aides-financieres/aidefi/composition.html": {
+   "depuis": "2026-12-27",
+   "titre": "MengStudien.lu, la composition de l'AideFi",
+   "ou": [
+    "fiche/etudes",
+    "avantages/aidefi"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "90505b4ee04c",
+   "modifiee": "2026-11-17"
+  },
+  "https://mengstudien.public.lu/fr/aides-financieres/aidefi/faq.html": {
+   "depuis": "2026-12-27",
+   "titre": "MengStudien.lu, questions fréquentes sur l'AideFi",
+   "ou": [
+    "fiche/etudes"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "540f3fc7ffb5",
+   "modifiee": "2026-12-11"
+  },
+  "https://mfin.gouvernement.lu/fr/calculatrice-fiscale.html": {
+   "depuis": "2026-12-27",
+   "titre": "",
+   "ou": [
+    "app/ui.js"
+   ],
+   "code": -1,
+   "vueLe": "2026-12-27"
+  },
+  "https://mobilit.belgium.be/fr/route/immatriculer-et-radier/exporter-un-vehicule-plaque-x": {
+   "depuis": "2026-12-27",
+   "titre": "Belgique, exporter un véhicule",
+   "ou": [
+    "fiche/vehicule"
+   ],
+   "code": -1,
+   "vueLe": "2026-12-27"
+  },
+  "https://pfi.public.lu/fr/citoyen/enregistrement/credit-impot.html": {
+   "depuis": "2026-12-27",
+   "titre": "",
+   "ou": [
+    "app/donnees.js",
+    "app/emprunt_aides.js"
+   ],
+   "code": -1,
+   "vueLe": "2026-12-27"
+  },
+  "https://sante.public.lu/fr.html": {
+   "depuis": "2026-12-27",
+   "titre": "Portail Santé",
+   "ou": [
+    "fiche/sante_pratique"
+   ],
+   "code": -1,
+   "vueLe": "2026-12-27"
+  },
+  "https://service.berlin.de/dienstleistung/121476/": {
+   "depuis": "2026-12-27",
+   "titre": "Allemagne, plaque d'exportation, service de Berlin",
+   "ou": [
+    "fiche/vehicule"
+   ],
+   "code": -1,
+   "vueLe": "2026-12-27"
+  },
+  "https://snca.public.lu/fr/support/liens/fabricants-plaques.html": {
+   "depuis": "2026-12-27",
+   "titre": "",
+   "ou": [
+    "fiche/vehicule"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "e78eb228aa51"
+  },
+  "https://snca.public.lu/fr/vehicules/immatriculation/immatriculer-vehicule-occasion/vehicule-immatricule-eu.html": {
+   "depuis": "2026-12-27",
+   "titre": "SNCA, véhicule d'occasion immatriculé dans l'Union",
+   "ou": [
+    "fiche/vehicule",
+    "app/donnees.js"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "26e2946556d7"
+  },
+  "https://snct.lu/prix/": {
+   "depuis": "2026-12-27",
+   "titre": "SNCT, prix du contrôle technique",
+   "ou": [
+    "fiche/vehicule"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "4b148dc26a0e"
+  },
+  "https://statistiques.public.lu/fr/donnees/themes/economie-finances/dossier-indice-prix-inflation.html": {
+   "depuis": "2026-12-27",
+   "titre": "STATEC, indice des prix et inflation",
+   "ou": [
+    "fiche/cout_vie",
+    "avantages/indexation"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "07d0ca9c1cae",
+   "modifiee": "2026-06-12"
+  },
+  "https://wdocs-pub.chd.lu/docs/Dossier_Projet_de_loi8800/20261007_Depot.pdf": {
+   "depuis": "2026-12-27",
+   "titre": "Chambre des députés, projet de loi 8800, tarif 2027",
+   "ou": [
+    "fiche/impots_classes"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "381c8ca42ef8"
+  },
+  "https://wdocs-pub.chd.lu/docs/compilation/docpa/pdf/8775_Dossier_Complet.pdf": {
+   "depuis": "2026-12-27",
+   "titre": "Chambre des députés, dossier 8775",
+   "ou": [
+    "fiche/conseil_fiscal",
+    "fiche/cout_vie",
+    "avantages/cis",
+    "avantages/epargne-logement"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "0615b4e19276"
+  },
+  "https://www.caa.lu/fr/accueil": {
+   "depuis": "2026-12-27",
+   "titre": "Commissariat aux assurances",
+   "ou": [
+    "fiche/assurance_sante",
+    "fiche/assurance_habitation",
+    "fiche/assurance_auto"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "bf1c1a6b2803",
+   "instable": true
+  },
+  "https://www.caa.lu/fr/consommateurs/resolution-extrajudiciaire-des-litiges": {
+   "depuis": "2026-12-27",
+   "titre": "Commissariat aux assurances, résolution extrajudiciaire des litiges",
+   "ou": [
+    "fiche/reclamation"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "efd58b506ac0",
+   "instable": true
+  },
+  "https://www.caa.lu/uploads/documents/files/Loi_ContratAssurance_1997-07-27_coord_2025-11-25.pdf": {
+   "depuis": "2026-12-27",
+   "titre": "Loi modifiée du 27 juillet 1997 sur le contrat d'assurance, articles 38 et 39",
+   "ou": [
+    "fiche/assurance_habitation",
+    "fiche/assurance_auto"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "5d976e215b41"
+  },
+  "https://www.caa.lu/uploads/documents/files/Loi_RCVTA_2003-04-16_coord_2024-04-06.pdf": {
+   "depuis": "2026-12-27",
+   "titre": "Loi modifiée du 16 avril 2003 sur l'assurance obligatoire des véhicules",
+   "ou": [
+    "fiche/assurance_auto"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "203ea9177ddd"
+  },
+  "https://www.caa.lu/uploads/documents/files/Reglm_RCVTA_2003-11-11_coord_2024-04-06.pdf": {
+   "depuis": "2026-12-27",
+   "titre": "Règlement grand-ducal du 11 novembre 2003, échelle bonus-malus",
+   "ou": [
+    "fiche/assurance_auto"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "934031f8b679"
+  },
+  "https://www.car-pass.be/fr": {
+   "depuis": "2026-12-27",
+   "titre": "Belgique, Car-Pass",
+   "ou": [
+    "fiche/vehicule"
+   ],
+   "code": -1,
+   "vueLe": "2026-12-27"
+  },
+  "https://www.chd.lu/fr/dossier/8686": {
+   "depuis": "2026-12-27",
+   "titre": "Chambre des députés, dossier 8686, chèque-service accueil",
+   "ou": [
+    "fiche/changements_2027",
+    "fiche/garde",
+    "avantages/cheque-service"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "adbef2f56a35"
+  },
+  "https://www.chd.lu/fr/seance-publique-17-decembre-2026-Bellegen-Akt": {
+   "depuis": "2026-12-27",
+   "titre": "Chambre des députés, séance du 17 décembre 2026, Bëllegen Akt",
+   "ou": [
+    "fiche/achat",
+    "avantages/bellegen-akt"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "311c999ad787",
+   "modifiee": "2026-12-17"
+  },
+  "https://www.eursc.eu/fr": {
+   "depuis": "2026-12-27",
+   "titre": "Écoles européennes",
+   "ou": [
+    "fiche/ecole"
+   ],
+   "code": -1,
+   "vueLe": "2026-12-27"
+  },
+  "https://www.formulaires.service-public.gouv.fr/gf/cerfa_15776.do": {
+   "depuis": "2026-12-27",
+   "titre": "France, certificat de cession Cerfa 15776",
+   "ou": [
+    "fiche/vehicule"
+   ],
+   "code": -1,
+   "vueLe": "2026-12-27"
+  },
+  "https://www.geoportail.lu/fr/questions/trouver-une-parcelle-cadastrale/": {
+   "depuis": "2026-12-27",
+   "titre": "Géoportail, trouver une parcelle cadastrale",
+   "ou": [
+    "fiche/lire_adresse"
+   ],
+   "code": -1,
+   "vueLe": "2026-12-27"
+  },
+  "https://www.ilr.lu/cadre-legal/texte-coordonne-inofficiel-de-la-loi-du-1er-aout-2007/": {
+   "depuis": "2026-12-27",
+   "titre": "ILR, loi du 1er août 2007 sur le marché de l'électricité, texte coordonné au 7 avril 2026",
+   "ou": [
+    "fiche/energie"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "7a96267c08f0"
+  },
+  "https://www.ilr.lu/faq/electricite/": {
+   "depuis": "2026-12-27",
+   "titre": "Institut luxembourgeois de régulation, foire aux questions électricité",
+   "ou": [
+    "fiche/energie"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "87cd0ba68f76"
+  },
+  "https://www.ilr.lu/mediation/": {
+   "depuis": "2026-12-27",
+   "titre": "ILR, service de médiation",
+   "ou": [
+    "fiche/reclamation",
+    "fiche/telecom"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "814ac756eca1",
+   "instable": true,
+   "relue": "2026-12-27"
+  },
+  "https://www.inll.lu/": {
+   "depuis": "2026-12-27",
+   "titre": "Institut national des langues Luxembourg, site officiel",
+   "ou": [
+    "fiche/langues"
+   ],
+   "code": -1,
+   "vueLe": "2026-12-27"
+  },
+  "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051155686": {
+   "depuis": "2026-12-27",
+   "titre": "France, contenu du relevé d'information, annexe à l'article A121-1",
+   "ou": [
+    "fiche/assurance_auto"
+   ],
+   "code": -1,
+   "vueLe": "2026-12-27"
+  },
+  "https://www.mediateurconsommation.lu/": {
+   "depuis": "2026-12-27",
+   "titre": "Médiateur de la consommation",
+   "ou": [
+    "fiche/reclamation"
+   ],
+   "code": -1,
+   "vueLe": "2026-12-27"
+  },
+  "https://www.mobiliteit.lu/": {
+   "depuis": "2026-12-27",
+   "titre": "mobiliteit.lu, horaires et itinéraires",
+   "ou": [
+    "fiche/choisir_commune"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "a2685e6688fa"
+  },
+  "https://www.mobiliteit.lu/fr/tarifs-et-infos-pratiques/frontaliers/": {
+   "depuis": "2026-12-27",
+   "titre": "mobiliteit.lu, frontaliers",
+   "ou": [
+    "fiche/transport"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "25e816c45829"
+  },
+  "https://www.mobiliteit.lu/fr/tarifs-et-infos-pratiques/gratuite-et-tarifs/": {
+   "depuis": "2026-12-27",
+   "titre": "mobiliteit.lu, gratuité et tarifs",
+   "ou": [
+    "fiche/transport",
+    "avantages/transports"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "9cbda07956e6"
+  }
+ },
+ "passage": "2026-12-27"
+}

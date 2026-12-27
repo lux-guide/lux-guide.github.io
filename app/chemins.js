@@ -1,4 +1,4 @@
-// Accueil, bloc « Par où commencer ? » : cinq situations, et pour chacune un
+// Accueil, bloc « Par où commencer ? » : six situations, et pour chacune un
 // chemin de quelques étapes dans l'ordre.
 //
 // L'accueil présentait quatorze outils d'un coup. Qui arrive ne sait pas
@@ -80,8 +80,9 @@
       { panneau: "comparateur", titre: "Comparer mes contrats",
         texte: "Des contrats d'assurance habitation lus intégralement, sinistre par sinistre, clause citée, et des démonstrations sur l'auto, le mobile et l'électricité." }
     ] },
-    // En dernier : l'ordre des quatre autres est celui de #accueil/chemin/1 à
-    // 4, une adresse déjà copiée doit garder son sens.
+    // Le rang dans cette liste est celui de #accueil/chemin/1 à 6 : une adresse
+    // déjà copiée doit garder son sens, une situation nouvelle s'ajoute donc à
+    // la fin. L'ordre affiché, lui, est dans AFFICHEES.
     { id: "frontalier", icone: "frontiere", phrase: "Je travaille ici et j'habite de l'autre côté", pas: [
       { fiche: "frontalier", titre: "Voir ce que la frontière change",
         texte: "L'impôt, la classe d'un couple marié, les deux plafonds de télétravail, les soins et l'école : ce qui suit le travail et ce qui suit la résidence." },
@@ -93,12 +94,27 @@
         texte: "Les transports publics sont gratuits au Luxembourg, y compris pour un frontalier, sur la partie luxembourgeoise du trajet." },
       { fiche: "chomage", titre: "Savoir qui indemnise le chômage",
         texte: "Un frontalier licencié s'adresse à son pays de résidence, avec le formulaire U1 établi ici." }
+    ] },
+    { id: "demenager", icone: "carton", phrase: "Je vis ici et je veux déménager", pas: [
+      { fiche: "demenager", titre: "Lire mon bail avant de visiter",
+        texte: "Le préavis, la lettre à envoyer, la garantie à récupérer et la nouvelle adresse à déclarer : ce qui fixe le calendrier." },
+      { panneau: "trouver", titre: "Voir si une autre commune me va mieux",
+        texte: "Les cent communes classées selon votre budget et votre lieu de travail d'aujourd'hui, avec le temps de trajet." },
+      { panneau: "portrait", titre: "La comparer à celle où je vis",
+        texte: "Loyers, écoles, transports et population côte à côte, avec le bouton « Comparer avec »." },
+      { panneau: "budget", titre: "Vérifier ce que le nouveau loyer laisse",
+        texte: "Votre salaire net, le loyer visé et vos dépenses, jusqu'à ce qui reste en fin de mois." },
+      { panneau: "carte", titre: "Comparer les adresses repérées",
+        texte: "Plusieurs adresses côte à côte : trajet, écoles, crèches, crues, bruit, et si la rue est animée ou calme.",
+        aussi: { fiche: "lire_adresse" } }
     ] }
   ];
+  var AFFICHEES = ["arriver", "habiter", "demenager", "reste", "moins", "frontalier"];
 
   // Traits simples, dans le dessin des pictogrammes de l'en-tête.
   var ICONES = {
     valise: '<rect x="3.5" y="7.5" width="17" height="12" rx="2.2"/><path d="M9 7.5V5.6A1.6 1.6 0 0 1 10.6 4h2.8A1.6 1.6 0 0 1 15 5.6v1.9M3.5 12.5h17"/>',
+    carton: '<path d="M4 8.2 12 4l8 4.2v8L12 20.5 4 16.2z"/><path d="M4 8.2 12 12.4l8-4.2M12 12.4v8.1M8 6.1l8 4.2"/>',
     maison: '<path d="M4 11.2 12 4.5l8 6.7"/><path d="M6.2 9.8V19.5h11.6V9.8"/><path d="M10.2 19.5v-5h3.6v5"/>',
     pieces: '<ellipse cx="12" cy="6.8" rx="6.5" ry="2.8"/><path d="M5.5 6.8v5.1c0 1.55 2.9 2.8 6.5 2.8s6.5-1.25 6.5-2.8V6.8"/><path d="M5.5 11.9V17c0 1.55 2.9 2.8 6.5 2.8s6.5-1.25 6.5-2.8v-5.1"/>',
     frontiere: '<path d="M12 3.5v3M12 10.5v3M12 17.5v3"/><path d="M4 9h13.5M14.5 6l3 3-3 3M20 15.5H6.5M9.5 12.5l-3 3 3 3"/>',
@@ -122,7 +138,7 @@
     ".ch-tete h2{margin:0 0 18px;font-size:clamp(30px,3.6vw,44px)}",
     ".ch-tete h2:not(:last-child){margin-bottom:8px}",
     ".ch-tete p{margin:0 0 14px;color:var(--muted);font-size:16.5px;line-height:1.55}",
-    // Cinq phrases à lire, une par ligne, et non cinq cartes : ce sont des
+    // Des phrases à lire, une par ligne, et non des cartes : ce sont des
     // phrases que l'on compare, elles se lisent mieux l'une sous l'autre.
     ".ch-cartes{border-bottom:1px solid var(--border)}",
     ".ch-carte{--t:var(--accent);position:relative;display:flex;align-items:center;gap:14px;width:100%;min-height:62px;padding:10px 2px;",
@@ -447,7 +463,7 @@
       bloc.appendChild(choix);
       var g = el("div", "ch-cartes");
       g.id = "ch-cartes";
-      SITUATIONS.forEach(function (s) { if (pasValides(s).length) g.appendChild(carte(s)); });
+      AFFICHEES.map(situation).forEach(function (s) { if (s && pasValides(s).length) g.appendChild(carte(s)); });
       choix.appendChild(g);
     } else {
       var ch = el("div", "ch-chemin t" + rang);
