@@ -260,3 +260,6 @@
 {"le":"2026-12-27","type":"relue","u":"https://www.mobiliteit.lu/fr/tarifs-et-infos-pratiques/frontaliers/"}
 {"le":"2026-12-27","type":"relue","u":"https://www.mobiliteit.lu/fr/tarifs-et-infos-pratiques/gratuite-et-tarifs/"}
 {"le":"2026-12-27","type":"passage","u":"","ok":220,"changees":0,"cassees":0,"muettes":0,"inconnues":21}
+{"le":"2026-12-27","type":"ajoutée","u":"https://guichet.public.lu/fr/citoyens/famille-education/parents/naissance-adoption/declarer-naissance.html","ou":["echeances/declarer"]}
+{"le":"2026-12-27","type":"ajoutée","u":"https://guichet.public.lu/fr/citoyens/famille-education/parents/allocation-naissance/allocation-naissance.html","ou":["echeances/allocation"]}
+{"le":"2026-12-27","type":"passage","u":"","ok":222,"changees":0,"cassees":0,"muettes":0,"inconnues":21}

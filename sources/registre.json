@@ -351,9 +351,10 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "5009e247834c",
+   "empreinte": "1b3c8b259140",
    "modifiee": "2026-12-21",
-   "instable": true
+   "instable": true,
+   "precedente": "5009e247834c"
   },
   "https://data.public.lu/fr/datasets/environmental-noise-strategic-noise-maps/": {
    "depuis": "2026-12-27",
@@ -395,9 +396,10 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "10dfecc79f74",
+   "empreinte": "ce77422dd253",
    "modifiee": "2026-12-24",
-   "instable": true
+   "instable": true,
+   "precedente": "10dfecc79f74"
   },
   "https://data.public.lu/fr/datasets/inspire-annex-iii-theme-natural-risk-zones-flood-hazard-maps-10-year-flood-3/": {
    "depuis": "2026-12-27",
@@ -422,7 +424,7 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "c438a99a2c7d",
+   "empreinte": "17951557276c",
    "modifiee": "2026-11-10",
    "precedente": "c438a99a2c7d",
    "relue": "2026-12-27",
@@ -889,7 +891,9 @@
    "depuis": "2026-12-27",
    "titre": "Guichet.lu, aide financière de l'État pour études supérieures (AideFi)",
    "ou": [
-    "fiche/etudes"
+    "fiche/etudes",
+    "echeances/bourse-hiver",
+    "echeances/bourse-ete"
    ],
    "code": 200,
    "vueLe": "2026-12-27",
@@ -1020,7 +1024,11 @@
    "ou": [
     "fiche/arrivee",
     "fiche/demenager",
-    "fiche/quitter"
+    "fiche/quitter",
+    "echeances/commune",
+    "echeances/sejour",
+    "echeances/adresse",
+    "echeances/carte-grise"
    ],
    "code": 200,
    "vueLe": "2026-12-27",
@@ -1075,7 +1083,9 @@
    "depuis": "2026-12-27",
    "titre": "Guichet.lu, identification et déclaration d'un chien",
    "ou": [
-    "fiche/animaux"
+    "fiche/animaux",
+    "echeances/chien",
+    "echeances/chien-commune"
    ],
    "code": 200,
    "vueLe": "2026-12-27",
@@ -1093,6 +1103,17 @@
    "empreinte": "ab55c4fb5b99",
    "modifiee": "2026-05-28"
   },
+  "https://guichet.public.lu/fr/citoyens/famille-education/parents/allocation-naissance/allocation-naissance.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, allocation de naissance",
+   "ou": [
+    "echeances/allocation"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "37bedca4db24",
+   "modifiee": "2025-11-27"
+  },
   "https://guichet.public.lu/fr/citoyens/famille-education/parents/garde-enfants/cheque-service.html": {
    "depuis": "2026-12-27",
    "titre": "Guichet.lu, chèque-service accueil",
@@ -1105,6 +1126,17 @@
    "vueLe": "2026-12-27",
    "empreinte": "e0bc96a50b5f",
    "modifiee": "2024-02-08"
+  },
+  "https://guichet.public.lu/fr/citoyens/famille-education/parents/naissance-adoption/declarer-naissance.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, déclarer une naissance",
+   "ou": [
+    "echeances/declarer"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "58c6f718104e",
+   "modifiee": "2022-01-27"
   },
   "https://guichet.public.lu/fr/citoyens/famille-education/vie-conjugale/mariage/preparation-mariage.html": {
    "depuis": "2026-12-27",
@@ -1270,7 +1302,8 @@
     "fiche/demenager",
     "lettres/conge-bail",
     "lettres/depart-accord",
-    "lettres/quitter-colocation"
+    "lettres/quitter-colocation",
+    "echeances/conge"
    ],
    "code": 200,
    "vueLe": "2026-12-27",
@@ -1367,7 +1400,9 @@
    "depuis": "2026-12-27",
    "titre": "Guichet.lu, permis étranger",
    "ou": [
-    "fiche/permis"
+    "fiche/permis",
+    "echeances/permis-debut",
+    "echeances/permis-fin"
    ],
    "code": 200,
    "vueLe": "2026-12-27",
@@ -1422,7 +1457,8 @@
    "depuis": "2026-12-27",
    "titre": "Guichet.lu, immatriculer un véhicule lors d'un déménagement",
    "ou": [
-    "fiche/vehicule"
+    "fiche/vehicule",
+    "echeances/voiture"
    ],
    "code": 200,
    "vueLe": "2026-12-27",
@@ -1454,7 +1490,8 @@
    "depuis": "2026-12-27",
    "titre": "Guichet.lu, indemnité de chômage complet en tant que salarié",
    "ou": [
-    "fiche/chomage"
+    "fiche/chomage",
+    "echeances/chomage"
    ],
    "code": 200,
    "vueLe": "2026-12-27",
@@ -1498,7 +1535,9 @@
    "depuis": "2026-12-27",
    "titre": "Guichet.lu, grossesse et congé de maternité",
    "ou": [
-    "fiche/conge_parental"
+    "fiche/conge_parental",
+    "echeances/certificat",
+    "echeances/prenatal"
    ],
    "code": 200,
    "vueLe": "2026-12-27",
@@ -1510,7 +1549,9 @@
    "titre": "Guichet.lu, congé parental",
    "ou": [
     "fiche/conge_parental",
-    "lettres/conge-parental"
+    "lettres/conge-parental",
+    "echeances/conge-parental",
+    "echeances/second-conge"
    ],
    "code": 200,
    "vueLe": "2026-12-27",
@@ -1555,7 +1596,9 @@
    "depuis": "2026-12-27",
    "titre": "Guichet.lu, congé de paternité",
    "ou": [
-    "fiche/conge_parental"
+    "fiche/conge_parental",
+    "echeances/second-parent",
+    "echeances/paternite"
    ],
    "code": 200,
    "vueLe": "2026-12-27",
@@ -1836,6 +1879,7 @@
    "titre": "ACD, informations pour les résidents",
    "ou": [
     "fiche/declaration_impot",
+    "echeances/impot",
     "app/ui.js"
    ],
    "code": 200,
@@ -2075,7 +2119,8 @@
     "fiche/demenager",
     "lettres/quitter-colocation",
     "lettres/garantie",
-    "lettres/hausse-loyer"
+    "lettres/hausse-loyer",
+    "echeances/garantie"
    ],
    "code": 200,
    "vueLe": "2026-12-27",
@@ -2420,9 +2465,9 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "2b2a764091c5",
+   "empreinte": "90148833909e",
    "instable": true,
-   "precedente": "5b3b46a6db0a"
+   "precedente": "2b2a764091c5"
   },
   "https://www.caa.lu/fr/consommateurs/resolution-extrajudiciaire-des-litiges": {
    "depuis": "2026-12-27",
@@ -2433,9 +2478,9 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "a568ed5a9c57",
+   "empreinte": "54d47fe463a4",
    "instable": true,
-   "precedente": "0adeb2a20bb9"
+   "precedente": "a568ed5a9c57"
   },
   "https://www.caa.lu/uploads/documents/files/Loi_ContratAssurance_1997-07-27_coord_2025-11-25.pdf": {
    "depuis": "2026-12-27",
@@ -2443,7 +2488,8 @@
    "ou": [
     "fiche/assurance_habitation",
     "fiche/assurance_auto",
-    "lettres/resilier-assurance"
+    "lettres/resilier-assurance",
+    "echeances/resilier"
    ],
    "code": 200,
    "vueLe": "2026-12-27",
@@ -2570,7 +2616,7 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "a01f36de3d3d",
+   "empreinte": "814ac756eca1",
    "instable": true,
    "relue": "2026-12-27",
    "precedente": "814ac756eca1"
@@ -2610,8 +2656,8 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "6ce0e324e755",
-   "precedente": "a2685e6688fa",
+   "empreinte": "a76062d2a912",
+   "precedente": "6ce0e324e755",
    "relue": "2026-12-27",
    "instable": true
   },

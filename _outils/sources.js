@@ -27,7 +27,7 @@ function relever() {
   var w = { location: { hash: "" }, addEventListener: function () {} }; w.window = w;
   var doc = { readyState: "loading", getElementById: function () { return null; }, querySelector: function () { return null; }, addEventListener: function () {} };
   var c = vm.createContext({ window: w, document: doc, location: w.location, setTimeout: function () {} });
-  ["app/fiches/vehicule.js", "app/kb.js", "app/avantages.js", "app/lettres.js"].forEach(function (f) {
+  ["app/fiches/vehicule.js", "app/kb.js", "app/avantages.js", "app/lettres.js", "app/echeances.js"].forEach(function (f) {
     vm.runInContext(fs.readFileSync(path.join(RACINE, f), "utf8").replace(/^\ufeff/, ""), c, { filename: f });
   });
   var S = {};
@@ -44,12 +44,13 @@ function relever() {
   });
   w.AVANTAGES.liste.forEach(function (a) { a.sources.forEach(function (s) { noter(s.u, s.t, "avantages/" + a.id); }); });
   w.LETTRES.liste.forEach(function (l) { l.sources.forEach(function (s) { noter(s.u, s.t, "lettres/" + l.id); }); });
+  w.ECHEANCES.regles.forEach(function (r) { noter(r.s[1], r.s[0], "echeances/" + r.id); });
   require("./frontaliers.js").SOURCES.forEach(function (s) { noter(s[1], s[0], "frontaliers/"); });
   JSON.parse(fs.readFileSync(path.join(RACINE, "actualites/nouvelles.json"), "utf8")).forEach(function (n) { noter(n.source[1], n.source[0], "actualites/" + n.id); });
   // Et le reste du site : barèmes, lois, jeux de données cités dans les outils.
   var OFFICIEL = /https?:\/\/[^"'\\ )<>]*(?:\.public\.lu|gouvernement\.lu|chd\.lu|legilux[^"'\\ )<>]*|\/\/(?:www\.)?(?:caa|ilr|mobiliteit|snct)\.lu)[^"'\\ )<>{}]*/g;
   ["app", "prevoyance", "immatriculation", "comparateur", "recrutement-ia"].forEach(function (d) {
-    fs.readdirSync(path.join(RACINE, d)).filter(function (n) { return /\.(js|html)$/.test(n) && !/^(kb|avantages|lettres)\.js$/.test(n); }).forEach(function (n) {
+    fs.readdirSync(path.join(RACINE, d)).filter(function (n) { return /\.(js|html)$/.test(n) && !/^(kb|avantages|lettres|echeances)\.js$/.test(n); }).forEach(function (n) {
       (fs.readFileSync(path.join(RACINE, d, n), "utf8").match(OFFICIEL) || []).forEach(function (u) {
         // Les services de cartes se testent en marchant, pas en lisant une page.
         if (/\/\/(wms|wmts|map|migration|apiv\d|download\.data)/.test(u) || u.split("/").length < 5 || /[?=]$/.test(u)) return;

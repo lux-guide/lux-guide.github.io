@@ -25,7 +25,7 @@ function existant(f) { try { return lire(f); } catch (e) { return ""; } }
 var w = {}; w.window = w;
 var ctx = vm.createContext({ window: w, document: { getElementById: function () { return null; }, addEventListener: function () {} } });
 ["app/fiches/vehicule.js", "app/kb.js", "app/guide.js", "app/bareme.js", "app/simulateur.js", "app/avantages.js",
-  "app/lettres.js", "cartes/communes_kb.js", "cartes/trajets_kb.js", "app/trajets.js"].forEach(function (f) { vm.runInContext(lire(f), ctx, { filename: f }); });
+  "app/lettres.js", "app/echeances.js", "cartes/communes_kb.js", "cartes/trajets_kb.js", "app/trajets.js"].forEach(function (f) { vm.runInContext(lire(f), ctx, { filename: f }); });
 var KB = w.KB;
 
 // ---------- Les traductions ----------
@@ -95,7 +95,7 @@ function tete(o) {
     (o.en ? ENTETE_EN : '<header class="top" id="entete" data-racine="../"></header>\n<script src="../' + v("app/entete.js") + '"></script>\n\n');
 }
 var PIED = '\n<footer class="fp-pied"><p>Guide indépendant, sans lien avec l\'État luxembourgeois. Seules les pages officielles citées en source font foi.</p>\n' +
-  '<p><a href="../">Accueil</a> <a href="../fiches/">Toutes les fiches</a> <a href="../communes/">Toutes les communes</a> <a href="../salaire-net/">Du brut au net</a> <a href="../lettres/">Lettres prêtes</a> <a href="../frontaliers/">Frontaliers</a> <a href="../actualites/">Ce qui change</a> <a href="../#donnees">Données publiques</a> <a href="#" data-cookies>Cookies</a></p></footer>\n\n' +
+  '<p><a href="../">Accueil</a> <a href="../fiches/">Toutes les fiches</a> <a href="../communes/">Toutes les communes</a> <a href="../salaire-net/">Du brut au net</a> <a href="../lettres/">Lettres prêtes</a> <a href="../echeances/">Mes échéances</a> <a href="../frontaliers/">Frontaliers</a> <a href="../actualites/">Ce qui change</a> <a href="../#donnees">Données publiques</a> <a href="#" data-cookies>Cookies</a></p></footer>\n\n' +
   '<script src="../' + v("app/palette.js") + '"></script>\n</body>\n</html>\n';
 
 function fil(etapes) {
@@ -472,6 +472,25 @@ function blocAccueil() {
     '</ul>\n      <p><a href="actualites/">Toutes les nouvelles utiles</a></p>\n      ' + PASSE + "\n    </section>\n    <!-- /nouvelles -->";
 }
 
+// ---------- Mes échéances ----------
+// Le catalogue vit dans app/echeances.js. Sans script, la page donne tous les délais.
+function pageEcheances() {
+  var E = w.ECHEANCES, titre = "Mes échéances", h = [];
+  var desc = "Arrivée, bail, naissance, permis, voiture, emploi : donnez vos dates, la page calcule les délais à ne pas manquer au Luxembourg et les met dans votre agenda.";
+  h.push('<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> Mes échéances</nav>\n<h1>' + titre + '</h1>\n<p class="chapo">Donnez les dates qui vous concernent : la page calcule ce qu\'il faut faire, et jusqu\'à quand.</p>\n' +
+    '<div id="ec" hidden><form aria-label="Vos dates"></form><div class="ec-barre" role="status" hidden><b></b><button type="button">Voir la liste</button></div><section class="ec-res" aria-label="Vos échéances"></section></div>\n<div class="ec-regles"><h2>Tous les délais</h2>');
+  E.evenements.concat([["", "Pour tous"]]).forEach(function (e) {
+    h.push("<h3>" + esc(e[1]) + "</h3><ul>" + E.regles.filter(function (r) { return r.e === e[0]; }).map(function (r) {
+      return "<li><b>" + esc(typeof r.t === "function" ? r.t(null) : r.t) + " :</b> " + esc(r.quand.charAt(0).toLowerCase() + r.quand.slice(1)) + ". " + lien(r.s[1], r.s[0]) + "</li>";
+    }).join("") + "</ul>");
+  });
+  h.push('<p class="hint">Pages lues le 27 décembre 2026. Les dates calculées sont une aide : en cas de doute, l\'administration fait foi.</p></div>\n</main>\n<script src="../app/echeances.js?v=1"></script>\n');
+  var corps = h.join("");
+  return { fichier: "echeances/index.html", corps: corps, rendre: function () {
+    return tete({ titre: "Mes échéances au Luxembourg : tous les délais à respecter", desc: desc, url: SITE + "echeances/", type: "website", css: "echeances.css?v=1", ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Mes échéances", "echeances/"]])] } }) + corps + PIED;
+  } };
+}
+
 // ---------- Les frontaliers ----------
 // Le texte est dans _outils/frontaliers.js. Les trois pays sont écrits à la suite ;
 // app/frontaliers.js n'en montre qu'un et pose le calcul du télétravail.
@@ -513,7 +532,7 @@ function ecrire(f, s) {
   fs.writeFileSync(path.join(RACINE, f), s);
 }
 var plan = [["", null], ["prevoyance/", null], ["immatriculation/", null]];
-var pages = [sommaire()].concat(KB.fiches.map(fiche), [salaires(), sommaireCommunes(), tableauCommunes()], PORTRAITS.communes.map(commune), [pageLettres(), pageActualites(), pageFrontaliers(), pageSources(), sommaireEn()], Object.keys(EN).map(ficheEn));
+var pages = [sommaire()].concat(KB.fiches.map(fiche), [salaires(), sommaireCommunes(), tableauCommunes()], PORTRAITS.communes.map(commune), [pageLettres(), pageEcheances(), pageActualites(), pageFrontaliers(), pageSources(), sommaireEn()], Object.keys(EN).map(ficheEn));
 pages.forEach(function (p) {
   var adr = p.fichier.replace(/index\.html$/, ""), meme = existant(p.fichier).indexOf(p.corps) !== -1;
   var date = (meme && dateDe(SITE + adr)) || jour;
