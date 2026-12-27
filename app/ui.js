@@ -1102,6 +1102,8 @@
     }
     // #portrait/Mersch : le panneau s'ouvre, app/portrait.js lit le nom.
     if (h.indexOf("portrait/") === 0) { ouvrir("portrait", true); return; }
+    // #avantages/cis : le panneau s'ouvre, app/avantages.js déplie la carte.
+    if (h.indexOf("avantages/") === 0) { ouvrir("avantages", true); return; }
     // #accueil/chemin/2 : l'accueil s'ouvre, app/chemins.js lit le numéro.
     if (h.indexOf("accueil/") === 0) { ouvrir("accueil", true); return; }
     if (h.indexOf("simulateur/") === 0) {
@@ -1159,7 +1161,7 @@
     "Epargne": "assets/nature.jpg",
     "Avantages": "assets/quotidien.jpg"
   };
-  function visuel(cat) { return VISUELS[cat] || "assets/hero.jpg"; }
+  function visuel(cat) { return VISUELS[cat] || "assets/administratif.jpg"; }
 
   // Les categories servent d'identifiants et n'ont donc pas d'accent dans la
   // base. Elles ne s'affichent jamais brutes : « Sante » se lit « Santé ».
@@ -1193,22 +1195,12 @@
 
   // etiquette : ce qui s'imprime sur le visuel. null pour n'en mettre aucune,
   // parce qu'une carte de section n'appartient a aucune categorie de fiche.
-  // outil : l'identifiant de l'outil, pour les tuiles de l'accueil. S'il a un
-  // dessin dans app/visuels.js, la tuile le montre a la place de la photo de
-  // categorie : le dessin dit ce que fait l'outil, la photo non. Sans dessin
-  // (fichier absent, outil nouveau), la photo reste.
-  function tuile(cat, titre, texte, compte, onClick, etiquette, outil) {
+  function tuile(cat, titre, texte, compte, onClick, etiquette) {
     var t = el("div", "tuile reveal");
     var v = el("div", "visuel");
-    var dessin = outil && window.VISUELS_OUTILS && window.VISUELS_OUTILS[outil];
-    if (dessin) {
-      v.className = "visuel visuel-ill";
-      v.innerHTML = dessin;
-    } else {
-      var img = el("img");
-      img.src = visuel(cat); img.alt = ""; img.loading = "lazy";
-      v.appendChild(img);
-    }
+    var img = el("img");
+    img.src = visuel(cat); img.alt = ""; img.loading = "lazy";
+    v.appendChild(img);
     if (etiquette !== null) v.appendChild(el("span", "etiquette", etiquette || libelleCat(cat)));
     t.appendChild(v);
     var c = el("div", "corps");
@@ -1229,17 +1221,6 @@
   // sert maintenant a une seule chose : dire ce que contient le guide, montrer
   // ou l'on en est, et ouvrir la bonne porte.
   function rendreAccueil() {
-    var stat = $("#stat-fiches");
-    if (stat) stat.textContent = window.KB.fiches.length;
-    // Le taux affiche vient des parametres du simulateur (pension et maladie,
-    // hors assurance dependance) : ecrit en dur, il aurait survecu a un
-    // changement de taux.
-    var sc = $("#stat-cotis");
-    if (sc && window.SIM && window.SIM.params) {
-      var P = window.SIM.params();
-      var t = (P.tauxPension + P.tauxMaladieNature + P.tauxMaladieEspeces) * 100;
-      if (isFinite(t)) sc.textContent = t.toFixed(2).replace(".", ",") + " %";
-    }
     rendreReprise();
     rendreSections();
     rendreCredits();
@@ -1303,98 +1284,105 @@
     return n;
   }
 
-  // Une carte par section, avec ce qu'elle contient, compte a l'appui.
+  // Les outils par famille : le premier en grand, avec son dessin, les autres en
+  // liste. Quatorze tuiles de meme taille ne disaient pas par laquelle commencer.
   function rendreSections() {
     var g = $("#accueil-sections");
     if (!g) return;
     g.innerHTML = "";
-    var nbFiches = window.KB.fiches.length;
-    var nbFaq = window.KB.faq.length;
     var nbCats = {};
     window.KB.fiches.forEach(function (f) { nbCats[f.cat] = 1; });
 
-    // Les tuiles suivent les trois familles du menu du haut. Alignees a plat,
-    // elles se lisaient comme une liste pour qui arrive : le parcours en tete,
-    // les outils de tous les jours ensuite. Chaque famille porte son intitule.
+    // Les memes trois familles que le menu du haut.
     var FAMILLES = [
       ["Guide d'installation", "Pour qui vient d'arriver", ["parcours", "fiches", "faq"]],
-      ["Budget", "Pour tout le monde", ["budget", "simulateur", "comparateur", "avantages", "epargne"]],
-      ["Où vivre", "Pour tout le monde", ["trouver", "portrait", "carte", "lignes", "cartes", "jeux"]]
+      ["Budget", "Pour tout le monde", ["budget", "simulateur", "avantages", "comparateur", "epargne"]],
+      ["Où vivre", "Pour tout le monde", ["trouver", "portrait", "cartes", "carte", "lignes", "jeux"]]
     ];
-    var TUILES = {};
-    [
-      ["parcours", "Parcours", "Administratif",
-       "Les démarches dans l'ordre où elles se conditionnent : la commune d'abord, puis le matricule, la sécurité sociale, la banque et les impôts. Chaque étape se coche.",
-       etapesVisibles() + " étapes"],
-      ["fiches", "Fiches pratiques", "Logement",
-       "Une fiche par sujet, autonome, avec ses points clés et ses sources officielles. Filtrables par thème et par votre situation.",
-       nbFiches + " fiches · " + Object.keys(nbCats).length + " thèmes"],
-      ["faq", "Questions et réponses", "Quotidien",
-       "Les questions que se posent les arrivants, avec une réponse vérifiée et la fiche qui la porte. Rien n'y est deviné.",
-       nbFaq + " questions"],
+    // Titre, texte, compte.
+    var OUTILS = {
+      parcours: ["Parcours d'installation",
+        "Les démarches dans l'ordre où elles se conditionnent : la commune d'abord, puis le matricule, la sécurité sociale, la banque et les impôts. Chaque étape se coche.",
+        etapesVisibles() + " étapes"],
+      fiches: ["Fiches pratiques",
+        "Une fiche par sujet, avec ses points clés et ses sources officielles.",
+        window.KB.fiches.length + " fiches, " + Object.keys(nbCats).length + " thèmes"],
+      faq: ["Questions et réponses",
+        "Les questions que l'on se pose en arrivant, avec une réponse vérifiée et la fiche qui la porte.",
+        window.KB.faq.length + " questions"],
       // La question entière en un écran : le net du simulateur, le loyer de
       // la commune et les dépenses saisies, jusqu'au reste à vivre.
-      ["budget", "Mon budget", "Finances",
-       "Avec ce salaire brut, dans cette commune, que reste-t-il en fin de mois ? Le net du simulateur, le loyer annoncé de la commune et vos dépenses, sur un seul écran.",
-       "du brut au reste à vivre"],
-      ["simulateur", "Simulateur", "Impots",
-       "Le salaire net à partir du brut, selon la classe d'impôt, et la capacité d'emprunt. Barème officiel, résultat indicatif.",
-       "2 calculs"],
-      ["comparateur", "Comparateur", "Finances",
-       "Quatre contrats habitation du marché lus intégralement, sinistre par sinistre, clause citée. Et trois démonstrations sur l'auto, le mobile et l'électricité.",
-       "4 postes"],
-      ["trouver", "Trouver ma commune", "Logement",
-       "Votre budget, votre lieu de travail et ce qui compte pour vous, chaque critère avec son poids : les cent communes se classent, et chaque note se déplie chiffre par chiffre.",
-       "100 communes · 9 critères"],
+      budget: ["Mon budget",
+        "Avec ce salaire brut, dans cette commune, que reste\u2011t\u2011il en fin de mois ? Le net, le loyer annoncé et vos dépenses, sur un seul écran.",
+        "Du brut au reste à vivre"],
+      simulateur: ["Simulateur",
+        "Le salaire net à partir du brut, la classe d'impôt et la capacité d'emprunt. Barème officiel, résultat indicatif."],
+      comparateur: ["Comparateur",
+        "Quatre contrats habitation lus intégralement, clause citée, et trois démonstrations sur l'auto, le mobile et l'électricité."],
+      // Le compte vient du module app/avantages.js, charge avant ui.js.
+      avantages: ["Économies et avantages fiscaux",
+        "Crédits d'impôt, aides et allocations : le montant, la source, et s'il faut le demander.",
+        window.AVANTAGES ? window.AVANTAGES.liste.length + " avantages" : ""],
+      // L'epargne et la retraite ont leur propre site : le lien y mene au lieu
+      // d'ouvrir une section.
+      epargne: ["Épargne et retraite",
+        "La déduction de la prévoyance-vieillesse et des autres postes, chiffrée sur votre situation, sur une page à part."],
+      trouver: ["Trouver ma commune",
+        "Votre budget, votre lieu de travail et ce qui compte pour vous, chaque critère avec son poids : les cent communes se classent, et chaque note se déplie chiffre par chiffre.",
+        "100 communes, 9 critères"],
       // Le portrait en phrases : app/portrait.js. Le compte des quartiers est
       // celui de la base des communes, chargee plus tard : a reprendre ici
       // si la Ville en change le decoupage.
-      ["portrait", "Comprendre une commune", "Logement",
-       "Chaque commune racontée en phrases, chaque phrase avec son chiffre, son rang parmi les cent et sa source. Et la recherche d'un endroit par ce que l'on veut y trouver : une gare, un loyer, une distance.",
-       "100 communes · 24 quartiers"],
-      ["carte", "Comparer des logements", "Famille",
-       "Plusieurs adresses côte à côte : distance au travail, écoles, crèches, transports, commerces et santé autour de chacune.",
-       "jusqu'à " + (MAX_LOGEMENTS || 10) + " adresses"],
-      ["lignes", "Bus, tram et train", "Mobilite",
-       "Indiquez le lieu où vous vous rendez chaque jour : tous les arrêts d'où l'on y arrive sans changement, colorés par temps de trajet.",
-       "tout le réseau"],
-      ["cartes", "Les communes, chiffre par chiffre", "Sante",
-       "Loyers, prix, salaires, écoles, nationalités et population, commune par commune, sur la carte et dans le temps. Jusqu'à cinq communes se comparent côte à côte, et la carte passe de l'autre côté de la frontière.",
-       "48 indicateurs · 1 006 communes"],
-      // Le panneau existait sans tuile : on ne le trouvait que par le menu.
+      portrait: ["Comprendre une commune",
+        "Chaque commune racontée en phrases, avec son rang parmi les cent et ses sources.",
+        "100 communes, 24 quartiers"],
+      carte: ["Comparer des logements",
+        "Jusqu'à " + (MAX_LOGEMENTS || 10) + " adresses côte à côte : trajet, écoles, crèches, commerces et santé autour de chacune."],
+      lignes: ["Bus, tram et train",
+        "Tous les arrêts d'où l'on rejoint son travail sans changement, colorés par temps de trajet."],
+      cartes: ["Les communes, chiffre par chiffre",
+        "Loyers, salaires, écoles et population sur la carte et dans le temps, des deux côtés de la frontière.",
+        "48 indicateurs, 1\u00a0006 communes"],
       // Le compte est celui de LIEUX dans app/jeux.js, charge apres ui.js et
       // qui ne l'expose pas : a reprendre ici quand la liste change.
-      ["jeux", "Où jouer avec les enfants", "Famille",
-       "Où emmener un enfant : les aires de jeux couvertes pour les jours de pluie et les parcs, filtrés par son âge, sur une carte.",
-       "15 lieux · 9 couverts"],
-      // Le compte vient du module app/avantages.js, charge avant ui.js.
-      ["avantages", "Économies et avantages fiscaux", "Avantages",
-       "Crédits d'impôt, primes exemptées, aides au logement, allocations : chaque avantage avec son montant, sa source officielle, et s'il vient tout seul ou s'il faut le demander.",
-       (window.AVANTAGES ? window.AVANTAGES.liste.length + " avantages" : "par moment de vie")],
-      // L'epargne et la retraite ont leur propre site : la tuile y mene au
-      // lieu d'ouvrir une section.
-      ["epargne", "Épargne et retraite", "Epargne",
-       "La déduction de la prévoyance-vieillesse et des autres postes, chiffrée sur votre situation. Un site à part, parce que le sujet concerne toute personne imposée au Luxembourg.",
-       "site voisin"]
-    ].forEach(function (s) { TUILES[s[0]] = s; });
+      jeux: ["Où jouer avec les enfants",
+        "Les aires de jeux couvertes pour les jours de pluie et les parcs, filtrés par l'âge.",
+        "15 lieux, dont 9 couverts"]
+    };
+
+    // De vrais liens : ils s'ouvrent aussi dans un nouvel onglet du navigateur.
+    function lienOutil(id, grand) {
+      var o = OUTILS[id], a = el("a", grand ? "acc-outil-grand reveal" : "acc-outil");
+      a.href = id === "epargne" ? "prevoyance/" : "#" + id;
+      var d = el("span", "acc-outil-dessin");
+      d.innerHTML = (window.VISUELS_OUTILS && window.VISUELS_OUTILS[id]) || "";
+      a.appendChild(d);
+      var t = el("div", "acc-outil-dit"), p = el("p", null, o[1]);
+      t.appendChild(el("h4", null, o[0]));
+      t.appendChild(p);
+      if (o[2]) {
+        if (!grand) p.appendChild(document.createTextNode(" "));
+        (grand ? t : p).appendChild(el("span", "acc-outil-compte", o[2] + (grand ? "" : ".")));
+      }
+      a.appendChild(t);
+      return a;
+    }
 
     FAMILLES.forEach(function (fam) {
-      var tete = el("div", "grp-tete");
-      tete.appendChild(el("h2", null, fam[0]));
-      tete.appendChild(el("span", "grp-compte", fam[1]));
-      g.appendChild(tete);
-      // fam-nX : app/visuels.css donne a chaque famille les colonnes de son
-      // nombre d'outils, pour qu'aucune tuile ne reste seule sur une rangee.
-      var sous = el("div", "grid grp-grille fam fam-n" + fam[2].length);
-      fam[2].forEach(function (id) {
-        var s = TUILES[id];
-        if (!s) return;
-        var action = id === "epargne"
-          ? function () { window.location.href = "prevoyance/"; }
-          : function () { ouvrir(s[0]); };
-        sous.appendChild(tuile(s[2], s[1], s[3], s[4], action, null, id));
+      var s = el("section", "acc-fam"), tete = el("div", "acc-fam-tete");
+      tete.appendChild(el("h3", null, fam[0]));
+      tete.appendChild(el("span", null, fam[1]));
+      s.appendChild(tete);
+      var corps = el("div", "acc-fam-corps"), ul = el("ul", "acc-outils" + (fam[2].length < 4 ? " peu" : ""));
+      corps.appendChild(lienOutil(fam[2][0], true));
+      fam[2].slice(1).forEach(function (id) {
+        var li = el("li", "reveal");
+        li.appendChild(lienOutil(id));
+        ul.appendChild(li);
       });
-      g.appendChild(sous);
+      corps.appendChild(ul);
+      s.appendChild(corps);
+      g.appendChild(s);
     });
   }
 
@@ -1782,7 +1770,7 @@
       }
     });
 
-    // Les résultats de la barre de l'accueil s'écrivent sous la photo, donc
+    // Les résultats de la barre de l'accueil s'écrivent sous la carte, donc
     // hors de l'écran sur un téléphone comme sur un portable : on tapait un
     // mot et rien ne semblait se passer. Une ligne, juste sous le champ, dit
     // combien il y en a et y descend. Elle est créée à la première frappe.
@@ -1811,7 +1799,7 @@
     // ou « comparer des logements » ne menaient ici qu'à un aveu d'échec, alors
     // que Ctrl+K les trouvait.
     // Elles se posent sous la barre, à la place des questions d'exemple : la
-    // liste des fiches, elle, est plus bas que l'image et ne se voit pas.
+    // liste des fiches, elle, est plus bas que la carte et ne se voit pas.
     function poserLieux(lieux) {
       var exemples = $("#ask-chips"), c = $("#accueil-lieux");
       if (!exemples) return;
@@ -1922,15 +1910,24 @@
       }
     });
 
-    // Questions rapides sous la barre, issues des questions frequentes du guide
+    // Sujets rapides sous la barre : un mot ou deux, entiers, et la question
+    // complete du guide part a leur place. Tronquees par des points de
+    // suspension, les questions ne se lisaient pas et prenaient deux lignes.
+    // Chaque sujet : son nom, la fiche, et le debut de la question choisie.
     var ac = $("#ask-chips");
-    // Une par grand sujet : les quatre premieres de la base parlaient toutes
-    // d'assurance auto, ce que presque personne ne cherche en arrivant.
-    if (ac) ["arrivee", "bail", "impots_classes", "permis"].map(function (id) {
-      return window.KB.faq.filter(function (x) { return x.fiche === id; })[0];
-    }).filter(Boolean).forEach(function (item) {
-      var lbl = item.q.length > 46 ? item.q.slice(0, 44).trim() + "…" : item.q;
-      var b = el("button", "chip", lbl);
+    if (ac) [
+      ["Arrivée", "arrivee", "Dans quel délai"],
+      ["Caution", "bail", "Quelle garantie"],
+      ["Classe d'impôt", "impots_classes", "Quelle différence"],
+      ["Congé parental", "conge_parental", "Combien de temps"],
+      ["Permis", "permis", "Un permis"],
+      ["Crèche", "garde", "Existe-t-il"]
+    ].forEach(function (s) {
+      var qs = window.KB.faq.filter(function (x) { return x.fiche === s[1]; });
+      var item = qs.filter(function (x) { return x.q.indexOf(s[2]) === 0; })[0] || qs[0];
+      if (!item) return;
+      var b = el("button", "chip", s[0]);
+      b.type = "button";
       b.title = item.q;
       b.addEventListener("click", function () { demanderAssistant(item.q); });
       ac.appendChild(b);
@@ -2085,6 +2082,11 @@
     return ok;
   }
 
+  // Les phases ouvertes ou fermées à la main, le temps de la visite. Sans
+  // geste, seule la première phase inachevée est ouverte : tout déplier d'un
+  // coup donnait un mur de cases. Rien n'en est enregistré.
+  var phasesParcours = {};
+
   function rendreTimeline() {
     var t = $("#timeline");
     t.innerHTML = "";
@@ -2092,25 +2094,62 @@
     var coches = chargerCoches();
     var filtrer = connu && !voirToutParcours;
 
-    var bandeau = el("div", "notice small tl-bandeau");
+    // L'avancement d'abord, en chiffres et en barre, puis la personnalisation.
+    var avance = el("div", "card tl-avance");
+    var total = el("p", "tl-total"), barre = el("div", "tl-barre"), rempli = el("i");
+    barre.setAttribute("aria-hidden", "true");
+    barre.appendChild(rempli);
+    avance.appendChild(total);
+    avance.appendChild(barre);
+    var bandeau = el("p", "tl-bandeau");
     if (!connu) {
       bandeau.appendChild(document.createTextNode(
-        "Parcours complet. Cochez les étapes faites : votre avancement est enregistré dans ce navigateur. " +
-        "En vous enregistrant (six questions, une minute), le parcours ne montre plus que ce qui vous concerne."));
-      var cta = el("div", "tl-cta");
-      var b = el("button", "btn", "S'enregistrer et personnaliser mon parcours");
+        "Votre avancement est enregistré dans ce navigateur. En vous enregistrant (six questions, une minute), " +
+        "le parcours ne montre plus que ce qui vous concerne. "));
+      var b = el("button", "btn ghost petit", "Personnaliser mon parcours");
       b.addEventListener("click", function () { montrerWidget(); });
-      cta.appendChild(b);
-      bandeau.appendChild(cta);
+      bandeau.appendChild(b);
     } else {
-      bandeau.appendChild(document.createTextNode(
-        (filtrer ? "Parcours adapté à votre profil : " : "Parcours complet. Votre profil : ") +
+      bandeau.appendChild(document.createTextNode(        (filtrer ? "Parcours adapté à votre profil : " : "Parcours complet. Votre profil : ") +
         window.CHAT.decrireProfil(profil) + ". Votre avancement est enregistré dans ce navigateur. "));
       var b2 = el("button", "chip", filtrer ? "Voir toutes les étapes" : "Ne voir que mes étapes");
       b2.addEventListener("click", function () { voirToutParcours = !voirToutParcours; rendreTimeline(); });
       bandeau.appendChild(b2);
     }
-    t.appendChild(bandeau);
+    avance.appendChild(bandeau);
+    t.appendChild(avance);
+
+    var blocs = [], premiere = true;
+    var tete = el("div", "tl-commande");
+    var tout = el("button", "chip");
+    tout.type = "button";
+    tout.addEventListener("click", function () {
+      var ouvrirTout = !blocs.every(function (x) { return x.d.open; });
+      blocs.forEach(function (x) { x.d.open = ouvrirTout; phasesParcours[x.pi] = ouvrirTout; });
+      direTout();
+    });
+    function direTout() {
+      tout.textContent = blocs.every(function (x) { return x.d.open; }) ? "Tout replier" : "Tout déplier";
+    }
+
+    // Les comptes se remettent à jour sur place : tout redessiner à chaque case
+    // cochée faisait perdre sa place à qui avance au clavier.
+    function compter() {
+      var c = chargerCoches(), nF = 0, nT = 0;
+      blocs.forEach(function (x) {
+        var f = x.cles.filter(function (k) { return c[k]; }).length, n = x.cles.length;
+        nF += f; nT += n;
+        x.compte.textContent = f === n ? "Terminé, " + n + " sur " + n : f + " sur " + n;
+        x.d.classList.toggle("fini", f === n);
+        x.d.classList.toggle("entame", f > 0 && f < n);
+        x.trait.style.width = (100 * f / n).toFixed(1) + "%";
+      });
+      total.innerHTML = "";
+      total.appendChild(el("b", null, String(nF)));
+      total.appendChild(document.createTextNode((nF > 1 ? " étapes faites" : " étape faite") + " sur " + nT));
+      rempli.style.width = (nT ? 100 * nF / nT : 0).toFixed(1) + "%";
+      return nF + " sur " + nT;
+    }
 
     window.KB.timeline.forEach(function (p, pi) {
       var visibles = [];
@@ -2119,11 +2158,23 @@
       });
       if (!visibles.length) return;
 
-      var step = el("div", "step");
+      var step = el("details", "step");
       var faits = visibles.filter(function (x) { return coches[x.cle]; }).length;
-      var h = el("h3", null, p.phase + " ");
-      h.appendChild(el("span", "tl-compte", faits + "/" + visibles.length));
+      var enCours = premiere && faits < visibles.length;
+      if (enCours) premiere = false;
+      step.open = phasesParcours[pi] === undefined ? enCours : phasesParcours[pi];
+      var h = el("summary"), compte = el("span", "tl-compte"), piste = el("span", "tl-barre"), trait = el("i");
+      h.appendChild(el("h2", null, p.phase));
+      h.appendChild(compte);
+      piste.setAttribute("aria-hidden", "true");
+      piste.appendChild(trait);
+      h.appendChild(piste);
+      // Au clic et non à « toggle », qui se déclenche aussi quand le code ouvre.
+      h.addEventListener("click", function () {
+        setTimeout(function () { phasesParcours[pi] = step.open; direTout(); }, 0);
+      });
       step.appendChild(h);
+      blocs.push({ d: step, pi: pi, compte: compte, trait: trait, cles: visibles.map(function (x) { return x.cle; }) });
 
       var ul = el("ul", "tl-items");
       visibles.forEach(function (x) {
@@ -2138,7 +2189,9 @@
           var c = chargerCoches();
           if (cb.checked) c[x.cle] = 1; else delete c[x.cle];
           sauverCoches(c);
-          rendreTimeline();
+          li.classList.toggle("fait", cb.checked);
+          var dit = compter();
+          annoncer("Étapes faites : " + dit, $("#panel-parcours"));
         });
         // La case reste petite a l'oeil, mais sa zone cliquable atteint 44 px
         // au doigt : c'est la commande la plus utilisee de l'application.
@@ -2157,6 +2210,10 @@
       step.appendChild(ul);
       t.appendChild(step);
     });
+    tete.appendChild(tout);
+    t.insertBefore(tete, avance.nextSibling);
+    direTout();
+    compter();
   }
 
   // ---------- Simulateur ----------
@@ -3634,7 +3691,10 @@
     if (!g || !window.OFFRES_KB) return;
     g.innerHTML = "";
 
-    var mrh = el("div", "qcard vert-carte");
+    // La comparaison aux données réelles tient seule en tête, en large. Les
+    // démonstrations viennent après, sous un titre qui le dit une fois pour
+    // toutes : quatre cartes égales laissaient croire à quatre choses égales.
+    var mrh = el("div", "qcard vert-carte vert-reelle");
     mrh.appendChild(el("span", "vert-badge reel", "Données réelles"));
     mrh.appendChild(el("h3", null, "Assurance habitation"));
     mrh.appendChild(el("p", null,
@@ -3642,20 +3702,26 @@
       "avec sa page, un classement selon ce qui vous concerne, et un tableau que vous " +
       "construisez vous-même."));
     mrh.appendChild(el("span", "vert-quoi", "6 volets · 4 contrats · 17 garanties"));
+    mrh.appendChild(el("span", "btn vert-entrer", "Comparer les quatre contrats"));
     activable(mrh, "button", ouvrirMrh);
     g.appendChild(mrh);
 
+    g.appendChild(el("h2", "vert-titre-demo", "Trois démonstrations"));
+    g.appendChild(el("p", "vert-dit-demo",
+      "Les critères sont réels, les offres et les chiffres sont inventés : pour savoir quoi regarder, pas quoi acheter."));
+    var grille = el("div", "grid serre");
+    g.appendChild(grille);
+
     window.OFFRES_KB.verticales.forEach(function (v) {
-      var c = el("div", "qcard vert-carte");
+      var c = el("div", "qcard vert-carte vert-demo");
       c.appendChild(el("span", "vert-badge demo", "Démo, données fictives"));
       c.appendChild(el("h3", null, v.titre));
-      c.appendChild(el("p", null, v.sousTitre + ". Une grille des critères qui comptent, puis " +
-        "quelques questions pour voir laquelle des trois logiques colle à votre situation."));
+      c.appendChild(el("p", null, v.sousTitre + "."));
       c.appendChild(el("span", "vert-quoi",
         v.criteres.length + " critères · " + v.offres.length + " offres · " +
         v.questions.length + " questions"));
       activable(c, "button", function () { ouvrirVerticale(v); });
-      g.appendChild(c);
+      grille.appendChild(c);
     });
   }
 

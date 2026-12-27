@@ -25,12 +25,12 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="assets/polices/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/polices/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="app/styles.css?v=54">
+<link rel="stylesheet" href="app/styles.css?v=55">
 <link rel="stylesheet" href="app/guide.css?v=4">
 <link rel="stylesheet" href="app/simulateur.css?v=7">
 <link rel="stylesheet" href="app/entete.css?v=5">
-<link rel="stylesheet" href="app/visuels.css?v=2">
-<link rel="stylesheet" href="app/accueil.css?v=3">
+<link rel="stylesheet" href="app/visuels.css?v=3">
+<link rel="stylesheet" href="app/accueil.css?v=4">
 <script src="app/mesure.js" defer></script>
 </head>
 <body>
@@ -45,40 +45,30 @@
   <!-- Accueil -->
   <section class="panel" role="region" aria-labelledby="tab-accueil" id="panel-accueil">
 
-    <!-- Un seul premier écran : la photo, le titre et la recherche. La recherche
-         vivait dans un bloc à part, au-dessus de la photo : deux grands blocs se
-         suivaient et le titre du site arrivait en second. -->
-    <div class="hero hero-accueil">
-      <div class="hero-img">
-        <img src="assets/hero.jpg" srcset="assets/hero-800.jpg 800w, assets/hero.jpg 1600w" sizes="(max-width: 760px) 100vw, 1180px" fetchpriority="high" decoding="async" width="1600" height="968" alt="Vue de la vieille ville de Luxembourg, du Grund et du plateau de Kirchberg" loading="eager">
-      </div>
-      <div class="hero-in">
-        <span class="kicker"><span class="pt"></span>Sources officielles</span>
+    <!-- Le premier écran : le titre et la recherche à gauche, la carte du pays
+         à droite. La carte remplace une photo sombre : elle montre le sujet du
+         site, et chacune de ses cent communes mène à sa page. -->
+    <div class="acc-haut">
+      <div class="acc-dire">
         <h1>Vivre au Luxembourg, <em>chaque réponse avec sa source</em></h1>
-        <p>
-          Les démarches, le salaire net, le choix d'une commune, les transports&nbsp;: cherchez une
-          fiche ou posez votre question, que vous arriviez ou que vous viviez ici depuis longtemps.
-        </p>
+        <p><span>Démarches, salaire net, logement, transports&nbsp;: </span>cherchez une fiche, une commune, ou posez votre question.</p>
         <div class="ask-bar hero-ask">
           <label class="sr-only" for="q-accueil">Chercher dans le guide ou poser une question</label>
-          <input type="search" id="q-accueil" placeholder="Caution, congé parental… ou votre question" autocomplete="off">
-          <button class="btn clair" id="q-accueil-btn">Chercher</button>
+          <input type="search" id="q-accueil" placeholder="Question ou commune" autocomplete="off">
+          <button class="btn" id="q-accueil-btn">Chercher</button>
         </div>
-        <div class="chips" id="ask-chips"></div>
-        <div class="hero-pied">
-          <div class="hero-stats">
-            <div class="s"><div class="n" id="stat-fiches">&nbsp;</div><div class="l">fiches pratiques</div></div>
-            <div class="s"><div class="n">1 006</div><div class="l">communes comparées</div></div>
-            <div class="s"><div class="n" id="stat-cotis">11,55 %</div><div class="l">de cotisations, pension et maladie</div></div>
-            <div class="s"><div class="n">0 €</div><div class="l">les transports publics</div></div>
-          </div>
-          <div class="hero-cta">
-            <button class="btn contour" data-go="parcours">Je viens d'arriver</button>
-            <button class="btn contour" data-go="trouver">Trouver ma commune</button>
-          </div>
-        </div>
+        <div class="chips" id="ask-chips" role="group" aria-label="Sujets souvent demandés"></div>
+      </div>
+      <div class="acc-carte">
+        <!-- Dessinée par app/accueil.js depuis app/carte_accueil.js. -->
+        <figure class="carte-acc" id="carte-accueil"></figure>
+        <p class="acc-portes"><a href="communes/">Les cent communes</a><a href="#trouver">Trouver la mienne</a></p>
       </div>
     </div>
+    <!-- Ici et non en fin de page : la carte se dessine avant que les outils,
+         bien plus lourds, ne soient lus. -->
+    <script src="app/carte_accueil.js?v=1"></script>
+    <script src="app/accueil.js?v=1"></script>
     <div class="grid" id="accueil-resultats"></div>
 
     <!-- « Par où commencer ? » : cinq situations, chacune son chemin de
@@ -87,19 +77,23 @@
 
     <div id="accueil-reprise"></div>
 
-    <h2>Ce que contient le site</h2>
-    <p class="lead">
-      Trois familles, les mêmes que le menu du haut. Chaque outil se prend seul, dans n'importe
-      quel ordre.
-    </p>
-    <div class="grid" id="accueil-sections"></div>
+    <h2 class="acc-contenu">Ce que contient le site</h2>
+    <div id="accueil-sections"></div>
 
-    <div class="notice small">
-      <strong>Fiabilité.</strong> La plupart des fiches ont été relues en décembre 2026 sur les pages officielles
-      luxembourgeoises. La réglementation évolue, en particulier les barèmes et les plafonds :
-      chaque fiche renvoie à sa source, qui fait foi avant toute démarche engageante.
-      <a href="fiches/">Toutes les fiches</a> et <a href="communes/">les cent communes</a>, chacune sur sa page.
-      <a href="#donnees">Toutes les données publiques derrière le site</a>, avec leur producteur et leur licence.
+    <div class="acc-pied">
+      <div>
+        <h2>Fiabilité</h2>
+        <p>
+          La plupart des fiches ont été relues en décembre 2026 sur les pages officielles
+          luxembourgeoises. La réglementation évolue, en particulier les barèmes et les plafonds :
+          chaque fiche renvoie à sa source, qui fait foi avant toute démarche engageante.
+        </p>
+      </div>
+      <ul>
+        <li><a href="fiches/">Toutes les fiches, chacune sur sa page</a></li>
+        <li><a href="communes/">Les cent communes, chacune sur sa page</a></li>
+        <li><a href="#donnees">Les données publiques et leurs licences</a></li>
+      </ul>
     </div>
 
     <div class="credits" id="credits-photos"></div>
@@ -123,12 +117,14 @@
   <!-- Parcours -->
   <section class="panel" role="region" aria-label="Parcours d'installation" id="panel-parcours" hidden>
     <h1>Parcours d'installation</h1>
-    <p class="lead">L'ordre compte : certaines démarches en conditionnent d'autres.</p>
-    <div class="notice">
-      <strong>La chaîne à ne pas casser.</strong>
-      Déclaration à la commune, puis certificat de résidence et matricule, puis sécurité sociale,
-      banque, chèque-service et impôts. Tout part de la commune, dans les 8 jours.
-    </div>
+    <p class="lead">Cochez ce qui est fait. L'ordre compte : tout part de la commune, dans les 8 jours.</p>
+    <!-- La chaîne se lit comme une suite numérotée, pas comme un paragraphe :
+         c'est l'ordre qui compte. -->
+    <ol class="chaine" aria-label="La chaîne à ne pas casser">
+      <li><b>Déclaration à la commune</b> dans les 8 jours</li>
+      <li><b>Certificat de résidence</b> et matricule</li>
+      <li><b>Sécurité sociale, banque,</b> chèque-service et impôts</li>
+    </ol>
     <div class="tl" id="timeline"></div>
   </section>
 
@@ -136,8 +132,7 @@
   <section class="panel" role="region" aria-label="Questions et réponses" id="panel-faq" hidden>
     <h1>Questions et réponses</h1>
     <p class="lead">
-      Toutes les questions recensées par le guide, avec des réponses vérifiées : chaque réponse
-      s'appuie sur une fiche et renvoie à ses sources officielles.
+      Des réponses vérifiées, chacune avec sa fiche et ses sources officielles.
       <span class="badge" id="faq-compte"></span>
     </p>
     <div class="search-bar">
@@ -156,17 +151,15 @@
   <section class="panel" role="region" aria-label="Économies et avantages fiscaux" id="panel-avantages" hidden>
     <h1>Économies et avantages fiscaux</h1>
     <p class="lead">
-      Ce que l'État rend, ou ne prélève pas, moment de vie par moment de vie. Chaque carte donne
-      le montant, à qui il s'adresse et, surtout, si l'avantage vient tout seul ou s'il faut le
-      demander. Quelqu'un qui arrive d'un autre pays ne demande pas ce qu'il ne sait pas exister.
+      Ce que l'État rend ou ne prélève pas, et surtout s'il faut le demander.
       <span class="badge" id="avantages-compte"></span>
     </p>
     <div class="av-modes" id="avantages-modes"></div>
     <div class="chips av-chips" id="avantages-chips"></div>
     <div class="av-grille" id="avantages-grille"></div>
     <div class="notice small" style="margin-top:26px">
-      <strong>Les montants sont ceux des pages officielles</strong> à la date de lecture écrite sous
-      chaque carte. Les plafonds changent, souvent au 1er janvier : la page officielle fait foi
+      <strong>Les montants sont ceux des pages officielles</strong> à la date de lecture écrite dans
+      le détail de chaque carte. Les plafonds changent, souvent au 1er janvier : la page officielle fait foi
       avant toute démarche. Le site voisin <a href="prevoyance/">Épargne et retraite</a> chiffre
       les déductions d'épargne sur votre situation.
     </div>
@@ -197,9 +190,7 @@
     <div id="sim-salaire">
     <h2 class="sim-titre">Du brut au net</h2>
     <p class="lead small">
-      Barème de l'impôt, paramètres sociaux de l'année choisie sous le formulaire, et les crédits d'impôt que l'employeur porte sur la fiche de paie : salarié, CO2, salaire
-      social minimum et, sur demande, monoparental. Résultat indicatif : il ne remplace ni une
-      fiche de paie, ni un calcul de l'administration.
+      Votre brut, votre classe d'impôt : le net du mois s'affiche dessous.
     </p>
     <div class="card">
       <div class="row row-champs avec-aides">
@@ -255,26 +246,37 @@
     <div data-annee="choix"></div>
     <div class="kpis" id="s-kpis"></div>
 
-    <div class="notice small">
-      <strong>Un ordre de grandeur, pas un chiffre à l'euro près.</strong>
+    <details class="repli">
+      <summary>Un ordre de grandeur, pas un chiffre à l'euro près : comment c'est calculé</summary>
+      <div class="repli-corps">
+      <p>
+      Barème de l'impôt, paramètres sociaux de l'année choisie, et les crédits d'impôt que l'employeur porte sur
+      la fiche de paie : salarié, CO2, salaire social minimum et, sur demande, monoparental. Résultat indicatif :
+      il ne remplace ni une fiche de paie, ni un calcul de l'administration.
+      </p>
+      <p>
       Le résultat est la retenue à la source calculée sur ce seul salaire. Pour 2026, le barème est le
       fichier de l'administration ; pour 2027, il est construit sur les tranches de la loi du 18 décembre 2026.
       Le net réellement perçu peut s'en écarter selon la situation personnelle : revenus étrangers
       en classe 2 (le taux moyen mondial s'applique à la déclaration), déductions réelles supérieures
       aux forfaits, avantages en nature, crédits d'impôt. Plus la situation s'écarte du cas simple
       (un seul salaire, pas d'autre revenu), plus l'écart peut être grand.
-    </div>
+      </p>
+      </div>
+    </details>
 
     <!-- Le calcul est celui d'un résident. Ce qui change pour un non-résident
          tient en trois règles, lues sur la page de l'administration. -->
-    <div class="notice small" id="s-frontalier">
-      <strong>Vous habitez en France, en Belgique ou en Allemagne&nbsp;?</strong>
+    <details class="repli" id="s-frontalier">
+      <summary>Vous habitez en France, en Belgique ou en Allemagne&nbsp;? Ce qui change</summary>
+      <div class="repli-corps"><p>
       Un couple marié non résident est rangé d'office en classe 1 ; la classe 2 et le crédit d'impôt monoparental
       demandent l'assimilation fiscale aux résidents. Et ce net suppose un salaire imposé en entier au Luxembourg :
       dans le secteur privé, c'est le cas jusqu'à 34 jours par an travaillés hors du pays, télétravail compris.
       <a href="#fiche/frontalier">Lire la fiche du frontalier</a> ·
       <a href="https://impotsdirects.public.lu/fr/support/foire-aux-questions/faq-fr/non-residents.html" target="_blank" rel="noopener">Source : Administration des contributions directes</a>, page lue le 24 décembre 2026.
-    </div>
+      </p></div>
+    </details>
 
     <!-- Le simulateur s'arrêtait au net, sans dire où aller ensuite : la suite
          est le loyer et les dépenses, dans « Mon budget », qui reprend ce calcul. -->
@@ -529,9 +531,8 @@
     <div id="sim-classe" hidden>
       <h2 class="sim-titre">Quelle classe d'impôt</h2>
       <p class="lead small">
-        La classe d'impôt pèse davantage sur votre net que bien des négociations salariales.
-        Ce n'est pas un calcul mais une règle : quelques questions suffisent à savoir laquelle
-        vous concerne, et surtout à repérer les deux cas où beaucoup de gens se trompent.
+        Quelques questions suffisent à savoir laquelle vous concerne, et à repérer les deux cas
+        où beaucoup de gens se trompent.
       </p>
       <div class="card">
         <div id="cl-etapes"></div>
@@ -543,10 +544,7 @@
     <div id="sim-officiels" hidden>
       <h2 class="sim-titre">Les calculateurs des administrations</h2>
       <p class="lead small">
-        Le guide ne calcule que deux choses, le salaire net et la capacité d'emprunt, parce que ce
-        sont les deux dont on a besoin avant même d'arriver. Pour tout le reste, les administrations
-        publient leurs propres calculateurs : ils font foi, ils suivent les barèmes en temps réel,
-        et les réimplémenter ici reviendrait à en produire une copie qui vieillit.
+        Pour ce que le guide ne calcule pas : ces outils font foi et suivent les barèmes en temps réel.
       </p>
       <div class="notice small">
         <strong>Liens vérifiés le 23 août 2026.</strong> Les administrations réorganisent
@@ -561,21 +559,26 @@
   <section class="panel" role="region" aria-label="Comparateur" id="panel-comparateur" hidden>
     <h1>Comparateur</h1>
     <p class="lead">
-      En arrivant au Luxembourg, quatre contrats se signent presque en même temps : l'assurance
-      habitation, l'assurance auto, le forfait mobile et le contrat d'électricité. Choisissez le
-      poste que vous voulez regarder. Chacun s'ouvre sur une grille des critères qui distinguent
-      vraiment les offres, et non sur une liste de prix.
+      Ce qui distingue vraiment deux contrats, critère par critère. Choisissez le vôtre.
     </p>
 
-    <div class="notice small" id="ctr-registres">
-      <strong>Deux registres, indiqués sur chaque carte.</strong>
+    <div id="ctr-verticales"></div>
+
+    <details class="repli" id="ctr-registres">
+      <summary>Ce qui est réel, ce qui est inventé</summary>
+      <div class="repli-corps">
+      <p>
       L'assurance habitation repose sur des <em>documents réels</em> : quatre contrats du marché
       luxembourgeois lus intégralement, assureurs anonymisés. Les trois autres sont des
       <em>démonstrations</em> : les critères sont réels, les offres et les chiffres sont inventés
       et affichés comme tels. Rien n'y est un conseil d'achat.
-    </div>
-
-    <div class="grid serre" id="ctr-verticales"></div>
+      </p>
+      <p>
+      En arrivant au Luxembourg, ces quatre contrats se signent presque en même temps. Chacun s'ouvre
+      sur une grille des critères qui distinguent les offres, et non sur une liste de prix.
+      </p>
+      </div>
+    </details>
 
     <div id="ctr-vue" hidden></div>
 
@@ -698,16 +701,8 @@
   <section class="panel" role="region" aria-label="Les communes, chiffre par chiffre" id="panel-cartes" hidden>
     <h1>Les communes, chiffre par chiffre</h1>
     <p class="lead">
-      Le Luxembourg tient dans une heure de route, et pourtant le loyer double d'une
-      commune à l'autre, le salaire médian va du simple au double, et la part de
-      résidents étrangers passe de 20 à 70 %. Choisissez un indicateur : les communes
-      se colorent, du plus clair au plus foncé. Cliquez-en une pour voir sa valeur, son
-      rang et son évolution dans le temps. Pour lire toutes les données de plusieurs
-      communes côte à côte, jusqu'à dix, il y a une vue à part, « Comparer des
-      communes », et une autre pour poser deux cartes l'une à côté de l'autre. La Ville de Luxembourg se regarde aussi quartier par quartier,
-      là où les sources descendent à ce grain. Et comme un salarié sur deux habite de
-      l'autre côté, la carte passe la frontière : la France, la Belgique et l'Allemagne
-      se regardent une par une, avec ce qui s'y mesure de la même façon qu'ici.
+      Choisissez un indicateur : les communes se colorent, du plus clair au plus foncé.
+      Touchez-en une pour voir sa valeur, son rang et son évolution.
     </p>
     <div class="card">
       <div id="ct-choix"></div>
@@ -723,13 +718,29 @@
     <div id="ct-ineg"></div>
     <div id="ct-fiche"></div>
     <p class="hint" id="ct-source"></p>
-    <p class="hint" id="ct-avert">
+    <details class="repli">
+      <summary>Comment lire cette carte, et ses limites</summary>
+      <div class="repli-corps">
+    <p id="ct-avert">
       Une carte de ce genre montre où se situe une commune, pas pourquoi. Un salaire
       médian élevé décrit les gens qui habitent là, pas le coût de la vie sur place.
       Un taux de chômage bas peut tenir à la structure d'âge. Et les prix affichés sont
       ceux des annonces, donc au dessus des prix signés. Cet onglet demande un accès
       réseau pour le fond de carte.
     </p>
+      <p>
+      Le Luxembourg tient dans une heure de route, et pourtant le loyer double d'une
+      commune à l'autre, le salaire médian va du simple au double, et la part de
+      résidents étrangers passe de 20 à 70 %. Pour lire toutes les données de plusieurs
+      communes côte à côte, jusqu'à dix, il y a une vue à part, « Comparer des communes »,
+      et une autre pour poser deux cartes l'une à côté de l'autre. La Ville de Luxembourg
+      se regarde aussi quartier par quartier, là où les sources descendent à ce grain.
+      Et comme un salarié sur deux habite de l'autre côté, la carte passe la frontière :
+      la France, la Belgique et l'Allemagne se regardent une par une, avec ce qui s'y
+      mesure de la même façon qu'ici.
+      </p>
+      </div>
+    </details>
   </section>
 
   <!-- Lignes : tout ce qui arrive a une adresse sans changement -->
@@ -751,13 +762,8 @@
   <section class="panel" role="region" aria-label="Bus, tram et train" id="panel-lignes" hidden>
     <h1>Chercher un logement sur une ligne de bus, de tram ou de train</h1>
     <p class="lead">
-      Un logement se juge mal à vol d'oiseau. Deux kilomètres avec une correspondance et
-      dix minutes de marche coûtent plus cher qu'une demi-heure de bus direct. Indiquez le
-      lieu où vous devez vous rendre chaque jour : la carte affiche tous les arrêts d'où
-      l'on y arrive sans changer, colorés par temps de trajet. Cherchez ensuite autour des
-      arrêts verts, même s'ils paraissent loin. Les adresses saisies dans l'onglet
-      « Comparer des logements » se placent sur la même carte, avec pour chacune le temps
-      de porte à porte sans changement.
+      Indiquez où vous allez chaque jour : la carte montre tous les arrêts d'où l'on y arrive
+      sans changer, colorés par temps de trajet.
     </p>
     <div class="card">
       <div class="row">
@@ -803,7 +809,17 @@
     <div id="lignes-map"></div>
     <div id="lg-sortie"></div>
     <p class="hint" id="lg-source"></p>
-    <p class="hint">
+    <details class="repli">
+      <summary>Comment s'en servir, et ce que la carte ne dit pas</summary>
+      <div class="repli-corps">
+      <p>
+      Un logement se juge mal à vol d'oiseau. Deux kilomètres avec une correspondance et
+      dix minutes de marche coûtent plus cher qu'une demi-heure de bus direct. Cherchez autour
+      des arrêts verts, même s'ils paraissent loin. Les adresses saisies dans l'onglet
+      « Comparer des logements » se placent sur la même carte, avec pour chacune le temps
+      de porte à porte sans changement.
+      </p>
+    <p>
       Ce que la carte ne dit pas : le temps d'attente, la correspondance, et le trafic réel.
       Un arrêt à 40 minutes desservi quatre fois par heure vaut mieux qu'un arrêt à 25 minutes
       desservi deux fois par jour, d'où la colonne des arrivées du matin. Pour l'horaire exact
@@ -811,17 +827,16 @@
       réseau : ouvert par double-clic sur le fichier, sans serveur, le navigateur bloque le
       fond de carte et la recherche d'adresse.
     </p>
+      </div>
+    </details>
   </section>
 
   <!-- Carte : ecoles et transports autour d'une adresse -->
   <section class="panel" role="region" aria-label="Comparer des logements" id="panel-carte" hidden>
     <h1>Comparer des logements</h1>
     <p class="lead">
-      Quand on hésite entre plusieurs logements, la question n'est pas « qu'y a-t-il autour »
-      mais « lequel est le mieux placé ». Enregistrez ici les adresses que vous avez repérées,
-      avec le loyer, le lien de l'annonce et vos notes : elles restent dans ce navigateur d'une
-      visite à l'autre, et se comparent ligne par ligne, trajet, écoles et accueil des enfants,
-      transports, commerces et santé.
+      Ajoutez les adresses repérées : trajet, écoles, transports, commerces et santé se
+      comparent ligne par ligne, avec le loyer et vos notes.
     </p>
 
     <!-- Deux colonnes qui ne se mélangent pas : à gauche ce que l'on a noté, à
@@ -882,7 +897,10 @@
 
     <p class="muted" id="c-etat" hidden></p>
     <div id="c-stats"></div>
-    <p class="hint" id="c-note">
+    <details class="repli">
+      <summary>D'où viennent ces données, et leurs limites</summary>
+      <div class="repli-corps">
+    <p id="c-note">
       Arrêts, commerces et santé : données OpenStreetMap (© les contributeurs OpenStreetMap),
       chargées à la demande, l'exhaustivité n'est pas garantie. Les distances sont à vol
       d'oiseau, pas des temps de trajet : pour ceux-là, mobiliteit.lu fait foi. Pour l'inscription
@@ -890,6 +908,8 @@
       demande le réseau : ouvert par double-clic sur le fichier, sans serveur, le navigateur peut
       bloquer ces appels, et les lignes correspondantes restent vides.
     </p>
+      </div>
+    </details>
 
     <h2>Les outils officiels, pour aller plus loin</h2>
     <p class="lead small">
@@ -1129,7 +1149,7 @@
 <script src="comparateur/mrh_kb.js?v=39"></script>
 <script src="comparateur/offres_kb.js?v=39"></script>
 <script src="app/chat.js?v=44"></script>
-<script src="app/avantages.js?v=8"></script>
+<script src="app/avantages.js?v=9"></script>
 <!-- Avant ui.js : ils ecoutent le plan que ui.js envoie des son premier calcul. -->
 <script src="app/emprunt_champs.js?v=1"></script>
 <script src="app/emprunt_etapes.js?v=4"></script>
@@ -1138,8 +1158,8 @@
 <script src="app/visuels.js?v=4"></script>
 <!-- Avant ui.js et hors du chargeur différé : le bloc « Par où commencer ? »
      est le deuxième écran de l'accueil, il doit être là au premier affichage. -->
-<script src="app/chemins.js?v=2"></script>
-<script src="app/ui.js?v=69"></script>
+<script src="app/chemins.js?v=3"></script>
+<script src="app/ui.js?v=70"></script>
 <!-- Les modules d'onglet ne servent pas au premier affichage de l'accueil :
      ils arrivent juste après, dans l'ordre, sans retenir la page. Une adresse
      qui ouvre directement un de leurs onglets les charge tout de suite.
@@ -1147,7 +1167,7 @@
      leur premier dessin. -->
 <script>
 (function () {
-  var M = ["app/selection.js?v=2", "app/itineraire.js?v=2", "app/lignes.js?v=12", "app/cartes.js?v=22", "app/jeux.js?v=6", "app/trajets.js?v=3", "app/trouver.js?v=8", "app/portrait.js?v=8", "app/budget.js?v=7", "app/donnees.js?v=6", "app/risques.js?v=4", "app/animation.js?v=2", "app/communaute.js?v=40", "app/dossier.js?v=5"];
+  var M = ["app/selection.js?v=2", "app/itineraire.js?v=2", "app/lignes.js?v=12", "app/cartes.js?v=23", "app/jeux.js?v=7", "app/trajets.js?v=3", "app/trouver.js?v=9", "app/portrait.js?v=9", "app/budget.js?v=8", "app/donnees.js?v=6", "app/risques.js?v=4", "app/animation.js?v=2", "app/communaute.js?v=40", "app/dossier.js?v=5"];
   function tout() {
     if (tout.fait) return; tout.fait = true;
     M.forEach(function (u) { var s = document.createElement("script"); s.src = u; s.async = false; document.body.appendChild(s); });
@@ -1161,6 +1181,6 @@
 })();
 </script>
 <!-- La recherche reste chargée d'emblée : son bouton et son raccourci doivent répondre à la première frappe. -->
-<script src="app/palette.js?v=12"></script>
+<script src="app/palette.js?v=13"></script>
 </body>
 </html>

@@ -129,6 +129,9 @@
   // en-tête et première colonne figés. La limite a d'abord été de cinq, ce
   // qui tenait sans défiler mais ne suffisait pas à comparer tout un canton.
   var famille = null, panierCommunes = [];
+  // Le repli « Écoles, crèches et fond de carte », ouvert à la main : le panneau
+  // se redessine à chaque choix, il doit rester comme on l'a laissé.
+  var habits = false;
   var CAT = ["#2563eb", "#d1620a", "#0f8b57", "#8b3fd1", "#c2185b", "#00757f",
     "#a07800", "#5b6472", "#7a3e1d", "#3aa0d8"];
   // Dix communes dans le panier, six nationalités sur une carte : sur une
@@ -174,7 +177,11 @@
       "#panel-cartes{--ct-h1:41px;--ct-h2:39px}",
       ".ct-tete{padding-bottom:14px;border-bottom:1px solid var(--border,#e6eaef)}",
       ".ct-couches{display:flex;flex-wrap:wrap;gap:8px;align-items:center}",
-      ".ct-couches + .ct-couches{margin-top:10px}",
+      ".ct-couches + .ct-couches,.ct-habits{margin-top:10px}",
+      // Ouvert sur un grand écran, le repli n'a pas besoin de se montrer.
+      ".ct-habits > summary{cursor:pointer;min-height:44px;display:flex;align-items:center;justify-content:space-between;list-style:none;color:var(--accent);font-size:14px;font-weight:550}",
+      ".ct-habits > summary::-webkit-details-marker{display:none}.ct-habits > summary::after{content:'+';font-size:19px;font-weight:400}.ct-habits[open] > summary::after{content:'\u2212'}",
+      "@media(min-width:761px){.ct-habits[open] > summary{display:none}}",
       ".ct-couches > span{font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;",
       "  color:var(--muted,#6a7583);font-weight:600;margin-right:4px;min-width:5.5em}",
       ".ct-couches .chip{font-weight:600;height:var(--ct-h1);display:inline-flex;",
@@ -2528,6 +2535,12 @@
     // Luxembourg, la rangée disparaît donc de l'autre côté de la frontière.
     var nPoints = ((window.ECOLES || {}).points || []).length;
     if (poiPossible() && nPoints) {
+      // Ces deux rangées habillent la carte sans changer ce qu'elle mesure. Au
+      // téléphone elles la repoussaient d'un écran : elles s'y replient, sauf
+      // si l'une d'elles est en service.
+      var sert = fond !== "clair" || POI.some(function (p) { return poi[p[0]]; });
+      h += '<details class="ct-habits"' + (sert || habits || !window.matchMedia("(max-width:760px)").matches ? " open" : "") +
+        "><summary>Écoles, crèches et fond de carte</summary>";
       h += '<div class="ct-couches"><span>Afficher</span>';
       POI.forEach(function (p) {
         h += '<button class="chip' + (poi[p[0]] ? " actif" : "") + '" data-poi="' + p[0] +
@@ -2555,6 +2568,7 @@
       if (fond !== "clair") notes.push("Sur ce fond, les couleurs de l'indicateur deviennent presque " +
         "transparentes pour laisser voir le terrain.");
       if (notes.length) h += '<p class="hint" style="margin:8px 0 0">' + notes.join(" ") + "</p>";
+      h += "</details>";
     }
     h += "</div>";
 
@@ -2750,6 +2764,8 @@
   var dernierPays = "fr";
 
   function brancherCouches(k) {
+    var rep = k.querySelector(".ct-habits");
+    if (rep) rep.addEventListener("toggle", function () { habits = rep.open; });
     k.querySelectorAll("button[data-couche]").forEach(function (b) {
       b.addEventListener("click", function () { changerCouche(b.dataset.couche); });
     });

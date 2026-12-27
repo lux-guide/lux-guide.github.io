@@ -283,9 +283,8 @@
   function ecrire(p) {
     p.innerHTML =
       "<h1>Où jouer avec les enfants</h1>" +
-      '<p class="lead">Un lieu qui ferme ses trampolines aux moins de 6 ans ne sert à rien ' +
-      "avec un enfant de 4 ans : choisissez l'âge, la liste et la carte ne gardent que ceux " +
-      "qui l'accueillent vraiment.</p>" +
+      '<p class="lead">Choisissez l\'âge : la liste et la carte ne gardent que les lieux qui ' +
+      "accueillent vraiment votre enfant.</p>" +
       '<div class="card">' +
       '<label for="jx-tranches">L\'âge de l\'enfant</label>' +
       '<div class="chips" id="jx-tranches">' + chips() + "</div>" +

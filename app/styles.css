@@ -141,7 +141,22 @@ p { color: var(--text-2); }
    Aucune largeur de texte ne se declare ailleurs dans la feuille. La seule
    exception est le hero, ou le titre et sa phrase sont composes court
    par-dessus une photographie : c'est une composition, pas un paragraphe. */
-.lead { color: var(--muted); font-size: 17.5px; margin: 0 0 30px; }
+.lead { color: var(--muted); font-size: 17.5px; margin: 0 0 26px; }
+
+/* Un repli : la méthode, les limites, le cas particulier. Ce que l'écran sait
+   dire mais que l'on n'a pas besoin de lire avant d'agir. */
+.repli { margin: 12px 0; background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-s); }
+.repli > summary {
+  display: flex; align-items: center; justify-content: space-between; gap: 14px;
+  min-height: 48px; padding: 10px 18px; cursor: pointer; list-style: none;
+  font-size: 14.5px; font-weight: 550; line-height: 1.4; color: var(--text); border-radius: var(--r-s);
+}
+.repli > summary::-webkit-details-marker { display: none; }
+.repli > summary::after { content: "+"; flex: none; color: var(--accent); font-size: 20px; font-weight: 400; line-height: 1; transition: transform .18s; }
+.repli[open] > summary::after { transform: rotate(45deg); }
+.repli > summary:hover { color: var(--accent); }
+.repli-corps { padding: 0 18px 14px; }
+.repli-corps p { margin: 0 0 10px; font-size: 14.5px; line-height: 1.6; }
 
 /* Apparition au defilement */
 .reveal { opacity: 0; transform: translateY(16px); }
@@ -198,7 +213,8 @@ p { color: var(--text-2); }
 /* ---------- Boutons ---------- */
 
 .btn {
-  display: inline-flex; align-items: center; gap: 9px;
+  /* Centre : sans cela, un bouton etire sur la largeur gardait son texte a gauche. */
+  display: inline-flex; align-items: center; justify-content: center; gap: 9px;
   background: var(--accent); color: var(--surface); border: 1px solid transparent;
   padding: 12px 21px; border-radius: 12px; cursor: pointer;
   font: inherit; font-size: 15px; font-weight: 550;
@@ -556,18 +572,53 @@ details.e-autres summary { cursor: pointer; color: var(--accent); font-weight: 6
 
 /* ---------- Frise ---------- */
 
-.tl { position: relative; margin: 34px 0 0 12px; padding-left: 34px; }
-.tl::before { content: ""; position: absolute; left: 0; top: 8px; bottom: 8px; width: 2px; background: linear-gradient(var(--accent), var(--accent-2) 60%, transparent); border-radius: 2px; }
-.tl .step { position: relative; padding-bottom: 38px; }
-.tl .step::before {
-  content: ""; position: absolute; left: -41px; top: 5px;
-  width: 16px; height: 16px; border-radius: 50%;
-  background: var(--surface); border: 3px solid var(--accent);
-  box-shadow: 0 0 0 5px color-mix(in srgb, var(--accent) 12%, transparent);
+/* Une phase est un bloc que l'on ouvre : son nom, son compte et sa barre se
+   lisent ferme, ses etapes une fois ouvert. */
+.tl { display: grid; gap: 10px; }
+.tl .step { background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-m); box-shadow: var(--ombre-s); }
+.tl .step > summary {
+  display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 0 14px;
+  padding: 15px 20px 16px; cursor: pointer; list-style: none; border-radius: var(--r-m);
 }
-.tl h3 { margin: 0 0 11px; font-size: 19px; font-family: var(--serif); font-weight: 400; letter-spacing: -.2px; }
-.tl ul { margin: 0; padding-left: 21px; }
-.tl li { margin: 7px 0; color: var(--text-2); }
+.tl .step > summary::-webkit-details-marker { display: none; }
+/* Le rond : vide, entame, ou coche quand la phase est finie. */
+.tl .step > summary::before {
+  content: ""; width: 24px; height: 24px; border-radius: 50%;
+  display: grid; place-items: center; font-size: 14px; font-weight: 700; line-height: 1;
+  border: 2px solid var(--border-fort); color: var(--surface);
+}
+.tl .step.entame > summary::before { border-color: var(--accent); background: linear-gradient(90deg, var(--accent) 50%, transparent 50%); }
+.tl .step.fini > summary::before { content: "✓"; border-color: var(--ok); background: var(--ok); }
+.tl .step h2 { margin: 0; font-size: 21px; line-height: 1.2; }
+.tl .step > summary:hover h2 { color: var(--accent); }
+.tl .step .tl-barre { grid-column: 2 / -1; margin-top: 9px; }
+.tl .step.fini .tl-barre i { background: var(--ok); }
+.tl .step[open] > summary { border-bottom: 1px solid var(--border); border-radius: var(--r-m) var(--r-m) 0 0; }
+.tl ul { margin: 0; }
+.tl li { color: var(--text-2); }
+.tl-barre { display: block; height: 6px; border-radius: 99px; overflow: hidden; background: color-mix(in srgb, var(--border-fort) 55%, var(--surface)); }
+.tl-barre i { display: block; height: 100%; border-radius: 99px; background: var(--accent); transition: width .25s; }
+.tl-avance { padding: 18px 20px; }
+.tl-total { margin: 0 0 10px; font-size: 16px; color: var(--text-2); }
+.tl-total b { font-family: var(--serif); font-weight: 400; font-size: 38px; line-height: 1; color: var(--accent); margin-right: 3px; font-variant-numeric: tabular-nums; }
+.tl-commande { display: flex; justify-content: flex-end; }
+
+/* La chaine des premieres demarches : trois etapes numerotees et reliees. */
+.chaine { list-style: none; counter-reset: chaine; margin: 0 0 18px; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.chaine li {
+  counter-increment: chaine; position: relative; padding: 0 12px 0 40px; min-height: 28px;
+  font-size: 14px; line-height: 1.45; color: var(--text-2);
+}
+.chaine li::before {
+  content: counter(chaine); position: absolute; left: 0; top: 0; width: 28px; height: 28px; border-radius: 50%;
+  display: grid; place-items: center; background: var(--accent-soft); color: var(--accent); font-size: 14px; font-weight: 650;
+}
+.chaine b { display: block; color: var(--text); font-weight: 600; }
+@media (max-width: 640px) {
+  .chaine { grid-template-columns: 1fr; gap: 14px; }
+  .chaine li:not(:last-child)::after { content: ""; position: absolute; left: 13px; top: 32px; bottom: -10px; width: 2px; background: var(--border-fort); }
+  .tl .step > summary { padding: 13px 16px 15px; }
+}
 
 /* ---------- Detail de fiche ---------- */
 
@@ -673,14 +724,13 @@ details.e-autres summary { cursor: pointer; color: var(--accent); font-weight: 6
 
 /* ---------- Parcours personnalise ---------- */
 
-.tl-bandeau { margin: 0 0 26px; }
-.tl-compte {
-  font-size: 11.5px; font-weight: 620; color: var(--accent);
-  background: var(--accent-soft); border-radius: 999px; padding: 3px 10px;
-  vertical-align: 3px; margin-left: 8px; letter-spacing: .4px;
-}
-.tl ul.tl-items { list-style: none; padding-left: 0; }
-.tl-item { display: flex; align-items: flex-start; gap: 11px; margin: 9px 0; }
+.tl-bandeau { margin: 14px 0 0; font-size: 14px; line-height: 1.6; }
+.tl-bandeau button { margin: 8px 0 0; display: flex; }
+.tl-compte { font-size: 13px; font-weight: 600; color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.tl .fini .tl-compte { color: var(--ok); }
+.tl ul.tl-items { list-style: none; padding: 4px 20px 8px; }
+.tl-item { display: flex; align-items: flex-start; gap: 11px; padding: 10px 0; }
+.tl-item + .tl-item { border-top: 1px solid var(--border); }
 .tl-case { display: inline-flex; flex: none; cursor: pointer; margin-top: 1px; }
 .tl-item input[type="checkbox"] {
   width: 17px; height: 17px; margin: 2px 0 0; flex: none; accent-color: var(--accent); cursor: pointer;
@@ -889,8 +939,6 @@ body.rail-ouvert .onglets-internes { z-index: 4; }
 .ask .chip {
   max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
 }
-.tl-cta { margin-top: 12px; }
-
 /* ---------- FAQ ---------- */
 
 h2.faq-groupe { margin: 40px 0 12px; font-size: clamp(20px, 2.4vw, 26px); }
@@ -978,6 +1026,21 @@ table.mrh-table td.num { text-align: center; font-size: 13px; }
 }
 .vert-carte { display: flex; flex-direction: column; }
 .vert-carte p { flex: 1; }
+/* Le reel en large et en plein, les demonstrations en retrait et en pointille. */
+.vert-reelle { border: 1.5px solid color-mix(in srgb, var(--ok) 50%, var(--border)); padding: 24px 26px; }
+.vert-reelle h3 { font-family: var(--serif); font-weight: 400; font-size: 28px; line-height: 1.15; }
+.vert-reelle p { font-size: 15.5px; color: var(--text-2); }
+.vert-reelle .vert-quoi { font-size: 13px; }
+.vert-entrer { align-self: flex-start; margin-top: 16px; }
+.vert-titre-demo { margin: 34px 0 4px; font-size: 22px; }
+#ctr-verticales .grid { grid-template-columns: repeat(auto-fit, minmax(255px, 1fr)); }
+.vert-dit-demo { margin: 0 0 14px; font-size: 14.5px; color: var(--muted); }
+.vert-demo { border-style: dashed; border-color: var(--border-fort); box-shadow: none; background: transparent; }
+#ctr-registres { margin-top: 22px; }
+@media (max-width: 640px) {
+  .vert-reelle { padding: 18px 18px 20px; }
+  .vert-entrer { align-self: stretch; }
+}
 
 /* ---------- Commande du tableau ---------- */
 /* Volontairement different d'une conversation : l'application n'a qu'un seul
@@ -1192,7 +1255,7 @@ tr.sm-score td { background: var(--surface-2); border-top: 2px solid var(--borde
 }
 #mrh-methode h3 { margin-top: 22px; }
 #mrh-methode p { font-size: 14.5px; line-height: 1.7; }
-.lead .badge { margin-right: 8px; }
+.lead .badge { margin: 4px 8px 0 0; }
 
 /* ---------- Carte : comparaison d'adresses ---------- */
 
@@ -1308,6 +1371,8 @@ mark.surligne.pulse { animation: surlign 1.5s ease-out; }
   .row { flex-direction: column; align-items: stretch; }
   .row > div { width: 100%; }
   .card { padding: 16px; }
+  .lead { font-size: 16px; line-height: 1.5; margin-bottom: 20px; }
+  .repli > summary, .repli-corps { padding-left: 16px; padding-right: 16px; }
   .sous-onglets button { padding: 8px 14px; font-size: 13.5px; }
   .biens-grille { grid-template-columns: 1fr; }
   .vgrid { grid-template-columns: 1fr; }
@@ -1323,7 +1388,13 @@ mark.surligne.pulse { animation: surlign 1.5s ease-out; }
 }
 
 @media (max-width: 460px) {
-  .kpis { grid-template-columns: 1fr; }
+  /* Le chiffre principal sur toute la largeur, les autres par deux. */
+  .kpis { gap: 8px; margin: 18px 0; }
+  .kpi { padding: 12px 14px; border-radius: var(--r-s); }
+  .kpi .k { letter-spacing: .3px; line-height: 1.35; }
+  .kpi .v { font-size: 23px; margin-top: 4px; }
+  .kpi.hl { grid-column: 1 / -1; padding: 16px 18px; }
+  .kpi.hl .v { font-size: 46px; line-height: 1; margin-top: 6px; }
   .ask-titre { font-size: 24px; }
   .hero h1 { font-size: 34px; }
   .sin-item summary { padding: 12px 13px; }
@@ -1474,9 +1545,9 @@ tr.lo-section td span { position: sticky; left: 12px; display: inline-block; }
   .bien { min-height: 52px; padding: 12px; }
   .bien input[type="checkbox"] { width: 22px; height: 22px; margin-top: 1px; }
 
-  .tl-item { margin: 2px 0; }
+  .tl-item { padding: 6px 0; align-items: center; }
   /* La case garde sa taille, c'est son entourage qui devient prenable */
-  .tl-case { min-width: 44px; min-height: 44px; align-items: center; justify-content: center; margin: -10px 0 -10px -10px; }
+  .tl-case { min-width: 44px; min-height: 44px; align-items: center; justify-content: center; margin: 0 -4px 0 -10px; }
   .tl-item input[type="checkbox"] { width: 24px; height: 24px; margin: 0; }
   .tl-lien, .tl-item span { min-height: 40px; display: flex; align-items: center; }
 

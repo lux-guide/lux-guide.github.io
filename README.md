@@ -1390,6 +1390,8 @@ lux_guide/
     entete.css          son apparence
     palette.js          la recherche de tout le site, Ctrl+K
     accueil.css         le premier écran de l'accueil
+    accueil.js          la carte du pays : dessin, étiquette, recherche d'une commune
+    carte_accueil.js    ses contours et ses temps de trajet, fabriqués par _outils/carte_accueil.js
     chemins.js          Par où commencer : cinq situations sur l'accueil, chacune son chemin de quelques étapes
     visuels.js          un dessin par outil, pour les tuiles de l'accueil
     visuels.css         leurs couleurs et la grille des familles
@@ -1451,13 +1453,13 @@ Ces paramètres sont modifiables dans l'onglet Administration, sans toucher au c
 
 ## L'accueil : un premier écran, puis les outils dessinés
 
-Deux grands blocs se suivaient en haut de l'accueil, la recherche puis la photo, et le titre du site arrivait en second. Ils n'en font plus qu'un : la photo porte le titre, la recherche, les questions rapides, les chiffres et deux portes d'entrée. Le voile sombre part de la gauche, où est le texte, et laisse la ville lisible à droite. Ces règles sont dans `app/accueil.css`.
+Le premier écran ne montre plus de photo. À gauche le titre, la recherche et quelques mots à toucher ; à droite la carte du pays, cent communes colorées selon leur temps de trajet vers la capitale en transport public, chacune menant à sa page `communes/`. La carte est dessinée par `app/accueil.js` depuis `app/carte_accueil.js` (25 Ko, fabriqué par `_outils/carte_accueil.js`), sans charger la base des communes. Elle ne prend aucun arrêt de tabulation : deux liens dessous mènent à la liste et à « Trouver ma commune ».
 
 La barre de recherche de l'accueil propose aussi les communes, celles de l'autre côté de la frontière et les outils, sous la saisie, à la place des questions d'exemple. Elle les demande à la recherche universelle (`window.PALETTE.lieux`), avec le même classement que Ctrl+K ; les bases ne se chargent qu'à la première saisie. Entrée ouvre la commune quand son nom est tapé en entier, et pose la question à l'assistant dans tous les autres cas.
 
 Les tuiles des outils portaient les photos de catégorie : neuf photos pour douze outils, le même sapin deux fois dans une rangée, une cascade pour l'épargne. Aucune ne disait ce que fait l'outil. Chaque outil a maintenant son dessin, une miniature de ce qu'il affiche (`app/visuels.js`, `app/visuels.css`), coloré par les variables du thème pour suivre le clair et le sombre. Le contour du pays vient de `lignes/lu_polygon.json`, simplifié et figé dans le fichier. La grille ne laisse plus de tuile seule sur une ligne, et « Où jouer avec les enfants », absent de l'accueil, a sa tuile. Son compte de lieux est écrit en dur dans `rendreSections` : à mettre à jour avec `app/jeux.js`.
 
-Les photos restent là où elles ont du sens : le premier écran et le bandeau d'une fiche ouverte.
+Dans chaque famille, un outil est montré en grand et les autres en liste. Les photos restent dans le bandeau d'une fiche ouverte.
 
 ## Par où commencer
 

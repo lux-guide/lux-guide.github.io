@@ -612,6 +612,8 @@
     if (!z) return;
     var res = classement();
     dernier = res;
+    var f = $("#tr-flottant");
+    if (f) f.hidden = true;
     if (!res.actifs.length) {
       z.innerHTML = '<div class="notice">Donnez au moins un poids à un critère : sans cela, les cent communes se valent.</div>';
       return;
@@ -645,6 +647,7 @@
         : "Aucune commune dont le chiffre est publié ne tient sous ce budget" + (loin ? " et dans ce temps de trajet. Relevez l'un des deux" : ". Relevez-le") + ", ou décochez « écarter ».") + "</div>";
     }
     h += '</div><div class="tr-carte-fig">' + carte(res) + "</div>" + cles() + "</div>";
+    if (gardees.length) h += '<p class="hint tr-mode">Touchez une commune pour voir sa note, critère par critère, avec le chiffre qui la porte.</p>';
     h += '<ol class="tr-liste">';
     gardees.slice(0, toutes ? gardees.length : MONTRES).forEach(function (l, i) { h += ligne(l, i + 1, res); });
     h += "</ol>";
@@ -653,6 +656,13 @@
     }
     h += "</div>";
     z.innerHTML = h;
+    // Au téléphone le classement est sous un long formulaire : un bandeau collé
+    // en bas dit la première commune à chaque réglage, et y mène.
+    if (f && gardees.length) {
+      f.hidden = false;
+      f.innerHTML = "<span>" + gardees.length + (gardees.length > 1 ? " communes, en tête" : " commune") + "</span><b>" + esc(gardees[0].c.nom) +
+        '</b><button type="button" class="tr-voir" id="tr-voir">Voir</button>';
+    }
   }
 
   // « À moins de X minutes de mon lieu de travail » : un filtre, à côté du
@@ -759,11 +769,9 @@
     if (!p) return;
     p.innerHTML =
       "<h1>Trouver ma commune</h1>" +
-      '<p class="lead">Cent communes, et personne ne les connaît toutes en arrivant. Dites ce que vous cherchez, ' +
-      "où vous travaillez et ce qui compte pour vous : le pays se colore, et les communes se classent de la plus " +
-      "adaptée à la moins adaptée. Chaque note se déplie, critère par critère, avec le chiffre qui la porte.</p>" +
+      '<p class="lead">Dites ce que vous cherchez et ce qui compte : les cent communes se classent de la plus adaptée à la moins adaptée.</p>' +
       '<div data-sel-barre="trouver" hidden></div>' +
-      '<div class="tr-corps"><div id="tr-form">' + formulaire() + '</div><div id="tr-resultat"></div></div>' +
+      '<div class="tr-corps"><div class="tr-gauche"><div id="tr-form">' + formulaire() + '</div><div class="tr-flottant" id="tr-flottant" hidden></div></div><div id="tr-resultat"></div></div>' +
       '<div class="notice small tr-methode"><strong>Comment la note est calculée.</strong> Chaque critère range les communes ' +
       "de 0 à 100 selon leur rang, la mieux placée à 100. La note est la moyenne de vos critères, pondérée : « un plus » compte " +
       "une fois, « important » deux, « essentiel » trois. Une commune sans chiffre pour un critère y reçoit 50, et sa ligne le dit. " +
@@ -842,6 +850,11 @@
         etat = { projet: "louer", budget: 0, ecarter: true, travail: "Luxembourg", travail2: "", tmax: 0, teinte: "note",
                  poids: { cout: 3, travail: 2, classes: 0, enfants: 0, calme: 0, ville: 0, international: 0, maisons: 0, emploi: 0 } };
         ouverte = null; toutes = false; redessinerFormulaire(); resultat(); return;
+      }
+      if (t.id === "tr-voir") {
+        var rz = $("#tr-resultat");
+        if (rz && rz.scrollIntoView) rz.scrollIntoView({ block: "start", behavior: "smooth" });
+        return;
       }
       if (t.id === "tr-plus") { toutes = !toutes; resultat(); return; }
       if (t.dataset.aller) { aller(t.dataset.aller); return; }
@@ -1029,7 +1042,13 @@
       "#tr-plus{justify-self:start;margin-top:4px}",
       ".tr-methode{margin-top:30px}",
       ".tr-tete:focus-visible,.tr-lien:focus-visible,.tr-teinte button:focus-visible,.tr-segments button:focus-visible,.tr-poids-choix button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}",
-      "@media (max-width:1100px){.tr-corps{grid-template-columns:1fr}}",
+      ".tr-gauche{min-width:0}.tr-mode{margin:18px 0 10px}",
+      ".tr-flottant{display:none}.tr-voir:focus-visible{outline:2px solid var(--accent);outline-offset:2px}",
+      "@media (max-width:1100px){.tr-corps{grid-template-columns:1fr}" +
+        ".tr-flottant:not([hidden]){display:flex;align-items:center;gap:10px;position:sticky;bottom:calc(var(--h-bas,0px) + env(safe-area-inset-bottom) + 10px);z-index:5;margin:14px 74px 0 0;padding:8px 8px 8px 16px;border:1px solid var(--border-fort);border-radius:14px;background:var(--surface);box-shadow:var(--ombre-m)}" +
+        ".tr-flottant span{flex:none;font-size:13px;line-height:1.3;color:var(--muted)}.tr-flottant b{flex:1;min-width:0;font-family:var(--serif);font-size:20px;font-weight:400;line-height:1.1;color:var(--accent);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}" +
+        ".tr-voir{flex:none;min-height:44px;padding:0 16px;border:1px solid var(--border-fort);border-radius:10px;background:var(--surface-2);color:var(--text);font:inherit;font-size:13.5px;cursor:pointer}}",
+      "@media (max-width:879px){.tr-flottant:not([hidden]){margin-right:0}}",
       "@media (max-width:640px){.tr-carte-bloc{grid-template-columns:1fr;grid-template-areas:\"texte\" \"carte\" \"cles\";grid-template-rows:auto;padding:20px 18px}.tr-carte-fig{width:100%;max-width:290px;margin:0 auto}.tr-carte-texte h2{font-size:25px}.tr-table td.tr-barre{width:auto}.tr-barre .tr-jauge{display:none}.tr-table th{width:auto}.tr-tete{gap:11px;padding:13px 6px 13px 12px}.tr-rangee{padding-right:8px}.tr-score{width:46px}.tr-score b{font-size:27px}.tr-canton{display:block;white-space:normal}.tr-detail{padding:4px 12px 14px}.tr-actions .btn{flex:1 1 100%;text-align:center}}",
       // Au téléphone le libellé passe au-dessus et les quatre boutons prennent toute la largeur : côte à côte, le nom se coupait en quatre lignes.
       "@media (max-width:520px){.tr-critere{flex-direction:column;align-items:stretch;gap:9px;padding:13px 0}.tr-poids-choix button{flex:1;min-height:44px}.tr-form{padding:20px 18px}.tr-segments button{font-size:13.5px;padding:8px 6px}}",

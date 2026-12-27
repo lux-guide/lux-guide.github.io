@@ -474,14 +474,33 @@
     return '<dl class="bg-imprime">' + l.map(function (x) { return "<div><dt>" + esc(x[0]) + "</dt><dd>" + esc(x[1]) + "</dd></div>"; }).join("") + "</dl>";
   }
 
+  // Avant toute saisie, un budget d'exemple montre ce que l'écran va donner.
+  // Il passe par le même calcul, il est étiqueté sur son propre cadre, et rien
+  // n'en entre dans l'état : personne ne doit le prendre pour le sien.
+  var BRUT_EXEMPLE = 5000;
+  function exemple() {
+    var c = communeDe(etat.commune), r = calculer({ brut1: String(BRUT_EXEMPLE), commune: loyerPublie(c) === null ? "Luxembourg" : etat.commune });
+    if (!r || !r.salaire || r.origineLoyer !== "annonce") return "";
+    var l = [["brut", "Salaire brut inventé", r.brut, 0, r.brut, ""],
+      ["retenue", "Cotisations et impôt", r.brut - r.net, r.net, r.brut, "- "],
+      ["net", "Net sur la paie", r.net, 0, r.net, ""],
+      ["loyer", "Loyer moyen annoncé à " + r.commune, r.loyer, r.net - r.loyer, r.net, "- "],
+      ["reste", "Reste avant les autres dépenses", r.net - r.loyer, 0, r.net - r.loyer, ""]];
+    return '<div class="bg-exemple"><p class="bg-exemple-tete"><b>Exemple</b> Ce n\'est pas votre budget : un salaire inventé, une seule paie, classe 1, règles de ' + r.annee + ".</p><dl>" +
+      l.map(function (x) {
+        var g = Math.max(0, x[3]) / r.brut * 100, w = Math.max(0.6, (x[4] - Math.max(0, x[3])) / r.brut * 100);
+        return '<div class="ex-' + x[0] + '"><dt>' + esc(x[1]) + "</dt><dd>" + x[5] + eur(x[2]) + '<i aria-hidden="true"><span style="left:' + g.toFixed(1) + "%;width:" + w.toFixed(1) + '%"></span></i></dd></div>';
+      }).join("") + "</dl></div>";
+  }
+
   function resultat() {
     var z = $("#bg-resultat"), f = $("#bg-flottant");
     if (!z) return;
     var tout = assembler(), sal = tout ? tout.sal : null;
     if (!sal) {
       z.innerHTML = '<div class="card bg-vide"><h2>Ce qui reste en fin de mois</h2>' +
-        "<p>Saisissez votre salaire brut mensuel : le net, le loyer de la commune et le reste à vivre s'affichent ici, étape par étape.</p>" +
-        '<div class="bg-fantome" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div></div>';
+        "<p>Saisissez votre salaire brut mensuel : votre résultat remplace l'exemple ci-dessous.</p>" +
+        exemple() + '<p class="bg-actions"><button type="button" class="btn petit" id="bg-saisir">Saisir mon salaire</button></p></div>';
       if (f) f.hidden = true;
       return;
     }
@@ -714,14 +733,13 @@
     if (!p) return;
     p.innerHTML =
       "<h1>" + TITRE + "</h1>" +
-      '<p class="lead">Avec ce salaire brut, dans cette commune, que reste-t-il en fin de mois ? Le net sort du même calcul que le simulateur, ' +
-      "le loyer est celui des annonces de la commune quand il est publié, et tout le reste est ce que vous saisissez.</p>" +
+      '<p class="lead">Votre salaire brut, votre commune : voyez ce qui reste en fin de mois.</p>' +
       '<div data-annee="choix"></div>' +
       '<div data-sel-barre="budget" hidden></div>' +
       '<div class="bg-corps"><div class="bg-gauche"><div id="bg-form">' + formulaire() + "</div>" +
       '<div class="bg-flottant" id="bg-flottant" hidden></div></div><div id="bg-resultat"></div></div>' +
       '<div class="notice small bg-methode"><strong>D\'où vient chaque chiffre.</strong>' +
-      "<ul><li><b>Calculé sur des barèmes officiels :</b> les cotisations, l'impôt et les crédits d'impôt, donc le net. " +
+      "<ul><li><b>Calculé sur des barèmes officiels :</b> les cotisations, l'impôt et les crédits d'impôt, donc le net, avec le même calcul que le simulateur. " +
       "Barème de l'impôt et paramètres sociaux de l'année choisie en haut de page, forfaits pour frais et dépenses spéciales, sans le régime des impatriés. " +
       "C'est la retenue à la source sur ce salaire, un ordre de grandeur et non une fiche de paie.</li>" +
       "<li><b>Une moyenne d'annonces :</b> le loyer proposé, quand vous n'en saisissez pas. " + esc(ind.source) +
@@ -802,6 +820,7 @@
         if (onglet) onglet.click();
         return;
       }
+      if (t.id === "bg-saisir") { var premier = $("#bg-brut1"); if (premier) premier.focus(); return; }
       if (t.id === "bg-imprimer") { window.print(); return; }
       if (t.id === "bg-voir") {
         var r = $("#bg-resultat");
@@ -911,11 +930,17 @@
       ".bg-euro{position:relative;flex:none;width:132px}.bg-euro input{padding-right:30px;text-align:right;font-variant-numeric:tabular-nums}",
       ".bg-euro em{position:absolute;right:12px;top:50%;transform:translateY(-50%);font-style:normal;color:var(--muted);pointer-events:none}",
       ".bg-actions{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}",
+      ".bg-vide .bg-actions{margin-top:16px}",
       "#panel-budget .bg-actions .btn,#panel-budget .bg-actions .chip{min-height:44px}",
       // Le résultat.
       ".bg-vide h2{margin:0 0 8px;font-size:26px}.bg-vide p{margin:0;color:var(--muted)}",
-      ".bg-fantome{display:grid;gap:10px;margin-top:22px}.bg-fantome i{display:block;height:12px;border-radius:4px;background:var(--surface-2)}",
-      ".bg-fantome i:nth-child(1){width:100%}.bg-fantome i:nth-child(2){width:24%;margin-left:76%}.bg-fantome i:nth-child(3){width:76%}.bg-fantome i:nth-child(4){width:34%;margin-left:42%}.bg-fantome i:nth-child(5){width:42%;background:var(--accent-soft)}",
+      // L'exemple : cadre en pointillé et chiffres au corps du texte, pour ne jamais ressembler au vrai résultat.
+      ".bg-exemple{margin-top:20px;padding:16px 18px 8px;border:1.5px dashed var(--border-fort);border-radius:var(--r-s);background:var(--surface-2)}",
+      ".bg-vide .bg-exemple-tete{font-size:13.5px;line-height:1.5;color:var(--text-2)}.bg-exemple-tete b{display:inline-block;margin-right:6px;padding:2px 9px;border-radius:999px;background:var(--warn-soft);color:var(--warn);font-size:12px;font-weight:650;border:1px solid color-mix(in srgb,var(--warn) 34%,var(--border))}",
+      ".bg-exemple dl{margin:8px 0 0}.bg-exemple dl div{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;padding:9px 0 21px;border-top:1px solid var(--border)}.bg-exemple dl div:first-child{border-top:0}",
+      ".bg-exemple dt{font-size:14px;line-height:1.35;color:var(--text-2)}.bg-exemple dd{margin:0;font-size:14.5px;font-weight:600;color:var(--text-2);font-variant-numeric:tabular-nums;white-space:nowrap}",
+      ".bg-exemple dl i{position:absolute;left:0;right:0;bottom:9px;height:7px;border-radius:4px;background:var(--surface)}.bg-exemple dl i span{position:absolute;top:0;bottom:0;border-radius:4px;background:var(--bg-brut);opacity:.75}",
+      ".bg-exemple .ex-retenue i span{background:var(--bg-retenue)}.bg-exemple .ex-net i span,.bg-exemple .ex-reste i span{background:var(--bg-total)}.bg-exemple .ex-loyer i span{background:var(--bg-loyer)}.bg-exemple .ex-reste dt,.bg-exemple .ex-reste dd{font-weight:600;color:var(--text)}",
       ".bg-sur{margin:0;font-size:var(--micro);text-transform:uppercase;letter-spacing:1px;font-weight:600;color:var(--muted)}",
       ".bg-grand{margin:6px 0 0;font-family:var(--serif);font-size:74px;line-height:1;color:var(--accent);font-variant-numeric:tabular-nums;letter-spacing:-.5px}",
       ".bg-grand.neg{color:var(--warn)}",
@@ -968,9 +993,11 @@
       // Sous 1100 pixels le résultat passe sous le formulaire : un bandeau garde le reste à vivre à l'écran pendant la saisie. Sa marge droite laisse la place du bouton de l'assistant, fixé dans le même coin.
       ".bg-flottant{display:none}",
       "@media (max-width:1100px){.bg-corps{grid-template-columns:1fr}" +
-        ".bg-flottant:not([hidden]){display:flex;align-items:center;gap:10px;position:sticky;bottom:10px;z-index:5;margin:14px 74px 0 0;padding:8px 8px 8px 16px;border:1px solid var(--border-fort);border-radius:14px;background:var(--surface);box-shadow:var(--ombre-m)}" +
+        ".bg-flottant:not([hidden]){display:flex;align-items:center;gap:10px;position:sticky;bottom:calc(var(--h-bas,0px) + env(safe-area-inset-bottom) + 10px);z-index:5;margin:14px 74px 0 0;padding:8px 8px 8px 16px;border:1px solid var(--border-fort);border-radius:14px;background:var(--surface);box-shadow:var(--ombre-m)}" +
         ".bg-flottant span{flex:1;min-width:0;font-size:13px;line-height:1.3;color:var(--muted)}.bg-flottant b{font-family:var(--serif);font-size:26px;font-weight:400;line-height:1;color:var(--accent);font-variant-numeric:tabular-nums;white-space:nowrap}.bg-flottant b.neg{color:var(--warn)}" +
         ".bg-voir{flex:none;min-height:44px;padding:0 14px;border:1px solid var(--border-fort);border-radius:10px;background:var(--surface-2);color:var(--text);font:inherit;font-size:13.5px;cursor:pointer}}",
+      // Avec la barre de menu du bas (879 pixels et moins), le bouton rond de l'assistant n'existe plus : le bandeau reprend toute la largeur.
+      "@media (max-width:879px){.bg-flottant:not([hidden]){margin-right:0}}",
       "@media (max-width:760px){.bg-comp-grille{grid-template-columns:1fr}}",
       // Au téléphone la piste passe sous le libellé et le montant : sur une seule rangée elle n'aurait plus que 60 pixels.
       "@media (max-width:640px){.bg-pas{grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;padding:10px 0}.bg-mt{grid-column:2;grid-row:1}.bg-piste{grid-column:1 / -1;grid-row:2}" +
