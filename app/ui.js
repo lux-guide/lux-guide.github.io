@@ -3229,8 +3229,12 @@
   function repondreBulle(texte, sources, chips, apres) {
     var grp = ++chipsGroupe;
     logsActifs().forEach(function (log) {
-      garnir(bulleDans(log, String(texte), "bot"), sources, chips, grp);
-      log.scrollTop = log.scrollHeight;
+      var m = bulleDans(log, String(texte), "bot");
+      garnir(m, sources, chips, grp);
+      // On lit une reponse par le debut : la question posee reste en haut, au
+      // lieu de descendre jusqu'aux liens.
+      var q = m.previousElementSibling || m;
+      log.scrollTop += q.getBoundingClientRect().top - log.getBoundingClientRect().top - 12;
     });
     annoncer(texte);
     if (apres) apres();
