@@ -34,8 +34,15 @@ var ATTENDU = {
   "J'ai perdu mon portefeuille": "papiers",
   "Comment divorcer ?": "separation",
   "Un proche est décédé, que faut-il faire ?": "deces",
-  "C'est quoi la carte bleue européenne ?": null,
-  "Mon diplôme est-il reconnu au Luxembourg ?": null,
+  "C'est quoi la carte bleue européenne ?": "titre_sejour",
+  "Je suis marocain, comment avoir un titre de séjour ?": "titre_sejour",
+  "Puis-je faire venir ma femme ?": "titre_sejour",
+  "Puis-je changer d'employeur avec mon titre de séjour ?": "titre_sejour",
+  "Mon visa expire, que faire ?": "titre_sejour",
+  "Mon diplôme est-il reconnu au Luxembourg ?": "emploi",
+  "Mon patron ne me paie pas mon salaire": "contrat_travail",
+  "Mon entreprise a fait faillite": "contrat_travail",
+  "Ma pension est-elle imposée si je pars au Portugal ?": null,
   "Comment obtenir une carte d'invalidité ?": null
 };
 var w = { location: { hostname: "x" } }; w.window = w;

@@ -1501,7 +1501,7 @@
   // et dans un theme, ce qui se fait d'abord vient d'abord. Une fiche absente
   // de la liste se range a la fin de son theme, sans disparaitre.
   var ORDRE_FICHES = [
-    ["Administratif", ["arrivee", "administration", "luxtrust", "papiers", "vote", "nationalite", "quitter"]],
+    ["Administratif", ["arrivee", "titre_sejour", "administration", "luxtrust", "papiers", "vote", "nationalite", "quitter"]],
     ["Logement", ["choisir_commune", "recherche_logement", "bail", "lire_adresse", "demenager", "emmenagement", "assurance_habitation", "energie", "logement_abordable", "achat"]],
     ["Travail", ["emploi", "contrat_travail", "conges", "frontalier", "independant", "chomage", "pension"]],
     ["Impots", ["impots_classes", "declaration_impot", "deductions", "interets", "conseil_fiscal", "impatries"]],

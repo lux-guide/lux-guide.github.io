@@ -59,7 +59,7 @@
   var REGLES = [
     { e: "arrivee", id: "commune", t: "Déclarer l'arrivée à la commune", quand: "Dans les 8 jours, ou 3 jours si vous n'êtes pas citoyen de l'Union", d: function (a, o) { return jours(a, o.tiers ? 3 : 8); },
       n: "Avec une pièce d'identité pour chacun. La commune donne le certificat de résidence.", f: ["arrivee", "Les huit premiers jours"], s: S.commune },
-    { e: "arrivee", id: "sejour", t: function (o) { return !o ? "Régler le séjour de plus de trois mois" : o.tiers ? "Demander le titre de séjour" : "Remplir la déclaration d'enregistrement à la commune"; }, quand: "Dans les 90 jours", d: function (a) { return jours(a, 90); },
+    { e: "arrivee", id: "sejour", t: function (o) { return !o ? "Régler le séjour de plus de trois mois" : o.tiers ? "Demander le titre de séjour" : "Remplir la déclaration d'enregistrement à la commune"; }, quand: "Dans les 90 jours. Hors Union : au plus tard 3 mois avant la fin du visa D", d: function (a) { return jours(a, 90); },
       n: "C'est une seconde démarche : la déclaration d'arrivée ne la remplace pas.", f: ["arrivee", "Les huit premiers jours"], s: S.commune },
     { e: "arrivee", id: "chien", si: "chien", t: "Déclarer le chien à la commune", quand: "Dans le mois", d: function (a) { return mois(a, 1); }, n: "Le plus simple est de le faire en même temps que votre arrivée.", f: ["animaux", "Les animaux"], s: S.chien },
     { e: "arrivee", id: "voiture", si: "auto", t: "Immatriculer la voiture au Luxembourg", quand: "Dans les 6 mois de la déclaration d'arrivée", d: function (a) { return mois(a, 6); }, n: "Commencez par l'assurance : l'attestation fait partie du dossier.", f: ["vehicule", "Immatriculer son véhicule"], s: S.voiture },
