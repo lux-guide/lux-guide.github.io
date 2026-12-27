@@ -2192,7 +2192,8 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "daa5829c0bd8"
+   "empreinte": "bf1c1a6b2803",
+   "instable": true
   },
   "https://www.caa.lu/fr/consommateurs/resolution-extrajudiciaire-des-litiges": {
    "depuis": "2026-12-27",
@@ -2202,7 +2203,8 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "d78d5393368a"
+   "empreinte": "efd58b506ac0",
+   "instable": true
   },
   "https://www.caa.lu/uploads/documents/files/Loi_ContratAssurance_1997-07-27_coord_2025-11-25.pdf": {
    "depuis": "2026-12-27",
@@ -2324,7 +2326,9 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "a01f36de3d3d"
+   "empreinte": "814ac756eca1",
+   "instable": true,
+   "relue": "2026-12-27"
   },
   "https://www.inll.lu/": {
    "depuis": "2026-12-27",

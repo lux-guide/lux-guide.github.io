@@ -221,3 +221,6 @@
 {"le":"2026-12-27","type":"ajoutée","u":"https://guichet.public.lu/fr/citoyens/outils.html","ou":["app/ui.js"]}
 {"le":"2026-12-27","type":"ajoutée","u":"https://logement.public.lu/fr/observatoire-habitat.html","ou":["app/ui.js"]}
 {"le":"2026-12-27","type":"passage","u":"","ok":201,"changees":0,"cassees":0,"muettes":0,"inconnues":21}
+{"le":"2026-12-27","type":"changée","u":"https://www.ilr.lu/mediation/","avant":"a01f36de3d3d","apres":"814ac756eca1","modifiee":null}
+{"le":"2026-12-27","type":"passage","u":"","ok":201,"changees":1,"cassees":0,"muettes":0,"inconnues":21}
+{"le":"2026-12-27","type":"relue","u":"https://www.ilr.lu/mediation/"}

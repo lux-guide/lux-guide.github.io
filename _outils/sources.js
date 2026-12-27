@@ -161,6 +161,9 @@ if (args[0] === "--historique") {
         if (r.code === 200) {
           bilan.ok++; delete p.echecs;
           if (p.casseeLe) { delete p.casseeLe; noterEvt("répond de nouveau", u); }
+          // Un texte déjà vu qui revient : deux serveurs, deux versions. Instable aussi.
+          if (r.empreinte && r.empreinte === p.precedente && r.empreinte !== p.empreinte) { p.instable = true; delete p.aRelire; }
+          else if (r.empreinte && p.empreinte && r.empreinte !== p.empreinte) p.precedente = p.empreinte;
           var autre = p.instable ? r.modifiee && p.modifiee && r.modifiee !== p.modifiee : r.empreinte && p.empreinte && r.empreinte !== p.empreinte;
           if (autre) {
             bilan.changees++; p.aRelire = p.aRelire || JOUR;
