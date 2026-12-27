@@ -610,7 +610,7 @@
   // La liste sert a la fois a l'affichage et a l'effacement : rien ne peut
   // etre oublie d'un cote et pas de l'autre.
   var STOCKAGE = [
-    ["luxguide.chat.v1", "Votre profil et la conversation avec l'assistant"],
+    ["luxguide.chat.v1", "Votre profil et les questions posées au guide"],
     ["luxguide.parcours.v1", "Les étapes du parcours que vous avez cochées"],
     ["luxguide.carte.v1", "Les adresses saisies dans l'onglet Comparer des logements"],
     ["luxguide.surmesure.v1", "Les lignes de votre tableau de comparaison"],
@@ -618,8 +618,8 @@
     ["luxguide.params.v1", "Les paramètres de calcul modifiés"],
     ["luxguide.simulateur.v1", "Les montants saisis dans le simulateur"],
     ["luxguide.theme.v1", "Le thème choisi"],
-    ["luxguide.rail.v1", "L'assistant ouvert en panneau ou non"],
-    ["luxguide.rail.largeur.v1", "La largeur du panneau de l'assistant"],
+    ["luxguide.rail.v1", "Le panneau « Poser une question » ouvert ou non"],
+    ["luxguide.rail.largeur.v1", "La largeur du panneau « Poser une question »"],
     ["luxguide.tout.v1", "L'affichage sans filtrage de profil"],
     ["luxguide.trouver.v1", "Vos critères dans l'onglet Trouver ma commune"],
     ["luxguide.budget.v1", "Les montants saisis dans l'onglet Mon budget"],
@@ -642,7 +642,7 @@
   // « session » (disparaît avec l'onglet).
   var STOCKAGE_FAMILLES = [
     ["guide:", "Les cases cochées dans les listes à préparer des fiches", "local"],
-    ["prevoyance.", "Sur la page Épargne et retraite : l'assistant ouvert ou non, sa largeur, son accueil déjà vu", "local"],
+    ["prevoyance.", "Sur la page Épargne et retraite : le panneau de questions ouvert ou non, sa largeur, son accueil déjà vu", "local"],
     ["luxguide.animation.v1:", "Les trajets déjà calculés de la carte animée, gardés le temps de l'onglet", "session"],
     ["luxguide.dossier.rapport", "Le compte rendu d'un import de Mon dossier, gardé le temps d'un rechargement", "session"]
   ];
@@ -1695,7 +1695,7 @@
 
   function boutonAssistant(q, libelle) {
     var c = el("div", "chips");
-    var b = el("button", "chip", libelle || "Poser la question à l'assistant");
+    var b = el("button", "chip", libelle || "Chercher dans le texte des fiches");
     b.addEventListener("click", function () { demanderAssistant(q); });
     c.appendChild(b);
     return c;
@@ -1758,10 +1758,10 @@
       if (!q) return rendreFiches();
       var hits = window.CHAT.rechercher(q, 50);
       rendreFiches(hits.map(function (h) { return h.fiche; }));
-      annoncer(hits.length ? hits.length + (hits.length > 1 ? " fiches trouvées" : " fiche trouvée") : "Aucune fiche trouvée, l'assistant est proposé");
+      annoncer(hits.length ? hits.length + (hits.length > 1 ? " fiches trouvées" : " fiche trouvée") : "Aucune fiche trouvée, une recherche dans leur texte est proposée");
       if (!hits.length) {
         var g = $("#fiches-grid");
-        g.appendChild(boutonAssistant(q, "Poser cette question à l'assistant"));
+        g.appendChild(boutonAssistant(q, "Chercher la réponse dans les fiches"));
       }
     });
     qf.addEventListener("keydown", function (e) {
@@ -1855,7 +1855,7 @@
         if (nl) { direResultats(""); return; }
         g.appendChild(el("p", "muted",
           "Aucune fiche ni question enregistrée ne correspond à ces mots. " +
-          "L'assistant peut chercher autrement, ou dire qu'il ne sait pas."));
+          "Essayez un mot plus simple, ou parcourez les fiches."));
         g.appendChild(boutonAssistant(q));
         direResultats("Aucune fiche trouvée : voir plus bas");
         return;
@@ -1878,7 +1878,7 @@
       // Une vraie question (phrase, point d'interrogation) merite mieux qu'une
       // liste de fiches : proposer aussi l'assistant.
       if (/\?/.test(q) || q.split(/\s+/).length >= 4) {
-        g.appendChild(boutonAssistant(q, "Poser cette question à l'assistant"));
+        g.appendChild(boutonAssistant(q, "Chercher la réponse dans les fiches"));
       }
       activerApparition(g);
     }
@@ -1913,7 +1913,11 @@
 
     // Questions rapides sous la barre, issues des questions frequentes du guide
     var ac = $("#ask-chips");
-    if (ac) window.KB.faq.slice(0, 4).forEach(function (item) {
+    // Une par grand sujet : les quatre premieres de la base parlaient toutes
+    // d'assurance auto, ce que presque personne ne cherche en arrivant.
+    if (ac) ["arrivee", "bail", "impots_classes", "permis"].map(function (id) {
+      return window.KB.faq.filter(function (x) { return x.fiche === id; })[0];
+    }).filter(Boolean).forEach(function (item) {
       var lbl = item.q.length > 46 ? item.q.slice(0, 44).trim() + "…" : item.q;
       var b = el("button", "chip", lbl);
       b.title = item.q;
@@ -1955,8 +1959,8 @@
 
     if (!visibles.length) {
       liste.appendChild(el("p", "muted",
-        "Aucune question enregistrée ne correspond. L'assistant peut chercher dans le corps des fiches."));
-      liste.appendChild(boutonAssistant(filtre, "Poser cette question à l'assistant"));
+        "Aucune question enregistrée ne correspond. La recherche peut porter aussi sur le corps des fiches."));
+      liste.appendChild(boutonAssistant(filtre, "Chercher la réponse dans les fiches"));
       // Fiches qui parlent quand meme du sujet : la recherche ne rend jamais rien de vide.
       var hits = window.CHAT.rechercher(filtre, 4);
       if (hits.length) {
@@ -3221,28 +3225,15 @@
     });
   }
 
-  // Affichage progressif, mot a mot, pour les reponses de l'assistant.
-  function taper(texte, sources, chips, apres) {
+  // Une reponse : la fiche la plus proche, affichee et annoncee d'un coup.
+  function repondreBulle(texte, sources, chips, apres) {
     var grp = ++chipsGroupe;
-    var ms = logsActifs().map(function (log) { return bulleDans(log, "", "bot"); });
-    var mots = String(texte).split(" ");
-    var i = 0;
-    (function pas() {
-      if (i < mots.length) {
-        ms.forEach(function (m) {
-          m.firstChild.nodeValue += (i ? " " : "") + mots[i];
-          var log = m.parentElement;
-          if (log) log.scrollTop = log.scrollHeight;
-        });
-        i++;
-        setTimeout(pas, 22);
-      } else {
-        ms.forEach(function (m) { garnir(m, sources, chips, grp); });
-        // La reponse s'ecrit mot a mot : elle est dite une fois, entiere.
-        annoncer(texte);
-        if (apres) apres();
-      }
-    })();
+    logsActifs().forEach(function (log) {
+      garnir(bulleDans(log, String(texte), "bot"), sources, chips, grp);
+      log.scrollTop = log.scrollHeight;
+    });
+    annoncer(texte);
+    if (apres) apres();
   }
 
   function poserProchaineQuestion() {
@@ -3293,10 +3284,8 @@
       m.appendChild(pts);
     });
 
-    // Petit temps de reflexion avant la reponse, pour garder un rythme de conversation.
-    var delai = new Promise(function (res) { setTimeout(res, 500 + Math.random() * 600); });
-    Promise.all([window.CHAT.repondre(q, profil, historique), delai]).then(function (rs) {
-      var r = rs[0];
+    // Pas de temps de reflexion simule : c'est une recherche, elle repond tout de suite.
+    window.CHAT.repondre(q, profil, historique).then(function (r) {
       attente.forEach(function (m) { m.remove(); });
       var chips = (r.fiches || []).slice(0, 3).map(function (id) {
         var f = window.KB.fiches.filter(function (x) { return x.id === id; })[0];
@@ -3305,14 +3294,6 @@
           action: function () { ouvrir("fiches", true); montrerFiche(f.id); }
         } : null;
       }).filter(Boolean);
-      // Relance : approfondir le sujet principal sans avoir a reformuler
-      if (r.fiches && r.fiches.length) {
-        var pf = window.KB.fiches.filter(function (x) { return x.id === r.fiches[0]; })[0];
-        if (pf) chips.push({
-          label: "En savoir plus",
-          action: function () { envoyer("Peux-tu détailler : " + pf.titre + " ?"); }
-        });
-      }
       // Question d'assurance : la main passe au comparateur, qui sait faire ce
       // que l'assistant general ne fait pas, construire le tableau. On lui
       // transmet la question telle quelle plutot que d'y repondre deux fois.
@@ -3325,7 +3306,7 @@
           }
         });
       }
-      taper(r.texte, r.sources, chips, function () {
+      repondreBulle(r.texte, r.sources, chips, function () {
         // Panneau ancre : la fiche s'ouvre dans la page, passage surligne,
         // sans quitter la conversation.
         if (r.fiches && r.fiches.length) guiderVersFiche(r.fiches[0], q);
@@ -3401,7 +3382,7 @@
       historique.forEach(function (m) {
         bulle(m.content, m.role === "user" ? "me" : "bot");
       });
-      bulle("Conversation reprise. Profil enregistré : " + window.CHAT.decrireProfil(profil) +
+      bulle("Vos questions précédentes sont là. Profil enregistré : " + window.CHAT.decrireProfil(profil) +
         ".\nVous pouvez continuer, ou tout réinitialiser.", "bot");
       // Le profil restaure personnalise le parcours et les fiches
       rendreTimeline();
@@ -3433,7 +3414,7 @@
   }
 
   function demarrerChat() {
-    bulle("Bonjour. Quelques questions pour cibler ce qui vous concerne, puis vous pourrez demander ce que vous voulez.", "bot");
+    bulle("Écrivez un sujet ci-dessous : caution, permis, congé parental... Ce n'est pas un chatbot : la recherche affiche la fiche la plus proche. Vous pouvez aussi répondre à ces quelques questions, facultatives, pour trier ce qui vous concerne.", "bot");
     setTimeout(poserProchaineQuestion, 250);
   }
 

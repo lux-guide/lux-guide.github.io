@@ -23,7 +23,7 @@ maintenant sur **deux lignes dans un cartouche**, comme un titre de collection :
 en romain, « AU LUXEMBOURG » en petites capitales espacées en dessous. 149 px au lieu de 223, et
 il ne disparaît à aucune largeur, jusqu'à 320 px.
 
-Application autonome : un site d'information structuré, un simulateur de salaire net et un assistant conversationnel.
+Application autonome : un site d'information structuré, un simulateur de salaire net et une foire aux questions que l'on interroge avec ses mots.
 
 Le contenu est **entièrement générique et anonyme**. Aucune donnée personnelle n'y figure, ni dans le code, ni dans la base de connaissances.
 
@@ -1319,6 +1319,16 @@ salaires, qui existe vraiment à la commune, et la courbe du Gini national de 20
 est posée à côté, avec ce qui les sépare : revenu disponible après impôts et transferts
 d'un côté, salaires avant impôt de l'autre.
 
+## « Poser une question » : une FAQ, pas un chatbot
+
+Depuis le 27 décembre 2026, plus rien à l'écran ne s'appelle « assistant ». Le site publié est
+statique : aucun modèle de langue n'y répond, l'outil compare les mots saisis aux questions et aux
+fiches et affiche le texte le plus proche. Il le dit en toutes lettres, sur sa page et dans son
+premier message. Sont partis avec le nom : l'attente de « réflexion » simulée, le texte écrit mot à
+mot et la relance « Peux-tu détailler ». Les identifiants du code (`#assistant`, `luxguide.chat.v1`)
+restent, pour ne casser ni les liens ni les données gardées. Les sections plus anciennes de ce fichier
+emploient encore l'ancien nom.
+
 ## L'assistant
 
 Deux modes, avec bascule automatique.
@@ -1331,7 +1341,7 @@ Sa **largeur est réglable** : la poignée sur son bord gauche se glisse à la s
 
 C'est ce panneau qui rend possible le **guidage** : quand la réponse s'appuie sur une fiche, celle-ci s'ouvre dans la page pendant que la conversation reste visible, et les mots de la question y sont surlignés, la page défilant jusqu'au premier passage trouvé. Le surlignage compare sur une version sans accents mais découpe le texte d'origine, les accents sont donc préservés à l'écran.
 
-Les réponses s'affichent progressivement avec un court temps de réflexion simulé : c'est un habillage, le fond reste la recherche locale. Quand la question touche aux contrats d'assurance, l'assistant ne répond pas une seconde fois à la place du comparateur : il propose de construire le tableau et lui transmet la question.
+Les réponses s'affichent d'un coup : c'est une recherche locale. Quand la question touche aux contrats d'assurance, l'assistant ne répond pas une seconde fois à la place du comparateur : il propose de construire le tableau et lui transmet la question.
 
 **Mode connecté**, si le serveur tourne et qu'un modèle est configuré. La question part avec le profil et les extraits pertinents du guide. La consigne système impose de ne répondre qu'à partir de ce contexte et de ne jamais inventer un chiffre, un délai ou un plafond.
 

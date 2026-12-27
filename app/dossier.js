@@ -200,7 +200,7 @@
     if (brut === null || brut === undefined) return "rien";
     var v = json(brut), t = TYPES[cle];
     if (cle === "luxguide.theme.v1") return "thème " + (brut === "systeme" ? "du système" : brut);
-    if (cle === "luxguide.rail.v1") return brut === "1" ? "assistant ouvert en panneau" : "assistant fermé";
+    if (cle === "luxguide.rail.v1") return brut === "1" ? "questions ouvertes en panneau" : "panneau fermé";
     if (cle === "luxguide.tout.v1") return brut === "1" ? "tout le contenu affiché, sans filtrage" : "contenu filtré selon le profil";
     if (cle === "luxguide.rail.largeur.v1") return brut + " pixels";
     if (t === "objet" && !objet(v)) return "une valeur illisible";
@@ -391,16 +391,16 @@
       ligne(dl, ch.question, window.CHAT.afficher ? window.CHAT.afficher(court(v, 60)) : court(v, 60));
     });
     var nh = objet(c) && Array.isArray(c.historique) ? c.historique.length : 0;
-    var outil = ["#assistant", n ? "Ouvrir l'assistant" : "Répondre aux questions de l'assistant"];
+    var outil = ["#assistant", n ? "Revoir mes réponses" : "Répondre aux questions"];
     if (!n && !nh) {
       return carte("profil", "Mon profil",
-        [p("Vos réponses aux six questions de l'assistant : seul ou en famille, statut, location ou achat, véhicule, où vous en êtes, pays de départ. Le parcours et les fiches se filtrent d'après elles.")], outil, true);
+        [p("Vos réponses aux questions sur votre situation : seul ou en famille, statut, location ou achat, véhicule, où vous en êtes, pays de départ. Le parcours et les fiches se filtrent d'après elles.")], outil, true);
     }
     var corps = [];
     if (n) corps.push(dl); else corps.push(p("Aucune réponse aux questions de profil pour le moment."));
-    corps.push(p(nh ? "La conversation avec l'assistant est gardée aussi : " + pluriel(nh, "message", "messages") + "."
+    corps.push(p(nh ? "Vos questions posées au guide sont gardées aussi : " + pluriel(nh, "message", "messages") + "."
       : "Aucune conversation enregistrée.", "ds-sous"));
-    return carte("profil", "Mon profil, tel que l'assistant le connaît", corps, outil, false);
+    return carte("profil", "Mon profil, tel que le guide le connaît", corps, outil, false);
   }
 
   // La phrase de la situation n'est écrite que dans chemins.js, qui ne
@@ -733,7 +733,7 @@
     if (lireBrut("luxguide.tout.v1") === "1") { n++; ligne(dl, "Filtrage par profil", "désactivé, tout le contenu s'affiche"); }
     var rec = lire("luxguide.palette.v1");
     if (Array.isArray(rec) && rec.length) { n++; ligne(dl, "Recherche", pluriel(rec.length, "résultat récent", "résultats récents")); }
-    if (lireBrut("luxguide.rail.v1") === "1") { n++; ligne(dl, "Assistant", "ouvert en panneau sur le côté"); }
+    if (lireBrut("luxguide.rail.v1") === "1") { n++; ligne(dl, "Poser une question", "ouvert en panneau sur le côté"); }
     var age = lireBrut("luxguide.jeux.age");
     if (age !== null && AGES[age]) { n++; ligne(dl, "Où jouer avec les enfants", "âge choisi : " + AGES[age]).setAttribute("data-cle", "luxguide.jeux.age"); }
     var etape = lireBrut("luxguide.emprunt.etape.v1"), titre = etape === null ? null : titreEtape(etape);
@@ -838,7 +838,7 @@
     } catch (e) { /* stockage indisponible : rien à relever */ }
     function minuscule(t) { return t.charAt(0).toLowerCase() + t.slice(1); }
     jamais.appendChild(document.createTextNode(
-      "Le site n'enregistre ni mot de passe ni clé d'accès : l'assistant n'en demande pas. Si une clé venait à être enregistrée un jour, elle resterait hors du fichier. " +
+      "Le site n'enregistre ni mot de passe ni clé d'accès : il n'en demande pas. Si une clé venait à être enregistrée un jour, elle resterait hors du fichier. " +
       "N'y entre que la liste ci-dessus, la même que celle de « Mes données »." +
       (familles.length ? " Restent dehors, parce qu'ils ne portent pas un nom fixe ou ne durent que le temps de l'onglet : " +
         familles.map(function (f) { return minuscule(String(f[1])); }).join(" ; ") + ". « Effacer toutes mes données » les efface aussi." : "") +
@@ -1292,7 +1292,7 @@
     etat.setAttribute("role", "status");
     outils.appendChild(etat);
     outils.appendChild(p("Le fichier est fabriqué dans votre navigateur et relu dans votre navigateur : rien n'est envoyé, ni au site ni à personne. " +
-      "Il contient ce que liste « Mes données » dans les paramètres, conversation avec l'assistant comprise, et aucun mot de passe ni clé d'accès : le site n'en enregistre pas. " +
+      "Il contient ce que liste « Mes données » dans les paramètres, questions posées au guide comprises, et aucun mot de passe ni clé d'accès : le site n'en enregistre pas. " +
       "Gardez-le comme un document personnel : il décrit votre situation.", "hint"));
     pn.appendChild(outils);
 

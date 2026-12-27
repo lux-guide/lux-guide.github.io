@@ -145,12 +145,12 @@
   // Il est au meme endroit sur toutes les pages, et repond sur ce qu'on lit.
   if (guide) {
     h += '<button id="tab-assistant" data-panel="assistant" aria-controls="panel-assistant" class="tab-assistant">' +
-      '<span class="tab-pt" aria-hidden="true"></span>Assistant</button>';
+      '<span class="tab-pt" aria-hidden="true"></span>Une question ?</button>';
   } else if (volet) {
     h += '<button id="assistant-btn" class="tab-assistant" aria-expanded="false" aria-controls="' + esc(volet) + '">' +
-      '<span class="tab-pt" aria-hidden="true"></span>Assistant</button>';
+      '<span class="tab-pt" aria-hidden="true"></span>Une question ?</button>';
   } else {
-    h += '<a class="entree tab-assistant" href="' + esc(racine) + '#assistant"><span class="tab-pt" aria-hidden="true"></span>Assistant</a>';
+    h += '<a class="entree tab-assistant" href="' + esc(racine) + '#assistant"><span class="tab-pt" aria-hidden="true"></span>Une question ?</a>';
   }
   h += "</nav>";
 
