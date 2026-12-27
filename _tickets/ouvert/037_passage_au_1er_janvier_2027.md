@@ -1,0 +1,13 @@
+# Le passage au 1er janvier 2027
+
+Type : exactitude. **À faire entre le 1er et le 3 janvier 2027, avant tout autre ticket.**
+
+Vérifié le 27 décembre 2026 en avançant l'horloge du navigateur : le simulateur et le budget passent
+seuls aux règles de 2027. Les textes, non. Dans app/kb.js, une vingtaine de passages parlent de 2027
+au futur : impots_classes, conseil_fiscal, allocations, cout_vie, changements_2027, ecole, pension,
+conge_parental, animaux, vote, energie, et trois questions. Voir aussi app/avantages.js.
+
+- Mettre le montant de 2027 en premier, celui de 2026 en second ou l'enlever.
+- Relire sur les pages officielles ce qui n'était « pas encore publié » (plafonds du logement
+  abordable, taux de cotisation définitif, règles d'aide au vélo).
+- Puis `node _outils/pages.js`.
