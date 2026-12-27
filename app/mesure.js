@@ -53,19 +53,21 @@
       var st = document.createElement("style");
       st.id = "mesure-style";
       st.textContent =
-        ".mesure{position:fixed;z-index:58;left:16px;bottom:calc(var(--h-bas,0px) + env(safe-area-inset-bottom) + 14px);width:min(430px,calc(100vw - 32px));box-sizing:border-box;" +
-        "padding:16px 18px;border-radius:15px;background:var(--surface,#fff);color:var(--text,#0b0f16);border:1px solid var(--border-fort,#cfd6e0);box-shadow:0 14px 38px rgba(11,15,22,.17);font:14.5px/1.5 var(--sans,system-ui,sans-serif)}" +
-        ".mesure p{margin:0 0 12px;color:inherit;font-size:inherit}" +
-        ".mesure div{display:grid;grid-template-columns:1fr 1fr;gap:10px}" +
-        ".mesure button{min-height:44px;border-radius:11px;border:1.5px solid var(--accent,#0a4fa8);background:var(--surface,#fff);color:var(--accent,#0a4fa8);font:600 14.5px var(--sans,system-ui,sans-serif);cursor:pointer}" +
-        ".mesure button:hover{background:var(--accent-soft,#eaf1fb)}" +
+        // Une bande fine : une ligne sur ordinateur, deux sur téléphone. Elle ne doit rien cacher d'utile.
+        ".mesure{position:fixed;z-index:58;left:0;right:0;bottom:calc(var(--h-bas,0px) + env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:center;gap:4px 18px;" +
+        "padding:5px 16px;background:var(--surface,#fff);color:var(--text-2,#3a4452);border-top:1px solid var(--border,#e6eaef);font:13.5px/1.35 var(--sans,system-ui,sans-serif)}" +
+        ".mesure p{margin:0;color:inherit;font-size:inherit;line-height:inherit}" +
+        ".mesure div{display:flex;flex:none}" +
+        ".mesure button{min-height:44px;padding:0 10px;border:0;background:none;color:var(--accent,#0a4fa8);font:600 13.5px var(--sans,system-ui,sans-serif);cursor:pointer;text-decoration:underline;text-underline-offset:3px}" +
+        ".mesure button:hover{color:var(--text,#0b0f16)}" +
+        "@media (max-width:600px){.mesure{justify-content:space-between;padding:3px 6px 3px 14px;font-size:13px}.mesure button{padding:0 8px;font-size:13px}}" +
         "@media print{.mesure{display:none}}";
       document.head.appendChild(st);
     }
     bandeau = document.createElement("section");
     bandeau.className = "mesure";
     bandeau.setAttribute("aria-label", "Cookies");
-    bandeau.innerHTML = "<p>Acceptez-vous les cookies de Google Analytics ? Ils servent seulement à compter les visites. Le site marche pareil si vous refusez.</p>" +
+    bandeau.innerHTML = "<p>Cookies Google Analytics, pour compter les visites.</p>" +
       '<div><button type="button" data-c="non">Refuser</button><button type="button" data-c="oui">Accepter</button></div>';
     bandeau.addEventListener("click", function (e) { var c = e.target.getAttribute("data-c"); if (c) choisir(c); });
     document.body.appendChild(bandeau);
