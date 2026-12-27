@@ -27,7 +27,7 @@ function relever() {
   var w = { location: { hash: "" }, addEventListener: function () {} }; w.window = w;
   var doc = { readyState: "loading", getElementById: function () { return null; }, querySelector: function () { return null; }, addEventListener: function () {} };
   var c = vm.createContext({ window: w, document: doc, location: w.location, setTimeout: function () {} });
-  ["app/fiches/vehicule.js", "app/kb.js", "app/avantages.js"].forEach(function (f) {
+  ["app/fiches/vehicule.js", "app/kb.js", "app/avantages.js", "app/lettres.js"].forEach(function (f) {
     vm.runInContext(fs.readFileSync(path.join(RACINE, f), "utf8").replace(/^\ufeff/, ""), c, { filename: f });
   });
   var S = {};
@@ -43,10 +43,11 @@ function relever() {
     (JSON.stringify(f).match(/https?:\/\/[^"\\ )]+/g) || []).forEach(function (u) { noter(u, "", "fiche/" + f.id); });
   });
   w.AVANTAGES.liste.forEach(function (a) { a.sources.forEach(function (s) { noter(s.u, s.t, "avantages/" + a.id); }); });
+  w.LETTRES.liste.forEach(function (l) { l.sources.forEach(function (s) { noter(s.u, s.t, "lettres/" + l.id); }); });
   // Et le reste du site : barèmes, lois, jeux de données cités dans les outils.
   var OFFICIEL = /https?:\/\/[^"'\\ )<>]*(?:\.public\.lu|gouvernement\.lu|chd\.lu|legilux[^"'\\ )<>]*|\/\/(?:www\.)?(?:caa|ilr|mobiliteit|snct)\.lu)[^"'\\ )<>{}]*/g;
   ["app", "prevoyance", "immatriculation", "comparateur", "recrutement-ia"].forEach(function (d) {
-    fs.readdirSync(path.join(RACINE, d)).filter(function (n) { return /\.(js|html)$/.test(n) && !/^(kb|avantages)\.js$/.test(n); }).forEach(function (n) {
+    fs.readdirSync(path.join(RACINE, d)).filter(function (n) { return /\.(js|html)$/.test(n) && !/^(kb|avantages|lettres)\.js$/.test(n); }).forEach(function (n) {
       (fs.readFileSync(path.join(RACINE, d, n), "utf8").match(OFFICIEL) || []).forEach(function (u) {
         // Les services de cartes se testent en marchant, pas en lisant une page.
         if (/\/\/(wms|wmts|map|migration|apiv\d|download\.data)/.test(u) || u.split("/").length < 5 || /[?=]$/.test(u)) return;

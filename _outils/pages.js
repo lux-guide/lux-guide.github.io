@@ -25,7 +25,7 @@ function existant(f) { try { return lire(f); } catch (e) { return ""; } }
 var w = {}; w.window = w;
 var ctx = vm.createContext({ window: w, document: { getElementById: function () { return null; }, addEventListener: function () {} } });
 ["app/fiches/vehicule.js", "app/kb.js", "app/guide.js", "app/bareme.js", "app/simulateur.js", "app/avantages.js",
-  "cartes/communes_kb.js", "cartes/trajets_kb.js", "app/trajets.js"].forEach(function (f) { vm.runInContext(lire(f), ctx, { filename: f }); });
+  "app/lettres.js", "cartes/communes_kb.js", "cartes/trajets_kb.js", "app/trajets.js"].forEach(function (f) { vm.runInContext(lire(f), ctx, { filename: f }); });
 var KB = w.KB;
 
 // ---------- Les traductions ----------
@@ -89,13 +89,13 @@ function tete(o) {
     '<link rel="preload" href="../assets/polices/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>\n' +
     '<link rel="preload" href="../assets/polices/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>\n' +
     '<link rel="stylesheet" href="../' + v("app/styles.css") + '">\n<link rel="stylesheet" href="../' + v("app/entete.css") + '">\n' +
-    '<link rel="stylesheet" href="../fiches/page.css?v=4">\n' +
+    '<link rel="stylesheet" href="../fiches/page.css?v=4">\n' + (o.css ? '<link rel="stylesheet" href="' + o.css + '">\n' : "") +
     '<script type="application/ld+json">' + JSON.stringify(o.ld).replace(/</g, "\\u003c") + "</script>\n" +
     '<script src="../' + v("app/mesure.js") + '" defer></script>\n</head>\n<body>\n\n' +
     (o.en ? ENTETE_EN : '<header class="top" id="entete" data-racine="../"></header>\n<script src="../' + v("app/entete.js") + '"></script>\n\n');
 }
 var PIED = '\n<footer class="fp-pied"><p>Guide indépendant, sans lien avec l\'État luxembourgeois. Seules les pages officielles citées en source font foi.</p>\n' +
-  '<p><a href="../">Accueil</a> <a href="../fiches/">Toutes les fiches</a> <a href="../communes/">Toutes les communes</a> <a href="../salaire-net/">Du brut au net</a> <a href="../#donnees">Données publiques</a> <a href="#" data-cookies>Cookies</a></p></footer>\n\n' +
+  '<p><a href="../">Accueil</a> <a href="../fiches/">Toutes les fiches</a> <a href="../communes/">Toutes les communes</a> <a href="../salaire-net/">Du brut au net</a> <a href="../lettres/">Lettres prêtes</a> <a href="../#donnees">Données publiques</a> <a href="#" data-cookies>Cookies</a></p></footer>\n\n' +
   '<script src="../' + v("app/palette.js") + '"></script>\n</body>\n</html>\n';
 
 function fil(etapes) {
@@ -128,6 +128,8 @@ function fiche(f) {
   if (f.verifie) { var d = f.verifie.split("-"); h.push('<p class="hint">Relevé sur ces pages en ' + MOIS[Number(d[1]) - 1] + " " + d[0] + ".</p>"); }
   h.push('</div>\n<div class="bloc"><h2>Pour aller plus loin</h2><a href="../' + outil[0] + '"><b>' + esc(outil[1]) + '</b></a><p class="hint">' + esc(outil[2]) + "</p>" +
     '<a href="../#fiche/' + f.id + '">' + (f.guide ? "La version interactive de cette fiche, étape par étape" : "Cette fiche dans le guide") + "</a></div>\n");
+  var L = w.LETTRES.liste.filter(function (l) { return l.fiche[0] === f.id; });
+  if (L.length) h.push('<div class="bloc"><h2>Lettres prêtes</h2>' + L.map(function (l) { return '<a href="../lettres/#' + l.id + '">' + esc(l.titre) + "</a>"; }).join("\n") + "</div>\n");
   var theme = KB.fiches.filter(function (x) { return x.cat === f.cat; }), ici = theme.indexOf(f);
   h.push('<div class="bloc"><h2>À lire ensuite</h2>' + theme.slice(ici + 1).concat(theme.slice(0, ici)).slice(0, 5).map(function (x) {
     return '<a href="' + page(x) + '">' + esc(x.titre) + "</a>";
@@ -403,6 +405,27 @@ function sommaireEn() {
   } };
 }
 
+// ---------- Les lettres ----------
+// Les modèles à trous, écrits dans la page ; app/lettres.js y pose les formulaires.
+function pageLettres() {
+  var L = w.LETTRES, titre = "Lettres prêtes à envoyer", h = [];
+  var desc = L.liste.length + " modèles de lettres pour le Luxembourg : congé du bail, garantie locative, loyer, démission, congé parental, facture. Le délai est calculé, la source est citée.";
+  h.push('<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> Lettres</nav>\n<h1>' + titre + '</h1>\n<p class="chapo">Choisissez la situation, remplissez quelques champs : la lettre s\'écrit, avec la date limite pour l\'envoyer.</p>\n<nav class="lt-choix" aria-label="Choisir une lettre">');
+  ["Logement", "Travail", "Quotidien"].forEach(function (g) {
+    h.push("<div><h2>" + g + "</h2><ul>" + L.liste.filter(function (l) { return l.groupe === g; }).map(function (l) { return '<li><a href="#' + l.id + '"><b>' + esc(l.titre) + "</b><span>" + esc(l.court) + "</span></a></li>"; }).join("") + "</ul></div>");
+  });
+  h.push('</nav>\n<div id="lettres">');
+  L.liste.forEach(function (l) {
+    h.push('<section class="lt" id="' + l.id + '"><h2 tabindex="-1">' + esc(l.titre) + "</h2><p>" + esc(l.quand) + '</p>\n<div class="lt-grille"><div class="lt-form"></div>\n<article class="lt-papier" aria-label="La lettre">' + L.papier(l, {}) + '</article>\n<div class="lt-regles"><h3>À savoir</h3><ul>' +
+      l.regles.map(function (r) { return "<li>" + esc(r) + "</li>"; }).join("") + "</ul><h3>Comment l'envoyer</h3><p>" + esc(l.envoi) + '</p><p class="lt-sources">' + l.sources.map(function (s) { return lien(s.u, s.t); }).join("\n") + '<a href="../fiches/' + l.fiche[0].replace(/_/g, "-") + '.html">La fiche : ' + esc(l.fiche[1]) + "</a></p></div></div></section>\n");
+  });
+  h.push('</div>\n<p class="hint" style="margin-top:34px">Ce sont des modèles, pas un conseil juridique. En cas de litige, relisez votre contrat et demandez conseil avant d\'envoyer.</p>\n</main>\n<script src="../app/lettres.js?v=1"></script>\n');
+  var corps = h.join("");
+  return { fichier: "lettres/index.html", corps: corps, rendre: function () {
+    return tete({ titre: "Lettres types au Luxembourg : bail, garantie, démission", desc: desc, url: SITE + "lettres/", type: "website", css: "lettres.css?v=1", ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Lettres", "lettres/"]])] } }) + corps + PIED;
+  } };
+}
+
 // ---------- Écriture ----------
 // La date d'une page ne bouge que si son texte bouge : annoncer du neuf à
 // chaque passage apprendrait aux moteurs à ne plus croire la date.
@@ -415,7 +438,7 @@ function ecrire(f, s) {
   fs.writeFileSync(path.join(RACINE, f), s);
 }
 var plan = [["", null], ["prevoyance/", null], ["immatriculation/", null]];
-var pages = [sommaire()].concat(KB.fiches.map(fiche), [salaires(), sommaireCommunes(), tableauCommunes()], PORTRAITS.communes.map(commune), [pageSources(), sommaireEn()], Object.keys(EN).map(ficheEn));
+var pages = [sommaire()].concat(KB.fiches.map(fiche), [salaires(), sommaireCommunes(), tableauCommunes()], PORTRAITS.communes.map(commune), [pageLettres(), pageSources(), sommaireEn()], Object.keys(EN).map(ficheEn));
 pages.forEach(function (p) {
   var adr = p.fichier.replace(/index\.html$/, ""), meme = existant(p.fichier).indexOf(p.corps) !== -1;
   var date = (meme && dateDe(SITE + adr)) || jour;

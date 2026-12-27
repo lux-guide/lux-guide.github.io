@@ -1,0 +1,58 @@
+/* Des lettres prêtes. Sans script : tous les modèles à la suite. Avec script
+   (html.lt-vif) : un choix, une seule lettre à la fois, son formulaire à côté. */
+.lt-choix { display: grid; gap: 26px 40px; margin: 26px 0 10px; }
+@media (min-width: 860px) { .lt-choix { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.lt-choix h2 { font-family: inherit; font-size: 15px; font-weight: 650; letter-spacing: 0; margin: 0 0 6px; color: var(--muted); }
+.lt-choix ul { list-style: none; margin: 0; padding: 0; }
+.lt-choix a { display: block; padding: 11px 0; border-top: 1px solid var(--border); color: var(--text); text-decoration: none; }
+.lt-choix b { display: block; font-weight: 600; }
+.lt-choix span { font-size: 14.5px; color: var(--muted); }
+.lt-choix a:hover b { color: var(--accent); }
+.lt-choix a[aria-current] { box-shadow: -14px 0 0 var(--surface), -17px 0 0 var(--accent); }
+.lt-choix a[aria-current] b { color: var(--accent); }
+.lt { margin: 44px 0 0; padding-top: 34px; border-top: 1px solid var(--border-fort); scroll-margin-top: calc(var(--h-top, 70px) + 6px); }
+.lt[hidden], .lt-champ[hidden], .lt-delai[hidden] { display: none; }
+.lt h2 { margin: 0 0 6px; outline: none; }
+.lt > p { margin: 0 0 24px; color: var(--text-2); }
+.lt-grille { display: grid; gap: 28px clamp(28px, 4vw, 56px); }
+.lt-grille > * { min-width: 0; }
+@media (min-width: 960px) {
+  .lt-vif .lt-grille { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); align-items: start; }
+  .lt-vif .lt-papier { grid-column: 2; grid-row: 1 / span 2; position: sticky; top: calc(var(--h-top, 70px) + 16px); }
+}
+html:not(.lt-vif) .lt-form { display: none; }
+.lt-delai { margin: 0 0 20px; padding: 14px 18px; border-radius: 14px; background: var(--accent-soft); font-weight: 550; line-height: 1.5; }
+.lt-delai.alerte { background: var(--warn-soft, var(--surface-2)); color: var(--warn); }
+.lt-champs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 16px; }
+.lt-champ { min-width: 0; display: flex; flex-direction: column; justify-content: flex-end; }
+.lt-champ.large { grid-column: 1 / -1; }
+.lt-champ label { font-size: 14px; font-weight: 550; margin: 0 0 6px; line-height: 1.35; }
+.lt-champ input, .lt-champ select { width: 100%; min-height: 46px; margin: 0; padding: 8px 12px; border: 1px solid var(--border-fort); border-radius: 10px; background: var(--surface); color: var(--text); font: inherit; font-size: 16px; }
+@media (max-width: 380px) { .lt-champs { grid-template-columns: minmax(0, 1fr); } }
+.lt-qui { margin: 20px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+.lt-qui summary { padding: 13px 0; font-weight: 600; cursor: pointer; }
+.lt-qui[open] { padding-bottom: 18px; }
+.lt-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 8px; }
+.lt-dit { margin: 0; font-size: 14.5px; color: var(--text-2); }
+.lt-dit:not(:empty) { margin-bottom: 8px; }
+/* La feuille reste une feuille, aussi en thème sombre : c'est ce qui sortira de
+   l'imprimante. */
+.lt-papier { background: #fff; color: #1b1f27; border: 1px solid var(--border); border-radius: 4px; box-shadow: var(--ombre-m); padding: clamp(22px, 4vw, 46px); font-size: 15px; line-height: 1.6; overflow-wrap: anywhere; }
+.lt-papier p { margin: 0 0 13px; color: inherit; max-width: none; }
+.lt-papier .lt-vers { margin: 14px 0 20px 45%; }
+.lt-papier .lt-signe { margin: 26px 0 0; }
+.lt-papier small { color: #6b7280; }
+.lt-papier mark { background: #fff1c2; color: #6b4a00; border-radius: 3px; padding: 0 3px; }
+.lt-regles h3 { margin: 0 0 8px; font-size: 16px; }
+.lt-regles ul { margin: 0 0 16px; padding-left: 20px; }
+.lt-regles li { margin: 0 0 7px; line-height: 1.5; }
+.lt-regles .lt-sources a { display: block; padding: 4px 0; font-size: 14.5px; }
+@media print {
+  body * { visibility: hidden; }
+  .top, .fp-pied, .lt-choix, .lt-form, .lt-regles, .fp > :not(#lettres), .lt > :not(.lt-grille) { display: none !important; }
+  .lt-papier, .lt-papier * { visibility: visible; }
+  .lt, .lt-papier { border: 0; box-shadow: none; padding: 0; margin: 0; position: static; }
+  .lt-papier mark { background: none; color: inherit; }
+}
+/* Sur le papier, un trou oublié garde ses crochets. */
+@media print { .lt-papier mark::before { content: "["; } .lt-papier mark::after { content: "]"; } }

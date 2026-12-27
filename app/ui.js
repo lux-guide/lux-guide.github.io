@@ -1640,6 +1640,24 @@
       cote.appendChild(bs);
     }
 
+    // Les lettres de lettres/ qui servent cette fiche. Le catalogue vit dans
+    // app/lettres.js, que l'accueil ne charge pas : une lettre ajoutée là-bas se
+    // déclare aussi ici.
+    var lettres = {
+      bail: [["contester-loyer", "Contester son loyer ou ses charges"], ["hausse-loyer", "Refuser une hausse de plus de 10 %"]],
+      demenager: [["conge-bail", "Donner congé de son bail"], ["garantie", "Récupérer sa garantie"], ["depart-accord", "Partir avant la fin du bail"], ["quitter-colocation", "Quitter une colocation"]],
+      contrat_travail: [["demission", "Démissionner"], ["motifs-licenciement", "Demander les motifs d'un licenciement"], ["certificat-travail", "Demander un certificat de travail"]],
+      conge_parental: [["conge-parental", "Demander un congé parental"]],
+      reclamation: [["contester-facture", "Contester une facture"]],
+      assurance_auto: [["resilier-assurance", "Résilier une assurance"]]
+    }[f.id];
+    if (lettres) {
+      var bl = el("div", "bloc");
+      bl.appendChild(el("h4", null, "Lettres prêtes"));
+      lettres.forEach(function (l) { var al = el("a", null, l[1]); al.href = "lettres/#" + l[0]; bl.appendChild(al); });
+      cote.appendChild(bl);
+    }
+
     // L'adresse fixe de la fiche (fiches/, fabriquée par _outils/pages.js) :
     // celle qu'on envoie à quelqu'un ou qu'on imprime. Une fiche ajoutée dans
     // l'Administration n'existe que sur cet appareil et n'en a pas.
