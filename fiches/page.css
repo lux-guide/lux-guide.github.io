@@ -1,0 +1,21 @@
+/* Pages fixes des fiches (fabriquées par _outils/pages.js). Le texte et la
+   colonne latérale reprennent les styles de la fiche du guide, dans
+   app/styles.css ; ici, seulement ce que ces pages ont en propre. */
+.fp { padding-top: 26px; }
+.fp h1 { margin: 10px 0 22px; }
+.fp-fil { font-size: 14px; color: var(--muted); }
+.fp-fil a { display: inline-block; padding: 8px 2px; }
+.detail-texte { min-width: 0; } /* sinon un tableau large élargit toute la page */
+.detail-texte h3 { font-size: 17.5px; margin: 26px 0 8px; }
+.detail-cote .bloc h2 { font-family: inherit; font-size: 15px; font-weight: 650; letter-spacing: 0; margin: 0 0 10px; }
+.detail-cote .bloc.cle h2 { color: var(--warn); }
+.detail-cote a { padding: 4px 0; overflow-wrap: anywhere; }
+.detail-cote .hint { margin: 2px 0 10px; }
+.fp-liste { list-style: none; margin: 0 0 34px; padding: 0; display: grid; gap: 14px 34px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); }
+.fp-liste a { display: inline-block; padding: 4px 0; font-size: 17px; font-weight: 600; }
+.fp-liste p { margin: 0; color: var(--muted); font-size: 15px; line-height: 1.5; }
+.fp section { scroll-margin-top: 90px; }
+.fp-pied { max-width: var(--max); margin: 0 auto; padding: 22px 24px 60px; border-top: 1px solid var(--border); font-size: 14px; color: var(--muted); }
+.fp-pied a { display: inline-block; padding: 6px 14px 6px 0; }
+@media (max-width: 700px) { .fp-pied { padding-left: 16px; padding-right: 16px; } }
+@media print { .top, .fp-fil, .fp-pied { display: none; } .detail-corps { display: block; } }
