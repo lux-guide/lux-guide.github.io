@@ -37,6 +37,39 @@ module.exports = {
     sources: ["Guichet.lu, declaring arrival and departure at the commune", "Legilux, law of 19 June 2013 on the register of natural persons, article 21"],
     empreinte: "8154025efa7c"
   },
+  titre_sejour: {
+    fichier: "residence-permit", titre: "Coming from outside the EU", seo: "Luxembourg visa and residence permit for non-EU nationals: the steps", theme: "Settling in",
+    resume: "The visa before you leave, the residence permit after you arrive, then changing employer, bringing your family and renewing.",
+    corps: [
+      "This guide is for people who are not nationals of an EU country, Iceland, Liechtenstein, Norway or Switzerland, and who are coming for more than 90 days. There are two stages, and the order matters: a visa application made from inside Luxembourg is refused, except in exceptional cases, for example if you already hold a residence permit there.",
+      { h: "Before you leave: the D visa" },
+      "Apply for a long-stay visa, the D visa, at the embassy of Luxembourg or of Belgium. State which permit you want: employee, student, family member. You need, among other things, a passport, a criminal record extract less than three months old and, for a job, the signed contract and your diplomas. Often allow several months. Your employer must first declare the position to ADEM, the employment agency, and obtain a certificate allowing them to recruit outside the EU.",
+      { h: "When you arrive: three steps" },
+      "Declare your arrival at the commune within 3 days. Then have the medical check: an examination by a doctor and a tuberculosis screening. Finally, apply for the residence permit, online on MyGuichet or by post, at least three months before your D visa expires. The permit costs 80 euros.",
+      { h: "The EU Blue Card" },
+      "This is the permit for highly qualified jobs. The contract must last at least six months and provide a gross annual salary of at least 65,652 euros. You must also prove your qualifications.",
+      { h: "Changing employer, or losing your job" },
+      "With a first employee permit, you cannot change employer during the first six months, except where working conditions have been seriously breached. After that, notify the immigration authority (Direction générale de l'immigration) before you change: it has 30 days to object, and you must wait for that period. Once the permit has been renewed, this step is no longer needed.",
+      "If you lose your job, tell the immigration authority too. Failing to do so can cost you the permit.",
+      { h: "Bringing your family" },
+      "Your spouse or registered partner, aged over 18, and unmarried children under 18 can join you. You must show a stable income and suitable housing, with a lease that states the floor area. This application is also made at the embassy, before they leave. For dependent parents, you generally need 12 months of legal residence.",
+      "If you are a family member of an EU citizen, different rules apply.",
+      { h: "Renewing, then staying" },
+      "Apply for renewal at least two months before the permit expires. The new employee permit lasts up to four years. If it expires while your file is being examined, you may stay and keep working while you wait for the answer. After five years of uninterrupted legal residence, you can apply for long-term resident status.",
+      { h: "Deadlines to note" },
+      { l: ["D visa: before you leave, several months ahead", "Declaration of arrival at the commune: within 3 days", "Residence permit application: at least 3 months before the D visa expires", "Change of employer: notify, then wait 30 days", "Renewal (employee): at least 2 months before expiry", "Long-term resident: after 5 years"] }
+    ],
+    aRetenir: ["Apply for the D visa before you leave, not from Luxembourg.", "Commune within 3 days, then the medical check, then the residence permit.", "New employer or unemployment: tell the immigration authority."],
+    faq: [
+      ["I am not an EU national. How do I get a residence permit?", "In two stages. First apply for a D visa at the embassy of Luxembourg or of Belgium, before you leave. Once here: commune within 3 days, medical check, then the permit application at least three months before the visa expires. The permit costs 80 euros."],
+      ["How can I bring my family to Luxembourg?", "If you come from outside the EU, your spouse and your children under 18 can apply for a family reunification visa before they leave. You need a stable income and suitable housing. If you are an EU citizen, different rules apply."],
+      ["What is the EU Blue Card?", "The residence permit for highly qualified jobs, for people from outside the EU. You need a contract of at least six months, a gross annual salary of at least 65,652 euros and proof of your qualifications."],
+      ["Can I change employer on a residence permit?", "With a first employee permit, not during the first six months. After that, notify the immigration authority and wait 30 days: if there is no objection, you can change. Once the permit has been renewed, this step is no longer needed. The Blue Card has its own rules."],
+      ["When should I renew my residence permit?", "At least two months before it expires, online on MyGuichet or by post. For an employee, the new permit lasts up to four years. If it expires while your file is being examined, you may stay and keep working."]
+    ],
+    sources: ["Guichet.lu, D visa for an employee", "Guichet.lu, first residence permit", "Guichet.lu, EU Blue Card", "Guichet.lu, family reunification", "Guichet.lu, renewing an employee permit", "Guichet.lu, long-term resident"],
+    empreinte: "378694f98f4b"
+  },
   matricule: {
     fichier: "social-security", titre: "Social security and refunds", seo: "Social security and healthcare refunds in Luxembourg", theme: "Health",
     resume: "Employees are registered automatically. In most cases you pay first and are refunded afterwards.",
