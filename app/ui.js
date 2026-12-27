@@ -1650,6 +1650,17 @@
       cote.appendChild(bs);
     }
 
+    // L'adresse fixe de la fiche (fiches/, fabriquée par _outils/pages.js) :
+    // celle qu'on envoie à quelqu'un ou qu'on imprime. Une fiche ajoutée dans
+    // l'Administration n'existe que sur cet appareil et n'en a pas.
+    if (KB_ORIGINE.fiches.some(function (x) { return x.id === f.id; })) {
+      var bp = el("div", "bloc");
+      bp.appendChild(el("h4", null, "Partager ou imprimer"));
+      var ap = el("a", null, "La page de cette fiche, avec sa propre adresse");
+      ap.href = "fiches/" + f.id.replace(/_/g, "-") + ".html";
+      bp.appendChild(ap); cote.appendChild(bp);
+    }
+
     // Les fiches qui suivent celle-ci dans son theme, et non les quatre
     // premieres du theme : depuis « Acheter un logement », on proposait
     // toujours « Trouver un logement », jamais la suite.

@@ -3,6 +3,15 @@
 Ce dossier commence par un tiret bas : GitHub Pages ne le publie pas. Il contient les scripts
 qui fabriquent des données du site, à relancer à la main quand leur source change.
 
+## Après toute modification d'une fiche ou d'une version
+
+    node _outils/pages.js
+
+Refait les pages `fiches/*.html`, `sitemap.xml` et `robots.txt` depuis `app/kb.js`. À relancer
+quand une fiche ou une question change, et quand le `?v=` de `styles.css`, `entete.css`,
+`entete.js` ou `palette.js` monte dans `index.html`. `--verifier` n'écrit rien et échoue si une
+page est en retard.
+
 ## Quand de nouveaux horaires paraissent
 
 Le fichier est publié chaque semaine ou presque sur
