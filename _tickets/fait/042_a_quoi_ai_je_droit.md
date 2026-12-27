@@ -1,6 +1,6 @@
 # À quoi ai-je droit : une liste personnelle
 
-Type : fonction. **En cours.**
+Type : fonction. Fait le 27-12-2026 (`app/droits.js`).
 
 L'accueil promet « Voir ce à quoi j'ai droit » et l'écran montre 28 cartes à trier soi-même.
 

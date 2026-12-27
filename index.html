@@ -229,9 +229,10 @@
   <section class="panel" role="region" aria-label="Économies et avantages fiscaux" id="panel-avantages" hidden>
     <h1>Économies et avantages fiscaux</h1>
     <p class="lead">
-      Ce que l'État rend ou ne prélève pas, et surtout s'il faut le demander.
-      <span class="badge" id="avantages-compte"></span>
+      Dites votre situation : voici ce que l'État peut vous rendre, et ce qu'il faut demander vous-même.
     </p>
+    <div id="avantages-droits"></div>
+    <h2>Tous les avantages <span class="badge" id="avantages-compte"></span></h2>
     <div class="av-modes" id="avantages-modes"></div>
     <div class="chips av-chips" id="avantages-chips"></div>
     <div class="av-grille" id="avantages-grille"></div>
@@ -1229,6 +1230,7 @@
 <script src="comparateur/offres_kb.js?v=39"></script>
 <script src="app/chat.js?v=44"></script>
 <script src="app/avantages.js?v=9"></script>
+<script src="app/droits.js?v=1"></script>
 <!-- Avant ui.js : ils ecoutent le plan que ui.js envoie des son premier calcul. -->
 <script src="app/emprunt_champs.js?v=1"></script>
 <script src="app/emprunt_etapes.js?v=4"></script>
@@ -1238,7 +1240,7 @@
 <!-- Avant ui.js et hors du chargeur différé : le bloc « Par où commencer ? »
      est le deuxième écran de l'accueil, il doit être là au premier affichage. -->
 <script src="app/chemins.js?v=4"></script>
-<script src="app/ui.js?v=72"></script>
+<script src="app/ui.js?v=73"></script>
 <script src="app/carrousel.js?v=3"></script>
 <!-- Les modules d'onglet ne servent pas au premier affichage de l'accueil :
      ils arrivent juste après, dans l'ordre, sans retenir la page. Une adresse

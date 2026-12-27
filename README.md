@@ -1456,6 +1456,8 @@ Ces paramètres sont modifiables dans l'onglet Administration, sans toucher au c
 
 Le premier écran ne montre plus de photo. À gauche le titre, la recherche et quelques mots à toucher ; à droite la carte du pays, cent communes colorées selon leur temps de trajet vers la capitale en transport public, chacune menant à sa page `communes/`. La carte est dessinée par `app/accueil.js` depuis `app/carte_accueil.js` (25 Ko, fabriqué par `_outils/carte_accueil.js`), sans charger la base des communes. Elle ne prend aucun arrêt de tabulation : deux liens dessous mènent à la liste et à « Trouver ma commune ».
 
+« Économies et avantages fiscaux » s'ouvre sur « À quoi ai-je droit » (`app/droits.js`) : cinq questions, et les avantages de `app/avantages.js` qui peuvent concerner le lecteur, rangés par ce qu'il y a à faire, chacun avec la condition à vérifier. Un avantage ajouté au catalogue doit recevoir sa règle dans `REGLES`.
+
 Toutes les pages officielles citées sont dans un registre (`sources/`, page publique `sources/index.html`). `node _outils/sources.js` les ouvre une par une, dit lesquelles ont changé et quelles fiches en dépendent, et garde l'historique. La marche à suivre est dans `_outils/LISEZ-MOI.md`.
 
 Dix fiches existent en anglais dans `en/`, avec leur propre barre ; « EN », en haut de chaque page, y mène. Le français fait foi : `_outils/pages.js` refuse de passer quand une fiche traduite a changé sans que l'anglais suive.

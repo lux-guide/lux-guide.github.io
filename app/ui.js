@@ -626,6 +626,7 @@
     ["luxguide.portrait.v1", "La commune et les critères choisis dans l'onglet Comprendre une commune"],
     ["luxguide.selection.v1", "Votre sélection de communes, cinq au plus, partagée entre les outils"],
     ["luxguide.palette.v1", "Les derniers résultats ouverts depuis la recherche"],
+    ["luxguide.droits.v1", "Votre situation dans « À quoi ai-je droit »"],
     ["luxguide.chemin.v1", "La situation choisie sur l'accueil et les étapes déjà ouvertes"],
     ["luxguide.lignes.dst", "Le dernier lieu cherché dans l'onglet Bus, tram et train"],
     ["luxguide.jeux.age", "L'âge choisi dans l'onglet Où jouer avec les enfants"],
