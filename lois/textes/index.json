@@ -1,0 +1,152 @@
+{
+ "bail": {
+  "nom": "Bail d'habitation",
+  "titre": "Loi modifiée du 21 septembre 2006 sur le bail à usage d'habitation",
+  "theme": "Logement",
+  "date": "2026-10-02",
+  "lien": "https://legilux.public.lu/eli/etat/leg/loi/2006/09/21/n1/consolide/20261002",
+  "articles": 46,
+  "ko": 63,
+  "vu": "2026-12-27"
+ },
+ "aides-logement": {
+  "nom": "Aides au logement",
+  "titre": "Loi modifiée du 7 août 2023 relative aux aides individuelles au logement",
+  "theme": "Logement",
+  "date": "2026-01-04",
+  "lien": "https://legilux.public.lu/eli/etat/leg/loi/2023/08/07/a554/consolide/20260104",
+  "articles": 59,
+  "ko": 102,
+  "vu": "2026-12-27"
+ },
+ "subvention-loyer": {
+  "nom": "Subvention de loyer",
+  "titre": "Loi modifiée du 22 juillet 2022 relative à une subvention de loyer",
+  "theme": "Logement",
+  "date": "2022-08-01",
+  "lien": "https://legilux.public.lu/eli/etat/leg/loi/2022/07/22/a396/consolide/20220801",
+  "articles": 18,
+  "ko": 25,
+  "vu": "2026-12-27"
+ },
+ "copropriete": {
+  "nom": "Copropriété",
+  "titre": "Loi modifiée du 16 mai 1975 portant statut de la copropriété des immeubles bâtis",
+  "theme": "Logement",
+  "date": "2024-03-01",
+  "lien": "https://legilux.public.lu/eli/etat/leg/loi/1975/05/16/n1/consolide/20240301",
+  "articles": 43,
+  "ko": 37,
+  "vu": "2026-12-27"
+ },
+ "travail": {
+  "nom": "Code du travail",
+  "titre": "Code du travail",
+  "theme": "Travail",
+  "date": "2026-12-19",
+  "lien": "https://legilux.public.lu/eli/etat/leg/loi/2006/07/31/n2/consolide/20261219",
+  "articles": 1187,
+  "ko": 1733,
+  "vu": "2026-12-27"
+ },
+ "immigration": {
+  "nom": "Séjour et immigration",
+  "titre": "Loi modifiée du 29 août 2008 sur la libre circulation des personnes et l'immigration",
+  "theme": "Séjour",
+  "date": "2026-12-05",
+  "lien": "https://legilux.public.lu/eli/etat/leg/loi/2008/08/29/n1/consolide/20261205",
+  "articles": 203,
+  "ko": 370,
+  "vu": "2026-12-27"
+ },
+ "nationalite": {
+  "nom": "Nationalité",
+  "titre": "Loi modifiée du 8 mars 2017 sur la nationalité luxembourgeoise",
+  "theme": "Séjour",
+  "date": "2024-12-24",
+  "lien": "https://legilux.public.lu/eli/etat/leg/loi/2017/03/08/a289/consolide/20241224",
+  "articles": 109,
+  "ko": 87,
+  "vu": "2026-12-27"
+ },
+ "registre": {
+  "nom": "Déclaration d'arrivée, carte d'identité",
+  "titre": "Loi modifiée du 19 juin 2013 relative à l'identification des personnes physiques",
+  "theme": "Séjour",
+  "date": "2022-07-31",
+  "lien": "https://legilux.public.lu/eli/etat/leg/loi/2013/06/19/n3/consolide/20220731",
+  "articles": 55,
+  "ko": 71,
+  "vu": "2026-12-27"
+ },
+ "revis": {
+  "nom": "Revis, revenu d'inclusion",
+  "titre": "Loi modifiée du 28 juillet 2018 relative au revenu d'inclusion sociale",
+  "theme": "Aides et santé",
+  "date": "2026-06-12",
+  "lien": "https://legilux.public.lu/eli/etat/leg/loi/2018/07/28/a630/consolide/20260612",
+  "articles": 55,
+  "ko": 65,
+  "vu": "2026-12-27"
+ },
+ "etudes": {
+  "nom": "Aide aux études",
+  "titre": "Loi modifiée du 24 juillet 2014 concernant l'aide financière de l'État pour études supérieures",
+  "theme": "Famille et études",
+  "date": "2022-08-01",
+  "lien": "https://legilux.public.lu/eli/etat/leg/loi/2014/07/24/n1/consolide/20220801",
+  "articles": 14,
+  "ko": 34,
+  "vu": "2026-12-27"
+ },
+ "jeunesse": {
+  "nom": "Garde d'enfants, chèque-service",
+  "titre": "Loi modifiée du 4 juillet 2008 sur la jeunesse",
+  "theme": "Famille et études",
+  "date": "2026-01-01",
+  "lien": "https://legilux.public.lu/eli/etat/leg/loi/2008/07/04/n1/consolide/20260101",
+  "articles": 46,
+  "ko": 83,
+  "vu": "2026-12-27"
+ },
+ "partenariat": {
+  "nom": "Partenariat (Pacs)",
+  "titre": "Loi modifiée du 9 juillet 2004 relative aux effets légaux de certains partenariats",
+  "theme": "Famille et études",
+  "date": "2018-11-01",
+  "lien": "https://legilux.public.lu/eli/etat/leg/loi/2004/07/09/n3/consolide/20181101",
+  "articles": 35,
+  "ko": 69,
+  "vu": "2026-12-27"
+ },
+ "civil": {
+  "nom": "Code civil",
+  "titre": "Code civil",
+  "theme": "Famille et études",
+  "date": "2026-12-01",
+  "lien": "https://legilux.public.lu/eli/etat/leg/loi/1804/03/21/n1/consolide/20261201",
+  "articles": 2263,
+  "ko": 1099,
+  "vu": "2026-12-27"
+ },
+ "consommation": {
+  "nom": "Code de la consommation",
+  "titre": "Code de la consommation",
+  "theme": "Achats et contrats",
+  "date": "2026-11-20",
+  "lien": "https://legilux.public.lu/eli/etat/leg/loi/2011/04/08/n2/consolide/20261120",
+  "articles": 389,
+  "ko": 884,
+  "vu": "2026-12-27"
+ },
+ "assurance": {
+  "nom": "Contrat d'assurance",
+  "titre": "Loi modifiée du 27 juillet 1997 sur le contrat d'assurance",
+  "theme": "Achats et contrats",
+  "date": "2025-11-25",
+  "lien": "https://legilux.public.lu/eli/etat/leg/loi/1997/07/27/n10/consolide/20251125",
+  "articles": 148,
+  "ko": 129,
+  "vu": "2026-12-27"
+ }
+}

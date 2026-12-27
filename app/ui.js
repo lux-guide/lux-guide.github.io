@@ -3485,6 +3485,10 @@
       // Question d'assurance : la main passe au comparateur, qui sait faire ce
       // que l'assistant general ne fait pas, construire le tableau. On lui
       // transmet la question telle quelle plutot que d'y repondre deux fois.
+      // Le guide résume, la loi fait foi : la même question, posée aux textes.
+      if (r.sources && r.sources.length) {
+        chips.push({ label: "Voir ce que dit la loi", action: function () { location.href = "lois/#q=" + encodeURIComponent(q); } });
+      }
       if (r.comparateur) {
         chips.push({
           label: "Construire le tableau de comparaison",
