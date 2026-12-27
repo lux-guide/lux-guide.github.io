@@ -10,6 +10,7 @@ var ATTENDU = {
   "Combien coûte la crèche ?": "garde",
   "Qui garde mon enfant après l'école ?": "garde",
   "Mon propriétaire augmente le loyer, est-ce qu'il a le droit ?": "bail",
+  "Mon loyer est trop cher, que faire ?": "bail",
   "Qui paie les frais d'agence ?": "bail",
   "Est-ce que je peux quitter mon appartement avant la fin du bail ?": "demenager|bail",
   "Le propriétaire ne me rend pas ma caution": "bail",

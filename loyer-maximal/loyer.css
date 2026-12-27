@@ -1,0 +1,30 @@
+#lm { display: grid; gap: 30px clamp(30px, 5vw, 70px); margin: 26px 0 0; }
+#lm[hidden] { display: none; }
+#lm > * { min-width: 0; }
+@media (min-width: 900px) { #lm { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); align-items: start; } }
+#lm form { padding: clamp(18px, 3vw, 28px); border-radius: 22px; background: var(--accent-soft); }
+#lm .duo { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 14px; align-items: end; }
+#lm label { display: block; margin: 0 0 16px; font-size: 15px; font-weight: 550; line-height: 1.35; color: var(--text); }
+#lm label small { display: block; font-size: 13.5px; font-weight: 400; color: var(--text-2); }
+#lm input { display: block; width: 100%; min-height: 48px; margin: 6px 0 0; padding: 8px 12px; border: 1px solid var(--border-fort); border-radius: 10px; background: var(--surface); color: var(--text); font: inherit; font-size: 16px; font-weight: 450; }
+#lm summary { display: flex; align-items: center; min-height: 44px; margin-bottom: 8px; color: var(--accent); font-weight: 600; cursor: pointer; }
+#lm summary::before { content: "+"; width: 22px; font-size: 20px; }
+#lm details[open] summary::before { content: "−"; }
+#lm summary::-webkit-details-marker { display: none; }
+.lm-vider { min-height: 40px; padding: 0; border: 0; background: none; color: var(--accent); font: inherit; text-decoration: underline; cursor: pointer; }
+.lm-res { scroll-margin-top: calc(var(--h-top, 70px) + 16px); }
+#lm .lm-res h2 { margin: 0 0 6px; font-size: 30px; }
+#lm .lm-res h3 { margin: 26px 0 8px; font-size: 19px; }
+#lm .lm-gros { margin: 0 0 8px; font-family: var(--serif); font-size: clamp(44px, 8vw, 64px); line-height: 1.05; color: var(--accent); }
+.lm-gros small { font: 450 15px var(--sans); color: var(--text-2); }
+#lm .lm-verdict { margin: 0 0 12px; padding: 12px 16px; border-radius: 12px; background: var(--accent-soft); color: var(--text); }
+#lm .lm-verdict.haut { background: var(--warn-soft); }
+#lm dl { margin: 0; }
+#lm dl div { display: flex; justify-content: space-between; gap: 16px; padding: 9px 0; border-top: 1px solid var(--border); font-size: 15px; }
+#lm dl div:first-child { border-top: 0; }
+#lm dt { font-weight: 400; color: var(--text-2); }
+#lm dd { flex: none; margin: 0; font-variant-numeric: tabular-nums; }
+#lm .fort dt, #lm .fort dd { font-weight: 650; color: var(--text); }
+.lm-suite li { margin: 0 0 8px; line-height: 1.55; }
+.lm-texte { margin-top: 56px; max-width: 44em; }
+@media print { #lm form { display: none; } }

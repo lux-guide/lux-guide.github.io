@@ -40,7 +40,7 @@
 <!-- La barre, ses menus et leur comportement sont communs a tout le site :
      app/entete.js les ecrit ici, avant que les autres scripts ne les cherchent. -->
 <header class="top" id="entete" data-racine=""></header>
-<script src="app/entete.js?v=15"></script>
+<script src="app/entete.js?v=16"></script>
 
 <main id="contenu">
 
@@ -179,6 +179,7 @@
         <li><a href="actualites/">Ce qui change : les actualités utiles</a></li>
         <li><a href="echeances/">Mes échéances, à mettre dans l'agenda</a></li>
         <li><a href="lettres/">Lettres prêtes à envoyer : bail, garantie, démission</a></li>
+        <li><a href="loyer-maximal/">Mon loyer dépasse-t-il le plafond légal ?</a></li>
         <li><a href="salaire-net/">Du brut au net, en un tableau</a></li>
         <li><a href="sources/">Les sources du guide, vérifiées chaque jour</a></li>
         <li><a href="communes/loyers-et-trajets.html">Loyers et trajets des cent communes, en un tableau</a></li>
@@ -208,7 +209,7 @@
   <!-- Parcours -->
   <section class="panel" role="region" aria-label="Parcours d'installation" id="panel-parcours" hidden>
     <h1>Parcours d'installation</h1>
-    <p class="lead">Cochez ce qui est fait. L'ordre compte : tout part de la commune, dans les 8 jours.</p>
+    <p class="lead">Cochez ce qui est fait. L'ordre compte : tout part de la commune, dans les 8 jours. Sans compte à créer : vos cases restent sur cet appareil.</p>
     <!-- La chaîne se lit comme une suite numérotée, pas comme un paragraphe :
          c'est l'ordre qui compte. -->
     <ol class="chaine" aria-label="La chaîne à ne pas casser">
@@ -1238,7 +1239,7 @@
 
 <script src="app/bareme.js?v=40"></script>
 <script src="app/fiches/vehicule.js?v=4"></script>
-<script src="app/kb.js?v=55"></script>
+<script src="app/kb.js?v=56"></script>
 <script src="app/guide.js?v=2"></script>
 <script src="app/simulateur.js?v=42"></script>
 <script src="app/annee.js?v=1"></script>
@@ -1257,7 +1258,7 @@
 <!-- Avant ui.js et hors du chargeur différé : le bloc « Par où commencer ? »
      est le deuxième écran de l'accueil, il doit être là au premier affichage. -->
 <script src="app/chemins.js?v=5"></script>
-<script src="app/ui.js?v=80"></script>
+<script src="app/ui.js?v=81"></script>
 <script src="app/carrousel.js?v=3"></script>
 <!-- Les modules d'onglet ne servent pas au premier affichage de l'accueil :
      ils arrivent juste après, dans l'ordre, sans retenir la page. Une adresse
@@ -1280,6 +1281,6 @@
 })();
 </script>
 <!-- La recherche reste chargée d'emblée : son bouton et son raccourci doivent répondre à la première frappe. -->
-<script src="app/palette.js?v=16"></script>
+<script src="app/palette.js?v=17"></script>
 </body>
 </html>
