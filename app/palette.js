@@ -36,7 +36,7 @@
   // Les 906 communes de l'autre côté de la frontière : 120 Ko une fois
   // compressées, donc jamais demandées d'avance (voir frontaliersVoulus).
   var URL_FRONTALIERS = "cartes/frontaliers_kb.js?v=1";
-  var URL_GUIDE = ["app/fiches/vehicule.js?v=4", "app/kb.js?v=52", "app/avantages.js?v=9"];
+  var URL_GUIDE = ["app/fiches/vehicule.js?v=4", "app/kb.js?v=53", "app/avantages.js?v=9"];
 
   var entete = document.getElementById("entete");
   var racine = entete ? (entete.getAttribute("data-racine") || "") : "";
@@ -659,8 +659,9 @@
 
   function ouvrirQuestion(id) {
     aller("faq");
-    // Un filtre resté dans la barre des questions cacherait celle qu'on ouvre.
-    var qf = document.getElementById("q-faq");
+    // Un filtre ou un thème resté choisi cacherait la question qu'on ouvre.
+    var qf = document.getElementById("q-faq"), tous = document.querySelector("#faq-themes .chip");
+    if (tous && !tous.classList.contains("actif")) tous.click();
     if (qf && qf.value) {
       qf.value = "";
       qf.dispatchEvent(new Event("input", { bubbles: true }));
@@ -673,6 +674,7 @@
       }
       return null;
     }, function (d) {
+      d.hidden = false;
       d.open = true;
       var s = d.querySelector("summary");
       s.setAttribute("data-pal-vise", "");

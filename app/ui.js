@@ -1109,6 +1109,13 @@
     if (h.indexOf("avantages/") === 0) { ouvrir("avantages", true); return; }
     // #accueil/chemin/2 : l'accueil s'ouvre, app/chemins.js lit le numéro.
     if (h.indexOf("accueil/") === 0) { ouvrir("accueil", true); return; }
+    // #faq/logement : les questions d'un seul thème, lien partageable.
+    if (h.indexOf("faq/") === 0) {
+      ouvrir("faq", true);
+      var voulu = h.slice(4).toLowerCase();
+      ORDRE_FICHES.map(function (o) { return o[0]; }).concat("Frontaliers").forEach(function (t) { if (t.toLowerCase() === voulu) choisirThemeFaq(t); });
+      return;
+    }
     if (h.indexOf("simulateur/") === 0) {
       ouvrir("simulateur", true);
       choisirVueSim(h.slice(11), true);
@@ -1966,24 +1973,69 @@
       .replace(/[^a-z0-9\s]/g, " ").replace(/\s+/g, " ").trim();
   }
 
+  // Le thème choisi : une catégorie de la base, « Frontaliers », ou rien.
+  // Les frontaliers traversent toutes les catégories (impôt, chômage, études).
+  var themeFaq = "", FAQ_EXTRAIT = 3;
+  function ficheDe(item) { return window.KB.fiches.filter(function (x) { return x.id === item.fiche; })[0]; }
+  function dansTheme(item, t) {
+    if (t === "Frontaliers") return item.fiche === "frontalier" || /frontali|fronti[eè]re|hors du Luxembourg/i.test(item.q);
+    var f = ficheDe(item);
+    return (f ? f.cat : "Divers") === t;
+  }
+  // Le mot du visiteur n'est pas toujours celui de la réponse : « caution » pour
+  // la garantie locative. Chaque ligne se cherche d'un bloc.
+  var MEMES_MOTS = [["caution", "garantie locative"], ["creche", "garderie", "nounou"], ["voiture", "vehicule"], ["poubelle", "dechet"],
+    ["retraite", "pension"], ["bourse", "aidefi"], ["appartement", "logement"], ["conge", "vacance"], ["mutuelle", "complementaire"], ["vire", "licencie"]];
+  function motsFaq(t) {
+    var court = t.length > 3 ? t.replace(/[sx]$/, "") : t;
+    var l = MEMES_MOTS.filter(function (m) { return m[0] === court || m.indexOf(court) > 0; })[0];
+    return l || [court];
+  }
+  function pucesFaq() {
+    var zone = $("#faq-themes");
+    if (!zone) return;
+    var themes = ORDRE_FICHES.map(function (o) { return o[0]; }).concat("Frontaliers"), vise = document.activeElement && zone.contains(document.activeElement);
+    zone.innerHTML = "";
+    [""].concat(themes).forEach(function (t) {
+      var n = t ? window.KB.faq.filter(function (q) { return dansTheme(q, t); }).length : window.KB.faq.length;
+      if (!n) return;
+      var b = el("button", "chip" + (t === themeFaq ? " actif" : ""), (t ? libelleCat(t) : "Tous les thèmes") + " " + n);
+      b.type = "button";
+      b.setAttribute("aria-pressed", t === themeFaq);
+      b.addEventListener("click", function () { choisirThemeFaq(t, true); });
+      zone.appendChild(b);
+      if (vise && t === themeFaq) b.focus({ preventScroll: true });
+    });
+  }
+  function choisirThemeFaq(t, adresse) {
+    themeFaq = t;
+    $("#q-faq").value = "";
+    rendreFaq();
+    // L'adresse suit, pour envoyer un thème à quelqu'un.
+    if (adresse) try { history.replaceState(history.state, "", t ? "#faq/" + t.toLowerCase() : "#faq"); } catch (e) { /* file:// */ }
+  }
+
   function rendreFaq(filtre) {
     var liste = $("#faq-liste");
     if (!liste) return;
     liste.innerHTML = "";
 
     var termes = normaliserFaq(filtre || "").split(" ").filter(function (t) { return t.length > 1; });
+    // Chercher porte sur toutes les questions : un thème resté choisi cacherait la bonne.
+    if (termes.length) themeFaq = "";
+    pucesFaq();
     var visibles = window.KB.faq.filter(function (item) {
-      if (!termes.length) return true;
+      if (!termes.length) return !themeFaq || dansTheme(item, themeFaq);
       var hay = normaliserFaq(item.q + " " + item.a);
-      return termes.every(function (t) { return hay.indexOf(t) !== -1; });
+      return termes.every(function (t) { return motsFaq(t).some(function (m) { return hay.indexOf(m) !== -1; }); });
     });
 
     var compte = $("#faq-compte");
     if (compte) {
-      compte.textContent = termes.length
+      compte.textContent = termes.length || themeFaq
         ? visibles.length + " / " + window.KB.faq.length + " questions"
         : window.KB.faq.length + " questions";
-      if (termes.length) annoncer(visibles.length + (visibles.length > 1 ? " questions" : " question") + " sur " + window.KB.faq.length, $("#panel-faq"));
+      if (termes.length || themeFaq) annoncer(visibles.length + (visibles.length > 1 ? " questions" : " question") + " sur " + window.KB.faq.length, $("#panel-faq"));
     }
 
     if (!visibles.length) {
@@ -2008,8 +2060,7 @@
     // Groupement par theme, via la categorie de la fiche liee
     var groupes = {}, ordre = [];
     visibles.forEach(function (item) {
-      var f = window.KB.fiches.filter(function (x) { return x.id === item.fiche; })[0];
-      var cat = f ? f.cat : "Divers";
+      var f = ficheDe(item), cat = f ? f.cat : "Divers";
       if (!groupes[cat]) { groupes[cat] = []; ordre.push(cat); }
       groupes[cat].push({ item: item, fiche: f });
     });
@@ -2019,8 +2070,13 @@
     ordre.sort(function (x, y) { return rangTheme(x) - rangTheme(y); });
     ordre.forEach(function (cat) {
       liste.appendChild(el("h2", "faq-groupe", libelleCat(cat)));
-      groupes[cat].forEach(function (x) {
+      groupes[cat] = groupes[cat].filter(function (x) { return x.item.une; }).concat(groupes[cat].filter(function (x) { return !x.item.une; }));
+      // Sans thème ni recherche, trois questions par thème : cent à la file
+      // faisaient dix écrans de téléphone. Les autres restent dans la page, cachées.
+      var court = !termes.length && !themeFaq && groupes[cat].length > FAQ_EXTRAIT + 1;
+      groupes[cat].forEach(function (x, i) {
         var d = el("details", "faq-item");
+        d.hidden = court && i >= FAQ_EXTRAIT;
         d.appendChild(el("summary", null, x.item.q));
         var corps = el("div", "faq-corps");
         corps.appendChild(el("p", null, x.item.a));
@@ -2044,6 +2100,17 @@
         d.appendChild(corps);
         liste.appendChild(d);
       });
+      if (court) {
+        var plus = el("button", "lien-fiche faq-plus", "Voir les " + groupes[cat].length + " questions : " + libelleCat(cat));
+        plus.type = "button";
+        plus.addEventListener("click", function () {
+          choisirThemeFaq(cat, true);
+          var actif = $("#faq-themes .actif");
+          actif.focus({ preventScroll: true });
+          $("#faq-themes").scrollIntoView({ block: "start" });
+        });
+        liste.appendChild(plus);
+      }
     });
   }
 
