@@ -419,7 +419,7 @@ function pageLettres() {
     h.push('<section class="lt" id="' + l.id + '"><h2 tabindex="-1">' + esc(l.titre) + "</h2><p>" + esc(l.quand) + '</p>\n<div class="lt-grille"><div class="lt-form"></div>\n<article class="lt-papier" aria-label="La lettre">' + L.papier(l, {}) + '</article>\n<div class="lt-regles"><h3>À savoir</h3><ul>' +
       l.regles.map(function (r) { return "<li>" + esc(r) + "</li>"; }).join("") + "</ul><h3>Comment l'envoyer</h3><p>" + esc(l.envoi) + '</p><p class="lt-sources">' + l.sources.map(function (s) { return lien(s.u, s.t); }).join("\n") + '<a href="../fiches/' + l.fiche[0].replace(/_/g, "-") + '.html">La fiche : ' + esc(l.fiche[1]) + "</a></p></div></div></section>\n");
   });
-  h.push('</div>\n<p class="hint" style="margin-top:34px">Ce sont des modèles, pas un conseil juridique. En cas de litige, relisez votre contrat et demandez conseil avant d\'envoyer.</p>\n</main>\n<script src="../app/lettres.js?v=1"></script>\n');
+  h.push('</div>\n<p class="hint" style="margin-top:34px">Ce sont des modèles, pas un conseil juridique. En cas de litige, relisez votre contrat et demandez conseil avant d\'envoyer.</p>\n</main>\n<script src="../app/lettres.js?v=2"></script>\n');
   var corps = h.join("");
   return { fichier: "lettres/index.html", corps: corps, rendre: function () {
     return tete({ titre: "Lettres types au Luxembourg : bail, garantie, démission", desc: desc, url: SITE + "lettres/", type: "website", css: "lettres.css?v=1", ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Lettres", "lettres/"]])] } }) + corps + PIED;
