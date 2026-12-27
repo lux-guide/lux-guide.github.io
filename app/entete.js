@@ -169,6 +169,10 @@
   h += "</nav>";
 
   h += '<div class="top-outils">';
+  // Qui ne lit pas le français ne lira pas les menus : deux lettres, à la même
+  // place partout. Sur une fiche traduite, elles mènent à sa traduction.
+  var trad = document.querySelector('link[rel="alternate"][hreflang="en"]');
+  h += '<a class="outil outil-en" lang="en" hreflang="en" href="' + esc(racine + (trad ? trad.getAttribute("href").split("/").slice(-2).join("/") : "en/")) + '" title="Guides in English" aria-label="EN, guides in English">EN</a>';
   // La recherche universelle (app/palette.js, qui écoute ce bouton). Un bouton
   // sur toutes les pages : le raccourci clavier ne se devine pas, et un
   // téléphone n'a pas de clavier. Le raccourci s'écrit à côté de la loupe sur

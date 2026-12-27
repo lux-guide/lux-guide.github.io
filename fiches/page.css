@@ -50,3 +50,10 @@
 .fp-large .vide { color: var(--muted); font-size: 13px; }
 @media (max-width: 700px) { .fp-large tbody th a { max-width: 128px; padding: 4px 10px; } .fp-large td { padding: 0 12px; } .fp-large thead button { padding: 6px 12px; } .fp .table-wrap:not(.fp-large) :is(th, td) { padding: 11px 9px; letter-spacing: 0; } }
 @media print { .fp-large { max-height: none; } }
+/* Le passage d'une langue à l'autre, et la barre des pages en anglais */
+.fp-fil { display: flex; flex-wrap: wrap; align-items: center; gap: 0 5px; }
+.fp-fil .fp-langue { margin-left: auto; font-weight: 600; }
+.en-nav { display: flex; gap: 22px; margin-left: auto; }
+.en-nav a { display: inline-flex; align-items: center; min-height: 44px; font-size: 15px; font-weight: 550; color: var(--text-2); text-decoration: none; }
+.en-nav a:hover { color: var(--accent); text-decoration: underline; }
+:root[lang="en"] { --h-bas: 0px; }

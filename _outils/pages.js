@@ -1,6 +1,6 @@
 // Fabrique une page web par fiche (fiches/<id>.html), une par commune
 // (communes/<nom>.html), leurs deux sommaires, deux tableaux (salaire-net/ et
-// communes/loyers-et-trajets.html), sitemap.xml et robots.txt.
+// communes/loyers-et-trajets.html), dix fiches en anglais (en/), sitemap.xml et robots.txt.
 //
 // Pourquoi : dans le guide, une fiche s'ouvre derrière un # (/#fiche/bail). Un
 // moteur de recherche ignore ce qui suit le # et ne voyait donc qu'une seule
@@ -11,6 +11,7 @@
 // par _outils/portraits.js) : ne jamais corriger une page fabriquée à la main.
 //
 //   node _outils/pages.js              écrit les fichiers
+//   node _outils/pages.js --empreintes donne celles du français, pour les traductions
 //   node _outils/pages.js --verifier   n'écrit rien, échoue si une page est en retard
 "use strict";
 var fs = require("fs"), path = require("path"), vm = require("vm");
@@ -26,6 +27,18 @@ var ctx = vm.createContext({ window: w, document: { getElementById: function () 
 ["app/fiches/vehicule.js", "app/kb.js", "app/guide.js", "app/bareme.js", "app/simulateur.js", "app/avantages.js",
   "cartes/communes_kb.js", "cartes/trajets_kb.js", "app/trajets.js"].forEach(function (f) { vm.runInContext(lire(f), ctx, { filename: f }); });
 var KB = w.KB;
+
+// ---------- Les traductions ----------
+// L'empreinte du français : ce qui se lit, plus l'adresse des sources.
+var EN = require("./traductions_en.js");
+function empreinte(f) {
+  var qs = KB.faq.filter(function (q) { return q.fiche === f.id; }).map(function (q) { return [q.q, q.a]; });
+  return require("crypto").createHash("sha1").update(JSON.stringify([f.titre, f.resume, f.corps, f.tableaux || [], f.aRetenir, qs, f.sources.map(function (s) { return s.u; })])).digest("hex").slice(0, 12);
+}
+if (process.argv.indexOf("--empreintes") !== -1) {
+  Object.keys(EN).forEach(function (id) { console.log(id + " " + empreinte(KB.fiches.filter(function (f) { return f.id === id; })[0])); });
+  process.exit(0);
+}
 
 // Les versions des fichiers partagés sont celles de l'accueil, lues et non recopiées.
 var accueil = lire("index.html");
@@ -55,29 +68,31 @@ function page(f) { return f.id.replace(/_/g, "-") + ".html"; }
 function titreSeo(f) { return /Luxembourg/i.test(f.titre) ? f.titre : f.titre + " au Luxembourg"; }
 
 function tete(o) {
-  return '<!doctype html>\n<html lang="fr">\n<head>\n<meta charset="utf-8">\n' +
+  return '<!doctype html>\n<html lang="' + (o.en ? "en" : "fr") + '">\n<head>\n<meta charset="utf-8">\n' +
     '<!-- Page fabriquée par _outils/pages.js : corriger la base, pas ce fichier. -->\n' +
     '<meta name="viewport" content="width=device-width, initial-scale=1">\n' +
     "<title>" + esc(o.titre) + "</title>\n" +
     '<meta name="description" content="' + esc(o.desc) + '">\n' +
     '<link rel="canonical" href="' + o.url + '">\n' +
+    // Les deux langues d'une même fiche se désignent l'une l'autre.
+    (o.langues ? ["fr", "en"].map(function (l) { return '<link rel="alternate" hreflang="' + l + '" href="' + SITE + o.langues[l] + '">\n'; }).join("") : "") +
     '<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">\n' +
     '<link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32">\n' +
     '<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">\n' +
     '<meta name="theme-color" content="#fcfcfd" media="(prefers-color-scheme: light)">\n' +
     '<meta name="theme-color" content="#080a0f" media="(prefers-color-scheme: dark)">\n' +
     '<meta property="og:type" content="' + o.type + '">\n<meta property="og:site_name" content="Vivre au Luxembourg">\n' +
-    '<meta property="og:locale" content="fr_FR">\n<meta property="og:title" content="' + esc(o.titre) + '">\n' +
+    '<meta property="og:locale" content="' + (o.en ? "en_GB" : "fr_FR") + '">\n<meta property="og:title" content="' + esc(o.titre) + '">\n' +
     '<meta property="og:description" content="' + esc(o.desc) + '">\n<meta property="og:url" content="' + o.url + '">\n' +
     '<meta property="og:image" content="' + SITE + 'assets/partage.jpg">\n<meta property="og:image:width" content="1200">\n' +
     '<meta property="og:image:height" content="630">\n<meta name="twitter:card" content="summary_large_image">\n' +
     '<link rel="preload" href="../assets/polices/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>\n' +
     '<link rel="preload" href="../assets/polices/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>\n' +
     '<link rel="stylesheet" href="../' + v("app/styles.css") + '">\n<link rel="stylesheet" href="../' + v("app/entete.css") + '">\n' +
-    '<link rel="stylesheet" href="../fiches/page.css?v=2">\n' +
+    '<link rel="stylesheet" href="../fiches/page.css?v=3">\n' +
     '<script type="application/ld+json">' + JSON.stringify(o.ld).replace(/</g, "\\u003c") + "</script>\n" +
     '<script src="../' + v("app/mesure.js") + '" defer></script>\n</head>\n<body>\n\n' +
-    '<header class="top" id="entete" data-racine="../"></header>\n<script src="../' + v("app/entete.js") + '"></script>\n\n';
+    (o.en ? ENTETE_EN : '<header class="top" id="entete" data-racine="../"></header>\n<script src="../' + v("app/entete.js") + '"></script>\n\n');
 }
 var PIED = '\n<footer class="fp-pied"><p>Guide indépendant, sans lien avec l\'État luxembourgeois. Seules les pages officielles citées en source font foi.</p>\n' +
   '<p><a href="../">Accueil</a> <a href="../fiches/">Toutes les fiches</a> <a href="../communes/">Toutes les communes</a> <a href="../salaire-net/">Du brut au net</a> <a href="../#donnees">Données publiques</a> <a href="#" data-cookies>Cookies</a></p></footer>\n\n' +
@@ -96,7 +111,7 @@ function table(t) {
 
 function fiche(f) {
   var url = SITE + "fiches/" + page(f), outil = OUTILS[f.cat] || DEFAUT, h = [];
-  h.push('<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> <a href="./">Fiches</a> <span aria-hidden="true">/</span> <a href="./#' + f.cat.toLowerCase() + '">' + esc(cat(f.cat)) + "</a></nav>\n");
+  h.push('<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> <a href="./">Fiches</a> <span aria-hidden="true">/</span> <a href="./#' + f.cat.toLowerCase() + '">' + esc(cat(f.cat)) + "</a>" + (EN[f.id] ? '<a class="fp-langue" lang="en" hreflang="en" href="../en/' + EN[f.id].fichier + '.html">Read in English</a>' : "") + "</nav>\n");
   h.push("<h1>" + esc(f.titre) + "</h1>\n" + '<div class="detail-corps">\n<article class="detail-texte">\n<p class="chapo">' + esc(f.resume) + "</p>\n");
   (f.corps || []).forEach(function (p) { h.push(p && p.h ? "<h2>" + esc(p.h) + "</h2>\n" : "<p>" + esc(p) + "</p>\n"); });
   (f.tableaux || []).forEach(function (t) { h.push(table(t)); });
@@ -118,7 +133,7 @@ function fiche(f) {
     return '<a href="' + page(x) + '">' + esc(x.titre) + "</a>";
   }).join("\n") + "</div>\n</aside>\n</div>\n</main>\n");
   return { fichier: "fiches/" + page(f), corps: h.join(""), rendre: function (date) {
-    return tete({ titre: titreSeo(f), desc: f.resume, url: url, type: "article", ld: { "@context": "https://schema.org", "@graph": [
+    return tete({ titre: titreSeo(f), desc: f.resume, url: url, type: "article", langues: EN[f.id] && { fr: "fiches/" + page(f), en: "en/" + EN[f.id].fichier + ".html" }, ld: { "@context": "https://schema.org", "@graph": [
       { "@type": "Article", headline: titreSeo(f), description: f.resume, inLanguage: "fr", url: url, dateModified: date,
         citation: f.sources.map(function (s) { return s.u; }).filter(Boolean), publisher: { "@type": "Organization", name: "Vivre au Luxembourg", url: SITE } },
       fil([["Accueil", ""], ["Fiches", "fiches/"], [f.titre, "fiches/" + page(f)]])
@@ -299,6 +314,61 @@ function tableauCommunes() {
   } };
 }
 
+// ---------- Les fiches en anglais ----------
+// Une barre à elles : celle du site est en français, ses menus aussi. Le thème
+// choisi dans le guide s'applique ici comme ailleurs.
+var ENTETE_EN = '<header class="top"><div class="top-in"><a class="brand" href="./" aria-label="Living in Luxembourg, all guides in English">' +
+  '<span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.6 8.4 13.4 13.4 8.4 15.6 10.6 10.6z" fill="currentColor"/></svg></span>' +
+  '<span class="brand-lock"><span class="brand-txt">Living</span> <span class="brand-desc">in Luxembourg</span></span></a>' +
+  '<nav class="en-nav" aria-label="Main"><a href="./">All guides</a><a href="../" lang="fr" hreflang="fr">Français</a></nav></div></header>\n' +
+  '<script>try{var t=localStorage.getItem("luxguide.theme.v1");if(t==="clair"||t==="sombre")document.documentElement.setAttribute("data-theme",t==="clair"?"light":"dark")}catch(e){}</script>\n\n';
+var PIED_EN = '\n<footer class="fp-pied"><p>Independent guide, not linked to the Luxembourg State. Only the official pages cited as sources are authoritative.</p>\n' +
+  '<p><a href="./">All guides in English</a> <a href="../" lang="fr" hreflang="fr">Site en français</a> <a href="#" data-cookies>Cookies</a></p></footer>\n</body>\n</html>\n';
+var MOIS_EN = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+function lue(t) {
+  var m = t.match(/lue? le (\d+) (\S+) (\d{4})\)/);
+  return m ? " (read on " + m[1] + " " + MOIS_EN[MOIS.indexOf(m[2])] + " " + m[3] + ")" : "";
+}
+// Les outils du site sont en français, mais ce sont surtout des chiffres et des cartes.
+var OUTILS_EN = [["../salaire-net/", "Gross to net salary", "Monthly take-home pay from €3,000 to €12,000 gross, by tax class"], ["../communes/loyers-et-trajets.html", "Rents and travel times", "All one hundred communes in one table you can sort"], ["../#trouver", "Find my commune", "Your budget, your workplace, what matters to you: the communes ranked"], ["../#cartes", "Maps", "Rents, prices, schools and population, commune by commune"]];
+function outilsEn(titre) { return "<h2>" + titre + "</h2>" + OUTILS_EN.map(function (x) { return '<a href="' + x[0] + '" hreflang="fr">' + x[1] + '</a><p class="hint">' + x[2] + "</p>"; }).join("\n"); }
+var perimees = [];
+function ficheEn(id) {
+  var t = EN[id], f = KB.fiches.filter(function (x) { return x.id === id; })[0], qs = KB.faq.filter(function (q) { return q.fiche === id; });
+  if (!f) throw new Error("Traduction sans fiche : " + id);
+  if (t.empreinte !== empreinte(f)) perimees.push(id);
+  if (t.faq.length !== qs.length || t.sources.length !== f.sources.length || t.aRetenir.length !== f.aRetenir.length) throw new Error("Traduction incomplète : " + id);
+  var fich = "en/" + t.fichier + ".html", url = SITE + fich, h = [];
+  h.push('<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Breadcrumb"><a href="./">All guides</a> <span aria-hidden="true">/</span> <span>' + esc(t.theme) + '</span><a class="fp-langue" lang="fr" hreflang="fr" href="../fiches/' + page(f) + '">Lire en français</a></nav>\n');
+  h.push("<h1>" + esc(t.titre) + '</h1>\n<div class="detail-corps">\n<article class="detail-texte">\n<p class="chapo">' + esc(t.resume) + "</p>\n");
+  t.corps.forEach(function (p) { h.push(p.h ? "<h2>" + esc(p.h) + "</h2>\n" : p.l ? "<ul>" + p.l.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("\n") + "</ul>\n" : "<p>" + esc(p) + "</p>\n"); });
+  h.push("<h2>" + (t.faq.length > 1 ? "Common questions" : "Common question") + "</h2>\n" + t.faq.map(function (q) { return "<h3>" + esc(q[0]) + "</h3>\n<p>" + esc(q[1]) + "</p>\n"; }).join(""));
+  h.push('</article>\n<aside class="detail-cote">\n<div class="bloc cle"><h2>Key points</h2><ul>' + t.aRetenir.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul></div>\n");
+  h.push('<div class="bloc"><h2>Official sources</h2>' + f.sources.map(function (s, i) { return lien(s.u, t.sources[i] + lue(s.t)); }).join("\n") + '<p class="hint">Most of these pages are in French.</p></div>\n');
+  h.push('<div class="bloc">' + outilsEn("Useful tools, in French") + '</div>\n<div class="bloc"><h2>Read next</h2>');
+  var ids = Object.keys(EN), k = ids.indexOf(id);
+  h.push(ids.slice(k + 1).concat(ids.slice(0, k)).slice(0, 4).map(function (x) { return '<a href="' + EN[x].fichier + '.html">' + esc(EN[x].titre) + "</a>"; }).join("\n") + "</div>\n</aside>\n</div>\n</main>\n");
+  var corps = h.join("");
+  return { fichier: fich, corps: corps, rendre: function (date) {
+    return tete({ en: true, titre: t.seo, desc: t.resume, url: url, type: "article", langues: { fr: "fiches/" + page(f), en: fich }, ld: { "@context": "https://schema.org", "@graph": [
+      { "@type": "Article", headline: t.seo, description: t.resume, inLanguage: "en", url: url, dateModified: date, citation: f.sources.map(function (s) { return s.u; }), publisher: { "@type": "Organization", name: "Vivre au Luxembourg", url: SITE } },
+      fil([["Guides in English", "en/"], [t.titre, fich]])] } }) + corps + PIED_EN;
+  } };
+}
+function sommaireEn() {
+  var ids = Object.keys(EN), themes = [];
+  ids.forEach(function (id) { if (themes.indexOf(EN[id].theme) < 0) themes.push(EN[id].theme); });
+  var titre = "Moving to Luxembourg: ten practical guides in English", desc = "Registering with your commune, renting a home, tax classes, schools, driving licence, car, healthcare: ten practical guides to Luxembourg, each with its official sources.";
+  var h = '<main id="contenu" class="fp">\n<h1>Moving to Luxembourg</h1>\n<p class="lead">Ten practical guides: what to do, in what order, by when. Each one cites its official sources.</p>\n' +
+    themes.map(function (th) { return "<section><h2>" + esc(th) + '</h2>\n<ul class="fp-liste">\n' + ids.filter(function (id) { return EN[id].theme === th; }).map(function (id) {
+      return '<li><a href="' + EN[id].fichier + '.html">' + esc(EN[id].titre) + "</a><p>" + esc(EN[id].resume) + "</p></li>"; }).join("\n") + "\n</ul></section>\n"; }).join("") +
+    '<section><h2>Useful tools</h2>\n<p class="lead">The rest of the site is in French, but these tools are mostly figures and maps.</p>\n<ul class="fp-liste">\n' +
+    OUTILS_EN.map(function (x) { return '<li><a href="' + x[0] + '" hreflang="fr">' + x[1] + "</a><p>" + x[2] + ".</p></li>"; }).join("\n") + "\n</ul></section>\n</main>\n";
+  return { fichier: "en/index.html", corps: h, rendre: function () {
+    return tete({ en: true, titre: titre, desc: desc, url: SITE + "en/", type: "website", langues: { fr: "", en: "en/" }, ld: { "@context": "https://schema.org", "@graph": [fil([["Guides in English", "en/"]])] } }) + h + PIED_EN;
+  } };
+}
+
 // ---------- Écriture ----------
 // La date d'une page ne bouge que si son texte bouge : annoncer du neuf à
 // chaque passage apprendrait aux moteurs à ne plus croire la date.
@@ -311,7 +381,7 @@ function ecrire(f, s) {
   fs.writeFileSync(path.join(RACINE, f), s);
 }
 var plan = [["", null], ["prevoyance/", null], ["immatriculation/", null]];
-var pages = [sommaire()].concat(KB.fiches.map(fiche), [salaires(), sommaireCommunes(), tableauCommunes()], PORTRAITS.communes.map(commune));
+var pages = [sommaire()].concat(KB.fiches.map(fiche), [salaires(), sommaireCommunes(), tableauCommunes()], PORTRAITS.communes.map(commune), [sommaireEn()], Object.keys(EN).map(ficheEn));
 pages.forEach(function (p) {
   var adr = p.fichier.replace(/index\.html$/, ""), meme = existant(p.fichier).indexOf(p.corps) !== -1;
   var date = (meme && dateDe(SITE + adr)) || jour;
@@ -323,10 +393,14 @@ ecrire("robots.txt", "User-agent: *\nAllow: /\n\nSitemap: " + SITE + "sitemap.xm
 
 // Une fiche retirée de la base laisse une page orpheline : on la signale, on ne l'efface pas.
 var voulues = pages.map(function (p) { return p.fichier; }), enTrop = [];
-["fiches", "communes"].forEach(function (d) {
+["fiches", "communes", "en"].forEach(function (d) {
   if (!fs.existsSync(path.join(RACINE, d))) return;
   fs.readdirSync(path.join(RACINE, d)).forEach(function (f) { if (/\.html$/.test(f) && voulues.indexOf(d + "/" + f) === -1) enTrop.push(d + "/" + f); });
 });
 if (enTrop.length) console.log("Pages à retirer, plus dans la base : " + enTrop.join(", "));
 if (retard.length) { console.log("En retard sur la base, relancer node _outils/pages.js : " + retard.join(", ")); process.exit(1); }
+if (perimees.length) {
+  console.log("Anglais à relire, le français a changé (_outils/traductions_en.js) : " + perimees.join(", "));
+  process.exit(1);
+}
 console.log(pages.length + " pages, " + (VERIFIER ? "à jour." : "écrites."));

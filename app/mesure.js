@@ -66,9 +66,10 @@
     }
     bandeau = document.createElement("section");
     bandeau.className = "mesure";
+    var en = document.documentElement.lang === "en";
     bandeau.setAttribute("aria-label", "Cookies");
-    bandeau.innerHTML = "<p>Cookies Google Analytics, pour compter les visites.</p>" +
-      '<div><button type="button" data-c="non">Refuser</button><button type="button" data-c="oui">Accepter</button></div>';
+    bandeau.innerHTML = "<p>" + (en ? "Google Analytics cookies, to count visits." : "Cookies Google Analytics, pour compter les visites.") + "</p>" +
+      '<div><button type="button" data-c="non">' + (en ? "Decline" : "Refuser") + '</button><button type="button" data-c="oui">' + (en ? "Accept" : "Accepter") + '</button></div>';
     bandeau.addEventListener("click", function (e) { var c = e.target.getAttribute("data-c"); if (c) choisir(c); });
     document.body.appendChild(bandeau);
   }
