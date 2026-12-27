@@ -56,7 +56,8 @@
       { panneau: "carte", nom: "Comparer des logements", aide: "Écoles, crèches et transports autour de chaque adresse" },
       { panneau: "lignes", nom: "Bus, tram et train", aide: "Les arrêts d'où l'on rejoint le travail sans changement" },
       { panneau: "cartes", nom: "Les communes, chiffre par chiffre", aide: "Loyers, salaires, écoles et nationalités, au Luxembourg et chez les trois voisins" },
-      { panneau: "jeux", nom: "Où jouer avec les enfants", aide: "Aires de jeux couvertes et parcs, filtrés par l'âge de l'enfant" }
+      { panneau: "jeux", nom: "Où jouer avec les enfants", aide: "Aires de jeux couvertes et parcs, filtrés par l'âge de l'enfant" },
+      { rubrique: "frontaliers", page: "frontaliers/", nom: "Frontaliers", aide: "France, Belgique, Allemagne : impôt, télétravail, soins, allocations" }
     ] }
   ];
 

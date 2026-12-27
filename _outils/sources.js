@@ -44,6 +44,7 @@ function relever() {
   });
   w.AVANTAGES.liste.forEach(function (a) { a.sources.forEach(function (s) { noter(s.u, s.t, "avantages/" + a.id); }); });
   w.LETTRES.liste.forEach(function (l) { l.sources.forEach(function (s) { noter(s.u, s.t, "lettres/" + l.id); }); });
+  require("./frontaliers.js").SOURCES.forEach(function (s) { noter(s[1], s[0], "frontaliers/"); });
   JSON.parse(fs.readFileSync(path.join(RACINE, "actualites/nouvelles.json"), "utf8")).forEach(function (n) { noter(n.source[1], n.source[0], "actualites/" + n.id); });
   // Et le reste du site : barèmes, lois, jeux de données cités dans les outils.
   var OFFICIEL = /https?:\/\/[^"'\\ )<>]*(?:\.public\.lu|gouvernement\.lu|chd\.lu|legilux[^"'\\ )<>]*|\/\/(?:www\.)?(?:caa|ilr|mobiliteit|snct)\.lu)[^"'\\ )<>{}]*/g;

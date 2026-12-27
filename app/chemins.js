@@ -84,6 +84,8 @@
     // déjà copiée doit garder son sens, une situation nouvelle s'ajoute donc à
     // la fin. L'ordre affiché, lui, est dans AFFICHEES.
     { id: "frontalier", icone: "frontiere", phrase: "Je travaille ici et j'habite de l'autre côté", pas: [
+      { page: "frontaliers/", rubrique: "frontaliers", titre: "Ouvrir le guide des frontaliers",
+        texte: "Une page pour votre pays, France, Belgique ou Allemagne, avec le calcul des deux plafonds de télétravail." },
       { fiche: "frontalier", titre: "Voir ce que la frontière change",
         texte: "L'impôt, la classe d'un couple marié, les deux plafonds de télétravail, les soins et l'école : ce qui suit le travail et ce qui suit la résidence." },
       { panneau: "simulateur", titre: "Calculer le salaire net",

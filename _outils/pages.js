@@ -95,7 +95,7 @@ function tete(o) {
     (o.en ? ENTETE_EN : '<header class="top" id="entete" data-racine="../"></header>\n<script src="../' + v("app/entete.js") + '"></script>\n\n');
 }
 var PIED = '\n<footer class="fp-pied"><p>Guide indépendant, sans lien avec l\'État luxembourgeois. Seules les pages officielles citées en source font foi.</p>\n' +
-  '<p><a href="../">Accueil</a> <a href="../fiches/">Toutes les fiches</a> <a href="../communes/">Toutes les communes</a> <a href="../salaire-net/">Du brut au net</a> <a href="../lettres/">Lettres prêtes</a> <a href="../actualites/">Ce qui change</a> <a href="../#donnees">Données publiques</a> <a href="#" data-cookies>Cookies</a></p></footer>\n\n' +
+  '<p><a href="../">Accueil</a> <a href="../fiches/">Toutes les fiches</a> <a href="../communes/">Toutes les communes</a> <a href="../salaire-net/">Du brut au net</a> <a href="../lettres/">Lettres prêtes</a> <a href="../frontaliers/">Frontaliers</a> <a href="../actualites/">Ce qui change</a> <a href="../#donnees">Données publiques</a> <a href="#" data-cookies>Cookies</a></p></footer>\n\n' +
   '<script src="../' + v("app/palette.js") + '"></script>\n</body>\n</html>\n';
 
 function fil(etapes) {
@@ -472,6 +472,35 @@ function blocAccueil() {
     '</ul>\n      <p><a href="actualites/">Toutes les nouvelles utiles</a></p>\n      ' + PASSE + "\n    </section>\n    <!-- /nouvelles -->";
 }
 
+// ---------- Les frontaliers ----------
+// Le texte est dans _outils/frontaliers.js. Les trois pays sont écrits à la suite ;
+// app/frontaliers.js n'en montre qu'un et pose le calcul du télétravail.
+function pageFrontaliers() {
+  var F = require("./frontaliers.js"), h = [], titre = "Frontaliers : travailler au Luxembourg";
+  var desc = "Le guide des frontaliers de France, de Belgique et d'Allemagne : impôt, télétravail (34 jours et 50 %), soins, allocations familiales, chômage et transports, avec les sources officielles.";
+  function nom(p) { return p[1].replace("J'habite ", ""); }
+  h.push('<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> Frontaliers</nav>\n<h1>' + titre + '</h1>\n<p class="chapo">Près d\'un salarié sur deux habite en France, en Belgique ou en Allemagne. Voici ce qui se règle au Luxembourg, et ce qui se règle chez vous.</p>\n' +
+    '<div class="chips fr-pays" role="group" aria-label="Votre pays" hidden>' + F.PAYS.map(function (p) { return '<button type="button" class="chip" value="' + p[0] + '" aria-pressed="false">' + p[1] + "</button>"; }).join("") + '</div>\n<div class="detail-corps">\n<div class="detail-texte fr-page">');
+  F.SECTIONS.forEach(function (s) {
+    h.push('<section id="' + s.id + '"><h2>' + s.titre + "</h2>");
+    s.corps.forEach(function (c) {
+      if (typeof c === "string") h.push("<p>" + c + "</p>");
+      else if (Array.isArray(c)) h.push("<ul>" + c.map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</ul>");
+      else h.push(F.PAYS.map(function (p) { return '<div data-pays="' + p[0] + '"><h3>Si vous habitez ' + nom(p) + "</h3><p>" + c[p[0]] + "</p></div>"; }).join(""));
+    });
+    if (s.calcul) h.push('<form id="fr-calcul" hidden><h3>Où en êtes-vous ?</h3><div class="fr-champs"><label>Télétravail par semaine<select name="tele">' + [0.5, 1, 1.5, 2, 2.5, 3, 4, 5].map(function (n) { return '<option value="' + n + '"' + (n === 1 ? " selected" : "") + ">" + String(n).replace(".", ",") + (n >= 2 ? " jours" : " jour") + "</option>"; }).join("") +
+      '</select></label><label>Jours travaillés par semaine<select name="jours">' + [3, 4, 5, 6].map(function (n) { return "<option" + (n === 5 ? " selected" : "") + ">" + n + "</option>"; }).join("") + '</select></label><label>Semaines travaillées par an<input type="number" name="semaines" min="1" max="52" value="44" inputmode="numeric"></label><label>Autres jours hors du Luxembourg par an<input type="number" name="autres" min="0" max="250" value="0" inputmode="numeric"></label></div><div class="fr-res" role="status"></div></form>');
+    if (s.liens) h.push("<p>" + s.liens.map(function (l) { return '<a href="' + l[0] + '">' + l[1] + "</a>"; }).join(" &nbsp; ") + "</p>");
+    h.push("</section>");
+  });
+  h.push('</div>\n<aside class="detail-cote">\n<div class="bloc cle"><h2>Vos outils</h2><a href="../#avantages"><b>À quoi ai-je droit</b></a><p class="hint">Choisissez « De l\'autre côté de la frontière ».</p><a href="../#simulateur">Du brut au net</a><a href="../lettres/">Lettres prêtes à envoyer</a><a href="../actualites/">Ce qui change en ce moment</a></div>\n<div class="bloc"><h2>Sources officielles</h2>' +
+    F.SOURCES.map(function (s) { return lien(s[1], s[0]); }).join("\n") + '<p class="hint">Pages lues le 27 décembre 2026. Pour les règles de votre pays, sa propre administration fait foi.</p></div>\n</aside>\n</div>\n</main>\n<script src="../app/frontaliers.js?v=1"></script>\n');
+  var corps = h.join("");
+  return { fichier: "frontaliers/index.html", corps: corps, rendre: function (date) {
+    return tete({ titre: "Frontaliers au Luxembourg : impôt, télétravail, santé, allocations", desc: desc, url: SITE + "frontaliers/", type: "article", css: "frontaliers.css?v=1", ld: graphe(titre, desc, SITE + "frontaliers/", date, [["Accueil", ""], ["Frontaliers", "frontaliers/"]]) }) + corps + PIED;
+  } };
+}
+
 // ---------- Écriture ----------
 // La date d'une page ne bouge que si son texte bouge : annoncer du neuf à
 // chaque passage apprendrait aux moteurs à ne plus croire la date.
@@ -484,7 +513,7 @@ function ecrire(f, s) {
   fs.writeFileSync(path.join(RACINE, f), s);
 }
 var plan = [["", null], ["prevoyance/", null], ["immatriculation/", null]];
-var pages = [sommaire()].concat(KB.fiches.map(fiche), [salaires(), sommaireCommunes(), tableauCommunes()], PORTRAITS.communes.map(commune), [pageLettres(), pageActualites(), pageSources(), sommaireEn()], Object.keys(EN).map(ficheEn));
+var pages = [sommaire()].concat(KB.fiches.map(fiche), [salaires(), sommaireCommunes(), tableauCommunes()], PORTRAITS.communes.map(commune), [pageLettres(), pageActualites(), pageFrontaliers(), pageSources(), sommaireEn()], Object.keys(EN).map(ficheEn));
 pages.forEach(function (p) {
   var adr = p.fichier.replace(/index\.html$/, ""), meme = existant(p.fichier).indexOf(p.corps) !== -1;
   var date = (meme && dateDe(SITE + adr)) || jour;
