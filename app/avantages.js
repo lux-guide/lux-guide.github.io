@@ -193,7 +193,7 @@
       texte: "Un locataire dont le loyer mensuel hors charges dépasse 25 % du revenu net du ménage peut recevoir une subvention de loyer, entre 10 et 520 euros par mois selon la composition et le revenu du ménage. Le logement doit être loué sur le marché privé et servir de résidence principale. Le revenu du ménage doit rester sous la limite légale, et aucun membre ne doit posséder plus d'un tiers d'un autre logement, au Luxembourg ou à l'étranger.",
       savoir: "La demande se dépose à tout moment de l'année au Guichet unique des aides au logement, et un simulateur officiel donne une estimation avant de la remplir.",
       sources: [{ t: "Guichet.lu, subvention de loyer", u: "https://guichet.public.lu/fr/citoyens/aides/logement-construction/aides-logement/subvention-loyer.html" }],
-      verifie: "26 décembre 2026",
+      verifie: "27 décembre 2026",
       lien: { fiche: "bail", texte: "Fiche « Signer un bail »" }
     },
     {
@@ -203,7 +203,7 @@
       texte: "Quand un propriétaire demande une garantie locative que le locataire ne peut pas avancer, le ministère du Logement et de l'Aménagement du territoire peut se porter garant à sa place, dans la limite de deux mois de loyer hors charges. En contrepartie, le locataire s'engage à épargner le montant de la garantie sur trois ans. Le revenu du ménage doit rester sous les limites fixées par la loi et le loyer ne peut pas dépasser la moitié du revenu.",
       savoir: "Il faut des revenus réguliers depuis au moins trois mois, un droit de séjour de plus de trois mois, et ne pas posséder plus d'un tiers d'un logement.",
       sources: [{ t: "Guichet.lu, aide étatique au financement d'une garantie locative", u: "https://guichet.public.lu/fr/citoyens/aides/logement-construction/aides-logement/garantie-locative.html" }],
-      verifie: "26 décembre 2026",
+      verifie: "27 décembre 2026",
       lien: { fiche: "bail", texte: "Fiche « Signer un bail »" }
     },
     {
@@ -237,11 +237,11 @@
       id: "cheque-service", moment: "famille", mode: "demande",
       titre: "Chèque-service accueil",
       chiffre: "20 h", sous: "de crèche gratuites par semaine, de 1 à 4 ans",
-      texte: "L'État prend en charge une part du coût de la garde chez les prestataires conventionnés. Entre un et quatre ans, un enfant a droit à vingt heures d'encadrement gratuites par semaine en crèche, pendant quarante-six semaines par an. À partir de la scolarisation, l'accueil et les repas principaux sont gratuits pendant les périodes scolaires, en semaine de sept à dix-neuf heures. La participation de l'État va jusqu'à soixante heures par semaine. Une réforme, le projet de loi 8686, était toujours en commission à la Chambre des députés au 24 décembre 2026, et les règles actuelles s'appliquent tant qu'elle n'est pas votée.",
-      savoir: "L'adhésion se fait à la commune de résidence, ce qui suppose d'avoir déjà déclaré son arrivée. Le tarif restant dépend du revenu du ménage et du rang de l'enfant.",
+      texte: "L'État prend en charge une part du coût de la garde chez les prestataires conventionnés. Entre un et quatre ans, un enfant a droit à vingt heures d'encadrement gratuites par semaine en crèche, pendant quarante-six semaines par an. Le chèque-service concerne les enfants de moins de douze ans. À partir de la scolarisation, l'accueil et les repas principaux sont gratuits pendant les périodes scolaires, en semaine de sept à dix-neuf heures. La participation de l'État va jusqu'à soixante heures par semaine. Une réforme, le projet de loi 8686, était toujours en commission à la Chambre des députés au 24 décembre 2026, et les règles actuelles s'appliquent tant qu'elle n'est pas votée.",
+      savoir: "L'adhésion se fait à la commune de résidence, ce qui suppose d'avoir déjà déclaré son arrivée. Un citoyen de l'Union qui travaille au Luxembourg sans y résider s'adresse à la Caisse pour l'avenir des enfants. Le tarif restant dépend du revenu du ménage et du rang de l'enfant.",
       sources: [{ t: "Guichet.lu, bénéficier du chèque-service pour l'accueil d'un enfant", u: "https://guichet.public.lu/fr/citoyens/famille-education/parents/garde-enfants/cheque-service.html" },
         { t: "Chambre des députés, dossier 8686, réforme du chèque-service accueil (page lue le 24 décembre 2026)", u: "https://www.chd.lu/fr/dossier/8686" }],
-      verifie: "26 décembre 2026",
+      verifie: "27 décembre 2026",
       lien: { fiche: "garde", texte: "Fiche « Garde d'enfants et chèque-service »" }
     },
     {
@@ -270,10 +270,10 @@
       id: "aidefi", moment: "famille", mode: "demande",
       titre: "Aide financière pour études supérieures",
       chiffre: "1 289 €", sous: "de bourse de base par semestre, cumulable avec d'autres bourses",
-      texte: "Un étudiant qui remplit les conditions reçoit d'office une bourse de base de 1 289 euros par semestre. S'y ajoutent, selon la situation, une bourse sur critères sociaux jusqu'à 2 500 euros par semestre, une bourse de mobilité de 1 686 euros pour des études à l'étranger, une bourse familiale de 307 euros quand plusieurs enfants du ménage étudient, et un prêt de base de 3 250 euros garanti par l'État à un taux maximal de 1,8 %.",
+      texte: "Un étudiant qui remplit les conditions reçoit d'office une bourse de base de 1 289 euros par semestre. S'y ajoutent, selon la situation, une bourse sur critères sociaux jusqu'à 2 500 euros par semestre, une bourse de mobilité de 1 686 euros pour des études à l'étranger, une bourse familiale de 307 euros par semestre, versée en une fois au semestre d'été, quand plusieurs enfants du ménage étudient, et un prêt de base de 3 250 euros garanti par l'État à un taux maximal de 1,8 %.",
       savoir: "La demande se renouvelle chaque semestre, sur MyGuichet. La bourse est virée deux à quatre semaines après la lettre d'accord.",
       sources: [{ t: "MengStudien.lu, la composition de l'AideFi", u: "https://mengstudien.public.lu/fr/aides-financieres/aidefi/composition.html" }],
-      verifie: "18 septembre 2026",
+      verifie: "27 décembre 2026",
       lien: { fiche: "ecole", texte: "Fiche « Scolariser ses enfants »" }
     },
 
@@ -347,23 +347,23 @@
       id: "transports", moment: "quotidien", mode: "automatique",
       titre: "Transports publics gratuits",
       chiffre: "0 €", sous: "bus, tram et train en seconde classe, pour tous",
-      texte: "Depuis le 29 février 2020, les transports publics sont gratuits sur tout le territoire, bus, trams et trains en seconde classe, sans titre de transport. La gratuité vaut pour les résidents comme pour les frontaliers, sur la partie luxembourgeoise du trajet.",
+      texte: "Depuis le 29 février 2020, les transports publics sont gratuits sur tout le territoire, bus, trams et trains en seconde classe, sans titre de transport. La gratuité vaut pour les résidents comme pour les frontaliers, sur la partie luxembourgeoise du trajet. La première classe et le trajet au-delà de la frontière restent payants.",
       savoir: "L'économie dépend de la desserte réelle de la commune, à vérifier aux heures qui vous concernent avant de choisir où habiter.",
-      sources: [{ t: "Communauté des transports, mobiliteit.lu", u: "https://www.mobiliteit.lu/" }],
-      verifie: "18 septembre 2026",
+      sources: [{ t: "mobiliteit.lu, gratuité et tarifs", u: "https://www.mobiliteit.lu/fr/tarifs-et-infos-pratiques/gratuite-et-tarifs/" }],
+      verifie: "27 décembre 2026",
       lien: { panneau: "lignes", texte: "Voir les arrêts d'où l'on rejoint le travail" }
     },
     {
       id: "indexation", moment: "quotidien", mode: "automatique",
       titre: "Salaires indexés automatiquement",
       chiffre: "2,5 %", sous: "de hausse des prix déclenchent une tranche indiciaire",
-      texte: "Dès que l'indice des prix à la consommation progresse de 2,5 %, une tranche indiciaire est déclenchée et l'ensemble des salaires, pensions et minima sociaux est revalorisé d'autant. Le mécanisme s'applique à tous les salariés, sans négociation, et il explique pourquoi les montants publiés changent en cours d'année.",
-      savoir: "Les allocations familiales et l'indemnité de congé parental suivent le même indice depuis 2021.",
+      texte: "Dès que la moyenne de l'indice des prix à la consommation sur six mois dépasse de 2,5 % le niveau de la tranche précédente, une nouvelle tranche indiciaire est déclenchée et l'ensemble des salaires, pensions et minima sociaux est revalorisé d'autant. Le mécanisme s'applique à tous les salariés, sans négociation, et il explique pourquoi les montants publiés changent en cours d'année.",
+      savoir: "L'allocation familiale suit le même indice depuis le 1er octobre 2021. Les limites de l'indemnité de congé parental suivent le salaire social minimum.",
       sources: [
-        { t: "STATEC, statistiques officielles", u: "https://statistiques.public.lu/fr.html" },
+        { t: "STATEC, indice des prix et inflation (page lue le 27 décembre 2026)", u: "https://statistiques.public.lu/fr/donnees/themes/economie-finances/dossier-indice-prix-inflation.html" },
         { t: "Caisse pour l'avenir des enfants, montants de l'allocation", u: "https://cae.public.lu/fr/allocations/allocation-pour-lavenir-des-enfants/montants.html" }
       ],
-      verifie: "18 septembre 2026",
+      verifie: "27 décembre 2026",
       lien: { fiche: "cout_vie", texte: "Fiche « Salaire, coût de la vie et indexation »" }
     },
     {
