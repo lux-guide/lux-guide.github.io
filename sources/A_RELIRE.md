@@ -4,9 +4,30 @@
 
 Marche à suivre : ouvrir la page, comparer avec chaque fiche citée, corriger la fiche et sa mention « page lue le », relancer `node _outils/pages.js`, puis `node _outils/sources.js --lu <morceau de l'adresse>`.
 
-## Pages qui ont changé (0)
+## Pages qui ont changé (5)
 
-Rien.
+Leur texte n'est plus celui qui a été relevé la dernière fois.
+
+- [ ] Administration de l'environnement, cartes stratégiques du bruit
+  https://data.public.lu/fr/datasets/environmental-noise-strategic-noise-maps/
+  Cité par : fiche/lire_adresse, app/risques.js
+  Changée le 2026-12-27, date affichée par la page : 2025-07-24
+- [ ] Administration de la gestion de l'eau, carte des dangers liés aux fortes pluies
+  https://data.public.lu/fr/datasets/flashflood-hazard-map/
+  Cité par : fiche/lire_adresse, app/risques.js
+  Changée le 2026-12-27, date affichée par la page : 2022-10-03
+- [ ] Administration de la gestion de l'eau, zones inondables, crue centennale
+  https://data.public.lu/fr/datasets/inspire-annex-iii-theme-natural-risk-zones-flood-hazard-maps-100-year-flood-3/
+  Cité par : fiche/lire_adresse, app/risques.js
+  Changée le 2026-12-27, date affichée par la page : 2026-11-10
+- [ ] https://data.public.lu/fr/datasets/prix-annonces-des-logements-a-luxembourg-ville-par-quartier/
+  https://data.public.lu/fr/datasets/prix-annonces-des-logements-a-luxembourg-ville-par-quartier/
+  Cité par : app/donnees.js
+  Changée le 2026-12-27, date affichée par la page : 2026-12-17
+- [ ] mobiliteit.lu, horaires et itinéraires
+  https://www.mobiliteit.lu/
+  Cité par : fiche/choisir_commune
+  Changée le 2026-12-27
 
 ## Liens cassés (0)
 

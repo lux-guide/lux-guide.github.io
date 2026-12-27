@@ -493,7 +493,7 @@ function pageFrontaliers() {
     if (s.liens) h.push("<p>" + s.liens.map(function (l) { return '<a href="' + l[0] + '">' + l[1] + "</a>"; }).join(" &nbsp; ") + "</p>");
     h.push("</section>");
   });
-  h.push('</div>\n<aside class="detail-cote">\n<div class="bloc cle"><h2>Vos outils</h2><a href="../#avantages"><b>À quoi ai-je droit</b></a><p class="hint">Choisissez « De l\'autre côté de la frontière ».</p><a href="../#simulateur">Du brut au net</a><a href="../lettres/">Lettres prêtes à envoyer</a><a href="../actualites/">Ce qui change en ce moment</a></div>\n<div class="bloc"><h2>Sources officielles</h2>' +
+  h.push('</div>\n<aside class="detail-cote">\n<div class="bloc cle"><h2>Vos outils</h2><a href="../#avantages"><b>À quoi ai-je droit</b></a><p class="hint">Choisissez «\u00a0De l\'autre côté de la frontière\u00a0».</p><a href="../#simulateur">Du brut au net</a><a href="../lettres/">Lettres prêtes à envoyer</a><a href="../actualites/">Ce qui change en ce moment</a></div>\n<div class="bloc"><h2>Sources officielles</h2>' +
     F.SOURCES.map(function (s) { return lien(s[1], s[0]); }).join("\n") + '<p class="hint">Pages lues le 27 décembre 2026. Pour les règles de votre pays, sa propre administration fait foi.</p></div>\n</aside>\n</div>\n</main>\n<script src="../app/frontaliers.js?v=1"></script>\n');
   var corps = h.join("");
   return { fichier: "frontaliers/index.html", corps: corps, rendre: function (date) {
