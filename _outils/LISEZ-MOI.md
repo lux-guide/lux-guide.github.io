@@ -133,3 +133,8 @@ change pour le lecteur), `source` (titre et adresse du texte officiel lu), `fich
 écrit ensuite la page, le flux RSS et le bloc de l'accueil.
 
 Des journaux, on ne donne que le lien : leur texte leur appartient.
+
+## Les échéances
+
+`app/echeances.js` tient les délais (`REGLES`) : `e` l'événement, `quand` le délai en clair, `d` le calcul, `s` la page
+officielle lue. Un délai qui change dans une fiche se change aussi là, et dans `app/lettres.js` s'il concerne une lettre.

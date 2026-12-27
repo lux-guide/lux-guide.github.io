@@ -34,7 +34,7 @@
 <body>
 
 <header class="top" id="entete" data-racine="../"></header>
-<script src="../app/entete.js?v=14"></script>
+<script src="../app/entete.js?v=15"></script>
 
 <main id="contenu" class="fp">
 <nav class="fp-fil" aria-label="Fil d'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> Ce qui change</nav>
@@ -53,7 +53,7 @@
 <script>(function(){var f=document.querySelector(".nv-filtre");f.hidden=false;f.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;var t=b.getAttribute("data-t");[].forEach.call(f.children,function(x){var o=x===b;x.classList.toggle("actif",o);x.setAttribute("aria-pressed",o)});[].forEach.call(document.querySelectorAll(".nv"),function(n){n.hidden=!!t&&n.getAttribute("data-t")!==t});[].forEach.call(document.querySelectorAll(".nv-mois"),function(m){m.hidden=!m.querySelector(".nv:not([hidden])")})})})()</script>
 
 <footer class="fp-pied"><p>Guide indépendant, sans lien avec l'État luxembourgeois. Seules les pages officielles citées en source font foi.</p>
-<p><a href="../">Accueil</a> <a href="../fiches/">Toutes les fiches</a> <a href="../communes/">Toutes les communes</a> <a href="../salaire-net/">Du brut au net</a> <a href="../lettres/">Lettres prêtes</a> <a href="../frontaliers/">Frontaliers</a> <a href="../actualites/">Ce qui change</a> <a href="../#donnees">Données publiques</a> <a href="#" data-cookies>Cookies</a></p></footer>
+<p><a href="../">Accueil</a> <a href="../fiches/">Toutes les fiches</a> <a href="../communes/">Toutes les communes</a> <a href="../salaire-net/">Du brut au net</a> <a href="../lettres/">Lettres prêtes</a> <a href="../echeances/">Mes échéances</a> <a href="../frontaliers/">Frontaliers</a> <a href="../actualites/">Ce qui change</a> <a href="../#donnees">Données publiques</a> <a href="#" data-cookies>Cookies</a></p></footer>
 
 <script src="../app/palette.js?v=16"></script>
 </body>
