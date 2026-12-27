@@ -1393,7 +1393,7 @@ lux_guide/
     accueil.js          la carte du pays : dessin, étiquette, recherche d'une commune
     carrousel.js        les six messages du premier écran, chacun avec son aperçu tiré des bases
     carte_accueil.js    ses contours et ses temps de trajet, fabriqués par _outils/carte_accueil.js
-    chemins.js          Par où commencer : cinq situations sur l'accueil, chacune son chemin de quelques étapes
+    chemins.js          Par où commencer : six situations sur l'accueil, chacune son chemin de quelques étapes
     visuels.js          un dessin par outil, pour les tuiles de l'accueil
     visuels.css         leurs couleurs et la grille des familles
     bareme.js           barème officiel ACD, extrait de la source, et barème 2027 construit sur la loi
@@ -1456,9 +1456,11 @@ Ces paramètres sont modifiables dans l'onglet Administration, sans toucher au c
 
 Le premier écran ne montre plus de photo. À gauche le titre, la recherche et quelques mots à toucher ; à droite la carte du pays, cent communes colorées selon leur temps de trajet vers la capitale en transport public, chacune menant à sa page `communes/`. La carte est dessinée par `app/accueil.js` depuis `app/carte_accueil.js` (25 Ko, fabriqué par `_outils/carte_accueil.js`), sans charger la base des communes. Elle ne prend aucun arrêt de tabulation : deux liens dessous mènent à la liste et à « Trouver ma commune ».
 
+Toutes les pages officielles citées sont dans un registre (`sources/`, page publique `sources/index.html`). `node _outils/sources.js` les ouvre une par une, dit lesquelles ont changé et quelles fiches en dépendent, et garde l'historique. La marche à suivre est dans `_outils/LISEZ-MOI.md`.
+
 Dix fiches existent en anglais dans `en/`, avec leur propre barre ; « EN », en haut de chaque page, y mène. Le français fait foi : `_outils/pages.js` refuse de passer quand une fiche traduite a changé sans que l'anglais suive.
 
-Tout le premier écran est un carrousel de six messages (`app/carrousel.js`) : s'installer, où vivre, salaire, impôts et aides, démarches, questions. Le titre, le texte, le bouton et l'aperçu changent ensemble, seule la recherche reste en place. Chaque aperçu lit la base de l'outil qu'il annonce, aucun chiffre n'y est recopié. Le défilement attend sous la souris et au focus, un choix, un balayage ou une recherche l'arrête, un bouton aussi, et rien ne bouge pour qui a demandé moins d'animations.
+Tout le premier écran est un carrousel de six messages (`app/carrousel.js`) : le guide, se loger, travailler, économiser, s'installer, questions. Le titre, le texte, le bouton et l'aperçu changent ensemble, seule la recherche reste en place. Chaque aperçu lit la base de l'outil qu'il annonce, aucun chiffre n'y est recopié. Le défilement attend sous la souris et au focus, un choix, un balayage ou une recherche l'arrête, un bouton aussi, et rien ne bouge pour qui a demandé moins d'animations.
 
 La barre de recherche de l'accueil propose aussi les communes, celles de l'autre côté de la frontière et les outils, sous la saisie, à la place des questions d'exemple. Elle les demande à la recherche universelle (`window.PALETTE.lieux`), avec le même classement que Ctrl+K ; les bases ne se chargent qu'à la première saisie. Entrée ouvre la commune quand son nom est tapé en entier, et pose la question à l'assistant dans tous les autres cas.
 

@@ -89,7 +89,7 @@ function tete(o) {
     '<link rel="preload" href="../assets/polices/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>\n' +
     '<link rel="preload" href="../assets/polices/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>\n' +
     '<link rel="stylesheet" href="../' + v("app/styles.css") + '">\n<link rel="stylesheet" href="../' + v("app/entete.css") + '">\n' +
-    '<link rel="stylesheet" href="../fiches/page.css?v=3">\n' +
+    '<link rel="stylesheet" href="../fiches/page.css?v=4">\n' +
     '<script type="application/ld+json">' + JSON.stringify(o.ld).replace(/</g, "\\u003c") + "</script>\n" +
     '<script src="../' + v("app/mesure.js") + '" defer></script>\n</head>\n<body>\n\n' +
     (o.en ? ENTETE_EN : '<header class="top" id="entete" data-racine="../"></header>\n<script src="../' + v("app/entete.js") + '"></script>\n\n');
@@ -314,6 +314,40 @@ function tableauCommunes() {
   } };
 }
 
+// ---------- La page des sources ----------
+// Tirée de sources/registre.json, que _outils/sources.js tient à jour : quelles
+// pages officielles le site cite, quand elles ont été ouvertes, et ce qui a bougé.
+function dateDite(d) { var p = d.split("-"); return (+p[2] === 1 ? "1er" : +p[2]) + " " + MOIS[p[1] - 1] + " " + p[0]; }
+function pageSources() {
+  var R = JSON.parse(fs.readFileSync(path.join(RACINE, "sources/registre.json"), "utf8"));
+  var H = fs.readFileSync(path.join(RACINE, "sources/historique.jsonl"), "utf8").trim().split("\n").map(JSON.parse);
+  var U = Object.keys(R.pages).filter(function (u) { return R.pages[u].ou.length && R.pages[u].titre; }), sites = {};
+  U.forEach(function (u) { var h = u.split("/")[2].replace(/^www\./, ""); (sites[h] = sites[h] || []).push(u); });
+  var noms = Object.keys(sites).sort(function (a, b) { return sites[b].length - sites[a].length || (a < b ? -1 : 1); });
+  function usages(p) {
+    return p.ou.map(function (o) {
+      var id = o.split("/")[1], f;
+      if (/^fiche\//.test(o)) { f = KB.fiches.filter(function (x) { return x.id === id; })[0]; return f && '<a href="../fiches/' + page(f) + '">' + esc(f.titre) + "</a>"; }
+      if (/^avantages\//.test(o)) { f = w.AVANTAGES && w.AVANTAGES.liste.filter(function (x) { return x.id === id; })[0]; return '<a href="../#avantages/' + id + '">' + esc(f ? f.titre : "Économies et avantages") + "</a>"; }
+      return null;
+    }).filter(Boolean).filter(function (x, i, t) { return t.indexOf(x) === i; }).join(", ");
+  }
+  var bouge = H.filter(function (e) { return (e.type === "changée" || e.type === "ne répond plus" || e.type === "relue") && R.pages[e.u]; }).slice(-30).reverse();
+  var titre = "Les sources du guide", desc = "Les pages officielles que cite Vivre au Luxembourg, classées par site, avec la date de la dernière vérification.";
+  var corps = '<main id="contenu" class="fp">\n' + '<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> <span>Sources</span></nav>\n' +
+    "<h1>" + titre + '</h1>\n<p class="lead">' + U.length + " pages citées, presque toutes de l'administration luxembourgeoise. Un programme les ouvre chaque jour : quand le texte d'une page change, les fiches qui s'en servent sont à relire. Dernier passage le " + dateDite(R.passage) + ".</p>\n" +
+    (bouge.length ? "<h2>Ce qui a bougé</h2>\n<ul class=\"src-liste\">\n" + bouge.map(function (e) { return "<li><b>" + dateDite(e.le) + "</b> : " + (e.type === "relue" ? "relue" : e.type) + ', <a href="' + esc(e.u) + '">' + esc(R.pages[e.u].titre || e.u) + "</a></li>"; }).join("\n") + "\n</ul>\n" : "") +
+    noms.map(function (h) {
+      return "<h2>" + esc(h) + "</h2>\n<ul class=\"src-liste\">\n" + sites[h].map(function (u) {
+        var p = R.pages[u], etat = p.code === 200 ? "ouverte le " + dateDite(p.vueLe) : p.casseeLe ? "ne répond plus depuis le " + dateDite(p.casseeLe) : p.code === -1 ? "hors de portée du programme, à ouvrir soi-même" : "pas de réponse au dernier passage", us = usages(p);
+        return '<li><a href="' + esc(u) + '">' + esc(p.titre) + "</a><p>" + etat + (p.modifiee ? ", mise à jour par le site le " + dateDite(p.modifiee) : "") + (p.aRelire ? ", <b>a changé, à relire</b>" : "") + (us ? ". Sert à : " + us : "") + ".</p></li>";
+      }).join("\n") + "\n</ul>\n";
+    }).join("") + "</main>\n";
+  return { fichier: "sources/index.html", corps: corps, rendre: function () {
+    return tete({ titre: titre + " : pages officielles vérifiées chaque jour", desc: desc, url: SITE + "sources/", type: "website", ld: { "@context": "https://schema.org", "@graph": [fil([["Sources", "sources/"]])] } }) + corps + PIED;
+  } };
+}
+
 // ---------- Les fiches en anglais ----------
 // Une barre à elles : celle du site est en français, ses menus aussi. Le thème
 // choisi dans le guide s'applique ici comme ailleurs.
@@ -381,7 +415,7 @@ function ecrire(f, s) {
   fs.writeFileSync(path.join(RACINE, f), s);
 }
 var plan = [["", null], ["prevoyance/", null], ["immatriculation/", null]];
-var pages = [sommaire()].concat(KB.fiches.map(fiche), [salaires(), sommaireCommunes(), tableauCommunes()], PORTRAITS.communes.map(commune), [sommaireEn()], Object.keys(EN).map(ficheEn));
+var pages = [sommaire()].concat(KB.fiches.map(fiche), [salaires(), sommaireCommunes(), tableauCommunes()], PORTRAITS.communes.map(commune), [pageSources(), sommaireEn()], Object.keys(EN).map(ficheEn));
 pages.forEach(function (p) {
   var adr = p.fichier.replace(/index\.html$/, ""), meme = existant(p.fichier).indexOf(p.corps) !== -1;
   var date = (meme && dateDe(SITE + adr)) || jour;

@@ -297,6 +297,34 @@ window.KB = {
         { t: "Guichet.lu, litige sur la fixation du loyer (page lue le 26 décembre 2026)", u: "https://guichet.public.lu/fr/citoyens/logement/location/contrat-litige/regler-litige-fixation-loyer.html" }]
     },
     {
+      id: "demenager",
+      titre: "Changer de logement",
+      cat: "Logement",
+      resume: "Quitter son bail sans payer deux loyers, récupérer sa garantie, et déclarer sa nouvelle adresse dans les huit jours.",
+      verifie: "2026-12",
+      tags: ["déménager", "déménagement", "changer d'appartement", "résilier", "résiliation", "préavis", "bail", "caution", "garantie", "état des lieux de sortie", "nouvelle adresse", "changement d'adresse", "colocation"],
+      corps: [
+        "Vous vivez déjà ici et vous cherchez plus grand, moins cher ou mieux placé. La difficulté n'est pas la même qu'à l'arrivée : il faut caler la fin d'un bail sur le début d'un autre. Relisez donc votre contrat avant la première visite, c'est lui qui fixe votre calendrier.",
+        { h: "Quand et comment donner son congé" },
+        "La plupart des baux sont conclus pour une durée déterminée et se reconduisent tout seuls. Le locataire doit respecter le terme écrit au contrat : il annonce son départ avant l'échéance, en respectant le préavis, trois mois en général, davantage si le contrat le prévoit. Sans congé donné à temps, le bail continue. La lettre part en recommandé avec avis de réception.",
+        "Pour partir plus tôt, la voie la plus simple est l'accord avec le propriétaire. En pratique, vous lui présentez un remplaçant, et il signe un nouveau bail avec lui. Mettez par écrit la date de sortie, l'état des lieux et la remise des clés, signés des deux côtés. En colocation, celui qui part seul prévient le propriétaire et les autres colocataires trois mois avant, et doit chercher un remplaçant.",
+        { h: "Si c'est le propriétaire qui veut récupérer le logement" },
+        "Il ne le peut que pour un motif grave et légitime : un besoin personnel, des loyers ou des obligations non respectés, ou de grands travaux. Pour un besoin personnel, le délai est de six mois, et vous avez trois mois après réception de la lettre pour demander une prolongation au juge de paix. La vente du logement, à elle seule, ne met pas fin au bail.",
+        { h: "Récupérer sa garantie" },
+        "L'état des lieux de sortie n'est pas imposé par la loi, mais il se compare à celui d'entrée : demandez-le, et prenez des photos datées. L'usure normale n'est pas à votre charge. Tant que vous gardez les clés, le loyer court.",
+        "Le propriétaire a un mois après la fin du bail pour demander les décomptes de charges, puis un mois après les avoir reçus pour rendre le solde de la garantie. En copropriété, le délai peut courir jusqu'à l'approbation des comptes annuels de l'immeuble. Toute somme retenue doit être justifiée par des pièces. En cas de retard, envoyez une mise en demeure en recommandé avec avis de réception : à partir de là, la somme due augmente de 10 % du loyer mensuel pour chaque mois commencé en retard.",
+        { h: "La nouvelle adresse" },
+        "Déclarez-vous à la commune de votre nouveau logement dans les huit jours, même si vous restez dans la même commune. Elle se charge de vous radier de l'ancienne. La déclaration se fait au guichet ou sur MyGuichet, avec une pièce d'identité et en général un extrait du bail ou l'accord du propriétaire. Une seule déclaration peut couvrir le couple et les enfants mineurs.",
+        "Le jour de la sortie, relevez les compteurs et envoyez l'index à votre fournisseur. Prévenez ensuite l'assurance habitation, la banque, l'employeur et l'opérateur internet."
+      ],
+      aRetenir: [
+        "Lire l'échéance et le préavis du bail avant de visiter.",
+        "Congé en recommandé avec avis de réception, trois mois avant en général.",
+        "Nouvelle adresse déclarée à la commune dans les huit jours."
+      ],
+      sources: [{ t: "Guichet.lu, résilier ou céder un bail (page lue le 27 décembre 2026)", u: "https://guichet.public.lu/fr/citoyens/logement/location/contrat-litige/resiliation-bail.html" }, { t: "Ministère du Logement, loi du 21 septembre 2006 sur le bail à usage d'habitation, texte à jour (page lue le 27 décembre 2026)", u: "https://logement.public.lu/dam-assets/documents/legislation/lois/bl-loi-modifiee-du-21-09-2006-accessible.pdf" }, { t: "Guichet.lu, état des lieux (page lue le 27 décembre 2026)", u: "https://guichet.public.lu/fr/citoyens/logement/location/contrat-litige/etat-lieux-bail-loyer.html" }, { t: "Guichet.lu, déclarer un déménagement à la commune (page lue le 27 décembre 2026)", u: "https://guichet.public.lu/fr/citoyens/citoyennete/changement-adresse/depart-arrivee-commune.html" }]
+    },
+    {
       id: "lire_adresse",
       titre: "Lire une adresse avant de signer",
       cat: "Logement",
@@ -1424,6 +1452,10 @@ window.KB = {
     { q: "Comment savoir si une adresse est en zone inondable au Luxembourg ?", a: "L'Administration de la gestion de l'eau publie trois cartes de crue, décennale, centennale et extrême, et une carte des fortes pluies pour le ruissellement loin des rivières. Elles se lisent sur le géoportail national et dans l'outil Comparer des logements de ce site, qui répond pour chaque adresse : dans la zone, hors zone, ou pas lu quand le service n'a pas répondu.", fiche: "lire_adresse" },
     { q: "Une adresse hors de la carte du bruit est-elle au calme ?", a: "Pas forcément. Les cartes stratégiques du bruit commencent à 55 décibels, en Lden. Hors de l'agglomération cartographiée, elles ne mesurent que les grandes routes, les grandes voies ferrées et l'aéroport, et nulle part elles ne comptent une rue de cafés : la rue se vérifie sur place, un soir de semaine et un samedi.", fiche: "lire_adresse" },
     { q: "Que vérifier autour d'un logement avant de louer ou d'acheter ?", a: "L'eau et le bruit d'abord, puis les plans d'aménagement particulier approuvés, qui annoncent des chantiers et des voisins, les sites et monuments protégés, parce qu'un immeuble protégé ne se transforme pas librement, et la parcelle sur le plan cadastral du géoportail. Une carte situe le terrain, elle n'examine pas le bâtiment.", fiche: "lire_adresse" },
+    { q: "Quel préavis pour quitter mon appartement ?", a: "Trois mois en général, davantage si le bail le prévoit, par lettre recommandée avec avis de réception. Un bail à durée déterminée se quitte à son échéance : sans congé donné à temps, il se reconduit. Pour partir plus tôt, cherchez un accord écrit avec le propriétaire, en lui présentant un remplaçant.", fiche: "demenager" },
+    { q: "Sous quel délai le propriétaire doit-il rendre la garantie locative ?", a: "Il a un mois après la fin du bail pour demander les décomptes de charges, puis un mois après leur réception pour rendre le solde ; en copropriété, le délai peut courir jusqu'à l'approbation des comptes de l'immeuble. Ce qu'il retient doit être justifié par des pièces. Après une mise en demeure en recommandé, chaque mois de retard commencé ajoute 10 % du loyer mensuel.", fiche: "demenager" },
+    { q: "Le propriétaire peut-il me demander de partir ?", a: "Seulement pour un motif grave et légitime : un besoin personnel, des obligations non respectées ou de grands travaux. Pour un besoin personnel, le délai est de six mois, et une prolongation se demande au juge de paix dans les trois mois après réception de la lettre. La vente du logement ne suffit pas.", fiche: "demenager" },
+    { q: "Je déménage à l'intérieur du Luxembourg, que déclarer ?", a: "Votre nouvelle adresse, à la commune du nouveau logement, dans les huit jours, au guichet ou sur MyGuichet. Elle vous radie elle-même de l'ancienne commune. Prévoyez une pièce d'identité et un extrait du bail ou l'accord du propriétaire.", fiche: "demenager" },
     { q: "À quel moment souscrire l'assurance habitation ?", a: "Avant la remise des clés : l'attestation fait partie du dossier de signature. Comparez sur les franchises, la valeur à neuf et les exclusions, en exigeant les conditions générales et pas seulement le devis.", fiche: "assurance_habitation" },
     { q: "Un permis de conduire européen reste-t-il valable ?", a: "Oui, tant qu'il est valide, et sans obligation de l'enregistrer. L'échange n'est obligatoire que dans quelques cas, comme l'ajout d'une catégorie. L'enregistrement, gratuit et possible après 185 jours de résidence, aide à obtenir vite un duplicata. Un permis délivré hors de l'Espace économique européen doit en revanche être transcrit dans les douze mois de l'installation.", fiche: "permis" },
     { q: "Comment s'immatricule un véhicule importé ?", a: "Cela dépend de votre cas. Import : numéro et plaques, assurance, droit de chancellerie de 50 euros, vignette 705 des douanes, puis rendez-vous à la SNCA avec un contrôle technique valable. Achat chez un professionnel : il s'en charge. Achat entre particuliers : la démarche vous incombe, avec les deux parties du certificat.", fiche: "vehicule" },
