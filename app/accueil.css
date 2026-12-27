@@ -272,6 +272,20 @@ article.car-vue > .car-note { margin: -4px 28px 16px; font-size: 12.5px; }
   .acc-outil:hover .acc-outil-dessin svg, .acc-outil-grand:hover .acc-outil-dessin svg { transform: none; }
 }
 
+/* ---------- Ce qui change ---------- */
+
+.acc-nouvelles { margin-top: 72px; }
+.acc-nouvelles h2 { margin: 0 0 18px; }
+.acc-nouvelles ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 36px; }
+.acc-nouvelles li { border-top: 1px solid var(--border-fort); }
+.acc-nouvelles li[hidden] { display: none; }
+.acc-nouvelles li a { display: block; padding: 14px 0 18px; color: var(--text); text-decoration: none; }
+.acc-nouvelles small { font-size: 13.5px; color: var(--muted); }
+.acc-nouvelles b { display: block; margin-top: 4px; font-size: 17.5px; line-height: 1.35; font-weight: 600; }
+.acc-nouvelles li a:hover b { color: var(--accent); }
+.acc-nouvelles > p { margin: 4px 0 0; }
+@media (max-width: 860px) { .acc-nouvelles { margin-top: 52px; } .acc-nouvelles ul { grid-template-columns: 1fr; } }
+
 /* ---------- Le pied ---------- */
 
 .acc-pied {

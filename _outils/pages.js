@@ -95,7 +95,7 @@ function tete(o) {
     (o.en ? ENTETE_EN : '<header class="top" id="entete" data-racine="../"></header>\n<script src="../' + v("app/entete.js") + '"></script>\n\n');
 }
 var PIED = '\n<footer class="fp-pied"><p>Guide indépendant, sans lien avec l\'État luxembourgeois. Seules les pages officielles citées en source font foi.</p>\n' +
-  '<p><a href="../">Accueil</a> <a href="../fiches/">Toutes les fiches</a> <a href="../communes/">Toutes les communes</a> <a href="../salaire-net/">Du brut au net</a> <a href="../lettres/">Lettres prêtes</a> <a href="../#donnees">Données publiques</a> <a href="#" data-cookies>Cookies</a></p></footer>\n\n' +
+  '<p><a href="../">Accueil</a> <a href="../fiches/">Toutes les fiches</a> <a href="../communes/">Toutes les communes</a> <a href="../salaire-net/">Du brut au net</a> <a href="../lettres/">Lettres prêtes</a> <a href="../actualites/">Ce qui change</a> <a href="../#donnees">Données publiques</a> <a href="#" data-cookies>Cookies</a></p></footer>\n\n' +
   '<script src="../' + v("app/palette.js") + '"></script>\n</body>\n</html>\n';
 
 function fil(etapes) {
@@ -426,6 +426,52 @@ function pageLettres() {
   } };
 }
 
+// ---------- Ce qui change ----------
+// actualites/nouvelles.json : nos résumés de textes officiels. `etat` dit où en est
+// une loi, `fin` le dernier jour où la nouvelle sert, `une` la met sur l'accueil.
+// La page se ferme toute seule sur une nouvelle périmée : un petit script lit
+// data-fin, pour que rien ne dépende du jour où ce fichier a été lancé.
+var NOUVELLES = JSON.parse(lire("actualites/nouvelles.json")).sort(function (a, b) { return a.date < b.date ? 1 : a.date > b.date ? -1 : 0; });
+var PASSE = '<script>(function(){var d=new Date(),j=d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2);[].forEach.call(document.querySelectorAll("[data-fin]"),function(e){if(e.getAttribute("data-fin")<j)e.hidden=true})})()</script>';
+var PRESSE = [
+  ["En français", [["L'essentiel", "https://www.lessentiel.lu/fr"], ["Virgule", "https://www.virgule.lu/"], ["Le Quotidien", "https://lequotidien.lu/"], ["Paperjam, pour l'économie", "https://paperjam.lu/"]]],
+  ["En anglais", [["RTL Today", "https://today.rtl.lu/"], ["Luxembourg Times", "https://www.luxtimes.lu/"], ["Delano", "https://delano.lu/"]]],
+  ["En allemand, luxembourgeois, portugais", [["Luxemburger Wort", "https://www.wort.lu/"], ["Tageblatt", "https://www.tageblatt.lu/"], ["RTL Lëtzebuerg", "https://www.rtl.lu/"], ["Contacto", "https://www.contacto.lu/"]]]
+];
+function pageActualites() {
+  var titre = "Ce qui change au Luxembourg", h = [], themes = [], mois = "";
+  var desc = "Les nouvelles qui changent quelque chose pour un habitant du Luxembourg : lois votées, aides, impôts, logement. Deux phrases, ce que ça change pour vous, et la source officielle.";
+  NOUVELLES.forEach(function (n) { if (themes.indexOf(n.theme) < 0) themes.push(n.theme); });
+  h.push('<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> Ce qui change</nav>\n<h1>' + titre + '</h1>\n<p class="chapo">Nous lisons les annonces du gouvernement, de Guichet.lu et de la Chambre des députés, et gardons ce qui compte pour un habitant ou un frontalier.</p>\n' +
+    '<div class="chips nv-filtre" role="group" aria-label="Filtrer par thème" hidden><button type="button" class="chip actif" aria-pressed="true" data-t="">Tout</button>' + themes.map(function (t) { return '<button type="button" class="chip" aria-pressed="false" data-t="' + esc(t) + '">' + esc(t) + "</button>"; }).join("") + '</div>\n<div class="detail-corps">\n<div class="nv-liste">');
+  NOUVELLES.forEach(function (n) {
+    var m = n.date.slice(0, 7), f = n.fiche && KB.fiches.filter(function (x) { return x.id === n.fiche; })[0];
+    if (n.fiche && !f) throw new Error("Nouvelle " + n.id + " : fiche inconnue " + n.fiche);
+    if (m !== mois) { if (mois) h.push("</section>"); mois = m; h.push('<section class="nv-mois"><h2>' + MOIS[m.slice(5) - 1].replace(/^./, function (c) { return c.toUpperCase(); }) + " " + m.slice(0, 4) + "</h2>"); }
+    h.push('<article class="nv" id="' + n.id + '" data-t="' + esc(n.theme) + '"><p class="nv-tete"><time datetime="' + n.date + '">' + dateDite(n.date) + "</time> <span>" + esc(n.theme) + "</span>" + (n.etat ? ' <b class="nv-etat' + (n.etat === "En projet" ? " projet" : "") + '">' + esc(n.etat) + "</b>" : "") + (n.fin ? ' <b class="nv-etat projet">Jusqu\'au ' + dateDite(n.fin) + "</b>" : "") +
+      "</p><h3>" + esc(n.titre) + "</h3><p>" + esc(n.resume) + '</p><p class="nv-vous"><b>Pour vous.</b> ' + esc(n.change) + '</p><p class="nv-liens">' + lien(n.source[1], "Source : " + n.source[0]) + (f ? '<a href="../fiches/' + page(f) + '">' + esc(f.titre) + "</a>" : "") + "</p></article>");
+  });
+  h.push('</section></div>\n<aside class="detail-cote">\n<div class="bloc cle"><h2>Notre règle</h2><ul><li>Un texte officiel lu pour chaque nouvelle.</li><li>Un projet de loi n\'est jamais présenté comme une règle.</li><li>Aucune opinion : le vote et ce qu\'il change.</li></ul></div>\n<div class="bloc"><h2>Suivre la politique</h2>' +
+    lien("https://www.chd.lu/fr", "Chambre des députés, séances et votes") + lien("https://gouvernement.lu/fr/actualites.html", "Gouvernement, tous les communiqués") + lien("https://legilux.public.lu/", "Legilux, les lois publiées") + '<p class="hint"><a href="flux.xml">Recevoir nos résumés par flux RSS</a></p></div>\n<div class="bloc"><h2>Les journaux du pays</h2>' +
+    PRESSE.map(function (g) { return '<p class="hint">' + g[0] + "</p>" + g[1].map(function (j) { return lien(j[1], j[0]); }).join(""); }).join("") + "</div>\n</aside>\n</div>\n</main>\n" +
+    '<script>(function(){var f=document.querySelector(".nv-filtre");f.hidden=false;f.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;var t=b.getAttribute("data-t");[].forEach.call(f.children,function(x){var o=x===b;x.classList.toggle("actif",o);x.setAttribute("aria-pressed",o)});[].forEach.call(document.querySelectorAll(".nv"),function(n){n.hidden=!!t&&n.getAttribute("data-t")!==t});[].forEach.call(document.querySelectorAll(".nv-mois"),function(m){m.hidden=!m.querySelector(".nv:not([hidden])")})})})()</script>\n');
+  var corps = h.join("");
+  return { fichier: "actualites/index.html", corps: corps, rendre: function () {
+    return tete({ titre: titre + " : les actualités utiles, résumées", desc: desc, url: SITE + "actualites/", type: "website", css: "actualites.css?v=1", ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Ce qui change", "actualites/"]])] } }) + corps + PIED;
+  } };
+}
+function flux() {
+  function x(t) { return esc(t).replace(/\u00a0/g, " "); }
+  return '<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>Ce qui change au Luxembourg</title><link>' + SITE + 'actualites/</link><description>Les nouvelles utiles, résumées, avec leur source officielle.</description><language>fr</language>\n' +
+    NOUVELLES.slice(0, 30).map(function (n) { var u = SITE + "actualites/#" + n.id; return "<item><title>" + x(n.titre) + "</title><link>" + u + '</link><guid isPermaLink="true">' + u + "</guid><pubDate>" + new Date(n.date + "T08:00:00Z").toUTCString() + "</pubDate><description>" + x(n.resume + " " + n.change) + "</description></item>"; }).join("\n") + "\n</channel></rss>\n";
+}
+function blocAccueil() {
+  // Trois lignes, plus une de réserve si l'une d'elles expire.
+  return '<!-- nouvelles : écrit par _outils/pages.js depuis actualites/nouvelles.json -->\n    <section class="acc-nouvelles" aria-labelledby="nouvelles-titre">\n      <h2 id="nouvelles-titre">Ce qui change en ce moment</h2>\n      <ul>' +
+    NOUVELLES.filter(function (n) { return n.une; }).sort(function (a, b) { return (b.fin ? 1 : 0) - (a.fin ? 1 : 0); }).slice(0, 3).map(function (n) { return "<li" + (n.fin ? ' data-fin="' + n.fin + '"' : "") + '><a href="actualites/#' + n.id + '"><small>' + (n.fin ? "Jusqu'au " + dateDite(n.fin) : dateDite(n.date)) + ", " + esc(n.theme.toLowerCase()) + "</small><b>" + esc(n.titre) + "</b></a></li>"; }).join("") +
+    '</ul>\n      <p><a href="actualites/">Toutes les nouvelles utiles</a></p>\n      ' + PASSE + "\n    </section>\n    <!-- /nouvelles -->";
+}
+
 // ---------- Écriture ----------
 // La date d'une page ne bouge que si son texte bouge : annoncer du neuf à
 // chaque passage apprendrait aux moteurs à ne plus croire la date.
@@ -438,12 +484,21 @@ function ecrire(f, s) {
   fs.writeFileSync(path.join(RACINE, f), s);
 }
 var plan = [["", null], ["prevoyance/", null], ["immatriculation/", null]];
-var pages = [sommaire()].concat(KB.fiches.map(fiche), [salaires(), sommaireCommunes(), tableauCommunes()], PORTRAITS.communes.map(commune), [pageLettres(), pageSources(), sommaireEn()], Object.keys(EN).map(ficheEn));
+var pages = [sommaire()].concat(KB.fiches.map(fiche), [salaires(), sommaireCommunes(), tableauCommunes()], PORTRAITS.communes.map(commune), [pageLettres(), pageActualites(), pageSources(), sommaireEn()], Object.keys(EN).map(ficheEn));
 pages.forEach(function (p) {
   var adr = p.fichier.replace(/index\.html$/, ""), meme = existant(p.fichier).indexOf(p.corps) !== -1;
   var date = (meme && dateDe(SITE + adr)) || jour;
   ecrire(p.fichier, p.rendre(date)); plan.push([adr, date]);
 });
+ecrire("actualites/flux.xml", flux());
+// L'accueil garde sa marque d'ordre d'octets : lire() l'enlève, on la remet.
+ecrireAccueil();
+function ecrireAccueil() {
+  var brut = fs.readFileSync(path.join(RACINE, "index.html"), "utf8");
+  var neuf = brut.replace(/<!-- nouvelles :[\s\S]*?<!-- \/nouvelles -->/, function () { return blocAccueil(); });
+  if (neuf === brut) return;
+  if (VERIFIER) retard.push("index.html"); else fs.writeFileSync(path.join(RACINE, "index.html"), neuf);
+}
 ecrire("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
   plan.map(function (p) { return "<url><loc>" + SITE + p[0] + "</loc>" + (p[1] ? "<lastmod>" + p[1] + "</lastmod>" : "") + "</url>"; }).join("\n") + "\n</urlset>\n");
 ecrire("robots.txt", "User-agent: *\nAllow: /\n\nSitemap: " + SITE + "sitemap.xml\n");

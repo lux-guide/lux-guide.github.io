@@ -7,3 +7,5 @@ Type : contenu. Demandé par l'utilisateur le 27-12-2026 : une sorte d'agrégate
 - Politique : les lois votées et les projets en cours, sans commentaire ni opinion, avec leur état (déposé, voté, en vigueur).
 - Journaux : titre et lien seulement, jamais leur texte. Leurs sites sont hors de portée de la session, à voir ensuite.
 - Une nouvelle qui contredit une fiche ouvre un ticket.
+
+Fait le 27-12-2026 : `actualites/`, `_outils/actualites.js`. Journaux : liens vers leur accueil, leurs titres sont hors de portée du réseau de la session.
