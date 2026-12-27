@@ -281,3 +281,15 @@
 {"le":"2026-12-27","type":"changée","u":"https://www.chd.lu/fr/dossier/8686","avant":"adbef2f56a35","apres":"edd18edfd9b9","modifiee":null}
 {"le":"2026-12-27","type":"passage","u":"","ok":236,"changees":1,"cassees":0,"muettes":1,"inconnues":21}
 {"le":"2026-12-27","type":"relue","u":"https://www.chd.lu/fr/dossier/8686"}
+{"le":"2026-12-27","type":"ajoutée","u":"https://guichet.public.lu/fr/citoyens/famille-education/etudes-superieures/reconnaissance-diplomes/inscription-registre-titres.html","ou":["fiche/emploi"]}
+{"le":"2026-12-27","type":"ajoutée","u":"https://guichet.public.lu/fr/citoyens/famille-education/etudes-superieures/reconnaissance-diplomes/reconnaissance-titres-formation-etranger-profession-reglementee.html","ou":["fiche/emploi"]}
+{"le":"2026-12-27","type":"ajoutée","u":"https://itm.public.lu/fr/questions-reponses/droit-travail/remuneration/a/a11.html","ou":["fiche/contrat_travail"]}
+{"le":"2026-12-27","type":"ajoutée","u":"https://itm.public.lu/fr/questions-reponses/droit-travail/remuneration/a/a9.html","ou":["fiche/contrat_travail"]}
+{"le":"2026-12-27","type":"ajoutée","u":"https://guichet.public.lu/fr/citoyens/travail/fin-contrat/faillite-employeur/indemnites-faillite-employeur.html","ou":["fiche/contrat_travail"]}
+{"le":"2026-12-27","type":"ajoutée","u":"https://guichet.public.lu/fr/citoyens/immigration/vivre/non-luxembourg/immigration/pays-tiers/salarie/salarie-pays-tiers.html","ou":["fiche/titre_sejour"]}
+{"le":"2026-12-27","type":"ajoutée","u":"https://guichet.public.lu/fr/citoyens/immigration/vivre/luxembourg/premier-titre-sejour.html","ou":["fiche/titre_sejour"]}
+{"le":"2026-12-27","type":"ajoutée","u":"https://guichet.public.lu/fr/citoyens/immigration/vivre/non-luxembourg/immigration/pays-tiers/hautement-qualifie/salarie-hautement-qualifie.html","ou":["fiche/titre_sejour"]}
+{"le":"2026-12-27","type":"ajoutée","u":"https://guichet.public.lu/fr/citoyens/immigration/vivre/non-luxembourg/immigration/pays-tiers/membre-famille/regroupement-familial.html","ou":["fiche/titre_sejour"]}
+{"le":"2026-12-27","type":"ajoutée","u":"https://guichet.public.lu/fr/citoyens/immigration/vivre/luxembourg/renouvellement-sejour/titre-sejour/salarie/renouvellement-titre-salarie.html","ou":["fiche/titre_sejour"]}
+{"le":"2026-12-27","type":"ajoutée","u":"https://guichet.public.lu/fr/citoyens/immigration/vivre/luxembourg/apres-5-ans/ressortissant-tiers/statut-resident-longue-duree-ressortissant-pays-tiers.html","ou":["fiche/titre_sejour"]}
+{"le":"2026-12-27","type":"passage","u":"","ok":247,"changees":0,"cassees":0,"muettes":1,"inconnues":21}

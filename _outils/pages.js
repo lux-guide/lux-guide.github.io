@@ -484,7 +484,7 @@ function pageEcheances() {
       return "<li><b>" + esc(typeof r.t === "function" ? r.t(null) : r.t) + " :</b> " + esc(r.quand.charAt(0).toLowerCase() + r.quand.slice(1)) + ". " + lien(r.s[1], r.s[0]) + "</li>";
     }).join("") + "</ul>");
   });
-  h.push('<p class="hint">Pages lues le 27 décembre 2026. Les dates calculées sont une aide : en cas de doute, l\'administration fait foi.</p></div>\n</main>\n<script src="../app/echeances.js?v=1"></script>\n');
+  h.push('<p class="hint">Pages lues le 27 décembre 2026. Les dates calculées sont une aide : en cas de doute, l\'administration fait foi.</p></div>\n</main>\n<script src="../app/echeances.js?v=2"></script>\n');
   var corps = h.join("");
   return { fichier: "echeances/index.html", corps: corps, rendre: function () {
     return tete({ titre: "Mes échéances au Luxembourg : tous les délais à respecter", desc: desc, url: SITE + "echeances/", type: "website", css: "echeances.css?v=1", ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Mes échéances", "echeances/"]])] } }) + corps + PIED;

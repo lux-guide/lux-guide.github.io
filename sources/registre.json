@@ -424,7 +424,7 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "c438a99a2c7d",
+   "empreinte": "17951557276c",
    "modifiee": "2026-11-10",
    "precedente": "c438a99a2c7d",
    "relue": "2026-12-27",
@@ -451,7 +451,7 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "d2b32e650b95",
+   "empreinte": "7e8037e5e123",
    "modifiee": "2026-12-17",
    "instable": true,
    "precedente": "7e8037e5e123"
@@ -465,7 +465,7 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "340672b296a2",
+   "empreinte": "f84c9add7f1d",
    "modifiee": "2026-04-27",
    "instable": true,
    "precedente": "f84c9add7f1d"
@@ -478,7 +478,7 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "eda02822af39",
+   "empreinte": "de8df643dab4",
    "modifiee": "2026-12-17",
    "precedente": "de8df643dab4",
    "relue": "2026-12-27",
@@ -1162,6 +1162,28 @@
    "empreinte": "ab55c4fb5b99",
    "modifiee": "2026-05-28"
   },
+  "https://guichet.public.lu/fr/citoyens/famille-education/etudes-superieures/reconnaissance-diplomes/inscription-registre-titres.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, reconnaissance académique d'un diplôme",
+   "ou": [
+    "fiche/emploi"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "53e15e993634",
+   "modifiee": "2024-05-14"
+  },
+  "https://guichet.public.lu/fr/citoyens/famille-education/etudes-superieures/reconnaissance-diplomes/reconnaissance-titres-formation-etranger-profession-reglementee.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, reconnaissance professionnelle d'un diplôme",
+   "ou": [
+    "fiche/emploi"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "b25e1026cef5",
+   "modifiee": "2026-02-20"
+  },
   "https://guichet.public.lu/fr/citoyens/famille-education/parents/allocation-naissance/allocation-naissance.html": {
    "depuis": "2026-12-27",
    "titre": "Guichet.lu, allocation de naissance",
@@ -1318,6 +1340,39 @@
    "empreinte": "77889adf89f1",
    "modifiee": "2026-11-19"
   },
+  "https://guichet.public.lu/fr/citoyens/immigration/vivre/luxembourg/apres-5-ans/ressortissant-tiers/statut-resident-longue-duree-ressortissant-pays-tiers.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, résident de longue durée",
+   "ou": [
+    "fiche/titre_sejour"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "7febad96b580",
+   "modifiee": "2026-10-01"
+  },
+  "https://guichet.public.lu/fr/citoyens/immigration/vivre/luxembourg/premier-titre-sejour.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, premier titre de séjour",
+   "ou": [
+    "fiche/titre_sejour"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "2fca59aa904e",
+   "modifiee": "2026-10-01"
+  },
+  "https://guichet.public.lu/fr/citoyens/immigration/vivre/luxembourg/renouvellement-sejour/titre-sejour/salarie/renouvellement-titre-salarie.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, renouveler un titre de salarié",
+   "ou": [
+    "fiche/titre_sejour"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "3c87f67ecc36",
+   "modifiee": "2026-12-07"
+  },
   "https://guichet.public.lu/fr/citoyens/immigration/vivre/non-luxembourg/autres/exoneration-hautement-qualifie.html": {
    "depuis": "2026-12-27",
    "titre": "Guichet.lu, régime fiscal des salariés hautement qualifiés",
@@ -1329,6 +1384,39 @@
    "vueLe": "2026-12-27",
    "empreinte": "ea40651190a5",
    "modifiee": "2026-10-01"
+  },
+  "https://guichet.public.lu/fr/citoyens/immigration/vivre/non-luxembourg/immigration/pays-tiers/hautement-qualifie/salarie-hautement-qualifie.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, carte bleue européenne",
+   "ou": [
+    "fiche/titre_sejour"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "775cbb681039",
+   "modifiee": "2026-10-01"
+  },
+  "https://guichet.public.lu/fr/citoyens/immigration/vivre/non-luxembourg/immigration/pays-tiers/membre-famille/regroupement-familial.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, regroupement familial",
+   "ou": [
+    "fiche/titre_sejour"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "5ea19f119ce3",
+   "modifiee": "2026-12-07"
+  },
+  "https://guichet.public.lu/fr/citoyens/immigration/vivre/non-luxembourg/immigration/pays-tiers/salarie/salarie-pays-tiers.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, visa D pour un salarié",
+   "ou": [
+    "fiche/titre_sejour"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "e8233bcc3bb7",
+   "modifiee": "2026-12-07"
   },
   "https://guichet.public.lu/fr/citoyens/justice/surendettement/surendettement.html": {
    "depuis": "2026-12-27",
@@ -1749,6 +1837,17 @@
    "empreinte": "642b597b77cb",
    "modifiee": "2020-04-01"
   },
+  "https://guichet.public.lu/fr/citoyens/travail/fin-contrat/faillite-employeur/indemnites-faillite-employeur.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, faillite de l'employeur, page en cours de mise à jour",
+   "ou": [
+    "fiche/contrat_travail"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "c9b4e7c21967",
+   "modifiee": "2012-10-19"
+  },
   "https://guichet.public.lu/fr/citoyens/travail/fin-contrat/licenciement/motifs-licenciement.html": {
    "depuis": "2026-12-27",
    "titre": "Guichet.lu, demander les motifs d'un licenciement avec préavis",
@@ -1891,10 +1990,9 @@
    "ou": [
     "avantages/capitaux"
    ],
-   "code": 0,
+   "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "157d42bbb97c",
-   "echecs": 1
+   "empreinte": "157d42bbb97c"
   },
   "https://impotsdirects.public.lu/fr/az/f/frais_salar.html": {
    "depuis": "2026-12-27",
@@ -2115,6 +2213,26 @@
    "code": 200,
    "vueLe": "2026-12-27",
    "empreinte": "213bb15c0ef2"
+  },
+  "https://itm.public.lu/fr/questions-reponses/droit-travail/remuneration/a/a11.html": {
+   "depuis": "2026-12-27",
+   "titre": "ITM, réagir à un salaire non payé",
+   "ou": [
+    "fiche/contrat_travail"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "3bdfe703c45d"
+  },
+  "https://itm.public.lu/fr/questions-reponses/droit-travail/remuneration/a/a9.html": {
+   "depuis": "2026-12-27",
+   "titre": "ITM, date de paiement du salaire",
+   "ou": [
+    "fiche/contrat_travail"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "247e52700c2e"
   },
   "https://legilux.public.lu/eli/etat/leg/loi/2003/02/18/n2/jo": {
    "depuis": "2026-12-27",
@@ -2565,9 +2683,10 @@
    "ou": [
     "fiche/vehicule"
    ],
-   "code": 200,
+   "code": 0,
    "vueLe": "2026-12-27",
-   "empreinte": "e78eb228aa51"
+   "empreinte": "e78eb228aa51",
+   "echecs": 1
   },
   "https://snca.public.lu/fr/vehicules/immatriculation/immatriculer-vehicule-occasion/vehicule-immatricule-eu.html": {
    "depuis": "2026-12-27",
@@ -2635,9 +2754,9 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "e2b33ff46d20",
+   "empreinte": "1e77a90b512f",
    "instable": true,
-   "precedente": "90148833909e"
+   "precedente": "e2b33ff46d20"
   },
   "https://www.caa.lu/fr/consommateurs/resolution-extrajudiciaire-des-litiges": {
    "depuis": "2026-12-27",
@@ -2648,9 +2767,9 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "8df562afdee0",
+   "empreinte": "54d2ae90fc4c",
    "instable": true,
-   "precedente": "54d47fe463a4"
+   "precedente": "8df562afdee0"
   },
   "https://www.caa.lu/uploads/documents/files/Loi_ContratAssurance_1997-07-27_coord_2025-11-25.pdf": {
    "depuis": "2026-12-27",
@@ -2788,10 +2907,10 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "a01f36de3d3d",
+   "empreinte": "d947a3203342",
    "instable": true,
    "relue": "2026-12-27",
-   "precedente": "814ac756eca1"
+   "precedente": "a01f36de3d3d"
   },
   "https://www.inll.lu/": {
    "depuis": "2026-12-27",
@@ -2828,8 +2947,8 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "758b2adee819",
-   "precedente": "a76062d2a912",
+   "empreinte": "650f254ec52b",
+   "precedente": "758b2adee819",
    "relue": "2026-12-27",
    "instable": true
   },
