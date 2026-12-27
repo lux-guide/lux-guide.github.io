@@ -37,7 +37,7 @@
   // Ce qui se trouve au même endroit : les établissements regroupés par site,
   // et ce qu'OpenStreetMap décrit autour. Construit par cartes/build_campus.py.
   var KB_CAMPUS = "cartes/campus_kb.js?v=1";
-  var LEAFLET_CSS = "https://unpkg.com/leaflet@1.9.4/dist/leaflet.css";
+  var LEAFLET_CSS = "assets/leaflet/leaflet.css";
   // Fond de carte en sandwich. Une carte thématique pose des aplats de couleur
   // sur un territoire que le lecteur ne connaît pas : sans nom de ville, il ne
   // sait pas ce qu'il regarde. Le fond clair passe donc dessous, les communes
@@ -105,7 +105,7 @@
     base.on("tileerror", surveiller);
     noms.on("tileerror", surveiller);
   }
-  var LEAFLET_JS = "https://unpkg.com/leaflet@1.9.4/dist/leaflet.js";
+  var LEAFLET_JS = "assets/leaflet/leaflet.js";
 
   // Rampe séquentielle bleue, du clair au foncé. Six pas retenus sur les onze
   // de la rampe de référence, assez écartés pour rester distincts en impression

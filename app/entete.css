@@ -6,6 +6,15 @@
    Une entree est un bouton dans le guide, qui ouvre un panneau, et un lien
    dans une rubrique a part, qui mene au guide : les deux se ressemblent. */
 
+/* Les polices sont servies par le site : une requete de moins vers un autre
+   serveur, et l'adresse des visiteurs n'y part plus. */
+@font-face { font-family: Inter; font-style: normal; font-weight: 100 900; font-display: swap; src: url('../assets/polices/inter-latin-ext-wght-normal.woff2') format('woff2'); unicode-range: U+0,U+20,U+A0,U+100-130,U+132-148,U+14A-151,U+154-1C3,U+1C5-254,U+256-27B,U+27E-284,U+286-290,U+292-2A4,U+2A6-2BA,U+2BC-2C5,U+2C7-2CC,U+2CE-2D7,U+2DD-301,U+303-304,U+308-309,U+323,U+1D00,U+1D0D,U+1D1B,U+1D43,U+1D47-1D49,U+1D4D,U+1D4F-1D50,U+1D52,U+1D56-1D58,U+1D5B,U+1D62-1D65,U+1D9C,U+1DA0,U+1DBB,U+1DBF,U+1E00-1E9B,U+1E9D-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20AF,U+20B1-20B5,U+20B8-20BA,U+20BC-20BF,U+2113,U+2C7C,U+2C7F,U+A7FF; }
+@font-face { font-family: 'Instrument Serif'; font-style: normal; font-weight: 400; font-display: swap; src: url('../assets/polices/instrument-serif-latin-ext-400-normal.woff2') format('woff2'); unicode-range: U+20,U+A0,U+100-107,U+10A-113,U+116-11B,U+11E-123,U+126-127,U+12A-12B,U+12E-130,U+132-133,U+136-137,U+139-13E,U+141-148,U+14A-14D,U+150-151,U+154-15B,U+15E-161,U+164-165,U+16A-17E,U+1CD-1CE,U+218-21B,U+237,U+2C7,U+2DD,U+300-301,U+303-304,U+308,U+1E80-1E85,U+1E9E,U+1EF2-1EF3; }
+@font-face { font-family: 'Instrument Serif'; font-style: italic; font-weight: 400; font-display: swap; src: url('../assets/polices/instrument-serif-latin-ext-400-italic.woff2') format('woff2'); unicode-range: U+20,U+A0,U+100-107,U+10A-113,U+116-11B,U+11E-123,U+126-127,U+12A-12B,U+12E-130,U+132-133,U+136-137,U+139-13E,U+141-148,U+14A-14D,U+150-151,U+154-15B,U+15E-161,U+164-165,U+16A-17E,U+1CD-1CE,U+218-21B,U+237,U+2C7,U+2DD,U+300-301,U+303-304,U+308,U+1E80-1E85,U+1E9E,U+1EF2-1EF3; }
+@font-face { font-family: Inter; font-style: normal; font-weight: 100 900; font-display: swap; src: url('../assets/polices/inter-latin-wght-normal.woff2') format('woff2'); unicode-range: U+0,U+20-7E,U+A0-AC,U+AE-FF,U+131,U+152-153,U+1D5-1D8,U+1DB-1DC,U+1DE-1DF,U+1FA-1FB,U+22A-22D,U+2BB-2BC,U+2C6,U+2DA,U+2DC,U+300-304,U+308-30A,U+323,U+327,U+1E08-1E09,U+1E2E-1E2F,U+1E4C-1E4F,U+1EA0-1EA1,U+1EA4-1EAD,U+1EB8-1EB9,U+1EBE-1EC7,U+1ECC-1ECD,U+1ED0-1ED9,U+2002,U+2009,U+200B,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026,U+2032-2033,U+2039-203A,U+2044,U+20AC,U+2122,U+2191,U+2193,U+2212,U+FEFF; }
+@font-face { font-family: 'Instrument Serif'; font-style: normal; font-weight: 400; font-display: swap; src: url('../assets/polices/instrument-serif-latin-400-normal.woff2') format('woff2'); unicode-range: U+20-7E,U+A0-A3,U+A5,U+A7-AB,U+AE-B0,U+B4,U+B6-B8,U+BA-BB,U+BF-FF,U+131,U+152-153,U+2C6,U+2DA,U+2DC,U+300-301,U+303-304,U+308,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026,U+2039-203A,U+20AC,U+2122,U+2212; }
+@font-face { font-family: 'Instrument Serif'; font-style: italic; font-weight: 400; font-display: swap; src: url('../assets/polices/instrument-serif-latin-400-italic.woff2') format('woff2'); unicode-range: U+20-7E,U+A0-A3,U+A5,U+A7-AB,U+AE-B0,U+B4,U+B6-B8,U+BA-BB,U+BF-FF,U+131,U+152-153,U+2C6,U+2DA,U+2DC,U+300-301,U+303-304,U+308,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026,U+2039-203A,U+20AC,U+2122,U+2212; }
+
 header.top {
   background: color-mix(in srgb, var(--surface) 72%, transparent);
   backdrop-filter: saturate(190%) blur(18px);
@@ -294,3 +303,59 @@ main[tabindex="-1"]:focus, h1[tabindex="-1"]:focus, section.panel[tabindex="-1"]
     transition-duration: .01ms !important; scroll-behavior: auto !important;
   }
 }
+
+/* ---------- Telephone : la barre d'onglets, en bas ----------
+
+   La bande du haut defilait et coupait ses entrees (« eil », « Guide
+   d'insta ») : sur 390 px, on ne voyait jamais les cinq a la fois. Elles
+   passent en bas, sous le pouce, toutes visibles, dessin et mot court. Le haut
+   garde le nom du site, la recherche et les reglages.
+
+   Le flou de l'en-tete doit partir ici : il ferait de l'en-tete le repere de
+   tout ce qui est fixe dedans, et la barre se collerait sous lui. */
+.onglet-ico, nav.tabs .ct { display: none; }
+
+@media (max-width: 879px) {
+  :root { --h-bas: 60px; }
+  header.top { background: var(--surface); backdrop-filter: none; -webkit-backdrop-filter: none; }
+  .top-in { justify-content: space-between; }
+  body { padding-bottom: calc(var(--h-bas) + env(safe-area-inset-bottom)); }
+
+  nav.tabs, nav.tabs[data-defile] {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 61; margin: 0;
+    display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0; align-items: stretch;
+    height: calc(var(--h-bas) + env(safe-area-inset-bottom));
+    padding: 0 max(4px, env(safe-area-inset-right)) env(safe-area-inset-bottom) max(4px, env(safe-area-inset-left));
+    background: var(--surface); border-top: 1px solid var(--border);
+    overflow: visible; -webkit-mask-image: none; mask-image: none;
+  }
+  .grp { align-items: stretch; min-width: 0; position: static; }
+  nav.tabs > button, nav.tabs > a.entree, nav.tabs button.grp-btn, nav.tabs button.tab-assistant {
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px;
+    width: 100%; min-width: 0; padding: 6px 2px; border-radius: 0; background: none;
+    font-size: 11.5px; line-height: 1.1; font-weight: 550; text-align: center;
+  }
+  nav.tabs .onglet-ico { display: block; width: 23px; height: 23px; }
+  nav.tabs .lg, nav.tabs .chev, nav.tabs .tab-pt { display: none; }
+  nav.tabs .ct { display: inline; }
+  nav.tabs button[aria-current="page"], nav.tabs button.grp-btn.actif,
+  nav.tabs button.tab-assistant[aria-expanded="true"] { background: none; }
+  nav.tabs button.grp-btn[aria-expanded="true"] { color: var(--accent); }
+  /* L'entree ouverte porte un trait au bord : la couleur seule ne suffit pas. */
+  nav.tabs > button[aria-current="page"], nav.tabs button.grp-btn.actif { box-shadow: inset 0 2px 0 var(--accent); }
+
+  .menu {
+    left: 8px; right: 8px; bottom: calc(var(--h-bas) + 8px + env(safe-area-inset-bottom));
+    min-width: 0; max-width: none; max-height: calc(100dvh - var(--h-top) - var(--h-bas) - 24px); overflow-y: auto;
+    box-shadow: 0 -10px 44px rgba(11, 15, 22, .24);
+  }
+  nav.tabs .menu button, nav.tabs .menu a { padding: 11px 13px; min-height: 44px; font-size: 14.5px; }
+
+  /* « Question » est dans la barre : le bouton rond, qui recouvrait le texte,
+     n'a plus de raison d'etre ici. */
+  #widget-btn { display: none; }
+
+  /* Pendant la frappe, le clavier occupe deja le bas : la barre s'efface. */
+  html:has(input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):focus, textarea:focus) nav.tabs { visibility: hidden; }
+}
+@media print { nav.tabs { display: none; } }
