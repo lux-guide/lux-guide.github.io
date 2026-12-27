@@ -351,7 +351,7 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "1b3c8b259140",
+   "empreinte": "5009e247834c",
    "modifiee": "2026-12-21",
    "instable": true,
    "precedente": "5009e247834c"
@@ -365,7 +365,7 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "0a85d68e21f2",
+   "empreinte": "270b063b3bef",
    "modifiee": "2025-07-24",
    "precedente": "0a85d68e21f2",
    "relue": "2026-12-27",
@@ -396,7 +396,7 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "ce77422dd253",
+   "empreinte": "10dfecc79f74",
    "modifiee": "2026-12-24",
    "instable": true,
    "precedente": "10dfecc79f74"
@@ -410,7 +410,7 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "73e4c26c9a5b",
+   "empreinte": "3eca9a31f64b",
    "modifiee": "2026-11-10",
    "precedente": "3eca9a31f64b",
    "instable": true
@@ -424,7 +424,7 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "17951557276c",
+   "empreinte": "c438a99a2c7d",
    "modifiee": "2026-11-10",
    "precedente": "c438a99a2c7d",
    "relue": "2026-12-27",
@@ -451,9 +451,10 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "7e8037e5e123",
+   "empreinte": "d2b32e650b95",
    "modifiee": "2026-12-17",
-   "instable": true
+   "instable": true,
+   "precedente": "7e8037e5e123"
   },
   "https://data.public.lu/fr/datasets/pch-comptage-trafic/": {
    "depuis": "2026-12-27",
@@ -464,9 +465,10 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "f84c9add7f1d",
+   "empreinte": "340672b296a2",
    "modifiee": "2026-04-27",
-   "instable": true
+   "instable": true,
+   "precedente": "f84c9add7f1d"
   },
   "https://data.public.lu/fr/datasets/prix-annonces-des-logements-a-luxembourg-ville-par-quartier/": {
    "depuis": "2026-12-27",
@@ -846,6 +848,7 @@
    "titre": "Guichet.lu",
    "ou": [
     "fiche/administration",
+    "app/chat.js",
     "app/donnees.js",
     "app/ui.js"
    ],
@@ -900,6 +903,17 @@
    "empreinte": "1949208c2ef2",
    "modifiee": "2026-07-29"
   },
+  "https://guichet.public.lu/fr/citoyens/aides/famille-education/aides-sociales/aide-sociale.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, aide sociale et offices sociaux",
+   "ou": [
+    "fiche/coup_dur"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "d67f02e21956",
+   "modifiee": "2014-07-10"
+  },
   "https://guichet.public.lu/fr/citoyens/aides/famille-education/revenus-modestes/allocation-vie-chere.html": {
    "depuis": "2026-12-27",
    "titre": "Guichet.lu, allocation de vie chère et prime énergie 2026",
@@ -911,6 +925,28 @@
    "vueLe": "2026-12-27",
    "empreinte": "9e107d2bf17a",
    "modifiee": "2026-06-04"
+  },
+  "https://guichet.public.lu/fr/citoyens/aides/famille-education/revenus-modestes/avance-recouvrement-pension-alimentaire.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, avance d'une pension alimentaire",
+   "ou": [
+    "fiche/coup_dur"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "9427cbd5b95b",
+   "modifiee": "2021-07-20"
+  },
+  "https://guichet.public.lu/fr/citoyens/aides/famille-education/revenus-modestes/revenu-inclusion-sociale-revis.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, REVIS",
+   "ou": [
+    "fiche/coup_dur"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "7433f3b41594",
+   "modifiee": "2026-07-07"
   },
   "https://guichet.public.lu/fr/citoyens/aides/logement-construction/aides-capital/garantie-etat.html": {
    "depuis": "2026-12-27",
@@ -1072,12 +1108,35 @@
    "depuis": "2026-12-27",
    "titre": "Guichet.lu, demander une carte d'identité",
    "ou": [
-    "fiche/luxtrust"
+    "fiche/luxtrust",
+    "fiche/papiers"
    ],
    "code": 200,
    "vueLe": "2026-12-27",
    "empreinte": "efc44bcf44fe",
    "modifiee": "2026-11-30"
+  },
+  "https://guichet.public.lu/fr/citoyens/citoyennete/papiers-identite/carte-identite/perte-vol.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, perte ou vol de la carte d'identité",
+   "ou": [
+    "fiche/papiers"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "c614c6e85827",
+   "modifiee": "2021-06-01"
+  },
+  "https://guichet.public.lu/fr/citoyens/citoyennete/papiers-identite/titre-voyage/passeport-biometrique-resident.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, passeport d'un résident",
+   "ou": [
+    "fiche/papiers"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "b3e3e66211d7",
+   "modifiee": "2026-05-11"
   },
   "https://guichet.public.lu/fr/citoyens/famille-education/animaux/detention-chien.html": {
    "depuis": "2026-12-27",
@@ -1171,6 +1230,28 @@
    "empreinte": "3e035845c31a",
    "modifiee": "2026-04-22"
   },
+  "https://guichet.public.lu/fr/citoyens/famille-education/vie-conjugale/separation-divorce/divorce-consentement-mutuel.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, divorce par consentement mutuel",
+   "ou": [
+    "fiche/separation"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "202b28e1f8f6",
+   "modifiee": "2022-04-04"
+  },
+  "https://guichet.public.lu/fr/citoyens/famille-education/vie-conjugale/separation-divorce/divorce-rupture-irremediable-relations-conjugales.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, divorce pour rupture irrémédiable",
+   "ou": [
+    "fiche/separation"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "327e761d688a",
+   "modifiee": "2022-04-04"
+  },
   "https://guichet.public.lu/fr/citoyens/fiscalite/declaration-impot-decompte/capitaux-mobiliers/banque-dividende-interets/identifier-declarer-dividendes.html": {
    "depuis": "2026-12-27",
    "titre": "Guichet.lu, identifier et déclarer les dividendes perçus",
@@ -1248,6 +1329,17 @@
    "vueLe": "2026-12-27",
    "empreinte": "ea40651190a5",
    "modifiee": "2026-10-01"
+  },
+  "https://guichet.public.lu/fr/citoyens/justice/surendettement/surendettement.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, surendettement d'un particulier",
+   "ou": [
+    "fiche/coup_dur"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "02196a348194",
+   "modifiee": "2023-05-25"
   },
   "https://guichet.public.lu/fr/citoyens/logement/location.html": {
    "depuis": "2026-12-27",
@@ -1363,6 +1455,61 @@
    "code": 200,
    "vueLe": "2026-12-27",
    "vide": true
+  },
+  "https://guichet.public.lu/fr/citoyens/sante/fin-vie/deces/deces.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, impôt après le décès du conjoint",
+   "ou": [
+    "fiche/deces"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "f86c7b210aea",
+   "modifiee": "2013-02-01"
+  },
+  "https://guichet.public.lu/fr/citoyens/sante/fin-vie/deces/declaration-deces.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, déclarer un décès",
+   "ou": [
+    "fiche/deces"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "68432c9cf4af",
+   "modifiee": "2019-04-09"
+  },
+  "https://guichet.public.lu/fr/citoyens/sante/fin-vie/deces/declaration-succession.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, déclaration de succession",
+   "ou": [
+    "fiche/deces"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "07b5381291ac",
+   "modifiee": "2019-11-06"
+  },
+  "https://guichet.public.lu/fr/citoyens/sante/fin-vie/prestations-survivants/indemnite-funeraire.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, indemnité funéraire",
+   "ou": [
+    "fiche/deces"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "482e7537d9d5",
+   "modifiee": "2026-06-03"
+  },
+  "https://guichet.public.lu/fr/citoyens/sante/fin-vie/prestations-survivants/pension-survie.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, pension de survie",
+   "ou": [
+    "fiche/deces"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "b264f1f40ebc",
+   "modifiee": "2023-06-16"
   },
   "https://guichet.public.lu/fr/citoyens/sante/services-urgence.html": {
    "depuis": "2026-12-27",
@@ -1530,6 +1677,28 @@
    "vueLe": "2026-12-27",
    "empreinte": "69e3848fffb7",
    "modifiee": "2019-04-26"
+  },
+  "https://guichet.public.lu/fr/citoyens/travail/conges-jours-feries/situation-personnelle/conge-extraordinaire.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, congé extraordinaire",
+   "ou": [
+    "fiche/deces"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "2d6aae8e459b",
+   "modifiee": "2026-03-18"
+  },
+  "https://guichet.public.lu/fr/citoyens/travail/conges-jours-feries/situation-personnelle/conge-maladie-enfant.html": {
+   "depuis": "2026-12-27",
+   "titre": "Guichet.lu, congé en cas de maladie de son enfant",
+   "ou": [
+    "fiche/maladie"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-27",
+   "empreinte": "ccee8ff3d2dd",
+   "modifiee": "2023-02-14"
   },
   "https://guichet.public.lu/fr/citoyens/travail/conges-jours-feries/situation-personnelle/conge-maternite.html": {
    "depuis": "2026-12-27",
@@ -1722,9 +1891,10 @@
    "ou": [
     "avantages/capitaux"
    ],
-   "code": 200,
+   "code": 0,
    "vueLe": "2026-12-27",
-   "empreinte": "157d42bbb97c"
+   "empreinte": "157d42bbb97c",
+   "echecs": 1
   },
   "https://impotsdirects.public.lu/fr/az/f/frais_salar.html": {
    "depuis": "2026-12-27",
@@ -2465,9 +2635,9 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "90148833909e",
+   "empreinte": "e2b33ff46d20",
    "instable": true,
-   "precedente": "2b2a764091c5"
+   "precedente": "90148833909e"
   },
   "https://www.caa.lu/fr/consommateurs/resolution-extrajudiciaire-des-litiges": {
    "depuis": "2026-12-27",
@@ -2478,9 +2648,9 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "54d47fe463a4",
+   "empreinte": "8df562afdee0",
    "instable": true,
-   "precedente": "a568ed5a9c57"
+   "precedente": "54d47fe463a4"
   },
   "https://www.caa.lu/uploads/documents/files/Loi_ContratAssurance_1997-07-27_coord_2025-11-25.pdf": {
    "depuis": "2026-12-27",
@@ -2534,7 +2704,9 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "adbef2f56a35"
+   "empreinte": "edd18edfd9b9",
+   "precedente": "adbef2f56a35",
+   "relue": "2026-12-27"
   },
   "https://www.chd.lu/fr/seance-publique-16-decembre-2026-debats-et-vote-budget-2027": {
    "depuis": "2026-12-27",
@@ -2616,7 +2788,7 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "814ac756eca1",
+   "empreinte": "a01f36de3d3d",
    "instable": true,
    "relue": "2026-12-27",
    "precedente": "814ac756eca1"
@@ -2656,8 +2828,8 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "a76062d2a912",
-   "precedente": "6ce0e324e755",
+   "empreinte": "758b2adee819",
+   "precedente": "a76062d2a912",
    "relue": "2026-12-27",
    "instable": true
   },
