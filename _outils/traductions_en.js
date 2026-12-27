@@ -102,9 +102,9 @@ module.exports = {
       "If you disagree about the rent or charges, write to the landlord first: you can bring the matter to the commune's rent commission (commission des loyers) one month later, and no earlier than six months after the lease began. Other disputes go to the justice of the peace (juge de paix) up to 10,000 euros, and to the district court above that."
     ],
     aRetenir: ["Deposit: two months' rent at most since 1 August 2024.", "Agency fees are split equally.", "Photograph the move-in inventory, without exception."],
-    faq: [["How much deposit can a landlord ask for?", "Two months' rent at most since the reform of 1 August 2024, down from three. Agency fees are also split equally between landlord and tenant."]],
+    faq: [["The landlord will not return my deposit. What can I do?", "The first half is due within one month of handing back the keys, if the exit inventory matches and no rent is owed. After that, send a formal notice by registered post: a ready letter is available on the site, in French. If there is still no reply, the justice of the peace decides."], ["My landlord is raising the rent. Is that allowed?", "Yes, but an increase cannot exceed 10%. If it seems too high, write to the landlord first. Without an agreement after one month, you can turn to the commune's rent commission, at the earliest six months after the lease began."], ["Who pays the agency fees for a rental?", "The landlord and the tenant pay half each, since 1 August 2024."], ["How much deposit can a landlord ask for?", "Two months' rent at most since the reform of 1 August 2024, down from three. Agency fees are also split equally between landlord and tenant."]],
     sources: ["Logement.lu, residential leases", "Guichet.lu, signing a lease", "Guichet.lu, inventory of fixtures", "Guichet.lu, disputes over the rent"],
-    empreinte: "593a0bd6891c"
+    empreinte: "7007f51f4e98"
   },
   impots_classes: {
     fichier: "tax-classes", titre: "Tax classes", seo: "Luxembourg tax classes 1, 1a and 2 explained", theme: "Money and tax",
@@ -131,7 +131,7 @@ module.exports = {
       "The three classes remain in place throughout 2027. A law of 18 November 2026 replaces them with a single class from 1 January 2028. Couples married before that date can keep the class 2 scale for twenty-five years, or choose individual taxation, permanently."
     ],
     aRetenir: ["On a high income, class 2 changes everything.", "No tax card after thirty working days: contact the RTS office.", "Exempt foreign income still affects your rate."],
-    faq: [
+    faq: [["Which tax class applies to a single parent?", "Class 1a, if the child is part of your household. The single-parent tax credit can be added, on request. A cross-border worker must first ask to be treated as a resident to qualify."], 
       ["How is tax withheld when both of us work?", "The household's class applies to the first salary and a fixed rate to the second. The rate written on the additional card depends only on the tax class: 15% in class 2, 21% in class 1a, 33% in class 1. It says nothing about the household's income."],
       ["Why does the tax return often end with a bill?", "Because the flat rate on the second salary often takes too little. The joint return recalculates the tax really due on the combined income. In later years, the tax office smooths the gap through quarterly advance payments."],
       ["Is there a tax class 1b?", "No. There are only three classes: 1, 1a and 2. Sub-classes such as 1a/1, 1a/2 or 2/3 disappeared in 2008, when the tax reduction for children stopped acting directly on the class."],
@@ -140,7 +140,7 @@ module.exports = {
       ["What is the difference between class 1 and class 2?", "Class 2 applies splitting to couples taxed jointly, which greatly reduces the tax on the same income. On a high income, the gap is often more than a thousand euros a month. The simulator gives the exact figure."]
     ],
     sources: ["Luxembourg Inland Revenue (ACD), tax scales", "ACD, tax classes for resident taxpayers", "Legilux, law of 18 December 2026, 2027 budget", "Chamber of Deputies, bill 8800, 2027 scale", "Legilux, law of 18 November 2026, single tax class", "Luxembourg Government, single tax class from 2028"],
-    empreinte: "f937c5c05d04"
+    empreinte: "dfecbf2a51ac"
   },
   ecole: {
     fichier: "schools", titre: "School for your children", seo: "Schools in Luxembourg: public, European and international", theme: "Family",
@@ -157,9 +157,9 @@ module.exports = {
       "Check that the language section you want has places, not just the school. Before you leave your country, ask the current school for a leaving certificate and the reports of the last few years, which are harder to get once you have left. From the age of twelve, the ministry asks for the reports of the last two years. School starts in mid-September: on 15 September in both 2026 and 2027."
     ],
     aRetenir: ["Start with school, even before housing.", "Check the language section, not just the school.", "Get the leaving certificate and school reports before you move."],
-    faq: [["How do I register my child at school?", "Start there, even before housing. Registering with the commune comes before registering at school, and the most popular sections sometimes fill up a year in advance."]],
+    faq: [["My child speaks neither French nor Luxembourgish. How does school work?", "Book a meeting with the school integration and reception service, the SIA. It guides pupils arriving from abroad, even by video call before you move. Luxembourgish dominates from the age of four, followed by German and French. Public European schools exist too."], ["How do I register my child at school?", "Start there, even before housing. Registering with the commune comes before registering at school, and the most popular sections sometimes fill up a year in advance."]],
     sources: ["Ministry of Education, languages at school", "Ministry of Education, ALPHA reform", "Ministry of Education, registering your child at school", "Guichet.lu, school integration and reception service", "Ministry of Education, international schools", "Ministry of Education, school holidays", "European Schools"],
-    empreinte: "0d870bf97b9b"
+    empreinte: "634392eb93e6"
   },
   transport: {
     fichier: "public-transport", titre: "Free public transport", seo: "Free public transport in Luxembourg: what is free, what is not", theme: "Getting around",
@@ -171,9 +171,9 @@ module.exports = {
       "Before you choose a commune, check the actual timetable from the nearest stop, at the times you will travel, and not only that a line exists. Free park-and-ride sites on the outskirts also let you combine car and train, and avoid parking in the city, which is expensive and limited."
     ],
     aRetenir: ["Free across the country in second class, no ticket needed.", "You pay for first class and for travel beyond the border.", "Check the real service before you choose a commune.", "It may save you a second car."],
-    faq: [["Is public transport really free?", "Yes, since February 2020, across the whole country and for everyone, including cross-border commuters on the Luxembourg part of the journey. First class on trains and travel beyond the border still cost money."]],
+    faq: [["Is the train free from Thionville, Arlon or Trier?", "Only on the Luxembourg part of the journey, in second class. You pay for the part outside the country. Second-class trains stay free as far as Athus, Audun-le-Tiche and Volmerange-les-Mines."], ["Is public transport really free?", "Yes, since February 2020, across the whole country and for everyone, including cross-border commuters on the Luxembourg part of the journey. First class on trains and travel beyond the border still cost money."]],
     sources: ["mobiliteit.lu, free travel and fares", "mobiliteit.lu, cross-border commuters", "Ministerial regulation of 18 December 2025, public transport fares"],
-    empreinte: "6aa4f4e5f975"
+    empreinte: "d1e338df7c24"
   },
   permis: {
     fichier: "driving-licence", titre: "Driving licence", seo: "Using or exchanging a foreign driving licence in Luxembourg", theme: "Getting around",
