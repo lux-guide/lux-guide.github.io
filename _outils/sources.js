@@ -99,6 +99,9 @@ function ouvrir(u, fini) {
 }
 
 // ---------- 3. Comparer et écrire ----------
+// Ces pages affichent un compteur de visites ou les nouvelles du jour : leur texte bouge
+// sans que l'information change. On ne les juge que sur la date qu'elles affichent.
+var MOUVANTES = /^https:\/\/data\.public\.lu\/fr\/datasets\/|^https:\/\/www\.mobiliteit\.lu\/$/;
 function lireJSON(f, d) { return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, "utf8")) : d; }
 var R = lireJSON(REG, { pages: {} }), evenements = [];
 function noterEvt(type, u, detail) { evenements.push(JSON.stringify(Object.assign({ le: JOUR, type: type, u: u }, detail || {}))); }
@@ -167,6 +170,7 @@ if (args[0] === "--historique") {
           // Un texte déjà vu qui revient : deux serveurs, deux versions. Instable aussi.
           if (r.empreinte && r.empreinte === p.precedente && r.empreinte !== p.empreinte) { p.instable = true; delete p.aRelire; }
           else if (r.empreinte && p.empreinte && r.empreinte !== p.empreinte) p.precedente = p.empreinte;
+          if (MOUVANTES.test(u)) p.instable = true;
           var autre = p.instable ? r.modifiee && p.modifiee && r.modifiee !== p.modifiee : r.empreinte && p.empreinte && r.empreinte !== p.empreinte;
           if (autre) {
             bilan.changees++; p.aRelire = p.aRelire || JOUR;

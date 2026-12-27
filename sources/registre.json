@@ -340,7 +340,8 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "vide": true
+   "vide": true,
+   "instable": true
   },
   "https://data.public.lu/fr/datasets/adresses-georeferencees-bd-adresses/": {
    "depuis": "2026-12-27",
@@ -351,7 +352,8 @@
    "code": 200,
    "vueLe": "2026-12-27",
    "empreinte": "5009e247834c",
-   "modifiee": "2026-12-21"
+   "modifiee": "2026-12-21",
+   "instable": true
   },
   "https://data.public.lu/fr/datasets/environmental-noise-strategic-noise-maps/": {
    "depuis": "2026-12-27",
@@ -362,10 +364,11 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "270b063b3bef",
+   "empreinte": "0a85d68e21f2",
    "modifiee": "2025-07-24",
    "precedente": "0a85d68e21f2",
-   "aRelire": "2026-12-27"
+   "relue": "2026-12-27",
+   "instable": true
   },
   "https://data.public.lu/fr/datasets/flashflood-hazard-map/": {
    "depuis": "2026-12-27",
@@ -379,7 +382,8 @@
    "empreinte": "a3ffaf520a2f",
    "modifiee": "2022-10-03",
    "precedente": "89fc776f10ff",
-   "aRelire": "2026-12-27"
+   "relue": "2026-12-27",
+   "instable": true
   },
   "https://data.public.lu/fr/datasets/horaires-et-arrets-des-transport-publics-gtfs/": {
    "depuis": "2026-12-27",
@@ -392,7 +396,8 @@
    "code": 200,
    "vueLe": "2026-12-27",
    "empreinte": "10dfecc79f74",
-   "modifiee": "2026-12-24"
+   "modifiee": "2026-12-24",
+   "instable": true
   },
   "https://data.public.lu/fr/datasets/inspire-annex-iii-theme-natural-risk-zones-flood-hazard-maps-10-year-flood-3/": {
    "depuis": "2026-12-27",
@@ -403,8 +408,10 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "3eca9a31f64b",
-   "modifiee": "2026-11-10"
+   "empreinte": "73e4c26c9a5b",
+   "modifiee": "2026-11-10",
+   "precedente": "3eca9a31f64b",
+   "instable": true
   },
   "https://data.public.lu/fr/datasets/inspire-annex-iii-theme-natural-risk-zones-flood-hazard-maps-100-year-flood-3/": {
    "depuis": "2026-12-27",
@@ -415,10 +422,11 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "17951557276c",
+   "empreinte": "c438a99a2c7d",
    "modifiee": "2026-11-10",
    "precedente": "c438a99a2c7d",
-   "aRelire": "2026-12-27"
+   "relue": "2026-12-27",
+   "instable": true
   },
   "https://data.public.lu/fr/datasets/inspire-annex-iii-theme-natural-risk-zones-flood-hazard-maps-extreme-3/": {
    "depuis": "2026-12-27",
@@ -430,7 +438,8 @@
    "code": 200,
    "vueLe": "2026-12-27",
    "empreinte": "eb0140c10c1f",
-   "modifiee": "2026-11-10"
+   "modifiee": "2026-11-10",
+   "instable": true
   },
   "https://data.public.lu/fr/datasets/loyers-annonces-des-logements-a-luxembourg-ville-par-quartier/": {
    "depuis": "2026-12-27",
@@ -441,7 +450,8 @@
    "code": 200,
    "vueLe": "2026-12-27",
    "empreinte": "7e8037e5e123",
-   "modifiee": "2026-12-17"
+   "modifiee": "2026-12-17",
+   "instable": true
   },
   "https://data.public.lu/fr/datasets/pch-comptage-trafic/": {
    "depuis": "2026-12-27",
@@ -453,7 +463,8 @@
    "code": 200,
    "vueLe": "2026-12-27",
    "empreinte": "f84c9add7f1d",
-   "modifiee": "2026-04-27"
+   "modifiee": "2026-04-27",
+   "instable": true
   },
   "https://data.public.lu/fr/datasets/prix-annonces-des-logements-a-luxembourg-ville-par-quartier/": {
    "depuis": "2026-12-27",
@@ -466,7 +477,8 @@
    "empreinte": "eda02822af39",
    "modifiee": "2026-12-17",
    "precedente": "de8df643dab4",
-   "aRelire": "2026-12-27"
+   "relue": "2026-12-27",
+   "instable": true
   },
   "https://douanes.public.lu/fr/actualites/2026/info-nouvelle-adresse.html": {
    "depuis": "2026-12-27",
@@ -2408,9 +2420,9 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "5b3b46a6db0a",
+   "empreinte": "2b2a764091c5",
    "instable": true,
-   "precedente": "bf1c1a6b2803"
+   "precedente": "5b3b46a6db0a"
   },
   "https://www.caa.lu/fr/consommateurs/resolution-extrajudiciaire-des-litiges": {
    "depuis": "2026-12-27",
@@ -2421,9 +2433,9 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "0adeb2a20bb9",
+   "empreinte": "a568ed5a9c57",
    "instable": true,
-   "precedente": "efd58b506ac0"
+   "precedente": "0adeb2a20bb9"
   },
   "https://www.caa.lu/uploads/documents/files/Loi_ContratAssurance_1997-07-27_coord_2025-11-25.pdf": {
    "depuis": "2026-12-27",
@@ -2558,9 +2570,10 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "814ac756eca1",
+   "empreinte": "a01f36de3d3d",
    "instable": true,
-   "relue": "2026-12-27"
+   "relue": "2026-12-27",
+   "precedente": "814ac756eca1"
   },
   "https://www.inll.lu/": {
    "depuis": "2026-12-27",
@@ -2599,7 +2612,8 @@
    "vueLe": "2026-12-27",
    "empreinte": "6ce0e324e755",
    "precedente": "a2685e6688fa",
-   "aRelire": "2026-12-27"
+   "relue": "2026-12-27",
+   "instable": true
   },
   "https://www.mobiliteit.lu/fr/frontaliers/": {
    "depuis": "2026-12-27",
@@ -2609,7 +2623,8 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "25e816c45829"
+   "empreinte": "25e816c45829",
+   "relue": "2026-12-27"
   },
   "https://www.mobiliteit.lu/fr/tarifs-et-infos-pratiques/frontaliers/": {
    "depuis": "2026-12-27",
@@ -2619,7 +2634,8 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "25e816c45829"
+   "empreinte": "25e816c45829",
+   "relue": "2026-12-27"
   },
   "https://www.mobiliteit.lu/fr/tarifs-et-infos-pratiques/gratuite-et-tarifs/": {
    "depuis": "2026-12-27",
@@ -2630,7 +2646,8 @@
    ],
    "code": 200,
    "vueLe": "2026-12-27",
-   "empreinte": "9cbda07956e6"
+   "empreinte": "9cbda07956e6",
+   "relue": "2026-12-27"
   }
  },
  "passage": "2026-12-27"

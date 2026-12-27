@@ -251,3 +251,12 @@
 {"le":"2026-12-27","type":"changée","u":"https://data.public.lu/fr/datasets/flashflood-hazard-map/","avant":"89fc776f10ff","apres":"a3ffaf520a2f","modifiee":"2022-10-03"}
 {"le":"2026-12-27","type":"changée","u":"https://data.public.lu/fr/datasets/prix-annonces-des-logements-a-luxembourg-ville-par-quartier/","avant":"de8df643dab4","apres":"eda02822af39","modifiee":"2026-12-17"}
 {"le":"2026-12-27","type":"passage","u":"","ok":220,"changees":5,"cassees":0,"muettes":0,"inconnues":21}
+{"le":"2026-12-27","type":"relue","u":"https://data.public.lu/fr/datasets/environmental-noise-strategic-noise-maps/"}
+{"le":"2026-12-27","type":"relue","u":"https://data.public.lu/fr/datasets/flashflood-hazard-map/"}
+{"le":"2026-12-27","type":"relue","u":"https://data.public.lu/fr/datasets/inspire-annex-iii-theme-natural-risk-zones-flood-hazard-maps-100-year-flood-3/"}
+{"le":"2026-12-27","type":"relue","u":"https://data.public.lu/fr/datasets/prix-annonces-des-logements-a-luxembourg-ville-par-quartier/"}
+{"le":"2026-12-27","type":"relue","u":"https://www.mobiliteit.lu/"}
+{"le":"2026-12-27","type":"relue","u":"https://www.mobiliteit.lu/fr/frontaliers/"}
+{"le":"2026-12-27","type":"relue","u":"https://www.mobiliteit.lu/fr/tarifs-et-infos-pratiques/frontaliers/"}
+{"le":"2026-12-27","type":"relue","u":"https://www.mobiliteit.lu/fr/tarifs-et-infos-pratiques/gratuite-et-tarifs/"}
+{"le":"2026-12-27","type":"passage","u":"","ok":220,"changees":0,"cassees":0,"muettes":0,"inconnues":21}
