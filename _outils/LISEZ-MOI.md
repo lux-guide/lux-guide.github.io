@@ -7,10 +7,17 @@ qui fabriquent des données du site, à relancer à la main quand leur source ch
 
     node _outils/pages.js
 
-Refait les pages `fiches/*.html`, `sitemap.xml` et `robots.txt` depuis `app/kb.js`. À relancer
+Refait les pages `fiches/*.html` et `communes/*.html`, `sitemap.xml` et `robots.txt` depuis `app/kb.js`. À relancer
 quand une fiche ou une question change, et quand le `?v=` de `styles.css`, `entete.css`,
 `entete.js` ou `palette.js` monte dans `index.html`. `--verifier` n'écrit rien et échoue si une
 page est en retard.
+
+Les pages `communes/*.html` viennent de `_outils/portraits.json`. Quand une base des communes, des
+écoles, des lignes, du trafic ou des trajets change, ou le texte de `app/portrait.js`, relever
+d'abord les portraits dans le site lui-même (il faut Playwright) :
+
+    python3 -m http.server 8941 &
+    node _outils/portraits.js && node _outils/pages.js
 
 ## Quand de nouveaux horaires paraissent
 
