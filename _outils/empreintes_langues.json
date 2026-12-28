@@ -23,6 +23,21 @@
    "Je n'arrive plus à payer mon loyer, qui peut m'aider ?": "b82eb5235822",
    "Comment avoir un avocat gratuit ?": "02a4573756e5",
    "J'ai trop de dettes, existe-t-il une procédure ?": "86e6d238110c"
+  },
+  "bail": {
+   "corps": "81b6da98f612",
+   "Mon loyer est trop lourd, l'État peut-il m'aider ?": "f4c59a84c569",
+   "Je n'ai pas l'argent pour la garantie locative, que faire ?": "fa20f306bde0",
+   "Le propriétaire ne me rend pas ma garantie locative, que faire ?": "925c2cf4de85",
+   "Mon propriétaire augmente le loyer, en a-t-il le droit ?": "702fab344f9d",
+   "En colocation, dois-je payer si un colocataire ne paie plus ?": "99d8e2cd219d"
+  },
+  "chomage": {
+   "corps": "4db5e95c91fe",
+   "Je viens d'être licencié, que faire en premier ?": "3c5568e25ed5",
+   "Combien touche-t-on au chômage au Luxembourg ?": "03c684a12401",
+   "Ai-je droit au chômage si je démissionne ?": "a3d3a54dc04a",
+   "Je suis frontalier et je viens d'être licencié au Luxembourg, qui me verse le chômage ?": "3504443305f0"
   }
  },
  "de": {
@@ -49,6 +64,21 @@
    "Je n'arrive plus à payer mon loyer, qui peut m'aider ?": "b82eb5235822",
    "Comment avoir un avocat gratuit ?": "02a4573756e5",
    "J'ai trop de dettes, existe-t-il une procédure ?": "86e6d238110c"
+  },
+  "bail": {
+   "corps": "81b6da98f612",
+   "Mon loyer est trop lourd, l'État peut-il m'aider ?": "f4c59a84c569",
+   "Je n'ai pas l'argent pour la garantie locative, que faire ?": "fa20f306bde0",
+   "Le propriétaire ne me rend pas ma garantie locative, que faire ?": "925c2cf4de85",
+   "Mon propriétaire augmente le loyer, en a-t-il le droit ?": "702fab344f9d",
+   "En colocation, dois-je payer si un colocataire ne paie plus ?": "99d8e2cd219d"
+  },
+  "chomage": {
+   "corps": "4db5e95c91fe",
+   "Je viens d'être licencié, que faire en premier ?": "3c5568e25ed5",
+   "Combien touche-t-on au chômage au Luxembourg ?": "03c684a12401",
+   "Ai-je droit au chômage si je démissionne ?": "a3d3a54dc04a",
+   "Je suis frontalier et je viens d'être licencié au Luxembourg, qui me verse le chômage ?": "3504443305f0"
   }
  },
  "it": {
@@ -75,6 +105,21 @@
    "Je n'arrive plus à payer mon loyer, qui peut m'aider ?": "b82eb5235822",
    "Comment avoir un avocat gratuit ?": "02a4573756e5",
    "J'ai trop de dettes, existe-t-il une procédure ?": "86e6d238110c"
+  },
+  "bail": {
+   "corps": "81b6da98f612",
+   "Mon loyer est trop lourd, l'État peut-il m'aider ?": "f4c59a84c569",
+   "Je n'ai pas l'argent pour la garantie locative, que faire ?": "fa20f306bde0",
+   "Le propriétaire ne me rend pas ma garantie locative, que faire ?": "925c2cf4de85",
+   "Mon propriétaire augmente le loyer, en a-t-il le droit ?": "702fab344f9d",
+   "En colocation, dois-je payer si un colocataire ne paie plus ?": "99d8e2cd219d"
+  },
+  "chomage": {
+   "corps": "4db5e95c91fe",
+   "Je viens d'être licencié, que faire en premier ?": "3c5568e25ed5",
+   "Combien touche-t-on au chômage au Luxembourg ?": "03c684a12401",
+   "Ai-je droit au chômage si je démissionne ?": "a3d3a54dc04a",
+   "Je suis frontalier et je viens d'être licencié au Luxembourg, qui me verse le chômage ?": "3504443305f0"
   }
  }
 }
