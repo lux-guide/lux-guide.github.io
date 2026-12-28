@@ -1,0 +1,16 @@
+.qu-page section { scroll-margin-top: 90px; }
+.qu-page h3 { scroll-margin-top: 90px; }
+.detail-texte.qu-page h2 { margin: 52px 0 10px; font-size: 30px; }
+.detail-texte.qu-page #chiffres h2 { margin-top: 26px; }
+.qu-suite { margin-top: -4px; font-size: 15px; }
+.qu-page section > .hint { margin-top: 22px; }
+.qu-page .hint a { text-decoration: underline; text-underline-offset: 3px; }
+/* La barre est sous le nom du thème : le nombre exact reste écrit à côté, elle n'ajoute que la comparaison. */
+.qu-stats { width: 100%; margin: 18px 0; border-collapse: collapse; }
+.qu-stats th, .qu-stats td { padding: 9px 0; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; font-size: 16px; font-weight: 500; letter-spacing: normal; text-transform: none; background: none; }
+.qu-stats thead th { font-size: 14px; color: var(--text-2); }
+.qu-stats .num { padding-left: 18px; text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.qu-stats i { display: block; height: 6px; margin-top: 7px; border-radius: 0 4px 4px 0; background: var(--accent); }
+.qu-page details { margin: 12px 0 0; }
+.qu-page summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; color: var(--accent); font-weight: 550; }
+.qu-stats .num b { margin-right: 6px; }

@@ -1,0 +1,35 @@
+# Signale les pages neuves ou modifiées aux moteurs qui suivent IndexNow (Bing, donc Copilot).
+# Google ne s'en sert pas : pour lui, c'est sitemap.xml. Rien d'autre que nos adresses publiques n'est envoyé.
+# La clé n'est pas un secret : elle se lit à la racine du site, c'est ainsi qu'elle prouve qu'il est à nous.
+name: Signaler les pages aux moteurs
+on:
+  push:
+    branches: [main]
+    paths: [sitemap.xml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  indexnow:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - name: Attendre la mise en ligne, puis envoyer
+        env: { CLE: c2da1491cf99543ee9e3dee63bfb880a, TOUT: "${{ github.event_name == 'workflow_dispatch' }}" }
+        run: |
+          sleep 150
+          python3 - <<'PY'
+          import json, os, re, subprocess, urllib.request
+          neuf = open("sitemap.xml").read().split("\n")
+          avant = "" if os.environ["TOUT"] == "true" else subprocess.run(["git", "show", "HEAD~1:sitemap.xml"], capture_output=True, text=True).stdout
+          vieux = set(avant.split("\n"))
+          pages = [m[1] for l in neuf if l not in vieux for m in [re.search(r"<loc>([^<]+)", l)] if m]
+          print(len(pages), "pages")
+          if pages:
+              hote, cle = "lux-guide.github.io", os.environ["CLE"]
+              corps = json.dumps({"host": hote, "key": cle, "keyLocation": f"https://{hote}/{cle}.txt", "urlList": pages}).encode()
+              r = urllib.request.Request("https://api.indexnow.org/indexnow", corps, {"Content-Type": "application/json; charset=utf-8"})
+              print("Réponse", urllib.request.urlopen(r, timeout=30).status)
+          PY

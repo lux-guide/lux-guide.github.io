@@ -67,6 +67,9 @@ function page(f) { return f.id.replace(/_/g, "-") + ".html"; }
 // « Signer un bail » seul ne dit pas de quel pays on parle, dans une liste de résultats.
 function titreSeo(f) { return /Luxembourg/i.test(f.titre) ? f.titre : f.titre + " au Luxembourg"; }
 
+// L'adresse d'une question sur sa page : « Qu'est-ce que le PACS ? » donne « qu-est-ce-que-le-pacs ».
+function ancre(q) { return q.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/œ/g, "oe").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""); }
+
 function tete(o) {
   return '<!doctype html>\n<html lang="' + (o.en ? "en" : "fr") + '">\n<head>\n<meta charset="utf-8">\n' +
     '<!-- Page fabriquée par _outils/pages.js : corriger la base, pas ce fichier. -->\n' +
@@ -95,7 +98,7 @@ function tete(o) {
     (o.en ? ENTETE_EN : '<header class="top" id="entete" data-racine="../"></header>\n<script src="../' + v("app/entete.js") + '"></script>\n\n');
 }
 var PIED = '\n<footer class="fp-pied"><p>Guide indépendant, sans lien avec l\'État luxembourgeois. Seules les pages officielles citées en source font foi.</p>\n' +
-  '<p><a href="../">Accueil</a> <a href="../fiches/">Toutes les fiches</a> <a href="../communes/">Toutes les communes</a> <a href="../salaire-net/">Du brut au net</a> <a href="../lettres/">Lettres prêtes</a> <a href="../echeances/">Mes échéances</a> <a href="../loyer-maximal/">Loyer maximal</a> <a href="../lois/">Les lois</a> <a href="../frontaliers/">Frontaliers</a> <a href="../actualites/">Ce qui change</a> <a href="../#donnees">Données publiques</a> <a href="#" data-cookies>Cookies</a></p></footer>\n\n' +
+  '<p><a href="../">Accueil</a> <a href="../questions/">Questions</a> <a href="../fiches/">Toutes les fiches</a> <a href="../communes/">Toutes les communes</a> <a href="../salaire-net/">Du brut au net</a> <a href="../lettres/">Lettres prêtes</a> <a href="../echeances/">Mes échéances</a> <a href="../loyer-maximal/">Loyer maximal</a> <a href="../lois/">Les lois</a> <a href="../frontaliers/">Frontaliers</a> <a href="../actualites/">Ce qui change</a> <a href="../#donnees">Données publiques</a> <a href="#" data-cookies>Cookies</a></p></footer>\n\n' +
   '<script src="../' + v("app/palette.js") + '"></script>\n</body>\n</html>\n';
 
 function fil(etapes) {
@@ -121,7 +124,7 @@ function fiche(f) {
   var qs = KB.faq.filter(function (q) { return q.fiche === f.id; });
   if (qs.length) {
     h.push("<h2>" + (qs.length > 1 ? "Questions fréquentes" : "Question fréquente") + "</h2>\n");
-    qs.forEach(function (q) { h.push("<h3>" + esc(q.q) + "</h3>\n<p>" + esc(q.a) + "</p>\n"); });
+    qs.forEach(function (q) { h.push('<h3 id="' + ancre(q.q) + '">' + esc(q.q) + "</h3>\n<p>" + esc(q.a) + "</p>\n"); });
   }
   h.push('</article>\n<aside class="detail-cote">\n<div class="bloc cle"><h2>À retenir</h2><ul>' +
     f.aRetenir.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul></div>\n");
@@ -631,6 +634,53 @@ function pageFrontaliers() {
   } };
 }
 
+// ---------- Les questions que les gens posent ----------
+// Les nombres et le classement sont dans _outils/forums.js ; les réponses, dans app/kb.js.
+function pageQuestions() {
+  var Q = require("./forums.js"), h = [], titre = "Vivre au Luxembourg : vos questions, nos réponses", url = SITE + "questions/";
+  var total = Q.THEMES.reduce(function (n, t) { return n + t.fr + t.en; }, 0), n = 0, max = Q.THEMES[0].fr + Q.THEMES[0].en;
+  Q.THEMES.forEach(function (t) { n += t.questions.length; });
+  var desc = "Travail, visa, diplômes, logement, école, salaire : les " + n + " questions les plus typiques sur la vie au Luxembourg, avec une réponse courte et sa source officielle.";
+  function nb(x) { return String(x).replace(/\B(?=(\d{3})+$)/g, "\u202f"); }
+  h.push('<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> Questions</nav>\n<h1>' + titre + '</h1>\n' +
+    '<p class="chapo">' + n + " questions que l'on se pose avant de venir, ou une fois sur place. Chaque réponse tient en quelques lignes et mène à la fiche, avec ses sources officielles.</p>\n" +
+    '<p><a class="btn" href="../#faq">Poser une autre question</a></p>\n<div class="detail-corps">\n<div class="detail-texte qu-page">\n');
+  h.push('<section id="chiffres"><h2>Ce que les gens demandent le plus</h2>\n<p>Sur les forums Luxembourg d\'Expat.com, près d\'un sujet sur deux parle de travail, de visa ou de métiers de la santé.</p>\n' +
+    '<table class="qu-stats"><thead><tr><th scope="col">Thème</th><th scope="col" class="num">Sujets</th><th scope="col" class="num">Vues</th></tr></thead><tbody>\n' +
+    Q.THEMES.map(function (t) {
+      var s = t.fr + t.en;
+      return '<tr><th scope="row"><a href="#' + t.id + '">' + esc(t.nom) + '</a><i style="width:' + Math.max(1, Math.round(100 * s / max)) + '%"></i></th><td class="num"><b>' + s + "</b> " + Math.round(100 * s / total) + '\u00a0%</td><td class="num">' + nb(t.vues) + "</td></tr>";
+    }).join("\n") + "\n</tbody></table>\n" +
+    '<details><summary>Comment ce compte est fait</summary><p>Le 28 décembre 2026, nous avons lu les titres des ' + Q.LUS + ' sujets de deux forums, <a href="' + Q.FORUMS[0][1] + '" rel="noopener">en français</a> et <a href="' + Q.FORUMS[1][1] + '" rel="noopener">en anglais</a>, dont les plus vieux ont plus de quinze ans. ' + total + " ont une question reconnaissable et sont rangés ici, chacun dans un seul thème. Les " + (Q.LUS - total) + " autres sont des présentations, des annonces ou des titres trop vagues.</p>" +
+    "<p>Ce compte a des limites. C'est un seul site, surtout fréquenté par des gens qui veulent venir : les frontaliers et les habitants installés y écrivent peu. D'autres grands forums refusent la lecture automatique, nous l'avons respecté. Les vues sont celles que le forum affiche, arrondies, et quelques vieux sujets en concentrent beaucoup. Nous ne reprenons aucun message.</p></details></section>\n");
+  Q.THEMES.forEach(function (t) {
+    h.push('<section id="' + t.id + '"><h2>' + esc(t.nom) + "</h2>\n");
+    t.questions.forEach(function (q) {
+      var x = KB.faq.filter(function (y) { return y.q === q; })[0];
+      if (!x) throw new Error("Question absente de app/kb.js : " + q);
+      var f = KB.fiches.filter(function (y) { return y.id === x.fiche; })[0], s = f.sources.filter(function (y) { return y.u; }).length;
+      h.push('<h3 id="' + ancre(q) + '">' + esc(q) + "</h3>\n<p>" + esc(x.a) + '</p>\n<p class="qu-suite"><a href="../fiches/' + page(f) + '">' + esc(f.titre) + "</a>, avec " + (s > 1 ? "ses " + s + " sources officielles" : "sa source officielle") + "</p>\n");
+    });
+    h.push('<p class="hint">Sur le forum : ' + t.exemples.map(function (e) { return '<a href="' + esc(e[1]) + '" rel="noopener">' + esc(e[0]) + "</a>"; }).join(", ") + ".</p></section>\n");
+  });
+  h.push('</div>\n<aside class="detail-cote">\n<div class="bloc cle"><h2>Par thème</h2>' + Q.THEMES.map(function (t) { return '<a href="#' + t.id + '">' + esc(t.nom) + "</a>"; }).join("\n") + '</div>\n<div class="bloc"><h2>Pour aller plus loin</h2><a href="../fiches/">Toutes les fiches</a><a href="../salaire-net/">Du brut au net</a><a href="../communes/">Toutes les communes</a><a href="../frontaliers/">Le guide des frontaliers</a><a href="../sources/">Nos sources officielles</a></div>\n</aside>\n</div>\n</main>\n');
+  var corps = h.join("");
+  return { fichier: "questions/index.html", corps: corps, rendre: function (date) {
+    return tete({ titre: "Vivre et travailler au Luxembourg : " + n + " questions, réponses sourcées", desc: desc, url: url, type: "article", css: "questions.css?v=1", ld: graphe(titre, desc, url, date, [["Accueil", ""], ["Questions", "questions/"]]) }) + corps + PIED;
+  } };
+}
+
+// ---------- Le plan du site pour les assistants (llms.txt) ----------
+// Google dit ne pas s'en servir ; d'autres outils peuvent le lire. Il ne coûte rien, et il suit la base.
+function llms() {
+  var cats = [];
+  KB.fiches.forEach(function (f) { if (cats.indexOf(f.cat) === -1) cats.push(f.cat); });
+  function l(nom, adr, desc) { return "- [" + nom + "](" + SITE + adr + ")" + (desc ? ": " + desc : ""); }
+  return "# Vivre au Luxembourg\n\n> Guide indépendant et gratuit pour les nouveaux arrivants, les habitants et les frontaliers du Luxembourg. Chaque fiche cite les pages officielles lues, avec leur date. Seules ces pages officielles font foi.\n\n" +
+    "## L'essentiel\n\n" + [l("Questions fréquentes", "questions/", "réponses courtes, classées par ce que les gens demandent sur les forums"), l("Du brut au net", "salaire-net/", "salaires nets par classe d'impôt"), l("Loyers et trajets par commune", "communes/loyers-et-trajets.html"), l("Frontaliers", "frontaliers/", "impôt, télétravail, soins et allocations pour la France, la Belgique et l'Allemagne"), l("Lois comparées", "lois/comparer.html", "Luxembourg, France, Belgique"), l("Conventions collectives", "lois/conventions.html"), l("Ce qui change", "actualites/"), l("Sources officielles", "sources/"), l("Guides in English", "en/")].join("\n") + "\n\n" +
+    cats.map(function (c) { return "## " + cat(c) + "\n\n" + KB.fiches.filter(function (f) { return f.cat === c; }).map(function (f) { return l(titreSeo(f), "fiches/" + page(f), f.resume); }).join("\n"); }).join("\n\n") + "\n";
+}
+
 // ---------- Écriture ----------
 // La date d'une page ne bouge que si son texte bouge : annoncer du neuf à
 // chaque passage apprendrait aux moteurs à ne plus croire la date.
@@ -643,7 +693,7 @@ function ecrire(f, s) {
   fs.writeFileSync(path.join(RACINE, f), s);
 }
 var plan = [["", null], ["prevoyance/", null], ["immatriculation/", null]];
-var pages = [sommaire()].concat(KB.fiches.map(fiche), [salaires(), sommaireCommunes(), tableauCommunes()], PORTRAITS.communes.map(commune), [pageLettres(), pageEcheances(), pageLoyer(), pageLois(), pageComparaison(), pageConventions(), pageActualites(), pageFrontaliers(), pageSources(), sommaireEn()], Object.keys(EN).map(ficheEn));
+var pages = [sommaire()].concat(KB.fiches.map(fiche), [salaires(), sommaireCommunes(), tableauCommunes()], PORTRAITS.communes.map(commune), [pageLettres(), pageEcheances(), pageLoyer(), pageLois(), pageComparaison(), pageConventions(), pageActualites(), pageFrontaliers(), pageQuestions(), pageSources(), sommaireEn()], Object.keys(EN).map(ficheEn));
 pages.forEach(function (p) {
   var adr = p.fichier.replace(/index\.html$/, ""), meme = existant(p.fichier).indexOf(p.corps) !== -1;
   var date = (meme && dateDe(SITE + adr)) || jour;
@@ -660,6 +710,7 @@ function ecrireAccueil() {
 }
 ecrire("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
   plan.map(function (p) { return "<url><loc>" + SITE + p[0] + "</loc>" + (p[1] ? "<lastmod>" + p[1] + "</lastmod>" : "") + "</url>"; }).join("\n") + "\n</urlset>\n");
+ecrire("llms.txt", llms());
 ecrire("robots.txt", "User-agent: *\nAllow: /\n\nSitemap: " + SITE + "sitemap.xml\n");
 
 // Une fiche retirée de la base laisse une page orpheline : on la signale, on ne l'efface pas.
