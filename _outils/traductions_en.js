@@ -338,7 +338,7 @@ module.exports = {
       "Subletting is allowed unless your lease forbids it, which is common: read it again. A formal flat share (colocation) needs the landlord's agreement and a written pact between the flatmates. All of them are jointly liable for the rent. Anyone leaving gives three months' notice and looks for a replacement."
     ],
     aRetenir: ["Write by registered letter, keep the evidence, keep paying the rent.", "Sale or end of the lease: you do not have to leave straight away.", "If you are stuck: the justice of the peace for the place where the home is located."],
-    faq: [
+    faq: [["Heating breakdown or water leak: who pays for the repair?", "The landlord, for the roof, the heating, the bathroom fittings, the pipes and anything worn out by age. The tenant pays for small repairs and everyday upkeep. Tell the landlord in writing at once, with photos. If there is damage, tell your insurer too."], 
       ["I am refused a home because of my origin. What can I do?", "It is forbidden: the law of 28 November 2006 also covers housing. Keep the adverts and messages. The centre for equal treatment (Centre pour l'égalité de traitement) informs and advises victims."],
       ["My neighbour is noisy at night. What can I do?", "Talk to them first, then tell the landlord or the building manager (syndic). If it goes on, call the police while the noise is happening: disturbance at night is punished with a fine under the Criminal Code. Write down the dates and times. Your commune's rules may set further hours."],
       ["The landlord refuses to do repairs. What can I do?", "The law requires them to do all necessary repairs, except minor upkeep. Send a registered letter with photos and a deadline. Keep paying the rent. If they do not act, go to the justice of the peace for the place where the home is located."],
@@ -346,7 +346,7 @@ module.exports = {
       ["My lease is coming to an end. Do I have to leave?", "No. It continues by itself, with no time limit. The landlord can only end it to live there themselves or house a close relative, if you do not meet your obligations, or for a serious reason that they prove."],
       ["Can I sublet my home or a room?", "Yes, unless your lease forbids it, which is common. Read it again and ask for the landlord's agreement in writing."]
     ],
-    sources: ["Legilux, law of 28 November 2006 on equal treatment", "Government, Centre for Equal Treatment", "Legilux, Criminal Code, article 561", "Legilux, law on residential leases, articles 2 to 2sexies, 12 and 19", "Legilux, Civil Code, articles 1717 to 1724", "Guichet.lu, legal aid"],
-    empreinte: "81201c7501d7"
+    sources: ["Ministry of Housing, questions about leases", "Legilux, law of 28 November 2006 on equal treatment", "Government, Centre for Equal Treatment", "Legilux, Criminal Code, article 561", "Legilux, law on residential leases, articles 2 to 2sexies, 12 and 19", "Legilux, Civil Code, articles 1717 to 1724", "Guichet.lu, legal aid"],
+    empreinte: "406e563022e4"
   }
 };
