@@ -590,7 +590,7 @@ function pageConventions() {
       if (i && tous[i - 1][0] === x[0]) return "";
       return "<li><b>" + esc(x[0]) + '</b> <span class="lc-m">' + tous.filter(function (y) { return y[0] === x[0]; }).map(function (y) {
         var m = y[2].map(function (v) { return Math.round(v * C.salaires.indice / y[3] * (y[4] ? 173 : 1)).toString().replace(/(\d)(\d{3})$/, "$1\u00a0$2"); });
-        return esc(y[1]) + " : " + (m.length > 1 ? "de " + m[0] + " à " + m[1] : m[0]) + "\u00a0€";
+        return esc(y[1]) + "\u00a0: " + (m.length > 1 ? "de " + m[0] + " à " + m[1] : m[0]) + "\u00a0€";
       }).join("<br>") + "</span></li>";
     }).join("") + '</ul><p class="hint">Calculé ici : le montant du texte, porté à l\'indice en vigueur depuis ' + C.salaires.depuis + ' (' + String(C.salaires.indice).replace(".", ",") + '). Les salaires à l\'heure sont comptés sur 173 heures par mois. Dans les soins et les hôpitaux, c\'est le salaire sans ancienneté. ' + lien(C.salaires.source, "Voir l'indice") + " · " + lien(C.accords[1][1], "Voir l'accord 2026 des hôpitaux") + "</p>" +
     '<h2 id="nuit">Une heure de nuit, combien en plus ?</h2><p>Une convention collective doit prévoir au moins 15 % de plus pour le travail de nuit. Voici le taux de chaque secteur, de 22 h à 6 h sauf mention contraire. Dans les hôtels, cafés et restaurants, la loi elle-même ajoute 25 % entre 1 h et 6 h. <a href="./#travail/art_l_162-12">Lire l\'article sur les conventions</a> · <a href="./#travail/art_l_212-8">Lire l\'article sur l\'hôtellerie</a></p><ul>' + C.nuit.map(function (x) { return "<li><b>" + esc(x[0]) + "</b> <span>" + esc(x[1]) + "</span></li>"; }).join("") + "</ul>" +
