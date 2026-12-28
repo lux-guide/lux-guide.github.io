@@ -54,6 +54,7 @@ var ATTENDU = {
   "Mon voisin est bruyant la nuit": "probleme_logement",
   "J'ai un permis marocain": "permis",
   "Comment vendre ma voiture ?": "vehicule",
+  "Je cherche un logement étudiant": "etudes",
   "Violence conjugale numéro": "violences",
   "Mon mari me frappe": "violences",
   "Je suis enceinte, puis-je être licenciée ?": "probleme_travail",

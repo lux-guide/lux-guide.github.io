@@ -3,15 +3,19 @@
 //
 // Une case n'existe que si la règle a été lue sur une page officielle, et elle
 // porte son lien. Une case vide dit « pas encore vérifié » : elle ne se remplit pas
-// de mémoire. Le bail belge dépend de la région (décret wallon du 15 mars 2018,
-// wallex.wallonie.be) et la nationalité belge de justice.belgium.be : ces deux
-// sites restent à lire.
+// de mémoire. Pour le bail wallon et la nationalité belge, les sites officiels
+// refusent la lecture automatique (ticket 054) : `aLire` donne au visiteur la page
+// officielle à ouvrir lui-même.
 //
 // Case : [ce qu'on retient, le détail, l'adresse].
 "use strict";
 var SP = "https://www.service-public.gouv.fr/particuliers/vosdroits/", CT = "https://code.travail.gouv.fr/code-du-travail/", BE = "https://emploi.belgique.be/fr/themes/", RUPT = BE + "contrats-de-travail/fin-du-contrat-de-travail/", DET = BE + "international/detachement/conditions-de-travail-respecter-en-cas-de-detachement-en-";
 module.exports = {
   lu: "28 décembre 2026",
+  aLire: {
+    "Louer un logement": ["Le guide du bail en Wallonie (Pdf)", "https://logement.wallonie.be/storage/logement/documents/content/publication/brochures/brochure-bail.pdf"],
+    "Prendre la nationalité": ["Justice belge, déclaration de nationalité", "https://www.justice.belgium.be/fr/themes_et_dossiers/personnes_et_familles/nationalite/devenir_belge/declaration_dacquisition/declaration_de_nationalite"]
+  },
   groupes: [
     ["Travailler", [
       ["Durée du travail", ["40 heures", "Par semaine, et 8 heures par jour.", "#travail/art_l_211-5"], ["35 heures", "Par semaine. Un accord collectif peut prévoir plus ou moins.", SP + "F1911"], ["38 heures", "Par semaine, réelles ou en moyenne. Certains secteurs font moins.", DET + "0"]],
