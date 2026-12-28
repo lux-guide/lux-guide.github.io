@@ -1205,6 +1205,97 @@ window.KB = {
       ]
     },
     {
+      id: "violences",
+      titre: "Violences : trouver de l'aide",
+      cat: "Famille",
+      verifie: "2026-12-28",
+      resume: "Un numéro d'écoute jour et nuit, un centre d'accueil, et ce que la police peut faire.",
+      tags: ["violence", "violence conjugale", "violence domestique", "victime", "agression", "viol", "harcèlement", "coups"],
+      corps: [
+        "En danger tout de suite, appelez la police au 113.",
+        { h: "Parler à quelqu'un, jour et nuit" },
+        "Le 20 60 10 60 est la ligne nationale pour les victimes de toutes les violences. Elle répond 24 heures sur 24, 7 jours sur 7, aux victimes et à leur entourage.",
+        { h: "Se faire accueillir" },
+        "Le Centre national pour victimes de violences est ouvert jour et nuit depuis mai 2026, au 3A, Val Sainte-Croix à Luxembourg. Il reçoit tout le monde, quels que soient l'âge et le genre. On y trouve une aide médicale, psychologique et juridique, et la police si vous le demandez. Des consultations juridiques gratuites y ont lieu chaque semaine.",
+        { h: "Quitter ou garder le logement" },
+        "Avec l'accord du procureur d'État, la police peut éloigner du domicile l'auteur des violences. En cas de divorce, le tribunal peut aussi fixer à tout moment qui garde le logement et où vivent les enfants.",
+        "Si vous n'avez pas les moyens de payer un avocat, l'assistance judiciaire peut le prendre en charge. Quand la procédure vous oppose à votre conjoint, ses revenus ne sont pas comptés."
+      ],
+      aRetenir: [
+        "Danger immédiat : 113.",
+        "Écoute jour et nuit : 20 60 10 60.",
+        "Accueil jour et nuit : Centre national pour victimes de violences, à Luxembourg."
+      ],
+      sources: [
+        { t: "Gouvernement, Centre national pour victimes de violences, 4 mai 2026 (page lue le 28 décembre 2026)", u: "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/05-mai/05-cnvv-anniversaire.html" },
+        { t: "Gouvernement, violence domestique : numéros d'appel, 2020 (page lue le 28 décembre 2026)", u: "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2020/11-novembre/10-bofferding-violence-domestique.html" },
+        { t: "Gouvernement, rapport 2025 sur la lutte contre la violence (Pdf)", u: "https://gouvernement.lu/dam-assets/images-documents/actualites/2026/06-juin/26-backes-rapport-violence/document/rapport-violence-2025.pdf" },
+        { t: "Guichet.lu, assistance judiciaire (page lue le 28 décembre 2026)", u: "https://guichet.public.lu/fr/citoyens/justice/voies-recours-reglement-litiges/frais-avocat-justice/demander-assistance-judiciaire.html" }
+      ]
+    },
+    {
+      id: "probleme_travail",
+      titre: "Un problème au travail",
+      cat: "Travail",
+      verifie: "2026-12-28",
+      resume: "Harcèlement, grossesse, accident, dimanche travaillé, fiche de salaire absente : vos droits et à qui parler.",
+      tags: ["harcèlement", "enceinte", "grossesse", "accident du travail", "accident de trajet", "dimanche", "fiche de salaire", "ITM", "délégation du personnel"],
+      corps: [
+        "Gardez une trace écrite de tout, avec les dates. Votre premier appui est la délégation du personnel, puis l'Inspection du travail et des mines, l'ITM.",
+        { h: "Harcèlement moral" },
+        "C'est une conduite qui, en se répétant, porte atteinte à votre dignité ou à votre santé. Prévenez l'employeur par écrit : il doit la faire cesser tout de suite, et sans que les mesures vous pénalisent. S'il ne fait rien, vous ou la délégation du personnel pouvez saisir l'ITM.",
+        "Un licenciement en représailles est nul. Vous avez 15 jours pour demander au président du tribunal du travail de le constater.",
+        { h: "Enceinte" },
+        "L'employeur ne peut pas vous licencier dès que la grossesse est constatée par un médecin, et jusqu'à douze semaines après l'accouchement. Si la lettre arrive avant ce constat, vous avez huit jours pour envoyer un certificat par lettre recommandée. Ensuite, 15 jours pour demander au tribunal du travail d'annuler le licenciement.",
+        { h: "Accident au travail ou en chemin" },
+        "Prévenez l'employeur tout de suite. C'est lui qui déclare l'accident à l'Association d'assurance accident. S'il ne le fait pas, vous pouvez réclamer vous-même auprès d'elle, dans l'année. Le trajet normal entre le domicile et le travail est couvert, y compris le détour pour déposer un enfant ou pour un covoiturage régulier. Cela vaut aussi pour un frontalier assuré au Luxembourg.",
+        { h: "Dimanche travaillé" },
+        "Chaque heure du dimanche est majorée de 70 %. S'y ajoute un repos : une journée entière si vous avez travaillé plus de quatre heures, une demi-journée sinon. Exception : dans les hôtels, restaurants et cafés, ainsi que dans l'agriculture, la loi remplace cette majoration par deux jours de congé en plus, à partir de vingt dimanches travaillés dans l'année. Votre convention collective peut prévoir mieux.",
+        { h: "Pas de fiche de salaire" },
+        "L'employeur doit remettre chaque mois un décompte exact et détaillé : heures, taux et montants. À la fin du contrat, il a cinq jours pour remettre le dernier et payer ce qui reste dû."
+      ],
+      aRetenir: [
+        "Enceinte et licenciée : 8 jours pour envoyer le certificat, 15 jours pour saisir le tribunal.",
+        "Accident, même sur le trajet : prévenir l'employeur tout de suite.",
+        "Dimanche : 70 % de plus et un repos, sauf dans l'hôtellerie, la restauration et l'agriculture."
+      ],
+      sources: [
+        { t: "Legilux, Code du travail, articles L. 125-7, L. 231-6, L. 231-7, L. 246-2 à L. 246-7 et L. 337-1 (page lue le 28 décembre 2026)", u: "https://legilux.public.lu/eli/etat/leg/loi/2006/07/31/n2/consolide/20261219" },
+        { t: "Guichet.lu, déclarer un accident du travail ou de trajet (page lue le 28 décembre 2026)", u: "https://guichet.public.lu/fr/citoyens/sante/assurance/accident-maladie/risques-assures/declaration-accident-travail-trajet.html" },
+        { t: "Guichet.lu, assistance judiciaire (page lue le 28 décembre 2026)", u: "https://guichet.public.lu/fr/citoyens/justice/voies-recours-reglement-litiges/frais-avocat-justice/demander-assistance-judiciaire.html" }
+      ]
+    },
+    {
+      id: "probleme_logement",
+      titre: "Un problème avec mon logement",
+      cat: "Logement",
+      verifie: "2026-12-28",
+      resume: "Réparations refusées, moisissure, logement mis en vente, fin de bail, sous-location : ce que dit la loi au locataire.",
+      tags: ["réparations", "moisissure", "humidité", "chauffage en panne", "vente du logement", "expulsion", "fin de bail", "sous-location", "juge de paix", "insalubre"],
+      corps: [
+        "Vous louez, et quelque chose ne va plus. La loi protège assez bien le locataire, à condition d'écrire et de continuer à payer le loyer : ne pas remplir ses obligations peut mettre fin au bail.",
+        { h: "Réparations, humidité, chauffage" },
+        "Le propriétaire doit livrer un logement en bon état et y faire toutes les réparations nécessaires pendant le bail. Seul le petit entretien courant est pour vous. Il répond aussi des défauts qui empêchent d'utiliser le logement, même s'il ne les connaissait pas.",
+        "Prenez des photos, puis envoyez une lettre recommandée avec un délai précis. Si rien ne bouge, le juge de paix du lieu du logement peut trancher. Si des travaux urgents durent plus de quarante jours, le loyer baisse en proportion.",
+        { h: "Le logement est vendu" },
+        "La vente ne met pas fin à votre bail. Le nouveau propriétaire ne peut vous demander de partir que s'il veut y habiter, lui ou un proche. Il doit l'écrire par lettre recommandée dans les trois mois de l'achat, avec un délai de six mois. Vous pouvez demander au juge de paix de le prolonger, avec un départ au plus tard douze mois après la lettre.",
+        { h: "Le bail arrive à sa fin" },
+        "Vous n'avez pas à partir. Le bail continue tout seul, sans limite de durée. Le propriétaire ne peut y mettre fin que pour y loger lui-même ou un parent proche, si vous ne respectez pas vos obligations, ou pour un autre motif grave qu'il doit prouver.",
+        { h: "Sous-louer, partager" },
+        "Sous-louer est permis, sauf si votre bail l'interdit, ce qui est fréquent : relisez-le. Pour une vraie colocation, il faut l'accord du propriétaire et un pacte écrit entre colocataires. Tous répondent ensemble du loyer. Celui qui part donne trois mois de préavis et cherche un remplaçant."
+      ],
+      aRetenir: [
+        "Écrire en recommandé, garder les preuves, continuer à payer le loyer.",
+        "Vente ou fin du bail : vous n'avez pas à partir tout de suite.",
+        "En cas de blocage : le juge de paix du lieu du logement."
+      ],
+      sources: [
+        { t: "Legilux, loi sur le bail à usage d'habitation, articles 2 à 2sexies, 12 et 19 (page lue le 28 décembre 2026)", u: "https://legilux.public.lu/eli/etat/leg/loi/2006/09/21/n1/consolide/20261002" },
+        { t: "Legilux, Code civil, articles 1717 à 1724 (page lue le 28 décembre 2026)", u: "https://legilux.public.lu/eli/etat/leg/loi/1804/03/21/n1/consolide/20261201" },
+        { t: "Guichet.lu, assistance judiciaire (page lue le 28 décembre 2026)", u: "https://guichet.public.lu/fr/citoyens/justice/voies-recours-reglement-litiges/frais-avocat-justice/demander-assistance-judiciaire.html" }
+      ]
+    },
+    {
       id: "maladie",
       titre: "Arrêt maladie et incapacité de travail",
       cat: "Sante",
@@ -1623,6 +1714,20 @@ window.KB = {
 
   // `une` : les trois questions montrées d'abord dans chaque thème.
   faq: [
+    { q: "Je subis des violences à la maison, qui appeler ?", a: "En danger, la police au 113. Pour parler et être orienté, le 20 60 10 60 répond jour et nuit aux victimes et à leur entourage. Le Centre national pour victimes de violences, à Luxembourg, accueille aussi jour et nuit.", fiche: "violences", mots: "violence conjugale domestique numéro frappe bat battue agression aide victime" },
+    { q: "Suis-je protégée contre le licenciement si je suis enceinte ?", a: "Oui, dès que la grossesse est constatée par un médecin et jusqu'à douze semaines après l'accouchement. Si la lettre est arrivée avant, envoyez un certificat en recommandé dans les huit jours. Vous avez ensuite 15 jours pour demander au tribunal du travail d'annuler le licenciement.", fiche: "probleme_travail", mots: "enceinte grossesse licenciée licenciement virée renvoyée" },
+    { q: "Que faire après un accident du travail ou de trajet ?", a: "Prévenez votre employeur tout de suite : c'est lui qui déclare l'accident à l'Association d'assurance accident. S'il ne le fait pas, vous pouvez réclamer vous-même dans l'année. Le trajet normal entre la maison et le travail est couvert, pour un frontalier aussi.", fiche: "probleme_travail", mots: "accident travail trajet route blessé frontalier" },
+    { q: "Combien suis-je payé si je travaille le dimanche ?", a: "70 % de plus pour chaque heure. S'y ajoute un repos : une journée si vous avez travaillé plus de quatre heures, une demi-journée sinon. Dans les hôtels, restaurants, cafés et l'agriculture, c'est autre chose : deux jours de congé en plus, à partir de vingt dimanches dans l'année.", fiche: "probleme_travail", mots: "dimanche payé majoration travaille paie" },
+    { q: "Je subis un harcèlement au travail, que faire ?", a: "Notez les faits et les dates, et prévenez l'employeur par écrit : il doit faire cesser le harcèlement immédiatement. Parlez-en à la délégation du personnel. Si rien ne change, saisissez l'Inspection du travail et des mines.", fiche: "probleme_travail", mots: "harcèlement moral collègue chef patron pression" },
+    { q: "Mon employeur ne me donne pas de fiche de salaire", a: "La loi l'oblige à vous remettre chaque mois un décompte détaillé : heures, taux et montants. Réclamez-le par écrit. S'il refuse, adressez-vous à l'Inspection du travail et des mines.", fiche: "probleme_travail", mots: "fiche salaire décompte bulletin paie donne pas" },
+    { q: "Le propriétaire refuse de faire des réparations, que faire ?", a: "La loi l'oblige à faire toutes les réparations nécessaires, sauf le petit entretien. Envoyez une lettre recommandée avec des photos et un délai. Continuez à payer le loyer. S'il ne bouge pas, saisissez le juge de paix du lieu du logement.", fiche: "probleme_logement", mots: "réparations refuse moisissure humidité chauffage panne fuite insalubre bailleur appartement" },
+    { q: "Mon logement est vendu, dois-je partir ?", a: "Non, la vente ne met pas fin au bail. Le nouveau propriétaire peut le résilier seulement pour y habiter, lui ou un proche. Il doit l'écrire en recommandé dans les trois mois de l'achat, avec six mois de délai.", fiche: "probleme_logement", mots: "vendre vente vendu propriétaire appartement loue acheteur" },
+    { q: "Mon bail arrive à sa fin, dois-je partir ?", a: "Non. Il continue tout seul, sans limite de durée. Le propriétaire peut y mettre fin seulement pour y loger lui-même ou un parent proche, si vous ne respectez pas vos obligations, ou pour un motif grave qu'il prouve.", fiche: "probleme_logement", mots: "bail termine fin durée déterminée expire renouvellement partir" },
+    { q: "Puis-je sous-louer mon logement ou une chambre ?", a: "Oui, sauf si votre bail l'interdit, ce qui est fréquent. Relisez-le et demandez l'accord du propriétaire par écrit.", fiche: "probleme_logement", mots: "sous-louer sous-location chambre airbnb" },
+    { q: "Comment avoir un avocat gratuit ?", a: "Demandez l'assistance judiciaire au bâtonnier de l'Ordre des avocats, à Luxembourg ou à Diekirch. La demande est gratuite. Il faut des revenus au niveau du Revis, avec des exceptions selon votre situation. Un mineur peut l'obtenir quels que soient les revenus de ses parents.", fiche: "coup_dur", mots: "avocat gratuit assistance judiciaire justice procès payer" },
+    { q: "Comment faire venir mes parents au Luxembourg ?", a: "Citoyen de l'Union : vos parents ont un droit de séjour s'ils sont à votre charge. Citoyen d'un autre pays : le ministre peut l'accorder s'ils sont à votre charge et sans soutien familial chez eux. Le dossier doit donc prouver cette dépendance.", fiche: "couple", mots: "parents mère père ascendants regroupement familial venir famille" },
+    { q: "Les soins chez le dentiste sont-ils remboursés ?", a: "Oui : 88 % du tarif officiel pour un adulte, 100 % avant 18 ans. Le détartrage est remboursé deux fois par an. Les prothèses et l'orthodontie suivent d'autres règles, avec un devis : demandez avant de commencer.", fiche: "assurance_sante", mots: "dentiste dentaire dents remboursement détartrage couronne" },
+    { q: "Combien dure le congé de maternité ?", a: "Vingt semaines en général : huit avant la date prévue de l'accouchement, douze après. Si l'enfant arrive en avance, les jours non pris s'ajoutent après.", fiche: "conge_parental", mots: "maternité enceinte accouchement durée semaines" },
     { q: "Comment obtenir une carte d'invalidité ?", a: "Elle est gratuite, à partir de 30 % d'infirmité, pour qui habite ou travaille au Luxembourg. Envoyez le formulaire en deux exemplaires au ministère des Affaires intérieures, avec deux photos et une pièce d'identité. Pas besoin de certificat médical : le contrôle médical vous contacte ensuite.", fiche: "handicap", mots: "handicapé handicap carte priorité invalide fauteuil" },
     { q: "Comment demander l'assurance dépendance ?", a: "Envoyez le formulaire à la Caisse nationale de santé, avec le rapport de votre médecin, gratuit pour vous. Il faut avoir besoin d'au moins trois heures et demie d'aide par semaine, pour plus de six mois. Un évaluateur prend ensuite rendez-vous.", fiche: "handicap", mots: "dépendant aidant soins aide quotidien autonomie parent mère père laver manger habiller seule seul" },
     { q: "Prêt à taux fixe ou à taux variable ?", a: "Avec un taux fixe, la mensualité ne bouge pas pendant la période prévue. Avec un taux variable, elle suit le marché, à la hausse comme à la baisse. La loi oblige la banque à vous expliquer les deux par écrit. Demandez la fiche européenne d'information, la FISE : elle a la même forme partout et permet de comparer les banques.", fiche: "achat", mots: "emprunt immobilier hypothécaire crédit banque intérêt choisir" },

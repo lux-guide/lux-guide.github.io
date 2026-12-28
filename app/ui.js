@@ -1503,12 +1503,12 @@
   // de la liste se range a la fin de son theme, sans disparaitre.
   var ORDRE_FICHES = [
     ["Administratif", ["arrivee", "titre_sejour", "administration", "luxtrust", "papiers", "vote", "nationalite", "quitter"]],
-    ["Logement", ["choisir_commune", "recherche_logement", "bail", "lire_adresse", "demenager", "emmenagement", "assurance_habitation", "energie", "logement_abordable", "achat"]],
-    ["Travail", ["emploi", "contrat_travail", "conges", "frontalier", "independant", "chomage", "pension"]],
+    ["Logement", ["choisir_commune", "recherche_logement", "bail", "probleme_logement", "lire_adresse", "demenager", "emmenagement", "assurance_habitation", "energie", "logement_abordable", "achat"]],
+    ["Travail", ["emploi", "contrat_travail", "probleme_travail", "conges", "frontalier", "independant", "chomage", "pension"]],
     ["Impots", ["impots_classes", "declaration_impot", "deductions", "interets", "conseil_fiscal", "impatries"]],
     ["Finances", ["banque", "cout_vie", "coup_dur", "changements_2027"]],
     ["Sante", ["matricule", "sante_pratique", "assurance_sante", "maladie", "handicap"]],
-    ["Famille", ["couple", "conge_parental", "allocations", "garde", "ecole", "etudes", "separation", "deces"]],
+    ["Famille", ["couple", "conge_parental", "allocations", "garde", "ecole", "etudes", "separation", "violences", "deces"]],
     ["Mobilite", ["transport", "permis", "vehicule", "assurance_auto"]],
     ["Quotidien", ["langues", "telecom", "dechets", "animaux", "reclamation"]]
   ];
