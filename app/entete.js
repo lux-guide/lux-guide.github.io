@@ -61,6 +61,7 @@
       { panneau: "lignes", nom: "Bus, tram et train", aide: "Les arrêts d'où l'on rejoint le travail sans changement" },
       { panneau: "cartes", nom: "Les communes, chiffre par chiffre", aide: "Loyers, salaires, écoles et nationalités, au Luxembourg et chez les trois voisins" },
       { panneau: "jeux", nom: "Où jouer avec les enfants", aide: "Aires de jeux couvertes et parcs, filtrés par l'âge de l'enfant" },
+      { rubrique: "ecoles", page: "ecoles/", nom: "Choisir un lycée", aide: "Langue des cours, classe d'accueil, internat, dates d'inscription" },
       { rubrique: "restaurants", page: "restaurants/", nom: "Trouver un restaurant", aide: "Par plat, avec les enfants, pour un anniversaire, le dimanche" },
       { rubrique: "frontaliers", page: "frontaliers/", nom: "Frontaliers", aide: "France, Belgique, Allemagne : impôt, télétravail, soins, allocations" }
     ] }

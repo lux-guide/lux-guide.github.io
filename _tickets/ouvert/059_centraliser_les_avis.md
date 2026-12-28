@@ -17,7 +17,7 @@ L'utilisateur a précisé le même jour : anniversaire, nombre de places, style,
 
 1. **Fait** : `restaurants/`, environ 1 900 adresses, une phrase libre et treize boutons qui se combinent. Quand rien ne répond à tout, la page montre les plus proches et dit ce qui n'est pas indiqué.
 2. **Limites connues** : 25 adresses disent leur nombre de places, trois un prix. Ces deux critères resteront pauvres sans contribution des gens ou des restaurants. Le jeu dedans ou dehors se lit dans le texte, pas dans une donnée.
-3. Écoles : un comparateur sur des faits publics (langues, cycles, inscription, effectif, transport), avec les questions à poser à la visite.
+3. **Fait** : `ecoles/`, 39 lycées selon la grille du ministère, filtrables par langue, voie, aide et région, avec les dates de 2027 et les questions à poser à la visite. Manquent : les effectifs et les résultats par lycée, non trouvés en donnée publique.
 4. Nos propres avis, par plat et par critère : c'est la seule voie vers une note à nous. Deux pistes : un petit service à nous (stockage, modération, données personnelles) ou Mangrove Reviews, une base d'avis ouverte (CC BY) qu'un site sans serveur peut lire et alimenter. À décider avec l'utilisateur.
 
-Fini quand : l'étape 3 est en ligne et l'étape 4 est décidée.
+Fini quand : l'étape 4 est décidée.

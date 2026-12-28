@@ -14,6 +14,11 @@
 .re-ex { padding: 6px 0; margin-right: 12px; border: 0; background: none; color: var(--accent); font: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; text-align: left; }
 #re-res:not(:empty) { margin-top: 18px; }
 #re-res article { padding: 14px 0 0; margin-top: 14px; border-top: 1px solid var(--border); }
+#ec-liste article { padding: 14px 0 6px; border-top: 1px solid var(--border); }
+#ec-liste h3 { margin: 0 0 4px; }
+#ec-liste ul, #ec-liste p { margin: 0 0 8px; }
+#ec-choix p { margin: 0; }
+#ec-choix .re-criteres { margin-top: 0; }
 #re-res h3 { margin: 0 0 4px; }
 #re-res p { margin: 0 0 8px; overflow-wrap: anywhere; }
 .re-mots { display: flex; flex-wrap: wrap; gap: 6px; }
