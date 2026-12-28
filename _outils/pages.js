@@ -410,7 +410,9 @@ function enteteTrad(l, langues) {
   '<span class="brand-lock"><span class="brand-txt">' + L.marque[0] + '</span> <span class="brand-desc">' + L.marque[1] + "</span></span></a>" +
   '<nav class="en-nav" aria-label="' + L.menu + '"><a href="./">' + L.toutes + '</a><details class="langues"><summary aria-label="' + L.choix + " : " + LG.NOMS[l] + '">' + drapeau(l) + l.toUpperCase() + "</summary><div>" +
   Object.keys(SOMMAIRES).filter(function (x) { return x !== l; }).map(function (x) { return '<a href="../' + (langues[x] || SOMMAIRES[x]) + '" lang="' + x + '" hreflang="' + x + '">' + drapeau(x) + LG.NOMS[x] + "</a>"; }).join("") + "</div></details></nav></div></header>\n" +
-  '<script>try{var t=localStorage.getItem("luxguide.theme.v1");if(t==="clair"||t==="sombre")document.documentElement.setAttribute("data-theme",t==="clair"?"light":"dark")}catch(e){}</script>\n\n';
+  '<script>try{var t=localStorage.getItem("luxguide.theme.v1");if(t==="clair"||t==="sombre")document.documentElement.setAttribute("data-theme",t==="clair"?"light":"dark")}catch(e){}' +
+  // Un clic ailleurs ou Échap referme le menu des langues, comme sur le reste du site.
+  '(function(){var d=document.querySelector(".langues");addEventListener("click",function(e){if(!d.contains(e.target))d.open=false});addEventListener("keydown",function(e){if(e.key==="Escape"&&d.open){d.open=false;d.firstChild.focus()}})})()</script>\n\n';
 }
 function piedTrad(l) {
   return '\n<footer class="fp-pied"><p>' + LG[l].pied + '</p>\n<p><a href="./">' + LG[l].piedToutes + "</a> " +
