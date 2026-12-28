@@ -2,16 +2,24 @@
 
 Type : public. Demandé par le propriétaire du site le 28-12-2026 : « Le site doit être multilingue. »
 
-État le 28-12-2026 : 17 fiches sur 58 en anglais (`en/`). Tout le reste est en français seulement :
-l'accueil, le menu, les outils, le guide qui répond, les questions, les actualités.
+Précisé le même jour : anglais, portugais, allemand, italien, et d'autres s'il le faut, selon la population.
+Chaque page est un résumé dans la langue du lecteur ; elle renvoie aux sources en disant leur langue.
 
-1. Finir l'anglais des fiches, dans l'ordre : frontalier, contrat_travail, chomage, emploi, maladie, garde,
-   conge_parental, allocations, declaration_impot, puis les autres.
-2. Faire répondre le guide en anglais : une question en anglais doit ouvrir la réponse en anglais.
-3. Traduire l'accueil, le menu et les outils les plus utiles (salaire net, trouver sa commune).
-4. Ensuite, d'autres langues. Le portugais et l'allemand d'abord, sauf avis contraire du propriétaire :
-   l'outil `ficheEn` ne connaît que l'anglais, il faut d'abord le rendre commun à toutes les langues.
+Pourquoi cet ordre : 88 300 Portugais, 49 300 Français, 25 500 Italiens, 18 300 Belges et 12 100 Allemands
+vivent au Luxembourg au 1er janvier 2026 (STATEC).
 
-Chaque traduction garde l'empreinte du français : `_outils/pages.js` échoue si un montant change d'un seul côté.
+État le 28-12-2026 : 17 fiches sur 58 en anglais, 4 en portugais, en allemand et en italien (arrivée,
+sécurité sociale, logement, argent qui manque). Menu des langues sur toutes les pages, liens hreflang entre
+toutes les versions. L'accueil, les outils, le guide qui répond et les questions sont en français seulement.
 
-Fini quand : les étapes 1 à 3 sont en ligne, et une deuxième langue est commencée.
+1. Portugais d'abord, puis anglais, italien et allemand : contrat_travail, chomage, bail, allocations, garde,
+   ecole, impots_classes, nationalite, titre_sejour, probleme_travail, maladie, frontalier, puis les autres.
+2. Faire répondre le guide dans la langue de la question.
+3. Traduire l'accueil et les outils les plus utiles (salaire net, trouver sa commune).
+4. Ensuite, l'espagnol et d'autres langues, d'après la population. Chiffre espagnol à lire chez STATEC.
+5. Faire relire chaque langue par une personne qui la parle.
+
+Garde-fous dans `_outils/pages.js` : il échoue si le français d'un texte traduit a changé, ou si un chiffre du
+français manque à la traduction. Après relecture : `node _outils/pages.js --relu pt arrivee`.
+
+Fini quand : les fiches de l'étape 1 sont en ligne dans les quatre langues, et l'étape 2 fonctionne.
