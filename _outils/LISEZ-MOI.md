@@ -10,6 +10,10 @@ qui fabriquent des données du site, à relancer à la main quand leur source ch
 Le même script fabrique `salaire-net/` (à relancer après un changement de barème ou de simulateur) et
 `communes/loyers-et-trajets.html` (après un changement de `cartes/communes_kb.js` ou `cartes/trajets_kb.js`).
 
+Portugais, allemand, italien (`pt/`, `de/`, `it/`) : des résumés, dans `_outils/traductions_<langue>.js` ; l'habillage
+est dans `_outils/langues.js`. Le script échoue si le français d'un texte traduit change, ou si un chiffre manque à la
+traduction. Après avoir relu : `node _outils/pages.js --relu pt arrivee`.
+
 Les fiches en anglais (`en/`) viennent de `_outils/traductions_en.js`. Si le français d'une fiche traduite
 change, le script échoue et la nomme : relire le français, corriger l'anglais, reporter l'empreinte donnée par
 `node _outils/pages.js --empreintes`.

@@ -16,6 +16,9 @@
 - [Ce qui change](https://lux-guide.github.io/actualites/)
 - [Sources officielles](https://lux-guide.github.io/sources/)
 - [Guides in English](https://lux-guide.github.io/en/)
+- [Guias em português](https://lux-guide.github.io/pt/)
+- [Ratgeber auf Deutsch](https://lux-guide.github.io/de/)
+- [Guide in italiano](https://lux-guide.github.io/it/)
 
 ## Administratif
 
