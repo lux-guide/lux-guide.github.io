@@ -367,6 +367,8 @@ var ATTENDU = {
   "Où manger de bons sushis ?": "cout_vie",
   "Je suis végétarien, où manger ?": "cout_vie",
   "Quel restaurant avec aire de jeux pour les enfants ?": "cout_vie",
+  "Peut-on boire l'eau du robinet au Luxembourg ?": "cout_vie",
+  "Peut-on boire l'eau du robinet ?": "cout_vie",
   "Comment se faire des amis au Luxembourg ?": "langues",
   "Quelle banque choisir ?": "banque",
   "Accoucher au Luxembourg": "sante_pratique",

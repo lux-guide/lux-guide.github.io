@@ -6,7 +6,7 @@
 
 - [Questions fréquentes](https://lux-guide.github.io/questions/): réponses courtes, classées par ce que les gens demandent sur les forums
 - [Trouver du travail](https://lux-guide.github.io/travail/): métiers qui recrutent, concours européens de 2027, emplois de l'État
-- [Restaurants par plat](https://lux-guide.github.io/restaurants/): chercher un plat, une cuisine ou un coin de jeux pour les enfants
+- [Trouver un restaurant](https://lux-guide.github.io/restaurants/): par plat et par critère : enfants, anniversaire, repas d'affaires, terrasse, dimanche
 - [Du brut au net](https://lux-guide.github.io/salaire-net/): salaires nets par classe d'impôt
 - [Loyers et trajets par commune](https://lux-guide.github.io/communes/loyers-et-trajets.html)
 - [Frontaliers](https://lux-guide.github.io/frontaliers/): impôt, télétravail, soins et allocations pour la France, la Belgique et l'Allemagne
