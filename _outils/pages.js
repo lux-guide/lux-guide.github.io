@@ -131,6 +131,7 @@ function fiche(f) {
   if (f.verifie) { var d = f.verifie.split("-"); h.push('<p class="hint">Relevé sur ces pages en ' + MOIS[Number(d[1]) - 1] + " " + d[0] + ".</p>"); }
   h.push('</div>\n<div class="bloc"><h2>Pour aller plus loin</h2><a href="../' + outil[0] + '"><b>' + esc(outil[1]) + '</b></a><p class="hint">' + esc(outil[2]) + "</p>" +
     '<a href="../#fiche/' + f.id + '">' + (f.guide ? "La version interactive de cette fiche, étape par étape" : "Cette fiche dans le guide") + "</a></div>\n");
+  if (f.pages) h.push('<div class="bloc"><h2>Sur ce site</h2>' + f.pages.map(function (p) { return '<a href="../' + p[0] + '">' + esc(p[1]) + "</a>"; }).join("\n") + "</div>\n");
   var L = w.LETTRES.liste.filter(function (l) { return l.fiche[0] === f.id; });
   if (L.length) h.push('<div class="bloc"><h2>Lettres prêtes</h2>' + L.map(function (l) { return '<a href="../lettres/#' + l.id + '">' + esc(l.titre) + "</a>"; }).join("\n") + "</div>\n");
   var theme = KB.fiches.filter(function (x) { return x.cat === f.cat; }), ici = theme.indexOf(f);
@@ -531,7 +532,7 @@ function pageLois() {
   var total = Object.keys(I).reduce(function (n, k) { return n + I[k].articles; }, 0), n = Object.keys(I).length;
   function jour(d) { var x = d.split("-"); return (+x[2] === 1 ? "1er" : +x[2]) + " " + ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"][x[1] - 1] + " " + x[0]; }
   var desc = "Cherchez dans les lois du Luxembourg avec vos mots : bail, travail, séjour, nationalité, consommation. Le texte officiel, article par article, avec son lien.";
-  var corps = '<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> Chercher dans les lois</nav>\n<h1>Ce que dit la loi</h1>\n<p class="chapo">Écrivez votre question avec vos mots. Vous obtenez les articles eux-mêmes, en version à jour, sans résumé ni interprétation. <a href="comparer.html">Comparer avec la France et la Belgique</a></p>\n' +
+  var corps = '<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> Chercher dans les lois</nav>\n<h1>Ce que dit la loi</h1>\n<p class="chapo">Écrivez votre question avec vos mots. Vous obtenez les articles eux-mêmes, en version à jour, sans résumé ni interprétation. <a href="comparer.html">Comparer avec la France et la Belgique</a> · <a href="conventions.html">Les conventions collectives par secteur</a></p>\n' +
     '<div id="lois" hidden><form role="search"><input type="search" aria-label="Votre recherche" placeholder="Ex. rendre la garantie locative" autocomplete="off" enterkeyhint="search"><select aria-label="Dans quelles lois"><option value="">Toutes les lois</option>' +
     themes.map(function (t) { var l = Object.keys(I).filter(function (k) { return I[k].theme === t; }); return '<optgroup label="' + esc(t) + '">' + (l.length > 1 ? '<option value="' + esc(t) + '">Tout : ' + esc(t.toLowerCase()) + "</option>" : "") + l.map(function (k) { return '<option value="' + k + '">' + esc(I[k].nom) + "</option>"; }).join("") + "</optgroup>"; }).join("") +
     '</select><button type="submit" class="btn">Chercher</button></form>' +
@@ -542,7 +543,7 @@ function pageLois() {
     }).join("") +
     '<h3>À savoir</h3><p>Une loi se lit rarement seule : un règlement, une convention collective ou un juge peuvent la préciser. Pour un cas réel, demandez conseil. Ces textes ont une valeur d\'information : seul le Journal officiel fait foi. Le Code de la sécurité sociale et la loi sur l\'impôt n\'y sont pas encore.</p><p class="hint">Textes : ' + lien("https://data.public.lu/fr/datasets/legilux-journal-officiel-du-grand-duche-de-luxembourg-1/", "Legilux, Journal officiel du Grand-Duché de Luxembourg") + ", données ouvertes sous licence CC BY. Votre recherche se fait dans votre navigateur et n'est envoyée nulle part.</p></div>\n</main>\n<script src=\"../app/lois.js?v=1\"></script>\n";
   return { fichier: "lois/index.html", corps: corps, rendre: function () {
-    return tete({ titre: "Chercher dans les lois du Luxembourg : bail, travail, séjour", desc: desc, url: SITE + "lois/", type: "website", css: "lois.css?v=2", ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Chercher dans les lois", "lois/"]])] } }) + corps + PIED;
+    return tete({ titre: "Chercher dans les lois du Luxembourg : bail, travail, séjour", desc: desc, url: SITE + "lois/", type: "website", css: "lois.css?v=3", ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Chercher dans les lois", "lois/"]])] } }) + corps + PIED;
   } };
 }
 
@@ -550,7 +551,7 @@ function pageLois() {
 // Le contenu et ses sources sont dans _outils/comparaison.js.
 function pageComparaison() {
   var C = require("./comparaison.js"), PAYS = ["Luxembourg", "France", "Belgique"];
-  var desc = "Durée du travail, congés, préavis, salaire minimum, garantie locative, nationalité : ce que dit la loi au Luxembourg, en France et en Belgique, avec les textes officiels.";
+  var desc = "Durée du travail, congés, jours fériés, préavis, salaire minimum, garantie locative, nationalité : ce que dit la loi au Luxembourg, en France et en Belgique, avec les textes officiels.";
   var corps = '<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> <a href="./">Ce que dit la loi</a> <span aria-hidden="true">/</span> Comparer</nav>\n<h1>Luxembourg, France, Belgique : qui dit quoi ?</h1>\n<p class="chapo">La même question, trois lois. Pour qui vient de l\'autre côté de la frontière, ou hésite à la traverser.</p>\n' +
     C.groupes.map(function (g) {
       return '<section class="lc"><h2>' + g[0] + '</h2><div class="lc-tete" aria-hidden="true"><span></span><div>' + PAYS.map(function (p) { return "<span>" + p + "</span>"; }).join("") + "</div></div>" + g[1].map(function (l) {
@@ -560,9 +561,31 @@ function pageComparaison() {
         }).join("") + "</dl></div>";
       }).join("") + "</section>";
     }).join("\n") +
-    '<div class="lo-liste"><h2>À lire avec prudence</h2><p>Ce tableau donne la règle générale. Une convention collective, un contrat ou une situation particulière peuvent la changer, souvent en mieux pour vous. En Belgique, le bail dépend de la région : ces textes restent à vérifier. Le lien mène à la page officielle.</p><p class="hint">Textes lus le ' + C.lu + ' sur Legilux, Service-Public.gouv.fr, le Code du travail numérique français et le SPF Emploi belge.</p><p><a href="./">Chercher dans les lois du Luxembourg</a><br><a href="../frontaliers/">Le guide des frontaliers</a></p></div>\n</main>\n';
+    '<div class="lo-liste"><h2>À lire avec prudence</h2><p>Ce tableau donne la règle générale. Une convention collective, un contrat ou une situation particulière peuvent la changer, souvent en mieux pour vous. En Belgique, le bail dépend de la région : ces textes restent à vérifier. Le lien mène à la page officielle.</p><p class="hint">Textes lus le ' + C.lu + ' sur Legilux, Service-Public.gouv.fr, le Code du travail numérique français et le SPF Emploi belge.</p><p><a href="conventions.html">Les conventions collectives, secteur par secteur</a><br><a href="./">Chercher dans les lois du Luxembourg</a><br><a href="../frontaliers/">Le guide des frontaliers</a></p></div>\n</main>\n';
   return { fichier: "lois/comparer.html", corps: corps, rendre: function () {
-    return tete({ titre: "Travail et logement : Luxembourg, France et Belgique comparés", desc: desc, url: SITE + "lois/comparer.html", type: "article", css: "lois.css?v=2", ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Ce que dit la loi", "lois/"], ["Comparer", "lois/comparer.html"]])] } }) + corps + PIED;
+    return tete({ titre: "Travail et logement : Luxembourg, France et Belgique comparés", desc: desc, url: SITE + "lois/comparer.html", type: "article", css: "lois.css?v=3", ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Ce que dit la loi", "lois/"], ["Comparer", "lois/comparer.html"]])] } }) + corps + PIED;
+  } };
+}
+
+// ---------- Les conventions collectives ----------
+// Le contenu et sa méthode sont dans _outils/conventions.js. Même mise en page que
+// la comparaison des lois : une ligne par secteur, trois cases.
+function pageConventions() {
+  var C = require("./conventions.js"), COL = ["Congé par an", "Prime de fin d'année", "Bon à savoir"], n = C.secteurs.length;
+  var desc = "Conventions collectives au Luxembourg : banque, assurance, bâtiment, hôpitaux, nettoyage, soins... Jours de congé et 13e mois par secteur, avec le texte officiel.";
+  var corps = '<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> <a href="./">Ce que dit la loi</a> <span aria-hidden="true">/</span> Conventions collectives</nav>\n<h1>Conventions collectives, secteur par secteur</h1>\n<p class="chapo">La loi donne un minimum : 26 jours de congé, aucun 13e mois obligatoire. Dans ces ' + n + ' secteurs, une convention s\'impose à tous les employeurs, et souvent elle donne plus.</p>\n' +
+    '<section class="lc"><h2>Ce que chaque secteur ajoute</h2><div class="lc-tete" aria-hidden="true"><span></span><div>' + COL.map(function (c) { return "<span>" + c + "</span>"; }).join("") + "</div></div>" +
+    C.secteurs.map(function (s) {
+      return '<div class="lc-l"><div class="lc-nom"><h3>' + esc(s.nom) + "</h3><p>" + esc(s.dates) + "<br>" + lien(s.u, "Texte officiel") + "</p></div><dl>" + s.cases.map(function (c, i) {
+        return "<div" + (i ? "" : ' class="lu"') + "><dt>" + COL[i] + "</dt><dd><b>" + esc(c[0]) + "</b> <span>" + esc(c[1]) + "</span></dd></div>";
+      }).join("") + "</dl></div>";
+    }).join("") + "</section>\n" +
+    '<div class="lo-liste"><h2>Est-ce que ça me concerne ?</h2><p>Oui, si votre employeur travaille dans l\'un de ces secteurs : la convention vaut pour lui, qu\'il l\'ait signée ou non. Vous n\'avez pas besoin d\'être syndiqué. Les cadres supérieurs en sont en général exclus.</p><p>Votre secteur n\'est pas là ? Votre entreprise peut avoir sa propre convention. Demandez à la délégation du personnel ou au service du personnel.</p>' +
+    '<h2>Et la complémentaire santé ?</h2><p>Dans ces ' + n + ' textes, nous n\'avons trouvé aucune obligation pour l\'employeur de payer une assurance santé complémentaire à tous. Certaines entreprises en offrent une : regardez votre contrat ou demandez. <a href="../fiches/assurance-sante.html">Comprendre la complémentaire santé</a></p>' +
+    '<h2>Les autres conventions trouvées</h2><p>Elles sont aussi au Journal officiel. Nous ne les avons pas encore résumées, et les plus anciennes ont pu changer.</p><ul>' + C.autres.map(function (a) { return "<li>" + lien(a[2], a[0]) + " <span>" + esc(a[1]) + "</span></li>"; }).join("") + "</ul>" +
+    '<h2>À lire avec prudence</h2><p>C\'est un résumé : les textes prévoient des conditions et des exceptions. Quand la date est passée, la convention peut rester appliquée en attendant la suivante, ou être remplacée. Vérifiez avant de vous en servir.</p><p class="hint">Règlements et annexes lus le ' + C.lu + ' sur Legilux, Journal officiel du Grand-Duché de Luxembourg.</p><p><a href="../fiches/conges.html">Congés et jours fériés : la règle générale</a><br><a href="comparer.html">Comparer avec la France et la Belgique</a></p></div>\n</main>\n';
+  return { fichier: "lois/conventions.html", corps: corps, rendre: function () {
+    return tete({ titre: "Conventions collectives au Luxembourg : congés et 13e mois", desc: desc, url: SITE + "lois/conventions.html", type: "article", css: "lois.css?v=3", ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Ce que dit la loi", "lois/"], ["Conventions collectives", "lois/conventions.html"]])] } }) + corps + PIED;
   } };
 }
 
@@ -607,7 +630,7 @@ function ecrire(f, s) {
   fs.writeFileSync(path.join(RACINE, f), s);
 }
 var plan = [["", null], ["prevoyance/", null], ["immatriculation/", null]];
-var pages = [sommaire()].concat(KB.fiches.map(fiche), [salaires(), sommaireCommunes(), tableauCommunes()], PORTRAITS.communes.map(commune), [pageLettres(), pageEcheances(), pageLoyer(), pageLois(), pageComparaison(), pageActualites(), pageFrontaliers(), pageSources(), sommaireEn()], Object.keys(EN).map(ficheEn));
+var pages = [sommaire()].concat(KB.fiches.map(fiche), [salaires(), sommaireCommunes(), tableauCommunes()], PORTRAITS.communes.map(commune), [pageLettres(), pageEcheances(), pageLoyer(), pageLois(), pageComparaison(), pageConventions(), pageActualites(), pageFrontaliers(), pageSources(), sommaireEn()], Object.keys(EN).map(ficheEn));
 pages.forEach(function (p) {
   var adr = p.fichier.replace(/index\.html$/, ""), meme = existant(p.fichier).indexOf(p.corps) !== -1;
   var date = (meme && dateDe(SITE + adr)) || jour;

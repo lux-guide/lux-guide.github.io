@@ -667,23 +667,33 @@ window.KB = {
     },
     {
       id: "conges",
+      pages: [["lois/conventions.html", "Les conventions collectives, secteur par secteur"], ["lois/comparer.html", "Comparer avec la France et la Belgique"]],
       titre: "Congés et jours fériés",
       cat: "Travail",
       resume: "Vingt-six jours ouvrables de congé légal et onze jours fériés, souvent améliorés par convention collective.",
       tags: ["congé", "vacances", "jours fériés", "travail", "période d'essai", "préavis", "contrat", "salarié"],
       corps: [
         "Le congé annuel légal s'élève à vingt-six jours ouvrables par an. Le droit s'ouvre après trois mois de travail ininterrompu chez le même employeur, puis s'acquiert par douzièmes. Une semaine de congé compte au maximum pour cinq jours ouvrables, même si votre temps de travail est réparti sur davantage de jours. S'y ajoutent onze jours fériés légaux, que l'employeur peut partiellement remplacer par des fêtes locales ou professionnelles, à condition d'en respecter le total.",
+        { h: "Un jour férié tombe un samedi ou un dimanche" },
+        "Il n'est pas perdu. S'il tombe un dimanche, tout le monde reçoit un jour de congé à la place. S'il tombe un jour où votre contrat ne vous fait pas travailler, le samedi pour beaucoup de monde, vous recevez aussi un jour. Vous le prenez dans les trois mois. Si l'entreprise ne peut pas faire autrement, elle a jusqu'à la fin de l'année, et jusqu'à fin mars pour les fêtes de novembre et de décembre. Pour qui travaille du lundi au vendredi, 2027 donne ainsi cinq jours à récupérer : 1er mai et 25 décembre (samedi), 9 mai, 15 août et 26 décembre (dimanche).",
+        "Vous ne travaillez pas le mercredi et le jour férié tombe un mercredi : la règle est la même. Si vous deviez travailler quatre heures ou moins ce jour-là, vous recevez une demi-journée en plus du salaire des heures prévues. Votre contrat ne peut pas supprimer ce droit.",
+        "Ce n'est pas pareil chez les voisins. En France, un jour férié qui tombe un jour non travaillé est en général perdu, sauf si la convention collective prévoit mieux. En Belgique, il est remplacé par un autre jour.",
+        { h: "Votre convention collective" },
         "Ces chiffres ne sont qu'un plancher. Les conventions collectives, très présentes dans la finance et les services, accordent fréquemment plusieurs jours supplémentaires. Avant de comparer deux offres d'emploi, vérifiez la convention applicable : l'écart peut atteindre une semaine entière.",
         { h: "Essai et préavis" },
         "La période d'essai doit être stipulée par écrit au plus tard au moment de l'entrée en service, et sa durée conditionne le préavis applicable pendant cette période. À la fin du contrat, retenez un point souvent ignoré : le congé reste dû pendant le préavis, même en cas de dispense de travail, et l'employeur ne peut pas vous imposer, sans votre accord, de solder vos jours à ce moment-là. Lisez bien la lettre : si elle subordonne la dispense de travail à la prise du congé et que vous restez chez vous, les juges peuvent y voir une acceptation tacite."
       ],
       aRetenir: [
         "Vingt-six jours ouvrables et onze jours fériés au minimum.",
+        "Un jour férié qui tombe un samedi ou un dimanche se récupère.",
         "Droit ouvert après trois mois chez le même employeur.",
         "Vérifier la convention collective avant de comparer deux offres."
       ],
       sources: [
         { t: "Inspection du travail et des mines", u: "https://itm.public.lu/fr/conditions-travail/conges.html" },
+        { t: "Code du travail, jours fériés (articles L. 232-1 à L. 232-14, lus le 28 décembre 2026)", u: "https://legilux.public.lu/eli/etat/leg/code/travail" },
+        { t: "Service-Public.gouv.fr, jours fériés en France (page lue le 28 décembre 2026)", u: "https://www.service-public.gouv.fr/particuliers/vosdroits/F2405" },
+        { t: "SPF Emploi, jours fériés en Belgique (page lue le 28 décembre 2026)", u: "https://emploi.belgique.be/fr/themes/jours-feries-et-conges/jours-feries" },
         { t: "Guichet.lu, congé légal annuel", u: "https://guichet.public.lu/fr/citoyens/travail/conges-jours-feries/annuel/conge-legal-annuel.html" }
       ]
     },
@@ -1144,6 +1154,7 @@ window.KB = {
     },
     {
       id: "contrat_travail",
+      pages: [["lois/conventions.html", "Les conventions collectives, secteur par secteur"], ["lois/comparer.html", "Comparer avec la France et la Belgique"]],
       titre: "Contrat de travail, essai, préavis et licenciement",
       cat: "Travail",
       resume: "Le CDI est la règle. L'essai dure jusqu'à six mois, parfois douze, et le préavis dépend de l'ancienneté.",
@@ -1715,6 +1726,8 @@ window.KB = {
 
   // `une` : les trois questions montrées d'abord dans chaque thème.
   faq: [
+    { q: "Un jour férié tombe un samedi : est-ce que je le récupère ?", a: "Au Luxembourg, oui. Si vous ne travaillez pas le samedi, vous avez droit à un jour de congé à la place, à prendre dans les trois mois. Pour les fêtes de novembre et de décembre, l'entreprise peut aller jusqu'à fin mars si elle ne peut pas faire autrement. Pour un jour férié qui tombe un dimanche, c'est pareil. En France, il est en général perdu, sauf convention collective plus favorable. En Belgique, il est remplacé.", fiche: "conges", mots: "ferie samedi dimanche week-end weekend recuperer rattraper compensatoire perdu noel 26 decembre 1er mai" },
+    { q: "Qu'est-ce qu'une convention collective, et comment savoir si j'en ai une ?", a: "C'est un accord entre employeurs et syndicats qui fixe les salaires, les congés et les primes d'une entreprise ou d'un métier. Si votre employeur l'a signée, elle vaut pour tout le personnel concerné, même sans être syndiqué. Certaines sont rendues obligatoires pour tout un secteur : banque, assurance, bâtiment, nettoyage, hôpitaux. Demandez à votre délégation du personnel ou au service du personnel, et regardez notre page « Conventions collectives », dans la rubrique « Ce que dit la loi ».", fiche: "conges", mots: "convention collective cct secteur branche accord syndicat obligation generale laquelle s'applique metier" },
     { q: "Comment trouver un logement étudiant au Luxembourg ?", a: "L'Université du Luxembourg loue des chambres à ses étudiants, mais les places sont limitées et non garanties. Regardez les conditions, les prix et les dates sur son site, avant de signer ailleurs. Cherchez en même temps une colocation ou une chambre dans le privé, aussi près d'une gare : bus, trams et trains sont gratuits.", fiche: "etudes", mots: "logement étudiant chambre résidence universitaire kot studio colocation campus belval" },
     { q: "Comment créer ma société au Luxembourg ?", a: "Demandez d'abord l'autorisation d'établissement, sur MyGuichet.lu. Ensuite, deux formes courantes : la SARL, devant notaire, avec 12 000 euros de capital au moins, ou la SARL-S, dès 1 euro et sans notaire. La House of Entrepreneurship conseille avant de se lancer. Hors Union, il faut aussi une autorisation de séjour pour indépendant.", fiche: "independant", mots: "créer société entreprise sarl sarl-s monter boîte ouvrir commerce business" },
     { q: "Puis-je avoir deux emplois en même temps ?", a: "Oui, en dehors de vos heures de travail. Une clause du contrat ne peut l'interdire que pour un motif objectif, comme un conflit d'intérêts, la confidentialité ou la santé. Si le total dépasse 40 heures par semaine, vous devez le déclarer à l'Inspection du travail et des mines.", fiche: "contrat_travail", mots: "deux emplois second emploi deuxième travail cumul cumuler double" },
@@ -1744,7 +1757,7 @@ window.KB = {
     { q: "Prêt à taux fixe ou à taux variable ?", a: "Avec un taux fixe, la mensualité ne bouge pas pendant la période prévue. Avec un taux variable, elle suit le marché, à la hausse comme à la baisse. La loi oblige la banque à vous expliquer les deux par écrit. Demandez la fiche européenne d'information, la FISE : elle a la même forme partout et permet de comparer les banques.", fiche: "achat", mots: "emprunt immobilier hypothécaire crédit banque intérêt choisir" },
     { q: "Puis-je rembourser mon prêt immobilier plus tôt ?", a: "Oui, à tout moment, en partie ou en entier. La banque peut demander une indemnité, mais pas de pénalité. Si vous avez habité le logement au moins deux ans, l'indemnité ne dépasse pas six mois d'intérêts sur la somme remboursée. Ce plafond vaut jusqu'à 450 000 euros remboursés. C'est l'article L. 226-20 du Code de la consommation.", fiche: "achat", mots: "remboursement anticipé crédit emprunt hypothécaire indemnité pénalité solder avant" },
     { q: "Le propriétaire peut-il demander plusieurs mois de loyer d'avance ?", a: "La loi interdit de lier la signature du bail au paiement d'autre chose que le loyer. S'y ajoutent seulement la garantie, deux mois de loyer au plus, et la moitié des frais d'agence s'il y en a une. Elle ne dit rien de précis sur le loyer payé d'avance : en cas de doute, demandez conseil avant de payer. C'est l'article 5 de la loi sur le bail.", fiche: "bail", mots: "avance trois mois premier mois payer entrée signature" },
-    { q: "Quelles différences entre la loi du Luxembourg, de la France et de la Belgique ?", a: "Pour le travail : 40 heures par semaine au Luxembourg, 35 en France, 38 en Belgique. Du lundi au vendredi, le congé payé est de 26 jours par an au Luxembourg, de 25 en France et de 20 en Belgique. La page « Comparer », dans la rubrique « Ce que dit la loi », met en regard quinze règles, chacune avec sa source.", fiche: "contrat_travail", mots: "comparer comparaison pays loi différence française belge" },
+    { q: "Quelles différences entre la loi du Luxembourg, de la France et de la Belgique ?", a: "Pour le travail : 40 heures par semaine au Luxembourg, 35 en France, 38 en Belgique. Du lundi au vendredi, le congé payé est de 26 jours par an au Luxembourg, de 25 en France et de 20 en Belgique. La page « Comparer », dans la rubrique « Ce que dit la loi », met en regard seize règles, chacune avec sa source.", fiche: "contrat_travail", mots: "comparer comparaison pays loi différence française belge" },
     { q: "Quel est le salaire d'un job d'été ?", a: "Au moins 80 % du salaire minimum prévu pour l'âge de l'étudiant. Le contrat est réservé aux 15 à 27 ans, pendant les vacances scolaires, pour 2 mois ou 346 heures par an au plus. Il doit être écrit et signé au plus tard le premier jour. L'étudiant ne cotise ni pour la maladie ni pour la pension.", fiche: "etudes", mots: "étudiant élève vacances travail contrat job été vacances scolaires" },
     { q: "Combien vais-je toucher de pension ?", a: "La pension additionne deux parts : l'une dépend du nombre d'années d'assurance, 40 au plus, l'autre des salaires sur lesquels vous avez cotisé. Seule la caisse de pension, la CNAP, connaît votre carrière : demandez-lui un calcul. Elle répond au (+352) 22 41 41 - 6500.", fiche: "pension", mots: "montant calcul retraite estimation toucher" },
     { q: "Puis-je toucher ma pension luxembourgeoise à l'étranger ?", a: "Oui. La CNAP peut verser la pension sur le compte bancaire de votre choix, à l'étranger aussi. Un virement international peut prendre plusieurs jours. Prévenez-la si vous changez d'adresse.", fiche: "pension", mots: "compte étranger retraite partir vivre versement quitter" },
