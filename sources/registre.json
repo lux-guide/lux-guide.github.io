@@ -1165,7 +1165,7 @@
    "empreinte": "5859c757aa19",
    "modifiee": "2026-12-28",
    "precedente": "0f13a3507b4b",
-   "aRelire": "2026-12-28"
+   "relue": "2026-12-28"
   },
   "https://guichet.public.lu/fr/citoyens/actualites/2026/decembre/15-declaration-impots.html": {
    "depuis": "2026-12-27",
@@ -1177,8 +1177,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "cff0c1a283d5",
    "modifiee": "2026-12-15",
-   "precedente": "4c275e8c84f6",
-   "aRelire": "2026-12-28"
+   "precedente": "4c275e8c84f6"
   },
   "https://guichet.public.lu/fr/citoyens/actualites/2026/novembre/12-phishing.html": {
    "depuis": "2026-12-27",
@@ -1190,8 +1189,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "6b4fe2a4ce1d",
    "modifiee": "2026-11-12",
-   "precedente": "cee28ccfaa42",
-   "aRelire": "2026-12-28"
+   "precedente": "cee28ccfaa42"
   },
   "https://guichet.public.lu/fr/citoyens/actualites/2026/novembre/13-pneus-hiver.html": {
    "depuis": "2026-12-27",
@@ -1203,8 +1201,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "b297f0a0c08f",
    "modifiee": "2026-11-13",
-   "precedente": "fa8e3cc2c464",
-   "aRelire": "2026-12-28"
+   "precedente": "fa8e3cc2c464"
   },
   "https://guichet.public.lu/fr/citoyens/aides/famille-education/aides-etudes/aide-financiere.html": {
    "depuis": "2026-12-27",
@@ -1218,8 +1215,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "f24adb0c74a0",
    "modifiee": "2026-07-29",
-   "precedente": "1949208c2ef2",
-   "aRelire": "2026-12-28"
+   "precedente": "1949208c2ef2"
   },
   "https://guichet.public.lu/fr/citoyens/aides/famille-education/aides-sociales/aide-sociale.html": {
    "depuis": "2026-12-27",
@@ -1231,8 +1227,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "ea7e4954020e",
    "modifiee": "2014-07-10",
-   "precedente": "d67f02e21956",
-   "aRelire": "2026-12-28"
+   "precedente": "d67f02e21956"
   },
   "https://guichet.public.lu/fr/citoyens/aides/famille-education/revenus-modestes/allocation-vie-chere.html": {
    "depuis": "2026-12-27",
@@ -1246,8 +1241,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "d3c9506ddc19",
    "modifiee": "2026-06-04",
-   "precedente": "9e107d2bf17a",
-   "aRelire": "2026-12-28"
+   "precedente": "9e107d2bf17a"
   },
   "https://guichet.public.lu/fr/citoyens/aides/famille-education/revenus-modestes/avance-recouvrement-pension-alimentaire.html": {
    "depuis": "2026-12-27",
@@ -1259,8 +1253,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "db4a74bc0f70",
    "modifiee": "2021-07-20",
-   "precedente": "9427cbd5b95b",
-   "aRelire": "2026-12-28"
+   "precedente": "9427cbd5b95b"
   },
   "https://guichet.public.lu/fr/citoyens/aides/famille-education/revenus-modestes/revenu-inclusion-sociale-revis.html": {
    "depuis": "2026-12-27",
@@ -1272,8 +1265,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "e07d258d04f2",
    "modifiee": "2026-07-07",
-   "precedente": "7433f3b41594",
-   "aRelire": "2026-12-28"
+   "precedente": "7433f3b41594"
   },
   "https://guichet.public.lu/fr/citoyens/aides/logement-construction/aides-capital/garantie-etat.html": {
    "depuis": "2026-12-27",
@@ -1285,8 +1277,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "3a673e79681a",
    "modifiee": "2026-02-17",
-   "precedente": "8781d97e7110",
-   "aRelire": "2026-12-28"
+   "precedente": "8781d97e7110"
   },
   "https://guichet.public.lu/fr/citoyens/aides/logement-construction/aides-capital/prime-construction-acquisition.html": {
    "depuis": "2026-12-27",
@@ -1299,8 +1290,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "a71bc673b114",
    "modifiee": "2026-02-18",
-   "precedente": "25253be6e794",
-   "aRelire": "2026-12-28"
+   "precedente": "25253be6e794"
   },
   "https://guichet.public.lu/fr/citoyens/aides/logement-construction/aides-indirectes/credit-impot-actes-notaries.html": {
    "depuis": "2026-12-27",
@@ -1316,8 +1306,7 @@
    "empreinte": "eb61653a0e12",
    "modifiee": "2026-12-23",
    "precedente": "aeebab935aaf",
-   "relue": "2026-12-28",
-   "aRelire": "2026-12-28"
+   "relue": "2026-12-28"
   },
   "https://guichet.public.lu/fr/citoyens/aides/logement-construction/aides-indirectes/remboursement-tva-taux-reduit.html": {
    "depuis": "2026-12-27",
@@ -1331,8 +1320,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "c92cca1c6141",
    "modifiee": "2025-11-10",
-   "precedente": "e6b9487a4ca7",
-   "aRelire": "2026-12-28"
+   "precedente": "e6b9487a4ca7"
   },
   "https://guichet.public.lu/fr/citoyens/aides/logement-construction/aides-interet/subvention-interet.html": {
    "depuis": "2026-12-27",
@@ -1345,8 +1333,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "2f124a21593b",
    "modifiee": "2026-02-19",
-   "precedente": "0ecbce49995f",
-   "aRelire": "2026-12-28"
+   "precedente": "0ecbce49995f"
   },
   "https://guichet.public.lu/fr/citoyens/aides/logement-construction/aides-logement/garantie-locative.html": {
    "depuis": "2026-12-27",
@@ -1358,8 +1345,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "22cfdb88b894",
    "modifiee": "2026-02-17",
-   "precedente": "a77214db4152",
-   "aRelire": "2026-12-28"
+   "precedente": "a77214db4152"
   },
   "https://guichet.public.lu/fr/citoyens/aides/logement-construction/aides-logement/subvention-loyer.html": {
    "depuis": "2026-12-27",
@@ -1371,8 +1357,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "3e4665db5d67",
    "modifiee": "2026-02-19",
-   "precedente": "8c0837e498f6",
-   "aRelire": "2026-12-28"
+   "precedente": "8c0837e498f6"
   },
   "https://guichet.public.lu/fr/citoyens/aides/logement-construction/klimabonus-2026/aide-installations-techniques.html": {
    "depuis": "2026-12-27",
@@ -1384,8 +1369,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "0ac386c3966a",
    "modifiee": "2026-08-11",
-   "precedente": "fea73cccfbde",
-   "aRelire": "2026-12-28"
+   "precedente": "fea73cccfbde"
   },
   "https://guichet.public.lu/fr/citoyens/aides/logement-construction/klimabonus-2026/renovation-energetique-logement.html": {
    "depuis": "2026-12-27",
@@ -1397,8 +1381,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "f1268b580311",
    "modifiee": "2026-08-10",
-   "precedente": "983c445a6a70",
-   "aRelire": "2026-12-28"
+   "precedente": "983c445a6a70"
   },
   "https://guichet.public.lu/fr/citoyens/citoyennete/changement-adresse/depart-arrivee-commune.html": {
    "depuis": "2026-12-27",
@@ -1416,8 +1399,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "6b5cc25ecdce",
    "modifiee": "2023-12-07",
-   "precedente": "e6c4a400dbbd",
-   "aRelire": "2026-12-28"
+   "precedente": "e6c4a400dbbd"
   },
   "https://guichet.public.lu/fr/citoyens/citoyennete/elections/elections-communales/inscription-listes-electorales-communales.html": {
    "depuis": "2026-12-27",
@@ -1429,8 +1411,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "467eb8184b49",
    "modifiee": "2023-12-11",
-   "precedente": "f2aeb97b7fd3",
-   "aRelire": "2026-12-28"
+   "precedente": "f2aeb97b7fd3"
   },
   "https://guichet.public.lu/fr/citoyens/citoyennete/nationalite-luxembourgeoise/acquisition-recouvrement/conditions-prealables.html": {
    "depuis": "2026-12-27",
@@ -1442,8 +1423,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "e2478c684882",
    "modifiee": "2025-10-15",
-   "precedente": "0aa30f99b4cc",
-   "aRelire": "2026-12-28"
+   "precedente": "0aa30f99b4cc"
   },
   "https://guichet.public.lu/fr/citoyens/citoyennete/nationalite-luxembourgeoise/acquisition-recouvrement/naturalisation.html": {
    "depuis": "2026-12-27",
@@ -1455,8 +1435,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "2d9e4509a731",
    "modifiee": "2022-03-21",
-   "precedente": "1d53cd55c5e6",
-   "aRelire": "2026-12-28"
+   "precedente": "1d53cd55c5e6"
   },
   "https://guichet.public.lu/fr/citoyens/citoyennete/papiers-identite/carte-identite/demande-carte-identite.html": {
    "depuis": "2026-12-27",
@@ -1469,8 +1448,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "f26615407bf3",
    "modifiee": "2026-11-30",
-   "precedente": "efc44bcf44fe",
-   "aRelire": "2026-12-28"
+   "precedente": "efc44bcf44fe"
   },
   "https://guichet.public.lu/fr/citoyens/citoyennete/papiers-identite/carte-identite/perte-vol.html": {
    "depuis": "2026-12-27",
@@ -1482,8 +1460,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "791f0a353796",
    "modifiee": "2021-06-01",
-   "precedente": "c614c6e85827",
-   "aRelire": "2026-12-28"
+   "precedente": "c614c6e85827"
   },
   "https://guichet.public.lu/fr/citoyens/citoyennete/papiers-identite/titre-voyage/passeport-biometrique-resident.html": {
    "depuis": "2026-12-27",
@@ -1495,8 +1472,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "eb5d96e5381a",
    "modifiee": "2026-05-11",
-   "precedente": "b3e3e66211d7",
-   "aRelire": "2026-12-28"
+   "precedente": "b3e3e66211d7"
   },
   "https://guichet.public.lu/fr/citoyens/famille-education/animaux/detention-chien.html": {
    "depuis": "2026-12-27",
@@ -1510,8 +1486,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "647bc4413856",
    "modifiee": "2026-07-24",
-   "precedente": "18f1f3483db3",
-   "aRelire": "2026-12-28"
+   "precedente": "18f1f3483db3"
   },
   "https://guichet.public.lu/fr/citoyens/famille-education/enseignement-secondaire/jeune-recemment-arrive-pays/reconnaissance-etudes/reconnaissance-equivalence-diplome.html": {
    "depuis": "2026-12-28",
@@ -1534,8 +1509,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "2b2c70653cfd",
    "modifiee": "2026-05-28",
-   "precedente": "ab55c4fb5b99",
-   "aRelire": "2026-12-28"
+   "precedente": "ab55c4fb5b99"
   },
   "https://guichet.public.lu/fr/citoyens/famille-education/etudes-superieures/reconnaissance-diplomes/inscription-registre-titres.html": {
    "depuis": "2026-12-27",
@@ -1547,8 +1521,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "a94a34ba3d33",
    "modifiee": "2024-05-14",
-   "precedente": "53e15e993634",
-   "aRelire": "2026-12-28"
+   "precedente": "53e15e993634"
   },
   "https://guichet.public.lu/fr/citoyens/famille-education/etudes-superieures/reconnaissance-diplomes/reconnaissance-titres-formation-etranger-profession-reglementee.html": {
    "depuis": "2026-12-27",
@@ -1561,8 +1534,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "f44f1b8427ef",
    "modifiee": "2026-02-20",
-   "precedente": "b25e1026cef5",
-   "aRelire": "2026-12-28"
+   "precedente": "b25e1026cef5"
   },
   "https://guichet.public.lu/fr/citoyens/famille-education/parents/allocation-naissance/allocation-naissance.html": {
    "depuis": "2026-12-27",
@@ -1574,8 +1546,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "ad1f92200910",
    "modifiee": "2025-11-27",
-   "precedente": "37bedca4db24",
-   "aRelire": "2026-12-28"
+   "precedente": "37bedca4db24"
   },
   "https://guichet.public.lu/fr/citoyens/famille-education/parents/garde-enfants/cheque-service.html": {
    "depuis": "2026-12-27",
@@ -1589,8 +1560,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "e35385c95039",
    "modifiee": "2024-02-08",
-   "precedente": "e0bc96a50b5f",
-   "aRelire": "2026-12-28"
+   "precedente": "e0bc96a50b5f"
   },
   "https://guichet.public.lu/fr/citoyens/famille-education/parents/naissance-adoption/declarer-naissance.html": {
    "depuis": "2026-12-27",
@@ -1602,8 +1572,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "231927d0728e",
    "modifiee": "2022-01-27",
-   "precedente": "58c6f718104e",
-   "aRelire": "2026-12-28"
+   "precedente": "58c6f718104e"
   },
   "https://guichet.public.lu/fr/citoyens/famille-education/vie-conjugale/mariage/preparation-mariage.html": {
    "depuis": "2026-12-27",
@@ -1615,8 +1584,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "70532aeae0eb",
    "modifiee": "2026-02-17",
-   "precedente": "c57df10ba05f",
-   "aRelire": "2026-12-28"
+   "precedente": "c57df10ba05f"
   },
   "https://guichet.public.lu/fr/citoyens/famille-education/vie-conjugale/partenariat-pacs/declaration-partenariat.html": {
    "depuis": "2026-12-27",
@@ -1628,8 +1596,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "004c67d6c991",
    "modifiee": "2026-02-17",
-   "precedente": "cf017c8b2e94",
-   "aRelire": "2026-12-28"
+   "precedente": "cf017c8b2e94"
   },
   "https://guichet.public.lu/fr/citoyens/famille-education/vie-conjugale/partenariat-pacs/inscription-partenariat-etranger.html": {
    "depuis": "2026-12-27",
@@ -1641,8 +1608,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "26185aae9489",
    "modifiee": "2026-04-22",
-   "precedente": "3e035845c31a",
-   "aRelire": "2026-12-28"
+   "precedente": "3e035845c31a"
   },
   "https://guichet.public.lu/fr/citoyens/famille-education/vie-conjugale/separation-divorce/divorce-consentement-mutuel.html": {
    "depuis": "2026-12-27",
@@ -1654,8 +1620,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "155f41bd2bf8",
    "modifiee": "2022-04-04",
-   "precedente": "202b28e1f8f6",
-   "aRelire": "2026-12-28"
+   "precedente": "202b28e1f8f6"
   },
   "https://guichet.public.lu/fr/citoyens/famille-education/vie-conjugale/separation-divorce/divorce-rupture-irremediable-relations-conjugales.html": {
    "depuis": "2026-12-27",
@@ -1667,8 +1632,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "e930c775f01f",
    "modifiee": "2022-04-04",
-   "precedente": "327e761d688a",
-   "aRelire": "2026-12-28"
+   "precedente": "327e761d688a"
   },
   "https://guichet.public.lu/fr/citoyens/fiscalite/declaration-impot-decompte/capitaux-mobiliers/banque-dividende-interets/identifier-declarer-dividendes.html": {
    "depuis": "2026-12-27",
@@ -1680,8 +1644,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "5614b278c96f",
    "modifiee": "2013-01-21",
-   "precedente": "2fa5b1396e7a",
-   "aRelire": "2026-12-28"
+   "precedente": "2fa5b1396e7a"
   },
   "https://guichet.public.lu/fr/citoyens/fiscalite/declaration-impot-decompte/decompte/decompte-annuel-resident.html": {
    "depuis": "2026-12-27",
@@ -1693,8 +1656,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "82ebe08625ea",
    "modifiee": "2026-04-07",
-   "precedente": "b186cd3d5fff",
-   "aRelire": "2026-12-28"
+   "precedente": "b186cd3d5fff"
   },
   "https://guichet.public.lu/fr/citoyens/fiscalite/declaration-impot-decompte/depenses-deductibles/contrat-prevoyance-resident.html": {
    "depuis": "2026-12-27",
@@ -1706,8 +1668,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "0aa97ab51372",
    "modifiee": "2021-03-09",
-   "precedente": "788ee289e9a3",
-   "aRelire": "2026-12-28"
+   "precedente": "788ee289e9a3"
   },
   "https://guichet.public.lu/fr/citoyens/fiscalite/declaration-impot-decompte/fiche-retenue-impot/demander-modifier-fiche-impot.html": {
    "depuis": "2026-12-27",
@@ -1720,8 +1681,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "9545ceb2e125",
    "modifiee": "2025-01-17",
-   "precedente": "eedb8179b89b",
-   "aRelire": "2026-12-28"
+   "precedente": "eedb8179b89b"
   },
   "https://guichet.public.lu/fr/citoyens/fiscalite/heritage-donation/donation/faire-donation.html": {
    "depuis": "2026-12-28",
@@ -1745,8 +1705,7 @@
    "empreinte": "aa9472f03404",
    "modifiee": "2019-10-22",
    "precedente": "98dbaaf5eb7a",
-   "relue": "2026-12-28",
-   "aRelire": "2026-12-28"
+   "relue": "2026-12-28"
   },
   "https://guichet.public.lu/fr/citoyens/fiscalite/immobilier/depenses-deductibles/epargne-logement-resident.html": {
    "depuis": "2026-12-27",
@@ -1758,8 +1717,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "8eba9d1cf2ce",
    "modifiee": "2026-11-19",
-   "precedente": "77889adf89f1",
-   "aRelire": "2026-12-28"
+   "precedente": "77889adf89f1"
   },
   "https://guichet.public.lu/fr/citoyens/fiscalite/immobilier/impots-taxes-plus-value/declaration-vente.html": {
    "depuis": "2026-12-28",
@@ -1804,8 +1762,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "6dc7fc691447",
    "modifiee": "2026-10-01",
-   "precedente": "7febad96b580",
-   "aRelire": "2026-12-28"
+   "precedente": "7febad96b580"
   },
   "https://guichet.public.lu/fr/citoyens/immigration/vivre/luxembourg/premier-titre-sejour.html": {
    "depuis": "2026-12-27",
@@ -1817,8 +1774,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "0887d3c7ad94",
    "modifiee": "2026-10-01",
-   "precedente": "2fca59aa904e",
-   "aRelire": "2026-12-28"
+   "precedente": "2fca59aa904e"
   },
   "https://guichet.public.lu/fr/citoyens/immigration/vivre/luxembourg/renouvellement-sejour/titre-sejour/salarie/renouvellement-titre-salarie.html": {
    "depuis": "2026-12-27",
@@ -1830,8 +1786,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "a25f3cd1cebe",
    "modifiee": "2026-12-07",
-   "precedente": "3c87f67ecc36",
-   "aRelire": "2026-12-28"
+   "precedente": "3c87f67ecc36"
   },
   "https://guichet.public.lu/fr/citoyens/immigration/vivre/non-luxembourg/autres/exoneration-hautement-qualifie.html": {
    "depuis": "2026-12-27",
@@ -1844,8 +1799,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "80ca7a22b546",
    "modifiee": "2026-10-01",
-   "precedente": "ea40651190a5",
-   "aRelire": "2026-12-28"
+   "precedente": "ea40651190a5"
   },
   "https://guichet.public.lu/fr/citoyens/immigration/vivre/non-luxembourg/immigration/pays-tiers/etudiant/etudiant-pays-tiers.html": {
    "depuis": "2026-12-28",
@@ -1868,8 +1822,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "37c5e6192f61",
    "modifiee": "2026-10-01",
-   "precedente": "775cbb681039",
-   "aRelire": "2026-12-28"
+   "precedente": "775cbb681039"
   },
   "https://guichet.public.lu/fr/citoyens/immigration/vivre/non-luxembourg/immigration/pays-tiers/membre-famille/regroupement-familial.html": {
    "depuis": "2026-12-27",
@@ -1881,8 +1834,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "89cc8cdcda58",
    "modifiee": "2026-12-07",
-   "precedente": "5ea19f119ce3",
-   "aRelire": "2026-12-28"
+   "precedente": "5ea19f119ce3"
   },
   "https://guichet.public.lu/fr/citoyens/immigration/vivre/non-luxembourg/immigration/pays-tiers/salarie/salarie-pays-tiers.html": {
    "depuis": "2026-12-27",
@@ -1894,8 +1846,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "eeda7f94bb3b",
    "modifiee": "2026-12-07",
-   "precedente": "e8233bcc3bb7",
-   "aRelire": "2026-12-28"
+   "precedente": "e8233bcc3bb7"
   },
   "https://guichet.public.lu/fr/citoyens/immigration/vivre/non-luxembourg/immigration/union-euro/travail/sejour-travail.html": {
    "depuis": "2026-12-28",
@@ -1930,8 +1881,7 @@
    "empreinte": "f0780bb76f99",
    "modifiee": "2023-05-25",
    "precedente": "d3dd63a0b161",
-   "relue": "2026-12-28",
-   "aRelire": "2026-12-28"
+   "relue": "2026-12-28"
   },
   "https://guichet.public.lu/fr/citoyens/justice/voies-recours-reglement-litiges/frais-avocat-justice/demander-assistance-judiciaire.html": {
    "depuis": "2026-12-28",
@@ -1945,8 +1895,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "7a18f6138443",
    "modifiee": "2024-11-20",
-   "precedente": "6951fe80da53",
-   "aRelire": "2026-12-28"
+   "precedente": "6951fe80da53"
   },
   "https://guichet.public.lu/fr/citoyens/logement/location.html": {
    "depuis": "2026-12-27",
@@ -1969,8 +1918,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "8a4801ac007e",
    "modifiee": "2025-06-26",
-   "precedente": "3fd031b32d07",
-   "aRelire": "2026-12-28"
+   "precedente": "3fd031b32d07"
   },
   "https://guichet.public.lu/fr/citoyens/logement/location/contrat-litige/etat-lieux-bail-loyer.html": {
    "depuis": "2026-12-27",
@@ -1983,8 +1931,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "e0f45ad43fd3",
    "modifiee": "2025-06-19",
-   "precedente": "49285893e9d0",
-   "aRelire": "2026-12-28"
+   "precedente": "49285893e9d0"
   },
   "https://guichet.public.lu/fr/citoyens/logement/location/contrat-litige/regler-litige-fixation-loyer.html": {
    "depuis": "2026-12-27",
@@ -1997,8 +1944,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "31754f06e095",
    "modifiee": "2025-06-19",
-   "precedente": "51d7e1c7e607",
-   "aRelire": "2026-12-28"
+   "precedente": "51d7e1c7e607"
   },
   "https://guichet.public.lu/fr/citoyens/logement/location/contrat-litige/resiliation-bail.html": {
    "depuis": "2026-12-27",
@@ -2014,8 +1960,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "55ba9d5a9089",
    "modifiee": "2025-08-26",
-   "precedente": "cd2f2e1b07f2",
-   "aRelire": "2026-12-28"
+   "precedente": "cd2f2e1b07f2"
   },
   "https://guichet.public.lu/fr/citoyens/loisirs/culture/activites-culturelles-lux/inscription-bnl.html": {
    "depuis": "2026-12-28",
@@ -2092,8 +2037,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "2c7f3be4a3ec",
    "modifiee": "2012-09-04",
-   "precedente": "5dbd2f526304",
-   "aRelire": "2026-12-28"
+   "precedente": "5dbd2f526304"
   },
   "https://guichet.public.lu/fr/citoyens/sante/assurance/accident-maladie/risques-assures/declaration-accident-travail-trajet.html": {
    "depuis": "2026-12-28",
@@ -2105,8 +2049,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "a8b9591ce7b7",
    "modifiee": "2025-02-17",
-   "precedente": "551d71735b69",
-   "aRelire": "2026-12-28"
+   "precedente": "551d71735b69"
   },
   "https://guichet.public.lu/fr/citoyens/sante/assurance/assurance-dependance/prise-charge-dependance.html": {
    "depuis": "2026-12-28",
@@ -2118,8 +2061,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "9c6bdf264f8f",
    "modifiee": "2018-05-24",
-   "precedente": "a545c7a576b4",
-   "aRelire": "2026-12-28"
+   "precedente": "a545c7a576b4"
   },
   "https://guichet.public.lu/fr/citoyens/sante/fin-vie/deces/deces.html": {
    "depuis": "2026-12-27",
@@ -2131,8 +2073,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "52123127fd5c",
    "modifiee": "2013-02-01",
-   "precedente": "f86c7b210aea",
-   "aRelire": "2026-12-28"
+   "precedente": "f86c7b210aea"
   },
   "https://guichet.public.lu/fr/citoyens/sante/fin-vie/deces/declaration-deces.html": {
    "depuis": "2026-12-27",
@@ -2145,8 +2086,7 @@
    "empreinte": "ab1db989e2ae",
    "modifiee": "2019-04-09",
    "precedente": "476f2b0afba9",
-   "relue": "2026-12-28",
-   "aRelire": "2026-12-28"
+   "relue": "2026-12-28"
   },
   "https://guichet.public.lu/fr/citoyens/sante/fin-vie/deces/declaration-succession.html": {
    "depuis": "2026-12-27",
@@ -2159,8 +2099,7 @@
    "empreinte": "32d37d34d4a2",
    "modifiee": "2019-11-06",
    "precedente": "42873880f786",
-   "relue": "2026-12-28",
-   "aRelire": "2026-12-28"
+   "relue": "2026-12-28"
   },
   "https://guichet.public.lu/fr/citoyens/sante/fin-vie/prestations-survivants/indemnite-funeraire.html": {
    "depuis": "2026-12-27",
@@ -2172,8 +2111,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "1200a253f9a9",
    "modifiee": "2026-06-03",
-   "precedente": "482e7537d9d5",
-   "aRelire": "2026-12-28"
+   "precedente": "482e7537d9d5"
   },
   "https://guichet.public.lu/fr/citoyens/sante/fin-vie/prestations-survivants/pension-survie.html": {
    "depuis": "2026-12-27",
@@ -2185,8 +2123,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "06e8a64e20e4",
    "modifiee": "2023-06-16",
-   "precedente": "b264f1f40ebc",
-   "aRelire": "2026-12-28"
+   "precedente": "b264f1f40ebc"
   },
   "https://guichet.public.lu/fr/citoyens/sante/services-urgence.html": {
    "depuis": "2026-12-27",
@@ -2219,8 +2156,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "59ad7aaa14ef",
    "modifiee": "2026-11-30",
-   "precedente": "b7be5872cd91",
-   "aRelire": "2026-12-28"
+   "precedente": "b7be5872cd91"
   },
   "https://guichet.public.lu/fr/citoyens/transport/transports-commun/cartes-acces-priorite/carte-invalidite.html": {
    "depuis": "2026-12-28",
@@ -2232,8 +2168,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "5de49f64dff3",
    "modifiee": "2026-10-09",
-   "precedente": "2c30d48b2aad",
-   "aRelire": "2026-12-28"
+   "precedente": "2c30d48b2aad"
   },
   "https://guichet.public.lu/fr/citoyens/transport/transports-commun/cartes-acces-priorite/carte-mobilite-reduite-adapto.html": {
    "depuis": "2026-12-28",
@@ -2245,8 +2180,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "eb3a0b52af10",
    "modifiee": "2024-05-17",
-   "precedente": "c51ed1755165",
-   "aRelire": "2026-12-28"
+   "precedente": "c51ed1755165"
   },
   "https://guichet.public.lu/fr/citoyens/transport/transports-individuels/degats-accidents/degat-vehicule.html": {
    "depuis": "2026-12-28",
@@ -2282,8 +2216,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "ba52a2138d1c",
    "modifiee": "2026-11-16",
-   "precedente": "ac02cc92d1a0",
-   "aRelire": "2026-12-28"
+   "precedente": "ac02cc92d1a0"
   },
   "https://guichet.public.lu/fr/citoyens/transport/transports-individuels/permis-conduire/obtention/permis-conduire.html": {
    "depuis": "2026-12-28",
@@ -2306,8 +2239,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "3a55932f82f6",
    "modifiee": "2026-01-21",
-   "precedente": "98d154e5ed37",
-   "aRelire": "2026-12-28"
+   "precedente": "98d154e5ed37"
   },
   "https://guichet.public.lu/fr/citoyens/transport/transports-individuels/stationnement/vignette-stationnement-residentiel.html": {
    "depuis": "2026-12-28",
@@ -2330,8 +2262,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "59fbac41e1d0",
    "modifiee": "2021-08-16",
-   "precedente": "b7a05cf95aa9",
-   "aRelire": "2026-12-28"
+   "precedente": "b7a05cf95aa9"
   },
   "https://guichet.public.lu/fr/citoyens/transport/transports-individuels/vehicule-motorise/controle-technique-pneumatiques/pneus-hiver.html": {
    "depuis": "2026-12-28",
@@ -2354,8 +2285,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "82babf33f696",
    "modifiee": "2026-04-16",
-   "precedente": "96f1fdaea4c4",
-   "aRelire": "2026-12-28"
+   "precedente": "96f1fdaea4c4"
   },
   "https://guichet.public.lu/fr/citoyens/transport/transports-individuels/vehicule-motorise/immatriculer-vehicule/conformite-vehicule.html": {
    "depuis": "2026-12-27",
@@ -2368,8 +2298,7 @@
    "empreinte": "4d577a049aa4",
    "modifiee": "2026-10-22",
    "precedente": "8a982392a65a",
-   "relue": "2026-12-28",
-   "aRelire": "2026-12-28"
+   "relue": "2026-12-28"
   },
   "https://guichet.public.lu/fr/citoyens/transport/transports-individuels/vehicule-motorise/immatriculer-vehicule/payer-taxe-vehicule-ue.html": {
    "depuis": "2026-12-27",
@@ -2382,8 +2311,7 @@
    "empreinte": "2e5517294eab",
    "modifiee": "2023-07-18",
    "precedente": "583ea827e102",
-   "relue": "2026-12-28",
-   "aRelire": "2026-12-28"
+   "relue": "2026-12-28"
   },
   "https://guichet.public.lu/fr/citoyens/transport/transports-individuels/vehicule-motorise/immatriculer-vehicule/vehicule-demenagement-transfrontalier.html": {
    "depuis": "2026-12-27",
@@ -2396,8 +2324,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "82f3250c0bfe",
    "modifiee": "2026-04-16",
-   "precedente": "f1ce1600a791",
-   "aRelire": "2026-12-28"
+   "precedente": "f1ce1600a791"
   },
   "https://guichet.public.lu/fr/citoyens/transport/transports-individuels/vehicule-motorise/vendre-retirer-vehicule/mise-hors-circulation-definitive.html": {
    "depuis": "2026-12-27",
@@ -2410,8 +2337,7 @@
    "empreinte": "4962b49eb21f",
    "modifiee": "2026-04-16",
    "precedente": "aab7ad1b4f20",
-   "relue": "2026-12-28",
-   "aRelire": "2026-12-28"
+   "relue": "2026-12-28"
   },
   "https://guichet.public.lu/fr/citoyens/transport/transports-individuels/vehicule-motorise/vendre-retirer-vehicule/vendre-vehicule-luxembourg.html": {
    "depuis": "2026-12-28",
@@ -2423,8 +2349,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "0f8f61a66ac4",
    "modifiee": "2026-04-23",
-   "precedente": "52846e00142b",
-   "aRelire": "2026-12-28"
+   "precedente": "52846e00142b"
   },
   "https://guichet.public.lu/fr/citoyens/transport/transports-individuels/voiture-societe-salarie/leasing.html": {
    "depuis": "2026-12-28",
@@ -2436,8 +2361,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "518294c559f7",
    "modifiee": "2025-10-15",
-   "precedente": "1e84a7b970a4",
-   "aRelire": "2026-12-28"
+   "precedente": "1e84a7b970a4"
   },
   "https://guichet.public.lu/fr/citoyens/travail.html": {
    "depuis": "2026-12-27",
@@ -2460,8 +2384,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "6fdde4da45d9",
    "modifiee": "2026-12-07",
-   "precedente": "deb6e232fb43",
-   "aRelire": "2026-12-28"
+   "precedente": "deb6e232fb43"
   },
   "https://guichet.public.lu/fr/citoyens/travail/conditions-travail/contrat-jeunes-actifs/contrat-etudiant.html": {
    "depuis": "2026-12-27",
@@ -2474,8 +2397,7 @@
    "empreinte": "f404e3feb28f",
    "modifiee": "2026-02-13",
    "precedente": "7247f894c852",
-   "relue": "2026-12-28",
-   "aRelire": "2026-12-28"
+   "relue": "2026-12-28"
   },
   "https://guichet.public.lu/fr/citoyens/travail/conditions-travail/duree-travail/paiement-heures-supplementaires.html": {
    "depuis": "2026-12-27",
@@ -2487,8 +2409,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "f945cc33db38",
    "modifiee": "2012-09-17",
-   "precedente": "0d0b7f8ada74",
-   "aRelire": "2026-12-28"
+   "precedente": "0d0b7f8ada74"
   },
   "https://guichet.public.lu/fr/citoyens/travail/conditions-travail/visite-medicale/incapacite-travail-reclassement/declaration-incapacite-travail.html": {
    "depuis": "2026-12-27",
@@ -2501,8 +2422,7 @@
    "empreinte": "1e7f52949e98",
    "modifiee": "2023-04-03",
    "precedente": "f4cc285202cd",
-   "relue": "2026-12-28",
-   "aRelire": "2026-12-28"
+   "relue": "2026-12-28"
   },
   "https://guichet.public.lu/fr/citoyens/travail/conges-jours-feries/annuel/conge-legal-annuel.html": {
    "depuis": "2026-12-27",
@@ -2514,8 +2434,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "8505631fa5e4",
    "modifiee": "2019-04-26",
-   "precedente": "69e3848fffb7",
-   "aRelire": "2026-12-28"
+   "precedente": "69e3848fffb7"
   },
   "https://guichet.public.lu/fr/citoyens/travail/conges-jours-feries/situation-personnelle/conge-extraordinaire.html": {
    "depuis": "2026-12-27",
@@ -2527,8 +2446,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "e79e3d9eae19",
    "modifiee": "2026-03-18",
-   "precedente": "2d6aae8e459b",
-   "aRelire": "2026-12-28"
+   "precedente": "2d6aae8e459b"
   },
   "https://guichet.public.lu/fr/citoyens/travail/conges-jours-feries/situation-personnelle/conge-maladie-enfant.html": {
    "depuis": "2026-12-27",
@@ -2540,8 +2458,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "971411cd031f",
    "modifiee": "2023-02-14",
-   "precedente": "ccee8ff3d2dd",
-   "aRelire": "2026-12-28"
+   "precedente": "ccee8ff3d2dd"
   },
   "https://guichet.public.lu/fr/citoyens/travail/conges-jours-feries/situation-personnelle/conge-maternite.html": {
    "depuis": "2026-12-27",
@@ -2555,8 +2472,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "c037a256a965",
    "modifiee": "2022-10-06",
-   "precedente": "c4b7fef28e59",
-   "aRelire": "2026-12-28"
+   "precedente": "c4b7fef28e59"
   },
   "https://guichet.public.lu/fr/citoyens/travail/conges-jours-feries/situation-personnelle/conge-parental.html": {
    "depuis": "2026-12-27",
@@ -2571,8 +2487,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "7ad1f2cfa180",
    "modifiee": "2023-03-06",
-   "precedente": "e47bf1fae1cd",
-   "aRelire": "2026-12-28"
+   "precedente": "e47bf1fae1cd"
   },
   "https://guichet.public.lu/fr/citoyens/travail/fin-contrat/demission/certificat-travail.html": {
    "depuis": "2026-12-27",
@@ -2584,8 +2499,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "cd99188efd22",
    "modifiee": "2012-09-19",
-   "precedente": "64a230d6a0ec",
-   "aRelire": "2026-12-28"
+   "precedente": "64a230d6a0ec"
   },
   "https://guichet.public.lu/fr/citoyens/travail/fin-contrat/demission/resiliation-contrat-preavis.html": {
    "depuis": "2026-12-27",
@@ -2597,8 +2511,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "46712f5f9018",
    "modifiee": "2020-04-01",
-   "precedente": "642b597b77cb",
-   "aRelire": "2026-12-28"
+   "precedente": "642b597b77cb"
   },
   "https://guichet.public.lu/fr/citoyens/travail/fin-contrat/faillite-employeur/indemnites-faillite-employeur.html": {
    "depuis": "2026-12-27",
@@ -2610,8 +2523,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "4bf0d90d7546",
    "modifiee": "2012-10-19",
-   "precedente": "c9b4e7c21967",
-   "aRelire": "2026-12-28"
+   "precedente": "c9b4e7c21967"
   },
   "https://guichet.public.lu/fr/citoyens/travail/fin-contrat/licenciement/motifs-licenciement.html": {
    "depuis": "2026-12-27",
@@ -2624,8 +2536,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "02413370a39a",
    "modifiee": "2015-03-01",
-   "precedente": "5cdde0cf14bb",
-   "aRelire": "2026-12-28"
+   "precedente": "5cdde0cf14bb"
   },
   "https://guichet.public.lu/fr/entreprises/creation-developpement/autorisation-etablissement/autorisation-honorabilite/autorisation-etablissement.html": {
    "depuis": "2026-12-28",
@@ -2637,8 +2548,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "f3bee990a7ca",
    "modifiee": "2025-07-14",
-   "precedente": "7878caaad977",
-   "aRelire": "2026-12-28"
+   "precedente": "7878caaad977"
   },
   "https://guichet.public.lu/fr/entreprises/creation-developpement/forme-juridique/societe-capitaux/sarl-s.html": {
    "depuis": "2026-12-28",
@@ -2650,8 +2560,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "77b4002973d7",
    "modifiee": "2019-07-23",
-   "precedente": "166448fad2fa",
-   "aRelire": "2026-12-28"
+   "precedente": "166448fad2fa"
   },
   "https://guichet.public.lu/fr/entreprises/creation-developpement/forme-juridique/societe-capitaux/sarl.html": {
    "depuis": "2026-12-28",
@@ -2663,8 +2572,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "b85eed45ddba",
    "modifiee": "2019-07-22",
-   "precedente": "28ff0608d133",
-   "aRelire": "2026-12-28"
+   "precedente": "28ff0608d133"
   },
   "https://guichet.public.lu/fr/entreprises/creation-developpement/profession/autres-professions-liberales/profession-sante-reglementees.html": {
    "depuis": "2026-12-28",
@@ -2689,8 +2597,7 @@
    "vueLe": "2026-12-28",
    "empreinte": "2edc2bafd07d",
    "modifiee": "2024-06-06",
-   "precedente": "a59e88dda3e5",
-   "aRelire": "2026-12-28"
+   "precedente": "a59e88dda3e5"
   },
   "https://guichet.public.lu/fr/entreprises/ressources-humaines/contrat-convention/contrat-travail/duree-determinee.html": {
    "depuis": "2026-12-28",
@@ -2714,8 +2621,7 @@
    "empreinte": "8d412efc7348",
    "modifiee": "2020-04-01",
    "precedente": "fa6f809025ff",
-   "relue": "2026-12-28",
-   "aRelire": "2026-12-28"
+   "relue": "2026-12-28"
   },
   "https://guichet.public.lu/fr/entreprises/sectoriel/sante/medecins/medecin-generaliste-specialiste.html": {
    "depuis": "2026-12-28",

@@ -159,7 +159,7 @@ if (args[0] === "--historique") {
   Object.keys(R.pages).forEach(function (u) { if (!S[u] && R.pages[u].ou.length) { R.pages[u].ou = []; noterEvt("retirée", u); } });
   if (args[0] === "--liste") { ecrire(); console.log(Object.keys(S).length + " sources relevées."); return; }
   var file = Object.keys(S), total = file.length, bilan = { ok: 0, changees: 0, cassees: 0, muettes: 0, inconnues: 0 };
-  var rejouer = [];
+  var rejouer = [], memeDate = [];
   (function lancer(actifs) {
     function suivant() {
       if (!file.length) { if (!--actifs) finir(); return; }
@@ -190,7 +190,8 @@ if (args[0] === "--historique") {
           if (MOUVANTES.test(u)) p.instable = true;
           var autre = p.instable ? r.modifiee && p.modifiee && r.modifiee !== p.modifiee : r.empreinte && p.empreinte && r.empreinte !== p.empreinte;
           if (autre) {
-            bilan.changees++; p.aRelire = p.aRelire || JOUR;
+            bilan.changees++;
+            if (!p.aRelire) { p.aRelire = JOUR; if (r.modifiee && r.modifiee === p.modifiee) memeDate.push(u); }
             noterEvt("changée", u, { avant: p.empreinte, apres: r.empreinte, modifiee: r.modifiee || null });
           }
           if (r.empreinte) p.empreinte = r.empreinte;
@@ -206,7 +207,21 @@ if (args[0] === "--historique") {
     }
     for (var i = 0; i < actifs; i++) suivant();
   })(14);
+  // Plus de la moitié des pages d'un site changent le même jour, sans que leur date affichée
+  // bouge : c'est l'habillage du site (un bouton, un menu), pas le texte. Vu sur Guichet.lu le
+  // 28 décembre 2026, 94 pages d'un coup. On garde l'événement, on n'ouvre pas 94 relectures.
+  function habillage() {
+    var hote = function (u) { return u.split("/")[2]; }, n = {}, tout = {};
+    memeDate.forEach(function (u) { n[hote(u)] = (n[hote(u)] || 0) + 1; });
+    Object.keys(R.pages).forEach(function (u) { tout[hote(u)] = (tout[hote(u)] || 0) + 1; });
+    Object.keys(n).forEach(function (h) {
+      if (n[h] < 20 || n[h] * 2 < tout[h]) return;
+      memeDate.forEach(function (u) { if (hote(u) === h) { delete R.pages[u].aRelire; bilan.changees--; } });
+      noterEvt("habillage", "https://" + h + "/", { pages: n[h] });
+    });
+  }
   function finir() {
+    habillage();
     R.passage = JOUR; noterEvt("passage", "", bilan); ecrire();
     console.log(total + " sources : " + bilan.ok + " répondent, " + bilan.changees + " ont changé, " + bilan.cassees + " ne répondent plus, " + bilan.muettes + " muettes ce jour, " + bilan.inconnues + " impossibles à vérifier d'ici.");
     if (bilan.changees || bilan.cassees) console.log("Travail à faire : sources/A_RELIRE.md");
