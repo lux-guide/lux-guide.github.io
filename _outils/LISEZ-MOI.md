@@ -10,7 +10,7 @@ qui fabriquent des données du site, à relancer à la main quand leur source ch
 Le même script fabrique `salaire-net/` (à relancer après un changement de barème ou de simulateur) et
 `communes/loyers-et-trajets.html` (après un changement de `cartes/communes_kb.js` ou `cartes/trajets_kb.js`).
 
-Les dix fiches en anglais (`en/`) viennent de `_outils/traductions_en.js`. Si le français d'une fiche traduite
+Les fiches en anglais (`en/`) viennent de `_outils/traductions_en.js`. Si le français d'une fiche traduite
 change, le script échoue et la nomme : relire le français, corriger l'anglais, reporter l'empreinte donnée par
 `node _outils/pages.js --empreintes`.
 
