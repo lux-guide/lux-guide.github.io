@@ -12,9 +12,9 @@ Rien.
 
 Rien.
 
-## Impossibles à vérifier d'ici (20)
+## Impossibles à vérifier d'ici (22)
 
-Le réseau de la session refuse ces sites : à ouvrir depuis un navigateur ordinaire.
+Le réseau de la session refuse ces sites, ou le site refuse les robots : à ouvrir depuis un navigateur ordinaire.
 
 - [ ] Portail de l'environnement
   https://environnement.public.lu/fr.html
@@ -73,6 +73,12 @@ Le réseau de la session refuse ces sites : à ouvrir depuis un navigateur ordin
 - [ ] Institut national des langues Luxembourg, site officiel
   https://www.inll.lu/
   Cité par : fiche/langues
+- [ ] France, contenu du relevé d'information, annexe à l'article A121-1
+  https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051155686
+  Cité par : fiche/assurance_auto
 - [ ] Médiateur de la consommation
   https://www.mediateurconsommation.lu/
   Cité par : fiche/reclamation
+- [ ] Université du Luxembourg, se loger
+  https://www.uni.lu/life-en/accommodation/
+  Cité par : fiche/etudes

@@ -1674,6 +1674,14 @@
       cote.appendChild(bl);
     }
 
+    // Les pages du site qui prolongent la fiche, déclarées dans app/kb.js.
+    if (f.pages) {
+      var bp = el("div", "bloc");
+      bp.appendChild(el("h4", null, "Sur ce site"));
+      f.pages.forEach(function (p) { var ap = el("a", null, p[1]); ap.href = p[0]; bp.appendChild(ap); });
+      cote.appendChild(bp);
+    }
+
     // L'adresse fixe de la fiche (fiches/, fabriquée par _outils/pages.js) :
     // celle qu'on envoie à quelqu'un ou qu'on imprime. Une fiche ajoutée dans
     // l'Administration n'existe que sur cet appareil et n'en a pas.
