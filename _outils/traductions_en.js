@@ -61,14 +61,15 @@ module.exports = {
     ],
     aRetenir: ["Apply for the D visa before you leave, not from Luxembourg.", "Commune within 3 days, then the medical check, then the residence permit.", "New employer or unemployment: tell the immigration authority."],
     faq: [
+      ["I come from Ukraine. How can I be protected in Luxembourg?", "Apply for temporary protection. Book an appointment online on MyGuichet, then come with your identity papers to the Guichet unique Ukraine, 12-14 avenue Emile Reuter in Luxembourg, open on Thursday mornings. It is mainly for people who lived in Ukraine before 24 February 2022. If you work, you can then apply for an employee residence permit."],
       ["I am not an EU national. How do I get a residence permit?", "In two stages. First apply for a D visa at the embassy of Luxembourg or of Belgium, before you leave. Once here: commune within 3 days, medical check, then the permit application at least three months before the visa expires. The permit costs 80 euros."],
       ["How can I bring my family to Luxembourg?", "If you come from outside the EU, your spouse and your children under 18 can apply for a family reunification visa before they leave. You need a stable income and suitable housing. If you are an EU citizen, different rules apply."],
       ["What is the EU Blue Card?", "The residence permit for highly qualified jobs, for people from outside the EU. You need a contract of at least six months, a gross annual salary of at least 65,652 euros and proof of your qualifications."],
       ["Can I change employer on a residence permit?", "With a first employee permit, not during the first six months. After that, notify the immigration authority and wait 30 days: if there is no objection, you can change. Once the permit has been renewed, this step is no longer needed. The Blue Card has its own rules."],
       ["When should I renew my residence permit?", "At least two months before it expires, online on MyGuichet or by post. For an employee, the new permit lasts up to four years. If it expires while your file is being examined, you may stay and keep working."]
     ],
-    sources: ["Guichet.lu, D visa for an employee", "Guichet.lu, first residence permit", "Guichet.lu, EU Blue Card", "Guichet.lu, family reunification", "Guichet.lu, renewing an employee permit", "Guichet.lu, long-term resident"],
-    empreinte: "378694f98f4b"
+    sources: ["Guichet.lu, temporary protection, Ukraine", "Guichet.lu, D visa for an employee", "Guichet.lu, first residence permit", "Guichet.lu, EU Blue Card", "Guichet.lu, family reunification", "Guichet.lu, renewing an employee permit", "Guichet.lu, long-term resident"],
+    empreinte: "0d45b2fdeb77"
   },
   matricule: {
     fichier: "social-security", titre: "Social security and refunds", seo: "Social security and healthcare refunds in Luxembourg", theme: "Health",
@@ -204,9 +205,10 @@ module.exports = {
       "Before you choose a commune, check the actual timetable from the nearest stop, at the times you will travel, and not only that a line exists. Free park-and-ride sites on the outskirts also let you combine car and train, and avoid parking in the city, which is expensive and limited."
     ],
     aRetenir: ["Free across the country in second class, no ticket needed.", "You pay for first class and for travel beyond the border.", "Check the real service before you choose a commune.", "It may save you a second car."],
-    faq: [["Is the train free from Thionville, Arlon or Trier?", "Only on the Luxembourg part of the journey, in second class. You pay for the part outside the country. Second-class trains stay free as far as Athus, Audun-le-Tiche and Volmerange-les-Mines."], ["Is public transport really free?", "Yes, since March 2020, across the whole country and for everyone, including cross-border commuters on the Luxembourg part of the journey. First class on trains and travel beyond the border still cost money."]],
+    faq: [["Can you live in Luxembourg without a car?", "Yes, in the capital, around it and along the railway lines: buses, trams and trains are free in second class. In the countryside it is harder. Before choosing a home, check the timetable at the nearest stop, at the times you need it."],
+      ["Is the train free from Thionville, Arlon or Trier?", "Only on the Luxembourg part of the journey, in second class. You pay for the part outside the country. Second-class trains stay free as far as Athus, Audun-le-Tiche and Volmerange-les-Mines."], ["Is public transport really free?", "Yes, since March 2020, across the whole country and for everyone, including cross-border commuters on the Luxembourg part of the journey. First class on trains and travel beyond the border still cost money."]],
     sources: ["mobiliteit.lu, free travel and fares", "mobiliteit.lu, cross-border commuters", "Ministerial regulation of 18 December 2025, public transport fares"],
-    empreinte: "d157ada8e71c"
+    empreinte: "fa960fd76138"
   },
   permis: {
     fichier: "driving-licence", titre: "Driving licence", seo: "Using or exchanging a foreign driving licence in Luxembourg", theme: "Getting around",
