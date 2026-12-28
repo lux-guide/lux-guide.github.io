@@ -1503,12 +1503,12 @@
   // de la liste se range a la fin de son theme, sans disparaitre.
   var ORDRE_FICHES = [
     ["Administratif", ["arrivee", "titre_sejour", "administration", "luxtrust", "papiers", "vote", "nationalite", "quitter"]],
-    ["Logement", ["choisir_commune", "recherche_logement", "bail", "lire_adresse", "demenager", "emmenagement", "assurance_habitation", "energie", "logement_abordable", "achat"]],
-    ["Travail", ["emploi", "contrat_travail", "conges", "frontalier", "independant", "chomage", "pension"]],
+    ["Logement", ["choisir_commune", "recherche_logement", "bail", "probleme_logement", "lire_adresse", "demenager", "emmenagement", "assurance_habitation", "energie", "logement_abordable", "achat"]],
+    ["Travail", ["emploi", "contrat_travail", "probleme_travail", "conges", "frontalier", "independant", "chomage", "pension"]],
     ["Impots", ["impots_classes", "declaration_impot", "deductions", "interets", "conseil_fiscal", "impatries"]],
     ["Finances", ["banque", "cout_vie", "coup_dur", "changements_2027"]],
     ["Sante", ["matricule", "sante_pratique", "assurance_sante", "maladie", "handicap"]],
-    ["Famille", ["couple", "conge_parental", "allocations", "garde", "ecole", "etudes", "separation", "deces"]],
+    ["Famille", ["couple", "conge_parental", "allocations", "garde", "ecole", "etudes", "separation", "violences", "deces"]],
     ["Mobilite", ["transport", "permis", "vehicule", "assurance_auto"]],
     ["Quotidien", ["langues", "telecom", "dechets", "animaux", "reclamation"]]
   ];
@@ -1603,7 +1603,13 @@
     // Un element de corps est soit un paragraphe, soit { h: "Sous-titre" }
     (guidee ? [] : f.corps || []).forEach(function (p) {
       if (p && typeof p === "object" && p.h) { texte.appendChild(el("h2", null, p.h)); return; }
-      texte.appendChild(el("p", null, String(p)));
+      // Sur la fiche des violences, un numéro d'urgence s'appelle d'un doigt.
+      var par = el("p"), m = f.id === "violences" ? String(p).split(/(\b113\b|20 60 10 60)/) : [String(p)];
+      m.forEach(function (bout, i) {
+        if (!(i % 2)) { par.appendChild(document.createTextNode(bout)); return; }
+        var a = el("a", null, bout); a.href = bout === "113" ? "tel:113" : "tel:+35220601060"; par.appendChild(a);
+      });
+      texte.appendChild(par);
     });
 
     (guidee ? [] : f.tableaux || []).forEach(function (t) {

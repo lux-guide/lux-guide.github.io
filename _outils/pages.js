@@ -113,7 +113,9 @@ function fiche(f) {
   var url = SITE + "fiches/" + page(f), outil = OUTILS[f.cat] || DEFAUT, h = [];
   h.push('<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> <a href="./">Fiches</a> <span aria-hidden="true">/</span> <a href="./#' + f.cat.toLowerCase() + '">' + esc(cat(f.cat)) + "</a>" + (EN[f.id] ? '<a class="fp-langue" lang="en" hreflang="en" href="../en/' + EN[f.id].fichier + '.html">Read in English</a>' : "") + "</nav>\n");
   h.push("<h1>" + esc(f.titre) + "</h1>\n" + '<div class="detail-corps">\n<article class="detail-texte">\n<p class="chapo">' + esc(f.resume) + "</p>\n");
-  (f.corps || []).forEach(function (p) { h.push(p && p.h ? "<h2>" + esc(p.h) + "</h2>\n" : "<p>" + esc(p) + "</p>\n"); });
+  // Sur la fiche des violences, un numéro d'urgence s'appelle d'un doigt (même règle dans app/ui.js).
+  function para(p) { return f.id === "violences" ? esc(p).replace(/\b113\b/g, '<a href="tel:113">113</a>').replace(/20 60 10 60/g, '<a href="tel:+35220601060">20 60 10 60</a>') : esc(p); }
+  (f.corps || []).forEach(function (p) { h.push(p && p.h ? "<h2>" + esc(p.h) + "</h2>\n" : "<p>" + para(p) + "</p>\n"); });
   (f.tableaux || []).forEach(function (t) { h.push(table(t)); });
   var qs = KB.faq.filter(function (q) { return q.fiche === f.id; });
   if (qs.length) {
