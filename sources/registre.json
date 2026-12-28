@@ -406,7 +406,7 @@
    ],
    "code": 200,
    "vueLe": "2026-12-28",
-   "empreinte": "5009e247834c",
+   "empreinte": "1b3c8b259140",
    "modifiee": "2026-12-21",
    "instable": true,
    "precedente": "5009e247834c"
@@ -435,7 +435,7 @@
    ],
    "code": 200,
    "vueLe": "2026-12-28",
-   "empreinte": "a3ffaf520a2f",
+   "empreinte": "89fc776f10ff",
    "modifiee": "2022-10-03",
    "precedente": "89fc776f10ff",
    "relue": "2026-12-27",
@@ -451,7 +451,7 @@
    ],
    "code": 200,
    "vueLe": "2026-12-28",
-   "empreinte": "ce77422dd253",
+   "empreinte": "10dfecc79f74",
    "modifiee": "2026-12-24",
    "instable": true,
    "precedente": "10dfecc79f74"
@@ -507,7 +507,7 @@
    ],
    "code": 200,
    "vueLe": "2026-12-28",
-   "empreinte": "7e8037e5e123",
+   "empreinte": "d2b32e650b95",
    "modifiee": "2026-12-17",
    "instable": true,
    "precedente": "7e8037e5e123"
@@ -3465,9 +3465,9 @@
    ],
    "code": 200,
    "vueLe": "2026-12-28",
-   "empreinte": "fd6c17291c20",
+   "empreinte": "770a48e5c72a",
    "instable": true,
-   "precedente": "6d83a47de169"
+   "precedente": "b5daea0dc8f3"
   },
   "https://www.caa.lu/fr/consommateurs/resolution-extrajudiciaire-des-litiges": {
    "depuis": "2026-12-27",
@@ -3478,9 +3478,9 @@
    ],
    "code": 200,
    "vueLe": "2026-12-28",
-   "empreinte": "a5a4030a0dae",
+   "empreinte": "695d5c7a9c0c",
    "instable": true,
-   "precedente": "f8f7c27576d2"
+   "precedente": "f7566860e09c"
   },
   "https://www.caa.lu/uploads/documents/files/Loi_ContratAssurance_1997-07-27_coord_2025-11-25.pdf": {
    "depuis": "2026-12-27",
@@ -3534,7 +3534,7 @@
    ],
    "code": 200,
    "vueLe": "2026-12-28",
-   "empreinte": "edd18edfd9b9",
+   "empreinte": "adbef2f56a35",
    "precedente": "adbef2f56a35",
    "relue": "2026-12-27",
    "instable": true
@@ -3619,7 +3619,7 @@
    ],
    "code": 200,
    "vueLe": "2026-12-28",
-   "empreinte": "a01f36de3d3d",
+   "empreinte": "814ac756eca1",
    "instable": true,
    "relue": "2026-12-27",
    "precedente": "a01f36de3d3d"
@@ -3673,10 +3673,9 @@
    ],
    "code": 200,
    "vueLe": "2026-12-28",
-   "empreinte": "f1b8de2904a5",
+   "empreinte": "7d0d76a40d33",
    "relue": "2026-12-28",
-   "precedente": "8e46d7ad5a9c",
-   "aRelire": "2026-12-28"
+   "precedente": "f1b8de2904a5"
   },
   "https://www.mobiliteit.lu/fr/tarifs-et-infos-pratiques/frontaliers/": {
    "depuis": "2026-12-27",
@@ -3686,10 +3685,9 @@
    ],
    "code": 200,
    "vueLe": "2026-12-28",
-   "empreinte": "f1b8de2904a5",
+   "empreinte": "7d0d76a40d33",
    "relue": "2026-12-28",
-   "precedente": "8e46d7ad5a9c",
-   "aRelire": "2026-12-28"
+   "precedente": "f1b8de2904a5"
   },
   "https://www.mobiliteit.lu/fr/tarifs-et-infos-pratiques/gratuite-et-tarifs/": {
    "depuis": "2026-12-27",

@@ -4,18 +4,9 @@
 
 Marche à suivre : ouvrir la page, comparer avec chaque fiche citée, corriger la fiche et sa mention « page lue le », relancer `node _outils/pages.js`, puis `node _outils/sources.js --lu <morceau de l'adresse>`.
 
-## Pages qui ont changé (2)
+## Pages qui ont changé (0)
 
-Leur texte n'est plus celui qui a été relevé la dernière fois.
-
-- [ ] mobiliteit.lu, venir depuis la France, la Belgique ou l'Allemagne
-  https://www.mobiliteit.lu/fr/frontaliers/
-  Cité par : frontaliers/
-  Changée le 2026-12-28
-- [ ] mobiliteit.lu, frontaliers
-  https://www.mobiliteit.lu/fr/tarifs-et-infos-pratiques/frontaliers/
-  Cité par : fiche/transport
-  Changée le 2026-12-28
+Rien.
 
 ## Liens cassés (0)
 

@@ -84,7 +84,9 @@ function texte(h) {
   // Guichet.lu écrit « Fermé ⋅ Ouvre à 8h30 » selon l'heure de la visite : ce n'est
   // pas un changement de la page (treize fausses alertes le 28 décembre 2026).
   return h.replace(/<[^>]+>/g, " ").replace(/&nbsp;|&#160;/g, " ").replace(/\s+/g, " ")
-    .replace(/(Fermé|Ouvert)( aujourd'hui)? ⋅ (Ouvre|Ferme)( [a-zé]+)?( à)? ?(\d{1,2}h\d{0,2})?/g, " ").replace(/\s+/g, " ").trim();
+    .replace(/(Fermé|Ouvert)( aujourd'hui)? ⋅ (Ouvre|Ferme)( [a-zé]+)?( à)? ?(\d{1,2}h\d{0,2})?/g, " ")
+    // La page des frontaliers de mobiliteit.lu finit par les perturbations du moment.
+    .replace(/En cas de perturbation Travaux et déviations[\s\S]*$/, " ").replace(/\s+/g, " ").trim();
 }
 // curl, et non fetch : il suit le proxy et le certificat de la machine.
 function ouvrir(u, fini) {
