@@ -174,6 +174,6 @@ Dans `_outils/forums.js`, `plus` donne les questions repliées d'un thème et `d
 
 ## La page Restaurants (restaurants/)
 
-- `python3 _outils/restaurants.py` : une fois par mois. Relit la base nationale du tourisme (Luxembourg for Tourism, CC BY) et réécrit `restaurants/restaurants.json`. Refuse d'écrire sous 300 restaurants. Puis `node _outils/pages.js`.
-- Un plat ou un critère de plus : une ligne dans `ETIQUETTES` (ce fichier) et les mots des gens dans `PROCHE` (`app/restaurants.js`), sous le même nom.
+- `python3 _outils/restaurants.py` : une fois par mois. Réunit la base nationale du tourisme (Luxembourg for Tourism, CC BY) et OpenStreetMap (ODbL) dans `restaurants/restaurants.json`. Refuse d'écrire si une des deux bases est incomplète. Puis `node _outils/pages.js`.
+- Un plat ou un critère de plus : une ligne dans `ETIQUETTES` (ce fichier) et les mots des gens dans `PROCHE` ou `CRITERES` (`app/restaurants.js`), sous le même nom.
 - Aucun avis n'est copié. Voir le ticket 059.
