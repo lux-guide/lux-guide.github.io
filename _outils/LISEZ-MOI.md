@@ -172,6 +172,12 @@ Dans `_outils/forums.js`, `plus` donne les questions repliées d'un thème et `d
 - `_outils/travail.js` : le texte, le calendrier des concours et la liste des employeurs. Relire une fois par semaine la page des concours prévus et celle des concours ouverts d'EPSO. Une ligne dont la date est passée se cache seule.
 - Puis `node _outils/pages.js`.
 
+## La page Écoles (ecoles/)
+
+- `python3 _outils/ecoles.py` : une fois par an, quand la grille du ministère pour la rentrée suivante paraît (vers avril). S'arrête si la grille a changé de forme : corriger alors `LIGNES`, `REGIONS` ou `VILLES`.
+- Les dates d'inscription sont dans `pageEcoles()` (`_outils/pages.js`) : les relire dans le calendrier du ministère à chaque rentrée.
+- Ni avis ni réputation sur une école nommée : des faits publics seulement.
+
 ## La page Restaurants (restaurants/)
 
 - `python3 _outils/restaurants.py` : une fois par mois. Réunit la base nationale du tourisme (Luxembourg for Tourism, CC BY) et OpenStreetMap (ODbL) dans `restaurants/restaurants.json`. Refuse d'écrire si une des deux bases est incomplète. Puis `node _outils/pages.js`.

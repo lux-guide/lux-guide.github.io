@@ -6,6 +6,7 @@
 
 - [Questions fréquentes](https://lux-guide.github.io/questions/): réponses courtes, classées par ce que les gens demandent sur les forums
 - [Trouver du travail](https://lux-guide.github.io/travail/): métiers qui recrutent, concours européens de 2027, emplois de l'État
+- [Choisir un lycée](https://lux-guide.github.io/ecoles/): 39 lycées comparés : langue des cours, classe d'accueil, bac européen ou international, internat, dates d'inscription
 - [Trouver un restaurant](https://lux-guide.github.io/restaurants/): par plat et par critère : enfants, anniversaire, repas d'affaires, terrasse, dimanche
 - [Du brut au net](https://lux-guide.github.io/salaire-net/): salaires nets par classe d'impôt
 - [Loyers et trajets par commune](https://lux-guide.github.io/communes/loyers-et-trajets.html)
