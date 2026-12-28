@@ -86,7 +86,7 @@
     ],
     transport: [
       "Testez la ligne un samedi avant de choisir une commune : la fréquence du week-end révèle mieux la desserte réelle que celle des heures de pointe.",
-      "Les parkings relais gratuits en périphérie évitent le stationnement en ville, cher et contraint. Repérez celui de votre axe dès l'installation."
+      "Les parkings relais en périphérie, gratuits les premières 24 heures au Bouillon et à Kockelscheuer, évitent le stationnement en ville, cher et contraint. Repérez celui de votre axe dès l'installation."
     ],
     impots_classes: [
       "Réclamez la fiche de retenue dès la première semaine et vérifiez que l'employeur l'a bien reçue. Sans elle, la retenue se fait selon la classe 1, sans descendre sous 33 %, et la régularisation vient plus tard.",
