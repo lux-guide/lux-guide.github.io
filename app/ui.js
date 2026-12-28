@@ -1603,7 +1603,13 @@
     // Un element de corps est soit un paragraphe, soit { h: "Sous-titre" }
     (guidee ? [] : f.corps || []).forEach(function (p) {
       if (p && typeof p === "object" && p.h) { texte.appendChild(el("h2", null, p.h)); return; }
-      texte.appendChild(el("p", null, String(p)));
+      // Sur la fiche des violences, un numéro d'urgence s'appelle d'un doigt.
+      var par = el("p"), m = f.id === "violences" ? String(p).split(/(\b113\b|20 60 10 60)/) : [String(p)];
+      m.forEach(function (bout, i) {
+        if (!(i % 2)) { par.appendChild(document.createTextNode(bout)); return; }
+        var a = el("a", null, bout); a.href = bout === "113" ? "tel:113" : "tel:+35220601060"; par.appendChild(a);
+      });
+      texte.appendChild(par);
     });
 
     (guidee ? [] : f.tableaux || []).forEach(function (t) {
