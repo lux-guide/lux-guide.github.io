@@ -155,3 +155,10 @@ que personne ne voit.
 l'Habitat (plusieurs parutions par an). S'il y a du neuf : relancer sans `--verifier`, monter la
 version de `communes_kb.js`, puis suivre la chaîne du haut : `portraits.js`, `carte_accueil.js`, `pages.js`. À faire avec le passage du jour
 sur les sources.
+
+## La page Questions, et la visibilité du site
+
+`questions/index.html` est refaite par `node _outils/pages.js`. Les thèmes, leurs nombres et le choix des questions
+sont dans `_outils/forums.js` ; les réponses viennent de `app/kb.js`, par leur titre exact. Changer le titre d'une
+question oblige à le changer aussi là : le programme s'arrête et la nomme. La mesure de la visibilité est dans
+`_outils/VISIBILITE.md`.

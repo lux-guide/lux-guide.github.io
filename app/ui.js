@@ -1504,7 +1504,7 @@
   var ORDRE_FICHES = [
     ["Administratif", ["arrivee", "titre_sejour", "administration", "luxtrust", "papiers", "vote", "nationalite", "quitter"]],
     ["Logement", ["choisir_commune", "recherche_logement", "bail", "probleme_logement", "lire_adresse", "demenager", "emmenagement", "assurance_habitation", "energie", "logement_abordable", "achat"]],
-    ["Travail", ["emploi", "contrat_travail", "probleme_travail", "conges", "frontalier", "independant", "chomage", "pension"]],
+    ["Travail", ["emploi", "metiers_sante", "contrat_travail", "probleme_travail", "conges", "frontalier", "independant", "chomage", "pension"]],
     ["Impots", ["impots_classes", "declaration_impot", "deductions", "interets", "conseil_fiscal", "impatries"]],
     ["Finances", ["banque", "cout_vie", "coup_dur", "changements_2027"]],
     ["Sante", ["matricule", "sante_pratique", "assurance_sante", "maladie", "handicap"]],

@@ -1,0 +1,103 @@
+# Vivre au Luxembourg
+
+> Guide indépendant et gratuit pour les nouveaux arrivants, les habitants et les frontaliers du Luxembourg. Chaque fiche cite les pages officielles lues, avec leur date. Seules ces pages officielles font foi.
+
+## L'essentiel
+
+- [Questions fréquentes](https://lux-guide.github.io/questions/): réponses courtes, classées par ce que les gens demandent sur les forums
+- [Du brut au net](https://lux-guide.github.io/salaire-net/): salaires nets par classe d'impôt
+- [Loyers et trajets par commune](https://lux-guide.github.io/communes/loyers-et-trajets.html)
+- [Frontaliers](https://lux-guide.github.io/frontaliers/): impôt, télétravail, soins et allocations pour la France, la Belgique et l'Allemagne
+- [Lois comparées](https://lux-guide.github.io/lois/comparer.html): Luxembourg, France, Belgique
+- [Conventions collectives](https://lux-guide.github.io/lois/conventions.html)
+- [Ce qui change](https://lux-guide.github.io/actualites/)
+- [Sources officielles](https://lux-guide.github.io/sources/)
+- [Guides in English](https://lux-guide.github.io/en/)
+
+## Administratif
+
+- [Les huit premiers jours au Luxembourg](https://lux-guide.github.io/fiches/arrivee.html): Tout part de la commune. Sans cette déclaration, ni matricule, ni sécurité sociale, ni banque, ni école.
+- [Comment fonctionne l'administration au Luxembourg](https://lux-guide.github.io/fiches/administration.html): Petit pays, circuits courts et interlocuteurs accessibles. Mais le courrier et la présence physique restent la règle pour certaines démarches.
+- [LuxTrust et MyGuichet au Luxembourg](https://lux-guide.github.io/fiches/luxtrust.html): L'identité numérique qui ouvre les démarches en ligne. Bien moins chère si vous passez par votre banque.
+- [Nationalité luxembourgeoise](https://lux-guide.github.io/fiches/nationalite.html): La double nationalité est admise, mais la naturalisation suppose une résidence durable et une épreuve de langue.
+- [Quitter le Luxembourg](https://lux-guide.github.io/fiches/quitter.html): Un départ se déclare à la commune au plus tard la veille. L'impôt, la voiture et la pension, eux, vous suivent encore longtemps.
+- [Carte d'identité, passeport, papiers perdus au Luxembourg](https://lux-guide.github.io/fiches/papiers.html): Où les demander, combien cela coûte, et les gestes à faire tout de suite en cas de perte ou de vol.
+- [Venir d'un pays hors de l'Union au Luxembourg](https://lux-guide.github.io/fiches/titre-sejour.html): Le visa avant le départ, le titre de séjour après l'arrivée, puis changer d'employeur, faire venir sa famille et renouveler.
+- [Voter et participer au Luxembourg](https://lux-guide.github.io/fiches/vote.html): Tout résident étranger peut voter aux communales, sans durée minimale de résidence. Une fois inscrit, le vote devient obligatoire.
+
+## Santé
+
+- [Sécurité sociale et remboursements au Luxembourg](https://lux-guide.github.io/fiches/matricule.html): L'affiliation est automatique pour un salarié. Le système fonctionne par avance de frais.
+- [La complémentaire santé au Luxembourg](https://lux-guide.github.io/fiches/assurance-sante.html): Facultative, mais elle couvre précisément ce que la caisse laisse de côté : chambre seule, dentaire et optique.
+- [Se soigner au quotidien au Luxembourg](https://lux-guide.github.io/fiches/sante-pratique.html): Libre choix du médecin, aucun parcours de soins imposé, et un numéro unique pour les urgences.
+- [Handicap et perte d'autonomie au Luxembourg](https://lux-guide.github.io/fiches/handicap.html): Cartes d'invalidité, stationnement, transport à la demande, assurance dépendance : ce qui existe et où le demander.
+- [Arrêt maladie et incapacité de travail au Luxembourg](https://lux-guide.github.io/fiches/maladie.html): Prévenir l'employeur le premier jour, certificat au plus tard le troisième. Le salaire est maintenu, puis la CNS prend le relais.
+
+## Logement
+
+- [Trouver un logement au Luxembourg](https://lux-guide.github.io/fiches/recherche-logement.html): Un marché tendu, où un dossier complet et une garantie déjà disponible font la différence.
+- [Choisir sa commune au Luxembourg](https://lux-guide.github.io/fiches/choisir-commune.html): Le bon critère n'est pas la distance, mais votre mode de déplacement et les trajets que vous ferez tous les jours.
+- [Emménager et meubler au Luxembourg](https://lux-guide.github.io/fiches/emmenagement.html): Le logement se remet souvent sans luminaires montés, et les magasins de quatre pays sont à portée de voiture.
+- [Signer un bail au Luxembourg](https://lux-guide.github.io/fiches/bail.html): La réforme du 1er août 2024 a plafonné la caution à deux mois et partagé les frais d'agence.
+- [Changer de logement au Luxembourg](https://lux-guide.github.io/fiches/demenager.html): Quitter son bail sans payer deux loyers, récupérer sa garantie, et déclarer sa nouvelle adresse dans les huit jours.
+- [Lire une adresse avant de signer au Luxembourg](https://lux-guide.github.io/fiches/lire-adresse.html): Crues, pluies fortes, bruit, projets de construction, patrimoine, parcelle : l'État publie ces cartes, et elles se lisent en quelques minutes avant de louer ou d'acheter.
+- [Assurer son logement au Luxembourg](https://lux-guide.github.io/fiches/assurance-habitation.html): Exigée avant la remise des clés, et à comparer sur les garanties plutôt que sur la prime.
+- [Acheter un logement au Luxembourg](https://lux-guide.github.io/fiches/achat.html): Quotités de financement encadrées, et une TVA à 3 % qui n'est ni automatique ni illimitée.
+- [Logement abordable et à coût modéré au Luxembourg](https://lux-guide.github.io/fiches/logement-abordable.html): Un prix sous le marché, en échange de plafonds de revenus et d'une revente encadrée.
+- [Un problème avec mon logement au Luxembourg](https://lux-guide.github.io/fiches/probleme-logement.html): Réparations refusées, moisissure, logement mis en vente, fin de bail, sous-location : ce que dit la loi au locataire.
+- [Électricité, gaz et aides à l'énergie au Luxembourg](https://lux-guide.github.io/fiches/energie.html): Vous choisissez votre fournisseur, pas votre réseau. Changer est gratuit, et les aides se demandent avant de commander les travaux.
+
+## Travail
+
+- [Habiter en France, en Belgique ou en Allemagne au Luxembourg](https://lux-guide.github.io/fiches/frontalier.html): Près d'un salarié sur deux habite de l'autre côté. Le salaire reste imposé au Luxembourg, mais le télétravail, les soins et l'école suivent le pays de résidence.
+- [Exercer en indépendant au Luxembourg](https://lux-guide.github.io/fiches/independant.html): Déclaration au CCSS sous huit jours, dispense possible, et une autorisation d'établissement à vérifier avant de facturer.
+- [Congés et jours fériés au Luxembourg](https://lux-guide.github.io/fiches/conges.html): Vingt-six jours ouvrables de congé légal et onze jours fériés, souvent améliorés par convention collective.
+- [Chercher un emploi au Luxembourg](https://lux-guide.github.io/fiches/emploi.html): Un marché très international, où les postes vacants doivent être déclarés au service public de l'emploi.
+- [Retraite et pension de vieillesse au Luxembourg](https://lux-guide.github.io/fiches/pension.html): Dix ans d'assurance ouvrent le droit à 65 ans. Les années cotisées dans d'autres pays de l'Union comptent pour atteindre ce seuil.
+- [Perdre son emploi : chômage et ADEM au Luxembourg](https://lux-guide.github.io/fiches/chomage.html): Le résident s'inscrit à l'ADEM et touche 80 % de son salaire brut, plafonné. Le frontalier est indemnisé par son pays de résidence.
+- [Contrat de travail, essai, préavis et licenciement au Luxembourg](https://lux-guide.github.io/fiches/contrat-travail.html): Le CDI est la règle. L'essai dure jusqu'à six mois, parfois douze, et le préavis dépend de l'ancienneté.
+- [Un problème au travail au Luxembourg](https://lux-guide.github.io/fiches/probleme-travail.html): Harcèlement, grossesse, accident, dimanche travaillé, fiche de salaire absente : vos droits et à qui parler.
+- [Travailler dans la santé au Luxembourg](https://lux-guide.github.io/fiches/metiers-sante.html): Aide-soignant, infirmier, médecin : faites d'abord reconnaître votre diplôme étranger, puis demandez l'autorisation d'exercer. Comptez 2 à 6 semaines pour une équivalence, 3 mois au plus.
+
+## Quotidien
+
+- [Contester une facture ou un service au Luxembourg](https://lux-guide.github.io/fiches/reclamation.html): Écrivez d'abord au professionnel. La médiation, gratuite, vient ensuite, et l'organisme compétent dépend du secteur.
+- [Internet et téléphonie au Luxembourg](https://lux-guide.github.io/fiches/telecom.html): Des délais très variables selon la saison, une solution provisoire à réclamer, et une médiation gratuite.
+- [Langues et intégration au Luxembourg](https://lux-guide.github.io/fiches/langues.html): Trois langues administratives, l'anglais très présent au travail, et des cours publics pour adultes.
+- [Déchets et vie communale au Luxembourg](https://lux-guide.github.io/fiches/dechets.html): La commune fournit les bacs, publie le calendrier et donne accès au centre de recyclage.
+- [Chiens et animaux de compagnie au Luxembourg](https://lux-guide.github.io/fiches/animaux.html): Un chien se déclare à la commune, avec puce, certificat vétérinaire et assurance. Une taxe annuelle suit, fixée par chaque commune.
+
+## Impôts
+
+- [Classes d'impôt au Luxembourg](https://lux-guide.github.io/fiches/impots-classes.html): Trois classes seulement, 1, 1a et 2 : pas de classe 1b. À revenu égal, l'écart entre classe 1 et classe 2 dépasse souvent mille euros par mois.
+- [Ce qui réduit votre impôt au Luxembourg](https://lux-guide.github.io/fiches/deductions.html): Au-delà de la classe, plusieurs postes viennent en déduction : trajets, prévoyance, épargne-logement, garde d'enfants.
+- [Conseil fiscal : les leviers de la première année au Luxembourg](https://lux-guide.github.io/fiches/conseil-fiscal.html): Vérifier la classe d'impôt et la faire corriger, puis activer les déductions qui rapportent : 111bis relevé à 4 500 € en 2026, épargne-logement.
+- [Régime des impatriés au Luxembourg](https://lux-guide.github.io/fiches/impatries.html): Réservé à des profils précis : la moitié de la rémunération brute exonérée, pendant neuf années au maximum.
+- [Déduire les intérêts d'emprunt au Luxembourg](https://lux-guide.github.io/fiches/interets.html): Le plafond se multiplie par le nombre de personnes du ménage, ce qui change tout pour une famille.
+- [Faire sa déclaration d'impôt au Luxembourg](https://lux-guide.github.io/fiches/declaration-impot.html): Beaucoup de salariés n'y sont pas obligés, mais y ont intérêt. Une seule date compte : le 31 décembre de l'année suivante.
+
+## Famille
+
+- [Allocations familiales au Luxembourg](https://lux-guide.github.io/fiches/allocations.html): Versées sans condition de nationalité, avec un supplément selon l'âge et une allocation de rentrée automatique.
+- [Scolariser ses enfants au Luxembourg](https://lux-guide.github.io/fiches/ecole.html): Trois voies possibles, et un choix qui se prépare bien avant le déménagement.
+- [Garde d'enfants et chèque-service au Luxembourg](https://lux-guide.github.io/fiches/garde.html): Une aide de l'État qui réduit fortement le coût de la garde, à condition que la structure soit conventionnée.
+- [Violences : trouver de l'aide au Luxembourg](https://lux-guide.github.io/fiches/violences.html): Un numéro d'écoute jour et nuit, un centre d'accueil, et ce que la police peut faire.
+- [Maternité, paternité et congé parental au Luxembourg](https://lux-guide.github.io/fiches/conge-parental.html): Vingt semaines de maternité, dix jours de paternité, puis un congé parental indemnisé pour chaque parent. Tout se joue sur les délais.
+- [Mariage et partenariat (PACS) au Luxembourg](https://lux-guide.github.io/fiches/couple.html): Deux statuts, deux calendriers fiscaux : le mariage ouvre la classe 2 dès la première année, le partenariat seulement après une année civile complète.
+- [Études supérieures et aides financières au Luxembourg](https://lux-guide.github.io/fiches/etudes.html): L'aide de l'État se demande chaque semestre sur MyGuichet, avec une date limite ferme. Une demande tardive est refusée.
+- [Se séparer ou divorcer au Luxembourg](https://lux-guide.github.io/fiches/separation.html): Deux formes de divorce, un avocat presque toujours nécessaire, et des mesures provisoires possibles dès le début.
+- [Après le décès d'un proche au Luxembourg](https://lux-guide.github.io/fiches/deces.html): Ce qui se fait dans les premiers jours, qui prévenir ensuite, et les aides qu'il faut demander.
+
+## Finances
+
+- [Banque et moyens de paiement au Luxembourg](https://lux-guide.github.io/fiches/banque.html): Un compte local n'est pas obligatoire, mais il débloque la garantie locative et l'identité numérique.
+- [Salaire, coût de la vie et indexation au Luxembourg](https://lux-guide.github.io/fiches/cout-vie.html): Des salaires élevés, un logement cher, et une indexation automatique qui n'existe pas ailleurs.
+- [Ce qui change au 1er janvier 2027 au Luxembourg](https://lux-guide.github.io/fiches/changements-2027.html): Salaire minimum, impôt, crédits d'impôt, allocations familiales, complément de vie chère : les montants d'avant et d'après, sur les lois publiées.
+- [Quand l'argent manque au Luxembourg](https://lux-guide.github.io/fiches/coup-dur.html): Loyer en retard, dettes, pension alimentaire impayée : à qui s'adresser, et quelles aides existent.
+
+## Mobilité
+
+- [Permis de conduire au Luxembourg](https://lux-guide.github.io/fiches/permis.html): Un permis européen est reconnu tant qu'il est valide, et l'enregistrer est facultatif et gratuit. Un permis d'un autre pays se transcrit dans les douze mois.
+- [Immatriculer son véhicule au Luxembourg](https://lux-guide.github.io/fiches/vehicule.html): Un ordre imposé, une pièce à obtenir à chaque étape, et six mois après la déclaration d'arrivée pour tout boucler.
+- [Assurer son véhicule au Luxembourg](https://lux-guide.github.io/fiches/assurance-auto.html): Obligatoire avant de rouler, et le relevé d'informations de votre ancien assureur vaut de l'argent.
+- [Transports publics gratuits au Luxembourg](https://lux-guide.github.io/fiches/transport.html): Gratuits dans tout le pays depuis mars 2020, mais une desserte très inégale selon les communes.
