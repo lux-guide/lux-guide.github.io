@@ -1213,6 +1213,7 @@ window.KB = {
       tags: ["violence", "violence conjugale", "violence domestique", "victime", "agression", "viol", "harcèlement", "coups"],
       corps: [
         "En danger tout de suite, appelez la police au 113.",
+        "Si quelqu'un regarde votre téléphone ou votre ordinateur, ouvrez cette page en navigation privée, ou effacez-la ensuite de l'historique du navigateur.",
         { h: "Parler à quelqu'un, jour et nuit" },
         "Le 20 60 10 60 est la ligne nationale pour les victimes de toutes les violences. Elle répond 24 heures sur 24, 7 jours sur 7, aux victimes et à leur entourage.",
         { h: "Se faire accueillir" },

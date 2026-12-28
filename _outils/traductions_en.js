@@ -1,4 +1,4 @@
-// Les dix fiches en anglais, publiées dans en/ par _outils/pages.js.
+// Les fiches en anglais, publiées dans en/ par _outils/pages.js.
 //
 // Le texte français fait foi. « empreinte » est celle du français au moment de la
 // traduction : dès que la fiche française bouge, pages.js échoue en nommant la fiche.
@@ -270,5 +270,79 @@ module.exports = {
     ],
     sources: ["Guichet.lu, selling a vehicle registered in Luxembourg", "Guichet.lu, registering a vehicle when you move", "SNCA, used vehicle registered in the EU", "Customs, issuing the 705 sticker", "Customs, new address in the north", "Guichet.lu, VAT on a vehicle bought in the EU", "Customs, questions about vehicles", "Guichet.lu, buying a vehicle registered in Luxembourg", "Guichet.lu, vehicle conformity", "Guichet.lu, roadworthiness test", "SNCT, price of the roadworthiness test", "Service-Public.gouv.fr, selling your vehicle", "France, declaring the transfer of a vehicle", "France, transfer certificate Cerfa 15776", "Belgium, exporting a vehicle", "Belgium, Car-Pass", "Germany, export plate, Berlin service"],
     empreinte: "2253f14125d3"
+  },
+  violences: {
+    fichier: "violence-help", titre: "Violence: getting help", seo: "Violence at home or elsewhere: who to call in Luxembourg", theme: "When things go wrong",
+    resume: "A helpline open day and night, a support centre, and what the police can do.",
+    corps: [
+      "In immediate danger, call the police on 113.",
+      "If someone checks your phone or computer, open this page in a private window, or delete it from the browser history afterwards.",
+      { h: "Talk to someone, day or night" },
+      "20 60 10 60 is the national helpline for victims of all forms of violence. It answers 24 hours a day, 7 days a week, for victims and the people around them.",
+      { h: "Go somewhere safe for help" },
+      "The national centre for victims of violence (Centre national pour victimes de violences) has been open day and night since May 2026, at 3A, Val Sainte-Croix in Luxembourg City. It receives everyone, whatever their age or gender. It offers medical, psychological and legal help, and the police if you ask for them. Free legal consultations are held there every week.",
+      { h: "Leaving or keeping the home" },
+      "With the public prosecutor's agreement, the police can remove the violent person from the home. In a divorce, the court can also decide at any time who keeps the home and where the children live.",
+      "If you cannot afford a lawyer, legal aid (assistance judiciaire) can pay for one. When the case is against your spouse, their income is not counted."
+    ],
+    aRetenir: ["Immediate danger: 113.", "Helpline, day and night: 20 60 10 60.", "Support centre, day and night: Centre national pour victimes de violences, in Luxembourg City."],
+    faq: [["I am facing violence at home. Who can I call?", "In danger, the police on 113. To talk and get guidance, 20 60 10 60 answers day and night, for victims and the people around them. The national centre for victims of violence, in Luxembourg City, is also open day and night."]],
+    sources: ["Government, national centre for victims of violence, 4 May 2026", "Government, domestic violence: phone numbers, 2020", "Government, 2025 report on violence (PDF)", "Guichet.lu, legal aid"],
+    empreinte: "3ea115f297ef"
+  },
+  probleme_travail: {
+    fichier: "problem-at-work", titre: "A problem at work", seo: "Harassment, pregnancy, accident, Sunday work: your rights at work in Luxembourg", theme: "When things go wrong",
+    resume: "Harassment, pregnancy, accident, Sunday work, missing payslip: your rights and who to talk to.",
+    corps: [
+      "Keep a written record of everything, with dates. Your first support is the staff delegation (délégation du personnel), then the labour inspectorate (Inspection du travail et des mines, ITM).",
+      { h: "Bullying at work" },
+      "This means behaviour which, by being repeated, harms your dignity or your health. Tell the employer in writing: they must stop it at once, and the measures must not be at your expense. If they do nothing, you or the staff delegation can turn to the ITM.",
+      "A dismissal in retaliation is void. You have 15 days to ask the president of the labour court to declare it so.",
+      { h: "Pregnant" },
+      "The employer may not dismiss you from the moment a doctor has confirmed the pregnancy until twelve weeks after the birth. If the letter arrives before that confirmation, you have eight days to send a certificate by registered letter. You then have 15 days to ask the labour court to cancel the dismissal.",
+      { h: "Accident at work or on the way" },
+      "Tell the employer straight away. They are the one who reports the accident to the accident insurance (Association d'assurance accident). If they do not, you can file a claim with it yourself, within a year. The normal route between home and work is covered, including the detour to drop off a child or for regular car sharing. This also applies to a cross-border worker insured in Luxembourg.",
+      { h: "Sunday work" },
+      "Every hour worked on a Sunday is paid 70% more. You also get time off: a full day if you worked more than four hours, otherwise half a day. Exception: in hotels, restaurants and cafés, and in farming, the law replaces the extra pay with two more days of leave, from twenty Sundays worked in the year. Your collective agreement may be more generous.",
+      { h: "No payslip" },
+      "Every month the employer must give you an exact, detailed statement: hours, rates and amounts. At the end of the contract, they have five days to hand over the last one and pay what is still owed."
+    ],
+    aRetenir: ["Pregnant and dismissed: 8 days to send the certificate, 15 days to go to court.", "Accident, even on the way to work: tell the employer straight away.", "Sundays: 70% more and time off, except in hotels, restaurants and farming."],
+    faq: [
+      ["Am I protected against dismissal if I am pregnant?", "Yes, from the moment a doctor has confirmed the pregnancy until twelve weeks after the birth. If the letter arrived before that, send a certificate by registered letter within eight days. You then have 15 days to ask the labour court to cancel the dismissal."],
+      ["What should I do after an accident at work or on the way there?", "Tell your employer straight away: they report the accident to the accident insurance (Association d'assurance accident). If they do not, you can file a claim yourself within a year. The normal route between home and work is covered, for cross-border workers too."],
+      ["How much am I paid if I work on a Sunday?", "70% more for each hour. You also get time off: a day if you worked more than four hours, otherwise half a day. In hotels, restaurants, cafés and farming it works differently: two more days of leave, from twenty Sundays in the year."],
+      ["I am being bullied at work. What can I do?", "Write down the facts and dates, and tell the employer in writing: they must stop the bullying immediately. Talk to the staff delegation. If nothing changes, turn to the labour inspectorate (ITM)."],
+      ["My employer does not give me a payslip", "The law requires them to give you a detailed statement every month: hours, rates and amounts. Ask for it in writing. If they refuse, contact the labour inspectorate (ITM)."]
+    ],
+    sources: ["Legilux, Labour Code, articles L. 125-7, L. 231-6, L. 231-7, L. 246-2 to L. 246-7 and L. 337-1", "Guichet.lu, reporting an accident at work or on the way to work", "Guichet.lu, legal aid"],
+    empreinte: "863aa350c96c"
+  },
+  probleme_logement: {
+    fichier: "problem-with-my-home", titre: "A problem with my home", seo: "Repairs, mould, sale, end of lease: tenants' rights in Luxembourg", theme: "When things go wrong",
+    resume: "Repairs refused, mould, home put up for sale, end of lease, subletting: what the law says for tenants.",
+    corps: [
+      "You rent, and something is wrong. The law protects tenants fairly well, as long as you put things in writing and keep paying the rent: failing to meet your obligations can end the lease.",
+      { h: "Repairs, damp, heating" },
+      "The landlord must hand over a home in good condition and carry out all necessary repairs during the lease. Only minor everyday upkeep is yours. They are also liable for defects that prevent you from using the home, even if they did not know about them.",
+      "Take photos, then send a registered letter with a clear deadline. If nothing happens, the justice of the peace (juge de paix) for the place where the home is located can decide. If urgent works last more than forty days, the rent is reduced in proportion.",
+      { h: "The home is sold" },
+      "The sale does not end your lease. The new owner can only ask you to leave if they, or a close relative, want to live there. They must write to you by registered letter within three months of the purchase, with six months' notice. You can ask the justice of the peace to extend it, with departure no later than twelve months after the letter.",
+      { h: "The lease comes to an end" },
+      "You do not have to leave. The lease continues by itself, with no time limit. The landlord can only end it to live there themselves or house a close relative, if you do not meet your obligations, or for another serious reason that they must prove.",
+      { h: "Subletting, sharing" },
+      "Subletting is allowed unless your lease forbids it, which is common: read it again. A formal flat share (colocation) needs the landlord's agreement and a written pact between the flatmates. All of them are jointly liable for the rent. Anyone leaving gives three months' notice and looks for a replacement."
+    ],
+    aRetenir: ["Write by registered letter, keep the evidence, keep paying the rent.", "Sale or end of the lease: you do not have to leave straight away.", "If you are stuck: the justice of the peace for the place where the home is located."],
+    faq: [
+      ["I am refused a home because of my origin. What can I do?", "It is forbidden: the law of 28 November 2006 also covers housing. Keep the adverts and messages. The centre for equal treatment (Centre pour l'égalité de traitement) informs and advises victims."],
+      ["My neighbour is noisy at night. What can I do?", "Talk to them first, then tell the landlord or the building manager (syndic). If it goes on, call the police while the noise is happening: disturbance at night is punished with a fine under the Criminal Code. Write down the dates and times. Your commune's rules may set further hours."],
+      ["The landlord refuses to do repairs. What can I do?", "The law requires them to do all necessary repairs, except minor upkeep. Send a registered letter with photos and a deadline. Keep paying the rent. If they do not act, go to the justice of the peace for the place where the home is located."],
+      ["My home has been sold. Do I have to leave?", "No, the sale does not end the lease. The new owner can only terminate it to live there themselves, or for a close relative. They must do so by registered letter within three months of the purchase, with six months' notice."],
+      ["My lease is coming to an end. Do I have to leave?", "No. It continues by itself, with no time limit. The landlord can only end it to live there themselves or house a close relative, if you do not meet your obligations, or for a serious reason that they prove."],
+      ["Can I sublet my home or a room?", "Yes, unless your lease forbids it, which is common. Read it again and ask for the landlord's agreement in writing."]
+    ],
+    sources: ["Legilux, law of 28 November 2006 on equal treatment", "Government, Centre for Equal Treatment", "Legilux, Criminal Code, article 561", "Legilux, law on residential leases, articles 2 to 2sexies, 12 and 19", "Legilux, Civil Code, articles 1717 to 1724", "Guichet.lu, legal aid"],
+    empreinte: "81201c7501d7"
   }
 };
