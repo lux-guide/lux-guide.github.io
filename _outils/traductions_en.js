@@ -489,5 +489,40 @@ module.exports = {
       ["Am I entitled to unemployment benefit if I resign?", "In principle, no. Full unemployment benefit is for people who lose their job against their will, and resignation or dismissal for serious misconduct generally rules it out. It is better to sign a new contract before leaving the old one."]],
     sources: ["ADEM, benefit while setting up a business", "ADEM, applying for full unemployment benefit as an employee", "Guichet.lu, full unemployment benefit for employees", "ADEM, cross-border workers"],
     empreinte: "ab0450009d39"
+  },
+  allocations: {
+    fichier: "child-benefit", titre: "Child benefit", seo: "Child benefit in Luxembourg: amounts for 2026 and 2027", theme: "Family",
+    resume: "Paid whatever your nationality, with a supplement by age and an automatic back-to-school allowance.",
+    corps: [
+      "Family benefits are paid by the Caisse pour l'avenir des enfants (CAE), the children's fund, for every child living in Luxembourg, whatever their nationality. Residence counts, not the passport, which makes it one of the easiest forms of help to get for a newcomer.",
+      "The basic amount is €315.04 a month per child, plus €23.81 from age six and €59.44 from age twelve, at the rates applying from 1 June 2026. Every August there is also a back-to-school allowance of €115 for a child from age six and €235 from age twelve, paid automatically, with no application.",
+      "These amounts apply until 31 December 2026. From 1 January 2027, the law of 10 November 2026 raises the basic amount and the supplement from age twelve. A child under six then gets €361.18 a month, a child aged six to eleven €384.99, and a child aged twelve or over €435.99. The August allowance goes up to €179.40 from age six and €333.19 from age twelve, and will now follow wage indexation.",
+      "Only the first application is up to you: apply to the fund, online through MyGuichet or by form. The amounts rise with each wage indexation, which is why a figure you read a year ago is no longer right."],
+    aRetenir: ["No nationality condition: only residence counts.", "The back-to-school allowance is automatic.", "Amounts rise with each wage indexation.", "€46.14 more per month and per child from 1 January 2027, €61.51 more from age twelve."],
+    faq: [
+      ["How much do you get when a child is born?", "€1,740.09, in 3 payments of €580.03. The required check-ups must be done during pregnancy, after the birth, and then for the child up to age 2. Apply for each payment within a year. A cross-border worker employed here may also be entitled, if her country does not pay the same benefit."],
+      ["How much is child benefit?", "€315.04 a month per child, plus €23.81 from age six and €59.44 from age twelve, at the rates applying from 1 June to 31 December 2026. From 1 January 2027, a child gets €361.18 a month under age six, €384.99 from six to eleven and €435.99 from age twelve. The back-to-school allowance, paid automatically in August, goes from €115 to €179.40, and from €235 to €333.19 from age twelve."]],
+    sources: ["Guichet.lu, birth allowance", "Children's fund (Caisse pour l'avenir des enfants)", "CAE, child benefit reform on 1 January 2027", "Legilux, law of 10 November 2026, family benefits"],
+    empreinte: "1a951456a6b7"
+  },
+  garde: {
+    fichier: "childcare", titre: "Childcare and childcare vouchers", seo: "Childcare in Luxembourg: State help, prices and how to register", theme: "Family",
+    resume: "State help that greatly reduces the cost of childcare, provided the nursery is approved.",
+    corps: [
+      "The childcare voucher (chèque-service accueil) subsidises hours of childcare with approved providers. It is for children under twelve and you get it from the commune where you live, so you must have declared your arrival first. Have the child's details and your proof of income ready. An EU citizen who works in Luxembourg without living here applies by post to the Caisse pour l'avenir des enfants. The hourly rate you still pay depends on the household income and on the child's place among the siblings. Some hours and meals are covered within set limits.",
+      "One check matters more than all others: make sure the nursery is approved (conventionnée). Not all private nurseries are, and the difference in cost is hundreds of euros a month.",
+      "A reform of the voucher, bill 8686, is being discussed. It was first planned for 1 January 2027, but was still in committee in Parliament on 24 December 2026. Until it is passed, the current rules apply.",
+      "Finally, join waiting lists very early, without waiting for a permanent home or a definite arrival date. In the most sought-after communes the wait is counted in months, sometimes longer for the youngest."],
+    aRetenir: ["Go through your commune, after registering there.", "Check that the provider is approved before you sign.", "Join waiting lists as early as possible."],
+    faq: [
+      ["Do you pay for care before and after school?", "No. In school weeks it is free for children who attend school, Monday to Friday from 7 am to 7 pm, in after-school centres (maisons relais). If the rate is above the State limit, you pay the difference. During holidays, you pay according to your income, with the childcare voucher."],
+      ["How much does the State pay towards nursery?", "Up to €7 an hour in a nursery and €5.40 with a childminder (assistant parental), for at most 60 hours a week. You pay the rest, depending on your income and number of children. Ask the nursery for the exact price before you sign, because it can charge more than this limit."],
+      ["I am a cross-border worker. Can I get the childcare voucher?", "Yes, if you work in Luxembourg, live in the European Union and receive Luxembourg child benefit for the child. You apply by post to the CAE, the children's fund. Renew it before it runs out, otherwise you pay the full rate."],
+      ["How do I employ a nanny or babysitter at home?", "Declare them within 8 days on MyGuichet, sign a written contract and pay at least the minimum wage. The CCSS, the contributions office, works out the contributions and tax for you. If your child is ill, the Krank Kanner Doheem service can send someone to your home: register before you need it."],
+      ["Can my parents look after my child and be paid?", "Looking after a grandchild without pay requires nothing. To look after children regularly for money, in your own home, you need approval as a childminder. This requires a qualification or sufficient studies, a good level in one of the country's languages, a criminal record certificate and a medical certificate."],
+      ["Who can look after my child before and after school?", "After-school centres, nurseries and childminders. The childcare voucher lowers the price with approved providers, for children under twelve. You apply at your commune. Register early: waiting lists are often counted in months."],
+      ["Is there help for nursery costs?", "Yes, the childcare voucher, which you get from your commune after registering. It subsidises hours of care with approved providers, and what you still pay depends on your income."]],
+    sources: ["Guichet.lu, approval as a childminder", "Guichet.lu, hiring household staff", "Guichet.lu, childcare at home", "Guichet.lu, 2026 rates (PDF)", "Guichet.lu, childcare centres", "Guichet.lu, childcare voucher", "Chamber of Deputies, file 8686, reform of the childcare voucher"],
+    empreinte: "7e1ffee6b322"
   }
 };
