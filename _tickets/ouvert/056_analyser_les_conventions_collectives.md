@@ -17,5 +17,5 @@ La page range seule dans « La date est passée » une convention dont le champ 
 
 - Sept métiers n'ont au Journal officiel récent que des avenants (électriciens, sanitaire et chauffage, machines agricoles, menuisiers, peintres, plafonneurs, toiture). Le texte de base date de 1993 à 2007 : ne pas le résumer sans savoir s'il s'applique encore.
 - Les majorations de nuit et les salaires de départ de neuf secteurs sont faits. Le préavis a été cherché : les textes reprennent la loi, rien à ajouter. À la prochaine indexation, changer `salaires.indice` dans `_outils/conventions.js`. Aux hôpitaux, la valeur du point peut monter chaque année par un protocole (`POINT_FHL`). Manque la grille de l'escale, de peu d'intérêt.
-- Quatre textes finissent le 31-12-2026 (assurances, autobus, banques, transports) et celui du bâtiment le 31-12-2025 : chercher la suite au Journal officiel.
+- Quatre textes finissent le 31-12-2026 (assurances, autobus, banques, transports) et celui du bâtiment le 31-12-2025 : chercher la suite au Journal officiel. Cherché le 28-12-2026 : rien de paru pour ces cinq textes. Revoir fin janvier 2027.
 - Les conventions d'une seule entreprise ne sont pas au Journal officiel. Elles sont déposées à l'Inspection du travail et des mines : voir si une liste est publique.
