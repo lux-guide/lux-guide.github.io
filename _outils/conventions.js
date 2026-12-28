@@ -11,6 +11,9 @@
 // le texte se dit « pas dans le texte » : une entreprise peut en verser une quand même.
 "use strict";
 var R = "https://legilux.public.lu/eli/etat/leg/rgd/", RIEN = "Pas dans le texte";
+// Hôpitaux : la valeur du point à l'indice 100, après les deux dernières hausses.
+var POINT_FHL = 2.4173333 * 1.015 * 1.0069;
+
 module.exports = {
   lu: "28 décembre 2026",
   secteurs: [
@@ -42,8 +45,8 @@ module.exports = {
       ["27 jours", "28 après 15 ans dans l'entreprise, 29 après 25 ans."],
       ["400 à 600 €", "Une gratification par an, selon le poste."],
       ["6 jours", "De congé pour chercher un emploi si vous êtes licencié, une fois inscrit comme demandeur d'emploi."]] },
-    { nom: "Hôpitaux", fin: "2027-12-31", dates: "2022 à 2024, prolongée jusqu'à fin 2027", u: R + "2022/10/25/a617/jo", cases: [
-      ["26 jours + 10", "6 jours fériés légaux et 4 jours d'usage deviennent des jours de congé libres. 2 jours de plus dès 50 ans, 3 dès 55 ans."],
+    { nom: "Hôpitaux", fin: "2027-12-31", dates: "2022 à 2024, renouvelée jusqu'à fin 2027", u: R + "2022/10/25/a617/jo", cases: [
+      ["26 jours + 10", "6 jours fériés légaux et 4 jours d'usage deviennent des jours de congé libres. 2 jours de plus dès 50 ans, 3 dès 55 ans. Une journée compte pour 8 heures depuis 2026."],
       ["13e mois", "Le salaire de base de décembre, après trois mois de travail dans l'année."],
       ["Chambre à un lit", "Si vous êtes hospitalisé dans votre établissement, sans supplément de séjour, selon la place."]] },
     { nom: "Nettoyage de bâtiments", fin: "2028-04-30", dates: "mai 2025 à avril 2028", u: R + "2025/10/16/a456/jo", cases: [
@@ -115,11 +118,21 @@ module.exports = {
   salaires: {
     indice: 992.24, depuis: "juin 2026", source: "https://ccss.public.lu/fr/parametres-sociaux.html",
     // [secteur, poste, montant du texte, indice du texte, 1 si c'est un salaire à l'heure]
+    // Soins et hôpitaux : points de la grille à l'ancienneté 0, fois la valeur
+    // du point. Aux hôpitaux, 2,4173333 en 2018, + 1,5 % au 1er janvier 2025
+    // (Mémorial A 544 de 2025) et + 0,69 % au 1er janvier 2026 (A 332 de 2026).
     postes: [
+      ["Aide, soins et secteur social", "aide-soignant", [167 * 2.41733], 100],
+      ["Aide, soins et secteur social", "éducateur diplômé", [210 * 2.41733], 100],
+      ["Aide, soins et secteur social", "infirmier", [237 * 2.41733], 100],
+      ["Aide, soins et secteur social", "assistant social, ergothérapeute, éducateur gradué", [321 * 2.41733], 100],
       ["Assurances", "selon le poste, groupes I à VI", [341.85, 592.92], 100],
       ["Autobus et autocars privés", "conducteur, première année", [3724.11], 944.43],
       ["Banques", "selon le poste, groupes A à D", [364, 595.9], 100],
       ["Bâtiment", "manœuvre, après six mois au plus", [16.0487], 944.43, 1],
+      ["Hôpitaux", "aide-soignant", [183 * POINT_FHL], 100],
+      ["Hôpitaux", "infirmier avec un BTS", [227 * POINT_FHL], 100],
+      ["Hôpitaux", "kinésithérapeute, ergothérapeute avec un bachelor", [278 * POINT_FHL], 100],
       ["Nettoyage de bâtiments", "nettoyage courant, sans formation", [16.2706], 944.43, 1],
       ["Pharmacies", "employé sans diplôme", [335.45], 100],
       ["Pharmacies", "pharmacien diplômé", [571.85], 100],
@@ -127,6 +140,11 @@ module.exports = {
     ]
   },
   // Trouvées dans le Journal officiel, pas encore lues en détail.
+  // Les accords qui changent un texte ci-dessus : à surveiller aussi.
+  accords: [
+    ["Hôpitaux, protocole 2025", R + "2025/12/10/a544/jo"],
+    ["Hôpitaux, protocole 2026", R + "2026/07/06/a332/jo"]
+  ],
   autres: [
     ["Électriciens", "avenants de 2016", R + "2016/07/23/n7/jo"],
     ["Installateurs sanitaires, chauffage et climatisation", "avenant de 2017", R + "2017/03/22/a413/jo"],
