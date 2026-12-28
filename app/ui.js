@@ -1507,7 +1507,7 @@
     ["Travail", ["emploi", "contrat_travail", "conges", "frontalier", "independant", "chomage", "pension"]],
     ["Impots", ["impots_classes", "declaration_impot", "deductions", "interets", "conseil_fiscal", "impatries"]],
     ["Finances", ["banque", "cout_vie", "coup_dur", "changements_2027"]],
-    ["Sante", ["matricule", "sante_pratique", "assurance_sante", "maladie"]],
+    ["Sante", ["matricule", "sante_pratique", "assurance_sante", "maladie", "handicap"]],
     ["Famille", ["couple", "conge_parental", "allocations", "garde", "ecole", "etudes", "separation", "deces"]],
     ["Mobilite", ["transport", "permis", "vehicule", "assurance_auto"]],
     ["Quotidien", ["langues", "telecom", "dechets", "animaux", "reclamation"]]
