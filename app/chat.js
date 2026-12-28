@@ -124,7 +124,7 @@ window.CHAT = (function () {
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
     [/\b(mere|pere|maman|papa) (celibataire|seule?|solo)\b|\bparents? seuls?\b|\bfamille monoparentale\b/g, "monoparental"],
-    [/\bcarte grise\b/g, "immatriculation"], [/\bcaution\b|\bgarantie bancaire\b|\bdepot de garantie\b/g, "garantie locative"],
+    [/\bfaire venir\b/g, "regroupement familial"], [/\bcarte grise\b/g, "immatriculation"], [/\bcaution\b|\bgarantie bancaire\b|\bdepot de garantie\b/g, "garantie locative"],
     [/\b(job|boulot|taf|poste|metier)\b/g, "emploi"], [/\b(patron|boss|chef|entreprise)\b/g, "employeur"], [/\b(proprio|proprietaire|loueur)s?\b/g, "bailleur"],
     [/\b(vire|viree|renvoye|renvoyee|licencie|licenciee)\b/g, "licenciement"], [/\bdemissionn\w+/g, "demission"],
     [/\b(femme|mari|epoux|epouse|compagne|compagnon)\b/g, "conjoint"], [/\b(fils|fille|gosses?|bebes?|gamins?)\b/g, "enfant"],
