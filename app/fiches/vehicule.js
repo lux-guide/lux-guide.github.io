@@ -190,6 +190,7 @@ window.FICHES.vehicule = {
   ],
 
   sources: [
+    { t: "Guichet.lu, vendre un véhicule immatriculé au Luxembourg (page lue le 28 décembre 2026)", u: "https://guichet.public.lu/fr/citoyens/transport/transports-individuels/vehicule-motorise/vendre-retirer-vehicule/vendre-vehicule-luxembourg.html" },
     { t: "Guichet.lu, immatriculer un véhicule lors d'un déménagement", u: "https://guichet.public.lu/fr/citoyens/transport/transports-individuels/vehicule-motorise/immatriculer-vehicule/vehicule-demenagement-transfrontalier.html" },
     { t: "SNCA, véhicule d'occasion immatriculé dans l'Union", u: "https://snca.public.lu/fr/vehicules/immatriculation/immatriculer-vehicule-occasion/vehicule-immatricule-eu.html" },
     { t: "Douanes, émission de la vignette 705", u: "https://douanes.public.lu/fr/vehicules/Emission_vignette_705.html" },
