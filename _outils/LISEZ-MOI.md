@@ -3,6 +3,18 @@
 Ce dossier commence par un tiret bas : GitHub Pages ne le publie pas. Il contient les scripts
 qui fabriquent des données du site, à relancer à la main quand leur source change.
 
+## Mettre en ligne : une fois par jour
+
+Un travail fini et testé va dans la branche `pre-prod`, qui ne met rien en ligne. Une fois par jour, le
+matin, tout ce qui attend part ensemble dans `main`, ce qui publie le site.
+
+- `bash _outils/publier.sh garder` : après chaque travail.
+- `bash _outils/publier.sh prod "Titre" corps.md` : une fois par jour, après les essais sur l'ensemble.
+- `bash _outils/publier.sh urgence "Titre" corps.md` : site cassé, chiffre faux qui peut tromper, ou demande
+  de l'utilisateur.
+
+Personne n'envoie directement dans `main`.
+
 ## Après toute modification d'une fiche ou d'une version
 
     node _outils/pages.js
