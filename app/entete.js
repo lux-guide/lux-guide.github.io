@@ -184,7 +184,7 @@
   h += '<details class="langues"><summary class="outil" title="Languages, idiomas, Sprachen, lingue" aria-label="Langues : English, português, Deutsch, italiano"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.7 3.9 5.7 3.9 9s-1.3 6.3-3.9 9c-2.6-2.7-3.9-5.7-3.9-9S9.4 5.7 12 3z"/></svg></summary><div>' +
     [["en", "English"], ["pt", "Português"], ["de", "Deutsch"], ["it", "Italiano"]].map(function (l) {
       var t = document.querySelector('link[rel="alternate"][hreflang="' + l[0] + '"]');
-      return '<a lang="' + l[0] + '" hreflang="' + l[0] + '" href="' + esc(racine + (t ? t.getAttribute("href").split("/").slice(-2).join("/") : l[0] + "/")) + '">' + l[1] + "</a>";
+      return '<a lang="' + l[0] + '" hreflang="' + l[0] + '" href="' + esc(racine + (t ? t.getAttribute("href").split("/").slice(-2).join("/") : l[0] + "/")) + '"><img class="drapeau" src="' + esc(racine) + "assets/drapeaux/" + l[0] + '.svg" alt="" width="20" height="15">' + l[1] + "</a>";
     }).join("") + "</div></details>";
   // La recherche universelle (app/palette.js, qui écoute ce bouton). Un bouton
   // sur toutes les pages : le raccourci clavier ne se devine pas, et un

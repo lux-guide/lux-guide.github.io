@@ -106,6 +106,8 @@ nav.tabs > a.entree { display: inline-flex; align-items: center; gap: 7px; }
 /* Le menu des langues, sur le site et sur les pages traduites */
 .langues { position: relative; flex: none; }
 .langues summary { list-style: none; cursor: pointer; }
+/* Un filet : le blanc du drapeau français ou italien se perdrait sur fond clair. */
+.drapeau { display: inline-block; width: 20px; height: 15px; margin-right: 8px; border-radius: 3px; vertical-align: -2px; box-shadow: 0 0 0 1px color-mix(in srgb, var(--text) 18%, transparent); }
 .langues summary::-webkit-details-marker { display: none; }
 .langues > div { position: absolute; right: 0; top: calc(100% + 8px); z-index: 60; min-width: 160px; padding: 6px; background: var(--surface); border: 1px solid var(--border-fort); border-radius: 12px; box-shadow: 0 12px 32px rgb(0 0 0 / .16); }
 .langues > div a { display: flex; align-items: center; min-height: 44px; padding: 0 12px; border-radius: 8px; color: var(--text); font-size: 15px; text-decoration: none; }
