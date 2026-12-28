@@ -98,7 +98,7 @@ function tete(o) {
     (o.en ? ENTETE_EN : '<header class="top" id="entete" data-racine="../"></header>\n<script src="../' + v("app/entete.js") + '"></script>\n\n');
 }
 var PIED = '\n<footer class="fp-pied"><p>Guide indépendant, sans lien avec l\'État luxembourgeois. Seules les pages officielles citées en source font foi.</p>\n' +
-  '<p><a href="../">Accueil</a> <a href="../questions/">Questions</a> <a href="../travail/">Travail</a> <a href="../fiches/">Toutes les fiches</a> <a href="../communes/">Toutes les communes</a> <a href="../salaire-net/">Du brut au net</a> <a href="../lettres/">Lettres prêtes</a> <a href="../echeances/">Mes échéances</a> <a href="../loyer-maximal/">Loyer maximal</a> <a href="../lois/">Les lois</a> <a href="../frontaliers/">Frontaliers</a> <a href="../actualites/">Ce qui change</a> <a href="../#donnees">Données publiques</a> <a href="#" data-cookies>Cookies</a></p></footer>\n\n' +
+  '<p><a href="../">Accueil</a> <a href="../questions/">Questions</a> <a href="../travail/">Travail</a> <a href="../restaurants/">Restaurants par plat</a> <a href="../fiches/">Toutes les fiches</a> <a href="../communes/">Toutes les communes</a> <a href="../salaire-net/">Du brut au net</a> <a href="../lettres/">Lettres prêtes</a> <a href="../echeances/">Mes échéances</a> <a href="../loyer-maximal/">Loyer maximal</a> <a href="../lois/">Les lois</a> <a href="../frontaliers/">Frontaliers</a> <a href="../actualites/">Ce qui change</a> <a href="../#donnees">Données publiques</a> <a href="#" data-cookies>Cookies</a></p></footer>\n\n' +
   '<script src="../' + v("app/palette.js") + '"></script>\n</body>\n</html>\n';
 
 function fil(etapes) {
@@ -723,6 +723,29 @@ function pageTravail() {
   } };
 }
 
+// ---------- Où manger ----------
+// Chercher un plat, pas un restaurant. La liste vient de _outils/restaurants.py (Luxembourg for Tourism, CC BY).
+// Aucun avis n'est copié : les sites d'avis ne le permettent pas, la page y mène.
+function pageRestaurants() {
+  var R = JSON.parse(lire("restaurants/restaurants.json")), L = R.restaurants, h = [], url = SITE + "restaurants/", titre = "Trouver un restaurant par plat";
+  var desc = L.length + " restaurants du Luxembourg à chercher par plat : sushis, pizza, grillades, cuisine luxembourgeoise ou portugaise, et ceux où les enfants peuvent jouer.";
+  function avec(e) { return L.filter(function (r) { return r.e.indexOf(e) !== -1; }); }
+  function dateFr(d) { return +d.slice(8) + " " + MOIS[+d.slice(5, 7) - 1] + " " + d.slice(0, 4); }
+  var villes = []; L.forEach(function (r) { if (r.v && villes.indexOf(r.v) === -1) villes.push(r.v); }); villes.sort(function (a, b) { return a.localeCompare(b, "fr"); });
+  h.push('<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> Restaurants</nav>\n<h1>' + titre + '</h1>\n' +
+    '<p class="chapo">Vous voulez une bonne bolognaise, pas juste « un bon restaurant ». Cherchez le plat, puis lisez ce que les clients disent de ce plat.</p>\n<div class="detail-corps">\n<div class="detail-texte qu-page re-page">');
+  h.push('<section id="plat"><form id="re-cherche" role="search" hidden><div class="re-champs"><label>Quel plat, quelle cuisine ?<input id="re-q" type="search" autocomplete="off" placeholder="sushis, bolognaise, brochettes"></label><label>Où ?<select id="re-ou"><option value="">Tout le pays</option>' +
+    villes.map(function (v) { return "<option>" + esc(v) + "</option>"; }).join("") + '</select></label></div><div class="re-idees">' + ["Pizza", "Sushis", "Brochettes", "Cuisine portugaise", "Végétarien", "Enfants", "Terrasse"].map(function (x) { return '<button type="button" data-q="' + x + '">' + x + "</button>"; }).join("") + '</div>\n<div id="re-res" aria-live="polite"></div></form></section>');
+  h.push('<section id="enfants"><h2>Où les enfants peuvent jouer</h2>\n<p>Ces restaurants écrivent eux-mêmes qu\'ils ont une aire ou un coin de jeux. Appelez avant : certains jeux sont dehors.</p>\n<ul>' + avec("Aire ou coin de jeux").map(function (r) { return "<li><b>" + esc(r.n) + "</b>, " + esc(r.v) + (r.s ? ' (<a href="' + esc(r.s) + '" target="_blank" rel="noopener">son site</a>)' : "") + "</li>"; }).join("") + '</ul>\n<p><a href="../#jeux">Toutes les aires de jeux couvertes et les parcs</a></p></section>');
+  h.push('<section id="avis"><h2>Bien lire les avis</h2>\n<ul><li><b>Cherchez le plat dans les avis</b>, pas la note. Un restaurant de sushis peut rater ses sushis et réussir ses brochettes.</li><li><b>Lisez les plus récents.</b> Un cuisinier qui part change tout.</li><li><b>Regardez les photos des clients</b> plus que celles du restaurant.</li><li><b>Lisez les avis moyens.</b> Ils expliquent souvent mieux que les très bons et les très mauvais.</li><li><b>Méfiez-vous des avis sans détail</b>, tous publiés à la même période.</li></ul></section>');
+  h.push('<section id="liste"><h2>D\'où vient cette liste</h2>\n<p>De la base publique de Luxembourg for Tourism, mise à jour le ' + dateFr(R.date) + " : " + L.length + " restaurants et cafés. Ce n'est pas la liste complète du pays, et le texte est écrit par les restaurants : c'est une présentation, pas un avis. Nous ne copions aucun avis d'un autre site et nous ne donnons pas de note. Vérifiez l'adresse et les horaires avant de partir.</p></section>");
+  h.push('</div>\n<aside class="detail-cote">\n<div class="bloc cle"><h2>Sur cette page</h2><a href="#plat">Chercher un plat</a><a href="#enfants">Où les enfants peuvent jouer</a><a href="#avis">Bien lire les avis</a><a href="#liste">D\'où vient cette liste</a></div>\n<div class="bloc"><h2>Source</h2><a href="https://data.public.lu/fr/datasets/base-de-donnees-nationale-des-attractions-touristiques-national-database-of-tourism-attractions/" target="_blank" rel="noopener">Base nationale du tourisme, Luxembourg for Tourism, licence CC BY</a></div>\n</aside>\n</div>\n</main>\n<script src="../app/restaurants.js?v=1" defer></script>\n');
+  var corps = h.join("\n");
+  return { fichier: "restaurants/index.html", corps: corps, rendre: function (date) {
+    return tete({ titre: "Restaurants au Luxembourg : chercher par plat, ou avec les enfants", desc: desc, url: url, type: "article", css: "restaurants.css?v=1", ld: graphe(titre, desc, url, date, [["Accueil", ""], ["Restaurants", "restaurants/"]]) }) + corps + PIED;
+  } };
+}
+
 // ---------- Le plan du site pour les assistants (llms.txt) ----------
 // Google dit ne pas s'en servir ; d'autres outils peuvent le lire. Il ne coûte rien, et il suit la base.
 function llms() {
@@ -730,7 +753,7 @@ function llms() {
   KB.fiches.forEach(function (f) { if (cats.indexOf(f.cat) === -1) cats.push(f.cat); });
   function l(nom, adr, desc) { return "- [" + nom + "](" + SITE + adr + ")" + (desc ? ": " + desc : ""); }
   return "# Vivre au Luxembourg\n\n> Guide indépendant et gratuit pour les nouveaux arrivants, les habitants et les frontaliers du Luxembourg. Chaque fiche cite les pages officielles lues, avec leur date. Seules ces pages officielles font foi.\n\n" +
-    "## L'essentiel\n\n" + [l("Questions fréquentes", "questions/", "réponses courtes, classées par ce que les gens demandent sur les forums"), l("Trouver du travail", "travail/", "métiers qui recrutent, concours européens de 2027, emplois de l'État"), l("Du brut au net", "salaire-net/", "salaires nets par classe d'impôt"), l("Loyers et trajets par commune", "communes/loyers-et-trajets.html"), l("Frontaliers", "frontaliers/", "impôt, télétravail, soins et allocations pour la France, la Belgique et l'Allemagne"), l("Lois comparées", "lois/comparer.html", "Luxembourg, France, Belgique"), l("Conventions collectives", "lois/conventions.html"), l("Ce qui change", "actualites/"), l("Sources officielles", "sources/"), l("Guides in English", "en/")].join("\n") + "\n\n" +
+    "## L'essentiel\n\n" + [l("Questions fréquentes", "questions/", "réponses courtes, classées par ce que les gens demandent sur les forums"), l("Trouver du travail", "travail/", "métiers qui recrutent, concours européens de 2027, emplois de l'État"), l("Restaurants par plat", "restaurants/", "chercher un plat, une cuisine ou un coin de jeux pour les enfants"), l("Du brut au net", "salaire-net/", "salaires nets par classe d'impôt"), l("Loyers et trajets par commune", "communes/loyers-et-trajets.html"), l("Frontaliers", "frontaliers/", "impôt, télétravail, soins et allocations pour la France, la Belgique et l'Allemagne"), l("Lois comparées", "lois/comparer.html", "Luxembourg, France, Belgique"), l("Conventions collectives", "lois/conventions.html"), l("Ce qui change", "actualites/"), l("Sources officielles", "sources/"), l("Guides in English", "en/")].join("\n") + "\n\n" +
     cats.map(function (c) { return "## " + cat(c) + "\n\n" + KB.fiches.filter(function (f) { return f.cat === c; }).map(function (f) { return l(titreSeo(f), "fiches/" + page(f), f.resume); }).join("\n"); }).join("\n\n") + "\n";
 }
 
@@ -746,7 +769,7 @@ function ecrire(f, s) {
   fs.writeFileSync(path.join(RACINE, f), s);
 }
 var plan = [["", null], ["prevoyance/", null], ["immatriculation/", null]];
-var pages = [sommaire()].concat(KB.fiches.map(fiche), [salaires(), sommaireCommunes(), tableauCommunes()], PORTRAITS.communes.map(commune), [pageLettres(), pageEcheances(), pageLoyer(), pageLois(), pageComparaison(), pageConventions(), pageActualites(), pageFrontaliers(), pageQuestions(), pageTravail(), pageSources(), sommaireEn()], Object.keys(EN).map(ficheEn));
+var pages = [sommaire()].concat(KB.fiches.map(fiche), [salaires(), sommaireCommunes(), tableauCommunes()], PORTRAITS.communes.map(commune), [pageLettres(), pageEcheances(), pageLoyer(), pageLois(), pageComparaison(), pageConventions(), pageActualites(), pageFrontaliers(), pageQuestions(), pageTravail(), pageRestaurants(), pageSources(), sommaireEn()], Object.keys(EN).map(ficheEn));
 pages.forEach(function (p) {
   var adr = p.fichier.replace(/index\.html$/, ""), meme = existant(p.fichier).indexOf(p.corps) !== -1;
   var date = (meme && dateDe(SITE + adr)) || jour;

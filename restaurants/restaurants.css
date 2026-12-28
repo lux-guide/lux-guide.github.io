@@ -1,0 +1,18 @@
+@import url("../questions/questions.css?v=1");
+.re-page small { font-weight: 500; color: var(--muted); }
+.re-page form { margin: 14px 0 34px; padding: 18px; border: 1px solid var(--border); border-radius: var(--r-m); background: var(--surface); }
+.re-champs { display: grid; grid-template-columns: 2fr 1fr; gap: 12px; }
+.re-page form label { display: block; font-weight: 600; }
+.re-page form input, .re-page form select { width: 100%; min-height: 48px; margin-top: 8px; font-size: 17px; }
+.re-idees { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; }
+.re-idees button { min-height: 40px; padding: 6px 14px; border: 1px solid var(--border); border-radius: 999px; background: var(--bg); color: var(--text); font: inherit; font-size: 15px; cursor: pointer; }
+.re-idees button:hover { border-color: var(--accent); }
+#re-res article { padding: 14px 0 0; margin-top: 14px; border-top: 1px solid var(--border); }
+#re-res h3 { margin: 0 0 4px; }
+#re-res p { margin: 0 0 8px; overflow-wrap: anywhere; }
+.re-mots { display: flex; flex-wrap: wrap; gap: 6px; }
+.re-mots span { padding: 2px 10px; border-radius: 999px; border: 1px solid var(--border); font-size: 13px; color: var(--muted); }
+.re-liens a, .re-ailleurs a { display: inline-block; padding: 4px 0; margin-right: 14px; font-weight: 600; }
+.re-ailleurs { margin-top: 10px !important; }
+@media (max-width: 560px) { .re-champs { grid-template-columns: 1fr; } }
+#re-res:not(:empty) { margin-top: 18px; }

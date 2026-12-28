@@ -171,3 +171,9 @@ Dans `_outils/forums.js`, `plus` donne les questions repliées d'un thème et `d
 - `python3 -I _outils/emploi.py` : une fois par mois, après la publication de l'ADEM (vers le 20). Refait les nombres par métier. Télécharge 290 Mo dans /tmp : effacer ces fichiers ensuite.
 - `_outils/travail.js` : le texte, le calendrier des concours et la liste des employeurs. Relire une fois par semaine la page des concours prévus et celle des concours ouverts d'EPSO. Une ligne dont la date est passée se cache seule.
 - Puis `node _outils/pages.js`.
+
+## La page Restaurants (restaurants/)
+
+- `python3 _outils/restaurants.py` : une fois par mois. Relit la base nationale du tourisme (Luxembourg for Tourism, CC BY) et réécrit `restaurants/restaurants.json`. Refuse d'écrire sous 300 restaurants. Puis `node _outils/pages.js`.
+- Un plat ou un critère de plus : une ligne dans `ETIQUETTES` (ce fichier) et les mots des gens dans `PROCHE` (`app/restaurants.js`), sous le même nom.
+- Aucun avis n'est copié. Voir le ticket 059.
