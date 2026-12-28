@@ -153,6 +153,7 @@ module.exports = {
       ["Can a furnished home cost much more?", "No, the extra is limited to 1.5% of the price of the furniture per month. For example, 10,000 € of furniture gives at most 150 € a month. Only invoices less than 10 years old count, and the amount must be written separately in the lease."],
       ["Can my landlord forbid a pet?", "Yes, if it is written in the lease. In that case, ignoring it can cost you your home. If the lease says nothing about it, the animal is generally accepted, as long as it does not disturb the neighbours."],
       ["Can I pay my rent in cash?", "We found no official rule that forbids it. But it is risky: without a record, you cannot prove that you paid. A bank transfer is better. If you pay in cash, ask every time for a dated and signed receipt, with the month and the amount. A landlord who refuses to give one is a bad sign."],
+      ["My tenant has stopped paying the rent, what can I do?", "Write by registered post, with the amount due and a date. Offer payment in instalments, and tell them about the social office of their municipality. If nothing changes after several months, ask the justice of the peace to order payment and end the lease. Do not enter their home, do not change the lock and do not cut anything off."],
       ["Can the landlord ask for several months of rent in advance?", "The law forbids making the lease depend on paying anything other than the rent. Only two things can be added: the deposit, two months' rent at most, and half of the agency fees if there is an agency. It says nothing precise about rent paid in advance: if in doubt, get advice before you pay. This is article 5 of the law on residential leases."],
       ["Is my rent too high under the law?", "A year's rent cannot exceed 5% of the capital the owner has invested, revalued and then reduced for wear. It is up to the owner to prove that amount. A page on this site, in French, does the calculation and explains how to challenge the rent."],
       ["The landlord will not return my deposit. What can I do?", "The first half is due within one month of handing back the keys, if the exit inventory matches and no rent is owed. After that, send a formal notice by registered post: a ready letter is available on the site, in French. If there is still no reply, the justice of the peace decides."],
@@ -160,7 +161,7 @@ module.exports = {
       ["Who pays the agency fees for a rental?", "The landlord and the tenant pay half each, since 1 August 2024."],
       ["How much deposit can a landlord ask for?", "Two months' rent at most since the reform of 1 August 2024, down from three. Agency fees are also split equally between landlord and tenant."]],
     sources: ["Logement.lu, questions about residential leases", "Guichet.lu, help with the rental deposit", "Logement.lu, rent subsidy", "Guichet.lu, rent subsidy", "Logement.lu, residential leases", "Guichet.lu, signing a lease", "Guichet.lu, inventory of fixtures", "Guichet.lu, disputes over the rent"],
-    empreinte: "c0b85cc28c67"
+    empreinte: "7580b22085a3"
   },
   impots_classes: {
     fichier: "tax-classes", titre: "Tax classes", seo: "Luxembourg tax classes 1, 1a and 2 explained", theme: "Money and tax",
