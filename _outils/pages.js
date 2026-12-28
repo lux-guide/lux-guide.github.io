@@ -1,6 +1,6 @@
 // Fabrique une page web par fiche (fiches/<id>.html), une par commune
 // (communes/<nom>.html), leurs deux sommaires, deux tableaux (salaire-net/ et
-// communes/loyers-et-trajets.html), dix fiches en anglais (en/), sitemap.xml et robots.txt.
+// communes/loyers-et-trajets.html), quatorze fiches en anglais (en/), sitemap.xml et robots.txt.
 //
 // Pourquoi : dans le guide, une fiche s'ouvre derrière un # (/#fiche/bail). Un
 // moteur de recherche ignore ce qui suit le # et ne voyait donc qu'une seule
@@ -109,12 +109,13 @@ function table(t) {
     t.lignes.map(function (l) { return rang(l, "td"); }).join("\n") + "\n</tbody></table></div>\n";
 }
 
+function appels(p) { return esc(p).replace(/\b113\b/g, '<a href="tel:113">113</a>').replace(/20 60 10 60/g, '<a href="tel:+35220601060">20 60 10 60</a>'); }
 function fiche(f) {
   var url = SITE + "fiches/" + page(f), outil = OUTILS[f.cat] || DEFAUT, h = [];
   h.push('<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> <a href="./">Fiches</a> <span aria-hidden="true">/</span> <a href="./#' + f.cat.toLowerCase() + '">' + esc(cat(f.cat)) + "</a>" + (EN[f.id] ? '<a class="fp-langue" lang="en" hreflang="en" href="../en/' + EN[f.id].fichier + '.html">Read in English</a>' : "") + "</nav>\n");
   h.push("<h1>" + esc(f.titre) + "</h1>\n" + '<div class="detail-corps">\n<article class="detail-texte">\n<p class="chapo">' + esc(f.resume) + "</p>\n");
   // Sur la fiche des violences, un numéro d'urgence s'appelle d'un doigt (même règle dans app/ui.js).
-  function para(p) { return f.id === "violences" ? esc(p).replace(/\b113\b/g, '<a href="tel:113">113</a>').replace(/20 60 10 60/g, '<a href="tel:+35220601060">20 60 10 60</a>') : esc(p); }
+  function para(p) { return f.id === "violences" ? appels(p) : esc(p); }
   (f.corps || []).forEach(function (p) { h.push(p && p.h ? "<h2>" + esc(p.h) + "</h2>\n" : "<p>" + para(p) + "</p>\n"); });
   (f.tableaux || []).forEach(function (t) { h.push(table(t)); });
   var qs = KB.faq.filter(function (q) { return q.fiche === f.id; });
@@ -379,7 +380,7 @@ function ficheEn(id) {
   var fich = "en/" + t.fichier + ".html", url = SITE + fich, h = [];
   h.push('<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Breadcrumb"><a href="./">All guides</a> <span aria-hidden="true">/</span> <span>' + esc(t.theme) + '</span><a class="fp-langue" lang="fr" hreflang="fr" href="../fiches/' + page(f) + '">Lire en français</a></nav>\n');
   h.push("<h1>" + esc(t.titre) + '</h1>\n<div class="detail-corps">\n<article class="detail-texte">\n<p class="chapo">' + esc(t.resume) + "</p>\n");
-  t.corps.forEach(function (p) { h.push(p.h ? "<h2>" + esc(p.h) + "</h2>\n" : p.l ? "<ul>" + p.l.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("\n") + "</ul>\n" : "<p>" + esc(p) + "</p>\n"); });
+  t.corps.forEach(function (p) { h.push(p.h ? "<h2>" + esc(p.h) + "</h2>\n" : p.l ? "<ul>" + p.l.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("\n") + "</ul>\n" : "<p>" + (id === "violences" ? appels(p) : esc(p)) + "</p>\n"); });
   h.push("<h2>" + (t.faq.length > 1 ? "Common questions" : "Common question") + "</h2>\n" + t.faq.map(function (q) { return "<h3>" + esc(q[0]) + "</h3>\n<p>" + esc(q[1]) + "</p>\n"; }).join(""));
   h.push('</article>\n<aside class="detail-cote">\n<div class="bloc cle"><h2>Key points</h2><ul>' + t.aRetenir.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul></div>\n");
   h.push('<div class="bloc"><h2>Official sources</h2>' + f.sources.map(function (s, i) { return lien(s.u, t.sources[i] + lue(s.t)); }).join("\n") + '<p class="hint">Most of these pages are in French.</p></div>\n');
@@ -396,8 +397,8 @@ function ficheEn(id) {
 function sommaireEn() {
   var ids = Object.keys(EN), themes = [];
   ids.forEach(function (id) { if (themes.indexOf(EN[id].theme) < 0) themes.push(EN[id].theme); });
-  var titre = "Moving to Luxembourg: eleven practical guides in English", desc = "Registering with your commune, renting a home, tax classes, schools, driving licence, car, healthcare: eleven practical guides to Luxembourg, each with its official sources.";
-  var h = '<main id="contenu" class="fp">\n<h1>Moving to Luxembourg</h1>\n<p class="lead">Eleven practical guides: what to do, in what order, by when. Each one cites its official sources.</p>\n' +
+  var titre = "Moving to Luxembourg: fourteen practical guides in English", desc = "Registering with your commune, renting a home, tax classes, schools, driving licence, car, healthcare: fourteen practical guides to Luxembourg, each with its official sources.";
+  var h = '<main id="contenu" class="fp">\n<h1>Moving to Luxembourg</h1>\n<p class="lead">Fourteen practical guides: what to do, in what order, by when. Each one cites its official sources.</p>\n' +
     themes.map(function (th) { return "<section><h2>" + esc(th) + '</h2>\n<ul class="fp-liste">\n' + ids.filter(function (id) { return EN[id].theme === th; }).map(function (id) {
       return '<li><a href="' + EN[id].fichier + '.html">' + esc(EN[id].titre) + "</a><p>" + esc(EN[id].resume) + "</p></li>"; }).join("\n") + "\n</ul></section>\n"; }).join("") +
     '<section><h2>Useful tools</h2>\n<p class="lead">The rest of the site is in French, but these tools are mostly figures and maps.</p>\n<ul class="fp-liste">\n' +

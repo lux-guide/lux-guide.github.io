@@ -1,4 +1,4 @@
-// Accueil, bloc « Par où commencer ? » : six situations, et pour chacune un
+// Accueil, bloc « Par où commencer ? » : sept situations, et pour chacune un
 // chemin de quelques étapes dans l'ordre.
 //
 // L'accueil présentait quatorze outils d'un coup. Qui arrive ne sait pas
@@ -80,7 +80,7 @@
       { panneau: "comparateur", titre: "Comparer mes contrats",
         texte: "Des contrats d'assurance habitation lus intégralement, sinistre par sinistre, clause citée, et des démonstrations sur l'auto, le mobile et l'électricité." }
     ] },
-    // Le rang dans cette liste est celui de #accueil/chemin/1 à 6 : une adresse
+    // Le rang dans cette liste est celui de #accueil/chemin/1 à 7 : une adresse
     // déjà copiée doit garder son sens, une situation nouvelle s'ajoute donc à
     // la fin. L'ordre affiché, lui, est dans AFFICHEES.
     { id: "frontalier", icone: "frontiere", phrase: "Je travaille ici et j'habite de l'autre côté", pas: [
@@ -109,9 +109,21 @@
       { panneau: "carte", titre: "Comparer les adresses repérées",
         texte: "Plusieurs adresses côte à côte : trajet, écoles, crèches, crues, bruit, et si la rue est animée ou calme.",
         aussi: { fiche: "lire_adresse" } }
+    ] },
+    { id: "probleme", icone: "bouee", phrase: "J'ai un problème et je cherche de l'aide", pas: [
+      { fiche: "violences", titre: "Violences : appeler tout de suite",
+        texte: "La police, la ligne d'écoute ouverte jour et nuit et le centre qui accueille les victimes. Les numéros s'appellent d'un doigt." },
+      { fiche: "probleme_logement", titre: "Un problème avec mon logement",
+        texte: "Réparations refusées, moisissure, logement vendu, fin de bail : ce que dit la loi au locataire." },
+      { fiche: "probleme_travail", titre: "Un problème au travail",
+        texte: "Harcèlement, licenciement enceinte, accident, fiche de salaire absente : les délais et à qui parler." },
+      { fiche: "coup_dur", titre: "Un problème d'argent",
+        texte: "Les aides et les services à qui s'adresser quand l'argent manque." },
+      { page: "lettres/", rubrique: "lettres", titre: "Écrire la bonne lettre",
+        texte: "Garantie, loyer, salaire impayé, facture : la lettre à compléter, avec son délai." }
     ] }
   ];
-  var AFFICHEES = ["arriver", "habiter", "demenager", "reste", "moins", "frontalier"];
+  var AFFICHEES = ["arriver", "habiter", "demenager", "reste", "moins", "frontalier", "probleme"];
 
   // Traits simples, dans le dessin des pictogrammes de l'en-tête.
   var ICONES = {
@@ -120,6 +132,7 @@
     maison: '<path d="M4 11.2 12 4.5l8 6.7"/><path d="M6.2 9.8V19.5h11.6V9.8"/><path d="M10.2 19.5v-5h3.6v5"/>',
     pieces: '<ellipse cx="12" cy="6.8" rx="6.5" ry="2.8"/><path d="M5.5 6.8v5.1c0 1.55 2.9 2.8 6.5 2.8s6.5-1.25 6.5-2.8V6.8"/><path d="M5.5 11.9V17c0 1.55 2.9 2.8 6.5 2.8s6.5-1.25 6.5-2.8v-5.1"/>',
     frontiere: '<path d="M12 3.5v3M12 10.5v3M12 17.5v3"/><path d="M4 9h13.5M14.5 6l3 3-3 3M20 15.5H6.5M9.5 12.5l-3 3 3 3"/>',
+    bouee: '<circle cx="12" cy="12" r="8.2"/><circle cx="12" cy="12" r="3.4"/><path d="m6.2 6.2 3.4 3.4M14.4 14.4l3.4 3.4M17.8 6.2l-3.4 3.4M9.6 14.4l-3.4 3.4"/>',
     ciseaux: '<path d="M19 5 5 19"/><circle cx="7" cy="7" r="2.4"/><circle cx="17" cy="17" r="2.4"/>'
   };
   var COCHE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5.5 12.5 4.2 4.2 8.8-9.4"/></svg>';
@@ -262,7 +275,12 @@
   }
 
   function garder() {
-    try { localStorage.setItem(CLE, JSON.stringify(etat)); } catch (e) { /* le choix tient le temps de la page */ }
+    // « J'ai un problème » ne laisse pas de trace : le téléphone d'une victime
+    // de violences est parfois lu par quelqu'un d'autre.
+    if (etat.s === "probleme") return;
+    var vus = {}, k;
+    for (k in etat.vus) if (!/violences/.test(k)) vus[k] = etat.vus[k];
+    try { localStorage.setItem(CLE, JSON.stringify({ s: etat.s, vus: vus })); } catch (e) { /* le choix tient le temps de la page */ }
   }
 
   // ---------- Les cibles ----------

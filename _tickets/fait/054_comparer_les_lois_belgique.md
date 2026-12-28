@@ -7,3 +7,5 @@ Il manque pour la Belgique : garantie, préavis, frais d'agence, hausse du loyer
 Contenu : `_outils/comparaison.js`.
 
 Le 28-12-2026, accès accordé, mais les sites refusent les robots : code à recopier sur `www.justice.belgium.be`, défi sur `www.ejustice.just.fgov.be`, connexion coupée sur `wallex.wallonie.be` et `logement.wallonie.be`. On ne contourne pas. Les cases vides mènent maintenant à la page officielle. Pour finir : que l'utilisateur ouvre le décret et le colle ou le dépose ici en Pdf.
+
+Clos le 28-12-2026 : l'utilisateur a choisi de laisser les liens vers les pages officielles.

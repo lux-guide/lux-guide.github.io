@@ -8,6 +8,8 @@
 (function () {
   var ID = "G-6Y9F82HR5N", CLE = "luxguide.mesure.v1", AN = 365 * 864e5;
   if (!ID || location.protocol === "file:") return;
+  // La page d'aide aux victimes de violences n'est jamais mesurée, même après un accord.
+  if (/\/(violences|violence-help)\.html$/.test(location.pathname)) return;
   var charge = false, bandeau = null, retour = null;
 
   function lire() {
