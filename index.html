@@ -140,7 +140,7 @@
     </section>
     <!-- Ici et non en fin de page : la carte se dessine avant que les outils,
          bien plus lourds, ne soient lus. -->
-    <script src="app/carte_accueil.js?v=1"></script>
+    <script src="app/carte_accueil.js?v=2"></script>
     <script src="app/accueil.js?v=1"></script>
     <div class="grid" id="accueil-resultats"></div>
 
@@ -1249,7 +1249,7 @@
 <script src="comparateur/contrats_kb.js?v=39"></script>
 <script src="comparateur/mrh_kb.js?v=39"></script>
 <script src="comparateur/offres_kb.js?v=39"></script>
-<script src="app/chat.js?v=45"></script>
+<script src="app/chat.js?v=46"></script>
 <script src="app/avantages.js?v=10"></script>
 <script src="app/droits.js?v=2"></script>
 <!-- Avant ui.js : ils ecoutent le plan que ui.js envoie des son premier calcul. -->
@@ -1261,7 +1261,7 @@
 <!-- Avant ui.js et hors du chargeur différé : le bloc « Par où commencer ? »
      est le deuxième écran de l'accueil, il doit être là au premier affichage. -->
 <script src="app/chemins.js?v=6"></script>
-<script src="app/ui.js?v=86"></script>
+<script src="app/ui.js?v=87"></script>
 <script src="app/carrousel.js?v=3"></script>
 <!-- Les modules d'onglet ne servent pas au premier affichage de l'accueil :
      ils arrivent juste après, dans l'ordre, sans retenir la page. Une adresse
@@ -1270,7 +1270,7 @@
      leur premier dessin. -->
 <script>
 (function () {
-  var M = ["app/selection.js?v=2", "app/itineraire.js?v=2", "app/lignes.js?v=12", "app/cartes.js?v=23", "app/jeux.js?v=7", "app/trajets.js?v=3", "app/trouver.js?v=9", "app/portrait.js?v=9", "app/budget.js?v=8", "app/donnees.js?v=6", "app/risques.js?v=4", "app/animation.js?v=2", "app/communaute.js?v=41", "app/dossier.js?v=5"];
+  var M = ["app/selection.js?v=2", "app/itineraire.js?v=2", "app/lignes.js?v=12", "app/cartes.js?v=24", "app/jeux.js?v=7", "app/trajets.js?v=3", "app/trouver.js?v=10", "app/portrait.js?v=10", "app/budget.js?v=9", "app/donnees.js?v=7", "app/risques.js?v=4", "app/animation.js?v=2", "app/communaute.js?v=41", "app/dossier.js?v=5"];
   function tout() {
     if (tout.fait) return; tout.fait = true;
     M.forEach(function (u) { var s = document.createElement("script"); s.src = u; s.async = false; document.body.appendChild(s); });
@@ -1284,6 +1284,6 @@
 })();
 </script>
 <!-- La recherche reste chargée d'emblée : son bouton et son raccourci doivent répondre à la première frappe. -->
-<script src="app/palette.js?v=34"></script>
+<script src="app/palette.js?v=35"></script>
 </body>
 </html>

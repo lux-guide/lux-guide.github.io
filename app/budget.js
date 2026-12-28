@@ -15,7 +15,7 @@
 //      par les mêmes fonctions calcul() et menage() que l'onglet Simulateur,
 //      avec les mêmes options : les deux écrans donnent donc le même chiffre.
 //   2. Le loyer proposé est le loyer moyen annoncé de la commune
-//      (cartes/communes_kb.js, indicateur loyer_appt), publié pour 35 communes
+//      (cartes/communes_kb.js, indicateur loyer_appt), publié pour 34 communes
 //      sur 100. Quand il manque, le panneau le dit et demande un loyer : rien
 //      n'est interpolé depuis les communes voisines.
 //   3. Les autres lignes partent vides. Seules deux valeurs sont préremplies,
@@ -27,7 +27,7 @@
   "use strict";
 
   var PANEL = "panel-budget";
-  var KB = "cartes/communes_kb.js?v=5";
+  var KB = "cartes/communes_kb.js?v=6";
   var STOCKAGE = "luxguide.budget.v1";
   var TITRE = "Mon budget au Luxembourg";
 

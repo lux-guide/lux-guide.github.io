@@ -25,7 +25,7 @@
   "use strict";
 
   var PANEL = "panel-cartes";
-  var KB = "cartes/communes_kb.js?v=5";
+  var KB = "cartes/communes_kb.js?v=6";
   // La base des communes frontalières est un second fichier, chargé seulement
   // si l'on passe de l'autre côté de la frontière : la plupart des visiteurs
   // ne l'ouvriront jamais, et elle pèse autant que le reste de la page.

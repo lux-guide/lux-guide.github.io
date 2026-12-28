@@ -26,7 +26,7 @@
   "use strict";
 
   var PANEL = "panel-portrait";
-  var KB = "cartes/communes_kb.js?v=5";
+  var KB = "cartes/communes_kb.js?v=6";
   var KB_ECOLES = "cartes/ecoles_kb.js?v=2";
   var KB_LIGNES = "lignes/lignes_kb.js?v=3";
   var KB_TRAFIC = "cartes/trafic_kb.js?v=1";

@@ -33,7 +33,7 @@
   // Les mêmes adresses, version comprise, que les modules qui lisent ces
   // bases : le navigateur ne les télécharge qu'une fois.
   var BASES = [
-    ["COMMUNES", "cartes/communes_kb.js?v=5", false],
+    ["COMMUNES", "cartes/communes_kb.js?v=6", false],
     ["ECOLES", "cartes/ecoles_kb.js?v=2", false],
     ["TRAFIC", "cartes/trafic_kb.js?v=1", false],
     ["CAMPUS", "cartes/campus_kb.js?v=1", true],
