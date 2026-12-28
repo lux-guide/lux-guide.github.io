@@ -1160,7 +1160,7 @@
   // Un visuel par categorie. Les photos sont dans assets/, sous licence libre.
   var VISUELS = {
     "Administratif": "assets/administratif.jpg",
-    "Logement": "assets/logement.jpg",
+    "Logement": "assets/logement.jpg?v=2",
     "Impots": "assets/finances.jpg",
     "Finances": "assets/travail.jpg",
     "Travail": "assets/travail.jpg",
