@@ -49,6 +49,30 @@
    "La garde avant et après l'école est-elle payante ?": "7888d772cd60",
    "Je suis frontalier, ai-je droit au chèque-service pour la crèche ?": "819e36eb293f",
    "Comment employer une nounou ou une baby-sitter à la maison ?": "2f35d00658bc"
+  },
+  "contrat_travail": {
+   "corps": "da455144cbe4",
+   "Mon employeur ne me paie pas mon salaire, que faire ?": "718278ad4133",
+   "Que risque-t-on à travailler au noir ?": "f1781e0c9169",
+   "Dans quelle langue doit être mon contrat de travail ?": "26f3fe347196",
+   "Comment sont payées les heures supplémentaires ?": "d241964d8e5c",
+   "Je veux changer de travail, comment démissionner ?": "9d4b1b042df0",
+   "Mon CDD se termine, que se passe-t-il ?": "0d8fa95deb2d"
+  },
+  "ecole": {
+   "corps": "e789d2d0969e",
+   "Mon enfant ne parle ni français ni luxembourgeois, comment se passe l'école ?": "bce4fc3ebc4f",
+   "Je ne comprends pas l'enseignant de mon enfant, qui peut traduire ?": "9239baee56cd",
+   "À quel âge l'école est-elle obligatoire ?": "6c1d7fb6e2fb",
+   "Mon ado arrive au Luxembourg, dans quelle classe ira-t-il ?": "2d9e9c35e399",
+   "Mon enfant est harcelé à l'école, que faire ?": "6885b609161c"
+  },
+  "impots_classes": {
+   "corps": "b7128ff7443e",
+   "C'est quoi la fiche de retenue d'impôt ?": "f3186acab231",
+   "Quelle classe d'impôt pour un parent seul ?": "15b01285f552",
+   "Pourquoi la déclaration se solde-t-elle souvent par un montant à payer ?": "d0d354479ec3",
+   "Un divorce ou un décès fait-il changer de classe d'impôt immédiatement ?": "4df1fa6d5a40"
   }
  },
  "de": {
@@ -101,6 +125,30 @@
    "La garde avant et après l'école est-elle payante ?": "7888d772cd60",
    "Je suis frontalier, ai-je droit au chèque-service pour la crèche ?": "819e36eb293f",
    "Comment employer une nounou ou une baby-sitter à la maison ?": "2f35d00658bc"
+  },
+  "contrat_travail": {
+   "corps": "da455144cbe4",
+   "Mon employeur ne me paie pas mon salaire, que faire ?": "718278ad4133",
+   "Que risque-t-on à travailler au noir ?": "f1781e0c9169",
+   "Dans quelle langue doit être mon contrat de travail ?": "26f3fe347196",
+   "Comment sont payées les heures supplémentaires ?": "d241964d8e5c",
+   "Je veux changer de travail, comment démissionner ?": "9d4b1b042df0",
+   "Mon CDD se termine, que se passe-t-il ?": "0d8fa95deb2d"
+  },
+  "ecole": {
+   "corps": "e789d2d0969e",
+   "Mon enfant ne parle ni français ni luxembourgeois, comment se passe l'école ?": "bce4fc3ebc4f",
+   "Quelle école choisir : publique, européenne ou privée ?": "03149b07aca2",
+   "À quel âge l'école est-elle obligatoire ?": "6c1d7fb6e2fb",
+   "Mon ado arrive au Luxembourg, dans quelle classe ira-t-il ?": "2d9e9c35e399",
+   "Mon enfant est harcelé à l'école, que faire ?": "6885b609161c"
+  },
+  "impots_classes": {
+   "corps": "b7128ff7443e",
+   "C'est quoi la fiche de retenue d'impôt ?": "f3186acab231",
+   "Quelle classe d'impôt pour un parent seul ?": "15b01285f552",
+   "Pourquoi la déclaration se solde-t-elle souvent par un montant à payer ?": "d0d354479ec3",
+   "Un divorce ou un décès fait-il changer de classe d'impôt immédiatement ?": "4df1fa6d5a40"
   }
  },
  "it": {
@@ -153,6 +201,30 @@
    "La garde avant et après l'école est-elle payante ?": "7888d772cd60",
    "Je suis frontalier, ai-je droit au chèque-service pour la crèche ?": "819e36eb293f",
    "Comment employer une nounou ou une baby-sitter à la maison ?": "2f35d00658bc"
+  },
+  "contrat_travail": {
+   "corps": "da455144cbe4",
+   "Mon employeur ne me paie pas mon salaire, que faire ?": "718278ad4133",
+   "Que risque-t-on à travailler au noir ?": "f1781e0c9169",
+   "Dans quelle langue doit être mon contrat de travail ?": "26f3fe347196",
+   "Comment sont payées les heures supplémentaires ?": "d241964d8e5c",
+   "Je veux changer de travail, comment démissionner ?": "9d4b1b042df0",
+   "Mon CDD se termine, que se passe-t-il ?": "0d8fa95deb2d"
+  },
+  "ecole": {
+   "corps": "e789d2d0969e",
+   "Mon enfant ne parle ni français ni luxembourgeois, comment se passe l'école ?": "bce4fc3ebc4f",
+   "Quelle école choisir : publique, européenne ou privée ?": "03149b07aca2",
+   "À quel âge l'école est-elle obligatoire ?": "6c1d7fb6e2fb",
+   "Mon ado arrive au Luxembourg, dans quelle classe ira-t-il ?": "2d9e9c35e399",
+   "Mon enfant est harcelé à l'école, que faire ?": "6885b609161c"
+  },
+  "impots_classes": {
+   "corps": "b7128ff7443e",
+   "C'est quoi la fiche de retenue d'impôt ?": "f3186acab231",
+   "Quelle classe d'impôt pour un parent seul ?": "15b01285f552",
+   "Pourquoi la déclaration se solde-t-elle souvent par un montant à payer ?": "d0d354479ec3",
+   "Un divorce ou un décès fait-il changer de classe d'impôt immédiatement ?": "4df1fa6d5a40"
   }
  }
 }
