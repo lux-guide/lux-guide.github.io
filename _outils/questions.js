@@ -41,6 +41,7 @@ var ATTENDU = {
   "Puis-je changer d'employeur avec mon titre de séjour ?": "titre_sejour",
   "Mon visa expire, que faire ?": "titre_sejour",
   "Mon diplôme est-il reconnu au Luxembourg ?": "emploi",
+  "Comparer la loi du Luxembourg et de la France": "contrat_travail",
   "Quel est le salaire d'un job d'été ?": "etudes",
   "Combien vais-je toucher de pension ?": "pension",
   "Toucher ma pension à l'étranger": "pension",

@@ -1,6 +1,6 @@
 # Sources à relire
 
-Écrit par `node _outils/sources.js`, passage du 2026-12-27. Ne pas modifier à la main.
+Écrit par `node _outils/sources.js`, passage du 2026-12-28. Ne pas modifier à la main.
 
 Marche à suivre : ouvrir la page, comparer avec chaque fiche citée, corriger la fiche et sa mention « page lue le », relancer `node _outils/pages.js`, puis `node _outils/sources.js --lu <morceau de l'adresse>`.
 
@@ -12,7 +12,7 @@ Rien.
 
 Rien.
 
-## Impossibles à vérifier d'ici (21)
+## Impossibles à vérifier d'ici (20)
 
 Le réseau de la session refuse ces sites : à ouvrir depuis un navigateur ordinaire.
 
@@ -73,9 +73,6 @@ Le réseau de la session refuse ces sites : à ouvrir depuis un navigateur ordin
 - [ ] Institut national des langues Luxembourg, site officiel
   https://www.inll.lu/
   Cité par : fiche/langues
-- [ ] France, contenu du relevé d'information, annexe à l'article A121-1
-  https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051155686
-  Cité par : fiche/assurance_auto
 - [ ] Médiateur de la consommation
   https://www.mediateurconsommation.lu/
   Cité par : fiche/reclamation

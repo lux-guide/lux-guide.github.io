@@ -528,7 +528,7 @@ function pageLois() {
   var total = Object.keys(I).reduce(function (n, k) { return n + I[k].articles; }, 0), n = Object.keys(I).length;
   function jour(d) { var x = d.split("-"); return (+x[2] === 1 ? "1er" : +x[2]) + " " + ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"][x[1] - 1] + " " + x[0]; }
   var desc = "Cherchez dans les lois du Luxembourg avec vos mots : bail, travail, séjour, nationalité, consommation. Le texte officiel, article par article, avec son lien.";
-  var corps = '<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> Chercher dans les lois</nav>\n<h1>Ce que dit la loi</h1>\n<p class="chapo">Écrivez votre question avec vos mots. Vous obtenez les articles eux-mêmes, en version à jour, sans résumé ni interprétation.</p>\n' +
+  var corps = '<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> Chercher dans les lois</nav>\n<h1>Ce que dit la loi</h1>\n<p class="chapo">Écrivez votre question avec vos mots. Vous obtenez les articles eux-mêmes, en version à jour, sans résumé ni interprétation. <a href="comparer.html">Comparer avec la France et la Belgique</a></p>\n' +
     '<div id="lois" hidden><form role="search"><input type="search" aria-label="Votre recherche" placeholder="Ex. rendre la garantie locative" autocomplete="off" enterkeyhint="search"><select aria-label="Dans quelles lois"><option value="">Toutes les lois</option>' +
     themes.map(function (t) { var l = Object.keys(I).filter(function (k) { return I[k].theme === t; }); return '<optgroup label="' + esc(t) + '">' + (l.length > 1 ? '<option value="' + esc(t) + '">Tout : ' + esc(t.toLowerCase()) + "</option>" : "") + l.map(function (k) { return '<option value="' + k + '">' + esc(I[k].nom) + "</option>"; }).join("") + "</optgroup>"; }).join("") +
     '</select><button type="submit" class="btn">Chercher</button></form>' +
@@ -539,7 +539,27 @@ function pageLois() {
     }).join("") +
     '<h3>À savoir</h3><p>Une loi se lit rarement seule : un règlement, une convention collective ou un juge peuvent la préciser. Pour un cas réel, demandez conseil. Ces textes ont une valeur d\'information : seul le Journal officiel fait foi. Le Code de la sécurité sociale et la loi sur l\'impôt n\'y sont pas encore.</p><p class="hint">Textes : ' + lien("https://data.public.lu/fr/datasets/legilux-journal-officiel-du-grand-duche-de-luxembourg-1/", "Legilux, Journal officiel du Grand-Duché de Luxembourg") + ", données ouvertes sous licence CC BY. Votre recherche se fait dans votre navigateur et n'est envoyée nulle part.</p></div>\n</main>\n<script src=\"../app/lois.js?v=1\"></script>\n";
   return { fichier: "lois/index.html", corps: corps, rendre: function () {
-    return tete({ titre: "Chercher dans les lois du Luxembourg : bail, travail, séjour", desc: desc, url: SITE + "lois/", type: "website", css: "lois.css?v=1", ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Chercher dans les lois", "lois/"]])] } }) + corps + PIED;
+    return tete({ titre: "Chercher dans les lois du Luxembourg : bail, travail, séjour", desc: desc, url: SITE + "lois/", type: "website", css: "lois.css?v=2", ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Chercher dans les lois", "lois/"]])] } }) + corps + PIED;
+  } };
+}
+
+// ---------- Les lois comparées ----------
+// Le contenu et ses sources sont dans _outils/comparaison.js.
+function pageComparaison() {
+  var C = require("./comparaison.js"), PAYS = ["Luxembourg", "France", "Belgique"];
+  var desc = "Durée du travail, congés, préavis, salaire minimum, garantie locative, nationalité : ce que dit la loi au Luxembourg, en France et en Belgique, avec les textes officiels.";
+  var corps = '<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> <a href="./">Ce que dit la loi</a> <span aria-hidden="true">/</span> Comparer</nav>\n<h1>Luxembourg, France, Belgique : qui dit quoi ?</h1>\n<p class="chapo">La même question, trois lois. Pour qui vient de l\'autre côté de la frontière, ou hésite à la traverser.</p>\n' +
+    C.groupes.map(function (g) {
+      return '<section class="lc"><h2>' + g[0] + '</h2><div class="lc-tete" aria-hidden="true"><span></span><div>' + PAYS.map(function (p) { return "<span>" + p + "</span>"; }).join("") + "</div></div>" + g[1].map(function (l) {
+        return '<div class="lc-l"><h3>' + esc(l[0]) + "</h3><dl>" + PAYS.map(function (p, i) {
+          var c = l[i + 1];
+          return "<div" + (i ? "" : ' class="lu"') + "><dt>" + p + "</dt><dd>" + (c ? "<b>" + esc(c[0]) + "</b> <span>" + esc(c[1]) + "</span> " + (/^http/.test(c[2]) ? lien(c[2], "Source") : '<a href="' + (c[2][0] === "#" ? "./" : "") + c[2] + '">' + (c[2][0] === "#" ? "Lire l'article" : "Voir la fiche") + "</a>") : "<span>Pas encore vérifié.</span>") + "</dd></div>";
+        }).join("") + "</dl></div>";
+      }).join("") + "</section>";
+    }).join("\n") +
+    '<div class="lo-liste"><h2>À lire avec prudence</h2><p>Ce tableau donne la règle générale. Une convention collective, un contrat ou une situation particulière peuvent la changer, souvent en mieux pour vous. En Belgique, le bail dépend de la région : cette partie sera ajoutée quand le texte wallon aura été lu.</p><p class="hint">Textes lus le ' + C.lu + ' sur Legilux, Service-Public.gouv.fr, le Code du travail numérique français et le SPF Emploi belge.</p><p><a href="./">Chercher dans les lois du Luxembourg</a><br><a href="../frontaliers/">Le guide des frontaliers</a></p></div>\n</main>\n';
+  return { fichier: "lois/comparer.html", corps: corps, rendre: function () {
+    return tete({ titre: "Travail et logement : Luxembourg, France et Belgique comparés", desc: desc, url: SITE + "lois/comparer.html", type: "article", css: "lois.css?v=2", ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Ce que dit la loi", "lois/"], ["Comparer", "lois/comparer.html"]])] } }) + corps + PIED;
   } };
 }
 
@@ -564,7 +584,7 @@ function pageFrontaliers() {
     if (s.liens) h.push("<p>" + s.liens.map(function (l) { return '<a href="' + l[0] + '">' + l[1] + "</a>"; }).join(" &nbsp; ") + "</p>");
     h.push("</section>");
   });
-  h.push('</div>\n<aside class="detail-cote">\n<div class="bloc cle"><h2>Vos outils</h2><a href="../#avantages"><b>À quoi ai-je droit</b></a><p class="hint">Choisissez «\u00a0De l\'autre côté de la frontière\u00a0».</p><a href="../#simulateur">Du brut au net</a><a href="../lettres/">Lettres prêtes à envoyer</a><a href="../actualites/">Ce qui change en ce moment</a></div>\n<div class="bloc"><h2>Sources officielles</h2>' +
+  h.push('</div>\n<aside class="detail-cote">\n<div class="bloc cle"><h2>Vos outils</h2><a href="../#avantages"><b>À quoi ai-je droit</b></a><p class="hint">Choisissez «\u00a0De l\'autre côté de la frontière\u00a0».</p><a href="../#simulateur">Du brut au net</a><a href="../lois/comparer.html">Les lois comparées : Luxembourg, France, Belgique</a><a href="../lettres/">Lettres prêtes à envoyer</a><a href="../actualites/">Ce qui change en ce moment</a></div>\n<div class="bloc"><h2>Sources officielles</h2>' +
     F.SOURCES.map(function (s) { return lien(s[1], s[0]); }).join("\n") + '<p class="hint">Pages lues le 27 décembre 2026. Pour les règles de votre pays, sa propre administration fait foi.</p></div>\n</aside>\n</div>\n</main>\n<script src="../app/frontaliers.js?v=1"></script>\n');
   var corps = h.join("");
   return { fichier: "frontaliers/index.html", corps: corps, rendre: function (date) {
@@ -584,7 +604,7 @@ function ecrire(f, s) {
   fs.writeFileSync(path.join(RACINE, f), s);
 }
 var plan = [["", null], ["prevoyance/", null], ["immatriculation/", null]];
-var pages = [sommaire()].concat(KB.fiches.map(fiche), [salaires(), sommaireCommunes(), tableauCommunes()], PORTRAITS.communes.map(commune), [pageLettres(), pageEcheances(), pageLoyer(), pageLois(), pageActualites(), pageFrontaliers(), pageSources(), sommaireEn()], Object.keys(EN).map(ficheEn));
+var pages = [sommaire()].concat(KB.fiches.map(fiche), [salaires(), sommaireCommunes(), tableauCommunes()], PORTRAITS.communes.map(commune), [pageLettres(), pageEcheances(), pageLoyer(), pageLois(), pageComparaison(), pageActualites(), pageFrontaliers(), pageSources(), sommaireEn()], Object.keys(EN).map(ficheEn));
 pages.forEach(function (p) {
   var adr = p.fichier.replace(/index\.html$/, ""), meme = existant(p.fichier).indexOf(p.corps) !== -1;
   var date = (meme && dateDe(SITE + adr)) || jour;

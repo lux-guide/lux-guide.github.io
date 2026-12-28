@@ -7,7 +7,7 @@
     "fiche/emploi"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "21d28a6a4c81",
    "modifiee": "2025-06-10"
   },
@@ -18,7 +18,7 @@
     "fiche/chomage"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "310a0bcc7e2c",
    "modifiee": "2026-10-23"
   },
@@ -29,7 +29,7 @@
     "fiche/chomage"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "d7b68646e2e8",
    "modifiee": "2026-02-02"
   },
@@ -40,7 +40,7 @@
     "fiche/emploi"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "eff1c4d8a0d1",
    "modifiee": "2025-10-19"
   },
@@ -51,7 +51,7 @@
     "fiche/emploi"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "94ef0ac59cc4",
    "modifiee": "2026-04-17"
   },
@@ -63,7 +63,7 @@
     "avantages/conge-parental"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "47fa06d42bf6"
   },
   "https://cae.public.lu/fr/actualites/2026/reform-alloc-fam.html": {
@@ -74,7 +74,7 @@
     "avantages/allocations"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "719319e8169e"
   },
   "https://cae.public.lu/fr/allocations.html": {
@@ -85,7 +85,7 @@
     "fiche/allocations"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "vide": true
   },
   "https://cae.public.lu/fr/allocations/allocation-pour-lavenir-des-enfants/montants.html": {
@@ -96,7 +96,7 @@
     "avantages/indexation"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "b53db96792c9"
   },
   "https://cae.public.lu/fr/allocations/frontalier/demande-prestation-a-introduire-pays-residence.html": {
@@ -106,7 +106,7 @@
     "frontaliers/"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "261b66c5f35e"
   },
   "https://cae.public.lu/fr/allocations/frontalier/paiement-complement-differentiel.html": {
@@ -116,7 +116,7 @@
     "frontaliers/"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "014ed6c6ee52"
   },
   "https://cae.public.lu/fr/allocations/frontalier/regles-de-priorite.html": {
@@ -126,7 +126,7 @@
     "frontaliers/"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "e5f87e7420fa"
   },
   "https://cae.public.lu/fr/conge-parental/calculateur--revenu-nouveau-conge-parental-.html": {
@@ -136,7 +136,7 @@
     "app/ui.js"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "a015e50d1c99"
   },
   "https://cae.public.lu/fr/conge-parental/informations-generales/montants.html": {
@@ -148,7 +148,7 @@
     "avantages/conge-parental"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "daf0ed5a5f6e"
   },
   "https://ccss.public.lu/fr.html": {
@@ -159,7 +159,7 @@
     "fiche/frontalier"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "35ce5bf5a456",
    "modifiee": "2026-12-11"
   },
@@ -170,7 +170,7 @@
     "frontaliers/"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "3a6a4effa027",
    "modifiee": "2025-08-13"
   },
@@ -181,7 +181,7 @@
     "frontaliers/"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "a9541008e66d",
    "modifiee": "2024-03-27"
   },
@@ -192,7 +192,7 @@
     "fiche/independant"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "2c82fca5893b",
    "modifiee": "2025-08-18"
   },
@@ -207,7 +207,7 @@
     "avantages/conge-parental"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "34c5d6c2101f",
    "modifiee": "2026-12-09"
   },
@@ -218,7 +218,7 @@
     "fiche/pension"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "88a9df63c7fa",
    "modifiee": "2026-02-25"
   },
@@ -229,7 +229,7 @@
     "fiche/pension"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "9afe3e45f44c",
    "modifiee": "2025-03-28"
   },
@@ -240,7 +240,7 @@
     "fiche/pension"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "280de6113b03",
    "modifiee": "2023-03-16"
   },
@@ -251,7 +251,7 @@
     "fiche/pension"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "a21e70ea5419",
    "modifiee": "2023-12-18"
   },
@@ -262,7 +262,7 @@
     "fiche/pension"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "vide": true
   },
   "https://cns.public.lu/dam-assets/publications/decompte-annuel/budget-amm-2027.pdf": {
@@ -273,7 +273,7 @@
     "fiche/changements_2027"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "e6a5f0abd668"
   },
   "https://cns.public.lu/fr.html": {
@@ -283,7 +283,7 @@
     "fiche/assurance_sante"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "9cc6d4ba9e3c",
    "modifiee": "2026-12-21"
   },
@@ -295,7 +295,7 @@
     "frontaliers/"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "4bfd55b7ad2f",
    "modifiee": "2026-11-25"
   },
@@ -306,9 +306,10 @@
     "fiche/maladie"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "a248bb627904",
-   "modifiee": "2026-11-04"
+   "modifiee": "2026-11-04",
+   "relue": "2026-12-28"
   },
   "https://cns.public.lu/fr/assure/droits-demarches/dossiers-thematiques/salaries-independants/indemnite-maladie-salaries.html": {
    "depuis": "2026-12-27",
@@ -317,7 +318,7 @@
     "fiche/maladie"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "7ac61d63c798",
    "modifiee": "2026-07-14"
   },
@@ -328,7 +329,7 @@
     "fiche/maladie"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "7f085b756ecb",
    "modifiee": "2026-07-14"
   },
@@ -339,9 +340,31 @@
     "fiche/matricule"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "327552897e07",
    "modifiee": "2026-12-01"
+  },
+  "https://code.travail.gouv.fr/code-du-travail/l1234-1": {
+   "depuis": "2026-12-28",
+   "titre": "Service-Public.gouv.fr, être licencié : le préavis",
+   "ou": [
+    "lois/comparer.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "empreinte": "fabec7ee499f",
+   "modifiee": "2008-05-01"
+  },
+  "https://code.travail.gouv.fr/code-du-travail/l3142-4": {
+   "depuis": "2026-12-28",
+   "titre": "Service-Public.gouv.fr, se marier : le congé",
+   "ou": [
+    "lois/comparer.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "empreinte": "037d31055fe4",
+   "modifiee": "2026-06-14"
   },
   "https://data.public.lu/fr/": {
    "depuis": "2026-12-27",
@@ -350,7 +373,7 @@
     "app/donnees.js"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "43a98d43ef6a"
   },
   "https://data.public.lu/fr/datasets/": {
@@ -360,7 +383,7 @@
     "app/donnees.js"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "vide": true,
    "instable": true
   },
@@ -371,7 +394,7 @@
     "app/donnees.js"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "5009e247834c",
    "modifiee": "2026-12-21",
    "instable": true,
@@ -385,7 +408,7 @@
     "app/risques.js"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "270b063b3bef",
    "modifiee": "2025-07-24",
    "precedente": "0a85d68e21f2",
@@ -400,8 +423,8 @@
     "app/risques.js"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
-   "empreinte": "a3ffaf520a2f",
+   "vueLe": "2026-12-28",
+   "empreinte": "89fc776f10ff",
    "modifiee": "2022-10-03",
    "precedente": "89fc776f10ff",
    "relue": "2026-12-27",
@@ -416,7 +439,7 @@
     "app/risques.js"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "10dfecc79f74",
    "modifiee": "2026-12-24",
    "instable": true,
@@ -430,7 +453,7 @@
     "app/risques.js"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "3eca9a31f64b",
    "modifiee": "2026-11-10",
    "precedente": "3eca9a31f64b",
@@ -444,8 +467,8 @@
     "app/risques.js"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
-   "empreinte": "c438a99a2c7d",
+   "vueLe": "2026-12-28",
+   "empreinte": "17951557276c",
    "modifiee": "2026-11-10",
    "precedente": "c438a99a2c7d",
    "relue": "2026-12-27",
@@ -459,7 +482,7 @@
     "app/risques.js"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "bad1405d8837",
    "modifiee": "2026-11-10",
    "instable": true,
@@ -472,7 +495,7 @@
     "app/donnees.js"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "d2b32e650b95",
    "modifiee": "2026-12-17",
    "instable": true,
@@ -486,8 +509,8 @@
     "app/donnees.js"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
-   "empreinte": "340672b296a2",
+   "vueLe": "2026-12-28",
+   "empreinte": "f84c9add7f1d",
    "modifiee": "2026-04-27",
    "instable": true,
    "precedente": "f84c9add7f1d"
@@ -499,7 +522,7 @@
     "app/donnees.js"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "eda02822af39",
    "modifiee": "2026-12-17",
    "precedente": "de8df643dab4",
@@ -513,7 +536,7 @@
     "fiche/vehicule"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "46ddebcc7670"
   },
   "https://douanes.public.lu/fr/support/faq/faq-vehicules.html": {
@@ -523,7 +546,7 @@
     "fiche/vehicule"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "176d8aa53485"
   },
   "https://douanes.public.lu/fr/vehicules/Emission_vignette_705.html": {
@@ -533,7 +556,7 @@
     "fiche/vehicule"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "2940f8f86681"
   },
   "https://elections.public.lu/fr/elections-communales.html": {
@@ -543,7 +566,7 @@
     "fiche/vote"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "e636043f2189"
   },
   "https://elections.public.lu/fr/systeme-electoral/legislatives-mode-emploi/conditions.html": {
@@ -553,8 +576,88 @@
     "fiche/vote"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "5a32b7f0371d"
+  },
+  "https://emploi.belgique.be/fr/themes/contrats-de-travail/execution-du-contrat-de-travail/la-periode-dessai": {
+   "depuis": "2026-12-28",
+   "titre": "SPF Emploi belge, période d'essai",
+   "ou": [
+    "lois/comparer.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "empreinte": "06d7023aeb70"
+  },
+  "https://emploi.belgique.be/fr/themes/contrats-de-travail/fin-du-contrat-de-travail/fin-du-contrat-duree-indeterminee-1": {
+   "depuis": "2026-12-28",
+   "titre": "SPF Emploi belge, démissionner : le préavis",
+   "ou": [
+    "lois/comparer.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "empreinte": "49556d8c6aa8"
+  },
+  "https://emploi.belgique.be/fr/themes/contrats-de-travail/fin-du-contrat-de-travail/fin-du-contrat-duree-indeterminee-11": {
+   "depuis": "2026-12-28",
+   "titre": "SPF Emploi belge, être licencié : le préavis",
+   "ou": [
+    "lois/comparer.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "empreinte": "b680982c08c2"
+  },
+  "https://emploi.belgique.be/fr/themes/contrats-de-travail/suspension-du-contrat-de-travail/causes-de-suspension-propres-au-5": {
+   "depuis": "2026-12-28",
+   "titre": "SPF Emploi belge, se marier : le congé",
+   "ou": [
+    "lois/comparer.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "empreinte": "857df5293ec9"
+  },
+  "https://emploi.belgique.be/fr/themes/international/detachement/conditions-de-travail-respecter-en-cas-de-detachement-en-0": {
+   "depuis": "2026-12-28",
+   "titre": "SPF Emploi belge, durée du travail",
+   "ou": [
+    "lois/comparer.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "empreinte": "c116139272ce"
+  },
+  "https://emploi.belgique.be/fr/themes/international/detachement/conditions-de-travail-respecter-en-cas-de-detachement-en-1": {
+   "depuis": "2026-12-28",
+   "titre": "SPF Emploi belge, salaire minimum brut par mois",
+   "ou": [
+    "lois/comparer.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "empreinte": "528e0a57e01b"
+  },
+  "https://emploi.belgique.be/fr/themes/international/detachement/conditions-de-travail-respecter-en-cas-de-detachement-en-3": {
+   "depuis": "2026-12-28",
+   "titre": "SPF Emploi belge, congés payés",
+   "ou": [
+    "lois/comparer.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "empreinte": "f3b2f93feb52"
+  },
+  "https://emploi.belgique.be/fr/themes/jours-feries-et-conges/conge-de-naissance": {
+   "depuis": "2026-12-28",
+   "titre": "SPF Emploi belge, naissance : le congé du père ou du second parent",
+   "ou": [
+    "lois/comparer.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "empreinte": "0fed1faf168d"
   },
   "https://environnement.public.lu/fr.html": {
    "depuis": "2026-12-27",
@@ -563,7 +666,7 @@
     "fiche/dechets"
    ],
    "code": -1,
-   "vueLe": "2026-12-27"
+   "vueLe": "2026-12-28"
   },
   "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A32021L2118": {
    "depuis": "2026-12-27",
@@ -572,7 +675,7 @@
     "fiche/assurance_auto"
    ],
    "code": -1,
-   "vueLe": "2026-12-27"
+   "vueLe": "2026-12-28"
   },
   "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32002L0049": {
    "depuis": "2026-12-27",
@@ -581,7 +684,7 @@
     "fiche/lire_adresse"
    ],
    "code": -1,
-   "vueLe": "2026-12-27"
+   "vueLe": "2026-12-28"
   },
   "https://europa.eu/youreurope/citizens/travel/carry/pets-and-other-animals/index_fr.htm": {
    "depuis": "2026-12-27",
@@ -590,7 +693,7 @@
     "fiche/animaux"
    ],
    "code": -1,
-   "vueLe": "2026-12-27"
+   "vueLe": "2026-12-28"
   },
   "https://fns.public.lu/fr/avc/calculateur.html": {
    "depuis": "2026-12-27",
@@ -599,7 +702,7 @@
     "app/ui.js"
    ],
    "code": -1,
-   "vueLe": "2026-12-27"
+   "vueLe": "2026-12-28"
   },
   "https://gouvernement.lu/dam-assets/images-documents/actualites/2026/06-juin/08-accord-tripartite/docs/accord-tripartite-final-juin-2026.pdf": {
    "depuis": "2026-12-27",
@@ -609,7 +712,7 @@
     "avantages/tva-3"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "578a52bce3e2"
   },
   "https://gouvernement.lu/dam-assets/images-documents/actualites/2026/10-octobre/29-suivi-tripartite/docs/avenant-accord-tripartite-29-oct-2026.pdf": {
@@ -619,7 +722,7 @@
     "fiche/energie"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "b97df89e728a"
   },
   "https://gouvernement.lu/fr/actualites/toutes_actualites/articles/2025/12-decembre/nouveautes-2026.html": {
@@ -629,7 +732,7 @@
     "avantages/prevoyance"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "5ba1337818db",
    "modifiee": "2026-01-07"
   },
@@ -640,7 +743,7 @@
     "fiche/achat"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "728a058af8c8",
    "modifiee": "2020-11-18"
   },
@@ -651,7 +754,7 @@
     "avantages/cheques-repas"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "a0eb98bea0c6",
    "modifiee": "2023-06-09"
   },
@@ -662,7 +765,7 @@
     "avantages/bellegen-akt"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "6bb30830a591",
    "modifiee": "2025-06-02"
   },
@@ -673,7 +776,7 @@
     "avantages/vie-chere"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "2ac62abbde35",
    "modifiee": "2026-02-27"
   },
@@ -684,7 +787,7 @@
     "app/emprunt_aides.js"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "8fa98f5da5ce",
    "modifiee": "2026-07-17"
   },
@@ -695,7 +798,7 @@
     "fiche/cout_vie"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "7a22cf5847c5",
    "modifiee": "2026-10-07"
   },
@@ -706,7 +809,7 @@
     "fiche/cout_vie"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "b577cf5718b6",
    "modifiee": "2026-10-22"
   },
@@ -717,7 +820,7 @@
     "fiche/impots_classes"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "5cedce5e1659",
    "modifiee": "2026-10-28"
   },
@@ -728,7 +831,7 @@
     "fiche/energie"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "cbadb97fba9f",
    "modifiee": "2026-11-11"
   },
@@ -739,7 +842,7 @@
     "actualites/silence-vaut-accord"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "1149faa9b9bb",
    "modifiee": "2026-12-16"
   },
@@ -752,7 +855,7 @@
     "actualites/energie-2027"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "2285913191f8",
    "modifiee": "2026-12-17"
   },
@@ -763,7 +866,7 @@
     "actualites/prix-logement"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "dceaad1550e9",
    "modifiee": "2026-12-17"
   },
@@ -776,7 +879,7 @@
     "actualites/bellegen-akt"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "a2ef0949a2df",
    "modifiee": "2026-12-17"
   },
@@ -787,7 +890,7 @@
     "actualites/hollerich"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "efe7399472cf",
    "modifiee": "2026-12-21"
   },
@@ -798,7 +901,7 @@
     "actualites/chomage-novembre"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "fc4996360477",
    "modifiee": "2026-12-21"
   },
@@ -809,7 +912,7 @@
     "actualites/urgences-fetes"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "1229270c1a76",
    "modifiee": "2026-12-21"
   },
@@ -820,7 +923,7 @@
     "actualites/pensions-2027"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "5d74d0113697",
    "modifiee": "2026-12-22"
   },
@@ -831,7 +934,7 @@
     "actualites/geoportail"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "19d6e886034c",
    "modifiee": "2026-12-23"
   },
@@ -842,7 +945,7 @@
     "app/emprunt_aides.js"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "26910ddce8f6"
   },
   "https://guichet.public.lu/dam-assets/catalogue-formulaires/logement-aides/remboursement-tva/remboursement-tva-fr.pdf": {
@@ -852,7 +955,7 @@
     "app/emprunt_aides.js"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "2b4c2dd56374"
   },
   "https://guichet.public.lu/dam-assets/catalogue-pdf/reglement-extrajudiciaire/liste-entites-qualifiees/liste-entites-qualifiees-reglement-extraordinaire-litiges-consommation-fr.pdf": {
@@ -862,7 +965,7 @@
     "fiche/reclamation"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "836ec2efd321"
   },
   "https://guichet.public.lu/fr/citoyens.html": {
@@ -875,7 +978,7 @@
     "app/ui.js"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "0f13a3507b4b",
    "modifiee": "2026-12-23"
   },
@@ -886,7 +989,7 @@
     "actualites/declaration-2025"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "4c275e8c84f6",
    "modifiee": "2026-12-15"
   },
@@ -897,7 +1000,7 @@
     "actualites/faux-messages"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "cee28ccfaa42",
    "modifiee": "2026-11-12"
   },
@@ -908,7 +1011,7 @@
     "actualites/pneus-hiver"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "fa8e3cc2c464",
    "modifiee": "2026-11-13"
   },
@@ -921,7 +1024,7 @@
     "echeances/bourse-ete"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "1949208c2ef2",
    "modifiee": "2026-07-29"
   },
@@ -932,7 +1035,7 @@
     "fiche/coup_dur"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "d67f02e21956",
    "modifiee": "2014-07-10"
   },
@@ -944,7 +1047,7 @@
     "avantages/vie-chere"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "9e107d2bf17a",
    "modifiee": "2026-06-04"
   },
@@ -955,7 +1058,7 @@
     "fiche/coup_dur"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "9427cbd5b95b",
    "modifiee": "2021-07-20"
   },
@@ -966,7 +1069,7 @@
     "fiche/coup_dur"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "7433f3b41594",
    "modifiee": "2026-07-07"
   },
@@ -977,7 +1080,7 @@
     "app/emprunt_aides.js"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "8781d97e7110",
    "modifiee": "2026-02-17"
   },
@@ -989,7 +1092,7 @@
     "app/emprunt_aides.js"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "25253be6e794",
    "modifiee": "2026-02-18"
   },
@@ -1003,9 +1106,11 @@
     "app/emprunt_aides.js"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
-   "empreinte": "2526572bcb80",
-   "modifiee": "2026-12-23"
+   "vueLe": "2026-12-28",
+   "empreinte": "aeebab935aaf",
+   "modifiee": "2026-12-23",
+   "precedente": "30bee51d92e3",
+   "relue": "2026-12-28"
   },
   "https://guichet.public.lu/fr/citoyens/aides/logement-construction/aides-indirectes/remboursement-tva-taux-reduit.html": {
    "depuis": "2026-12-27",
@@ -1016,7 +1121,7 @@
     "app/emprunt_aides.js"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "e6b9487a4ca7",
    "modifiee": "2025-11-10"
   },
@@ -1028,7 +1133,7 @@
     "app/emprunt_aides.js"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "0ecbce49995f",
    "modifiee": "2026-02-19"
   },
@@ -1039,7 +1144,7 @@
     "avantages/garantie-locative"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "a77214db4152",
    "modifiee": "2026-02-17"
   },
@@ -1050,7 +1155,7 @@
     "avantages/subvention-loyer"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "8c0837e498f6",
    "modifiee": "2026-02-19"
   },
@@ -1061,7 +1166,7 @@
     "fiche/energie"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "fea73cccfbde",
    "modifiee": "2026-08-11"
   },
@@ -1072,7 +1177,7 @@
     "avantages/klimabonus"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "983c445a6a70",
    "modifiee": "2026-08-10"
   },
@@ -1089,7 +1194,7 @@
     "echeances/carte-grise"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "e6c4a400dbbd",
    "modifiee": "2023-12-07"
   },
@@ -1100,7 +1205,7 @@
     "fiche/vote"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "f2aeb97b7fd3",
    "modifiee": "2023-12-11"
   },
@@ -1111,7 +1216,7 @@
     "fiche/nationalite"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "0aa30f99b4cc",
    "modifiee": "2025-10-15"
   },
@@ -1122,7 +1227,7 @@
     "fiche/nationalite"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "1d53cd55c5e6",
    "modifiee": "2022-03-21"
   },
@@ -1134,7 +1239,7 @@
     "fiche/papiers"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "efc44bcf44fe",
    "modifiee": "2026-11-30"
   },
@@ -1145,7 +1250,7 @@
     "fiche/papiers"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "c614c6e85827",
    "modifiee": "2021-06-01"
   },
@@ -1156,7 +1261,7 @@
     "fiche/papiers"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "b3e3e66211d7",
    "modifiee": "2026-05-11"
   },
@@ -1169,7 +1274,7 @@
     "echeances/chien-commune"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "18f1f3483db3",
    "modifiee": "2026-07-24"
   },
@@ -1180,7 +1285,7 @@
     "fiche/ecole"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "ab55c4fb5b99",
    "modifiee": "2026-05-28"
   },
@@ -1191,7 +1296,7 @@
     "fiche/emploi"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "53e15e993634",
    "modifiee": "2024-05-14"
   },
@@ -1202,7 +1307,7 @@
     "fiche/emploi"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "b25e1026cef5",
    "modifiee": "2026-02-20"
   },
@@ -1213,7 +1318,7 @@
     "echeances/allocation"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "37bedca4db24",
    "modifiee": "2025-11-27"
   },
@@ -1226,7 +1331,7 @@
     "frontaliers/"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "e0bc96a50b5f",
    "modifiee": "2024-02-08"
   },
@@ -1237,7 +1342,7 @@
     "echeances/declarer"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "58c6f718104e",
    "modifiee": "2022-01-27"
   },
@@ -1248,7 +1353,7 @@
     "fiche/couple"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "c57df10ba05f",
    "modifiee": "2026-02-17"
   },
@@ -1259,7 +1364,7 @@
     "fiche/couple"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "cf017c8b2e94",
    "modifiee": "2026-02-17"
   },
@@ -1270,7 +1375,7 @@
     "fiche/couple"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "3e035845c31a",
    "modifiee": "2026-04-22"
   },
@@ -1281,7 +1386,7 @@
     "fiche/separation"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "202b28e1f8f6",
    "modifiee": "2022-04-04"
   },
@@ -1292,7 +1397,7 @@
     "fiche/separation"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "327e761d688a",
    "modifiee": "2022-04-04"
   },
@@ -1303,7 +1408,7 @@
     "avantages/capitaux"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "2fa5b1396e7a",
    "modifiee": "2013-01-21"
   },
@@ -1314,7 +1419,7 @@
     "fiche/declaration_impot"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "b186cd3d5fff",
    "modifiee": "2026-04-07"
   },
@@ -1325,7 +1430,7 @@
     "fiche/conseil_fiscal"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "788ee289e9a3",
    "modifiee": "2021-03-09"
   },
@@ -1336,7 +1441,7 @@
     "fiche/conseil_fiscal"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "eedb8179b89b",
    "modifiee": "2025-01-17"
   },
@@ -1347,9 +1452,11 @@
     "fiche/couple"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
-   "empreinte": "0ef5006fc320",
-   "modifiee": "2019-10-22"
+   "vueLe": "2026-12-28",
+   "empreinte": "98dbaaf5eb7a",
+   "modifiee": "2019-10-22",
+   "precedente": "19ba7476b8b7",
+   "relue": "2026-12-28"
   },
   "https://guichet.public.lu/fr/citoyens/fiscalite/immobilier/depenses-deductibles/epargne-logement-resident.html": {
    "depuis": "2026-12-27",
@@ -1358,7 +1465,7 @@
     "fiche/conseil_fiscal"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "77889adf89f1",
    "modifiee": "2026-11-19"
   },
@@ -1369,7 +1476,7 @@
     "fiche/titre_sejour"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "7febad96b580",
    "modifiee": "2026-10-01"
   },
@@ -1380,7 +1487,7 @@
     "fiche/titre_sejour"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "2fca59aa904e",
    "modifiee": "2026-10-01"
   },
@@ -1391,7 +1498,7 @@
     "fiche/titre_sejour"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "3c87f67ecc36",
    "modifiee": "2026-12-07"
   },
@@ -1403,7 +1510,7 @@
     "avantages/impatries"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "ea40651190a5",
    "modifiee": "2026-10-01"
   },
@@ -1414,7 +1521,7 @@
     "fiche/titre_sejour"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "775cbb681039",
    "modifiee": "2026-10-01"
   },
@@ -1425,7 +1532,7 @@
     "fiche/titre_sejour"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "5ea19f119ce3",
    "modifiee": "2026-12-07"
   },
@@ -1436,7 +1543,7 @@
     "fiche/titre_sejour"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "e8233bcc3bb7",
    "modifiee": "2026-12-07"
   },
@@ -1447,9 +1554,11 @@
     "fiche/coup_dur"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
-   "empreinte": "02196a348194",
-   "modifiee": "2023-05-25"
+   "vueLe": "2026-12-28",
+   "empreinte": "d3dd63a0b161",
+   "modifiee": "2023-05-25",
+   "precedente": "dd4c291fa5bc",
+   "relue": "2026-12-28"
   },
   "https://guichet.public.lu/fr/citoyens/logement/location.html": {
    "depuis": "2026-12-27",
@@ -1458,7 +1567,7 @@
     "fiche/emmenagement"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "vide": true
   },
   "https://guichet.public.lu/fr/citoyens/logement/location/contrat-litige/conclure-contrat-bail-location.html": {
@@ -1469,7 +1578,7 @@
     "fiche/demenager"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "3fd031b32d07",
    "modifiee": "2025-06-26"
   },
@@ -1481,7 +1590,7 @@
     "fiche/demenager"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "49285893e9d0",
    "modifiee": "2025-06-19"
   },
@@ -1493,7 +1602,7 @@
     "lettres/contester-loyer"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "51d7e1c7e607",
    "modifiee": "2025-06-19"
   },
@@ -1508,7 +1617,7 @@
     "echeances/conge"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "cd2f2e1b07f2",
    "modifiee": "2025-08-26"
   },
@@ -1519,7 +1628,7 @@
     "app/ui.js"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "211d445577b5",
    "modifiee": "2026-01-05"
   },
@@ -1530,7 +1639,7 @@
     "app/ui.js"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "6ffcf43b8f19",
    "modifiee": "2026-06-09"
   },
@@ -1541,7 +1650,7 @@
     "app/ui.js"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "vide": true
   },
   "https://guichet.public.lu/fr/citoyens/outils/parametres-sociaux.html": {
@@ -1552,7 +1661,7 @@
     "app/ui.js"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "5cf9296f90cc",
    "modifiee": "2026-06-04"
   },
@@ -1563,7 +1672,7 @@
     "app/ui.js"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "vide": true
   },
   "https://guichet.public.lu/fr/citoyens/sante/aides-domicile/aides-personnes-agees-dependantes.html": {
@@ -1573,7 +1682,7 @@
     "fiche/sante_pratique"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "5dbd2f526304",
    "modifiee": "2012-09-04"
   },
@@ -1584,7 +1693,7 @@
     "fiche/deces"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "f86c7b210aea",
    "modifiee": "2013-02-01"
   },
@@ -1595,9 +1704,11 @@
     "fiche/deces"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
-   "empreinte": "68432c9cf4af",
-   "modifiee": "2019-04-09"
+   "vueLe": "2026-12-28",
+   "empreinte": "476f2b0afba9",
+   "modifiee": "2019-04-09",
+   "precedente": "a78d9b54c565",
+   "relue": "2026-12-28"
   },
   "https://guichet.public.lu/fr/citoyens/sante/fin-vie/deces/declaration-succession.html": {
    "depuis": "2026-12-27",
@@ -1606,9 +1717,11 @@
     "fiche/deces"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
-   "empreinte": "07b5381291ac",
-   "modifiee": "2019-11-06"
+   "vueLe": "2026-12-28",
+   "empreinte": "42873880f786",
+   "modifiee": "2019-11-06",
+   "precedente": "c2962e009878",
+   "relue": "2026-12-28"
   },
   "https://guichet.public.lu/fr/citoyens/sante/fin-vie/prestations-survivants/indemnite-funeraire.html": {
    "depuis": "2026-12-27",
@@ -1617,7 +1730,7 @@
     "fiche/deces"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "482e7537d9d5",
    "modifiee": "2026-06-03"
   },
@@ -1628,7 +1741,7 @@
     "fiche/deces"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "b264f1f40ebc",
    "modifiee": "2023-06-16"
   },
@@ -1639,7 +1752,7 @@
     "fiche/sante_pratique"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "vide": true
   },
   "https://guichet.public.lu/fr/citoyens/support/aide/myguichet.html": {
@@ -1649,7 +1762,7 @@
     "fiche/luxtrust"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "c30570f67d9b",
    "modifiee": "2024-04-24"
   },
@@ -1660,7 +1773,7 @@
     "fiche/luxtrust"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "b7be5872cd91",
    "modifiee": "2026-11-30"
   },
@@ -1673,7 +1786,7 @@
     "echeances/permis-fin"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "ac02cc92d1a0",
    "modifiee": "2026-11-16"
   },
@@ -1684,7 +1797,7 @@
     "fiche/vehicule"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "b7a05cf95aa9",
    "modifiee": "2021-08-16"
   },
@@ -1695,7 +1808,7 @@
     "fiche/vehicule"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "96f1fdaea4c4",
    "modifiee": "2026-04-16"
   },
@@ -1706,9 +1819,11 @@
     "fiche/vehicule"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
-   "empreinte": "9fca502b4f02",
-   "modifiee": "2026-10-22"
+   "vueLe": "2026-12-28",
+   "empreinte": "8a982392a65a",
+   "modifiee": "2026-10-22",
+   "precedente": "98696af92beb",
+   "relue": "2026-12-28"
   },
   "https://guichet.public.lu/fr/citoyens/transport/transports-individuels/vehicule-motorise/immatriculer-vehicule/payer-taxe-vehicule-ue.html": {
    "depuis": "2026-12-27",
@@ -1717,9 +1832,11 @@
     "fiche/vehicule"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
-   "empreinte": "57a11013d589",
-   "modifiee": "2023-07-18"
+   "vueLe": "2026-12-28",
+   "empreinte": "583ea827e102",
+   "modifiee": "2023-07-18",
+   "precedente": "72c4a3dd7c51",
+   "relue": "2026-12-28"
   },
   "https://guichet.public.lu/fr/citoyens/transport/transports-individuels/vehicule-motorise/immatriculer-vehicule/vehicule-demenagement-transfrontalier.html": {
    "depuis": "2026-12-27",
@@ -1729,7 +1846,7 @@
     "echeances/voiture"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "f1ce1600a791",
    "modifiee": "2026-04-16"
   },
@@ -1740,9 +1857,11 @@
     "fiche/quitter"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
-   "empreinte": "cda71149a510",
-   "modifiee": "2026-04-16"
+   "vueLe": "2026-12-28",
+   "empreinte": "aab7ad1b4f20",
+   "modifiee": "2026-04-16",
+   "precedente": "27eb91158ac5",
+   "relue": "2026-12-28"
   },
   "https://guichet.public.lu/fr/citoyens/travail.html": {
    "depuis": "2026-12-27",
@@ -1751,7 +1870,7 @@
     "fiche/frontalier"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "vide": true
   },
   "https://guichet.public.lu/fr/citoyens/travail/chomage/indemnites-chomage/residents/salarie.html": {
@@ -1762,7 +1881,7 @@
     "echeances/chomage"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "deb6e232fb43",
    "modifiee": "2026-12-07"
   },
@@ -1773,9 +1892,11 @@
     "fiche/etudes"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
-   "empreinte": "deef5fe5729e",
-   "modifiee": "2026-02-13"
+   "vueLe": "2026-12-28",
+   "empreinte": "7247f894c852",
+   "modifiee": "2026-02-13",
+   "precedente": "e3394847638d",
+   "relue": "2026-12-28"
   },
   "https://guichet.public.lu/fr/citoyens/travail/conditions-travail/duree-travail/paiement-heures-supplementaires.html": {
    "depuis": "2026-12-27",
@@ -1784,7 +1905,7 @@
     "avantages/heures-sup"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "0d0b7f8ada74",
    "modifiee": "2012-09-17"
   },
@@ -1795,9 +1916,11 @@
     "fiche/maladie"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
-   "empreinte": "057c88ea20fa",
-   "modifiee": "2023-04-03"
+   "vueLe": "2026-12-28",
+   "empreinte": "f4cc285202cd",
+   "modifiee": "2023-04-03",
+   "precedente": "2b0cb815ac6a",
+   "relue": "2026-12-28"
   },
   "https://guichet.public.lu/fr/citoyens/travail/conges-jours-feries/annuel/conge-legal-annuel.html": {
    "depuis": "2026-12-27",
@@ -1806,7 +1929,7 @@
     "fiche/conges"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "69e3848fffb7",
    "modifiee": "2019-04-26"
   },
@@ -1817,7 +1940,7 @@
     "fiche/deces"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "2d6aae8e459b",
    "modifiee": "2026-03-18"
   },
@@ -1828,7 +1951,7 @@
     "fiche/maladie"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "ccee8ff3d2dd",
    "modifiee": "2023-02-14"
   },
@@ -1841,7 +1964,7 @@
     "echeances/prenatal"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "c4b7fef28e59",
    "modifiee": "2022-10-06"
   },
@@ -1855,7 +1978,7 @@
     "echeances/second-conge"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "e47bf1fae1cd",
    "modifiee": "2023-03-06"
   },
@@ -1866,7 +1989,7 @@
     "lettres/certificat-travail"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "64a230d6a0ec",
    "modifiee": "2012-09-19"
   },
@@ -1877,7 +2000,7 @@
     "lettres/demission"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "642b597b77cb",
    "modifiee": "2020-04-01"
   },
@@ -1888,7 +2011,7 @@
     "fiche/contrat_travail"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "c9b4e7c21967",
    "modifiee": "2012-10-19"
   },
@@ -1900,7 +2023,7 @@
     "lettres/motifs-licenciement"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "5cdde0cf14bb",
    "modifiee": "2015-03-01"
   },
@@ -1913,7 +2036,7 @@
     "echeances/paternite"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "a59e88dda3e5",
    "modifiee": "2024-06-06"
   },
@@ -1924,9 +2047,11 @@
     "fiche/contrat_travail"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
-   "empreinte": "5a99aac2fb26",
-   "modifiee": "2020-04-01"
+   "vueLe": "2026-12-28",
+   "empreinte": "fa6f809025ff",
+   "modifiee": "2020-04-01",
+   "precedente": "24777567a275",
+   "relue": "2026-12-28"
   },
   "https://immatriculation.ants.gouv.fr/": {
    "depuis": "2026-12-27",
@@ -1935,7 +2060,7 @@
     "fiche/vehicule"
    ],
    "code": -1,
-   "vueLe": "2026-12-27"
+   "vueLe": "2026-12-28"
   },
   "https://impotsdirects.public.lu/dam-assets/fr/legislation/legi22/2022-04-27-lir-111bis-1-111ter-1-du-2742022.pdf": {
    "depuis": "2026-12-27",
@@ -1944,7 +2069,7 @@
     "app/donnees.js"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "47e01ceb07a1"
   },
   "https://impotsdirects.public.lu/fr/az.html": {
@@ -1954,7 +2079,7 @@
     "fiche/deductions"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "0a2575a57eed"
   },
   "https://impotsdirects.public.lu/fr/az/a/abat_extrapro.html": {
@@ -1964,7 +2089,7 @@
     "avantages/extra-pro"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "f2460dae9e55"
   },
   "https://impotsdirects.public.lu/fr/az/c/cim/cim2025.html": {
@@ -1974,7 +2099,7 @@
     "avantages/cim"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "e48db2782e4b"
   },
   "https://impotsdirects.public.lu/fr/az/c/class_resid.html": {
@@ -1984,7 +2109,7 @@
     "fiche/impots_classes"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "c0613ba2cd4e"
   },
   "https://impotsdirects.public.lu/fr/az/c/cotis-epargne-logement.html": {
@@ -1994,7 +2119,7 @@
     "avantages/epargne-logement"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "01d468383c7c"
   },
   "https://impotsdirects.public.lu/fr/az/c/cotis_prim.html": {
@@ -2004,7 +2129,7 @@
     "avantages/primes-assurance"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "a34c32510014"
   },
   "https://impotsdirects.public.lu/fr/az/c/credit-impot-salaries/cis2026.html": {
@@ -2015,7 +2140,7 @@
     "app/donnees.js"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "b2488f986b00"
   },
   "https://impotsdirects.public.lu/fr/az/d/delais/recours.html": {
@@ -2025,7 +2150,7 @@
     "fiche/declaration_impot"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "30310c4ef1b7"
   },
   "https://impotsdirects.public.lu/fr/az/d/deter_capit_mobil.html": {
@@ -2035,7 +2160,7 @@
     "avantages/capitaux"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "157d42bbb97c"
   },
   "https://impotsdirects.public.lu/fr/az/f/frais_salar.html": {
@@ -2045,7 +2170,7 @@
     "avantages/deplacement"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "ee3430b813ac"
   },
   "https://impotsdirects.public.lu/fr/az/h/habit_pers.html": {
@@ -2056,7 +2181,7 @@
     "avantages/interets"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "ddccb9dc1609"
   },
   "https://impotsdirects.public.lu/fr/az/i/inter_debit.html": {
@@ -2066,7 +2191,7 @@
     "app/emprunt_aides.js"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "02ea154077f2"
   },
   "https://impotsdirects.public.lu/fr/az/l/libera_dons.html": {
@@ -2076,7 +2201,7 @@
     "avantages/dons"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "9b62583cea95"
   },
   "https://impotsdirects.public.lu/fr/az/p/partenariat.html": {
@@ -2086,7 +2211,7 @@
     "fiche/couple"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "856e5e5f5949"
   },
   "https://impotsdirects.public.lu/fr/az/p/prevoyance_vieillesse.html": {
@@ -2097,7 +2222,7 @@
     "avantages/prevoyance"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "3725b99d6e90"
   },
   "https://impotsdirects.public.lu/fr/az/p/prime-jeune-salarie.html": {
@@ -2107,7 +2232,7 @@
     "avantages/prime-jeune"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "d4ef966481b7"
   },
   "https://impotsdirects.public.lu/fr/az/p/prime-participative.html": {
@@ -2117,7 +2242,7 @@
     "avantages/prime-participative"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "6b10f0649716"
   },
   "https://impotsdirects.public.lu/fr/az/p/prime_uniq.html": {
@@ -2127,7 +2252,7 @@
     "avantages/primes-assurance"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "e9fd416bcb33"
   },
   "https://impotsdirects.public.lu/fr/az/t/teletravail.html": {
@@ -2137,7 +2262,7 @@
     "fiche/frontalier"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "3e5c3e8ed5f8"
   },
   "https://impotsdirects.public.lu/fr/baremes.html": {
@@ -2151,7 +2276,7 @@
     "app/ui.js"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "5742ae3545a0"
   },
   "https://impotsdirects.public.lu/fr/conventions.html": {
@@ -2161,7 +2286,7 @@
     "fiche/frontalier"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "261b269398d3"
   },
   "https://impotsdirects.public.lu/fr/echanges_electroniques/mirrorNL_03102017.html": {
@@ -2171,7 +2296,7 @@
     "app/ui.js"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "98078dbbf2dc"
   },
   "https://impotsdirects.public.lu/fr/support/foire-aux-questions/faq-fr/non-residents.html": {
@@ -2183,7 +2308,7 @@
     "frontaliers/"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "f1bfec1fcc24"
   },
   "https://impotsdirects.public.lu/fr/support/foire-aux-questions/faq-fr/residents.html": {
@@ -2195,7 +2320,7 @@
     "app/ui.js"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "403948accb18"
   },
   "https://itm.public.lu/fr/conditions-travail/conges.html": {
@@ -2205,7 +2330,7 @@
     "fiche/conges"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "6f5cbfd93c05"
   },
   "https://itm.public.lu/fr/questions-reponses/droit-travail/maladie/a/a1.html": {
@@ -2215,7 +2340,7 @@
     "fiche/maladie"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "433d51fa75ee"
   },
   "https://itm.public.lu/fr/questions-reponses/droit-travail/maladie/a/a7.html": {
@@ -2225,7 +2350,7 @@
     "fiche/maladie"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "63eda7987446"
   },
   "https://itm.public.lu/fr/questions-reponses/droit-travail/periode-essai/a/a3.html": {
@@ -2235,7 +2360,7 @@
     "fiche/contrat_travail"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "20f6538e3e13"
   },
   "https://itm.public.lu/fr/questions-reponses/droit-travail/periode-essai/a/a6.html": {
@@ -2245,7 +2370,7 @@
     "fiche/contrat_travail"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "4149c37d1cb8"
   },
   "https://itm.public.lu/fr/questions-reponses/droit-travail/periode-essai/b/b3.html": {
@@ -2255,7 +2380,7 @@
     "fiche/contrat_travail"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "213bb15c0ef2"
   },
   "https://itm.public.lu/fr/questions-reponses/droit-travail/remuneration/a/a11.html": {
@@ -2266,7 +2391,7 @@
     "lettres/salaire-impaye"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "3bdfe703c45d"
   },
   "https://itm.public.lu/fr/questions-reponses/droit-travail/remuneration/a/a9.html": {
@@ -2277,7 +2402,7 @@
     "lettres/salaire-impaye"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "247e52700c2e"
   },
   "https://legilux.public.lu/eli/etat/leg/loi/2003/02/18/n2/jo": {
@@ -2287,7 +2412,7 @@
     "fiche/vote"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "vide": true
   },
   "https://legilux.public.lu/eli/etat/leg/loi/2008/05/09/n2/jo": {
@@ -2297,7 +2422,7 @@
     "fiche/animaux"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "vide": true
   },
   "https://legilux.public.lu/eli/etat/leg/loi/2013/06/19/n3/jo": {
@@ -2307,7 +2432,7 @@
     "fiche/arrivee"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "vide": true
   },
   "https://legilux.public.lu/eli/etat/leg/loi/2026/11/10/a548/jo": {
@@ -2319,7 +2444,7 @@
     "avantages/allocations"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "vide": true
   },
   "https://legilux.public.lu/eli/etat/leg/loi/2026/11/18/a562/jo": {
@@ -2333,7 +2458,7 @@
     "avantages/epargne-logement"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "vide": true
   },
   "https://legilux.public.lu/eli/etat/leg/loi/2026/11/18/a568/jo": {
@@ -2344,7 +2469,7 @@
     "fiche/changements_2027"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "vide": true
   },
   "https://legilux.public.lu/eli/etat/leg/loi/2026/12/08/a603/jo": {
@@ -2354,7 +2479,7 @@
     "fiche/energie"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "vide": true
   },
   "https://legilux.public.lu/eli/etat/leg/loi/2026/12/08/a635/jo": {
@@ -2364,7 +2489,7 @@
     "fiche/energie"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "vide": true
   },
   "https://legilux.public.lu/eli/etat/leg/loi/2026/12/18/a662/jo": {
@@ -2375,7 +2500,7 @@
     "fiche/energie"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "vide": true
   },
   "https://legilux.public.lu/eli/etat/leg/loi/2026/12/18/a666/jo": {
@@ -2388,7 +2513,7 @@
     "actualites/vie-chere-2027"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "vide": true
   },
   "https://legilux.public.lu/eli/etat/leg/loi/2026/12/18/a668/jo": {
@@ -2399,7 +2524,7 @@
     "fiche/changements_2027"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "vide": true
   },
   "https://legilux.public.lu/eli/etat/leg/loi/2026/12/18/a673/jo": {
@@ -2412,7 +2537,7 @@
     "avantages/cis"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "vide": true
   },
   "https://legilux.public.lu/eli/etat/leg/loi/2026/12/18/a676/jo": {
@@ -2425,7 +2550,7 @@
     "app/emprunt_aides.js"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "vide": true
   },
   "https://legilux.public.lu/eli/etat/leg/rmin/2025/12/18/a626/jo": {
@@ -2435,7 +2560,7 @@
     "fiche/transport"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "vide": true
   },
   "https://logement.public.lu/dam-assets/documents/legislation/lois/bl-loi-modifiee-du-21-09-2006-accessible.pdf": {
@@ -2457,7 +2582,7 @@
     "echeances/garantie"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "6f1e9e206beb"
   },
   "https://logement.public.lu/fr/locataire/bail-loyer.html": {
@@ -2467,7 +2592,7 @@
     "fiche/bail"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "8d69e147afef",
    "modifiee": "2026-11-06"
   },
@@ -2478,7 +2603,7 @@
     "fiche/recherche_logement"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "1a63fbd88e29"
   },
   "https://logement.public.lu/fr/observatoire-habitat.html": {
@@ -2488,7 +2613,7 @@
     "app/ui.js"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "5dbf7982797e",
    "modifiee": "2024-03-27"
   },
@@ -2499,7 +2624,7 @@
     "app/ui.js"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "22532bcc551c",
    "modifiee": "2026-12-16"
   },
@@ -2510,7 +2635,7 @@
     "fiche/logement_abordable"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "96a37c99e44e",
    "modifiee": "2026-03-23"
   },
@@ -2521,7 +2646,7 @@
     "app/emprunt_aides.js"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "b6388253615a",
    "modifiee": "2026-11-30"
   },
@@ -2532,7 +2657,7 @@
     "fiche/banque"
    ],
    "code": -1,
-   "vueLe": "2026-12-27"
+   "vueLe": "2026-12-28"
   },
   "https://maison-orientation.public.lu/fr/etudes/portes-ouvertes-des-lycees-luxembourg/lycees-offre-internationale-luxembourg.html": {
    "depuis": "2026-12-27",
@@ -2541,7 +2666,7 @@
     "app/donnees.js"
    ],
    "code": -1,
-   "vueLe": "2026-12-27"
+   "vueLe": "2026-12-28"
   },
   "https://map.geoportail.lu": {
    "depuis": "2026-12-27",
@@ -2550,7 +2675,7 @@
     "fiche/lire_adresse"
    ],
    "code": -1,
-   "vueLe": "2026-12-27"
+   "vueLe": "2026-12-28"
   },
   "https://meco.gouvernement.lu/fr/domaines-activites/energie/marches-de-lenergie/subvention-electricite.html": {
    "depuis": "2026-12-27",
@@ -2559,7 +2684,7 @@
     "fiche/energie"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "092590ec6f3e",
    "modifiee": "2026-12-17"
   },
@@ -2570,7 +2695,7 @@
     "fiche/ecole"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "d0c8fae34cbc"
   },
   "https://men.public.lu/fr/systeme-educatif/fondamental/alpha-langue-alphabetisation.html": {
@@ -2580,7 +2705,7 @@
     "fiche/ecole"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "b7ed0b65f3ea"
   },
   "https://men.public.lu/fr/systeme-educatif/formation-adultes.html": {
@@ -2590,7 +2715,7 @@
     "fiche/langues"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "6e8a48060a93"
   },
   "https://men.public.lu/fr/systeme-educatif/formation-adultes/Institut-national-des-langues.html": {
@@ -2600,7 +2725,7 @@
     "fiche/langues"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "0b464da8427e"
   },
   "https://men.public.lu/fr/systeme-educatif/langues-ecole-luxembourgeoise.html": {
@@ -2610,7 +2735,7 @@
     "fiche/ecole"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "1cdadd9e08a2"
   },
   "https://men.public.lu/fr/systeme-educatif/scolarisation-eleves-etrangers/inscrire-enfant-ecole.html": {
@@ -2620,7 +2745,7 @@
     "fiche/ecole"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "03ae0fb5ea2f"
   },
   "https://men.public.lu/fr/systeme-educatif/secondaire/offre-scolaire-organisation/offre-scolaire.html": {
@@ -2630,7 +2755,7 @@
     "app/donnees.js"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "b9a94626a6b4"
   },
   "https://men.public.lu/fr/vacances-scolaires.html": {
@@ -2640,7 +2765,7 @@
     "fiche/ecole"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "6dcb0fbc9a5a"
   },
   "https://mengstudien.public.lu/fr/aides-financieres/aidefi.html": {
@@ -2650,7 +2775,7 @@
     "fiche/etudes"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "e78bb0bf2907",
    "modifiee": "2026-12-14"
   },
@@ -2662,7 +2787,7 @@
     "avantages/aidefi"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "90505b4ee04c",
    "modifiee": "2026-11-17"
   },
@@ -2673,7 +2798,7 @@
     "fiche/etudes"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "540f3fc7ffb5",
    "modifiee": "2026-12-11"
   },
@@ -2684,7 +2809,7 @@
     "app/ui.js"
    ],
    "code": -1,
-   "vueLe": "2026-12-27"
+   "vueLe": "2026-12-28"
   },
   "https://mobilit.belgium.be/fr/route/immatriculer-et-radier/exporter-un-vehicule-plaque-x": {
    "depuis": "2026-12-27",
@@ -2693,7 +2818,7 @@
     "fiche/vehicule"
    ],
    "code": -1,
-   "vueLe": "2026-12-27"
+   "vueLe": "2026-12-28"
   },
   "https://pfi.public.lu/fr/citoyen/enregistrement/credit-impot.html": {
    "depuis": "2026-12-27",
@@ -2703,7 +2828,7 @@
     "app/emprunt_aides.js"
    ],
    "code": -1,
-   "vueLe": "2026-12-27"
+   "vueLe": "2026-12-28"
   },
   "https://sante.public.lu/fr.html": {
    "depuis": "2026-12-27",
@@ -2712,7 +2837,7 @@
     "fiche/sante_pratique"
    ],
    "code": -1,
-   "vueLe": "2026-12-27"
+   "vueLe": "2026-12-28"
   },
   "https://service.berlin.de/dienstleistung/121476/": {
    "depuis": "2026-12-27",
@@ -2721,7 +2846,7 @@
     "fiche/vehicule"
    ],
    "code": -1,
-   "vueLe": "2026-12-27"
+   "vueLe": "2026-12-28"
   },
   "https://snca.public.lu/fr/support/liens/fabricants-plaques.html": {
    "depuis": "2026-12-27",
@@ -2730,7 +2855,7 @@
     "fiche/vehicule"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "e78eb228aa51"
   },
   "https://snca.public.lu/fr/vehicules/immatriculation/immatriculer-vehicule-occasion/vehicule-immatricule-eu.html": {
@@ -2741,7 +2866,7 @@
     "app/donnees.js"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "26e2946556d7"
   },
   "https://snct.lu/prix/": {
@@ -2751,7 +2876,7 @@
     "fiche/vehicule"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "4b148dc26a0e"
   },
   "https://statistiques.public.lu/fr/donnees/themes/economie-finances/dossier-indice-prix-inflation.html": {
@@ -2762,7 +2887,7 @@
     "avantages/indexation"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "07d0ca9c1cae",
    "modifiee": "2026-06-12"
   },
@@ -2773,7 +2898,7 @@
     "fiche/impots_classes"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "381c8ca42ef8"
   },
   "https://wdocs-pub.chd.lu/docs/compilation/docpa/pdf/8775_Dossier_Complet.pdf": {
@@ -2786,7 +2911,7 @@
     "avantages/epargne-logement"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "0615b4e19276"
   },
   "https://www.caa.lu/fr/accueil": {
@@ -2798,10 +2923,10 @@
     "fiche/assurance_auto"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
-   "empreinte": "0091e41b303b",
+   "vueLe": "2026-12-28",
+   "empreinte": "00792b2a950e",
    "instable": true,
-   "precedente": "4ffbe100fb41"
+   "precedente": "4d562c54b947"
   },
   "https://www.caa.lu/fr/consommateurs/resolution-extrajudiciaire-des-litiges": {
    "depuis": "2026-12-27",
@@ -2811,10 +2936,10 @@
     "lettres/contester-facture"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
-   "empreinte": "13a64defc083",
+   "vueLe": "2026-12-28",
+   "empreinte": "26910a4a715a",
    "instable": true,
-   "precedente": "2645e5fdb483"
+   "precedente": "fa7a914e1099"
   },
   "https://www.caa.lu/uploads/documents/files/Loi_ContratAssurance_1997-07-27_coord_2025-11-25.pdf": {
    "depuis": "2026-12-27",
@@ -2826,7 +2951,7 @@
     "echeances/resilier"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "5d976e215b41"
   },
   "https://www.caa.lu/uploads/documents/files/Loi_RCVTA_2003-04-16_coord_2024-04-06.pdf": {
@@ -2836,7 +2961,7 @@
     "fiche/assurance_auto"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "203ea9177ddd"
   },
   "https://www.caa.lu/uploads/documents/files/Reglm_RCVTA_2003-11-11_coord_2024-04-06.pdf": {
@@ -2846,7 +2971,7 @@
     "fiche/assurance_auto"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "934031f8b679"
   },
   "https://www.car-pass.be/fr": {
@@ -2856,7 +2981,7 @@
     "fiche/vehicule"
    ],
    "code": -1,
-   "vueLe": "2026-12-27"
+   "vueLe": "2026-12-28"
   },
   "https://www.chd.lu/fr/dossier/8686": {
    "depuis": "2026-12-27",
@@ -2867,7 +2992,7 @@
     "avantages/cheque-service"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "adbef2f56a35",
    "precedente": "adbef2f56a35",
    "relue": "2026-12-27",
@@ -2880,7 +3005,7 @@
     "actualites/budget-2027"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "6c3943ff4768",
    "modifiee": "2026-12-17"
   },
@@ -2892,7 +3017,7 @@
     "avantages/bellegen-akt"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "311c999ad787",
    "modifiee": "2026-12-17"
   },
@@ -2903,7 +3028,7 @@
     "fiche/ecole"
    ],
    "code": -1,
-   "vueLe": "2026-12-27"
+   "vueLe": "2026-12-28"
   },
   "https://www.formulaires.service-public.gouv.fr/gf/cerfa_15776.do": {
    "depuis": "2026-12-27",
@@ -2912,7 +3037,7 @@
     "fiche/vehicule"
    ],
    "code": -1,
-   "vueLe": "2026-12-27"
+   "vueLe": "2026-12-28"
   },
   "https://www.geoportail.lu/fr/questions/trouver-une-parcelle-cadastrale/": {
    "depuis": "2026-12-27",
@@ -2921,7 +3046,7 @@
     "fiche/lire_adresse"
    ],
    "code": -1,
-   "vueLe": "2026-12-27"
+   "vueLe": "2026-12-28"
   },
   "https://www.ilr.lu/cadre-legal/texte-coordonne-inofficiel-de-la-loi-du-1er-aout-2007/": {
    "depuis": "2026-12-27",
@@ -2930,7 +3055,7 @@
     "fiche/energie"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "7a96267c08f0"
   },
   "https://www.ilr.lu/faq/electricite/": {
@@ -2940,7 +3065,7 @@
     "fiche/energie"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "87cd0ba68f76"
   },
   "https://www.ilr.lu/mediation/": {
@@ -2952,7 +3077,7 @@
     "lettres/contester-facture"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "a01f36de3d3d",
    "instable": true,
    "relue": "2026-12-27",
@@ -2965,7 +3090,7 @@
     "fiche/langues"
    ],
    "code": -1,
-   "vueLe": "2026-12-27"
+   "vueLe": "2026-12-28"
   },
   "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051155686": {
    "depuis": "2026-12-27",
@@ -2973,8 +3098,9 @@
    "ou": [
     "fiche/assurance_auto"
    ],
-   "code": -1,
-   "vueLe": "2026-12-27"
+   "code": 403,
+   "vueLe": "2026-12-28",
+   "echecs": 2
   },
   "https://www.mediateurconsommation.lu/": {
    "depuis": "2026-12-27",
@@ -2983,7 +3109,7 @@
     "fiche/reclamation"
    ],
    "code": -1,
-   "vueLe": "2026-12-27"
+   "vueLe": "2026-12-28"
   },
   "https://www.mobiliteit.lu/": {
    "depuis": "2026-12-27",
@@ -2992,9 +3118,9 @@
     "fiche/choisir_commune"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
-   "empreinte": "cf7140739689",
-   "precedente": "7718a862d3dc",
+   "vueLe": "2026-12-28",
+   "empreinte": "4ddf0f1f267f",
+   "precedente": "cf7140739689",
    "relue": "2026-12-27",
    "instable": true
   },
@@ -3005,9 +3131,10 @@
     "frontaliers/"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
-   "empreinte": "25e816c45829",
-   "relue": "2026-12-27"
+   "vueLe": "2026-12-28",
+   "empreinte": "8e46d7ad5a9c",
+   "relue": "2026-12-28",
+   "precedente": "25e816c45829"
   },
   "https://www.mobiliteit.lu/fr/tarifs-et-infos-pratiques/frontaliers/": {
    "depuis": "2026-12-27",
@@ -3016,9 +3143,10 @@
     "fiche/transport"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
-   "empreinte": "25e816c45829",
-   "relue": "2026-12-27"
+   "vueLe": "2026-12-28",
+   "empreinte": "8e46d7ad5a9c",
+   "relue": "2026-12-28",
+   "precedente": "25e816c45829"
   },
   "https://www.mobiliteit.lu/fr/tarifs-et-infos-pratiques/gratuite-et-tarifs/": {
    "depuis": "2026-12-27",
@@ -3028,10 +3156,130 @@
     "avantages/transports"
    ],
    "code": 200,
-   "vueLe": "2026-12-27",
+   "vueLe": "2026-12-28",
    "empreinte": "9cbda07956e6",
    "relue": "2026-12-27"
+  },
+  "https://www.service-public.gouv.fr/particuliers/vosdroits/F1168": {
+   "depuis": "2026-12-28",
+   "titre": "Service-Public.gouv.fr, quitter son logement",
+   "ou": [
+    "lois/comparer.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "empreinte": "dab038dc8602"
+  },
+  "https://www.service-public.gouv.fr/particuliers/vosdroits/F1314": {
+   "depuis": "2026-12-28",
+   "titre": "Service-Public.gouv.fr, augmenter le loyer",
+   "ou": [
+    "lois/comparer.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "empreinte": "78415ed88716"
+  },
+  "https://www.service-public.gouv.fr/particuliers/vosdroits/F1643": {
+   "depuis": "2026-12-28",
+   "titre": "Service-Public.gouv.fr, période d'essai",
+   "ou": [
+    "lois/comparer.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "empreinte": "5bb644c2a134"
+  },
+  "https://www.service-public.gouv.fr/particuliers/vosdroits/F1911": {
+   "depuis": "2026-12-28",
+   "titre": "Service-Public.gouv.fr, durée du travail",
+   "ou": [
+    "lois/comparer.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "empreinte": "6f596f2f06e3"
+  },
+  "https://www.service-public.gouv.fr/particuliers/vosdroits/F2213": {
+   "depuis": "2026-12-28",
+   "titre": "Service-Public.gouv.fr, naturalisation",
+   "ou": [
+    "lois/comparer.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "empreinte": "25e8c82dee14"
+  },
+  "https://www.service-public.gouv.fr/particuliers/vosdroits/F2258": {
+   "depuis": "2026-12-28",
+   "titre": "Service-Public.gouv.fr, congés payés",
+   "ou": [
+    "lois/comparer.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "empreinte": "f5473f8a781d"
+  },
+  "https://www.service-public.gouv.fr/particuliers/vosdroits/F2300": {
+   "depuis": "2026-12-28",
+   "titre": "Service-Public.gouv.fr, salaire minimum brut par mois",
+   "ou": [
+    "lois/comparer.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "empreinte": "412c922ddc88"
+  },
+  "https://www.service-public.gouv.fr/particuliers/vosdroits/F2391": {
+   "depuis": "2026-12-28",
+   "titre": "Service-Public.gouv.fr, heures supplémentaires",
+   "ou": [
+    "lois/comparer.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "empreinte": "05ad4987e28b"
+  },
+  "https://www.service-public.gouv.fr/particuliers/vosdroits/F2883": {
+   "depuis": "2026-12-28",
+   "titre": "Service-Public.gouv.fr, démissionner : le préavis",
+   "ou": [
+    "lois/comparer.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "empreinte": "85ddfdcfcda8"
+  },
+  "https://www.service-public.gouv.fr/particuliers/vosdroits/F31269": {
+   "depuis": "2026-12-28",
+   "titre": "Service-Public.gouv.fr, garantie locative",
+   "ou": [
+    "lois/comparer.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "empreinte": "2eba41d8cf91"
+  },
+  "https://www.service-public.gouv.fr/particuliers/vosdroits/F3156": {
+   "depuis": "2026-12-28",
+   "titre": "Service-Public.gouv.fr, naissance : le congé du père ou du second parent",
+   "ou": [
+    "lois/comparer.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "empreinte": "5ae4736cf136"
+  },
+  "https://www.service-public.gouv.fr/particuliers/vosdroits/F375": {
+   "depuis": "2026-12-28",
+   "titre": "Service-Public.gouv.fr, frais d'agence",
+   "ou": [
+    "lois/comparer.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "empreinte": "b1e96725f282"
   }
  },
- "passage": "2026-12-27"
+ "passage": "2026-12-28"
 }
