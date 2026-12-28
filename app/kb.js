@@ -1169,6 +1169,41 @@ window.KB = {
       sources: [{ t: "ITM, réagir à un salaire non payé (page lue le 27 décembre 2026)", u: "https://itm.public.lu/fr/questions-reponses/droit-travail/remuneration/a/a11.html" }, { t: "ITM, date de paiement du salaire (page lue le 27 décembre 2026)", u: "https://itm.public.lu/fr/questions-reponses/droit-travail/remuneration/a/a9.html" }, { t: "Guichet.lu, faillite de l'employeur, page en cours de mise à jour (page lue le 27 décembre 2026)", u: "https://guichet.public.lu/fr/citoyens/travail/fin-contrat/faillite-employeur/indemnites-faillite-employeur.html" }, { t: "ITM, durée de la période d'essai (page lue le 27 décembre 2026)", u: "https://itm.public.lu/fr/questions-reponses/droit-travail/periode-essai/a/a3.html" }, { t: "ITM, période d'essai et maladie (page lue le 27 décembre 2026)", u: "https://itm.public.lu/fr/questions-reponses/droit-travail/periode-essai/a/a6.html" }, { t: "Guichet.lu, licenciement avec préavis", u: "https://guichet.public.lu/fr/entreprises/ressources-humaines/fin-relation-travail/licenciement-resiliation/licencier-preavis.html" }, { t: "ITM, préavis en cas de résiliation pendant la période d'essai", u: "https://itm.public.lu/fr/questions-reponses/droit-travail/periode-essai/b/b3.html" }, { t: "Guichet.lu, demander les motifs d'un licenciement avec préavis", u: "https://guichet.public.lu/fr/citoyens/travail/fin-contrat/licenciement/motifs-licenciement.html" }]
     },
     {
+      id: "handicap",
+      titre: "Handicap et perte d'autonomie",
+      cat: "Sante",
+      verifie: "2026-12-28",
+      resume: "Cartes d'invalidité, stationnement, transport à la demande, assurance dépendance : ce qui existe et où le demander.",
+      tags: ["handicap", "carte d'invalidité", "carte de priorité", "mobilité réduite", "assurance dépendance", "aidant", "fauteuil roulant", "Adapto", "stationnement"],
+      corps: [
+        "Chaque aide a sa propre demande, et aucune n'arrive toute seule. Deux d'entre elles sont ouvertes aux frontaliers.",
+        { h: "La carte d'invalidité ou de priorité" },
+        "Elle est gratuite, pour les personnes atteintes d'une infirmité d'au moins 30 % qui habitent ou travaillent régulièrement au Luxembourg. La carte A va de 30 à 49 % d'invalidité physique, la carte B commence à 50 %. La carte C s'adresse à qui ne peut pas se déplacer sans une autre personne, et étend les droits à cette personne. La carte de priorité garantit une place assise et un passage prioritaire dans les files d'attente.",
+        "Le formulaire s'envoie en deux exemplaires au ministère des Affaires intérieures, avec deux photos et une pièce d'identité. Un frontalier ajoute un certificat de travail. Pas besoin de certificat médical : le contrôle médical vous contacte ensuite. Avec une carte B ou C, vous ne payez pas la taxe sur votre voiture, à condition d'en faire la demande.",
+        { h: "Se garer, se déplacer" },
+        "La carte bleue de stationnement donne accès aux places réservées, au Luxembourg et dans toute l'Union. Elle se demande au ministère de la Mobilité, avec un certificat médical de moins de trois mois. Il faut habiter le pays, et le handicap doit en principe durer plus de six mois.",
+        "Adapto est un transport gratuit sur réservation, dès 12 ans, pour qui habite le pays et ne peut définitivement pas prendre les transports publics. Une incapacité passagère, comme une jambe cassée, n'y donne pas droit.",
+        { h: "L'assurance dépendance" },
+        "Elle paie l'aide d'une autre personne pour se laver, aller aux toilettes, manger, s'habiller ou se déplacer. Il faut avoir besoin d'au moins trois heures et demie d'aide par semaine, pour plus de six mois. L'âge et les revenus ne comptent pas. L'aide vient d'un professionnel, payé directement par la Caisse nationale de santé, ou d'un proche, et une somme est alors versée chaque mois.",
+        "Elle peut aussi prendre en charge du matériel et l'adaptation du logement, jusqu'à 35 000 euros. N'achetez rien avant l'accord : il n'y a pas de remboursement après coup.",
+        "Envoyez le formulaire à la Caisse nationale de santé, avec le rapport de votre médecin, gratuit pour vous. Un évaluateur prend ensuite rendez-vous. En cas de refus, vous avez 40 jours pour faire opposition, par lettre recommandée.",
+        "Un frontalier assuré au Luxembourg peut recevoir la somme mensuelle. Les soins et le matériel se demandent à la caisse de maladie du pays où il habite."
+      ],
+      aRetenir: [
+        "Carte d'invalidité : gratuite, ouverte aussi aux frontaliers.",
+        "Assurance dépendance : dès trois heures et demie d'aide par semaine, sans condition d'âge ni de revenu.",
+        "Attendez l'accord avant d'acheter du matériel ou de faire des travaux."
+      ],
+      sources: [
+        { t: "Guichet.lu, carte d'invalidité ou de priorité (page lue le 28 décembre 2026)", u: "https://guichet.public.lu/fr/citoyens/transport/transports-commun/cartes-acces-priorite/carte-invalidite.html" },
+        { t: "Guichet.lu, carte de stationnement (page lue le 28 décembre 2026)", u: "https://guichet.public.lu/fr/citoyens/transport/transports-individuels/stationnement/carte-stationnement-handicapes.html" },
+        { t: "Guichet.lu, service de transport Adapto (page lue le 28 décembre 2026)", u: "https://guichet.public.lu/fr/citoyens/transport/transports-commun/cartes-acces-priorite/carte-mobilite-reduite-adapto.html" },
+        { t: "Guichet.lu, taxe de voiture et handicap (page lue le 28 décembre 2026)", u: "https://guichet.public.lu/fr/leichte-sprache/transport/paiement-taxe-vehicule-automoteur.html" },
+        { t: "CNS, assurance dépendance (page lue le 28 décembre 2026)", u: "https://cns.public.lu/fr/assure/droits-demarches/dossiers-thematiques/dependance.html" },
+        { t: "Guichet.lu, demander l'assurance dépendance (page lue le 28 décembre 2026)", u: "https://guichet.public.lu/fr/citoyens/sante/assurance/assurance-dependance/prise-charge-dependance.html" }
+      ]
+    },
+    {
       id: "maladie",
       titre: "Arrêt maladie et incapacité de travail",
       cat: "Sante",
@@ -1587,6 +1622,11 @@ window.KB = {
 
   // `une` : les trois questions montrées d'abord dans chaque thème.
   faq: [
+    { q: "Comment obtenir une carte d'invalidité ?", a: "Elle est gratuite, à partir de 30 % d'infirmité, pour qui habite ou travaille au Luxembourg. Envoyez le formulaire en deux exemplaires au ministère des Affaires intérieures, avec deux photos et une pièce d'identité. Pas besoin de certificat médical : le contrôle médical vous contacte ensuite.", fiche: "handicap", mots: "handicapé handicap carte priorité invalide fauteuil" },
+    { q: "Comment demander l'assurance dépendance ?", a: "Envoyez le formulaire à la Caisse nationale de santé, avec le rapport de votre médecin, gratuit pour vous. Il faut avoir besoin d'au moins trois heures et demie d'aide par semaine, pour plus de six mois. Un évaluateur prend ensuite rendez-vous.", fiche: "handicap", mots: "dépendant aidant soins aide quotidien autonomie parent mère père laver manger habiller seule seul" },
+    { q: "Prêt à taux fixe ou à taux variable ?", a: "Avec un taux fixe, la mensualité ne bouge pas pendant la période prévue. Avec un taux variable, elle suit le marché, à la hausse comme à la baisse. La loi oblige la banque à vous expliquer les deux par écrit. Demandez la fiche européenne d'information, la FISE : elle a la même forme partout et permet de comparer les banques.", fiche: "achat", mots: "emprunt immobilier hypothécaire crédit banque intérêt choisir" },
+    { q: "Puis-je rembourser mon prêt immobilier plus tôt ?", a: "Oui, à tout moment, en partie ou en entier. La banque peut demander une indemnité, mais pas de pénalité. Si vous avez habité le logement au moins deux ans, l'indemnité ne dépasse pas six mois d'intérêts sur la somme remboursée. Ce plafond vaut jusqu'à 450 000 euros remboursés. C'est l'article L. 226-20 du Code de la consommation.", fiche: "achat", mots: "remboursement anticipé crédit emprunt hypothécaire indemnité pénalité solder avant" },
+    { q: "Le propriétaire peut-il demander plusieurs mois de loyer d'avance ?", a: "La loi interdit de lier la signature du bail au paiement d'autre chose que le loyer. S'y ajoutent seulement la garantie, deux mois de loyer au plus, et la moitié des frais d'agence s'il y en a une. Elle ne dit rien de précis sur le loyer payé d'avance : en cas de doute, demandez conseil avant de payer. C'est l'article 5 de la loi sur le bail.", fiche: "bail", mots: "avance trois mois premier mois payer entrée signature" },
     { q: "Quelles différences entre la loi du Luxembourg, de la France et de la Belgique ?", a: "Pour le travail : 40 heures par semaine au Luxembourg, 35 en France, 38 en Belgique. Le congé payé est de 26 jours au Luxembourg, de cinq semaines en France, de quatre semaines au plus en Belgique. La page « Comparer », dans la rubrique « Ce que dit la loi », met en regard quinze règles, chacune avec sa source.", fiche: "contrat_travail", mots: "comparer comparaison pays loi différence française belge" },
     { q: "Quel est le salaire d'un job d'été ?", a: "Au moins 80 % du salaire minimum prévu pour l'âge de l'étudiant. Le contrat est réservé aux 15 à 27 ans, pendant les vacances scolaires, pour 2 mois ou 346 heures par an au plus. Il doit être écrit et signé au plus tard le premier jour. L'étudiant ne cotise ni pour la maladie ni pour la pension.", fiche: "etudes", mots: "étudiant élève vacances travail contrat job été vacances scolaires" },
     { q: "Combien vais-je toucher de pension ?", a: "La pension additionne deux parts : l'une dépend du nombre d'années d'assurance, 40 au plus, l'autre des salaires sur lesquels vous avez cotisé. Seule la caisse de pension, la CNAP, connaît votre carrière : demandez-lui un calcul. Elle répond au (+352) 22 41 41 - 6500.", fiche: "pension", mots: "montant calcul retraite estimation toucher" },

@@ -41,6 +41,10 @@ var ATTENDU = {
   "Puis-je changer d'employeur avec mon titre de séjour ?": "titre_sejour",
   "Mon visa expire, que faire ?": "titre_sejour",
   "Mon diplôme est-il reconnu au Luxembourg ?": "emploi",
+  "Comment avoir une carte de handicapé ?": "handicap",
+  "Ma mère ne peut plus se laver seule": "handicap",
+  "Taux fixe ou variable pour mon emprunt ?": "achat",
+  "Le propriétaire demande trois mois de loyer d'avance": "bail",
   "Comparer la loi du Luxembourg et de la France": "contrat_travail",
   "Quel est le salaire d'un job d'été ?": "etudes",
   "Combien vais-je toucher de pension ?": "pension",
@@ -52,7 +56,7 @@ var ATTENDU = {
   "Mon patron ne me paie pas mon salaire": "contrat_travail",
   "Mon entreprise a fait faillite": "contrat_travail",
   "Ma pension est-elle imposée si je pars au Portugal ?": null,
-  "Comment obtenir une carte d'invalidité ?": null
+  "Comment obtenir une carte d'invalidité ?": "handicap"
 };
 var w = { location: { hostname: "x" } }; w.window = w;
 var c = vm.createContext({ window: w, document: {}, localStorage: { getItem: function () { return null; } }, Promise: Promise, setTimeout: setTimeout, console: console });

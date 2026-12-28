@@ -1,15 +1,5 @@
 # 053. Les sujets encore sans réponse sûre
 
-Les questions du ticket 047 qui n'ont pas de contenu dans le guide :
+Fait le 28 décembre 2026 : fiche `handicap` (cartes, stationnement, Adapto, assurance dépendance), prêt fixe ou variable, remboursement anticipé, loyer d'avance. Le reste de la liste du ticket 047 avait été fait la veille.
 
-Fait le 27 décembre 2026 : séjour d'un pays hors de l'Union, salaire impayé, faillite, diplômes.
-
-Fait aussi : fiche `titre_sejour` en anglais, personne âgée à domicile, parent seul, salaire pour vivre, frais d'achat, lettre « salaire non payé ». Job d'été, montant de la pension, pension touchée à l'étranger.
-
-Reste :
-
-1. Carte d'invalidité (page officielle pas encore trouvée), assurance dépendance en détail.
-2. Prêt à taux fixe ou variable.
-3. Loyer d'avance, logement étudiant.
-
-Chaque sujet : page officielle lue, fiche ou question, puis une ligne dans `_outils/questions.js`.
+Reste un seul sujet : le logement étudiant. Les règles de l'université (à temps plein, pas de garantie d'une chambre, garantie de deux mois) sont sur `www.uni.lu`, que l'environnement n'ouvre pas. À lire avant d'écrire.
