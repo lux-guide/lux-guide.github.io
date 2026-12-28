@@ -108,6 +108,24 @@ module.exports = {
     ["Intérim : le personnel des agences", "+ 15 %"],
     ["Transports et logistique", "+ 15 %"]
   ],
+  // Le salaire de départ garanti, à temps plein. Les textes le donnent à des
+  // indices différents : on garde ici le chiffre du texte et son indice, et la
+  // page le ramène à l'indice en vigueur. À la prochaine indexation, seul
+  // « indice » change. Lu sur ccss.public.lu/fr/parametres-sociaux.html.
+  salaires: {
+    indice: 992.24, depuis: "juin 2026", source: "https://ccss.public.lu/fr/parametres-sociaux.html",
+    // [secteur, poste, montant du texte, indice du texte, 1 si c'est un salaire à l'heure]
+    postes: [
+      ["Assurances", "selon le poste, groupes I à VI", [341.85, 592.92], 100],
+      ["Autobus et autocars privés", "conducteur, première année", [3724.11], 944.43],
+      ["Banques", "selon le poste, groupes A à D", [364, 595.9], 100],
+      ["Bâtiment", "manœuvre, après six mois au plus", [16.0487], 944.43, 1],
+      ["Nettoyage de bâtiments", "nettoyage courant, sans formation", [16.2706], 944.43, 1],
+      ["Pharmacies", "employé sans diplôme", [335.45], 100],
+      ["Pharmacies", "pharmacien diplômé", [571.85], 100],
+      ["Transports et logistique", "conducteur, permis C ou CE", [3166], 944.43]
+    ]
+  },
   // Trouvées dans le Journal officiel, pas encore lues en détail.
   autres: [
     ["Électriciens", "avenants de 2016", R + "2016/07/23/n7/jo"],

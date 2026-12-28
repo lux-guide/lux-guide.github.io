@@ -50,6 +50,7 @@ function relever() {
   }); }); });
   var CV = require("./conventions.js");
   CV.secteurs.forEach(function (x) { noter(x.u, "Legilux, convention collective, " + x.nom.toLowerCase(), "lois/conventions.html"); });
+  noter(CV.salaires.source, "CCSS, paramètres sociaux", "lois/conventions.html");
   CV.autres.forEach(function (x) { noter(x[2], "Legilux, convention collective, " + x[0].toLowerCase(), "lois/conventions.html"); });
   require("./frontaliers.js").SOURCES.forEach(function (s) { noter(s[1], s[0], "frontaliers/"); });
   JSON.parse(fs.readFileSync(path.join(RACINE, "actualites/nouvelles.json"), "utf8")).forEach(function (n) { noter(n.source[1], n.source[0], "actualites/" + n.id); });
