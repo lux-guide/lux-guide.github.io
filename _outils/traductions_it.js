@@ -217,5 +217,40 @@ module.exports = {
       ["Quelle classe d'impôt pour un parent seul ?", "Quale classe per un genitore solo?", "La classe 1a, se il figlio vive con Lei. Su richiesta può aggiungersi un credito d'imposta per genitori soli. Un frontaliero deve prima chiedere l'assimilazione ai residenti."],
       ["Pourquoi la déclaration se solde-t-elle souvent par un montant à payer ?", "Perché dopo la dichiarazione spesso c'è da pagare?", "Perché l'aliquota fissa sul secondo stipendio trattiene spesso troppo poco. La dichiarazione comune ricalcola l'imposta sul reddito totale. Negli anni seguenti l'amministrazione distribuisce la differenza con anticipi ogni tre mesi."],
       ["Un divorce ou un décès fait-il changer de classe d'impôt immédiatement ?", "Un divorzio o un decesso cambia subito la classe?", "No. Per tre anni le persone divorziate, separate o vedove restano in classe 2. Poi passano in classe 1 o 1a, secondo la situazione."]]
+  },
+  nationalite: {
+    fichier: "cittadinanza-lussemburghese", titre: "Cittadinanza lussemburghese", seo: "Cittadinanza lussemburghese: condizioni, esame di lingua, doppia cittadinanza", theme: "Ambientarsi",
+    resume: "Si possono avere due cittadinanze, ma bisogna abitare qui da diversi anni e superare un esame di lingua.",
+    corps: [
+      "Il Lussemburgo ammette la doppia cittadinanza: per diventare lussemburghese non deve rinunciare alla cittadinanza d'origine. È una differenza importante rispetto ad altri Paesi, e spiega l'interesse di molte persone che abitano qui da tempo.",
+      "La strada principale è la naturalizzazione. Bisogna essere maggiorenni e abitare legalmente in Lussemburgo da almeno cinque anni, l'ultimo senza interruzioni. Bisogna anche superare l'esame di lussemburghese e aver seguito il corso « Vivre ensemble au Grand-Duché de Luxembourg », o superato l'esame su questo corso. La domanda si presenta di persona al comune di residenza, e la procedura è gratuita. Esistono altre strade secondo la famiglia, per esempio per i bambini nati in Lussemburgo o per chi ha un antenato lussemburghese.",
+      "Chi è stato condannato a una pena detentiva di una certa durata può vedersi rifiutare la cittadinanza. Verifichi le condizioni sulla pagina ufficiale prima di raccogliere i documenti, e cominci presto con la lingua: è la parte più lunga da preparare."],
+    aRetenir: ["Doppia cittadinanza ammessa.", "Esame di lussemburghese e corso « Vivre ensemble ».", "Cinque anni di residenza legale, l'ultimo senza interruzioni."],
+    faq: [
+      ["L'examen de luxembourgeois pour la nationalité, quel niveau et quel prix ?", "Che livello e che prezzo ha l'esame di lussemburghese?", "L'iscrizione costa 75 euro, che possono essere rimborsati a certe condizioni. Serve il livello A2 per parlare e B1 per capire. Bisogna avere la metà dei punti nella parte orale, o in media nelle due prove. Si iscriva sul sito dell'istituto di lingue (INLL) e segua anche il corso « Vivre ensemble », che è gratuito."],
+      ["Peut-on devenir luxembourgeois sans réussir l'examen de langue ?", "Si può diventare lussemburghesi senza superare l'esame di lingua?", "Sì, in certi casi: dopo 20 anni di residenza basta un corso di lussemburghese di 24 ore. Altri casi: sette anni di scuola in Lussemburgo, o un genitore o un nonno lussemburghese. Chi è sposato con una persona lussemburghese deve fare l'esame, ma senza una durata minima di residenza se abita qui. La domanda si fa al comune."],
+      ["Mon enfant est né au Luxembourg, est-il luxembourgeois ?", "Mio figlio è nato in Lussemburgo. È lussemburghese?", "Sì, dalla nascita, se uno dei genitori è lussemburghese o è nato qui a sua volta. Altrimenti lo diventa da solo a 18 anni, a due condizioni: aver abitato qui legalmente negli ultimi 5 anni, e avere un genitore che alla nascita abitava qui legalmente da almeno 12 mesi."]]
+  },
+  probleme_travail: {
+    fichier: "problema-sul-lavoro", titre: "Un problema sul lavoro", seo: "Problemi sul lavoro in Lussemburgo: mobbing, gravidanza, infortunio, domenica", theme: "In caso di difficoltà",
+    resume: "Mobbing, gravidanza, infortunio, lavoro di domenica, busta paga mancante: i Suoi diritti e con chi parlare.",
+    corps: [
+      "Tenga traccia scritta di tutto, con le date. Si rivolga prima alla delegazione del personale, poi all'Ispettorato del lavoro, l'ITM.",
+      { h: "Mobbing" },
+      "È un comportamento che si ripete e che ferisce la Sua dignità o la Sua salute. Avvisi il datore di lavoro per iscritto: deve farlo cessare subito, senza che le misure La penalizzino. Se non fa niente, Lei o la delegazione del personale potete rivolgervi all'ITM.",
+      "Un licenziamento per ritorsione è nullo. Ha 15 giorni per chiedere al presidente del tribunale del lavoro di dichiararlo.",
+      { h: "Incinta" },
+      "Il datore di lavoro non può licenziarLa da quando un medico accerta la gravidanza e fino a dodici settimane dopo il parto. Se la lettera arriva prima di questo accertamento, ha otto giorni per mandare un certificato per raccomandata. Poi 15 giorni per chiedere al tribunale del lavoro di annullare il licenziamento.",
+      { h: "Infortunio sul lavoro o nel tragitto" },
+      "Avvisi subito il datore di lavoro. È lui che dichiara l'infortunio all'assicurazione infortuni, l'Association d'assurance accident. Se non lo fa, può rivolgersi direttamente a essa, entro un anno. Il tragitto normale tra casa e lavoro è coperto, compresa la deviazione per accompagnare un figlio o per un passaggio condiviso regolare. Vale anche per un frontaliero assicurato in Lussemburgo.",
+      { h: "Lavoro di domenica" },
+      "Ogni ora di domenica è pagata il 70% in più. Si aggiunge un riposo: una giornata intera se ha lavorato più di quattro ore, mezza giornata altrimenti. Eccezione: negli alberghi, ristoranti e bar, e in agricoltura, la legge sostituisce la maggiorazione con due giorni di ferie in più, a partire da venti domeniche lavorate nell'anno. Il Suo contratto collettivo può essere migliore.",
+      { h: "Niente busta paga" },
+      "Il datore di lavoro deve dare ogni mese un conteggio esatto e dettagliato: ore, tariffe e importi. Alla fine del contratto ha cinque giorni per consegnare l'ultimo e pagare quanto resta."],
+    aRetenir: ["Incinta e licenziata: 8 giorni per mandare il certificato, 15 giorni per andare in tribunale.", "Infortunio, anche nel tragitto: avvisare subito il datore di lavoro.", "Domenica: il 70% in più e un riposo, tranne in alberghi, ristorazione e agricoltura."],
+    faq: [
+      ["Je subis un harcèlement au travail, que faire ?", "Subisco mobbing sul lavoro. Cosa faccio?", "Annoti i fatti e le date, e avvisi il datore di lavoro per iscritto: deve farlo cessare immediatamente. Ne parli con la delegazione del personale. Se niente cambia, si rivolga all'Ispettorato del lavoro (ITM)."],
+      ["Suis-je protégée contre le licenciement si je suis enceinte ?", "Sono incinta. Possono licenziarmi?", "No, da quando un medico accerta la gravidanza e fino a dodici settimane dopo il parto. Se la lettera è arrivata prima, mandi un certificato per raccomandata entro otto giorni. Ha poi 15 giorni per chiedere al tribunale del lavoro di annullare il licenziamento."],
+      ["Que faire après un accident du travail ou de trajet ?", "Cosa fare dopo un infortunio sul lavoro o nel tragitto?", "Avvisi subito il datore di lavoro: è lui che dichiara l'infortunio all'assicurazione. Se non lo fa, può farlo Lei entro un anno. Il tragitto normale tra casa e lavoro è coperto, anche per un frontaliero."]]
   }
 };

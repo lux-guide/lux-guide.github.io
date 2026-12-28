@@ -217,5 +217,40 @@ module.exports = {
       ["Quelle classe d'impôt pour un parent seul ?", "Welche Steuerklasse haben Alleinerziehende?", "Klasse 1a, wenn das Kind zu Ihrem Haushalt gehört. Auf Antrag kommt eine Steuergutschrift für Alleinerziehende dazu. Grenzgänger müssen vorher die Gleichstellung mit Einwohnern beantragen."],
       ["Pourquoi la déclaration se solde-t-elle souvent par un montant à payer ?", "Warum muss man nach der Steuererklärung oft nachzahlen?", "Weil der Pauschalsatz auf dem zweiten Gehalt oft zu niedrig ist. Die gemeinsame Erklärung berechnet die Steuer auf das Gesamteinkommen neu. In den Jahren danach verteilt die Verwaltung den Unterschied auf vierteljährliche Vorauszahlungen."],
       ["Un divorce ou un décès fait-il changer de classe d'impôt immédiatement ?", "Ändert sich die Steuerklasse nach Scheidung oder Todesfall sofort?", "Nein. Geschiedene, Getrennte und Verwitwete bleiben drei Jahre lang in Klasse 2. Danach gilt je nach Lage Klasse 1 oder 1a."]]
+  },
+  nationalite: {
+    fichier: "luxemburgische-staatsangehoerigkeit", titre: "Luxemburgische Staatsangehörigkeit", seo: "Luxemburgische Staatsangehörigkeit: Bedingungen, Sprachtest, Doppelpass", theme: "Ankommen",
+    resume: "Zwei Staatsangehörigkeiten sind erlaubt, aber man muss mehrere Jahre hier wohnen und eine Sprachprüfung bestehen.",
+    corps: [
+      "Luxemburg erlaubt die doppelte Staatsangehörigkeit: Wer Luxemburger wird, muss die bisherige Staatsangehörigkeit nicht aufgeben. Das ist ein deutlicher Unterschied zu manchen anderen Ländern. Viele langjährige Einwohner interessieren sich deshalb für diesen Schritt.",
+      "Der wichtigste Weg ist die Einbürgerung. Sie müssen volljährig sein und seit mindestens fünf Jahren legal in Luxemburg wohnen, das letzte Jahr ohne Unterbrechung. Außerdem müssen Sie die Prüfung in Luxemburgisch bestehen und den Kurs « Vivre ensemble au Grand-Duché de Luxembourg » besucht oder die Prüfung dazu bestanden haben. Den Antrag geben Sie persönlich bei Ihrer Gemeinde ab, das Verfahren ist kostenlos. Je nach Familie gibt es andere Wege, etwa für in Luxemburg geborene Kinder oder Personen mit luxemburgischen Vorfahren.",
+      "Wer zu einer Haftstrafe von einer bestimmten Dauer verurteilt wurde, kann abgelehnt werden. Prüfen Sie die Bedingungen auf der offiziellen Seite, bevor Sie Unterlagen sammeln, und beginnen Sie früh mit der Sprache: Sie braucht mit Abstand die meiste Vorbereitung."],
+    aRetenir: ["Doppelte Staatsangehörigkeit erlaubt.", "Prüfung in Luxemburgisch und Kurs « Vivre ensemble ».", "Fünf Jahre legaler Wohnsitz, das letzte Jahr ohne Unterbrechung."],
+    faq: [
+      ["L'examen de luxembourgeois pour la nationalité, quel niveau et quel prix ?", "Welches Niveau und welcher Preis gelten für die Prüfung in Luxemburgisch?", "Die Anmeldung kostet 75 Euro, die unter Bedingungen erstattet werden können. Verlangt werden A2 beim Sprechen und B1 beim Hören. Sie brauchen die Hälfte der Punkte beim Sprechen oder im Durchschnitt beider Teile. Melden Sie sich auf der Website des Sprachinstituts INLL an und besuchen Sie auch den kostenlosen Kurs « Vivre ensemble »."],
+      ["Peut-on devenir luxembourgeois sans réussir l'examen de langue ?", "Kann man ohne Sprachprüfung Luxemburger werden?", "Ja, in bestimmten Fällen: Nach 20 Jahren Wohnsitz genügt ein Luxemburgischkurs von 24 Stunden. Weitere Fälle: sieben Jahre Schule in Luxemburg oder ein luxemburgischer Eltern- oder Großelternteil. Wer mit einer luxemburgischen Person verheiratet ist, braucht die Prüfung, aber keine Mindestdauer, wenn er hier wohnt. Den Antrag stellen Sie bei der Gemeinde."],
+      ["Mon enfant est né au Luxembourg, est-il luxembourgeois ?", "Mein Kind ist in Luxemburg geboren. Ist es Luxemburger?", "Ja, von Geburt an, wenn ein Elternteil Luxemburger ist oder selbst hier geboren wurde. Sonst wird es mit 18 Jahren automatisch Luxemburger, unter zwei Bedingungen: Es hat die letzten 5 Jahre legal hier gewohnt, und ein Elternteil wohnte bei der Geburt seit mindestens 12 Monaten legal hier."]]
+  },
+  probleme_travail: {
+    fichier: "probleme-bei-der-arbeit", titre: "Probleme bei der Arbeit", seo: "Probleme bei der Arbeit in Luxemburg: Mobbing, Schwangerschaft, Unfall, Sonntag", theme: "In schwierigen Lagen",
+    resume: "Mobbing, Schwangerschaft, Unfall, Sonntagsarbeit, fehlender Lohnzettel: Ihre Rechte und wer Ihnen hilft.",
+    corps: [
+      "Halten Sie alles schriftlich fest, mit Datum. Wenden Sie sich zuerst an die Personaldelegation, dann an die Arbeitsaufsicht ITM.",
+      { h: "Mobbing" },
+      "Gemeint ist ein Verhalten, das sich wiederholt und Ihre Würde oder Gesundheit verletzt. Informieren Sie den Arbeitgeber schriftlich: Er muss es sofort beenden, ohne dass Ihnen die Maßnahmen schaden. Tut er nichts, können Sie oder die Personaldelegation die ITM einschalten.",
+      "Eine Kündigung aus Vergeltung ist nichtig. Sie haben 15 Tage Zeit, um das vom Präsidenten des Arbeitsgerichts feststellen zu lassen.",
+      { h: "Schwanger" },
+      "Sobald ein Arzt die Schwangerschaft festgestellt hat und bis zwölf Wochen nach der Geburt darf der Arbeitgeber Ihnen nicht kündigen. Kommt das Schreiben vor dieser Feststellung, haben Sie acht Tage Zeit, um ein Attest per Einschreiben zu schicken. Danach haben Sie 15 Tage, um beim Arbeitsgericht die Aufhebung der Kündigung zu beantragen.",
+      { h: "Unfall bei der Arbeit oder auf dem Weg" },
+      "Informieren Sie den Arbeitgeber sofort. Er meldet den Unfall der Unfallversicherung (Association d'assurance accident). Tut er es nicht, können Sie sich innerhalb eines Jahres selbst an sie wenden. Der normale Weg zwischen Wohnung und Arbeit ist versichert, auch der Umweg, um ein Kind abzusetzen oder für eine regelmäßige Fahrgemeinschaft. Das gilt auch für Grenzgänger, die in Luxemburg versichert sind.",
+      { h: "Sonntagsarbeit" },
+      "Für jede Stunde am Sonntag gibt es 70 % Zuschlag. Dazu kommt Freizeit: ein ganzer Tag, wenn Sie mehr als vier Stunden gearbeitet haben, sonst ein halber. Ausnahme: In Hotels, Restaurants und Cafés sowie in der Landwirtschaft ersetzt das Gesetz den Zuschlag durch zwei zusätzliche Urlaubstage, ab zwanzig gearbeiteten Sonntagen im Jahr. Ihr Tarifvertrag kann besser sein.",
+      { h: "Kein Lohnzettel" },
+      "Der Arbeitgeber muss Ihnen jeden Monat eine genaue Abrechnung geben: Stunden, Sätze und Beträge. Am Vertragsende hat er fünf Tage Zeit für die letzte Abrechnung und die restliche Zahlung."],
+    aRetenir: ["Schwanger und gekündigt: 8 Tage für das Attest, 15 Tage für das Gericht.", "Unfall, auch auf dem Weg: den Arbeitgeber sofort informieren.", "Sonntag: 70 % mehr und Freizeit, außer in Hotels, Gastronomie und Landwirtschaft."],
+    faq: [
+      ["Je subis un harcèlement au travail, que faire ?", "Ich werde bei der Arbeit gemobbt. Was tun?", "Notieren Sie, was wann passiert ist, und informieren Sie den Arbeitgeber schriftlich: Er muss das Mobbing sofort beenden. Sprechen Sie mit der Personaldelegation. Ändert sich nichts, wenden Sie sich an die Arbeitsaufsicht ITM."],
+      ["Suis-je protégée contre le licenciement si je suis enceinte ?", "Darf man mir kündigen, wenn ich schwanger bin?", "Nein, sobald ein Arzt die Schwangerschaft festgestellt hat und bis zwölf Wochen nach der Geburt. Kam das Schreiben vorher, schicken Sie innerhalb von acht Tagen ein Attest per Einschreiben. Dann haben Sie 15 Tage, um beim Arbeitsgericht die Aufhebung zu beantragen."],
+      ["Que faire après un accident du travail ou de trajet ?", "Was tun nach einem Arbeits- oder Wegeunfall?", "Informieren Sie sofort den Arbeitgeber: Er meldet den Unfall der Unfallversicherung. Tut er es nicht, können Sie das innerhalb eines Jahres selbst tun. Der normale Weg zwischen Wohnung und Arbeit ist versichert, auch für Grenzgänger."]]
   }
 };

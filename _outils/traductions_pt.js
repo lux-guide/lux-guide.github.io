@@ -217,5 +217,68 @@ module.exports = {
       ["Quelle classe d'impôt pour un parent seul ?", "Que classe tem um pai ou uma mãe sozinhos?", "A classe 1a, se a criança vive consigo. Pode juntar-se um crédito de imposto para famílias monoparentais, a pedido. Quem vive num país vizinho tem de pedir primeiro para ser tratado como residente."],
       ["Pourquoi la déclaration se solde-t-elle souvent par un montant à payer ?", "Porque tenho de pagar depois da declaração?", "Porque a taxa fixa do segundo salário tira muitas vezes de menos. A declaração conjunta calcula o imposto certo sobre os dois rendimentos. Nos anos seguintes, a administração pede adiantamentos de três em três meses."],
       ["Un divorce ou un décès fait-il changer de classe d'impôt immédiatement ?", "Um divórcio ou uma morte muda logo a classe?", "Não. Durante três anos, quem se divorciou, se separou ou ficou viúvo continua na classe 2. Depois passa para a classe 1 ou 1a, conforme a situação."]]
+  },
+  nationalite: {
+    fichier: "nacionalidade-luxemburguesa", titre: "Nacionalidade luxemburguesa", seo: "Nacionalidade luxemburguesa: condições, exame de língua e dupla nacionalidade", theme: "Instalar-se",
+    resume: "Pode ter duas nacionalidades, mas é preciso viver cá há vários anos e passar um exame de língua.",
+    corps: [
+      "O Luxemburgo aceita a dupla nacionalidade: para se tornar luxemburguês não tem de deixar a sua nacionalidade de origem. É uma diferença importante em relação a outros países, e muita gente que vive cá há muito tempo interessa-se por isso.",
+      "O caminho principal é a naturalização. É preciso ser maior de idade e viver legalmente no Luxemburgo há pelo menos cinco anos, o último sem interrupção. Também tem de passar o exame de luxemburguês e seguir o curso « Vivre ensemble au Grand-Duché de Luxembourg », ou passar o exame sobre esse curso. O pedido entrega-se em pessoa no município onde vive, e é gratuito. Há outros caminhos conforme a família, por exemplo para crianças nascidas no Luxemburgo ou para quem tem um antepassado luxemburguês.",
+      "Uma pessoa condenada a uma pena de prisão de certa duração pode ver o pedido recusado. Confirme as condições na página oficial antes de juntar os papéis, e comece cedo pela língua: é o que demora mais a preparar."],
+    aRetenir: ["Dupla nacionalidade aceite.", "Exame de luxemburguês e curso « Vivre ensemble ».", "Cinco anos de residência legal, o último sem interrupção."],
+    faq: [
+      ["L'examen de luxembourgeois pour la nationalité, quel niveau et quel prix ?", "Que nível e que preço tem o exame de luxemburguês?", "A inscrição custa 75 euros, que podem ser devolvidos em certas condições. É preciso o nível A2 para falar e B1 para compreender. Tem de ter metade dos pontos na parte oral, ou em média nas duas provas. Inscreva-se no site do instituto de línguas (INLL) e siga também o curso « Vivre ensemble », que é gratuito."],
+      ["Peut-on devenir luxembourgeois sans réussir l'examen de langue ?", "Posso ser luxemburguês sem passar o exame de língua?", "Sim, em certos casos: depois de 20 anos de residência, basta um curso de luxemburguês de 24 horas. Há outros casos: sete anos de escola no Luxemburgo, ou um pai, mãe ou avô luxemburguês. Se é casado com uma pessoa luxemburguesa, o exame é preciso, mas não se pede tempo de residência se vive cá. O pedido faz-se no seu município."],
+      ["Mon enfant est né au Luxembourg, est-il luxembourgeois ?", "O meu filho nasceu no Luxemburgo. É luxemburguês?", "Sim, logo à nascença, se um dos pais for luxemburguês ou também tiver nascido cá. Senão, passa a sê-lo automaticamente aos 18 anos, com duas condições: ter vivido cá legalmente os últimos 5 anos, e um dos pais viver cá legalmente há pelo menos 12 meses quando ele nasceu."]]
+  },
+  titre_sejour: {
+    fichier: "autorizacao-de-residencia", titre: "Vir de um país fora da União Europeia", seo: "Brasil, Cabo Verde, Angola: visto e autorização de residência no Luxemburgo", theme: "Instalar-se",
+    resume: "O visto antes de partir, a autorização de residência depois de chegar, e depois mudar de patrão, trazer a família e renovar.",
+    corps: [
+      "Este guia é para quem não tem a nacionalidade de um país da União Europeia, da Islândia, do Listenstaine, da Noruega ou da Suíça, e vem por mais de 90 dias. Se tem também a nacionalidade portuguesa, é cidadão da União e estas regras não são para si. Há duas etapas, e a ordem conta: um pedido de visto feito já no Luxemburgo é recusado, salvo casos excecionais, por exemplo se já tiver cá uma autorização de residência.",
+      { h: "Antes de partir: o visto D" },
+      "Peça um visto de longa duração, o visto D, na embaixada do Luxemburgo ou da Bélgica. Diga que autorização quer: trabalhador, estudante, membro da família. É preciso, entre outras coisas, um passaporte, um registo criminal com menos de três meses e, para um emprego, o contrato assinado e os diplomas. Conte muitas vezes com vários meses. Antes, o patrão tem de declarar o posto à ADEM e obter um certificado que o autoriza a contratar fora da União.",
+      { h: "Ao chegar: três passos" },
+      "Declare a sua chegada no município no prazo de 3 dias. Depois faça o controlo médico: uma consulta e um teste da tuberculose. Por fim peça a autorização de residência (titre de séjour), no MyGuichet ou por correio, o mais tardar três meses antes de acabar o visto D. Custa 80 euros.",
+      { h: "O cartão azul europeu" },
+      "É a autorização para empregos muito qualificados. O contrato tem de durar pelo menos seis meses e dar um salário bruto anual de pelo menos 65 652 euros. Também é preciso provar as qualificações.",
+      { h: "Mudar de patrão, ou perder o emprego" },
+      "Com a primeira autorização de trabalhador, não pode mudar de patrão nos primeiros seis meses, salvo violação grave das condições de trabalho. Depois, avise a direção da imigração antes de mudar: ela tem 30 dias para se opor, e tem de esperar esse prazo. Depois da primeira renovação, já não é preciso.",
+      "Se perder o emprego, avise também a imigração. Não o fazer pode custar-lhe a autorização de residência.",
+      { h: "Trazer a família" },
+      "Podem juntar-se a si o cônjuge ou parceiro registado, com mais de 18 anos, e os filhos solteiros com menos de 18 anos. É preciso mostrar um rendimento estável e uma casa adequada, com um contrato que diga a área. O pedido também se faz na embaixada, antes de partir. Para pais a seu cargo, são precisos em princípio 12 meses de residência legal.",
+      "Se é da família de um cidadão da União Europeia, as regras são outras.",
+      { h: "Renovar, e depois ficar" },
+      "Peça a renovação o mais tardar dois meses antes do fim. A nova autorização de trabalhador dura até quatro anos. Se acabar enquanto o pedido está a ser tratado, pode ficar e continuar a trabalhar até à resposta. Depois de cinco anos de residência legal sem interrupção, pode pedir o estatuto de residente de longa duração."],
+    aRetenir: ["O visto D pede-se antes de partir, não no Luxemburgo.", "Município em 3 dias, depois controlo médico, depois autorização de residência.", "Novo patrão ou desemprego: avisar a imigração."],
+    faq: [
+      ["Venu avec un visa de touriste, puis-je chercher du travail et rester ?", "Vim como turista. Posso procurar trabalho e ficar?", "Um visto de curta duração dá 90 dias no máximo em cada 180, para visitar, sem trabalhar. Mesmo um emprego de menos de três meses pede uma autorização de trabalho obtida antes. Para viver e trabalhar cá, quem não é europeu pede em princípio a autorização no seu país, antes de vir."],
+      ["Avec un titre de séjour d'un autre pays de l'Union, puis-je travailler au Luxembourg ?", "Tenho autorização de residência de Portugal. Posso trabalhar no Luxemburgo?", "Em regra, não diretamente. A regra é a mesma para a autorização de qualquer outro país da União: é preciso um contrato e um visto D luxemburguês, pedido antes de acabar a sua autorização atual, e demora muitas vezes vários meses. Se ela acabar antes da resposta, tem de esperar no seu país de origem."],
+      ["Mon partenaire n'est pas européen et nous ne sommes pas mariés, peut-il venir ?", "O meu parceiro não é europeu e não somos casados. Pode vir?", "Sim, se você é cidadão da União Europeia ou luxemburguês e a relação for provada como duradoura. As provas mais fortes: ter vivido juntos legalmente pelo menos um ano sem interrupção, ou ter um filho em comum. Nenhum dos dois pode ser casado ou estar numa união com outra pessoa."],
+      ["Mon conjoint peut-il travailler avec un titre de séjour « membre de famille » ?", "O meu cônjuge pode trabalhar com a autorização « membro da família »?", "Sim, por conta de outrem ou por conta própria, sem pedir outra autorização de trabalho. É o que diz o serviço público de emprego."],
+      ["Comment inviter un proche qui a besoin d'un visa ?", "Como convido um familiar que precisa de visto?", "Assina um termo de responsabilidade (engagement de prise en charge): promete pagar a estadia, os cuidados de saúde e o regresso. Faz-se no MyGuichet, ou em papel com assinatura reconhecida, com os três últimos recibos de salário. Vale seis meses. Ajuda o pedido de visto, mas não o garante: o familiar tem também de ter um seguro de viagem de 30 000 euros."],
+      ["Mon visa est refusé, comment faire un recours ?", "O meu visto foi recusado. Como recorrer?", "Tem três meses depois de receber a decisão para recorrer ao tribunal administrativo, através de um advogado. Leia bem a carta: ela dá os motivos e explica como contestar. Se só falta um documento, pode ser mais simples entregar um novo pedido completo."]]
+  },
+  probleme_travail: {
+    fichier: "problema-no-trabalho", titre: "Um problema no trabalho", seo: "Problema no trabalho no Luxemburgo: assédio, gravidez, acidente, domingo", theme: "Em caso de dificuldades",
+    resume: "Assédio, gravidez, acidente, trabalho ao domingo, recibo de salário em falta: os seus direitos e com quem falar.",
+    corps: [
+      "Guarde tudo por escrito, com as datas. Fale primeiro com a delegação do pessoal, depois com a Inspeção do Trabalho, a ITM.",
+      { h: "Assédio moral" },
+      "É um comportamento que se repete e que fere a sua dignidade ou a sua saúde. Avise o patrão por escrito: ele tem de acabar com isso logo, sem que as medidas o prejudiquem a si. Se não fizer nada, você ou a delegação do pessoal podem recorrer à ITM.",
+      "Um despedimento por vingança é nulo. Tem 15 dias para pedir ao presidente do tribunal do trabalho que o declare.",
+      { h: "Grávida" },
+      "O patrão não a pode despedir a partir do momento em que um médico confirma a gravidez e até doze semanas depois do parto. Se a carta chegar antes dessa confirmação, tem oito dias para enviar um certificado por carta registada. Depois, 15 dias para pedir ao tribunal do trabalho que anule o despedimento.",
+      { h: "Acidente no trabalho ou no caminho" },
+      "Avise logo o patrão. É ele que declara o acidente ao seguro de acidentes, a Association d'assurance accident. Se não o fizer, pode reclamar diretamente junto dela, no prazo de um ano. O caminho normal entre casa e trabalho está coberto, também o desvio para deixar um filho ou para uma boleia regular. Vale também para quem vive num país vizinho e está segurado no Luxemburgo.",
+      { h: "Trabalho ao domingo" },
+      "Cada hora ao domingo é paga com mais 70 %. Tem também direito a descanso: um dia inteiro se trabalhou mais de quatro horas, meio dia se trabalhou menos. Exceção: nos hotéis, restaurantes e cafés, e na agricultura, a lei dá em vez disso dois dias de férias a mais, a partir de vinte domingos trabalhados no ano. A sua convenção coletiva pode ser melhor.",
+      { h: "Sem recibo de salário" },
+      "O patrão tem de lhe dar todos os meses um recibo exato e detalhado: horas, taxas e valores. No fim do contrato, tem cinco dias para dar o último e pagar o que falta."],
+    aRetenir: ["Grávida e despedida: 8 dias para enviar o certificado, 15 dias para ir ao tribunal.", "Acidente, mesmo no caminho: avisar logo o patrão.", "Domingo: mais 70 % e um descanso, exceto em hotéis, restaurantes e agricultura."],
+    faq: [
+      ["Je subis un harcèlement au travail, que faire ?", "Sofro assédio no trabalho. O que faço?", "Anote os factos e as datas, e avise o patrão por escrito: ele tem de acabar com o assédio imediatamente. Fale com a delegação do pessoal. Se nada mudar, recorra à Inspeção do Trabalho (ITM)."],
+      ["Suis-je protégée contre le licenciement si je suis enceinte ?", "Estou grávida. Podem despedir-me?", "Não, desde que um médico confirme a gravidez e até doze semanas depois do parto. Se a carta chegou antes, envie um certificado por carta registada no prazo de oito dias. Tem depois 15 dias para pedir ao tribunal do trabalho que anule o despedimento."],
+      ["Que faire après un accident du travail ou de trajet ?", "Tive um acidente no trabalho ou no caminho. O que faço?", "Avise logo o patrão: é ele que o declara ao seguro de acidentes. Se não o fizer, pode reclamar você mesmo no prazo de um ano. O caminho normal entre casa e trabalho está coberto, também para quem vive num país vizinho."]]
   }
 };

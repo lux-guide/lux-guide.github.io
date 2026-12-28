@@ -73,6 +73,27 @@
    "Quelle classe d'impôt pour un parent seul ?": "15b01285f552",
    "Pourquoi la déclaration se solde-t-elle souvent par un montant à payer ?": "d0d354479ec3",
    "Un divorce ou un décès fait-il changer de classe d'impôt immédiatement ?": "4df1fa6d5a40"
+  },
+  "nationalite": {
+   "corps": "a863b0f46ea7",
+   "L'examen de luxembourgeois pour la nationalité, quel niveau et quel prix ?": "dabe9bfaac29",
+   "Peut-on devenir luxembourgeois sans réussir l'examen de langue ?": "17c06bee54c3",
+   "Mon enfant est né au Luxembourg, est-il luxembourgeois ?": "8dcebbb18fd3"
+  },
+  "probleme_travail": {
+   "corps": "022a06615a9c",
+   "Je subis un harcèlement au travail, que faire ?": "d7095f2643ca",
+   "Suis-je protégée contre le licenciement si je suis enceinte ?": "b10ed34d7a0f",
+   "Que faire après un accident du travail ou de trajet ?": "e65ceec8c048"
+  },
+  "titre_sejour": {
+   "corps": "a9d4ecab39a8",
+   "Venu avec un visa de touriste, puis-je chercher du travail et rester ?": "61773d29e989",
+   "Avec un titre de séjour d'un autre pays de l'Union, puis-je travailler au Luxembourg ?": "15db8f561192",
+   "Mon partenaire n'est pas européen et nous ne sommes pas mariés, peut-il venir ?": "01e775711ea8",
+   "Mon conjoint peut-il travailler avec un titre de séjour « membre de famille » ?": "f85b90e2430a",
+   "Comment inviter un proche qui a besoin d'un visa ?": "e21ca3481596",
+   "Mon visa est refusé, comment faire un recours ?": "04a931a0608a"
   }
  },
  "de": {
@@ -149,6 +170,18 @@
    "Quelle classe d'impôt pour un parent seul ?": "15b01285f552",
    "Pourquoi la déclaration se solde-t-elle souvent par un montant à payer ?": "d0d354479ec3",
    "Un divorce ou un décès fait-il changer de classe d'impôt immédiatement ?": "4df1fa6d5a40"
+  },
+  "nationalite": {
+   "corps": "a863b0f46ea7",
+   "L'examen de luxembourgeois pour la nationalité, quel niveau et quel prix ?": "dabe9bfaac29",
+   "Peut-on devenir luxembourgeois sans réussir l'examen de langue ?": "17c06bee54c3",
+   "Mon enfant est né au Luxembourg, est-il luxembourgeois ?": "8dcebbb18fd3"
+  },
+  "probleme_travail": {
+   "corps": "022a06615a9c",
+   "Je subis un harcèlement au travail, que faire ?": "d7095f2643ca",
+   "Suis-je protégée contre le licenciement si je suis enceinte ?": "b10ed34d7a0f",
+   "Que faire après un accident du travail ou de trajet ?": "e65ceec8c048"
   }
  },
  "it": {
@@ -225,6 +258,18 @@
    "Quelle classe d'impôt pour un parent seul ?": "15b01285f552",
    "Pourquoi la déclaration se solde-t-elle souvent par un montant à payer ?": "d0d354479ec3",
    "Un divorce ou un décès fait-il changer de classe d'impôt immédiatement ?": "4df1fa6d5a40"
+  },
+  "nationalite": {
+   "corps": "a863b0f46ea7",
+   "L'examen de luxembourgeois pour la nationalité, quel niveau et quel prix ?": "dabe9bfaac29",
+   "Peut-on devenir luxembourgeois sans réussir l'examen de langue ?": "17c06bee54c3",
+   "Mon enfant est né au Luxembourg, est-il luxembourgeois ?": "8dcebbb18fd3"
+  },
+  "probleme_travail": {
+   "corps": "022a06615a9c",
+   "Je subis un harcèlement au travail, que faire ?": "d7095f2643ca",
+   "Suis-je protégée contre le licenciement si je suis enceinte ?": "b10ed34d7a0f",
+   "Que faire après un accident du travail ou de trajet ?": "e65ceec8c048"
   }
  }
 }
