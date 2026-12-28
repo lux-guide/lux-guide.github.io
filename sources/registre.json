@@ -435,7 +435,7 @@
    ],
    "code": 200,
    "vueLe": "2026-12-28",
-   "empreinte": "a3ffaf520a2f",
+   "empreinte": "89fc776f10ff",
    "modifiee": "2022-10-03",
    "precedente": "89fc776f10ff",
    "relue": "2026-12-27",
@@ -465,7 +465,7 @@
    ],
    "code": 200,
    "vueLe": "2026-12-28",
-   "empreinte": "3eca9a31f64b",
+   "empreinte": "73e4c26c9a5b",
    "modifiee": "2026-11-10",
    "precedente": "3eca9a31f64b",
    "instable": true
@@ -494,7 +494,7 @@
    ],
    "code": 200,
    "vueLe": "2026-12-28",
-   "empreinte": "eb0140c10c1f",
+   "empreinte": "bad1405d8837",
    "modifiee": "2026-11-10",
    "instable": true,
    "precedente": "eb0140c10c1f"
@@ -2834,6 +2834,46 @@
    "vueLe": "2026-12-28",
    "vide": true
   },
+  "https://legilux.public.lu/eli/etat/leg/rgd/2001/02/05/n3/jo": {
+   "depuis": "2026-12-28",
+   "titre": "Legilux, convention collective, toiture : couvreurs, charpentiers, ferblantiers",
+   "ou": [
+    "lois/conventions.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "vide": true
+  },
+  "https://legilux.public.lu/eli/etat/leg/rgd/2007/04/16/n1/jo": {
+   "depuis": "2026-12-28",
+   "titre": "Legilux, convention collective, peintres",
+   "ou": [
+    "lois/conventions.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "vide": true
+  },
+  "https://legilux.public.lu/eli/etat/leg/rgd/2007/04/16/n3/jo": {
+   "depuis": "2026-12-28",
+   "titre": "Legilux, convention collective, menuisiers",
+   "ou": [
+    "lois/conventions.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "vide": true
+  },
+  "https://legilux.public.lu/eli/etat/leg/rgd/2015/06/25/n7/jo": {
+   "depuis": "2026-12-28",
+   "titre": "Legilux, convention collective, plafonneurs et façadiers",
+   "ou": [
+    "lois/conventions.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "vide": true
+  },
   "https://legilux.public.lu/eli/etat/leg/rgd/2016/07/23/n7/jo": {
    "depuis": "2026-12-28",
    "titre": "Legilux, convention collective, électriciens",
@@ -2854,9 +2894,19 @@
    "vueLe": "2026-12-28",
    "vide": true
   },
+  "https://legilux.public.lu/eli/etat/leg/rgd/2018/11/09/a1046/jo": {
+   "depuis": "2026-12-28",
+   "titre": "Legilux, convention collective, cinémas",
+   "ou": [
+    "lois/conventions.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "vide": true
+  },
   "https://legilux.public.lu/eli/etat/leg/rgd/2018/11/09/a1062/jo": {
    "depuis": "2026-12-28",
-   "titre": "Legilux, convention collective, travailleurs intérimaires",
+   "titre": "Legilux, convention collective, intérim : les intérimaires",
    "ou": [
     "lois/conventions.html"
    ],
@@ -2866,7 +2916,7 @@
   },
   "https://legilux.public.lu/eli/etat/leg/rgd/2018/11/09/a1063/jo": {
    "depuis": "2026-12-28",
-   "titre": "Legilux, convention collective, personnel permanent des agences d'intérim",
+   "titre": "Legilux, convention collective, intérim : le personnel des agences",
    "ou": [
     "lois/conventions.html"
    ],
@@ -2886,7 +2936,7 @@
   },
   "https://legilux.public.lu/eli/etat/leg/rgd/2021/10/13/a738/jo": {
    "depuis": "2026-12-28",
-   "titre": "Legilux, convention collective, installateurs d'ascenseurs",
+   "titre": "Legilux, convention collective, ascensoristes",
    "ou": [
     "lois/conventions.html"
    ],
@@ -3415,9 +3465,9 @@
    ],
    "code": 200,
    "vueLe": "2026-12-28",
-   "empreinte": "6d83a47de169",
+   "empreinte": "770a48e5c72a",
    "instable": true,
-   "precedente": "5c4d7f677197"
+   "precedente": "b5daea0dc8f3"
   },
   "https://www.caa.lu/fr/consommateurs/resolution-extrajudiciaire-des-litiges": {
    "depuis": "2026-12-27",
@@ -3428,9 +3478,9 @@
    ],
    "code": 200,
    "vueLe": "2026-12-28",
-   "empreinte": "f8f7c27576d2",
+   "empreinte": "695d5c7a9c0c",
    "instable": true,
-   "precedente": "de9f02b4e2b1"
+   "precedente": "f7566860e09c"
   },
   "https://www.caa.lu/uploads/documents/files/Loi_ContratAssurance_1997-07-27_coord_2025-11-25.pdf": {
    "depuis": "2026-12-27",
@@ -3484,7 +3534,7 @@
    ],
    "code": 200,
    "vueLe": "2026-12-28",
-   "empreinte": "edd18edfd9b9",
+   "empreinte": "adbef2f56a35",
    "precedente": "adbef2f56a35",
    "relue": "2026-12-27",
    "instable": true
@@ -3569,7 +3619,7 @@
    ],
    "code": 200,
    "vueLe": "2026-12-28",
-   "empreinte": "a01f36de3d3d",
+   "empreinte": "814ac756eca1",
    "instable": true,
    "relue": "2026-12-27",
    "precedente": "a01f36de3d3d"
@@ -3610,8 +3660,8 @@
    ],
    "code": 200,
    "vueLe": "2026-12-28",
-   "empreinte": "99d9bd462b56",
-   "precedente": "4ddf0f1f267f",
+   "empreinte": "921d396e2283",
+   "precedente": "99d9bd462b56",
    "relue": "2026-12-27",
    "instable": true
   },
@@ -3623,9 +3673,9 @@
    ],
    "code": 200,
    "vueLe": "2026-12-28",
-   "empreinte": "8e46d7ad5a9c",
+   "empreinte": "7d0d76a40d33",
    "relue": "2026-12-28",
-   "precedente": "25e816c45829"
+   "precedente": "f1b8de2904a5"
   },
   "https://www.mobiliteit.lu/fr/tarifs-et-infos-pratiques/frontaliers/": {
    "depuis": "2026-12-27",
@@ -3635,9 +3685,9 @@
    ],
    "code": 200,
    "vueLe": "2026-12-28",
-   "empreinte": "8e46d7ad5a9c",
+   "empreinte": "7d0d76a40d33",
    "relue": "2026-12-28",
-   "precedente": "25e816c45829"
+   "precedente": "f1b8de2904a5"
   },
   "https://www.mobiliteit.lu/fr/tarifs-et-infos-pratiques/gratuite-et-tarifs/": {
    "depuis": "2026-12-27",
