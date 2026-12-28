@@ -308,7 +308,8 @@
    "code": 200,
    "vueLe": "2026-12-28",
    "empreinte": "a248bb627904",
-   "modifiee": "2026-11-04"
+   "modifiee": "2026-11-04",
+   "relue": "2026-12-28"
   },
   "https://cns.public.lu/fr/assure/droits-demarches/dossiers-thematiques/salaries-independants/indemnite-maladie-salaries.html": {
    "depuis": "2026-12-27",
@@ -343,6 +344,28 @@
    "empreinte": "327552897e07",
    "modifiee": "2026-12-01"
   },
+  "https://code.travail.gouv.fr/code-du-travail/l1234-1": {
+   "depuis": "2026-12-28",
+   "titre": "Service-Public.gouv.fr, être licencié : le préavis",
+   "ou": [
+    "lois/comparer.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "empreinte": "fabec7ee499f",
+   "modifiee": "2008-05-01"
+  },
+  "https://code.travail.gouv.fr/code-du-travail/l3142-4": {
+   "depuis": "2026-12-28",
+   "titre": "Service-Public.gouv.fr, se marier : le congé",
+   "ou": [
+    "lois/comparer.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "empreinte": "037d31055fe4",
+   "modifiee": "2026-06-14"
+  },
   "https://data.public.lu/fr/": {
    "depuis": "2026-12-27",
    "titre": "",
@@ -372,7 +395,7 @@
    ],
    "code": 200,
    "vueLe": "2026-12-28",
-   "empreinte": "1b3c8b259140",
+   "empreinte": "5009e247834c",
    "modifiee": "2026-12-21",
    "instable": true,
    "precedente": "5009e247834c"
@@ -401,7 +424,7 @@
    ],
    "code": 200,
    "vueLe": "2026-12-28",
-   "empreinte": "a3ffaf520a2f",
+   "empreinte": "89fc776f10ff",
    "modifiee": "2022-10-03",
    "precedente": "89fc776f10ff",
    "relue": "2026-12-27",
@@ -473,7 +496,7 @@
    ],
    "code": 200,
    "vueLe": "2026-12-28",
-   "empreinte": "7e8037e5e123",
+   "empreinte": "d2b32e650b95",
    "modifiee": "2026-12-17",
    "instable": true,
    "precedente": "7e8037e5e123"
@@ -555,6 +578,86 @@
    "code": 200,
    "vueLe": "2026-12-28",
    "empreinte": "5a32b7f0371d"
+  },
+  "https://emploi.belgique.be/fr/themes/contrats-de-travail/execution-du-contrat-de-travail/la-periode-dessai": {
+   "depuis": "2026-12-28",
+   "titre": "SPF Emploi belge, période d'essai",
+   "ou": [
+    "lois/comparer.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "empreinte": "06d7023aeb70"
+  },
+  "https://emploi.belgique.be/fr/themes/contrats-de-travail/fin-du-contrat-de-travail/fin-du-contrat-duree-indeterminee-1": {
+   "depuis": "2026-12-28",
+   "titre": "SPF Emploi belge, démissionner : le préavis",
+   "ou": [
+    "lois/comparer.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "empreinte": "49556d8c6aa8"
+  },
+  "https://emploi.belgique.be/fr/themes/contrats-de-travail/fin-du-contrat-de-travail/fin-du-contrat-duree-indeterminee-11": {
+   "depuis": "2026-12-28",
+   "titre": "SPF Emploi belge, être licencié : le préavis",
+   "ou": [
+    "lois/comparer.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "empreinte": "b680982c08c2"
+  },
+  "https://emploi.belgique.be/fr/themes/contrats-de-travail/suspension-du-contrat-de-travail/causes-de-suspension-propres-au-5": {
+   "depuis": "2026-12-28",
+   "titre": "SPF Emploi belge, se marier : le congé",
+   "ou": [
+    "lois/comparer.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "empreinte": "857df5293ec9"
+  },
+  "https://emploi.belgique.be/fr/themes/international/detachement/conditions-de-travail-respecter-en-cas-de-detachement-en-0": {
+   "depuis": "2026-12-28",
+   "titre": "SPF Emploi belge, durée du travail",
+   "ou": [
+    "lois/comparer.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "empreinte": "c116139272ce"
+  },
+  "https://emploi.belgique.be/fr/themes/international/detachement/conditions-de-travail-respecter-en-cas-de-detachement-en-1": {
+   "depuis": "2026-12-28",
+   "titre": "SPF Emploi belge, salaire minimum brut par mois",
+   "ou": [
+    "lois/comparer.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "empreinte": "528e0a57e01b"
+  },
+  "https://emploi.belgique.be/fr/themes/international/detachement/conditions-de-travail-respecter-en-cas-de-detachement-en-3": {
+   "depuis": "2026-12-28",
+   "titre": "SPF Emploi belge, congés payés",
+   "ou": [
+    "lois/comparer.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "empreinte": "f3b2f93feb52"
+  },
+  "https://emploi.belgique.be/fr/themes/jours-feries-et-conges/conge-de-naissance": {
+   "depuis": "2026-12-28",
+   "titre": "SPF Emploi belge, naissance : le congé du père ou du second parent",
+   "ou": [
+    "lois/comparer.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "empreinte": "0fed1faf168d"
   },
   "https://environnement.public.lu/fr.html": {
    "depuis": "2026-12-27",
@@ -1004,10 +1107,10 @@
    ],
    "code": 200,
    "vueLe": "2026-12-28",
-   "empreinte": "30bee51d92e3",
+   "empreinte": "aeebab935aaf",
    "modifiee": "2026-12-23",
-   "precedente": "2526572bcb80",
-   "aRelire": "2026-12-28"
+   "precedente": "30bee51d92e3",
+   "relue": "2026-12-28"
   },
   "https://guichet.public.lu/fr/citoyens/aides/logement-construction/aides-indirectes/remboursement-tva-taux-reduit.html": {
    "depuis": "2026-12-27",
@@ -1350,10 +1453,10 @@
    ],
    "code": 200,
    "vueLe": "2026-12-28",
-   "empreinte": "19ba7476b8b7",
+   "empreinte": "98dbaaf5eb7a",
    "modifiee": "2019-10-22",
-   "precedente": "0ef5006fc320",
-   "aRelire": "2026-12-28"
+   "precedente": "19ba7476b8b7",
+   "relue": "2026-12-28"
   },
   "https://guichet.public.lu/fr/citoyens/fiscalite/immobilier/depenses-deductibles/epargne-logement-resident.html": {
    "depuis": "2026-12-27",
@@ -1452,10 +1555,10 @@
    ],
    "code": 200,
    "vueLe": "2026-12-28",
-   "empreinte": "dd4c291fa5bc",
+   "empreinte": "d3dd63a0b161",
    "modifiee": "2023-05-25",
-   "precedente": "02196a348194",
-   "aRelire": "2026-12-28"
+   "precedente": "dd4c291fa5bc",
+   "relue": "2026-12-28"
   },
   "https://guichet.public.lu/fr/citoyens/logement/location.html": {
    "depuis": "2026-12-27",
@@ -1602,10 +1705,10 @@
    ],
    "code": 200,
    "vueLe": "2026-12-28",
-   "empreinte": "a78d9b54c565",
+   "empreinte": "476f2b0afba9",
    "modifiee": "2019-04-09",
-   "precedente": "68432c9cf4af",
-   "aRelire": "2026-12-28"
+   "precedente": "a78d9b54c565",
+   "relue": "2026-12-28"
   },
   "https://guichet.public.lu/fr/citoyens/sante/fin-vie/deces/declaration-succession.html": {
    "depuis": "2026-12-27",
@@ -1615,10 +1718,10 @@
    ],
    "code": 200,
    "vueLe": "2026-12-28",
-   "empreinte": "c2962e009878",
+   "empreinte": "42873880f786",
    "modifiee": "2019-11-06",
-   "precedente": "07b5381291ac",
-   "aRelire": "2026-12-28"
+   "precedente": "c2962e009878",
+   "relue": "2026-12-28"
   },
   "https://guichet.public.lu/fr/citoyens/sante/fin-vie/prestations-survivants/indemnite-funeraire.html": {
    "depuis": "2026-12-27",
@@ -1717,10 +1820,10 @@
    ],
    "code": 200,
    "vueLe": "2026-12-28",
-   "empreinte": "98696af92beb",
+   "empreinte": "8a982392a65a",
    "modifiee": "2026-10-22",
-   "precedente": "9fca502b4f02",
-   "aRelire": "2026-12-28"
+   "precedente": "98696af92beb",
+   "relue": "2026-12-28"
   },
   "https://guichet.public.lu/fr/citoyens/transport/transports-individuels/vehicule-motorise/immatriculer-vehicule/payer-taxe-vehicule-ue.html": {
    "depuis": "2026-12-27",
@@ -1730,10 +1833,10 @@
    ],
    "code": 200,
    "vueLe": "2026-12-28",
-   "empreinte": "72c4a3dd7c51",
+   "empreinte": "583ea827e102",
    "modifiee": "2023-07-18",
-   "precedente": "57a11013d589",
-   "aRelire": "2026-12-28"
+   "precedente": "72c4a3dd7c51",
+   "relue": "2026-12-28"
   },
   "https://guichet.public.lu/fr/citoyens/transport/transports-individuels/vehicule-motorise/immatriculer-vehicule/vehicule-demenagement-transfrontalier.html": {
    "depuis": "2026-12-27",
@@ -1755,10 +1858,10 @@
    ],
    "code": 200,
    "vueLe": "2026-12-28",
-   "empreinte": "27eb91158ac5",
+   "empreinte": "aab7ad1b4f20",
    "modifiee": "2026-04-16",
-   "precedente": "cda71149a510",
-   "aRelire": "2026-12-28"
+   "precedente": "27eb91158ac5",
+   "relue": "2026-12-28"
   },
   "https://guichet.public.lu/fr/citoyens/travail.html": {
    "depuis": "2026-12-27",
@@ -1790,10 +1893,10 @@
    ],
    "code": 200,
    "vueLe": "2026-12-28",
-   "empreinte": "e3394847638d",
+   "empreinte": "7247f894c852",
    "modifiee": "2026-02-13",
-   "precedente": "deef5fe5729e",
-   "aRelire": "2026-12-28"
+   "precedente": "e3394847638d",
+   "relue": "2026-12-28"
   },
   "https://guichet.public.lu/fr/citoyens/travail/conditions-travail/duree-travail/paiement-heures-supplementaires.html": {
    "depuis": "2026-12-27",
@@ -1814,10 +1917,10 @@
    ],
    "code": 200,
    "vueLe": "2026-12-28",
-   "empreinte": "2b0cb815ac6a",
+   "empreinte": "f4cc285202cd",
    "modifiee": "2023-04-03",
-   "precedente": "057c88ea20fa",
-   "aRelire": "2026-12-28"
+   "precedente": "2b0cb815ac6a",
+   "relue": "2026-12-28"
   },
   "https://guichet.public.lu/fr/citoyens/travail/conges-jours-feries/annuel/conge-legal-annuel.html": {
    "depuis": "2026-12-27",
@@ -1945,10 +2048,10 @@
    ],
    "code": 200,
    "vueLe": "2026-12-28",
-   "empreinte": "24777567a275",
+   "empreinte": "fa6f809025ff",
    "modifiee": "2020-04-01",
-   "precedente": "5a99aac2fb26",
-   "aRelire": "2026-12-28"
+   "precedente": "24777567a275",
+   "relue": "2026-12-28"
   },
   "https://immatriculation.ants.gouv.fr/": {
    "depuis": "2026-12-27",
@@ -2821,9 +2924,9 @@
    ],
    "code": 200,
    "vueLe": "2026-12-28",
-   "empreinte": "4d562c54b947",
+   "empreinte": "00792b2a950e",
    "instable": true,
-   "precedente": "0091e41b303b"
+   "precedente": "4d562c54b947"
   },
   "https://www.caa.lu/fr/consommateurs/resolution-extrajudiciaire-des-litiges": {
    "depuis": "2026-12-27",
@@ -2834,9 +2937,9 @@
    ],
    "code": 200,
    "vueLe": "2026-12-28",
-   "empreinte": "fa7a914e1099",
+   "empreinte": "26910a4a715a",
    "instable": true,
-   "precedente": "13a64defc083"
+   "precedente": "fa7a914e1099"
   },
   "https://www.caa.lu/uploads/documents/files/Loi_ContratAssurance_1997-07-27_coord_2025-11-25.pdf": {
    "depuis": "2026-12-27",
@@ -2890,7 +2993,7 @@
    ],
    "code": 200,
    "vueLe": "2026-12-28",
-   "empreinte": "edd18edfd9b9",
+   "empreinte": "adbef2f56a35",
    "precedente": "adbef2f56a35",
    "relue": "2026-12-27",
    "instable": true
@@ -2997,7 +3100,7 @@
    ],
    "code": 403,
    "vueLe": "2026-12-28",
-   "echecs": 1
+   "echecs": 2
   },
   "https://www.mediateurconsommation.lu/": {
    "depuis": "2026-12-27",
@@ -3030,9 +3133,8 @@
    "code": 200,
    "vueLe": "2026-12-28",
    "empreinte": "8e46d7ad5a9c",
-   "relue": "2026-12-27",
-   "precedente": "25e816c45829",
-   "aRelire": "2026-12-28"
+   "relue": "2026-12-28",
+   "precedente": "25e816c45829"
   },
   "https://www.mobiliteit.lu/fr/tarifs-et-infos-pratiques/frontaliers/": {
    "depuis": "2026-12-27",
@@ -3043,9 +3145,8 @@
    "code": 200,
    "vueLe": "2026-12-28",
    "empreinte": "8e46d7ad5a9c",
-   "relue": "2026-12-27",
-   "precedente": "25e816c45829",
-   "aRelire": "2026-12-28"
+   "relue": "2026-12-28",
+   "precedente": "25e816c45829"
   },
   "https://www.mobiliteit.lu/fr/tarifs-et-infos-pratiques/gratuite-et-tarifs/": {
    "depuis": "2026-12-27",
@@ -3058,6 +3159,126 @@
    "vueLe": "2026-12-28",
    "empreinte": "9cbda07956e6",
    "relue": "2026-12-27"
+  },
+  "https://www.service-public.gouv.fr/particuliers/vosdroits/F1168": {
+   "depuis": "2026-12-28",
+   "titre": "Service-Public.gouv.fr, quitter son logement",
+   "ou": [
+    "lois/comparer.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "empreinte": "dab038dc8602"
+  },
+  "https://www.service-public.gouv.fr/particuliers/vosdroits/F1314": {
+   "depuis": "2026-12-28",
+   "titre": "Service-Public.gouv.fr, augmenter le loyer",
+   "ou": [
+    "lois/comparer.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "empreinte": "78415ed88716"
+  },
+  "https://www.service-public.gouv.fr/particuliers/vosdroits/F1643": {
+   "depuis": "2026-12-28",
+   "titre": "Service-Public.gouv.fr, période d'essai",
+   "ou": [
+    "lois/comparer.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "empreinte": "5bb644c2a134"
+  },
+  "https://www.service-public.gouv.fr/particuliers/vosdroits/F1911": {
+   "depuis": "2026-12-28",
+   "titre": "Service-Public.gouv.fr, durée du travail",
+   "ou": [
+    "lois/comparer.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "empreinte": "6f596f2f06e3"
+  },
+  "https://www.service-public.gouv.fr/particuliers/vosdroits/F2213": {
+   "depuis": "2026-12-28",
+   "titre": "Service-Public.gouv.fr, naturalisation",
+   "ou": [
+    "lois/comparer.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "empreinte": "25e8c82dee14"
+  },
+  "https://www.service-public.gouv.fr/particuliers/vosdroits/F2258": {
+   "depuis": "2026-12-28",
+   "titre": "Service-Public.gouv.fr, congés payés",
+   "ou": [
+    "lois/comparer.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "empreinte": "f5473f8a781d"
+  },
+  "https://www.service-public.gouv.fr/particuliers/vosdroits/F2300": {
+   "depuis": "2026-12-28",
+   "titre": "Service-Public.gouv.fr, salaire minimum brut par mois",
+   "ou": [
+    "lois/comparer.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "empreinte": "412c922ddc88"
+  },
+  "https://www.service-public.gouv.fr/particuliers/vosdroits/F2391": {
+   "depuis": "2026-12-28",
+   "titre": "Service-Public.gouv.fr, heures supplémentaires",
+   "ou": [
+    "lois/comparer.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "empreinte": "05ad4987e28b"
+  },
+  "https://www.service-public.gouv.fr/particuliers/vosdroits/F2883": {
+   "depuis": "2026-12-28",
+   "titre": "Service-Public.gouv.fr, démissionner : le préavis",
+   "ou": [
+    "lois/comparer.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "empreinte": "85ddfdcfcda8"
+  },
+  "https://www.service-public.gouv.fr/particuliers/vosdroits/F31269": {
+   "depuis": "2026-12-28",
+   "titre": "Service-Public.gouv.fr, garantie locative",
+   "ou": [
+    "lois/comparer.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "empreinte": "2eba41d8cf91"
+  },
+  "https://www.service-public.gouv.fr/particuliers/vosdroits/F3156": {
+   "depuis": "2026-12-28",
+   "titre": "Service-Public.gouv.fr, naissance : le congé du père ou du second parent",
+   "ou": [
+    "lois/comparer.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "empreinte": "5ae4736cf136"
+  },
+  "https://www.service-public.gouv.fr/particuliers/vosdroits/F375": {
+   "depuis": "2026-12-28",
+   "titre": "Service-Public.gouv.fr, frais d'agence",
+   "ou": [
+    "lois/comparer.html"
+   ],
+   "code": 200,
+   "vueLe": "2026-12-28",
+   "empreinte": "b1e96725f282"
   }
  },
  "passage": "2026-12-28"

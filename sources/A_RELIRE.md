@@ -4,62 +4,9 @@
 
 Marche à suivre : ouvrir la page, comparer avec chaque fiche citée, corriger la fiche et sa mention « page lue le », relancer `node _outils/pages.js`, puis `node _outils/sources.js --lu <morceau de l'adresse>`.
 
-## Pages qui ont changé (13)
+## Pages qui ont changé (0)
 
-Leur texte n'est plus celui qui a été relevé la dernière fois.
-
-- [ ] Guichet.lu, crédit d'impôt sur les actes notariés
-  https://guichet.public.lu/fr/citoyens/aides/logement-construction/aides-indirectes/credit-impot-actes-notaries.html
-  Cité par : fiche/achat, fiche/changements_2027, avantages/bellegen-akt, app/emprunt_aides.js
-  Changée le 2026-12-28, date affichée par la page : 2026-12-23
-- [ ] Guichet.lu, droits de succession
-  https://guichet.public.lu/fr/citoyens/fiscalite/heritage-donation/succession/droits-succession-heritage.html
-  Cité par : fiche/couple
-  Changée le 2026-12-28, date affichée par la page : 2019-10-22
-- [ ] Guichet.lu, surendettement d'un particulier
-  https://guichet.public.lu/fr/citoyens/justice/surendettement/surendettement.html
-  Cité par : fiche/coup_dur
-  Changée le 2026-12-28, date affichée par la page : 2023-05-25
-- [ ] Guichet.lu, déclarer un décès
-  https://guichet.public.lu/fr/citoyens/sante/fin-vie/deces/declaration-deces.html
-  Cité par : fiche/deces
-  Changée le 2026-12-28, date affichée par la page : 2019-04-09
-- [ ] Guichet.lu, déclaration de succession
-  https://guichet.public.lu/fr/citoyens/sante/fin-vie/deces/declaration-succession.html
-  Cité par : fiche/deces
-  Changée le 2026-12-28, date affichée par la page : 2019-11-06
-- [ ] Guichet.lu, conformité du véhicule
-  https://guichet.public.lu/fr/citoyens/transport/transports-individuels/vehicule-motorise/immatriculer-vehicule/conformite-vehicule.html
-  Cité par : fiche/vehicule
-  Changée le 2026-12-28, date affichée par la page : 2026-10-22
-- [ ] Guichet.lu, TVA sur un véhicule acheté dans l'Union
-  https://guichet.public.lu/fr/citoyens/transport/transports-individuels/vehicule-motorise/immatriculer-vehicule/payer-taxe-vehicule-ue.html
-  Cité par : fiche/vehicule
-  Changée le 2026-12-28, date affichée par la page : 2023-07-18
-- [ ] Guichet.lu, mise hors circulation définitive d'un véhicule
-  https://guichet.public.lu/fr/citoyens/transport/transports-individuels/vehicule-motorise/vendre-retirer-vehicule/mise-hors-circulation-definitive.html
-  Cité par : fiche/quitter
-  Changée le 2026-12-28, date affichée par la page : 2026-04-16
-- [ ] Guichet.lu, contrat d'étudiant pendant les vacances
-  https://guichet.public.lu/fr/citoyens/travail/conditions-travail/contrat-jeunes-actifs/contrat-etudiant.html
-  Cité par : fiche/etudes
-  Changée le 2026-12-28, date affichée par la page : 2026-02-13
-- [ ] Guichet.lu, déclaration d'une incapacité de travail
-  https://guichet.public.lu/fr/citoyens/travail/conditions-travail/visite-medicale/incapacite-travail-reclassement/declaration-incapacite-travail.html
-  Cité par : fiche/maladie
-  Changée le 2026-12-28, date affichée par la page : 2023-04-03
-- [ ] Guichet.lu, licenciement avec préavis
-  https://guichet.public.lu/fr/entreprises/ressources-humaines/fin-relation-travail/licenciement-resiliation/licencier-preavis.html
-  Cité par : fiche/contrat_travail
-  Changée le 2026-12-28, date affichée par la page : 2020-04-01
-- [ ] mobiliteit.lu, venir depuis la France, la Belgique ou l'Allemagne
-  https://www.mobiliteit.lu/fr/frontaliers/
-  Cité par : frontaliers/
-  Changée le 2026-12-28
-- [ ] mobiliteit.lu, frontaliers
-  https://www.mobiliteit.lu/fr/tarifs-et-infos-pratiques/frontaliers/
-  Cité par : fiche/transport
-  Changée le 2026-12-28
+Rien.
 
 ## Liens cassés (0)
 
