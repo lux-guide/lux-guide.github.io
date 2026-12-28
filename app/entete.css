@@ -103,7 +103,13 @@ nav.tabs > a.entree { display: inline-flex; align-items: center; gap: 7px; }
   transition: color .16s, border-color .16s, background .16s;
 }
 .outil svg { width: 17px; height: 17px; display: block; }
-.outil-en { font-size: 13.5px; font-weight: 650; letter-spacing: .3px; }
+/* Le menu des langues, sur le site et sur les pages traduites */
+.langues { position: relative; flex: none; }
+.langues summary { list-style: none; cursor: pointer; }
+.langues summary::-webkit-details-marker { display: none; }
+.langues > div { position: absolute; right: 0; top: calc(100% + 8px); z-index: 60; min-width: 160px; padding: 6px; background: var(--surface); border: 1px solid var(--border-fort); border-radius: 12px; box-shadow: 0 12px 32px rgb(0 0 0 / .16); }
+.langues > div a { display: flex; align-items: center; min-height: 44px; padding: 0 12px; border-radius: 8px; color: var(--text); font-size: 15px; text-decoration: none; }
+.langues > div a:hover, .langues > div a:focus-visible { background: var(--accent-soft); color: var(--accent); }
 .outil:hover { color: var(--accent); border-color: var(--accent); background: var(--accent-soft); }
 .outil[aria-pressed="true"] { color: var(--accent); border-color: var(--accent); background: var(--accent-soft); }
 

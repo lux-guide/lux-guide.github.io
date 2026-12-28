@@ -178,10 +178,14 @@
   h += "</nav>";
 
   h += '<div class="top-outils">';
-  // Qui ne lit pas le français ne lira pas les menus : deux lettres, à la même
-  // place partout. Sur une fiche traduite, elles mènent à sa traduction.
-  var trad = document.querySelector('link[rel="alternate"][hreflang="en"]');
-  h += '<a class="outil outil-en" lang="en" hreflang="en" href="' + esc(racine + (trad ? trad.getAttribute("href").split("/").slice(-2).join("/") : "en/")) + '" title="Guides in English" aria-label="EN, guides in English">EN</a>';
+  // Qui ne lit pas le français ne lira pas les menus : un globe, à la même place
+  // partout, et chaque langue écrite dans sa langue. Sur une fiche traduite, le lien
+  // mène à sa traduction ; ailleurs, au sommaire de la langue.
+  h += '<details class="langues"><summary class="outil" title="Languages, idiomas, Sprachen, lingue" aria-label="Langues : English, português, Deutsch, italiano"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.7 3.9 5.7 3.9 9s-1.3 6.3-3.9 9c-2.6-2.7-3.9-5.7-3.9-9S9.4 5.7 12 3z"/></svg></summary><div>' +
+    [["en", "English"], ["pt", "Português"], ["de", "Deutsch"], ["it", "Italiano"]].map(function (l) {
+      var t = document.querySelector('link[rel="alternate"][hreflang="' + l[0] + '"]');
+      return '<a lang="' + l[0] + '" hreflang="' + l[0] + '" href="' + esc(racine + (t ? t.getAttribute("href").split("/").slice(-2).join("/") : l[0] + "/")) + '">' + l[1] + "</a>";
+    }).join("") + "</div></details>";
   // La recherche universelle (app/palette.js, qui écoute ce bouton). Un bouton
   // sur toutes les pages : le raccourci clavier ne se devine pas, et un
   // téléphone n'a pas de clavier. Le raccourci s'écrit à côté de la loupe sur
@@ -327,6 +331,13 @@
     fermerMenus();
   });
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") fermerMenus(); });
+  // Le menu des langues est un simple details : il s'ouvre seul, on ne fait que le refermer.
+  var langues = document.querySelector("#entete .langues");
+  document.addEventListener("click", function (e) { if (langues && !langues.contains(e.target)) langues.open = false; });
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "Escape" || !langues || !langues.open) return;
+    langues.open = false; langues.querySelector("summary").focus();
+  });
   // Seule la largeur compte : sur telephone, la barre d'adresse qui se replie
   // change la hauteur et refermait le menu qu'on venait d'ouvrir.
   var largeur = window.innerWidth;

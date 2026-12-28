@@ -1,0 +1,80 @@
+{
+ "pt": {
+  "arrivee": {
+   "corps": "93941ec75c52",
+   "Dans quel ordre faire les démarches en arrivant ?": "c3f69d966a99",
+   "Je suis hébergé chez quelqu'un, puis-je me déclarer à la commune ?": "94bf11d33546",
+   "Comment obtient-on le matricule ?": "2fcffce6b4e6"
+  },
+  "matricule": {
+   "corps": "c58c521b24ba",
+   "Qui déclare l'entrée à la sécurité sociale ?": "dae600ecda2c"
+  },
+  "recherche_logement": {
+   "corps": "65df36f09ffb",
+   "Comment repérer une fausse annonce de logement ?": "bcf5d3b46777",
+   "Combien paient vraiment les locataires ?": "257ed9706005",
+   "Où trouver une colocation au Luxembourg ?": "5fe7ef953d6b"
+  },
+  "coup_dur": {
+   "corps": "09948adf1730",
+   "Je n'ai nulle part où dormir ce soir, où aller ?": "91252f5399e5",
+   "Je n'ai plus d'argent pour manger, où trouver de l'aide ?": "1e98048701f7",
+   "Je n'arrive plus à payer mon loyer, qui peut m'aider ?": "b82eb5235822",
+   "Comment avoir un avocat gratuit ?": "02a4573756e5",
+   "J'ai trop de dettes, existe-t-il une procédure ?": "86e6d238110c"
+  }
+ },
+ "de": {
+  "arrivee": {
+   "corps": "93941ec75c52",
+   "Dans quel ordre faire les démarches en arrivant ?": "c3f69d966a99",
+   "Je suis hébergé chez quelqu'un, puis-je me déclarer à la commune ?": "94bf11d33546",
+   "Comment obtient-on le matricule ?": "2fcffce6b4e6"
+  },
+  "matricule": {
+   "corps": "c58c521b24ba",
+   "Qui déclare l'entrée à la sécurité sociale ?": "dae600ecda2c"
+  },
+  "recherche_logement": {
+   "corps": "65df36f09ffb",
+   "Comment repérer une fausse annonce de logement ?": "bcf5d3b46777",
+   "Combien paient vraiment les locataires ?": "257ed9706005",
+   "Où trouver une colocation au Luxembourg ?": "5fe7ef953d6b"
+  },
+  "coup_dur": {
+   "corps": "09948adf1730",
+   "Je n'ai nulle part où dormir ce soir, où aller ?": "91252f5399e5",
+   "Je n'ai plus d'argent pour manger, où trouver de l'aide ?": "1e98048701f7",
+   "Je n'arrive plus à payer mon loyer, qui peut m'aider ?": "b82eb5235822",
+   "Comment avoir un avocat gratuit ?": "02a4573756e5",
+   "J'ai trop de dettes, existe-t-il une procédure ?": "86e6d238110c"
+  }
+ },
+ "it": {
+  "arrivee": {
+   "corps": "93941ec75c52",
+   "Dans quel ordre faire les démarches en arrivant ?": "c3f69d966a99",
+   "Je suis hébergé chez quelqu'un, puis-je me déclarer à la commune ?": "94bf11d33546",
+   "Comment obtient-on le matricule ?": "2fcffce6b4e6"
+  },
+  "matricule": {
+   "corps": "c58c521b24ba",
+   "Qui déclare l'entrée à la sécurité sociale ?": "dae600ecda2c"
+  },
+  "recherche_logement": {
+   "corps": "65df36f09ffb",
+   "Comment repérer une fausse annonce de logement ?": "bcf5d3b46777",
+   "Combien paient vraiment les locataires ?": "257ed9706005",
+   "Où trouver une colocation au Luxembourg ?": "5fe7ef953d6b"
+  },
+  "coup_dur": {
+   "corps": "09948adf1730",
+   "Je n'ai nulle part où dormir ce soir, où aller ?": "91252f5399e5",
+   "Je n'ai plus d'argent pour manger, où trouver de l'aide ?": "1e98048701f7",
+   "Je n'arrive plus à payer mon loyer, qui peut m'aider ?": "b82eb5235822",
+   "Comment avoir un avocat gratuit ?": "02a4573756e5",
+   "J'ai trop de dettes, existe-t-il une procédure ?": "86e6d238110c"
+  }
+ }
+}
