@@ -5,7 +5,8 @@
 // Sources vérifiées le 27 décembre 2026 : Guichet.lu, page « déménagement
 // transfrontalier » mise à jour le 16.04.2026 (ordre des étapes, plaques,
 // montants) ; SNCA et douanes (adresses) ; SNCT, prix au 02.05.2025.
-// Pages des vendeurs (France, Belgique, Allemagne) : pas relues à cette date.
+// Vendeur en France : Service-Public.gouv.fr, lu le 28 décembre 2026.
+// Vendeurs en Belgique et en Allemagne : pages non accessibles d'ici, pas relues.
 
 window.FICHES = window.FICHES || {};
 
@@ -199,6 +200,7 @@ window.FICHES.vehicule = {
     { t: "Guichet.lu, conformité du véhicule", u: "https://guichet.public.lu/fr/citoyens/transport/transports-individuels/vehicule-motorise/immatriculer-vehicule/conformite-vehicule.html" },
     { t: "Guichet.lu, contrôle technique", u: "https://guichet.public.lu/fr/citoyens/transport/transports-individuels/vehicule-motorise/controle-technique-pneumatiques/controle-technique-obligatoire-vehicule.html" },
     { t: "SNCT, prix du contrôle technique", u: "https://snct.lu/prix/" },
+    { t: "Service-Public.gouv.fr, vendre son véhicule (page lue le 28 décembre 2026)", u: "https://www.service-public.gouv.fr/particuliers/vosdroits/F1707" },
     { t: "France, déclarer la cession d'un véhicule", u: "https://immatriculation.ants.gouv.fr/" },
     { t: "France, certificat de cession Cerfa 15776", u: "https://www.formulaires.service-public.gouv.fr/gf/cerfa_15776.do" },
     { t: "Belgique, exporter un véhicule", u: "https://mobilit.belgium.be/fr/route/immatriculer-et-radier/exporter-un-vehicule-plaque-x" },

@@ -19,6 +19,16 @@
   "ko": 102,
   "vu": "2026-12-28"
  },
+ "logement-abordable": {
+  "nom": "Logement abordable",
+  "titre": "Loi modifiée du 7 août 2023 relative au logement abordable",
+  "theme": "Logement",
+  "date": "2026-10-02",
+  "lien": "https://legilux.public.lu/eli/etat/leg/loi/2023/08/07/a611/consolide/20261002",
+  "articles": 100,
+  "ko": 165,
+  "vu": "2026-12-28"
+ },
  "subvention-loyer": {
   "nom": "Subvention de loyer",
   "titre": "Loi modifiée du 22 juillet 2022 relative à une subvention de loyer",

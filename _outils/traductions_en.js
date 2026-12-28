@@ -196,17 +196,17 @@ module.exports = {
   },
   transport: {
     fichier: "public-transport", titre: "Free public transport", seo: "Free public transport in Luxembourg: what is free, what is not", theme: "Getting around",
-    resume: "Free across the country since February 2020, but services vary a lot from one commune to another.",
+    resume: "Free across the country since March 2020, but services vary a lot from one commune to another.",
     corps: [
-      "Since 29 February 2020, public transport has been free for everyone across the whole country: buses, trams and second-class trains, with no ticket to buy. Cross-border commuters benefit too, but only on the Luxembourg part of their journey. Two things still cost money: first class on trains, and travel beyond the border.",
+      "Since 1 March 2020, public transport has been free for everyone across the whole country: buses, trams and second-class trains, with no ticket to buy. Cross-border commuters benefit too, but only on the Luxembourg part of their journey. Two things still cost money: first class on trains, and travel beyond the border.",
       "First class costs 3 euros for two hours, 6 euros a day, 60 euros a month or 500 euros a year. RegioZone cross-border buses cost 3 euros for two hours, 5 euros a day, 40 euros a month or 360 euros a year. Buy the ticket before you board, in the CFL go app or at CFL machines. By train, second class stays free as far as Athus, Audun-le-Tiche and Volmerange-les-Mines.",
       "Free transport matters more than you might think in a family budget, and can be a good reason not to buy a second car. The service has to be there, though: the network is dense around the capital and along the railway lines, but much thinner in rural areas, where a car is often still essential.",
       "Before you choose a commune, check the actual timetable from the nearest stop, at the times you will travel, and not only that a line exists. Free park-and-ride sites on the outskirts also let you combine car and train, and avoid parking in the city, which is expensive and limited."
     ],
     aRetenir: ["Free across the country in second class, no ticket needed.", "You pay for first class and for travel beyond the border.", "Check the real service before you choose a commune.", "It may save you a second car."],
-    faq: [["Is the train free from Thionville, Arlon or Trier?", "Only on the Luxembourg part of the journey, in second class. You pay for the part outside the country. Second-class trains stay free as far as Athus, Audun-le-Tiche and Volmerange-les-Mines."], ["Is public transport really free?", "Yes, since February 2020, across the whole country and for everyone, including cross-border commuters on the Luxembourg part of the journey. First class on trains and travel beyond the border still cost money."]],
+    faq: [["Is the train free from Thionville, Arlon or Trier?", "Only on the Luxembourg part of the journey, in second class. You pay for the part outside the country. Second-class trains stay free as far as Athus, Audun-le-Tiche and Volmerange-les-Mines."], ["Is public transport really free?", "Yes, since March 2020, across the whole country and for everyone, including cross-border commuters on the Luxembourg part of the journey. First class on trains and travel beyond the border still cost money."]],
     sources: ["mobiliteit.lu, free travel and fares", "mobiliteit.lu, cross-border commuters", "Ministerial regulation of 18 December 2025, public transport fares"],
-    empreinte: "d1e338df7c24"
+    empreinte: "d157ada8e71c"
   },
   permis: {
     fichier: "driving-licence", titre: "Driving licence", seo: "Using or exchanging a foreign driving licence in Luxembourg", theme: "Getting around",
@@ -267,7 +267,7 @@ module.exports = {
       ["How long do I have to register a car I bring with me?", "Six months from your declaration of arrival at the commune. Before the SNCA, you need the registration number, Luxembourg insurance and the 705 sticker from customs, which is required even when no VAT is due."],
       ["How do I register an imported car?", "It depends on your situation. Import: number and plates, insurance, €50 registration duty, 705 sticker from customs, then an appointment at the SNCA with a valid roadworthiness test. Buying from a dealer: they take care of it. Buying from a private seller: it is up to you, with both parts of the certificate."]
     ],
-    sources: ["Guichet.lu, registering a vehicle when you move", "SNCA, used vehicle registered in the EU", "Customs, issuing the 705 sticker", "Customs, new address in the north", "Guichet.lu, VAT on a vehicle bought in the EU", "Customs, questions about vehicles", "Guichet.lu, buying a vehicle registered in Luxembourg", "Guichet.lu, vehicle conformity", "Guichet.lu, roadworthiness test", "SNCT, price of the roadworthiness test", "France, declaring the transfer of a vehicle", "France, transfer certificate Cerfa 15776", "Belgium, exporting a vehicle", "Belgium, Car-Pass", "Germany, export plate, Berlin service"],
-    empreinte: "44d7137e497b"
+    sources: ["Guichet.lu, registering a vehicle when you move", "SNCA, used vehicle registered in the EU", "Customs, issuing the 705 sticker", "Customs, new address in the north", "Guichet.lu, VAT on a vehicle bought in the EU", "Customs, questions about vehicles", "Guichet.lu, buying a vehicle registered in Luxembourg", "Guichet.lu, vehicle conformity", "Guichet.lu, roadworthiness test", "SNCT, price of the roadworthiness test", "Service-Public.gouv.fr, selling your vehicle", "France, declaring the transfer of a vehicle", "France, transfer certificate Cerfa 15776", "Belgium, exporting a vehicle", "Belgium, Car-Pass", "Germany, export plate, Berlin service"],
+    empreinte: "fb7f3770da70"
   }
 };

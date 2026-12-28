@@ -10,7 +10,8 @@ Type : contenu. Suite du ticket 033.
 **Cherché sur les sites accessibles, pas trouvé** :
 
 - Télécom : délais, 4G provisoire, engagement de 12 à 24 mois. Transport : parkings relais gratuits.
-- Logement abordable : « tous les revenus depuis 2026 », formule de revente ; le délai de neuf mois part de l'acte sur une page et de la remise des clés sur une autre. Plafonds de 2027 non publiés.
+- Logement abordable : plafonds de 2027 non publiés.
 - Bail : frais d'agence entièrement au locataire avant 2024. Chômage : demande en ligne « depuis le 1er juillet 2025 ».
-- Véhicule : pièces du vendeur en France, en Belgique et en Allemagne.
-- Début de la gratuité des transports : 29 février 2020 sur le site, 1er mars 2020 sur mobiliteit.lu.
+- Véhicule : pièces du vendeur en Belgique (belgium.be refuse les robots) et en Allemagne.
+
+**Réglé le 28-12-2026** : logement abordable (loi du 7 août 2023, articles 7 à 10), vendeur en France (Service-Public.gouv.fr), gratuité des transports (1er mars 2020).
