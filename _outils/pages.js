@@ -426,7 +426,7 @@ function pageLettres() {
     h.push('<section class="lt" id="' + l.id + '"><h2 tabindex="-1">' + esc(l.titre) + "</h2><p>" + esc(l.quand) + '</p>\n<div class="lt-grille"><div class="lt-form"></div>\n<article class="lt-papier" aria-label="La lettre">' + L.papier(l, {}) + '</article>\n<div class="lt-regles"><h3>À savoir</h3><ul>' +
       l.regles.map(function (r) { return "<li>" + esc(r) + "</li>"; }).join("") + "</ul><h3>Comment l'envoyer</h3><p>" + esc(l.envoi) + '</p><p class="lt-sources">' + l.sources.map(function (s) { return lien(s.u, s.t); }).join("\n") + '<a href="../fiches/' + l.fiche[0].replace(/_/g, "-") + '.html">La fiche : ' + esc(l.fiche[1]) + "</a></p></div></div></section>\n");
   });
-  h.push('</div>\n<p class="hint" style="margin-top:34px">Ce sont des modèles, pas un conseil juridique. En cas de litige, relisez votre contrat et demandez conseil avant d\'envoyer.</p>\n</main>\n<script src="../app/lettres.js?v=2"></script>\n');
+  h.push('</div>\n<p class="hint" style="margin-top:34px">Ce sont des modèles, pas un conseil juridique. En cas de litige, relisez votre contrat et demandez conseil avant d\'envoyer.</p>\n</main>\n<script src="../app/lettres.js?v=3"></script>\n');
   var corps = h.join("");
   return { fichier: "lettres/index.html", corps: corps, rendre: function () {
     return tete({ titre: "Lettres types au Luxembourg : bail, garantie, démission", desc: desc, url: SITE + "lettres/", type: "website", css: "lettres.css?v=1", ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Lettres", "lettres/"]])] } }) + corps + PIED;
@@ -491,7 +491,7 @@ function pageEcheances() {
       return "<li><b>" + esc(typeof r.t === "function" ? r.t(null) : r.t) + " :</b> " + esc(r.quand.charAt(0).toLowerCase() + r.quand.slice(1)) + ". " + lien(r.s[1], r.s[0]) + "</li>";
     }).join("") + "</ul>");
   });
-  h.push('<p class="hint">Pages lues le 27 décembre 2026. Les dates calculées sont une aide : en cas de doute, l\'administration fait foi.</p></div>\n</main>\n<script src="../app/echeances.js?v=2"></script>\n');
+  h.push('<p class="hint">Pages lues le 27 décembre 2026. Les dates calculées sont une aide : en cas de doute, l\'administration fait foi.</p></div>\n</main>\n<script src="../app/echeances.js?v=3"></script>\n');
   var corps = h.join("");
   return { fichier: "echeances/index.html", corps: corps, rendre: function () {
     return tete({ titre: "Mes échéances au Luxembourg : tous les délais à respecter", desc: desc, url: SITE + "echeances/", type: "website", css: "echeances.css?v=1", ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Mes échéances", "echeances/"]])] } }) + corps + PIED;
@@ -639,7 +639,7 @@ function pageFrontaliers() {
 function pageQuestions() {
   var Q = require("./forums.js"), h = [], titre = "Vivre au Luxembourg : vos questions, nos réponses", url = SITE + "questions/";
   var total = Q.THEMES.reduce(function (n, t) { return n + t.fr + t.en; }, 0), n = 0, max = Q.THEMES[0].fr + Q.THEMES[0].en;
-  Q.THEMES.forEach(function (t) { n += t.questions.length; });
+  Q.THEMES.forEach(function (t) { n += t.questions.length + (t.plus || []).length; });
   var desc = "Travail, visa, diplômes, logement, école, salaire : les " + n + " questions les plus typiques sur la vie au Luxembourg, avec une réponse courte et sa source officielle.";
   function nb(x) { return String(x).replace(/\B(?=(\d{3})+$)/g, "\u202f"); }
   h.push('<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> Questions</nav>\n<h1>' + titre + '</h1>\n' +
@@ -661,12 +661,19 @@ function pageQuestions() {
       var f = KB.fiches.filter(function (y) { return y.id === x.fiche; })[0], s = f.sources.filter(function (y) { return y.u; }).length;
       h.push('<h3 id="' + ancre(q) + '">' + esc(q) + "</h3>\n<p>" + esc(x.a) + '</p>\n<p class="qu-suite"><a href="../fiches/' + page(f) + '">' + esc(f.titre) + "</a>, avec " + (s > 1 ? "ses " + s + " sources officielles" : "sa source officielle") + "</p>\n");
     });
+    if (t.plus) h.push('<h3 class="qu-titre">D\'autres questions du même thème</h3>\n' + t.plus.map(function (q) {
+      var x = KB.faq.filter(function (y) { return y.q === q; })[0];
+      if (!x) throw new Error("Question absente de app/kb.js : " + q);
+      var f = KB.fiches.filter(function (y) { return y.id === x.fiche; })[0];
+      return '<details class="qu-plus" id="' + ancre(q) + '"><summary>' + esc(q) + "</summary><p>" + esc(x.a) + '</p><p class="qu-suite"><a href="../fiches/' + page(f) + '">' + esc(f.titre) + "</a>, avec ses sources officielles</p></details>\n";
+    }).join(""));
+    if (t.documents) h.push('<div class="qu-docs"><h3>Documents et outils utiles</h3>\n<ul>' + t.documents.map(function (d) { return '<li><a href="' + esc(d[1]) + '" rel="noopener">' + esc(d[0]) + "</a><span>" + esc(d[2]) + "</span></li>"; }).join("\n") + "</ul></div>\n");
     h.push('<p class="hint">Sur le forum : ' + t.exemples.map(function (e) { return '<a href="' + esc(e[1]) + '" rel="noopener">' + esc(e[0]) + "</a>"; }).join(", ") + ".</p></section>\n");
   });
   h.push('</div>\n<aside class="detail-cote">\n<div class="bloc cle"><h2>Par thème</h2>' + Q.THEMES.map(function (t) { return '<a href="#' + t.id + '">' + esc(t.nom) + "</a>"; }).join("\n") + '</div>\n<div class="bloc"><h2>Pour aller plus loin</h2><a href="../fiches/">Toutes les fiches</a><a href="../salaire-net/">Du brut au net</a><a href="../communes/">Toutes les communes</a><a href="../frontaliers/">Le guide des frontaliers</a><a href="../sources/">Nos sources officielles</a></div>\n</aside>\n</div>\n</main>\n');
   var corps = h.join("");
   return { fichier: "questions/index.html", corps: corps, rendre: function (date) {
-    return tete({ titre: "Vivre et travailler au Luxembourg : " + n + " questions, réponses sourcées", desc: desc, url: url, type: "article", css: "questions.css?v=1", ld: graphe(titre, desc, url, date, [["Accueil", ""], ["Questions", "questions/"]]) }) + corps + PIED;
+    return tete({ titre: "Vivre et travailler au Luxembourg : " + n + " questions, réponses sourcées", desc: desc, url: url, type: "article", css: "questions.css?v=2", ld: graphe(titre, desc, url, date, [["Accueil", ""], ["Questions", "questions/"]]) }) + corps + PIED;
   } };
 }
 

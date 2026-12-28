@@ -1,5 +1,26 @@
 {
  "pages": {
+  "https://adem.public.lu/dam-assets/fr/publications/adem/metiers-penurie.pdf": {
+   "depuis": "2026-12-28",
+   "titre": "ADEM, liste 2026 des métiers très en pénurie (PDF)",
+   "ou": [
+    "travail/"
+   ]
+  },
+  "https://adem.public.lu/fr/demandeurs-demploi/Creer-ou-reprendre-une-entreprise/INdemnisation-pendant-la-periode-de-creation-ou-de-reprise-d_une-entreprise.html": {
+   "depuis": "2026-12-28",
+   "titre": "ADEM, indemnisation pendant la création d'entreprise",
+   "ou": [
+    "fiche/chomage"
+   ]
+  },
+  "https://adem.public.lu/fr/demandeurs-demploi/Creer-ou-reprendre-une-entreprise/start-your-business.html": {
+   "depuis": "2026-12-28",
+   "titre": "StartYourBusiness (ADEM)",
+   "ou": [
+    "questions/"
+   ]
+  },
   "https://adem.public.lu/fr/demandeurs-demploi/consulter-offres-demploi.html": {
    "depuis": "2026-12-27",
    "titre": "ADEM, consulter les offres d'emploi",
@@ -10,6 +31,13 @@
    "vueLe": "2026-12-28",
    "empreinte": "21d28a6a4c81",
    "modifiee": "2025-06-10"
+  },
+  "https://adem.public.lu/fr/demandeurs-demploi/consulter-offres-demploi/adem-jobboard.html": {
+   "depuis": "2026-12-28",
+   "titre": "",
+   "ou": [
+    "app/travail.js"
+   ]
   },
   "https://adem.public.lu/fr/demandeurs-demploi/demander-indemnites-chomage/frontaliers/frontaliers-salaries.html": {
    "depuis": "2026-12-27",
@@ -54,6 +82,13 @@
    "vueLe": "2026-12-28",
    "empreinte": "94ef0ac59cc4",
    "modifiee": "2026-04-17"
+  },
+  "https://adem.public.lu/fr/marche-emploi-luxembourg/international-dynamique/etranger.html": {
+   "depuis": "2026-12-28",
+   "titre": "ADEM, travailler quand on vient d'un pays hors de l'Union",
+   "ou": [
+    "fiche/titre_sejour"
+   ]
   },
   "https://cae.public.lu/fr/actualites/2026/hausse-salaire-minim.html": {
    "depuis": "2026-12-27",
@@ -151,6 +186,13 @@
    "vueLe": "2026-12-28",
    "empreinte": "daf0ed5a5f6e"
   },
+  "https://ccss.public.lu/dam-assets/formulaires/fr/ccss-instructions-admission-assurance-volontaire-maladie-FR.pdf": {
+   "depuis": "2026-12-28",
+   "titre": "Notice de l'assurance maladie volontaire (PDF)",
+   "ou": [
+    "questions/"
+   ]
+  },
   "https://ccss.public.lu/fr.html": {
    "depuis": "2026-12-27",
    "titre": "Centre commun de la sécurité sociale",
@@ -185,6 +227,14 @@
    "empreinte": "a9541008e66d",
    "modifiee": "2024-03-27"
   },
+  "https://ccss.public.lu/fr/employeurs/secteur-prive/activite-etranger/art13.html": {
+   "depuis": "2026-12-28",
+   "titre": "CCSS, activité dans plusieurs pays",
+   "ou": [
+    "fiche/frontalier",
+    "questions/"
+   ]
+  },
   "https://ccss.public.lu/fr/independants/commencer-arreter-activite/affilier.html": {
    "depuis": "2026-12-27",
    "titre": "CCSS, s'affilier comme indépendant",
@@ -196,16 +246,32 @@
    "empreinte": "2c82fca5893b",
    "modifiee": "2025-08-18"
   },
+  "https://ccss.public.lu/fr/independants/cotisations-sociales/assiette-cotisation-adaptation.html": {
+   "depuis": "2026-12-28",
+   "titre": "CCSS, assiette de cotisation des indépendants",
+   "ou": [
+    "fiche/independant"
+   ]
+  },
   "https://ccss.public.lu/fr/parametres-sociaux.html": {
    "depuis": "2026-12-28",
-   "titre": "CCSS, paramètres sociaux",
+   "titre": "CCSS, paramètres sociaux 2026",
    "ou": [
+    "fiche/independant",
+    "fiche/etudes",
     "lois/conventions.html"
    ],
    "code": 200,
    "vueLe": "2026-12-28",
    "empreinte": "7dfe4321ceb6",
    "modifiee": "2026-11-30"
+  },
+  "https://ccss.public.lu/fr/particuliers/assures-volontaires/assurance-volontaire-maladie/affiliation-volontaire-assurance-maladie.html": {
+   "depuis": "2026-12-28",
+   "titre": "CCSS, assurance maladie volontaire",
+   "ou": [
+    "fiche/assurance_sante"
+   ]
   },
   "https://cnap.public.lu/fr/actualites/2026/changements2027.html": {
    "depuis": "2026-12-27",
@@ -276,6 +342,13 @@
    "vueLe": "2026-12-28",
    "vide": true
   },
+  "https://cns.public.lu/dam-assets/formulaires/prestations-en-especes/RPTRT-FR-.pdf": {
+   "depuis": "2026-12-28",
+   "titre": "Reprise progressive du travail (formulaire CNS)",
+   "ou": [
+    "questions/"
+   ]
+  },
   "https://cns.public.lu/dam-assets/publications/decompte-annuel/budget-amm-2027.pdf": {
    "depuis": "2026-12-27",
    "titre": "CNS, budget 2027 de l'assurance maladie-maternité",
@@ -307,6 +380,13 @@
    "vueLe": "2026-12-28",
    "empreinte": "9cc6d4ba9e3c",
    "modifiee": "2026-12-21"
+  },
+  "https://cns.public.lu/fr/assure/droits-demarches/dossiers-thematiques/acces-soins-non-assures.html": {
+   "depuis": "2026-12-28",
+   "titre": "CNS, accès aux soins",
+   "ou": [
+    "fiche/assurance_sante"
+   ]
   },
   "https://cns.public.lu/fr/assure/droits-demarches/dossiers-thematiques/dependance.html": {
    "depuis": "2026-12-28",
@@ -365,6 +445,13 @@
    "empreinte": "7ac61d63c798",
    "modifiee": "2026-07-14"
   },
+  "https://cns.public.lu/fr/assure/droits-demarches/dossiers-thematiques/salaries-independants/reprise-progressive-raisons-therapeutiques.html": {
+   "depuis": "2026-12-28",
+   "titre": "CNS, reprise progressive",
+   "ou": [
+    "fiche/maladie"
+   ]
+  },
   "https://cns.public.lu/fr/assure/droits-demarches/dossiers-thematiques/salaries-independants/sorties-autorisees-maladie.html": {
    "depuis": "2026-12-27",
    "titre": "CNS, sorties autorisées en maladie",
@@ -398,6 +485,13 @@
    "empreinte": "0cc55b64609b",
    "modifiee": "2026-05-20"
   },
+  "https://cns.public.lu/fr/assure/remboursements/prestations-remboursees/hospitalisation-cure-reeducation.html": {
+   "depuis": "2026-12-28",
+   "titre": "CNS, hospitalisation",
+   "ou": [
+    "fiche/assurance_sante"
+   ]
+  },
   "https://cns.public.lu/fr/assure/remboursements/prestations-remboursees/prestations-medicales/medecins.html": {
    "depuis": "2026-12-27",
    "titre": "CNS, remboursement des soins médicaux",
@@ -408,6 +502,20 @@
    "vueLe": "2026-12-28",
    "empreinte": "327552897e07",
    "modifiee": "2026-12-01"
+  },
+  "https://cns.public.lu/fr/assure/remboursements/prestations-remboursees/prestations-medicales/psychotherapie.html": {
+   "depuis": "2026-12-28",
+   "titre": "CNS, psychothérapie",
+   "ou": [
+    "fiche/assurance_sante"
+   ]
+  },
+  "https://cns.public.lu/fr/assure/remboursements/prestations-remboursees/prestations-paramedicales/sages-femmes.html": {
+   "depuis": "2026-12-28",
+   "titre": "CNS, sages-femmes",
+   "ou": [
+    "fiche/sante_pratique"
+   ]
   },
   "https://cns.public.lu/fr/assure/remboursements/prestations-remboursees/vaccination.html": {
    "depuis": "2026-12-28",
@@ -442,6 +550,27 @@
    "empreinte": "037d31055fe4",
    "modifiee": "2026-06-14"
   },
+  "https://data.legilux.public.lu/filestore/eli/etat/leg/loi/1993/04/08/n2/jo/fr/html/eli-etat-leg-loi-1993-04-08-n2-jo-fr-html.html": {
+   "depuis": "2026-12-28",
+   "titre": "Legilux, article 815 du Code civil",
+   "ou": [
+    "fiche/achat"
+   ]
+  },
+  "https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2016/10/28/n2/jo/fr/html/eli-etat-leg-loi-2016-10-28-n2-jo-fr-html.html": {
+   "depuis": "2026-12-28",
+   "titre": "Legilux, loi du 28 octobre 2016 sur les qualifications professionnelles",
+   "ou": [
+    "fiche/metiers_sante"
+   ]
+  },
+  "https://data.legilux.public.lu/filestore/eli/etat/leg/rgd/2017/02/17/a241/jo/fr/html/eli-etat-leg-rgd-2017-02-17-a241-jo-fr-html.html": {
+   "depuis": "2026-12-28",
+   "titre": "Legilux, règlement grand-ducal du 17 février 2017",
+   "ou": [
+    "fiche/metiers_sante"
+   ]
+  },
   "https://data.public.lu/fr/": {
    "depuis": "2026-12-27",
    "titre": "",
@@ -475,6 +604,14 @@
    "modifiee": "2026-12-21",
    "instable": true,
    "precedente": "5009e247834c"
+  },
+  "https://data.public.lu/fr/datasets/chiffres-cles-de-ladem/": {
+   "depuis": "2026-12-28",
+   "titre": "ADEM, chiffres-clés du marché de l'emploi",
+   "ou": [
+    "fiche/emploi",
+    "travail/"
+   ]
   },
   "https://data.public.lu/fr/datasets/environmental-noise-strategic-noise-maps/": {
    "depuis": "2026-12-27",
@@ -787,6 +924,13 @@
    "code": -1,
    "vueLe": "2026-12-28"
   },
+  "https://eu-careers.europa.eu/jobs_en": {
+   "depuis": "2026-12-28",
+   "titre": "EU Careers, les offres d'emploi",
+   "ou": [
+    "travail/"
+   ]
+  },
   "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A32021L2118": {
    "depuis": "2026-12-27",
    "titre": "Directive européenne 2021/2118, relevé de sinistres",
@@ -823,6 +967,13 @@
    "code": -1,
    "vueLe": "2026-12-28"
   },
+  "https://fonction-publique.public.lu/fr/carriere/recrutement/conditions-acces-procedure-recrutement.html": {
+   "depuis": "2026-12-28",
+   "titre": "Fonction publique, le parcours de recrutement",
+   "ou": [
+    "travail/"
+   ]
+  },
   "https://gouvernement.lu/dam-assets/images-documents/actualites/2026/06-juin/08-accord-tripartite/docs/accord-tripartite-final-juin-2026.pdf": {
    "depuis": "2026-12-27",
    "titre": "Accord tripartite de juin 2026, TVA logement",
@@ -853,6 +1004,13 @@
    "code": 200,
    "vueLe": "2026-12-28",
    "empreinte": "b97df89e728a"
+  },
+  "https://gouvernement.lu/fr/actualites/agenda.gouvernement2024+fr+actualites+toutes_actualites+communiques+2024+10-octobre+24-alva-conditions-entree.html": {
+   "depuis": "2026-12-28",
+   "titre": "Gouvernement.lu, entrée des chiens et chats",
+   "ou": [
+    "fiche/animaux"
+   ]
   },
   "https://gouvernement.lu/fr/actualites/toutes_actualites/articles/2008/09-septembre/10-jacobs-egalite.html": {
    "depuis": "2026-12-28",
@@ -952,6 +1110,13 @@
    "vueLe": "2026-12-28",
    "empreinte": "931f574d9e0e",
    "modifiee": "2026-05-04"
+  },
+  "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/06-juin/05-mlog-cadastre-loyers.html": {
+   "depuis": "2026-12-28",
+   "titre": "Gouvernement.lu, cadastre des loyers, juin 2026",
+   "ou": [
+    "fiche/recherche_logement"
+   ]
   },
   "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/07-juillet/16-meisch-roth-booster-wunnengsbau2.html": {
    "depuis": "2026-12-27",
@@ -1111,6 +1276,79 @@
    "empreinte": "19d6e886034c",
    "modifiee": "2026-12-23"
   },
+  "https://govjobs.public.lu/fr/nous-rejoindre/conditions-admission/langues-et-nationalite.html": {
+   "depuis": "2026-12-28",
+   "titre": "GovJobs, langues et nationalité dans la fonction publique",
+   "ou": [
+    "fiche/emploi",
+    "travail/"
+   ]
+  },
+  "https://govjobs.public.lu/fr/nous-rejoindre/conditions-admission/niveaux-etudes-formation.html": {
+   "depuis": "2026-12-28",
+   "titre": "GovJobs, niveaux d'études",
+   "ou": [
+    "travail/"
+   ]
+  },
+  "https://govjobs.public.lu/fr/nous-rejoindre/epreuve-aptitude-generale/modalites-eag.html": {
+   "depuis": "2026-12-28",
+   "titre": "GovJobs, épreuve d'aptitude générale",
+   "ou": [
+    "fiche/emploi",
+    "travail/"
+   ]
+  },
+  "https://guichet.public.lu/dam-assets/catalogue-formulaires/aides-financiaires/document/allocation-naissance/allocation-naissance-fr.pdf": {
+   "depuis": "2026-12-28",
+   "titre": "Allocation de naissance, formulaire (PDF)",
+   "ou": [
+    "questions/"
+   ]
+  },
+  "https://guichet.public.lu/dam-assets/catalogue-formulaires/autorisation-etablissement/demande-autorisation-etablissement/demande-autorisation-etablissement-fr.pdf": {
+   "depuis": "2026-12-28",
+   "titre": "Demande d'autorisation d'établissement (formulaire)",
+   "ou": [
+    "questions/"
+   ]
+  },
+  "https://guichet.public.lu/dam-assets/catalogue-formulaires/garde-enfants/cheque-service-non-resident/demande-adhesion-cheque-service-fr.pdf": {
+   "depuis": "2026-12-28",
+   "titre": "Chèque-service pour les frontaliers, formulaire (PDF)",
+   "ou": [
+    "questions/"
+   ]
+  },
+  "https://guichet.public.lu/dam-assets/catalogue-formulaires/immigration/document/docs-communs/delais-traitements/delais-traitements-fr.pdf": {
+   "depuis": "2026-12-28",
+   "titre": "Délais de traitement des demandes de séjour (version 2017)",
+   "ou": [
+    "questions/"
+   ]
+  },
+  "https://guichet.public.lu/dam-assets/catalogue-formulaires/immigration/document/docs-communs/engagement-prise-charge-financiere/engagement-prise-charge.pdf": {
+   "depuis": "2026-12-28",
+   "titre": "Engagement de prise en charge (formulaire)",
+   "ou": [
+    "questions/"
+   ]
+  },
+  "https://guichet.public.lu/dam-assets/catalogue-formulaires/immigration/document/docs-communs/reconnaissance-relation-durable/reconnaissance-relation-durable.pdf": {
+   "depuis": "2026-12-28",
+   "titre": "Guichet.lu, demande de constatation d'une relation durable",
+   "ou": [
+    "fiche/titre_sejour",
+    "questions/"
+   ]
+  },
+  "https://guichet.public.lu/dam-assets/catalogue-formulaires/immigration/document/tiers/etudiant/travail-etudiant-apres-etudes/travail-apres-etudes-fr.pdf": {
+   "depuis": "2026-12-28",
+   "titre": "Travailler après ses études (formulaire, non-Européens)",
+   "ou": [
+    "questions/"
+   ]
+  },
   "https://guichet.public.lu/dam-assets/catalogue-formulaires/immigration/document/tiers/etudiant/travail-etudiant-pendant-etudes/travail-pendant-etudes-fr.pdf": {
    "depuis": "2026-12-28",
    "titre": "Guichet.lu, travailler pendant ses études avec un titre de séjour étudiant",
@@ -1120,6 +1358,13 @@
    "code": 200,
    "vueLe": "2026-12-28",
    "empreinte": "1eac2ea515ca"
+  },
+  "https://guichet.public.lu/dam-assets/catalogue-formulaires/immigration/document/tiers/frontalier/autorisation-travail-note/autorisation-travail-frontalier-tiers-note-fr.pdf": {
+   "depuis": "2026-12-28",
+   "titre": "Autorisation de travail du frontalier non européen (notice)",
+   "ou": [
+    "questions/"
+   ]
   },
   "https://guichet.public.lu/dam-assets/catalogue-formulaires/logement-aides/application-tva/demande-application-fr.pdf": {
    "depuis": "2026-12-27",
@@ -1140,6 +1385,21 @@
    "code": 200,
    "vueLe": "2026-12-28",
    "empreinte": "2b4c2dd56374"
+  },
+  "https://guichet.public.lu/dam-assets/catalogue-pdf/citoyens/citoyennete/nationalite-luxembourgeoise/acquisition-recouvrement/option/schema-decisionnel-fr.pdf": {
+   "depuis": "2026-12-28",
+   "titre": "Nationalité par option : schéma pour trouver votre cas",
+   "ou": [
+    "questions/"
+   ]
+  },
+  "https://guichet.public.lu/dam-assets/catalogue-pdf/famille/parents/garde-enfants/cheque-service/bareme-csa.pdf": {
+   "depuis": "2026-12-28",
+   "titre": "Guichet.lu, barème 2026 (PDF)",
+   "ou": [
+    "fiche/garde",
+    "questions/"
+   ]
   },
   "https://guichet.public.lu/dam-assets/catalogue-pdf/reglement-extrajudiciaire/liste-entites-qualifiees/liste-entites-qualifiees-reglement-extraordinaire-litiges-consommation-fr.pdf": {
    "depuis": "2026-12-27",
@@ -1178,6 +1438,13 @@
    "empreinte": "cff0c1a283d5",
    "modifiee": "2026-12-15",
    "precedente": "4c275e8c84f6"
+  },
+  "https://guichet.public.lu/fr/citoyens/actualites/2026/janvier/09-engagement-prise-charge.html": {
+   "depuis": "2026-12-28",
+   "titre": "Guichet.lu, engagement de prise en charge en ligne, janvier 2026",
+   "ou": [
+    "fiche/titre_sejour"
+   ]
   },
   "https://guichet.public.lu/fr/citoyens/actualites/2026/novembre/12-phishing.html": {
    "depuis": "2026-12-27",
@@ -1337,8 +1604,9 @@
   },
   "https://guichet.public.lu/fr/citoyens/aides/logement-construction/aides-logement/garantie-locative.html": {
    "depuis": "2026-12-27",
-   "titre": "Guichet.lu, aide étatique au financement d'une garantie locative",
+   "titre": "Guichet.lu, aide à la garantie locative",
    "ou": [
+    "fiche/bail",
     "avantages/garantie-locative"
    ],
    "code": 200,
@@ -1351,6 +1619,7 @@
    "depuis": "2026-12-27",
    "titre": "Guichet.lu, subvention de loyer",
    "ou": [
+    "fiche/bail",
     "avantages/subvention-loyer"
    ],
    "code": 200,
@@ -1437,6 +1706,13 @@
    "modifiee": "2022-03-21",
    "precedente": "1d53cd55c5e6"
   },
+  "https://guichet.public.lu/fr/citoyens/citoyennete/nationalite-luxembourgeoise/acquisition-recouvrement/option.html": {
+   "depuis": "2026-12-28",
+   "titre": "Guichet.lu, nationalité par option",
+   "ou": [
+    "fiche/nationalite"
+   ]
+  },
   "https://guichet.public.lu/fr/citoyens/citoyennete/papiers-identite/carte-identite/demande-carte-identite.html": {
    "depuis": "2026-12-27",
    "titre": "Guichet.lu, demander une carte d'identité",
@@ -1474,6 +1750,14 @@
    "modifiee": "2026-05-11",
    "precedente": "b3e3e66211d7"
   },
+  "https://guichet.public.lu/fr/citoyens/citoyennete/vivre-ensemble/pacte-citoyen.html": {
+   "depuis": "2026-12-28",
+   "titre": "Guichet.lu, pacte citoyen",
+   "ou": [
+    "fiche/langues",
+    "questions/"
+   ]
+  },
   "https://guichet.public.lu/fr/citoyens/famille-education/animaux/detention-chien.html": {
    "depuis": "2026-12-27",
    "titre": "Guichet.lu, identification et déclaration d'un chien",
@@ -1488,11 +1772,34 @@
    "modifiee": "2026-07-24",
    "precedente": "18f1f3483db3"
   },
+  "https://guichet.public.lu/fr/citoyens/famille-education/enseignement-fondamental/inscription/inscription-enseignement-fondamental.html": {
+   "depuis": "2026-12-28",
+   "titre": "Guichet.lu, inscription à l'école fondamentale",
+   "ou": [
+    "fiche/ecole"
+   ]
+  },
+  "https://guichet.public.lu/fr/citoyens/famille-education/enseignement-secondaire/inscription-public/inscrire-enfant-12-ans-enseignement-luxembourgeois.html": {
+   "depuis": "2026-12-28",
+   "titre": "Guichet.lu, inscrire un enfant de 12 ans et plus",
+   "ou": [
+    "fiche/ecole"
+   ]
+  },
+  "https://guichet.public.lu/fr/citoyens/famille-education/enseignement-secondaire/jeune-recemment-arrive-pays/reconnaissance-etudes/reconnaissance-bac-maturite.html": {
+   "depuis": "2026-12-28",
+   "titre": "Guichet.lu, reconnaissance d'un diplôme de fin d'études secondaires",
+   "ou": [
+    "fiche/etudes",
+    "questions/"
+   ]
+  },
   "https://guichet.public.lu/fr/citoyens/famille-education/enseignement-secondaire/jeune-recemment-arrive-pays/reconnaissance-etudes/reconnaissance-equivalence-diplome.html": {
    "depuis": "2026-12-28",
    "titre": "Guichet.lu, équivalence de qualifications professionnelles",
    "ou": [
-    "fiche/metiers_sante"
+    "fiche/metiers_sante",
+    "questions/"
    ],
    "code": 200,
    "vueLe": "2026-12-28",
@@ -1562,10 +1869,25 @@
    "modifiee": "2024-02-08",
    "precedente": "e0bc96a50b5f"
   },
+  "https://guichet.public.lu/fr/citoyens/famille-education/parents/garde-enfants/garde-domicile.html": {
+   "depuis": "2026-12-28",
+   "titre": "Guichet.lu, garde à domicile",
+   "ou": [
+    "fiche/garde"
+   ]
+  },
+  "https://guichet.public.lu/fr/citoyens/famille-education/parents/garde-enfants/garde-structure-accueil.html": {
+   "depuis": "2026-12-28",
+   "titre": "Guichet.lu, garde en structure d'accueil",
+   "ou": [
+    "fiche/garde"
+   ]
+  },
   "https://guichet.public.lu/fr/citoyens/famille-education/parents/naissance-adoption/declarer-naissance.html": {
    "depuis": "2026-12-27",
    "titre": "Guichet.lu, déclarer une naissance",
    "ou": [
+    "fiche/conge_parental",
     "echeances/declarer"
    ],
    "code": 200,
@@ -1585,6 +1907,13 @@
    "empreinte": "70532aeae0eb",
    "modifiee": "2026-02-17",
    "precedente": "c57df10ba05f"
+  },
+  "https://guichet.public.lu/fr/citoyens/famille-education/vie-conjugale/mariage/reconnaissance-mariage-etranger.html": {
+   "depuis": "2026-12-28",
+   "titre": "Guichet.lu, reconnaissance d'un mariage célébré à l'étranger",
+   "ou": [
+    "fiche/couple"
+   ]
   },
   "https://guichet.public.lu/fr/citoyens/famille-education/vie-conjugale/partenariat-pacs/declaration-partenariat.html": {
    "depuis": "2026-12-27",
@@ -1670,6 +1999,13 @@
    "modifiee": "2021-03-09",
    "precedente": "788ee289e9a3"
   },
+  "https://guichet.public.lu/fr/citoyens/fiscalite/declaration-impot-decompte/depenses-deductibles/engager-personnel-menage.html": {
+   "depuis": "2026-12-28",
+   "titre": "Guichet.lu, engager du personnel de maison",
+   "ou": [
+    "fiche/garde"
+   ]
+  },
   "https://guichet.public.lu/fr/citoyens/fiscalite/declaration-impot-decompte/fiche-retenue-impot/demander-modifier-fiche-impot.html": {
    "depuis": "2026-12-27",
    "titre": "Guichet.lu, fiche de retenue d'impôt",
@@ -1682,6 +2018,21 @@
    "empreinte": "9545ceb2e125",
    "modifiee": "2025-01-17",
    "precedente": "eedb8179b89b"
+  },
+  "https://guichet.public.lu/fr/citoyens/fiscalite/declaration-impot-decompte/paiement-impot/contester-decision-acd.html": {
+   "depuis": "2026-12-28",
+   "titre": "Guichet.lu, contester une décision de l'ACD",
+   "ou": [
+    "fiche/declaration_impot",
+    "questions/"
+   ]
+  },
+  "https://guichet.public.lu/fr/citoyens/fiscalite/declaration-impot-decompte/paiement-impot/payer-impot-du-independant.html": {
+   "depuis": "2026-12-28",
+   "titre": "Guichet.lu, payer l'impôt dû",
+   "ou": [
+    "fiche/independant"
+   ]
   },
   "https://guichet.public.lu/fr/citoyens/fiscalite/heritage-donation/donation/faire-donation.html": {
    "depuis": "2026-12-28",
@@ -1698,6 +2049,7 @@
    "depuis": "2026-12-27",
    "titre": "Guichet.lu, droits de succession",
    "ou": [
+    "fiche/achat",
     "fiche/couple"
    ],
    "code": 200,
@@ -1752,17 +2104,39 @@
    "empreinte": "1c031fcc7481",
    "modifiee": "2026-12-04"
   },
+  "https://guichet.public.lu/fr/citoyens/immigration/travail-frontalier/autorisation.html": {
+   "depuis": "2026-12-28",
+   "titre": "Guichet.lu, travailleur frontalier de pays tiers",
+   "ou": [
+    "fiche/frontalier"
+   ]
+  },
+  "https://guichet.public.lu/fr/citoyens/immigration/visite/travail/pays-tiers/sejour.html": {
+   "depuis": "2026-12-28",
+   "titre": "Guichet.lu, court séjour de moins de 90 jours",
+   "ou": [
+    "fiche/titre_sejour"
+   ]
+  },
   "https://guichet.public.lu/fr/citoyens/immigration/vivre/luxembourg/apres-5-ans/ressortissant-tiers/statut-resident-longue-duree-ressortissant-pays-tiers.html": {
    "depuis": "2026-12-27",
    "titre": "Guichet.lu, résident de longue durée",
    "ou": [
-    "fiche/titre_sejour"
+    "fiche/titre_sejour",
+    "questions/"
    ],
    "code": 200,
    "vueLe": "2026-12-28",
    "empreinte": "6dc7fc691447",
    "modifiee": "2026-10-01",
    "precedente": "7febad96b580"
+  },
+  "https://guichet.public.lu/fr/citoyens/immigration/vivre/luxembourg/changement-categorie/recherche-emploi-creation.html": {
+   "depuis": "2026-12-28",
+   "titre": "Guichet.lu, rester après les études",
+   "ou": [
+    "fiche/etudes"
+   ]
   },
   "https://guichet.public.lu/fr/citoyens/immigration/vivre/luxembourg/premier-titre-sejour.html": {
    "depuis": "2026-12-27",
@@ -1788,6 +2162,13 @@
    "modifiee": "2026-12-07",
    "precedente": "3c87f67ecc36"
   },
+  "https://guichet.public.lu/fr/citoyens/immigration/vivre/non-luxembourg/autres/entree-visa.html": {
+   "depuis": "2026-12-28",
+   "titre": "Guichet.lu, visa pour entrer au Luxembourg",
+   "ou": [
+    "fiche/titre_sejour"
+   ]
+  },
   "https://guichet.public.lu/fr/citoyens/immigration/vivre/non-luxembourg/autres/exoneration-hautement-qualifie.html": {
    "depuis": "2026-12-27",
    "titre": "Guichet.lu, régime fiscal des salariés hautement qualifiés",
@@ -1800,6 +2181,13 @@
    "empreinte": "80ca7a22b546",
    "modifiee": "2026-10-01",
    "precedente": "ea40651190a5"
+  },
+  "https://guichet.public.lu/fr/citoyens/immigration/vivre/non-luxembourg/immigration/membre-famille-ue/membre-famille-ue.html": {
+   "depuis": "2026-12-28",
+   "titre": "Guichet.lu, membre de famille d'un citoyen de l'Union",
+   "ou": [
+    "fiche/titre_sejour"
+   ]
   },
   "https://guichet.public.lu/fr/citoyens/immigration/vivre/non-luxembourg/immigration/pays-tiers/etudiant/etudiant-pays-tiers.html": {
    "depuis": "2026-12-28",
@@ -1859,6 +2247,14 @@
    "empreinte": "bdbc407d3b17",
    "modifiee": "2026-10-01"
   },
+  "https://guichet.public.lu/fr/citoyens/justice/certificats-copies-actes-casier-judiciaire/extrait-casier-judiciaire/casier-judiciaire-pers-physique.html": {
+   "depuis": "2026-12-28",
+   "titre": "Guichet.lu, extrait de casier judiciaire",
+   "ou": [
+    "fiche/papiers",
+    "questions/"
+   ]
+  },
   "https://guichet.public.lu/fr/citoyens/justice/e-commissariat-police/plaintes/deposer-plainte.html": {
    "depuis": "2026-12-28",
    "titre": "Guichet.lu, porter plainte en ligne",
@@ -1896,6 +2292,20 @@
    "empreinte": "7a18f6138443",
    "modifiee": "2024-11-20",
    "precedente": "6951fe80da53"
+  },
+  "https://guichet.public.lu/fr/citoyens/life-event/travail/creation-entreprise.html": {
+   "depuis": "2026-12-28",
+   "titre": "Créer son entreprise, étape par étape",
+   "ou": [
+    "questions/"
+   ]
+  },
+  "https://guichet.public.lu/fr/citoyens/logement/acquisition/aspects-contractuels/compromis-vente.html": {
+   "depuis": "2026-12-28",
+   "titre": "Guichet.lu, compromis de vente",
+   "ou": [
+    "fiche/achat"
+   ]
   },
   "https://guichet.public.lu/fr/citoyens/logement/location.html": {
    "depuis": "2026-12-27",
@@ -1997,8 +2407,9 @@
   },
   "https://guichet.public.lu/fr/citoyens/outils/garantie-locative.html": {
    "depuis": "2026-12-27",
-   "titre": "",
+   "titre": "Simulateur de garantie locative",
    "ou": [
+    "questions/",
     "app/ui.js"
    ],
    "code": 200,
@@ -2017,10 +2428,18 @@
    "empreinte": "5cf9296f90cc",
    "modifiee": "2026-06-04"
   },
+  "https://guichet.public.lu/fr/citoyens/outils/simulateur-aide-individuelles-au-logement.html": {
+   "depuis": "2026-12-28",
+   "titre": "Simulateur des aides pour acheter",
+   "ou": [
+    "questions/"
+   ]
+  },
   "https://guichet.public.lu/fr/citoyens/outils/subvention-loyer.html": {
    "depuis": "2026-12-27",
-   "titre": "",
+   "titre": "Simulateur de subvention de loyer",
    "ou": [
+    "questions/",
     "app/ui.js"
    ],
    "code": 200,
@@ -2193,11 +2612,19 @@
    "empreinte": "7a8099ee2a5d",
    "modifiee": "2018-06-16"
   },
+  "https://guichet.public.lu/fr/citoyens/transport/transports-individuels/infractions/avertissement-taxe.html": {
+   "depuis": "2026-12-28",
+   "titre": "Guichet.lu, avertissement taxé",
+   "ou": [
+    "fiche/permis"
+   ]
+  },
   "https://guichet.public.lu/fr/citoyens/transport/transports-individuels/infractions/payer-contester-avertissement-taxe.html": {
    "depuis": "2026-12-28",
    "titre": "Guichet.lu, amende après un radar",
    "ou": [
-    "fiche/permis"
+    "fiche/permis",
+    "questions/"
    ],
    "code": 200,
    "vueLe": "2026-12-28",
@@ -2399,6 +2826,14 @@
    "precedente": "7247f894c852",
    "relue": "2026-12-28"
   },
+  "https://guichet.public.lu/fr/citoyens/travail/conditions-travail/contrat-jeunes-actifs/convention-stage.html": {
+   "depuis": "2026-12-28",
+   "titre": "Guichet.lu, stages des élèves et étudiants",
+   "ou": [
+    "fiche/etudes",
+    "questions/"
+   ]
+  },
   "https://guichet.public.lu/fr/citoyens/travail/conditions-travail/duree-travail/paiement-heures-supplementaires.html": {
    "depuis": "2026-12-27",
    "titre": "Guichet.lu, demander le paiement des heures supplémentaires",
@@ -2538,6 +2973,13 @@
    "modifiee": "2015-03-01",
    "precedente": "5cdde0cf14bb"
   },
+  "https://guichet.public.lu/fr/citoyens/travail/maternite-prestations-familiales/allocations/allocation-naissance.html": {
+   "depuis": "2026-12-28",
+   "titre": "Guichet.lu, allocation de naissance",
+   "ou": [
+    "fiche/allocations"
+   ]
+  },
   "https://guichet.public.lu/fr/entreprises/creation-developpement/autorisation-etablissement/autorisation-honorabilite/autorisation-etablissement.html": {
    "depuis": "2026-12-28",
    "titre": "Guichet.lu, autorisation d'établissement",
@@ -2549,6 +2991,13 @@
    "empreinte": "f3bee990a7ca",
    "modifiee": "2025-07-14",
    "precedente": "7878caaad977"
+  },
+  "https://guichet.public.lu/fr/entreprises/creation-developpement/forme-juridique/entreprise-individuelle-societe-personnes/entreprise-individuelle.html": {
+   "depuis": "2026-12-28",
+   "titre": "Guichet.lu, entreprise individuelle",
+   "ou": [
+    "fiche/independant"
+   ]
   },
   "https://guichet.public.lu/fr/entreprises/creation-developpement/forme-juridique/societe-capitaux/sarl-s.html": {
    "depuis": "2026-12-28",
@@ -2574,6 +3023,13 @@
    "modifiee": "2019-07-22",
    "precedente": "28ff0608d133"
   },
+  "https://guichet.public.lu/fr/entreprises/creation-developpement/obligations-fiscales-sociales/impots/inscription-tva.html": {
+   "depuis": "2026-12-28",
+   "titre": "Guichet.lu, inscription à la TVA",
+   "ou": [
+    "fiche/independant"
+   ]
+  },
   "https://guichet.public.lu/fr/entreprises/creation-developpement/profession/autres-professions-liberales/profession-sante-reglementees.html": {
    "depuis": "2026-12-28",
    "titre": "Guichet.lu, autorisation d'exercer une profession de santé",
@@ -2584,6 +3040,20 @@
    "vueLe": "2026-12-28",
    "empreinte": "18ddbde070c1",
    "modifiee": "2024-02-20"
+  },
+  "https://guichet.public.lu/fr/entreprises/ressources-humaines/conges/formation-prof/conge-individuel-formation.html": {
+   "depuis": "2026-12-28",
+   "titre": "Guichet.lu, congé individuel de formation",
+   "ou": [
+    "fiche/conges"
+   ]
+  },
+  "https://guichet.public.lu/fr/entreprises/ressources-humaines/conges/formation-prof/conge-linguistique.html": {
+   "depuis": "2026-12-28",
+   "titre": "Guichet.lu, congé linguistique",
+   "ou": [
+    "fiche/langues"
+   ]
   },
   "https://guichet.public.lu/fr/entreprises/ressources-humaines/conges/situation-perso/conge-paternite.html": {
    "depuis": "2026-12-27",
@@ -2610,6 +3080,13 @@
    "empreinte": "66e2718e65e0",
    "modifiee": "2021-05-11"
   },
+  "https://guichet.public.lu/fr/entreprises/ressources-humaines/contrat-convention/contrat-travail/modification.html": {
+   "depuis": "2026-12-28",
+   "titre": "Modification d'un contrat de travail (Guichet.lu, 2016)",
+   "ou": [
+    "questions/"
+   ]
+  },
   "https://guichet.public.lu/fr/entreprises/ressources-humaines/fin-relation-travail/licenciement-resiliation/licencier-preavis.html": {
    "depuis": "2026-12-27",
    "titre": "Guichet.lu, licenciement avec préavis",
@@ -2622,6 +3099,34 @@
    "modifiee": "2020-04-01",
    "precedente": "fa6f809025ff",
    "relue": "2026-12-28"
+  },
+  "https://guichet.public.lu/fr/entreprises/ressources-humaines/recrutement/ressortissant-pays-tiers/plus-3-mois/controle-medical.html": {
+   "depuis": "2026-12-28",
+   "titre": "Guichet.lu, contrôle médical des ressortissants de pays tiers",
+   "ou": [
+    "fiche/titre_sejour"
+   ]
+  },
+  "https://guichet.public.lu/fr/entreprises/ressources-humaines/recrutement/ressortissant-pays-tiers/plus-3-mois/stage-pays-tiers.html": {
+   "depuis": "2026-12-28",
+   "titre": "Guichet.lu, stagiaire de pays tiers",
+   "ou": [
+    "fiche/etudes"
+   ]
+  },
+  "https://guichet.public.lu/fr/entreprises/sectoriel/sante/autres-professions-sante-reglementees/pharmacien.html": {
+   "depuis": "2026-12-28",
+   "titre": "Guichet.lu, exercer comme pharmacien",
+   "ou": [
+    "fiche/metiers_sante"
+   ]
+  },
+  "https://guichet.public.lu/fr/entreprises/sectoriel/sante/medecins/medecin-dentiste.html": {
+   "depuis": "2026-12-28",
+   "titre": "Guichet.lu, exercer comme médecin-dentiste",
+   "ou": [
+    "fiche/metiers_sante"
+   ]
   },
   "https://guichet.public.lu/fr/entreprises/sectoriel/sante/medecins/medecin-generaliste-specialiste.html": {
    "depuis": "2026-12-28",
@@ -2645,6 +3150,13 @@
    "empreinte": "b70fb3d84063",
    "modifiee": "2026-12-02"
   },
+  "https://guichet.public.lu/fr/leichte-sprache/vie-luxembourg/declarer-son-demenagement.html": {
+   "depuis": "2026-12-28",
+   "titre": "Déclarer son déménagement, en langage facile",
+   "ou": [
+    "questions/"
+   ]
+  },
   "https://immatriculation.ants.gouv.fr/": {
    "depuis": "2026-12-27",
    "titre": "France, déclarer la cession d'un véhicule",
@@ -2653,6 +3165,28 @@
    ],
    "code": -1,
    "vueLe": "2026-12-28"
+  },
+  "https://impotsdirects.public.lu/dam-assets/fr/conventions/conv-neg/condi-lu-fr-signee20180320.pdf": {
+   "depuis": "2026-12-28",
+   "titre": "ACD, convention fiscale avec la France, articles 17 et 18",
+   "ou": [
+    "fiche/pension",
+    "questions/"
+   ]
+  },
+  "https://impotsdirects.public.lu/dam-assets/fr/conventions/conv/koordinierter-text-de.pdf": {
+   "depuis": "2026-12-28",
+   "titre": "ACD, convention fiscale avec l'Allemagne, article 17",
+   "ou": [
+    "fiche/pension"
+   ]
+  },
+  "https://impotsdirects.public.lu/dam-assets/fr/conventions/mli/belgique-mli-fr.pdf": {
+   "depuis": "2026-12-28",
+   "titre": "ACD, convention fiscale avec la Belgique, article 18",
+   "ou": [
+    "fiche/pension"
+   ]
   },
   "https://impotsdirects.public.lu/dam-assets/fr/legislation/legi22/2022-04-27-lir-111bis-1-111ter-1-du-2742022.pdf": {
    "depuis": "2026-12-27",
@@ -2857,6 +3391,13 @@
    "vueLe": "2026-12-28",
    "empreinte": "e9fd416bcb33"
   },
+  "https://impotsdirects.public.lu/fr/az/r/reven_sourc_etrang.html": {
+   "depuis": "2026-12-28",
+   "titre": "ACD, revenus de source étrangère",
+   "ou": [
+    "fiche/pension"
+   ]
+  },
   "https://impotsdirects.public.lu/fr/az/t/teletravail.html": {
    "depuis": "2026-12-27",
    "titre": "Administration des contributions directes, télétravail",
@@ -2881,6 +3422,13 @@
    "vueLe": "2026-12-28",
    "empreinte": "5742ae3545a0"
   },
+  "https://impotsdirects.public.lu/fr/baremes/personnes-physiques.html": {
+   "depuis": "2026-12-28",
+   "titre": "Calcul en ligne du taux d'imposition",
+   "ou": [
+    "questions/"
+   ]
+  },
   "https://impotsdirects.public.lu/fr/conventions.html": {
    "depuis": "2026-12-27",
    "titre": "Administration des contributions directes, conventions fiscales",
@@ -2901,13 +3449,21 @@
    "vueLe": "2026-12-28",
    "empreinte": "98078dbbf2dc"
   },
+  "https://impotsdirects.public.lu/fr/formulaires/pers_physiques.html": {
+   "depuis": "2026-12-28",
+   "titre": "Formulaires d'impôt des particuliers",
+   "ou": [
+    "questions/"
+   ]
+  },
   "https://impotsdirects.public.lu/fr/support/foire-aux-questions/faq-fr/non-residents.html": {
    "depuis": "2026-12-27",
    "titre": "Administration des contributions directes, questions des non-résidents : classe d'impôt, assimilation, 34 jours",
    "ou": [
     "fiche/frontalier",
     "fiche/quitter",
-    "frontaliers/"
+    "frontaliers/",
+    "questions/"
    ],
    "code": 200,
    "vueLe": "2026-12-28",
@@ -2944,6 +3500,34 @@
    "code": 200,
    "vueLe": "2026-12-28",
    "empreinte": "69d4e0213779"
+  },
+  "https://itm.public.lu/fr/questions-reponses/droit-travail/conges/a/a4.html": {
+   "depuis": "2026-12-28",
+   "titre": "Inspection du travail, congé à temps partiel",
+   "ou": [
+    "fiche/conges"
+   ]
+  },
+  "https://itm.public.lu/fr/questions-reponses/droit-travail/contrats-travail/c/c9.html": {
+   "depuis": "2026-12-28",
+   "titre": "ITM, modification du contrat de travail",
+   "ou": [
+    "fiche/contrat_travail"
+   ]
+  },
+  "https://itm.public.lu/fr/questions-reponses/droit-travail/duree-travail/f/f11.html": {
+   "depuis": "2026-12-28",
+   "titre": "ITM, plan d'organisation du travail",
+   "ou": [
+    "fiche/contrat_travail"
+   ]
+  },
+  "https://itm.public.lu/fr/questions-reponses/droit-travail/duree-travail/h/h11.html": {
+   "depuis": "2026-12-28",
+   "titre": "ITM, horaire du salarié à temps partiel",
+   "ou": [
+    "fiche/contrat_travail"
+   ]
   },
   "https://itm.public.lu/fr/questions-reponses/droit-travail/maladie/a/a1.html": {
    "depuis": "2026-12-27",
@@ -2995,6 +3579,13 @@
    "vueLe": "2026-12-28",
    "empreinte": "213bb15c0ef2"
   },
+  "https://itm.public.lu/fr/questions-reponses/droit-travail/periode-essai/c/c1.html": {
+   "depuis": "2026-12-28",
+   "titre": "ITM, rompre un contrat avant l'essai",
+   "ou": [
+    "fiche/contrat_travail"
+   ]
+  },
   "https://itm.public.lu/fr/questions-reponses/droit-travail/remuneration/a/a11.html": {
    "depuis": "2026-12-27",
    "titre": "ITM, réagir à un salaire non payé",
@@ -3016,6 +3607,14 @@
    "code": 200,
    "vueLe": "2026-12-28",
    "empreinte": "247e52700c2e"
+  },
+  "https://itm.public.lu/fr/securite-sante-travail/prevention-risques-psychosociaux/burn-out.html": {
+   "depuis": "2026-12-28",
+   "titre": "ITM, burn-out",
+   "ou": [
+    "fiche/maladie",
+    "questions/"
+   ]
   },
   "https://legilux.public.lu/eli/etat/leg/code/penal/20170401": {
    "depuis": "2026-12-28",
@@ -3526,6 +4125,13 @@
    "vueLe": "2026-12-28",
    "vide": true
   },
+  "https://logement.public.lu/dam-assets/documents/aides-individuelles/formulaires1/location/fr/FORM-SL-FR.pdf": {
+   "depuis": "2026-12-28",
+   "titre": "Formulaire de subvention de loyer (PDF)",
+   "ou": [
+    "questions/"
+   ]
+  },
   "https://logement.public.lu/dam-assets/documents/legislation/lois/bl-loi-modifiee-du-21-09-2006-accessible.pdf": {
    "depuis": "2026-12-27",
    "titre": "Ministère du Logement, loi du 21 septembre 2006 sur le bail à usage d'habitation, texte à jour",
@@ -3548,6 +4154,13 @@
    "vueLe": "2026-12-28",
    "empreinte": "6f1e9e206beb"
   },
+  "https://logement.public.lu/dam-assets/documents/publications/bail/Brochure-capital-investi-Calcul-du-plafond-legal-du-loyer.pdf": {
+   "depuis": "2026-12-28",
+   "titre": "Le plafond légal du loyer (PDF)",
+   "ou": [
+    "questions/"
+   ]
+  },
   "https://logement.public.lu/fr/locataire/bail-loyer.html": {
    "depuis": "2026-12-27",
    "titre": "Logement.lu, bail à loyer",
@@ -3558,6 +4171,13 @@
    "vueLe": "2026-12-28",
    "empreinte": "8d69e147afef",
    "modifiee": "2026-11-06"
+  },
+  "https://logement.public.lu/fr/locataire/obtenir-aide-location/subventionloyer.html": {
+   "depuis": "2026-12-28",
+   "titre": "Logement.lu, subvention de loyer",
+   "ou": [
+    "fiche/bail"
+   ]
   },
   "https://logement.public.lu/fr/locataire/trouver-un-logement.html": {
    "depuis": "2026-12-27",
@@ -3580,6 +4200,13 @@
    "empreinte": "5dbf7982797e",
    "modifiee": "2024-03-27"
   },
+  "https://logement.public.lu/fr/observatoire-habitat/prix-de-location/loyers-annonces-logements.html": {
+   "depuis": "2026-12-28",
+   "titre": "Loyers annoncés par commune",
+   "ou": [
+    "questions/"
+   ]
+  },
   "https://logement.public.lu/fr/observatoire-habitat/prix-de-location/simulateur.html": {
    "depuis": "2026-12-27",
    "titre": "",
@@ -3593,9 +4220,12 @@
   },
   "https://logement.public.lu/fr/proprietaire/logement-location/faq-bail-a-loyer.html": {
    "depuis": "2026-12-28",
-   "titre": "Ministère du Logement, questions sur le bail",
+   "titre": "Logement.lu, FAQ bail à loyer",
    "ou": [
-    "fiche/probleme_logement"
+    "fiche/bail",
+    "fiche/demenager",
+    "fiche/probleme_logement",
+    "lettres/conge-bail"
    ],
    "code": 200,
    "vueLe": "2026-12-28",
@@ -3615,14 +4245,30 @@
   },
   "https://logement.public.lu/fr/proprietaire/obtenir-aide-achat-construction/prime-accession-propriete.html": {
    "depuis": "2026-12-27",
-   "titre": "",
+   "titre": "Logement.lu, prime d'accession",
    "ou": [
+    "fiche/achat",
     "app/emprunt_aides.js"
    ],
    "code": 200,
    "vueLe": "2026-12-28",
    "empreinte": "b6388253615a",
    "modifiee": "2026-11-30"
+  },
+  "https://luxembourg.public.lu/dam-assets/publications/just-arrived/just-arrived-fr.pdf": {
+   "depuis": "2026-12-28",
+   "titre": "Just Arrived, le guide des nouveaux arrivants (PDF)",
+   "ou": [
+    "questions/"
+   ]
+  },
+  "https://luxembourg.public.lu/fr/societe-et-culture/ouverture-internationale/institutions.html": {
+   "depuis": "2026-12-28",
+   "titre": "Portail du Luxembourg, les institutions européennes",
+   "ou": [
+    "fiche/emploi",
+    "travail/"
+   ]
   },
   "https://luxembourg.public.lu/fr/vivre.html": {
    "depuis": "2026-12-27",
@@ -3632,6 +4278,29 @@
    ],
    "code": -1,
    "vueLe": "2026-12-28"
+  },
+  "https://luxembourg.public.lu/fr/vivre/qualite-de-vie/benevolat-service-volontaire.html": {
+   "depuis": "2026-12-28",
+   "titre": "Portail du Luxembourg, bénévolat",
+   "ou": [
+    "fiche/langues",
+    "questions/"
+   ]
+  },
+  "https://luxembourg.public.lu/fr/vivre/s-installer/installer-au-luxembourg.html": {
+   "depuis": "2026-12-28",
+   "titre": "Luxembourg.lu, s'installer au Luxembourg",
+   "ou": [
+    "fiche/arrivee",
+    "questions/"
+   ]
+  },
+  "https://luxembourg.public.lu/fr/vivre/s-installer/where-to-live-in-luxembourg.html": {
+   "depuis": "2026-12-28",
+   "titre": "Luxembourg.lu, où habiter",
+   "ou": [
+    "fiche/transport"
+   ]
   },
   "https://maison-orientation.public.lu/fr/etudes/portes-ouvertes-des-lycees-luxembourg/lycees-offre-internationale-luxembourg.html": {
    "depuis": "2026-12-27",
@@ -3661,6 +4330,41 @@
    "vueLe": "2026-12-28",
    "empreinte": "092590ec6f3e",
    "modifiee": "2026-12-17"
+  },
+  "https://men.public.lu/dam-assets/catalogue-publications/scolarisation-des-eleves-etrangers/informations-generales/brochure-bienvenue-ecole-fr.pdf": {
+   "depuis": "2026-12-28",
+   "titre": "Bienvenue à l'école luxembourgeoise (PDF)",
+   "ou": [
+    "questions/"
+   ]
+  },
+  "https://men.public.lu/dam-assets/fr/fondamental/passage-enseignement-secondaire/calendrier-c4-2.pdf": {
+   "depuis": "2026-12-28",
+   "titre": "Ministère de l'Éducation, calendrier du passage au secondaire (PDF)",
+   "ou": [
+    "fiche/ecole"
+   ]
+  },
+  "https://men.public.lu/fr/actualites/communiques-conference-presse/2021/05/210503-formation-professions-sante.html": {
+   "depuis": "2026-12-28",
+   "titre": "Ministère de l'Éducation nationale, formation aux professions de santé, 2021",
+   "ou": [
+    "fiche/metiers_sante"
+   ]
+  },
+  "https://men.public.lu/fr/actualites/communiques-conference-presse/2022/09/09-llo-fr.html": {
+   "depuis": "2026-12-28",
+   "titre": "Ministère de l'Éducation, lancement de LLO.LU",
+   "ou": [
+    "fiche/langues"
+   ]
+  },
+  "https://men.public.lu/fr/actualites/communiques-conference-presse/2026/11/18-ecole-europenne-redange.html": {
+   "depuis": "2026-12-28",
+   "titre": "Ministère de l'Éducation, école européenne de Redange",
+   "ou": [
+    "fiche/ecole"
+   ]
   },
   "https://men.public.lu/fr/grands-dossiers/systeme-educatif/offre-internationale/fr.html": {
    "depuis": "2026-12-27",
@@ -3706,11 +4410,19 @@
    "depuis": "2026-12-27",
    "titre": "Ministère de l'Éducation nationale, Institut national des langues Luxembourg",
    "ou": [
-    "fiche/langues"
+    "fiche/langues",
+    "questions/"
    ],
    "code": 200,
    "vueLe": "2026-12-28",
    "empreinte": "0b464da8427e"
+  },
+  "https://men.public.lu/fr/systeme-educatif/formation-adultes/instruction-base-adultes.html": {
+   "depuis": "2026-12-28",
+   "titre": "Ministère de l'Éducation, instruction de base",
+   "ou": [
+    "fiche/langues"
+   ]
   },
   "https://men.public.lu/fr/systeme-educatif/langues-ecole-luxembourgeoise.html": {
    "depuis": "2026-12-27",
@@ -3722,15 +4434,31 @@
    "vueLe": "2026-12-28",
    "empreinte": "1cdadd9e08a2"
   },
+  "https://men.public.lu/fr/systeme-educatif/scolarisation-eleves-etrangers/enseignement-secondaire.html": {
+   "depuis": "2026-12-28",
+   "titre": "Ministère de l'Éducation, élèves étrangers au secondaire",
+   "ou": [
+    "fiche/ecole"
+   ]
+  },
   "https://men.public.lu/fr/systeme-educatif/scolarisation-eleves-etrangers/inscrire-enfant-ecole.html": {
    "depuis": "2026-12-27",
    "titre": "Ministère de l'Éducation nationale, inscrire son enfant à l'école",
    "ou": [
-    "fiche/ecole"
+    "fiche/ecole",
+    "questions/"
    ],
    "code": 200,
    "vueLe": "2026-12-28",
    "empreinte": "03ae0fb5ea2f"
+  },
+  "https://men.public.lu/fr/systeme-educatif/scolarisation-eleves-etrangers/se-faire-aider-mediateurs-interculturels.html": {
+   "depuis": "2026-12-28",
+   "titre": "Ministère de l'Éducation, médiateurs interculturels",
+   "ou": [
+    "fiche/ecole",
+    "questions/"
+   ]
   },
   "https://men.public.lu/fr/systeme-educatif/secondaire/offre-scolaire-organisation/offre-scolaire.html": {
    "depuis": "2026-12-27",
@@ -3746,11 +4474,20 @@
    "depuis": "2026-12-27",
    "titre": "Ministère de l'Éducation nationale, vacances scolaires",
    "ou": [
-    "fiche/ecole"
+    "fiche/ecole",
+    "questions/"
    ],
    "code": 200,
    "vueLe": "2026-12-28",
    "empreinte": "6dcb0fbc9a5a"
+  },
+  "https://mengstudien.public.lu/fr/actualites/2024/mai/luxembourg-professions-de-sante.html": {
+   "depuis": "2026-12-28",
+   "titre": "MengStudien, professions de santé, mai 2024",
+   "ou": [
+    "fiche/metiers_sante",
+    "questions/"
+   ]
   },
   "https://mengstudien.public.lu/fr/aides-financieres/aidefi.html": {
    "depuis": "2026-12-27",
@@ -3863,6 +4600,64 @@
    "code": -1,
    "vueLe": "2026-12-28"
   },
+  "https://santesecu.public.lu/dam-assets/fr/espace-professionnel/recommandations/conseil-maladies-infectieuses/tuberculose/20230622-recommandation-fiche-technique-itl-m-j-2023-vf.pdf": {
+   "depuis": "2026-12-28",
+   "titre": "Conseil supérieur des maladies infectieuses, dépistage de la tuberculose, 2023",
+   "ou": [
+    "fiche/titre_sejour"
+   ]
+  },
+  "https://santesecu.public.lu/dam-assets/fr/publications/c/carnet-maternite-2022/carnetdematernite-partie-informations.pdf": {
+   "depuis": "2026-12-28",
+   "titre": "Carnet de maternité, partie informations (PDF)",
+   "ou": [
+    "fiche/sante_pratique",
+    "questions/"
+   ]
+  },
+  "https://santesecu.public.lu/fr/espace-citoyen/departement-sante/grossesse-maternite/accouchement/lieux.html": {
+   "depuis": "2026-12-28",
+   "titre": "Santé et sécurité sociale, lieux d'accouchement",
+   "ou": [
+    "fiche/sante_pratique"
+   ]
+  },
+  "https://santesecu.public.lu/fr/espace-citoyen/departement-sante/grossesse-maternite/etat-civil.html": {
+   "depuis": "2026-12-28",
+   "titre": "Santé et sécurité sociale, état civil",
+   "ou": [
+    "fiche/conge_parental"
+   ]
+  },
+  "https://santesecu.public.lu/fr/espace-citoyen/departement-sante/vaccination.html": {
+   "depuis": "2026-12-28",
+   "titre": "Santé et sécurité sociale, vaccination",
+   "ou": [
+    "fiche/sante_pratique",
+    "questions/"
+   ]
+  },
+  "https://santesecu.public.lu/fr/espace-citoyen/departement-sante/vaccination/questions-pratiques/prise-en-charge.html": {
+   "depuis": "2026-12-28",
+   "titre": "Santé et sécurité sociale, prise en charge des vaccins",
+   "ou": [
+    "fiche/sante_pratique"
+   ]
+  },
+  "https://santesecu.public.lu/fr/espace-citoyen/departement-secu/arret-travail/droits-obligations.html": {
+   "depuis": "2026-12-28",
+   "titre": "Santé et sécurité sociale, droits et obligations pendant l'arrêt",
+   "ou": [
+    "fiche/maladie"
+   ]
+  },
+  "https://santesecu.public.lu/fr/espace-professionnel/departement-sante/professions-sante/demande-autorisation-exercer.html": {
+   "depuis": "2026-12-28",
+   "titre": "Autorisation d'exercer une profession de santé",
+   "ou": [
+    "questions/"
+   ]
+  },
   "https://santesecu.public.lu/fr/espace-professionnel/departement-sante/professions-sante/demande-autorisation-exercer/professions-sante-reglementees.html": {
    "depuis": "2026-12-28",
    "titre": "Portail Santé, professions de santé réglementées",
@@ -3927,6 +4722,43 @@
    "vueLe": "2026-12-28",
    "vide": true
   },
+  "https://selection.eu-careers.europa.eu/en/contract-staff-selection-procedures-always-open-registration": {
+   "depuis": "2026-12-28",
+   "titre": "EPSO, agents contractuels, inscription permanente",
+   "ou": [
+    "travail/"
+   ]
+  },
+  "https://selection.eu-careers.europa.eu/en/open-competition-permanent-staff": {
+   "depuis": "2026-12-28",
+   "titre": "EPSO, les concours ouverts",
+   "ou": [
+    "travail/"
+   ]
+  },
+  "https://selection.eu-careers.europa.eu/en/selection-procedure/general-and-specific-eligibility-requirements": {
+   "depuis": "2026-12-28",
+   "titre": "EPSO, conditions pour travailler dans les institutions européennes",
+   "ou": [
+    "fiche/emploi",
+    "travail/"
+   ]
+  },
+  "https://selection.eu-careers.europa.eu/en/selection-process": {
+   "depuis": "2026-12-28",
+   "titre": "EPSO, comment se passe la sélection",
+   "ou": [
+    "travail/"
+   ]
+  },
+  "https://selection.eu-careers.europa.eu/en/upcoming-selection-procedures": {
+   "depuis": "2026-12-28",
+   "titre": "EPSO, concours prévus en 2027",
+   "ou": [
+    "fiche/emploi",
+    "travail/"
+   ]
+  },
   "https://service.berlin.de/dienstleistung/121476/": {
    "depuis": "2026-12-27",
    "titre": "Allemagne, plaque d'exportation, service de Berlin",
@@ -3976,6 +4808,13 @@
    "code": 200,
    "vueLe": "2026-12-28",
    "empreinte": "4b148dc26a0e"
+  },
+  "https://statistiques.public.lu/dam-assets/catalogue-publications/luxembourg-en-chiffres/2026/luxembourg-en-chiffres-2026.pdf": {
+   "depuis": "2026-12-28",
+   "titre": "STATEC, Le Luxembourg en chiffres 2026 (PDF)",
+   "ou": [
+    "travail/"
+   ]
   },
   "https://statistiques.public.lu/fr/donnees/themes/economie-finances/dossier-indice-prix-inflation.html": {
    "depuis": "2026-12-27",
@@ -4188,6 +5027,13 @@
    "vueLe": "2026-12-28",
    "empreinte": "7a96267c08f0"
   },
+  "https://www.ilr.lu/faq/communications-electroniques/": {
+   "depuis": "2026-12-28",
+   "titre": "ILR, questions fréquentes",
+   "ou": [
+    "fiche/telecom"
+   ]
+  },
   "https://www.ilr.lu/faq/electricite/": {
    "depuis": "2026-12-27",
    "titre": "Institut luxembourgeois de régulation, foire aux questions électricité",
@@ -4212,6 +5058,14 @@
    "instable": true,
    "relue": "2026-12-27",
    "precedente": "a01f36de3d3d"
+  },
+  "https://www.ilr.lu/publications/24224/": {
+   "depuis": "2026-12-28",
+   "titre": "ILR, SmartCompare",
+   "ou": [
+    "fiche/telecom",
+    "questions/"
+   ]
   },
   "https://www.ilr.lu/secteurs-activites/communications-electroniques/numerotation/portabilite-numeros/": {
    "depuis": "2026-12-28",
@@ -4499,6 +5353,20 @@
    "code": 200,
    "vueLe": "2026-12-28",
    "empreinte": "45769b7b19da"
+  },
+  "https://www.vdl.lu/en/living/education-and-training/enrolling-courses-provided-city/luxembourgish-language-and-culture-courses": {
+   "depuis": "2026-12-28",
+   "titre": "Ville de Luxembourg, cours de luxembourgeois (en anglais)",
+   "ou": [
+    "fiche/langues"
+   ]
+  },
+  "https://www.vdl.lu/en/living/welcome-luxembourg-city": {
+   "depuis": "2026-12-28",
+   "titre": "Bienvenue à Luxembourg-Ville (en anglais)",
+   "ou": [
+    "questions/"
+   ]
   }
  },
  "passage": "2026-12-28"

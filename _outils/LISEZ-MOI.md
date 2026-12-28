@@ -163,6 +163,8 @@ sont dans `_outils/forums.js` ; les réponses viennent de `app/kb.js`, par leur 
 question oblige à le changer aussi là : le programme s'arrête et la nomme. La mesure de la visibilité est dans
 `_outils/VISIBILITE.md`.
 
+Dans `_outils/forums.js`, `plus` donne les questions repliées d'un thème et `documents` les formulaires, guides et simulateurs officiels. Leurs liens sont suivis par `_outils/sources.js`, comme ceux de la page Travail.
+
 ## La page Travail (travail/)
 
 - `node _outils/offres.js` : une fois par jour. Relit les offres européennes à Luxembourg sur EU Careers. Refuse d'écrire si la liste lue est incomplète.

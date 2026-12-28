@@ -54,6 +54,8 @@ function relever() {
   CV.accords.forEach(function (x) { noter(x[1], "Legilux, convention collective, " + x[0].toLowerCase(), "lois/conventions.html"); });
   CV.autres.forEach(function (x) { noter(x[2], "Legilux, convention collective, " + x[0].toLowerCase(), "lois/conventions.html"); });
   require("./frontaliers.js").SOURCES.forEach(function (s) { noter(s[1], s[0], "frontaliers/"); });
+  require("./travail.js").SOURCES.forEach(function (s) { noter(s[1], s[0], "travail/"); });
+  require("./forums.js").THEMES.forEach(function (t) { (t.documents || []).forEach(function (d) { noter(d[1], d[0], "questions/"); }); });
   JSON.parse(fs.readFileSync(path.join(RACINE, "actualites/nouvelles.json"), "utf8")).forEach(function (n) { noter(n.source[1], n.source[0], "actualites/" + n.id); });
   // Et le reste du site : barèmes, lois, jeux de données cités dans les outils.
   var OFFICIEL = /https?:\/\/[^"'\\ )<>]*(?:\.public\.lu|gouvernement\.lu|chd\.lu|legilux[^"'\\ )<>]*|\/\/(?:www\.)?(?:caa|ilr|mobiliteit|snct)\.lu)[^"'\\ )<>{}]*/g;
