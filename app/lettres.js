@@ -16,6 +16,7 @@
   var MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
   var G = "https://guichet.public.lu/fr/citoyens/";
   var S = {
+    finbail: { t: "Logement.lu, questions sur le bail à loyer (page lue le 28 décembre 2026)", u: "https://logement.public.lu/fr/proprietaire/logement-location/faq-bail-a-loyer.html" },
     bail: { t: "Guichet.lu, résilier ou céder un bail (page lue le 27 décembre 2026)", u: G + "logement/location/contrat-litige/resiliation-bail.html" },
     loi: { t: "Loi modifiée du 21 septembre 2006 sur le bail à usage d'habitation (texte lu le 27 décembre 2026)", u: "https://logement.public.lu/dam-assets/documents/legislation/lois/bl-loi-modifiee-du-21-09-2006.pdf" },
     loyers: { t: "Guichet.lu, litige sur le loyer ou les charges (page lue le 27 décembre 2026)", u: G + "logement/location/contrat-litige/regler-litige-fixation-loyer.html" },
@@ -61,7 +62,7 @@
       delai: function (g, auj) {
         var f = lire(g("fin")); if (!f) return null;
         var l = mois(f, -g("preavis"));
-        return l < auj ? { alerte: true, t: "Pour un bail qui finit le " + dit(f) + ", le congé devait être donné avant le " + dit(l) + ". Le bail risque de se renouveler : proposez plutôt un départ d'un commun accord." }
+        return l < auj ? { alerte: true, t: "Pour un bail qui finit le " + dit(f) + ", le congé devait être donné avant le " + dit(l) + ". Une fois cette date passée, le bail continue sans date de fin et vous pouvez partir avec trois mois de préavis. Pour partir plus vite, proposez un accord." }
           : { t: "Votre propriétaire doit avoir la lettre au plus tard le " + dit(l) + ". Postez-la au moins une semaine avant." };
       },
       objet: function () { return "Congé du bail à son échéance"; },
@@ -71,8 +72,8 @@
           "Je vous propose de fixer ensemble la date de l'état des lieux de sortie et de la remise des clés. Je vous communiquerai ma nouvelle adresse pour la restitution de la garantie locative.",
           "Merci de me confirmer la bonne réception de ce congé."];
       },
-      regles: ["Le préavis est de trois mois, davantage si le contrat le prévoit.", "Le locataire respecte le terme écrit au contrat : un congé donné trop tard laisse le bail se renouveler.", "En colocation, si tout le monde part, tous les colocataires signent."],
-      envoi: RECOMMANDE, sources: [S.bail], fiche: ["demenager", "Changer de logement"] },
+      regles: ["Le préavis est de trois mois, davantage si le contrat le prévoit.", "Cette lettre sert pour la première période du bail, qui se termine à la date écrite. Ensuite le bail continue sans date de fin : vous pouvez partir quand vous voulez, avec trois mois de préavis. Indiquez alors votre date de départ à la place de la date de fin.", "En colocation, si tout le monde part, tous les colocataires signent."],
+      envoi: RECOMMANDE, sources: [S.bail, S.finbail], fiche: ["demenager", "Changer de logement"] },
 
     { id: "depart-accord", groupe: "Logement", titre: "Partir avant la fin du bail", court: "Proposer un accord et un remplaçant",
       a: "Le propriétaire", quand: "Vous devez partir plus tôt que prévu et vous cherchez un accord.",
