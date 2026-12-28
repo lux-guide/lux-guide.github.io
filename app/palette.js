@@ -36,7 +36,7 @@
   // Les 906 communes de l'autre côté de la frontière : 120 Ko une fois
   // compressées, donc jamais demandées d'avance (voir frontaliersVoulus).
   var URL_FRONTALIERS = "cartes/frontaliers_kb.js?v=1";
-  var URL_GUIDE = ["app/fiches/vehicule.js?v=7", "app/kb.js?v=81", "app/avantages.js?v=10"];
+  var URL_GUIDE = ["app/fiches/vehicule.js?v=7", "app/kb.js?v=82", "app/avantages.js?v=10"];
 
   var entete = document.getElementById("entete");
   var racine = entete ? (entete.getAttribute("data-racine") || "") : "";
