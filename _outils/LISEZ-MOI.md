@@ -160,10 +160,10 @@ sur les sources.
 
 `questions/index.html` est refaite par `node _outils/pages.js`. Les thèmes, leurs nombres et le choix des questions
 sont dans `_outils/forums.js` ; les réponses viennent de `app/kb.js`, par leur titre exact. Changer le titre d'une
-
-Dans `_outils/forums.js`, `plus` donne les questions repliées d'un thème et `documents` les formulaires, guides et simulateurs officiels. Leurs liens sont suivis par `_outils/sources.js`, comme ceux de la page Travail.
 question oblige à le changer aussi là : le programme s'arrête et la nomme. La mesure de la visibilité est dans
 `_outils/VISIBILITE.md`.
+
+Dans `_outils/forums.js`, `plus` donne les questions repliées d'un thème et `documents` les formulaires, guides et simulateurs officiels. Leurs liens sont suivis par `_outils/sources.js`, comme ceux de la page Travail.
 
 ## La page Travail (travail/)
 
