@@ -162,3 +162,10 @@ sur les sources.
 sont dans `_outils/forums.js` ; les réponses viennent de `app/kb.js`, par leur titre exact. Changer le titre d'une
 question oblige à le changer aussi là : le programme s'arrête et la nomme. La mesure de la visibilité est dans
 `_outils/VISIBILITE.md`.
+
+## La page Travail (travail/)
+
+- `node _outils/offres.js` : une fois par jour. Relit les offres européennes à Luxembourg sur EU Careers. Refuse d'écrire si la liste lue est incomplète.
+- `python3 -I _outils/emploi.py` : une fois par mois, après la publication de l'ADEM (vers le 20). Refait les nombres par métier. Télécharge 290 Mo dans /tmp : effacer ces fichiers ensuite.
+- `_outils/travail.js` : le texte, le calendrier des concours et la liste des employeurs. Relire une fois par semaine la page des concours prévus et celle des concours ouverts d'EPSO. Une ligne dont la date est passée se cache seule.
+- Puis `node _outils/pages.js`.
