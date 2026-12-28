@@ -67,8 +67,8 @@ module.exports = {
       ["Can I change employer on a residence permit?", "With a first employee permit, not during the first six months. After that, notify the immigration authority and wait 30 days: if there is no objection, you can change. Once the permit has been renewed, this step is no longer needed. The Blue Card has its own rules."],
       ["When should I renew my residence permit?", "At least two months before it expires, online on MyGuichet or by post. For an employee, the new permit lasts up to four years. If it expires while your file is being examined, you may stay and keep working."]
     ],
-    sources: ["Guichet.lu, D visa for an employee", "Guichet.lu, first residence permit", "Guichet.lu, EU Blue Card", "Guichet.lu, family reunification", "Guichet.lu, renewing an employee permit", "Guichet.lu, long-term resident"],
-    empreinte: "378694f98f4b"
+    sources: ["Guichet.lu, temporary protection, Ukraine", "Guichet.lu, D visa for an employee", "Guichet.lu, first residence permit", "Guichet.lu, EU Blue Card", "Guichet.lu, family reunification", "Guichet.lu, renewing an employee permit", "Guichet.lu, long-term resident"],
+    empreinte: "0d45b2fdeb77"
   },
   matricule: {
     fichier: "social-security", titre: "Social security and refunds", seo: "Social security and healthcare refunds in Luxembourg", theme: "Health",

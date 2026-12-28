@@ -1,16 +1,14 @@
 # 057. Les questions auxquelles le guide répond encore mal
 
-Type : contenu. Trouvé le 28-12-2026 en posant 56 questions de visiteurs au guide. Quatorze sont corrigées et ajoutées à `_outils/questions.js`.
+Type : contenu. Trouvé le 28-12-2026 en posant 56 questions de visiteurs au guide. Vingt-trois sont corrigées et ajoutées à `_outils/questions.js`.
 
-**Réponse à côté** (le plus gênant) :
+**Reste, faute d'une page officielle lisible d'ici** :
 
-- Où garer ma voiture à Luxembourg ? (ouvre la fiche handicap)
-- Peut-on vivre au Luxembourg sans voiture ? (ouvre le coût de la vie ; la fiche transport a la matière)
-- Est-ce que je peux travailler avec un visa étudiant ? (parle de l'aide financière)
-- Combien coûte l'électricité ? (parle du compteur)
-- Impôt sur la vente d'une maison (parle du bail)
-- Vignette pour rouler en Allemagne ? (parle de la vignette de douane)
+- Vignette pour rouler en Allemagne ? (le guide parle de la vignette de douane ; il faut la page du ministère allemand de l'environnement sur la pastille verte)
+- Changer de nom après le mariage (page du ministère de la Justice, mj.gouvernement.lu)
+- Combien coûte le permis de conduire ? (le guide parle des permis étrangers)
+- Horaires des maisons médicales de garde (santesecu.public.lu)
+- Que faire sur place après un accident (police.public.lu)
+- Tarifs du stationnement dans la capitale (www.vdl.lu)
 
-**Pas de réponse, et le guide le dit** : vaccination, réfugié d'Ukraine, donation, nom après le mariage, voisin qui fume, sport, bibliothèques.
-
-Pour chacune : lire la page officielle, écrire la réponse, ajouter la question à l'essai. À relire aussi quand le réseau le permettra : la page des maisons médicales de garde (santesecu.public.lu) et celle de la police sur les accidents, pour donner les horaires et la marche à suivre.
+**Laissées sans réponse, et le guide le dit** : le voisin qui fume sur son balcon, où faire du sport.
