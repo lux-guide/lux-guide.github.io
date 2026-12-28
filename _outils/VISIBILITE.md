@@ -14,6 +14,7 @@ Lues par des résumés de recherche le 28 décembre 2026, pas sur les pages elle
 
 - `questions/` : une réponse courte sous la question telle que les gens la posent, lisible sans JavaScript.
 - Chaque question a son adresse (`#...`) dans `questions/` et dans sa fiche.
+- `.github/workflows/indexnow.yml` : à chaque publication, les pages changées sont signalées à Bing par IndexNow.
 - `llms.txt` : pour d'autres outils que Google. Effet non prouvé.
 
 ## La mesure, chaque semaine
