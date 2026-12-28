@@ -87,6 +87,27 @@ module.exports = {
       ["30 à 100 %", "D'un mois de salaire, selon l'ancienneté."],
       ["Deux après-midis", "Libres : le 24 et le 31 décembre."]] }
   ],
+  // Ce qui s'ajoute au salaire pour une heure de nuit, dans les textes ci-dessus.
+  // Par défaut, de 22 h à 6 h ; sinon c'est écrit.
+  nuit: [
+    ["Assurances", "+ 30 %"],
+    ["Banques", "+ 30 %"],
+    ["Aide, soins et secteur social", "+ 25 %"],
+    ["Ascensoristes", "+ 25 %, pour le travail de nuit régulier"],
+    ["Assistance en escale (aéroport)", "+ 25 %"],
+    ["Pharmacies", "+ 25 %"],
+    ["Restauration collective", "+ 25 %, de 1 h à 6 h, en argent ou en temps libre"],
+    ["Bâtiment", "+ 20 % pour le travail régulier, + 50 % s'il dure cinq jours au plus"],
+    ["Hôpitaux", "+ 20 %"],
+    ["Nettoyage de bâtiments", "+ 20 %, de 23 h à 6 h, pour le travail de nuit régulier"],
+    ["Sécurité et gardiennage", "+ 20 %"],
+    ["Autobus et autocars privés", "+ 15 %"],
+    ["Carreleurs, marbriers et tailleurs de pierres", "+ 15 %, pour le travail de nuit régulier"],
+    ["Cinémas", "+ 15 %"],
+    ["Garages et carrosseries", "+ 50 %, ou + 15 % en travail posté"],
+    ["Intérim : le personnel des agences", "+ 15 %"],
+    ["Transports et logistique", "+ 15 %"]
+  ],
   // Trouvées dans le Journal officiel, pas encore lues en détail.
   autres: [
     ["Électriciens", "avenants de 2016", R + "2016/07/23/n7/jo"],
