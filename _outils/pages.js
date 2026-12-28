@@ -543,7 +543,7 @@ function pageLois() {
     }).join("") +
     '<h3>À savoir</h3><p>Une loi se lit rarement seule : un règlement, une convention collective ou un juge peuvent la préciser. Pour un cas réel, demandez conseil. Ces textes ont une valeur d\'information : seul le Journal officiel fait foi. Le Code de la sécurité sociale et la loi sur l\'impôt n\'y sont pas encore.</p><p class="hint">Textes : ' + lien("https://data.public.lu/fr/datasets/legilux-journal-officiel-du-grand-duche-de-luxembourg-1/", "Legilux, Journal officiel du Grand-Duché de Luxembourg") + ", données ouvertes sous licence CC BY. Votre recherche se fait dans votre navigateur et n'est envoyée nulle part.</p></div>\n</main>\n<script src=\"../app/lois.js?v=1\"></script>\n";
   return { fichier: "lois/index.html", corps: corps, rendre: function () {
-    return tete({ titre: "Chercher dans les lois du Luxembourg : bail, travail, séjour", desc: desc, url: SITE + "lois/", type: "website", css: "lois.css?v=3", ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Chercher dans les lois", "lois/"]])] } }) + corps + PIED;
+    return tete({ titre: "Chercher dans les lois du Luxembourg : bail, travail, séjour", desc: desc, url: SITE + "lois/", type: "website", css: "lois.css?v=4", ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Chercher dans les lois", "lois/"]])] } }) + corps + PIED;
   } };
 }
 
@@ -563,7 +563,7 @@ function pageComparaison() {
     }).join("\n") +
     '<div class="lo-liste"><h2>À lire avec prudence</h2><p>Ce tableau donne la règle générale. Une convention collective, un contrat ou une situation particulière peuvent la changer, souvent en mieux pour vous. En Belgique, le bail dépend de la région : ces textes restent à vérifier. Le lien mène à la page officielle.</p><p class="hint">Textes lus le ' + C.lu + ' sur Legilux, Service-Public.gouv.fr, le Code du travail numérique français et le SPF Emploi belge.</p><p><a href="conventions.html">Les conventions collectives, secteur par secteur</a><br><a href="./">Chercher dans les lois du Luxembourg</a><br><a href="../frontaliers/">Le guide des frontaliers</a></p></div>\n</main>\n';
   return { fichier: "lois/comparer.html", corps: corps, rendre: function () {
-    return tete({ titre: "Travail et logement : Luxembourg, France et Belgique comparés", desc: desc, url: SITE + "lois/comparer.html", type: "article", css: "lois.css?v=3", ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Ce que dit la loi", "lois/"], ["Comparer", "lois/comparer.html"]])] } }) + corps + PIED;
+    return tete({ titre: "Travail et logement : Luxembourg, France et Belgique comparés", desc: desc, url: SITE + "lois/comparer.html", type: "article", css: "lois.css?v=4", ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Ce que dit la loi", "lois/"], ["Comparer", "lois/comparer.html"]])] } }) + corps + PIED;
   } };
 }
 
@@ -585,16 +585,20 @@ function pageConventions() {
       }).join("") + "</dl></div>";
     }).join("") + "</section>\n"; }).join("") +
     '<div class="lo-liste"><h2>Est-ce que ça me concerne ?</h2><p>Oui, si votre employeur travaille dans l\'un de ces secteurs : la convention vaut pour lui, qu\'il l\'ait signée ou non. Vous n\'avez pas besoin d\'être syndiqué. Les cadres supérieurs en sont en général exclus.</p><p>Votre secteur n\'est pas là ? Votre entreprise peut avoir sa propre convention. Demandez à la délégation du personnel ou au service du personnel.</p>' +
-    '<h2 id="salaires">Quel salaire de départ ?</h2><p>Certaines conventions fixent un minimum plus haut que celui de la loi. Voici les montants bruts par mois, à temps plein. Vous pouvez demander plus. Si le salaire minimum légal dépasse un de ces montants, c\'est lui qui compte. <a href="../fiches/changements-2027.html">Voir le salaire minimum</a></p><ul>' + C.salaires.postes.map(function (x) {
-      var m = x[2].map(function (v) { return Math.round(v * C.salaires.indice / x[3] * (x[4] ? 173 : 1)).toString().replace(/(\d)(\d{3})$/, "$1\u00a0$2"); });
-      return "<li><b>" + esc(x[0]) + "</b> <span>" + esc(x[1]) + " : " + (m.length > 1 ? "de " + m[0] + " à " + m[1] : m[0]) + "\u00a0€</span></li>";
-    }).join("") + '</ul><p class="hint">Calculé ici : le montant du texte, porté à l\'indice en vigueur depuis ' + C.salaires.depuis + ' (' + String(C.salaires.indice).replace(".", ",") + '). Les salaires à l\'heure sont comptés sur 173 heures par mois. ' + lien(C.salaires.source, "Voir l\'indice") + "</p>" +
+    '<h2 id="salaires">Quel salaire de départ ?</h2><p>Certaines conventions fixent un minimum plus haut que celui de la loi. Voici les montants bruts par mois, à temps plein. Vous pouvez demander plus. Si le salaire minimum légal dépasse un de ces montants, c\'est lui qui compte. <a href="../fiches/changements-2027.html">Voir le salaire minimum</a></p><ul>' + C.salaires.postes.map(function (x, i, tous) {
+      // Un secteur = une ligne, même quand plusieurs métiers y sont donnés.
+      if (i && tous[i - 1][0] === x[0]) return "";
+      return "<li><b>" + esc(x[0]) + '</b> <span class="lc-m">' + tous.filter(function (y) { return y[0] === x[0]; }).map(function (y) {
+        var m = y[2].map(function (v) { return Math.round(v * C.salaires.indice / y[3] * (y[4] ? 173 : 1)).toString().replace(/(\d)(\d{3})$/, "$1\u00a0$2"); });
+        return esc(y[1]) + "\u00a0: " + (m.length > 1 ? "de " + m[0] + " à " + m[1] : m[0]) + "\u00a0€";
+      }).join("<br>") + "</span></li>";
+    }).join("") + '</ul><p class="hint">Calculé ici : le montant du texte, porté à l\'indice en vigueur depuis ' + C.salaires.depuis + ' (' + String(C.salaires.indice).replace(".", ",") + '). Les salaires à l\'heure sont comptés sur 173 heures par mois. Dans les soins et les hôpitaux, c\'est le salaire sans ancienneté. ' + lien(C.salaires.source, "Voir l'indice") + " · " + lien(C.accords[1][1], "Voir l'accord 2026 des hôpitaux") + "</p>" +
     '<h2 id="nuit">Une heure de nuit, combien en plus ?</h2><p>Une convention collective doit prévoir au moins 15 % de plus pour le travail de nuit. Voici le taux de chaque secteur, de 22 h à 6 h sauf mention contraire. Dans les hôtels, cafés et restaurants, la loi elle-même ajoute 25 % entre 1 h et 6 h. <a href="./#travail/art_l_162-12">Lire l\'article sur les conventions</a> · <a href="./#travail/art_l_212-8">Lire l\'article sur l\'hôtellerie</a></p><ul>' + C.nuit.map(function (x) { return "<li><b>" + esc(x[0]) + "</b> <span>" + esc(x[1]) + "</span></li>"; }).join("") + "</ul>" +
     '<h2>Et la complémentaire santé ?</h2><p>Dans ces ' + n + ' textes, nous n\'avons trouvé aucune obligation pour l\'employeur de payer une assurance santé complémentaire à tous. Certaines entreprises en offrent une : regardez votre contrat ou demandez. <a href="../fiches/assurance-sante.html">Comprendre la complémentaire santé</a></p>' +
     '<h2>Les autres conventions trouvées</h2><p>Elles sont aussi au Journal officiel. Le texte complet est ancien ou éparpillé en plusieurs avenants : nous ne les avons pas résumées.</p><ul>' + C.autres.map(function (a) { return "<li>" + lien(a[2], a[0]) + " <span>" + esc(a[1]) + "</span></li>"; }).join("") + "</ul>" +
     '<h2>À lire avec prudence</h2><p>C\'est un résumé : les textes prévoient des conditions et des exceptions. Vérifiez avant de vous en servir.</p><p class="hint">Règlements et annexes lus le ' + C.lu + ' sur Legilux, Journal officiel du Grand-Duché de Luxembourg.</p><p><a href="../fiches/conges.html">Congés et jours fériés : la règle générale</a><br><a href="comparer.html">Comparer avec la France et la Belgique</a></p></div>\n</main>\n';
   return { fichier: "lois/conventions.html", corps: corps, rendre: function () {
-    return tete({ titre: "Conventions collectives au Luxembourg : congés et 13e mois", desc: desc, url: SITE + "lois/conventions.html", type: "article", css: "lois.css?v=3", ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Ce que dit la loi", "lois/"], ["Conventions collectives", "lois/conventions.html"]])] } }) + corps + PIED;
+    return tete({ titre: "Conventions collectives au Luxembourg : congés et 13e mois", desc: desc, url: SITE + "lois/conventions.html", type: "article", css: "lois.css?v=4", ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Ce que dit la loi", "lois/"], ["Conventions collectives", "lois/conventions.html"]])] } }) + corps + PIED;
   } };
 }
 

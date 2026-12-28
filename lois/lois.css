@@ -54,3 +54,6 @@
   .lc dt { position: static; width: auto; height: auto; clip-path: none; font-size: 14.5px; font-weight: 600; color: var(--text); }
   .lc dd b { font-size: 22px; }
 }
+/* Plusieurs métiers sur une ligne : alignés à droite dès qu'il y a la place. */
+.lo-liste li .lc-m { line-height: 1.7; }
+@media (min-width: 700px) { .lo-liste li .lc-m { text-align: right; } }

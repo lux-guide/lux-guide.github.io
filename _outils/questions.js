@@ -71,6 +71,7 @@ var ATTENDU = {
   "Puis-je faire venir mes parents au Luxembourg ?": "couple",
   "Dentiste remboursement": "assurance_sante",
   "Le jour férié tombe un samedi, je le récupère ?": "conges",
+  "Combien gagne une infirmière au Luxembourg ?": "contrat_travail",
   "Quel est le salaire de départ dans une banque ?": "contrat_travail",
   "Je travaille la nuit, suis-je payé plus ?": "contrat_travail",
   "Le 26 décembre est un samedi, est-ce perdu ?": "conges",
