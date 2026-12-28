@@ -38,6 +38,17 @@
    "Combien touche-t-on au chômage au Luxembourg ?": "03c684a12401",
    "Ai-je droit au chômage si je démissionne ?": "a3d3a54dc04a",
    "Je suis frontalier et je viens d'être licencié au Luxembourg, qui me verse le chômage ?": "3504443305f0"
+  },
+  "allocations": {
+   "corps": "866b6e725801",
+   "Combien touche-t-on à la naissance d'un enfant ?": "64bcb0a00aeb"
+  },
+  "garde": {
+   "corps": "f689bb139d06",
+   "Combien l'État paie-t-il pour la crèche ?": "b58ddf9169cc",
+   "La garde avant et après l'école est-elle payante ?": "7888d772cd60",
+   "Je suis frontalier, ai-je droit au chèque-service pour la crèche ?": "819e36eb293f",
+   "Comment employer une nounou ou une baby-sitter à la maison ?": "2f35d00658bc"
   }
  },
  "de": {
@@ -79,6 +90,17 @@
    "Combien touche-t-on au chômage au Luxembourg ?": "03c684a12401",
    "Ai-je droit au chômage si je démissionne ?": "a3d3a54dc04a",
    "Je suis frontalier et je viens d'être licencié au Luxembourg, qui me verse le chômage ?": "3504443305f0"
+  },
+  "allocations": {
+   "corps": "866b6e725801",
+   "Combien touche-t-on à la naissance d'un enfant ?": "64bcb0a00aeb"
+  },
+  "garde": {
+   "corps": "f689bb139d06",
+   "Combien l'État paie-t-il pour la crèche ?": "b58ddf9169cc",
+   "La garde avant et après l'école est-elle payante ?": "7888d772cd60",
+   "Je suis frontalier, ai-je droit au chèque-service pour la crèche ?": "819e36eb293f",
+   "Comment employer une nounou ou une baby-sitter à la maison ?": "2f35d00658bc"
   }
  },
  "it": {
@@ -120,6 +142,17 @@
    "Combien touche-t-on au chômage au Luxembourg ?": "03c684a12401",
    "Ai-je droit au chômage si je démissionne ?": "a3d3a54dc04a",
    "Je suis frontalier et je viens d'être licencié au Luxembourg, qui me verse le chômage ?": "3504443305f0"
+  },
+  "allocations": {
+   "corps": "866b6e725801",
+   "Combien touche-t-on à la naissance d'un enfant ?": "64bcb0a00aeb"
+  },
+  "garde": {
+   "corps": "f689bb139d06",
+   "Combien l'État paie-t-il pour la crèche ?": "b58ddf9169cc",
+   "La garde avant et après l'école est-elle payante ?": "7888d772cd60",
+   "Je suis frontalier, ai-je droit au chèque-service pour la crèche ?": "819e36eb293f",
+   "Comment employer une nounou ou une baby-sitter à la maison ?": "2f35d00658bc"
   }
  }
 }

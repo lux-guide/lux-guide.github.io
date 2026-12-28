@@ -16,3 +16,4 @@ conge_parental, animaux, vote, energie, et trois questions. Voir aussi app/avant
 - `_outils/comparaison.js` : salaire minimum du Luxembourg (2 876,60 en premier) et de la France (le Smic change au 1er janvier).
 - `node _outils/lois.js` : le 1er janvier, il prendra seul les versions 2027 du Code du travail, du Revis et des aides au logement (vérifié le 28-12 : les textes sont déjà publiés).
 - `_outils/conventions.js` : relire l'indice sur la page des paramètres sociaux du CCSS et corriger `salaires.indice` s'il a changé.
+- Les traductions (`_outils/traductions_*.js`) disent les mêmes phrases au futur : allocations et impots_classes à remettre au présent dans chaque langue, puis `--relu`.
