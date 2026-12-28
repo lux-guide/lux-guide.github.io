@@ -48,6 +48,9 @@ function relever() {
   require("./comparaison.js").groupes.forEach(function (g) { g[1].forEach(function (l) { l.slice(1).forEach(function (c, i) {
     if (c && /^http/.test(c[2])) noter(c[2], ["Luxembourg", "Service-Public.gouv.fr", "SPF Emploi belge"][i] + ", " + l[0].toLowerCase(), "lois/comparer.html");
   }); }); });
+  var CV = require("./conventions.js");
+  CV.secteurs.forEach(function (x) { noter(x.u, "Legilux, convention collective, " + x.nom.toLowerCase(), "lois/conventions.html"); });
+  CV.autres.forEach(function (x) { noter(x[2], "Legilux, convention collective, " + x[0].toLowerCase(), "lois/conventions.html"); });
   require("./frontaliers.js").SOURCES.forEach(function (s) { noter(s[1], s[0], "frontaliers/"); });
   JSON.parse(fs.readFileSync(path.join(RACINE, "actualites/nouvelles.json"), "utf8")).forEach(function (n) { noter(n.source[1], n.source[0], "actualites/" + n.id); });
   // Et le reste du site : barèmes, lois, jeux de données cités dans les outils.
@@ -129,7 +132,7 @@ function ecrire() {
     "Marche à suivre : ouvrir la page, comparer avec chaque fiche citée, corriger la fiche et sa mention « page lue le », relancer `node _outils/pages.js`, puis `node _outils/sources.js --lu <morceau de l'adresse>`.\n\n" +
     lot("Pages qui ont changé", function (p) { return p.aRelire; }, "Leur texte n'est plus celui qui a été relevé la dernière fois.") + "\n" +
     lot("Liens cassés", function (p) { return p.casseeLe; }, "Chercher la nouvelle adresse sur le même site officiel, ou retirer l'affirmation.") + "\n" +
-    lot("Impossibles à vérifier d'ici", function (p) { return p.code === -1; }, "Le réseau de la session refuse ces sites : à ouvrir depuis un navigateur ordinaire."));
+    lot("Impossibles à vérifier d'ici", function (p) { return p.code === -1; }, "Le réseau de la session refuse ces sites, ou le site refuse les robots : à ouvrir depuis un navigateur ordinaire."));
 }
 
 if (args[0] === "--historique") {
@@ -169,6 +172,9 @@ if (args[0] === "--historique") {
       function juger(r) {
         // Un raté peut n'être qu'un hoquet : un second essai, en fin de file.
         if ((r.code === 0 || r.code >= 400) && rejouer.indexOf(u) < 0) { rejouer.push(u); file.push(u); return suivant(); }
+        // 202, 403, 429 : le site répond mais refuse un robot (défi, contrôle). Le lien
+        // n'est pas cassé, il se vérifie seulement depuis un vrai navigateur.
+        if (r.code === 202 || r.code === 403 || r.code === 429) { r.code = -1; delete R.pages[u].casseeLe; }
         var p = R.pages[u], avant = p.code;
         p.code = r.code; p.vueLe = JOUR;
         if (r.code === 200) {
@@ -189,7 +195,7 @@ if (args[0] === "--historique") {
         } else if (r.code === -1) bilan.inconnues++;
         // Un site lent ou en panne n'a pas perdu sa page : trois passages de suite
         // avant d'alerter. Une page absente (404, 410), elle, l'est tout de suite.
-        else if ((r.code === 0 || r.code >= 500 || r.code === 403 || r.code === 429) && (p.echecs = (p.echecs || 0) + 1) < 3) bilan.muettes++;
+        else if ((r.code === 0 || r.code >= 500) && (p.echecs = (p.echecs || 0) + 1) < 3) bilan.muettes++;
         else { bilan.cassees++; if (!p.casseeLe) { p.casseeLe = JOUR; noterEvt("ne répond plus", u, { code: r.code, avant: avant || null }); } }
         suivant();
       }
