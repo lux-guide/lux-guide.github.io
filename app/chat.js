@@ -253,12 +253,84 @@ window.CHAT = (function () {
     return mieux ? mieux.texte : paras.join(" ");
   }
 
+  // ---------- Le loyer d'une commune ----------
+  // « Combien coute un loyer a Esch ? » demande un chiffre, et le site l'a : la
+  // carte de l'accueil porte deja le loyer annonce de chaque commune. Sans elle
+  // (une page ou elle n'est pas chargee), la recherche ordinaire reprend la main.
+  function communeCitee(q) {
+    var C = window.CARTE_ACCUEIL, mieux = null;
+    if (!C) return null;
+    C.communes.forEach(function (c) {
+      var n = normaliser(c[0]);
+      // « Esch » seul designe la ville, pas le village du lac.
+      (n === "esch sur alzette" ? [n, "esch"] : [n]).forEach(function (x) {
+        if ((" " + q + " ").indexOf(" " + x + " ") !== -1 && (!mieux || x.length > mieux.mot.length)) mieux = { c: c, mot: x };
+      });
+    });
+    return mieux;
+  }
+  function loyerCommune(q, citee) {
+    var C = window.CARTE_ACCUEIL;
+    if (!C || /\d/.test(q)) return null;
+    var parleLoyer = /\b(loyers?|louer|location)\b/.test(q);
+    // Le prix d'achat n'est pas dans la carte de l'accueil, il est sur la page de la commune.
+    if (citee && citee.mot !== "luxembourg" && !parleLoyer && /\b(prix|combien|cout\w*|acheter|achat)\b/.test(q) && (/\bmaisons?\b/.test(q) && !/\bmaisons? relais\b/.test(q) || /\b(acheter|achat)\b/.test(q) && /\b(appart\w*|logement|studio)\b/.test(q))) {
+      return { texte: "Les prix demandés dans les annonces à " + citee.c[0] + " sont sur la page de la commune, quand il y a assez d'annonces : appartement et maison, prix total et prix au mètre carré.",
+        sources: [], fiches: ["achat"], page: { t: "Ouvrir la page de " + citee.c[0], u: "communes/" + citee.c[1] + ".html" } };
+    }
+    // « Mon loyer est trop cher » se plaint d'un bail : la fiche du bail repond.
+    if (/\b(mon|notre|proprio|proprietaire|bailleur|caution|garantie|agence|augment\w*|hausse|baisser|contester|droit|loi|legal|aide|subvention|voiture|velo|acheter|achat|vendre|vente)\b/.test(q)) return null;
+    var eur = function (n) { return n.toLocaleString("fr-FR") + " €"; };
+    var annees = (String(C.sources.loyer).match(/\d{4}-\d{2}/) || [""])[0];
+    var note = "Ce sont des loyers demandés dans les annonces (" + annees + "), sans les charges. Une moyenne de toutes les tailles : un studio coûte moins, un grand appartement plus.";
+    var avec = C.communes.filter(function (c) { return c[3] !== null; }).sort(function (a, b) { return a[3] - b[3]; });
+    var r = {
+      sources: [{ t: "Observatoire de l'Habitat, loyers annoncés par commune", u: "https://data.public.lu/fr/datasets/loyers-annonces-des-logements-par-commune/" }],
+      fiches: ["recherche_logement", "bail"]
+    };
+    var capitale = /\bluxembourg ville\b|\ba luxembourg\b|\bcapitale\b/.test(q);
+    if (citee && citee.mot === "luxembourg" && !capitale) citee = null; // le pays, pas la ville
+    if (capitale && !citee) citee = { c: C.communes.filter(function (c) { return c[0] === "Luxembourg"; })[0] };
+    var combien = parleLoyer || /\b(appartement|appart|studio)\b/.test(q) && /\b(combien|prix|cout\w*)\b/.test(q);
+    if (citee) {
+      if (!combien) return null;
+      var c = citee.c, nom = c[0] === "Luxembourg" ? "Luxembourg-Ville" : c[0];
+      if (c[3] !== null) r.texte = nom + " : " + eur(c[3]) + " par mois en moyenne pour un appartement.\n\n" + note;
+      else {
+        // Pas de chiffre : le dire, et donner les trois communes les plus proches qui en ont un.
+        var pres = avec.slice().sort(function (a, b) { return Math.hypot(a[4] - c[4], a[5] - c[5]) - Math.hypot(b[4] - c[4], b[5] - c[5]); }).slice(0, 3);
+        r.texte = nom + " : il y a trop peu d'annonces pour publier un loyer moyen.\n\nLes communes les plus proches qui ont un chiffre :\n" +
+          pres.map(function (x) { return "- " + x[0] + " : " + eur(x[3]) + " par mois"; }).join("\n") + "\n\n" + note;
+      }
+      if (c[2]) r.texte += "\n\nTrajet vers la capitale en transport public, le matin : environ " + c[2] + " minutes.";
+      r.page = { t: "Ouvrir la page de " + nom, u: "communes/" + c[1] + ".html" };
+      return r;
+    }
+    var moinsCher = /\b(moins cheres?|moins chers?|pas cheres?|pas chers?|bon marche)\b/.test(q) && (parleLoyer || /\b(habiter|vivre|loger)\b/.test(q)) && /\b(ou|communes?|villes?|villages?|quelles?)\b/.test(q);
+    var moyen = /\bloyers?\b/.test(q) && /\b(combien|moyens?|prix|cout\w*)\b/.test(q);
+    if (!moinsCher && !moyen) return null;
+    var ligne = function (x) { return "- " + x[0] + " : " + eur(x[3]) + " par mois" + (x[2] ? ", capitale à environ " + x[2] + " minutes en transport public" : ""); };
+    var ville = avec.filter(function (x) { return x[0] === "Luxembourg"; })[0];
+    r.texte = (moinsCher ? "Les loyers moyens les plus bas pour un appartement :\n" + avec.slice(0, 5).map(ligne).join("\n")
+      : "Tout dépend de la commune. Pour un appartement, la moyenne va de " + eur(avec[0][3]) + " par mois (" + avec[0][0] + ") à " + eur(avec[avec.length - 1][3]) + " (" + avec[avec.length - 1][0] + ").") +
+      "\n\nÀ Luxembourg-Ville : " + eur(ville[3]) + ". Un chiffre existe pour " + avec.length + " communes sur " + C.communes.length + ". " + note +
+      (moinsCher ? " Une moyenne basse vient souvent de logements plus petits." : "");
+    r.page = { t: "Voir les loyers et les trajets de toutes les communes", u: "communes/loyers-et-trajets.html" };
+    return r;
+  }
+
   // Reponse locale, avec sources.
   function reponseLocale(question, profil) {
     var q = normaliser(question);
 
     var pp = petitePhrase(question, profil);
     if (pp) return pp;
+
+    var citee = communeCitee(q), loyer = loyerCommune(q, citee);
+    if (loyer) return loyer;
+    // Le nom de la commune ne dit rien du sujet : « mon loyer a Esch est trop
+    // cher » se cherche comme « mon loyer est trop cher ».
+    if (citee) question = (" " + q + " ").replace(" " + citee.mot + " ", " ").trim() || question;
 
     // Intentions chiffrees renvoyees vers le simulateur.
     if (/(salaire|net|brut|combien.*gagne|paie)/.test(q) && /\d/.test(question)) {

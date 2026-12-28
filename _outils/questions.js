@@ -129,6 +129,15 @@ var ATTENDU = {
   "Alcool au volant": "assurance_auto",
   "Changer l'adresse sur ma carte grise": "demenager",
   "Fuite d'eau, qui paie ?": "probleme_logement",
+  "Combien coûte un loyer à Esch ?": "recherche_logement",
+  "Loyer à Luxembourg-Ville": "recherche_logement",
+  "Loyer à Echternach": "recherche_logement",
+  "Où louer pas cher ?": "recherche_logement",
+  "Combien coûte un loyer au Luxembourg ?": "recherche_logement",
+  "Combien pour un appartement à Strassen ?": "recherche_logement",
+  "Mon loyer à Esch est trop cher, que faire ?": "bail",
+  "Mon propriétaire augmente le loyer à Mersch": "bail",
+  "Prix d'une maison à Mamer": "achat",
   "Combien gagne une infirmière au Luxembourg ?": "contrat_travail",
   "Quel est le salaire de départ dans une banque ?": "contrat_travail",
   "Je travaille la nuit, suis-je payé plus ?": "contrat_travail",
@@ -150,7 +159,7 @@ var ATTENDU = {
 };
 var w = { location: { hostname: "x" } }; w.window = w;
 var c = vm.createContext({ window: w, document: {}, localStorage: { getItem: function () { return null; } }, Promise: Promise, setTimeout: setTimeout, console: console });
-["app/fiches/vehicule.js", "app/kb.js", "app/chat.js"].forEach(function (f) {
+["app/carte_accueil.js", "app/fiches/vehicule.js", "app/kb.js", "app/chat.js"].forEach(function (f) {
   vm.runInContext(fs.readFileSync(path.join(R, f), "utf8").replace(/^\ufeff/, ""), c);
 });
 var ratees = 0, qs = Object.keys(ATTENDU);

@@ -2904,7 +2904,7 @@
       if (!rendreSurfaces.demande) {
         rendreSurfaces.demande = true;
         var n = document.createElement("script");
-        n.src = "cartes/communes_kb.js?v=5";
+        n.src = "cartes/communes_kb.js?v=6";
         n.onload = function () { majEmprunt(); };
         document.head.appendChild(n);
       }
@@ -3496,11 +3496,13 @@
           action: function () { ouvrir("fiches", true); montrerFiche(f.id); }
         } : null;
       }).filter(Boolean);
+      // Une reponse qui a sa page (le loyer d'une commune) y mene d'abord.
+      if (r.page) chips.unshift({ label: r.page.t, action: function () { location.href = r.page.u; } });
       // Question d'assurance : la main passe au comparateur, qui sait faire ce
       // que l'assistant general ne fait pas, construire le tableau. On lui
       // transmet la question telle quelle plutot que d'y repondre deux fois.
       // Le guide résume, la loi fait foi : la même question, posée aux textes.
-      if (r.sources && r.sources.length) {
+      if (r.sources && r.sources.length && !r.page) {
         chips.push({ label: "Voir ce que dit la loi", action: function () { location.href = "lois/#q=" + encodeURIComponent(q); } });
       }
       if (r.comparateur) {
