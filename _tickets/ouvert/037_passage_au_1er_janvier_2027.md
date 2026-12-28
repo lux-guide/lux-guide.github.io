@@ -13,3 +13,4 @@ conge_parental, animaux, vote, energie, et trois questions. Voir aussi app/avant
 - Puis `node _outils/pages.js`.
 
 - Le tableau des coefficients de `app/loyer.js` (ANNEE, COEF) : prendre celui de 2027 dès que logement.public.lu publie sa calculatrice à jour.
+- `_outils/comparaison.js` : salaire minimum du Luxembourg (2 876,60 en premier) et de la France (le Smic change au 1er janvier).

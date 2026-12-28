@@ -299,3 +299,17 @@
 {"le":"2026-12-27","type":"ajoutée","u":"https://cnap.public.lu/fr/support/faq/paiementpension/paiementetranger.html","ou":["fiche/pension"]}
 {"le":"2026-12-27","type":"ajoutée","u":"https://guichet.public.lu/fr/citoyens/travail/conditions-travail/contrat-jeunes-actifs/contrat-etudiant.html","ou":["fiche/etudes"]}
 {"le":"2026-12-27","type":"passage","u":"","ok":252,"changees":0,"cassees":0,"muettes":0,"inconnues":21}
+{"le":"2026-12-28","type":"changée","u":"https://guichet.public.lu/fr/citoyens/aides/logement-construction/aides-indirectes/credit-impot-actes-notaries.html","avant":"2526572bcb80","apres":"30bee51d92e3","modifiee":"2026-12-23"}
+{"le":"2026-12-28","type":"changée","u":"https://guichet.public.lu/fr/citoyens/transport/transports-individuels/vehicule-motorise/immatriculer-vehicule/payer-taxe-vehicule-ue.html","avant":"57a11013d589","apres":"72c4a3dd7c51","modifiee":"2023-07-18"}
+{"le":"2026-12-28","type":"changée","u":"https://www.mobiliteit.lu/fr/tarifs-et-infos-pratiques/frontaliers/","avant":"25e816c45829","apres":"8e46d7ad5a9c","modifiee":null}
+{"le":"2026-12-28","type":"changée","u":"https://guichet.public.lu/fr/citoyens/fiscalite/heritage-donation/succession/droits-succession-heritage.html","avant":"0ef5006fc320","apres":"19ba7476b8b7","modifiee":"2019-10-22"}
+{"le":"2026-12-28","type":"changée","u":"https://guichet.public.lu/fr/citoyens/travail/conditions-travail/visite-medicale/incapacite-travail-reclassement/declaration-incapacite-travail.html","avant":"057c88ea20fa","apres":"2b0cb815ac6a","modifiee":"2023-04-03"}
+{"le":"2026-12-28","type":"changée","u":"https://guichet.public.lu/fr/entreprises/ressources-humaines/fin-relation-travail/licenciement-resiliation/licencier-preavis.html","avant":"5a99aac2fb26","apres":"24777567a275","modifiee":"2020-04-01"}
+{"le":"2026-12-28","type":"changée","u":"https://guichet.public.lu/fr/citoyens/travail/conditions-travail/contrat-jeunes-actifs/contrat-etudiant.html","avant":"deef5fe5729e","apres":"e3394847638d","modifiee":"2026-02-13"}
+{"le":"2026-12-28","type":"changée","u":"https://guichet.public.lu/fr/citoyens/sante/fin-vie/deces/declaration-succession.html","avant":"07b5381291ac","apres":"c2962e009878","modifiee":"2019-11-06"}
+{"le":"2026-12-28","type":"changée","u":"https://guichet.public.lu/fr/citoyens/transport/transports-individuels/vehicule-motorise/immatriculer-vehicule/conformite-vehicule.html","avant":"9fca502b4f02","apres":"98696af92beb","modifiee":"2026-10-22"}
+{"le":"2026-12-28","type":"changée","u":"https://guichet.public.lu/fr/citoyens/sante/fin-vie/deces/declaration-deces.html","avant":"68432c9cf4af","apres":"a78d9b54c565","modifiee":"2019-04-09"}
+{"le":"2026-12-28","type":"changée","u":"https://www.mobiliteit.lu/fr/frontaliers/","avant":"25e816c45829","apres":"8e46d7ad5a9c","modifiee":null}
+{"le":"2026-12-28","type":"changée","u":"https://guichet.public.lu/fr/citoyens/transport/transports-individuels/vehicule-motorise/vendre-retirer-vehicule/mise-hors-circulation-definitive.html","avant":"cda71149a510","apres":"27eb91158ac5","modifiee":"2026-04-16"}
+{"le":"2026-12-28","type":"changée","u":"https://guichet.public.lu/fr/citoyens/justice/surendettement/surendettement.html","avant":"02196a348194","apres":"dd4c291fa5bc","modifiee":"2023-05-25"}
+{"le":"2026-12-28","type":"passage","u":"","ok":252,"changees":13,"cassees":0,"muettes":1,"inconnues":20}

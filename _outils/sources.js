@@ -45,6 +45,9 @@ function relever() {
   w.AVANTAGES.liste.forEach(function (a) { a.sources.forEach(function (s) { noter(s.u, s.t, "avantages/" + a.id); }); });
   w.LETTRES.liste.forEach(function (l) { l.sources.forEach(function (s) { noter(s.u, s.t, "lettres/" + l.id); }); });
   w.ECHEANCES.regles.forEach(function (r) { noter(r.s[1], r.s[0], "echeances/" + r.id); });
+  require("./comparaison.js").groupes.forEach(function (g) { g[1].forEach(function (l) { l.slice(1).forEach(function (c, i) {
+    if (c && /^http/.test(c[2])) noter(c[2], ["Luxembourg", "Service-Public.gouv.fr", "SPF Emploi belge"][i] + ", " + l[0].toLowerCase(), "lois/comparer.html");
+  }); }); });
   require("./frontaliers.js").SOURCES.forEach(function (s) { noter(s[1], s[0], "frontaliers/"); });
   JSON.parse(fs.readFileSync(path.join(RACINE, "actualites/nouvelles.json"), "utf8")).forEach(function (n) { noter(n.source[1], n.source[0], "actualites/" + n.id); });
   // Et le reste du site : barèmes, lois, jeux de données cités dans les outils.
@@ -75,7 +78,10 @@ function texte(h) {
   h = h.replace(/<(script|style|noscript|svg|nav|header|footer|form)\b[\s\S]*?<\/\1>/gi, " ").replace(/<!--[\s\S]*?-->/g, " ");
   var i = h.search(/<main\b/i), j = h.search(/<\/main>/i);
   if (i >= 0 && j > i) h = h.slice(i, j);
-  return h.replace(/<[^>]+>/g, " ").replace(/&nbsp;|&#160;/g, " ").replace(/\s+/g, " ").trim();
+  // Guichet.lu écrit « Fermé ⋅ Ouvre à 8h30 » selon l'heure de la visite : ce n'est
+  // pas un changement de la page (treize fausses alertes le 28 décembre 2026).
+  return h.replace(/<[^>]+>/g, " ").replace(/&nbsp;|&#160;/g, " ").replace(/\s+/g, " ")
+    .replace(/(Fermé|Ouvert)( aujourd'hui)? ⋅ (Ouvre|Ferme)( [a-zé]+)?( à)? ?(\d{1,2}h\d{0,2})?/g, " ").replace(/\s+/g, " ").trim();
 }
 // curl, et non fetch : il suit le proxy et le certificat de la machine.
 function ouvrir(u, fini) {
