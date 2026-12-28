@@ -132,7 +132,7 @@ function tete(o) {
     '<link rel="preload" href="../assets/polices/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>\n' +
     '<link rel="preload" href="../assets/polices/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>\n' +
     '<link rel="stylesheet" href="../' + v("app/styles.css") + '">\n<link rel="stylesheet" href="../' + v("app/entete.css") + '">\n' +
-    '<link rel="stylesheet" href="../fiches/page.css?v=6">\n' + (o.css ? '<link rel="stylesheet" href="' + o.css + '">\n' : "") +
+    '<link rel="stylesheet" href="../fiches/page.css?v=7">\n' + (o.css ? '<link rel="stylesheet" href="' + o.css + '">\n' : "") +
     '<script type="application/ld+json">' + JSON.stringify(o.ld).replace(/</g, "\\u003c") + "</script>\n" +
     '<script src="../' + v("app/mesure.js") + '" defer></script>\n</head>\n<body>\n\n' +
     (o.la ? enteteTrad(o.la, o.langues) : '<header class="top" id="entete" data-racine="../"></header>\n<script src="../' + v("app/entete.js") + '"></script>\n\n');
@@ -155,7 +155,7 @@ function table(t) {
 function appels(p) { return esc(p).replace(/\b113\b/g, '<a href="tel:113">113</a>').replace(/20 60 10 60/g, '<a href="tel:+35220601060">20 60 10 60</a>'); }
 function fiche(f) {
   var url = SITE + "fiches/" + page(f), outil = OUTILS[f.cat] || DEFAUT, h = [];
-  h.push('<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> <a href="./">Fiches</a> <span aria-hidden="true">/</span> <a href="./#' + f.cat.toLowerCase() + '">' + esc(cat(f.cat)) + "</a>" + (versions(f.id) ? '<span class="fp-langue">' + LANGUES.filter(function (l) { return TRAD[l][f.id]; }).map(function (l) { return '<a lang="' + l + '" hreflang="' + l + '" href="../' + versions(f.id)[l] + '">' + LG.NOMS[l] + "</a>"; }).join(" ") + "</span>" : "") + "</nav>\n");
+  h.push('<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> <a href="./">Fiches</a> <span aria-hidden="true">/</span> <a href="./#' + f.cat.toLowerCase() + '">' + esc(cat(f.cat)) + "</a>" + (versions(f.id) ? '<span class="fp-langue">' + LANGUES.filter(function (l) { return TRAD[l][f.id]; }).map(function (l) { return '<a lang="' + l + '" hreflang="' + l + '" href="../' + versions(f.id)[l] + '">' + drapeau(l) + LG.NOMS[l] + "</a>"; }).join(" ") + "</span>" : "") + "</nav>\n");
   h.push("<h1>" + esc(f.titre) + "</h1>\n" + '<div class="detail-corps">\n<article class="detail-texte">\n<p class="chapo">' + esc(f.resume) + "</p>\n");
   // Sur la fiche des violences, un numéro d'urgence s'appelle d'un doigt (même règle dans app/ui.js).
   function para(p) { return f.id === "violences" ? appels(p) : esc(p); }
@@ -400,18 +400,23 @@ function pageSources() {
 // ---------- Les fiches traduites ----------
 // Une barre à elles : celle du site est en français, ses menus aussi. Le thème
 // choisi dans le guide s'applique ici comme ailleurs.
+// Un dessin et non un emoji : Windows affiche les drapeaux emoji en deux lettres.
+// Le nom de la langue reste écrit à côté, le drapeau est donc muet pour un lecteur d'écran.
+function drapeau(l) { return '<img class="drapeau" src="../assets/drapeaux/' + l + '.svg" alt="" width="20" height="15">'; }
 function enteteTrad(l, langues) {
   var L = LG[l];
   return '<header class="top"><div class="top-in"><a class="brand" href="./" aria-label="' + esc(L.accueilAria) + '">' +
   '<span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.6 8.4 13.4 13.4 8.4 15.6 10.6 10.6z" fill="currentColor"/></svg></span>' +
   '<span class="brand-lock"><span class="brand-txt">' + L.marque[0] + '</span> <span class="brand-desc">' + L.marque[1] + "</span></span></a>" +
-  '<nav class="en-nav" aria-label="' + L.menu + '"><a href="./">' + L.toutes + '</a><details class="langues"><summary aria-label="' + L.choix + " : " + LG.NOMS[l] + '">' + l.toUpperCase() + "</summary><div>" +
-  Object.keys(SOMMAIRES).filter(function (x) { return x !== l; }).map(function (x) { return '<a href="../' + (langues[x] || SOMMAIRES[x]) + '" lang="' + x + '" hreflang="' + x + '">' + LG.NOMS[x] + "</a>"; }).join("") + "</div></details></nav></div></header>\n" +
-  '<script>try{var t=localStorage.getItem("luxguide.theme.v1");if(t==="clair"||t==="sombre")document.documentElement.setAttribute("data-theme",t==="clair"?"light":"dark")}catch(e){}</script>\n\n';
+  '<nav class="en-nav" aria-label="' + L.menu + '"><a href="./">' + L.toutes + '</a><details class="langues"><summary aria-label="' + L.choix + " : " + LG.NOMS[l] + '">' + drapeau(l) + l.toUpperCase() + "</summary><div>" +
+  Object.keys(SOMMAIRES).filter(function (x) { return x !== l; }).map(function (x) { return '<a href="../' + (langues[x] || SOMMAIRES[x]) + '" lang="' + x + '" hreflang="' + x + '">' + drapeau(x) + LG.NOMS[x] + "</a>"; }).join("") + "</div></details></nav></div></header>\n" +
+  '<script>try{var t=localStorage.getItem("luxguide.theme.v1");if(t==="clair"||t==="sombre")document.documentElement.setAttribute("data-theme",t==="clair"?"light":"dark")}catch(e){}' +
+  // Un clic ailleurs ou Échap referme le menu des langues, comme sur le reste du site.
+  '(function(){var d=document.querySelector(".langues");addEventListener("click",function(e){if(!d.contains(e.target))d.open=false});addEventListener("keydown",function(e){if(e.key==="Escape"&&d.open){d.open=false;d.firstChild.focus()}})})()</script>\n\n';
 }
 function piedTrad(l) {
   return '\n<footer class="fp-pied"><p>' + LG[l].pied + '</p>\n<p><a href="./">' + LG[l].piedToutes + "</a> " +
-    Object.keys(SOMMAIRES).filter(function (x) { return x !== l; }).map(function (x) { return '<a href="../' + SOMMAIRES[x] + '" lang="' + x + '" hreflang="' + x + '">' + LG.NOMS[x] + "</a>"; }).join(" ") +
+    Object.keys(SOMMAIRES).filter(function (x) { return x !== l; }).map(function (x) { return '<a href="../' + SOMMAIRES[x] + '" lang="' + x + '" hreflang="' + x + '">' + drapeau(x) + LG.NOMS[x] + "</a>"; }).join(" ") +
     ' <a href="#" data-cookies>Cookies</a></p></footer>\n</body>\n</html>\n';
 }
 function lue(t, l) {
@@ -444,7 +449,7 @@ function ficheTrad(l, id) {
     faq = t.faq.map(function (x) { return [x[1], x[2]]; });
   }
   var fich = l + "/" + t.fichier + ".html", url = SITE + fich, h = [];
-  h.push('<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="' + L.fil + '"><a href="./">' + L.toutes + '</a> <span aria-hidden="true">/</span> <span>' + esc(t.theme) + '</span><a class="fp-langue" lang="fr" hreflang="fr" href="../fiches/' + page(f) + '">Lire en français</a></nav>\n');
+  h.push('<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="' + L.fil + '"><a href="./">' + L.toutes + '</a> <span aria-hidden="true">/</span> <span>' + esc(t.theme) + '</span><a class="fp-langue" lang="fr" hreflang="fr" href="../fiches/' + page(f) + '">' + drapeau("fr") + 'Lire en français</a></nav>\n');
   h.push("<h1>" + esc(t.titre) + '</h1>\n<div class="detail-corps">\n<article class="detail-texte">\n<p class="chapo">' + esc(t.resume) + "</p>\n");
   t.corps.forEach(function (p) { h.push(p.h ? "<h2>" + esc(p.h) + "</h2>\n" : p.l ? "<ul>" + p.l.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("\n") + "</ul>\n" : "<p>" + (id === "violences" ? appels(p) : esc(p)) + "</p>\n"); });
   h.push("<h2>" + L.questions[faq.length > 1 ? 1 : 0] + "</h2>\n" + faq.map(function (q) { return "<h3>" + esc(q[0]) + "</h3>\n<p>" + esc(q[1]) + "</p>\n"; }).join(""));
