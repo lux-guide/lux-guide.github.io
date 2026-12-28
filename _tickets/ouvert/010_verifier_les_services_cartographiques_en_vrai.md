@@ -24,3 +24,7 @@ Essayé sur le vrai `overpass.openstreetmap.fr`, avec la requête que construit 
 **Reste ouvert** : le Géoportail (crues, bruit, pluies fortes, projets, patrimoine, parcelle), toujours injoignable depuis la session ; et le second serveur, `overpass-api.de`, qui coupait la connexion ce jour-là. À vérifier dans un navigateur : chaque couche s'affiche et le clic lit une valeur.
 
 Même jour, le tableau de « Comparer des logements » : sa requête, essayée place d'Armes, rend 51, 176 et 494 lieux à 500 m, 1 km et 2 km, en moins d'une seconde. Le plafond de 400 coupait donc le dernier cas en silence : il est relevé, et le serveur français passe en premier.
+
+## 28-12-2026 : hôtes autorisés, mais connexion coupée
+
+`wms.geoportail.lu`, `wms.inspire.geoportail.lu` et `overpass-api.de` sont ouverts dans l'environnement, et la connexion s'établit, puis elle est coupée après une douzaine de secondes, sans réponse. Le Géoportail est arrêté depuis la cyberattaque du 20 décembre (voir `actualites/`) : c'est peut-être la seule cause. Réessayer quand il aura rouvert.

@@ -22,6 +22,7 @@ var DOS = path.join(__dirname, "..", "lois", "textes"), D = "http://data.legilux
 var LOIS = [
   ["bail", "loi/2006/09/21/n1", "Bail d'habitation", "Loi modifiée du 21 septembre 2006 sur le bail à usage d'habitation", "Logement"],
   ["aides-logement", "loi/2023/08/07/a554", "Aides au logement", "Loi modifiée du 7 août 2023 relative aux aides individuelles au logement", "Logement"],
+  ["logement-abordable", "loi/2023/08/07/a611", "Logement abordable", "Loi modifiée du 7 août 2023 relative au logement abordable", "Logement"],
   ["subvention-loyer", "loi/2022/07/22/a396", "Subvention de loyer", "Loi modifiée du 22 juillet 2022 relative à une subvention de loyer", "Logement"],
   ["copropriete", "loi/1975/05/16/n1", "Copropriété", "Loi modifiée du 16 mai 1975 portant statut de la copropriété des immeubles bâtis", "Logement"],
   ["travail", "loi/2006/07/31/n2", "Code du travail", "Code du travail", "Travail"],
