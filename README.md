@@ -1488,7 +1488,7 @@ Le module est un script ordinaire, placé avant `app/ui.js` et hors du chargeur 
 
 Un lien vers le site n'affichait qu'une adresse nue. Chaque page a maintenant sa description, son adresse canonique, ses balises Open Graph et une image de 1200 sur 630 (`assets/partage*.jpg`), ainsi qu'une icône (`assets/favicon.svg` et ses deux PNG). Les images sont composées hors du dépôt à partir de `hero.jpg` ; les chiffres qu'elles portent (48 fiches, 1 006 communes) sont à refaire si le site change.
 
-**À régler :** `hero.jpg` et `logement.jpg` ne figurent pas dans `assets/CREDITS.json`. Leur auteur et leur page d'origine n'ont pas pu être retrouvés ; tant qu'ils manquent, ces deux photos sont publiées sans l'attribution que leur licence exige probablement, et `hero.jpg` sert de fond aux images de partage.
+`hero.jpg` est « Corniche – Grund – Kirchberg 01 », de Cayambe (CC BY-SA 4.0), retrouvée sur Wikimedia Commons le 28 décembre 2026. L'ancienne `logement.jpg`, dont l'origine reste inconnue, est remplacée par un recadrage de la même photo.
 
 ## Une recherche pour tout le site
 
