@@ -34,7 +34,7 @@
   "use strict";
 
   var PANEL = "panel-trouver";
-  var KB = "cartes/communes_kb.js?v=5";
+  var KB = "cartes/communes_kb.js?v=6";
   var STOCKAGE = "luxguide.trouver.v1";
   // Six classes de couleur. Les teintes vivent dans la feuille de style, en
   // variables --tr-r0 à --tr-r5 : en thème sombre la rampe s'inverse, la

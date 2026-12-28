@@ -533,7 +533,7 @@ de `cartes/trajets_kb.js` (section « Temps de trajet en transport public ») : 
 5. Chaque ligne se déplie : le chiffre et le rang de chaque critère, les cinq communes au
    profil le plus proche, et un renvoi vers la fiche chiffrée (`window.CARTES.montrer`).
 
-Limites écrites sous le résultat : loyers publiés pour 35 communes seulement, prix annoncés et
+Limites écrites sous le résultat : loyers publiés pour 34 communes seulement, prix annoncés et
 non signés, et pour le lieu de travail celles des temps de trajet. « Près de mon lieu de
 travail » se compte en minutes de transport public ; la distance à vol d'oiseau entre centres
 de communes n'est plus donnée qu'en second, et ne reprend le classement que si la base des
@@ -558,7 +558,7 @@ chargées après le premier affichage, `cartes/ecoles_kb.js` et `lignes/lignes_k
 
 1. **Le portrait** : huit paragraphes écrits par le code (population, âges et nationalités, coût du
    logement, maisons et ménages, travail et revenus, enfants et écoles, se déplacer, ce qui distingue
-   la commune). Chaque phrase porte son chiffre, son rang (« 7e rang sur les 35 communes où il est
+   la commune). Chaque phrase porte son chiffre, son rang (« 7e rang sur les 34 communes où il est
    publié », le 1er rang étant le chiffre le plus élevé) et un « i » qui déplie la source et l'année.
    Quand la source ne porte pas l'année, c'est la dernière année de la série de la base.
 2. **Les bandes de rang**, définies une fois dans `BANDES` et reprises par la note « Comment lire » :
@@ -903,7 +903,7 @@ les communes pour le loyer, les avantages pour le reste, et l'addition restait �
    onglets avec les mêmes montants et compare les deux nets, au caractère près.
 2. **Le loyer** est le loyer moyen annoncé d'un appartement dans la commune
    (`cartes/communes_kb.js`, indicateur `loyer_appt`, Observatoire de l'Habitat), que la
-   personne remplace par le sien dès qu'elle le connaît. Il n'est publié que pour 35 communes
+   personne remplace par le sien dès qu'elle le connaît. Il n'est publié que pour 34 communes
    sur 100 : ailleurs le panneau le dit, demande un loyer, et le résultat s'arrête
    « avant loyer ». Rien n'est interpolé depuis les communes voisines.
 3. **Les dépenses du mois partent vides.** Aucune moyenne officielle ne dit ce qu'une personne

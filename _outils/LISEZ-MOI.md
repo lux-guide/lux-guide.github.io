@@ -148,3 +148,10 @@ l'assistant doit alors le dire. À relancer après toute modification de `app/kb
 
 Une question de la base peut porter un champ `mots` : des synonymes que la recherche lit, et
 que personne ne voit.
+
+## Loyers et prix annoncés
+
+`python3 -I _outils/prix_logement.py --verifier` compare la base aux fichiers de l'Observatoire de
+l'Habitat (plusieurs parutions par an). S'il y a du neuf : relancer sans `--verifier`, monter la
+version de `communes_kb.js`, puis suivre la chaîne du haut : `portraits.js`, `carte_accueil.js`, `pages.js`. À faire avec le passage du jour
+sur les sources.

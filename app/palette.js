@@ -32,7 +32,7 @@
 
   // Les mêmes adresses que les modules qui chargent déjà ces fichiers, pour
   // que le cache du navigateur serve aux deux.
-  var URL_COMMUNES = "cartes/communes_kb.js?v=5";
+  var URL_COMMUNES = "cartes/communes_kb.js?v=6";
   // Les 906 communes de l'autre côté de la frontière : 120 Ko une fois
   // compressées, donc jamais demandées d'avance (voir frontaliersVoulus).
   var URL_FRONTALIERS = "cartes/frontaliers_kb.js?v=1";
