@@ -128,9 +128,10 @@ module.exports = {
     aRetenir: ["Have a complete file ready before the first visit.", "The bank guarantee is where foreign applicants get stuck.", "Judge a commune by its transport links, not by its distance."],
     faq: [["How do I spot a fake housing ad?", "A price that is too good, a home you cannot visit and money to pay to reserve it: the police describe exactly this scam, and it mostly targets people who are still abroad. Pay nothing before you have visited and signed, and cut contact at the slightest doubt."],
       ["How much do tenants really pay?", "More than half of flat rents are between 1,000 and 1,750 € a month. In Luxembourg City, the median rent is 25.56 € per m². The east and the north of the country are much cheaper. Be careful before you move: recent leases cost clearly more than old ones."],
+      ["Where can I find a flat share in Luxembourg?", "The official portal Luxembourg.lu suggests Appartager.lu, a listings website. Please note that some listings may charge a fee. Visit before you pay anything. Before you sign, ask whether there is one lease for everyone or one lease per room: with a single lease, each person may have to pay the others' share."],
       ["How do you find a home in Luxembourg?", "By having your complete file ready before the first visit and, above all, by already being able to provide a bank guarantee. That, more than the rent you offer, is what separates applicants."]],
-    sources: ["Gouvernement.lu, rent register, June 2026", "Police, fake sales and fake rentals", "Logement.lu, finding a home"],
-    empreinte: "efe45575c7d7"
+    sources: ["Luxembourg.lu, finding a home", "Gouvernement.lu, rent register, June 2026", "Police, fake sales and fake rentals", "Logement.lu, finding a home"],
+    empreinte: "e7cf471c831b"
   },
   bail: {
     fichier: "signing-a-lease", titre: "Signing a lease", seo: "Signing a lease in Luxembourg: deposit, agency fees, inventory", theme: "Housing",
@@ -151,6 +152,7 @@ module.exports = {
       ["In a shared flat, do I have to pay if a flatmate stops paying?", "Yes, if you all signed the same lease: the landlord can claim the whole rent from just one of you. With a separate lease per room, each person only owes their share. Write a flat-sharing agreement between you, and draw up an inventory when someone leaves."],
       ["Can a furnished home cost much more?", "No, the extra is limited to 1.5% of the price of the furniture per month. For example, 10,000 € of furniture gives at most 150 € a month. Only invoices less than 10 years old count, and the amount must be written separately in the lease."],
       ["Can my landlord forbid a pet?", "Yes, if it is written in the lease. In that case, ignoring it can cost you your home. If the lease says nothing about it, the animal is generally accepted, as long as it does not disturb the neighbours."],
+      ["Can I pay my rent in cash?", "We found no official rule that forbids it. But it is risky: without a record, you cannot prove that you paid. A bank transfer is better. If you pay in cash, ask every time for a dated and signed receipt, with the month and the amount. A landlord who refuses to give one is a bad sign."],
       ["Can the landlord ask for several months of rent in advance?", "The law forbids making the lease depend on paying anything other than the rent. Only two things can be added: the deposit, two months' rent at most, and half of the agency fees if there is an agency. It says nothing precise about rent paid in advance: if in doubt, get advice before you pay. This is article 5 of the law on residential leases."],
       ["Is my rent too high under the law?", "A year's rent cannot exceed 5% of the capital the owner has invested, revalued and then reduced for wear. It is up to the owner to prove that amount. A page on this site, in French, does the calculation and explains how to challenge the rent."],
       ["The landlord will not return my deposit. What can I do?", "The first half is due within one month of handing back the keys, if the exit inventory matches and no rent is owed. After that, send a formal notice by registered post: a ready letter is available on the site, in French. If there is still no reply, the justice of the peace decides."],
@@ -158,7 +160,7 @@ module.exports = {
       ["Who pays the agency fees for a rental?", "The landlord and the tenant pay half each, since 1 August 2024."],
       ["How much deposit can a landlord ask for?", "Two months' rent at most since the reform of 1 August 2024, down from three. Agency fees are also split equally between landlord and tenant."]],
     sources: ["Logement.lu, questions about residential leases", "Guichet.lu, help with the rental deposit", "Logement.lu, rent subsidy", "Guichet.lu, rent subsidy", "Logement.lu, residential leases", "Guichet.lu, signing a lease", "Guichet.lu, inventory of fixtures", "Guichet.lu, disputes over the rent"],
-    empreinte: "daf0c6f2cbfb"
+    empreinte: "c0b85cc28c67"
   },
   impots_classes: {
     fichier: "tax-classes", titre: "Tax classes", seo: "Luxembourg tax classes 1, 1a and 2 explained", theme: "Money and tax",
@@ -374,15 +376,16 @@ module.exports = {
       "Subletting is allowed unless your lease forbids it, which is common: read it again. A formal flat share (colocation) needs the landlord's agreement and a written pact between the flatmates. All of them are jointly liable for the rent. Anyone leaving gives three months' notice and looks for a replacement."
     ],
     aRetenir: ["Write by registered letter, keep the evidence, keep paying the rent.", "Sale or end of the lease: you do not have to leave straight away.", "If you are stuck: the justice of the peace for the place where the home is located."],
-    faq: [["Heating breakdown or water leak: who pays for the repair?", "The landlord, for the roof, the heating, the bathroom fittings, the pipes and anything worn out by age. The tenant pays for small repairs and everyday upkeep. Tell the landlord in writing at once, with photos. If there is damage, tell your insurer too."], 
+    faq: [["Heating breakdown or water leak: who pays for the repair?", "The landlord, for the roof, the heating, the bathroom fittings, the pipes and anything worn out by age. The tenant pays for small repairs and everyday upkeep. Tell the landlord in writing at once, with photos. If there is damage, tell your insurer too."],
       ["I am refused a home because of my origin. What can I do?", "It is forbidden: the law of 28 November 2006 also covers housing. Keep the adverts and messages. The centre for equal treatment (Centre pour l'égalité de traitement) informs and advises victims."],
       ["My neighbour is noisy at night. What can I do?", "Talk to them first, then tell the landlord or the building manager (syndic). If it goes on, call the police while the noise is happening: disturbance at night is punished with a fine under the Criminal Code. Write down the dates and times. Your commune's rules may set further hours."],
+      ["Can my landlord enter my home without warning?", "No. The landlord may keep a spare set of keys, but only for an emergency, such as a fire or a serious leak, and must tell you as soon as possible. For a viewing or for works, they make an appointment with you. Nor can they cut off your water, electricity or heating without risking being held liable."],
+      ["My neighbour's smoke or smells bother me, what can I do?", "Talk to them first, simply. In a block of flats, read the co-ownership rules and tell the managing agent (syndic). The law protects against a disturbance that goes beyond the normal inconveniences of living next to others, but a judge decides, case by case. Write down the dates and keep evidence. Your social office or a lawyer can advise you."],
       ["The landlord refuses to do repairs. What can I do?", "The law requires them to do all necessary repairs, except minor upkeep. Send a registered letter with photos and a deadline. Keep paying the rent. If they do not act, go to the justice of the peace for the place where the home is located."],
       ["My home has been sold. Do I have to leave?", "No, the sale does not end the lease. The new owner can only terminate it to live there themselves, or for a close relative. They must do so by registered letter within three months of the purchase, with six months' notice."],
       ["My lease is coming to an end. Do I have to leave?", "No. It continues by itself, with no time limit. The landlord can only end it to live there themselves or house a close relative, if you do not meet your obligations, or for a serious reason that they prove."],
-      ["Can I sublet my home or a room?", "Yes, unless your lease forbids it, which is common. Read it again and ask for the landlord's agreement in writing."]
-    ],
-    sources: ["Ministry of Housing, questions about leases", "Legilux, law of 28 November 2006 on equal treatment", "Government, Centre for Equal Treatment", "Legilux, Criminal Code, article 561", "Legilux, law on residential leases, articles 2 to 2sexies, 12 and 19", "Legilux, Civil Code, articles 1717 to 1724", "Guichet.lu, legal aid"],
-    empreinte: "406e563022e4"
+      ["Can I sublet my home or a room?", "Yes, unless your lease forbids it, which is common. Read it again and ask for the landlord's agreement in writing."]],
+    sources: ["Logement.lu, questions about residential leases", "Civil Code, article 544, disturbance between neighbours", "Ministry of Housing, questions about leases", "Legilux, law of 28 November 2006 on equal treatment", "Government, Centre for Equal Treatment", "Legilux, Criminal Code, article 561", "Legilux, law on residential leases, articles 2 to 2sexies, 12 and 19", "Legilux, Civil Code, articles 1717 to 1724", "Guichet.lu, legal aid"],
+    empreinte: "217d83989d65"
   }
 };
