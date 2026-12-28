@@ -32,6 +32,7 @@
       { panneau: "fiches", nom: "Fiches pratiques", aide: "Chaque fiche est autonome, avec ses sources officielles" },
       { panneau: "parcours", nom: "Parcours d'installation", aide: "Les démarches dans l'ordre, celles qui conditionnent les autres d'abord" },
       { panneau: "faq", nom: "Questions et réponses", aide: "Toutes les questions recensées, chaque réponse adossée à une fiche" },
+      { rubrique: "travail", page: "travail/", nom: "Trouver du travail", aide: "Les métiers qui recrutent, les concours européens, les emplois de l'État" },
       { rubrique: "lettres", page: "lettres/", nom: "Lettres prêtes à envoyer", aide: "Congé du bail, garantie, démission, facture : la lettre et son délai" },
       { rubrique: "echeances", page: "echeances/", nom: "Mes échéances", aide: "Vos dates, les délais à ne pas manquer, dans votre agenda" },
       { rubrique: "loyer", page: "loyer-maximal/", nom: "Loyer maximal", aide: "Le plafond légal de votre loyer, et comment le contester" },

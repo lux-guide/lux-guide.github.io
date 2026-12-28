@@ -1,0 +1,21 @@
+@import url("../questions/questions.css?v=1");
+.tr-page small { font-weight: 550; color: var(--warn); white-space: nowrap; }
+.tr-page form { margin: 14px 0 34px; padding: 18px; border: 1px solid var(--border); border-radius: var(--r-m); background: var(--surface); }
+.tr-page form label { display: block; margin-bottom: 8px; font-weight: 600; }
+.tr-page form input { width: 100%; min-height: 48px; font-size: 17px; }
+#tr-res article { padding: 14px 0 0; }
+#tr-res article + article { margin-top: 14px; border-top: 1px solid var(--border); }
+#tr-res h3 { margin: 0 0 4px; }
+#tr-res p { margin: 0 0 6px; }
+.tr-portes { padding-left: 22px; }
+.tr-portes li { margin: 12px 0; line-height: 1.6; }
+.tr-ouvert { padding: 14px 16px; border: 1px solid var(--border); border-radius: var(--r-m); background: var(--surface); }
+.tr-offres { list-style: none; padding: 0 !important; }
+.tr-offres li { padding: 10px 0; border-bottom: 1px solid var(--border); }
+.tr-offres a { display: inline-block; padding: 3px 0; font-weight: 600; }
+.tr-offres span { display: block; font-size: 15px; color: var(--muted); }
+.tr-page .fp-liste a { overflow-wrap: anywhere; }
+.tr-page .qu-stats th[scope="row"] { overflow-wrap: anywhere; hyphens: auto; }
+.tr-page .qu-stats td:not(.num) { padding-left: 14px; }
+.tr-page .qu-stats td .nb, .tr-page small { white-space: nowrap; }
+@media (max-width: 560px) { .tr-page .qu-stats .num { padding-left: 10px; font-size: 15px; } .tr-page .qu-stats thead .num { white-space: normal; font-size: 13px; } .tr-page .qu-stats td:not(.num) { font-size: 14px; } }
