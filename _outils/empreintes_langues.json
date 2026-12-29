@@ -55,7 +55,9 @@
    "Combien touche-t-on au chômage au Luxembourg ?": "03c684a12401",
    "Ai-je droit au chômage si je démissionne ?": "a3d3a54dc04a",
    "Je suis frontalier et je viens d'être licencié au Luxembourg, qui me verse le chômage ?": "3504443305f0",
-   "Au chômage, puis-je créer mon entreprise et garder mes indemnités ?": "02978affe614"
+   "Au chômage, puis-je créer mon entreprise et garder mes indemnités ?": "02978affe614",
+   "Mon nouveau travail est moins bien payé que l'ancien, existe-t-il une aide ?": "1a5cc6a74bff",
+   "Mon entreprise annonce un plan social, quels sont mes droits ?": "6a64995ac103"
   },
   "allocations": {
    "corps": "866b6e725801",
@@ -82,7 +84,7 @@
    "Comment sont payées les heures supplémentaires ?": "d241964d8e5c",
    "Je veux changer de travail, comment démissionner ?": "9d4b1b042df0",
    "Mon CDD se termine, que se passe-t-il ?": "0d8fa95deb2d",
-   "Mon employeur peut-il me changer de lieu de travail ou baisser mon salaire ?": "6c110e9d8229",
+   "Mon employeur peut-il me changer de lieu de travail ou baisser mon salaire ?": "33575763bbf1",
    "Mon collègue gagne plus que moi pour le même travail, est-ce légal ?": "57fffbf3f0b1",
    "Quel contrat pour les vendanges ou un travail saisonnier ?": "de22f75ed64f",
    "Quel préavis pour démissionner d'un CDI ?": "912e4c5accd0",
@@ -102,7 +104,8 @@
    "Comment est imposée une voiture de société ?": "e8e3c1d8283d",
    "Mon employeur est décédé, qu'est-ce que je deviens ?": "708fd0ebf322",
    "Mon secteur a-t-il un salaire minimum plus élevé que la loi ?": "88ec40b9c693",
-   "Quelles différences entre la loi du Luxembourg, de la France et de la Belgique ?": "e964be7bddcb"
+   "Quelles différences entre la loi du Luxembourg, de la France et de la Belgique ?": "e964be7bddcb",
+   "Mon employeur me propose de partir d'un commun accord, dois-je signer ?": "d80ebe754719"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -116,7 +119,8 @@
    "Quelle école choisir : publique, européenne ou privée ?": "03149b07aca2",
    "Mon enfant peut-il aller à l'école dans une autre commune ?": "f587b1221249",
    "Est-il facile d'avoir une place en école européenne publique ?": "6d5da2f132e0",
-   "Quel lycée choisir pour mon enfant ?": "587ec9e5fbaa"
+   "Quel lycée choisir pour mon enfant ?": "587ec9e5fbaa",
+   "Je travaille pour une institution européenne, dans quelle école va mon enfant ?": "70a6185c934d"
   },
   "impots_classes": {
    "corps": "b7128ff7443e",
@@ -651,7 +655,9 @@
    "Combien touche-t-on au chômage au Luxembourg ?": "03c684a12401",
    "Ai-je droit au chômage si je démissionne ?": "a3d3a54dc04a",
    "Je suis frontalier et je viens d'être licencié au Luxembourg, qui me verse le chômage ?": "3504443305f0",
-   "Au chômage, puis-je créer mon entreprise et garder mes indemnités ?": "02978affe614"
+   "Au chômage, puis-je créer mon entreprise et garder mes indemnités ?": "02978affe614",
+   "Mon nouveau travail est moins bien payé que l'ancien, existe-t-il une aide ?": "1a5cc6a74bff",
+   "Mon entreprise annonce un plan social, quels sont mes droits ?": "6a64995ac103"
   },
   "allocations": {
    "corps": "866b6e725801",
@@ -678,7 +684,7 @@
    "Comment sont payées les heures supplémentaires ?": "d241964d8e5c",
    "Je veux changer de travail, comment démissionner ?": "9d4b1b042df0",
    "Mon CDD se termine, que se passe-t-il ?": "0d8fa95deb2d",
-   "Mon employeur peut-il me changer de lieu de travail ou baisser mon salaire ?": "6c110e9d8229",
+   "Mon employeur peut-il me changer de lieu de travail ou baisser mon salaire ?": "33575763bbf1",
    "Mon collègue gagne plus que moi pour le même travail, est-ce légal ?": "57fffbf3f0b1",
    "Quel contrat pour les vendanges ou un travail saisonnier ?": "de22f75ed64f",
    "Quel préavis pour démissionner d'un CDI ?": "912e4c5accd0",
@@ -698,7 +704,8 @@
    "Comment est imposée une voiture de société ?": "e8e3c1d8283d",
    "Mon employeur est décédé, qu'est-ce que je deviens ?": "708fd0ebf322",
    "Mon secteur a-t-il un salaire minimum plus élevé que la loi ?": "88ec40b9c693",
-   "Quelles différences entre la loi du Luxembourg, de la France et de la Belgique ?": "e964be7bddcb"
+   "Quelles différences entre la loi du Luxembourg, de la France et de la Belgique ?": "e964be7bddcb",
+   "Mon employeur me propose de partir d'un commun accord, dois-je signer ?": "d80ebe754719"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -712,7 +719,8 @@
    "Mon enfant peut-il aller à l'école dans une autre commune ?": "f587b1221249",
    "Est-il facile d'avoir une place en école européenne publique ?": "6d5da2f132e0",
    "Quel lycée choisir pour mon enfant ?": "587ec9e5fbaa",
-   "Je ne comprends pas l'enseignant de mon enfant, qui peut traduire ?": "9239baee56cd"
+   "Je ne comprends pas l'enseignant de mon enfant, qui peut traduire ?": "9239baee56cd",
+   "Je travaille pour une institution européenne, dans quelle école va mon enfant ?": "70a6185c934d"
   },
   "impots_classes": {
    "corps": "b7128ff7443e",
@@ -1228,7 +1236,9 @@
    "Combien touche-t-on au chômage au Luxembourg ?": "03c684a12401",
    "Ai-je droit au chômage si je démissionne ?": "a3d3a54dc04a",
    "Je suis frontalier et je viens d'être licencié au Luxembourg, qui me verse le chômage ?": "3504443305f0",
-   "Au chômage, puis-je créer mon entreprise et garder mes indemnités ?": "02978affe614"
+   "Au chômage, puis-je créer mon entreprise et garder mes indemnités ?": "02978affe614",
+   "Mon nouveau travail est moins bien payé que l'ancien, existe-t-il une aide ?": "1a5cc6a74bff",
+   "Mon entreprise annonce un plan social, quels sont mes droits ?": "6a64995ac103"
   },
   "allocations": {
    "corps": "866b6e725801",
@@ -1255,7 +1265,7 @@
    "Comment sont payées les heures supplémentaires ?": "d241964d8e5c",
    "Je veux changer de travail, comment démissionner ?": "9d4b1b042df0",
    "Mon CDD se termine, que se passe-t-il ?": "0d8fa95deb2d",
-   "Mon employeur peut-il me changer de lieu de travail ou baisser mon salaire ?": "6c110e9d8229",
+   "Mon employeur peut-il me changer de lieu de travail ou baisser mon salaire ?": "33575763bbf1",
    "Mon collègue gagne plus que moi pour le même travail, est-ce légal ?": "57fffbf3f0b1",
    "Quel contrat pour les vendanges ou un travail saisonnier ?": "de22f75ed64f",
    "Quel préavis pour démissionner d'un CDI ?": "912e4c5accd0",
@@ -1275,7 +1285,8 @@
    "Comment est imposée une voiture de société ?": "e8e3c1d8283d",
    "Mon employeur est décédé, qu'est-ce que je deviens ?": "708fd0ebf322",
    "Mon secteur a-t-il un salaire minimum plus élevé que la loi ?": "88ec40b9c693",
-   "Quelles différences entre la loi du Luxembourg, de la France et de la Belgique ?": "e964be7bddcb"
+   "Quelles différences entre la loi du Luxembourg, de la France et de la Belgique ?": "e964be7bddcb",
+   "Mon employeur me propose de partir d'un commun accord, dois-je signer ?": "d80ebe754719"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -1289,7 +1300,8 @@
    "Mon enfant peut-il aller à l'école dans une autre commune ?": "f587b1221249",
    "Est-il facile d'avoir une place en école européenne publique ?": "6d5da2f132e0",
    "Quel lycée choisir pour mon enfant ?": "587ec9e5fbaa",
-   "Je ne comprends pas l'enseignant de mon enfant, qui peut traduire ?": "9239baee56cd"
+   "Je ne comprends pas l'enseignant de mon enfant, qui peut traduire ?": "9239baee56cd",
+   "Je travaille pour une institution européenne, dans quelle école va mon enfant ?": "70a6185c934d"
   },
   "impots_classes": {
    "corps": "b7128ff7443e",
@@ -1807,7 +1819,7 @@
    "Comment sont payées les heures supplémentaires ?": "d241964d8e5c",
    "Je veux changer de travail, comment démissionner ?": "9d4b1b042df0",
    "Mon CDD se termine, que se passe-t-il ?": "0d8fa95deb2d",
-   "Mon employeur peut-il me changer de lieu de travail ou baisser mon salaire ?": "6c110e9d8229",
+   "Mon employeur peut-il me changer de lieu de travail ou baisser mon salaire ?": "33575763bbf1",
    "Mon collègue gagne plus que moi pour le même travail, est-ce légal ?": "57fffbf3f0b1",
    "Quel contrat pour les vendanges ou un travail saisonnier ?": "de22f75ed64f",
    "Quel préavis pour démissionner d'un CDI ?": "912e4c5accd0",
@@ -1827,7 +1839,8 @@
    "Comment est imposée une voiture de société ?": "e8e3c1d8283d",
    "Mon employeur est décédé, qu'est-ce que je deviens ?": "708fd0ebf322",
    "Mon secteur a-t-il un salaire minimum plus élevé que la loi ?": "88ec40b9c693",
-   "Quelles différences entre la loi du Luxembourg, de la France et de la Belgique ?": "e964be7bddcb"
+   "Quelles différences entre la loi du Luxembourg, de la France et de la Belgique ?": "e964be7bddcb",
+   "Mon employeur me propose de partir d'un commun accord, dois-je signer ?": "d80ebe754719"
   },
   "chomage": {
    "corps": "4db5e95c91fe",
@@ -1835,7 +1848,9 @@
    "Combien touche-t-on au chômage au Luxembourg ?": "03c684a12401",
    "Ai-je droit au chômage si je démissionne ?": "a3d3a54dc04a",
    "Je suis frontalier et je viens d'être licencié au Luxembourg, qui me verse le chômage ?": "3504443305f0",
-   "Au chômage, puis-je créer mon entreprise et garder mes indemnités ?": "02978affe614"
+   "Au chômage, puis-je créer mon entreprise et garder mes indemnités ?": "02978affe614",
+   "Mon nouveau travail est moins bien payé que l'ancien, existe-t-il une aide ?": "1a5cc6a74bff",
+   "Mon entreprise annonce un plan social, quels sont mes droits ?": "6a64995ac103"
   },
   "sante_pratique": {
    "corps": "9c3e15276e63",
@@ -1871,7 +1886,8 @@
    "Quelle école choisir : publique, européenne ou privée ?": "03149b07aca2",
    "Mon enfant peut-il aller à l'école dans une autre commune ?": "f587b1221249",
    "Est-il facile d'avoir une place en école européenne publique ?": "6d5da2f132e0",
-   "Quel lycée choisir pour mon enfant ?": "587ec9e5fbaa"
+   "Quel lycée choisir pour mon enfant ?": "587ec9e5fbaa",
+   "Je travaille pour une institution européenne, dans quelle école va mon enfant ?": "70a6185c934d"
   },
   "impots_classes": {
    "corps": "b7128ff7443e",

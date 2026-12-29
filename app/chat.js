@@ -128,6 +128,8 @@ window.CHAT = (function () {
     // « arrivé » ne dit rien ailleurs, mais un salaire qui n'est pas arrivé est un salaire impayé.
     [/\b(salaire|paie|paye) (n est |n a )?(toujours |encore )?(pas |jamais )(encore |ete )?(arrivee?|versee?|recue?|tombee?|payee?|viree?)\b/g, "salaire payer"],
     [/\b(mere|pere|maman|papa) (celibataire|seule?|solo)\b|\bparents? seuls?\b|\bfamille monoparentale\b/g, "monoparental"],
+    // « l'index » se dit seul, et « partir au Portugal pour la retraite » parle de la pension.
+    [/\b(c est quoi|qu est ce que|comment marche) (l )?index\b/g, "indexation salaires"], [/\bvivre (au|en|a l) \w+ (pour|a) (ma |la )?retraite\b/g, "pension luxembourgeoise a l etranger"],
     [/\bfaire venir\b/g, "regroupement familial"], [/\b(femme|mari|epoux|epouse|conjointe?|famille) (arrive|vient|viendra|va venir|va me rejoindre|me rejoint|veut (me rejoindre|venir))\b/g, "regroupement familial visa"],
     [/\bpayer moins d impots?\b|\b(reduire|baisser|diminuer) (mes|ses|les|mon|l) ?impots?\b/g, "deduire impots"],
     // Un crédit qu'on ne peut plus payer est une dette, pas un achat à crédit.

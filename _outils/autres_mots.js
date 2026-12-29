@@ -5,6 +5,9 @@
 "use strict";
 module.exports = {
   en: {
+    "I work for an EU institution, which school can my child go to?": ["I work for the European Commission, which school for my kids"],
+    "My employer wants to end my contract by mutual agreement, should I sign?": ["Sign a mutual termination agreement"],
+    "My company announces mass redundancies (plan social), what are my rights?": ["My company is laying off many people", "collective dismissal layoffs"],
     "Is dental care reimbursed?": ["The dentist wants 800 euros"],
     "How much am I paid if I work on a Sunday?": ["My boss wants me to work on Sunday"],
     "In a shared flat, do I have to pay if a flatmate stops paying?": ["My flatmate left without paying"],
@@ -70,6 +73,8 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "O patrão propõe acabar o contrato por mútuo acordo, devo assinar?": ["Assinar um acordo para sair do trabalho"],
+    "A minha empresa anuncia um despedimento coletivo (plan social), que direitos tenho?": ["A empresa vai despedir muita gente"],
     "O senhorio aumenta a renda. Pode fazê-lo?": ["A minha renda duplicou"],
     "O meu filho faz 18 anos, continuo a receber o abono?": ["O meu filho fez 18 anos, ainda recebo abono"],
     "Como trazer a minha família para o Luxemburgo?": ["A minha mulher chega do Brasil no próximo mês"],
@@ -139,6 +144,8 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche"]
   },
   de: {
+    "Meine neue Arbeit ist schlechter bezahlt als die alte. Gibt es Hilfe?": ["Neue Arbeit weniger Lohn als vorher"],
+    "Meine Firma kündigt einen Sozialplan an. Welche Rechte habe ich?": ["Massenentlassung in meiner Firma", "Firma entlässt viele Leute"],
     "Wann bekomme ich meine Steuererstattung?": ["Geld vom Finanzamt zurück"],
     "Meine Mutter oder mein Vater kann nicht mehr allein leben: Was gibt es?": ["Meine Mutter ist alt und braucht Hilfe"],
     "Der Vermieter erhöht die Miete. Darf er das?": ["Meine Miete wurde verdoppelt"],
@@ -184,7 +191,7 @@ module.exports = {
     "Mir geht es nicht gut. Mit wem kann ich jetzt reden?": ["Ich bin depressiv und brauche Hilfe", "Ich will nicht mehr leben", "Ich denke an Selbstmord Suizid", "Ich bin depressiv und brauche jemanden zum Reden"],
     "Wann muss ich meine Reifen wechseln?": ["Meine Reifen sind abgefahren"],
     "Darf ich am Steuer mein Handy benutzen?": ["Darf ich am Steuer telefonieren", "Telefon beim Fahren"],
-    "Mein Führerschein ist abgelaufen, wie verlängere ich ihn?": ["Mein Führerschein ist abgelaufen", "Führerschein verlängern"], "Ich habe online bestellt und nichts ist angekommen, was tun?": ["Ich habe im Internet bestellt und nichts bekommen", "Meine Bestellung wurde nicht geliefert"], "Ich habe in Raten bezahlt, kann ich das widerrufen?": ["Ich habe in drei Raten bezahlt und bereue es", "Ratenzahlung widerrufen, Klarna"], "Die Bank lehnt meinen Kredit ab, darf ich wissen, warum?": ["Warum lehnt die Bank meinen Kredit ab", "Kreditantrag abgelehnt"], "Darf mein Arbeitgeber meinen Arbeitsort ändern oder meinen Lohn kürzen?": ["Mein Chef will meinen Lohn kürzen", "Mein Chef will mich versetzen"],
+    "Mein Führerschein ist abgelaufen, wie verlängere ich ihn?": ["Mein Führerschein ist abgelaufen", "Führerschein verlängern"], "Ich habe online bestellt und nichts ist angekommen, was tun?": ["Ich habe im Internet bestellt und nichts bekommen", "Meine Bestellung wurde nicht geliefert"], "Ich habe in Raten bezahlt, kann ich das widerrufen?": ["Ich habe in drei Raten bezahlt und bereue es", "Ratenzahlung widerrufen, Klarna"], "Die Bank lehnt meinen Kredit ab, darf ich wissen, warum?": ["Warum lehnt die Bank meinen Kredit ab", "Kreditantrag abgelehnt"], "Darf mein Arbeitgeber meinen Arbeitsort ändern oder meinen Lohn kürzen?": ["Mein Chef will mein Gehalt kürzen", "Gehaltskürzung", "Mein Chef will meinen Lohn kürzen", "Mein Chef will mich versetzen"],
     "Meine Versicherung will nicht zahlen, was kann ich tun?": ["Meine Versicherung zahlt den Schaden nicht", "Der Versicherer lehnt ab"], "Darf die Bank mir ihre Kreditversicherung vorschreiben?": ["Muss ich die Versicherung der Bank nehmen?"],
     "Welche Lebensversicherung soll ich in Luxemburg wählen?": ["welche Lebensversicherung ist die beste"],
     "Kann ich dem luxemburgischen Staat Geld leihen?": ["Staatsanleihen kaufen", "Housing Bond kaufen", "wo lege ich mein Erspartes an"],
@@ -218,6 +225,8 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Il datore vuole chiudere il contratto di comune accordo, devo firmare?": ["Firmare un accordo per lasciare il lavoro"],
+    "La mia azienda annuncia un licenziamento collettivo (plan social), che diritti ho?": ["La mia azienda licenzia molte persone"],
     "Il proprietario aumenta l'affitto. Può farlo?": ["L'affitto è raddoppiato"],
     "Mio figlio compie 18 anni, gli assegni continuano?": ["Mio figlio ha 18 anni, prendo ancora gli assegni"],
     "Il dentista è rimborsato?": ["Il dentista chiede 800 euro"],
@@ -259,7 +268,7 @@ module.exports = {
     "Dove posso seguire corsi di francese o di tedesco?": ["Vorrei imparare il francese"],
     "Quanto tempo posso restare in malattia?": ["Quanto tempo posso stare in malattia"],
     "Quando bisogna cambiare le gomme?": ["Le mie gomme sono consumate", "Pneumatici usurati"],
-    "La mia patente è scaduta, come la rinnovo?": ["La mia patente è scaduta cosa devo fare", "Rinnovare la patente"], "Ho ordinato su internet e non è arrivato niente, che cosa faccio?": ["Ho comprato online e non ho ricevuto niente", "Il mio ordine non è arrivato"], "Ho pagato a rate, posso annullare?": ["Ho pagato in tre rate e voglio annullare"], "La banca mi rifiuta un credito, posso sapere perché?": ["Perché la banca mi ha rifiutato il prestito"], "Il datore di lavoro può cambiarmi sede o abbassarmi lo stipendio?": ["Il mio capo vuole abbassarmi lo stipendio", "Il mio capo vuole trasferirmi"],
+    "La mia patente è scaduta, come la rinnovo?": ["La mia patente è scaduta cosa devo fare", "Rinnovare la patente"], "Ho ordinato su internet e non è arrivato niente, che cosa faccio?": ["Ho comprato online e non ho ricevuto niente", "Il mio ordine non è arrivato"], "Ho pagato a rate, posso annullare?": ["Ho pagato in tre rate e voglio annullare"], "La banca mi rifiuta un credito, posso sapere perché?": ["Perché la banca mi ha rifiutato il prestito"], "Il datore di lavoro può cambiarmi sede o abbassarmi lo stipendio?": ["Il capo vuole ridurre il mio stipendio", "Il mio capo vuole abbassarmi lo stipendio", "Il mio capo vuole trasferirmi"],
     "La mia assicurazione si rifiuta di pagare, che cosa posso fare?": ["L'assicurazione non vuole pagare i danni"], "La banca può impormi la sua assicurazione sul mutuo?": ["La banca mi obbliga a prendere la sua assicurazione"],
     "Quale assicurazione sulla vita scegliere in Lussemburgo?": ["quale assicurazione sulla vita mi conviene"],
     "Posso prestare soldi allo Stato lussemburghese?": ["comprare obbligazioni di stato", "come investire i miei risparmi"],
@@ -287,6 +296,8 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido"]
   },
   es: {
+    "Mi empresa me propone terminar el contrato de mutuo acuerdo, ¿debo firmar?": ["Firmar un acuerdo para dejar el trabajo"],
+    "Mi empresa anuncia un despido colectivo (plan social), ¿qué derechos tengo?": ["Mi empresa va a despedir a mucha gente"],
     "¿Cuándo recibo la devolución de impuestos?": ["Cuándo me devuelven los impuestos"],
     "El propietario me sube el alquiler. ¿Puede hacerlo?": ["Me han doblado el alquiler"],
     "Ha fallecido un familiar: ¿qué hay que hacer?": ["Mi marido ha muerto"],
