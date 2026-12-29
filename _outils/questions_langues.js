@@ -8,6 +8,7 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "my driving licence is expired, how can I renew it": "permis", "I ordered something online and it never came": "reclamation", "I paid with Klarna can I cancel": "banque", "why did the bank refuse my loan": "banque", "my boss wants to move me to another office": "contrat_travail",
     "can my bank force me to take their mortgage insurance": "achat", "I had cancer can I get a mortgage": "achat", "my insurance won't pay for the damage": "reclamation", "my insurer rejected my claim": "reclamation",
     "which life insurance is best here": "deductions|vie", "I want to compare life insurance before I sign": "vie|deductions",
     "how can I buy the housing bond": "banque", "how to invest in government bonds here": "banque",
@@ -30,6 +31,7 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "a minha carta de condução está caducada": "permis", "comprei na internet e não recebi nada": "reclamation", "paguei em 3 vezes e quero anular a compra": "banque", "porque é que o banco recusou o meu crédito": "banque", "o meu patrão quer baixar o meu salário": "contrat_travail",
     "o banco obriga-me a fazer o seguro dele": "achat", "tive cancro posso pedir um crédito à habitação": "achat", "o meu seguro não quer pagar os estragos": "reclamation",
     "qual é o melhor seguro de vida aqui": "deductions|vie", "quero comparar os seguros de vida": "vie|deductions",
     "quero comprar obrigações do estado": "banque", "onde investir as minhas poupanças": "banque",
@@ -51,6 +53,7 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "mein Führerschein ist abgelaufen": "permis", "ich habe im Internet bestellt und nichts bekommen": "reclamation", "ich habe in drei Raten bezahlt und bereue es": "banque", "warum lehnt die Bank meinen Kredit ab": "banque", "mein Chef will meinen Lohn kürzen": "contrat_travail",
     "muss ich die Versicherung der Bank nehmen": "achat", "ich hatte Krebs, bekomme ich einen Kredit für ein Haus": "achat", "meine Versicherung zahlt den Schaden nicht": "reclamation",
     "welche Lebensversicherung ist die beste": "deductions|vie", "ich möchte Lebensversicherungen vergleichen": "vie|deductions",
     "ich möchte Staatsanleihen kaufen": "banque", "wie kaufe ich den Housing Bond": "banque",
@@ -72,6 +75,7 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "la mia patente è scaduta, che cosa devo fare?": "permis", "ho comprato online e non ho ricevuto niente, che cosa faccio?": "reclamation", "ho pagato in tre rate e voglio annullare, posso farlo?": "banque", "perché la banca mi ha rifiutato il prestito?": "banque", "il mio capo vuole abbassarmi lo stipendio, può farlo?": "contrat_travail",
     "la banca mi obbliga a prendere la sua assicurazione per il mutuo, può farlo?": "achat", "ho avuto un tumore, posso chiedere un mutuo?": "achat", "la mia assicurazione non vuole pagare i danni": "reclamation",
     "quale assicurazione sulla vita mi conviene di più": "deductions|vie", "mi può aiutare a confrontare le assicurazioni sulla vita?": "vie|deductions",
     "voglio comprare obbligazioni di stato": "banque", "come investire i miei risparmi": "banque",
@@ -93,6 +97,7 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "mi permiso de conducir está caducado": "permis", "compré por internet y no he recibido nada": "reclamation", "pagué en tres plazos y quiero anular la compra": "banque", "por qué el banco me ha negado el préstamo": "banque", "mi jefe quiere bajarme el sueldo": "contrat_travail",
     "el banco me obliga a contratar su seguro": "achat", "he tenido cáncer, ¿puedo pedir una hipoteca?": "achat", "el seguro no quiere pagar los daños de mi casa": "reclamation",
     "cuál es el mejor seguro de vida aquí": "deductions|vie", "quiero comparar los seguros de vida": "vie|deductions",
     "quiero comprar bonos del estado": "banque", "dónde invertir mis ahorros": "banque",

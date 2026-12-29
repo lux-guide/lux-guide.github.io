@@ -5,6 +5,7 @@
 "use strict";
 module.exports = {
   en: {
+    "My driving licence has expired, how do I renew it?": ["My driving licence is expired", "Renew my driving licence"], "I ordered online and nothing arrived, what can I do?": ["I ordered something online and it never came", "My order was not delivered"], "I paid in instalments, can I cancel?": ["I paid with Klarna can I cancel", "Pay in 3 or 4 instalments, buy now pay later"], "The bank refuses me a loan, can I find out why?": ["Why did the bank refuse my loan", "My loan application was rejected"], "Can my employer move my workplace or cut my pay?": ["My boss wants to move me to another office", "My boss wants to lower my salary"],
     "My insurer refuses to pay, what can I do?": ["My insurance won't pay for the damage", "My insurer rejected my claim", "Insurance claim denied"], "I have had cancer, can I insure my home loan?": ["I had cancer, can I get a mortgage? Right to be forgotten"],
     "Which life insurance should I choose in Luxembourg?": ["which life insurance is best here"],
     "Can I lend money to the Luxembourg State?": ["buy the housing bond", "invest in government bonds", "where to invest my savings"],
@@ -29,13 +30,14 @@ module.exports = {
     "Where can I park near my home?": ["how do I get a resident parking permit"],
     "The baby is here, what should I do first?": ["how do I register my newborn", "register a birth"],
     "Is public transport really free?": ["do I need a ticket for the bus or tram"],
-    "My licence comes from outside Europe. Is it valid?": ["Do I need to change my foreign driving licence", "exchange licence India USA Brazil Morocco Turkey"],
+    "My licence comes from outside Europe. Is it valid?": ["Do I need to change my foreign driving licence", "Do I need to change my driving licence from India, China or Brazil", "exchange licence India USA Brazil Morocco Turkey"],
     "Am I protected against dismissal if I am pregnant?": ["I have been fired while pregnant", "my boss dismissed me because I am pregnant"],
     "How long do I have to register with the commune?": ["how long can I stay without registering"],
     "How can I bring my family to Luxembourg?": ["my wife is joining me from Brazil", "my husband wants to join me here", "bring my husband and children here", "family visa for my wife"],
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "A minha carta de condução caducou, como a renovo?": ["A minha carta de condução está caducada", "Renovar a carta de condução"], "Encomendei pela internet e não chegou nada, o que faço?": ["Comprei na internet e não recebi nada", "A minha encomenda nunca chegou"], "Paguei em prestações, posso anular?": ["Paguei em 3 vezes e quero anular"], "O banco recusa-me um crédito, posso saber porquê?": ["Porque é que o banco recusou o meu crédito"], "O meu empregador pode mudar o meu local de trabalho ou baixar o meu salário?": ["O meu patrão quer baixar o meu salário", "O meu patrão quer mudar-me de sítio"],
     "O meu seguro recusa pagar, o que posso fazer?": ["O seguro não quer pagar os estragos", "A seguradora recusou a minha participação"],
     "Que seguro de vida escolher no Luxemburgo?": ["qual é o melhor seguro de vida aqui"],
     "Posso emprestar dinheiro ao Estado luxemburguês?": ["comprar obrigações do estado", "onde investir as minhas poupanças"],
@@ -61,6 +63,7 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche"]
   },
   de: {
+    "Mein Führerschein ist abgelaufen, wie verlängere ich ihn?": ["Mein Führerschein ist abgelaufen", "Führerschein verlängern"], "Ich habe online bestellt und nichts ist angekommen, was tun?": ["Ich habe im Internet bestellt und nichts bekommen", "Meine Bestellung wurde nicht geliefert"], "Ich habe in Raten bezahlt, kann ich das widerrufen?": ["Ich habe in drei Raten bezahlt und bereue es", "Ratenzahlung widerrufen, Klarna"], "Die Bank lehnt meinen Kredit ab, darf ich wissen, warum?": ["Warum lehnt die Bank meinen Kredit ab", "Kreditantrag abgelehnt"], "Darf mein Arbeitgeber meinen Arbeitsort ändern oder meinen Lohn kürzen?": ["Mein Chef will meinen Lohn kürzen", "Mein Chef will mich versetzen"],
     "Meine Versicherung will nicht zahlen, was kann ich tun?": ["Meine Versicherung zahlt den Schaden nicht", "Der Versicherer lehnt ab"], "Darf die Bank mir ihre Kreditversicherung vorschreiben?": ["Muss ich die Versicherung der Bank nehmen?"],
     "Welche Lebensversicherung soll ich in Luxemburg wählen?": ["welche Lebensversicherung ist die beste"],
     "Kann ich dem luxemburgischen Staat Geld leihen?": ["Staatsanleihen kaufen", "Housing Bond kaufen", "wo lege ich mein Erspartes an"],
@@ -94,6 +97,7 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "La mia patente è scaduta, come la rinnovo?": ["La mia patente è scaduta cosa devo fare", "Rinnovare la patente"], "Ho ordinato su internet e non è arrivato niente, che cosa faccio?": ["Ho comprato online e non ho ricevuto niente", "Il mio ordine non è arrivato"], "Ho pagato a rate, posso annullare?": ["Ho pagato in tre rate e voglio annullare"], "La banca mi rifiuta un credito, posso sapere perché?": ["Perché la banca mi ha rifiutato il prestito"], "Il datore di lavoro può cambiarmi sede o abbassarmi lo stipendio?": ["Il mio capo vuole abbassarmi lo stipendio", "Il mio capo vuole trasferirmi"],
     "La mia assicurazione si rifiuta di pagare, che cosa posso fare?": ["L'assicurazione non vuole pagare i danni"], "La banca può impormi la sua assicurazione sul mutuo?": ["La banca mi obbliga a prendere la sua assicurazione"],
     "Quale assicurazione sulla vita scegliere in Lussemburgo?": ["quale assicurazione sulla vita mi conviene"],
     "Posso prestare soldi allo Stato lussemburghese?": ["comprare obbligazioni di stato", "come investire i miei risparmi"],
@@ -121,6 +125,7 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido"]
   },
   es: {
+    "Mi permiso de conducir ha caducado, ¿cómo lo renuevo?": ["Mi permiso de conducir está caducado", "Renovar el carné de conducir"], "He pedido por internet y no ha llegado nada, ¿qué hago?": ["Compré por internet y no he recibido nada", "Mi pedido no ha llegado"], "He pagado a plazos, ¿puedo anular?": ["Pagué en tres plazos y quiero anular"], "El banco me niega un crédito, ¿puedo saber por qué?": ["Por qué el banco me ha negado el préstamo"], "¿Puede mi empresa cambiarme de lugar de trabajo o bajarme el sueldo?": ["Mi jefe quiere bajarme el sueldo", "Mi jefe quiere trasladarme"],
     "Mi seguro se niega a pagar, ¿qué puedo hacer?": ["El seguro no quiere pagar los daños", "La aseguradora rechaza mi reclamación"],
     "¿Qué seguro de vida elegir en Luxemburgo?": ["cuál es el mejor seguro de vida aquí"],
     "¿Puedo prestar dinero al Estado luxemburgués?": ["comprar bonos del estado", "dónde invertir mis ahorros"],

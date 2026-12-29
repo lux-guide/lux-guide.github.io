@@ -55,12 +55,13 @@
   "contrat_travail": {
    "corps": "da455144cbe4",
    "Puis-je avoir deux emplois en même temps ?": "7d9ac487b8c0",
-   "Mon employeur ne me paie pas mon salaire, que faire ?": "718278ad4133",
+   "Mon salaire n'est pas payé ou arrive en retard, que faire ?": "718278ad4133",
    "Que risque-t-on à travailler au noir ?": "f1781e0c9169",
    "Dans quelle langue doit être mon contrat de travail ?": "26f3fe347196",
    "Comment sont payées les heures supplémentaires ?": "d241964d8e5c",
    "Je veux changer de travail, comment démissionner ?": "9d4b1b042df0",
-   "Mon CDD se termine, que se passe-t-il ?": "0d8fa95deb2d"
+   "Mon CDD se termine, que se passe-t-il ?": "0d8fa95deb2d",
+   "Mon employeur peut-il me changer de lieu de travail ou baisser mon salaire ?": "6c110e9d8229"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -127,7 +128,9 @@
    "corps": "018bb76126ed",
    "Je me suis fait arnaquer sur internet, que faire ?": "f0e83cd51e3d",
    "J'ai signé un crédit à la consommation, puis-je changer d'avis ?": "55c86d6c545e",
-   "Peut-on prêter son argent à l'État luxembourgeois ?": "2599d4428a5f"
+   "Peut-on prêter son argent à l'État luxembourgeois ?": "2599d4428a5f",
+   "J'ai payé en plusieurs fois, puis-je annuler ?": "6d9ef23c3ef4",
+   "La banque me refuse un crédit, puis-je savoir pourquoi ?": "989ddd4ef681"
   },
   "transport": {
    "corps": "ac618b6fa728",
@@ -142,7 +145,8 @@
    "Mon permis vient d'un pays hors d'Europe, est-il valable ?": "6d962b7a0af6",
    "Combien de points sur mon permis, et comment en récupérer ?": "e3d8262ee92e",
    "Comment payer une amende de radar ?": "73d4da7a2c80",
-   "À quel âge peut-on conduire un scooter ou une moto ?": "ebe8d31ab2f0"
+   "À quel âge peut-on conduire un scooter ou une moto ?": "ebe8d31ab2f0",
+   "Mon permis est périmé, comment le renouveler ?": "f74ac4a6a46c"
   },
   "probleme_logement": {
    "corps": "9cabe761e72c",
@@ -306,7 +310,8 @@
    "Je ne suis pas d'accord avec une décision de l'administration, que faire ?": "389fa808ae19",
    "Vers qui se tourner en cas de litige avec un professionnel ?": "f06b5837f607",
    "Mon vol est annulé ou en retard, à quoi ai-je droit ?": "41f8ff23dd30",
-   "Mon assurance refuse de me payer, que faire ?": "735a765ee6f8"
+   "Mon assurance refuse de me payer, que faire ?": "735a765ee6f8",
+   "J'ai commandé sur internet et rien n'est arrivé, que faire ?": "44c64c441e95"
   },
   "assurance_habitation": {
    "corps": "911fb5251bc3",
@@ -451,12 +456,13 @@
   "contrat_travail": {
    "corps": "da455144cbe4",
    "Puis-je avoir deux emplois en même temps ?": "7d9ac487b8c0",
-   "Mon employeur ne me paie pas mon salaire, que faire ?": "718278ad4133",
+   "Mon salaire n'est pas payé ou arrive en retard, que faire ?": "718278ad4133",
    "Que risque-t-on à travailler au noir ?": "f1781e0c9169",
    "Dans quelle langue doit être mon contrat de travail ?": "26f3fe347196",
    "Comment sont payées les heures supplémentaires ?": "d241964d8e5c",
    "Je veux changer de travail, comment démissionner ?": "9d4b1b042df0",
-   "Mon CDD se termine, que se passe-t-il ?": "0d8fa95deb2d"
+   "Mon CDD se termine, que se passe-t-il ?": "0d8fa95deb2d",
+   "Mon employeur peut-il me changer de lieu de travail ou baisser mon salaire ?": "6c110e9d8229"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -514,7 +520,9 @@
    "corps": "018bb76126ed",
    "Je me suis fait arnaquer sur internet, que faire ?": "f0e83cd51e3d",
    "J'ai signé un crédit à la consommation, puis-je changer d'avis ?": "55c86d6c545e",
-   "Peut-on prêter son argent à l'État luxembourgeois ?": "2599d4428a5f"
+   "Peut-on prêter son argent à l'État luxembourgeois ?": "2599d4428a5f",
+   "J'ai payé en plusieurs fois, puis-je annuler ?": "6d9ef23c3ef4",
+   "La banque me refuse un crédit, puis-je savoir pourquoi ?": "989ddd4ef681"
   },
   "transport": {
    "corps": "ac618b6fa728",
@@ -529,8 +537,9 @@
    "corps": "3964c9b3c54c",
    "Combien de points sur mon permis, et comment en récupérer ?": "e3d8262ee92e",
    "Comment payer une amende de radar ?": "73d4da7a2c80",
-   "Combien coûte le permis de conduire ?": "1a8c31c9addc",
-   "À quel âge peut-on conduire un scooter ou une moto ?": "ebe8d31ab2f0"
+   "Comment passer le permis de conduire, et à quel prix ?": "1a8c31c9addc",
+   "À quel âge peut-on conduire un scooter ou une moto ?": "ebe8d31ab2f0",
+   "Mon permis est périmé, comment le renouveler ?": "f74ac4a6a46c"
   },
   "probleme_logement": {
    "corps": "9cabe761e72c",
@@ -695,7 +704,8 @@
    "Je ne suis pas d'accord avec une décision de l'administration, que faire ?": "389fa808ae19",
    "Vers qui se tourner en cas de litige avec un professionnel ?": "f06b5837f607",
    "Mon vol est annulé ou en retard, à quoi ai-je droit ?": "41f8ff23dd30",
-   "Mon assurance refuse de me payer, que faire ?": "735a765ee6f8"
+   "Mon assurance refuse de me payer, que faire ?": "735a765ee6f8",
+   "J'ai commandé sur internet et rien n'est arrivé, que faire ?": "44c64c441e95"
   },
   "assurance_habitation": {
    "corps": "911fb5251bc3",
@@ -840,12 +850,13 @@
   "contrat_travail": {
    "corps": "da455144cbe4",
    "Puis-je avoir deux emplois en même temps ?": "7d9ac487b8c0",
-   "Mon employeur ne me paie pas mon salaire, que faire ?": "718278ad4133",
+   "Mon salaire n'est pas payé ou arrive en retard, que faire ?": "718278ad4133",
    "Que risque-t-on à travailler au noir ?": "f1781e0c9169",
    "Dans quelle langue doit être mon contrat de travail ?": "26f3fe347196",
    "Comment sont payées les heures supplémentaires ?": "d241964d8e5c",
    "Je veux changer de travail, comment démissionner ?": "9d4b1b042df0",
-   "Mon CDD se termine, que se passe-t-il ?": "0d8fa95deb2d"
+   "Mon CDD se termine, que se passe-t-il ?": "0d8fa95deb2d",
+   "Mon employeur peut-il me changer de lieu de travail ou baisser mon salaire ?": "6c110e9d8229"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -901,7 +912,9 @@
    "corps": "018bb76126ed",
    "Je me suis fait arnaquer sur internet, que faire ?": "f0e83cd51e3d",
    "J'ai signé un crédit à la consommation, puis-je changer d'avis ?": "55c86d6c545e",
-   "Peut-on prêter son argent à l'État luxembourgeois ?": "2599d4428a5f"
+   "Peut-on prêter son argent à l'État luxembourgeois ?": "2599d4428a5f",
+   "J'ai payé en plusieurs fois, puis-je annuler ?": "6d9ef23c3ef4",
+   "La banque me refuse un crédit, puis-je savoir pourquoi ?": "989ddd4ef681"
   },
   "transport": {
    "corps": "ac618b6fa728",
@@ -915,7 +928,8 @@
    "corps": "3964c9b3c54c",
    "Combien de points sur mon permis, et comment en récupérer ?": "e3d8262ee92e",
    "Comment payer une amende de radar ?": "73d4da7a2c80",
-   "À quel âge peut-on conduire un scooter ou une moto ?": "ebe8d31ab2f0"
+   "À quel âge peut-on conduire un scooter ou une moto ?": "ebe8d31ab2f0",
+   "Mon permis est périmé, comment le renouveler ?": "f74ac4a6a46c"
   },
   "probleme_logement": {
    "corps": "9cabe761e72c",
@@ -1078,7 +1092,8 @@
    "Je ne suis pas d'accord avec une décision de l'administration, que faire ?": "389fa808ae19",
    "Vers qui se tourner en cas de litige avec un professionnel ?": "f06b5837f607",
    "Mon vol est annulé ou en retard, à quoi ai-je droit ?": "41f8ff23dd30",
-   "Mon assurance refuse de me payer, que faire ?": "735a765ee6f8"
+   "Mon assurance refuse de me payer, que faire ?": "735a765ee6f8",
+   "J'ai commandé sur internet et rien n'est arrivé, que faire ?": "44c64c441e95"
   },
   "assurance_habitation": {
    "corps": "911fb5251bc3",
@@ -1182,7 +1197,9 @@
    "corps": "018bb76126ed",
    "Je me suis fait arnaquer sur internet, que faire ?": "f0e83cd51e3d",
    "J'ai signé un crédit à la consommation, puis-je changer d'avis ?": "55c86d6c545e",
-   "Peut-on prêter son argent à l'État luxembourgeois ?": "2599d4428a5f"
+   "Peut-on prêter son argent à l'État luxembourgeois ?": "2599d4428a5f",
+   "J'ai payé en plusieurs fois, puis-je annuler ?": "6d9ef23c3ef4",
+   "La banque me refuse un crédit, puis-je savoir pourquoi ?": "989ddd4ef681"
   },
   "recherche_logement": {
    "corps": "65df36f09ffb",
@@ -1201,12 +1218,13 @@
   "contrat_travail": {
    "corps": "da455144cbe4",
    "Puis-je avoir deux emplois en même temps ?": "7d9ac487b8c0",
-   "Mon employeur ne me paie pas mon salaire, que faire ?": "718278ad4133",
+   "Mon salaire n'est pas payé ou arrive en retard, que faire ?": "718278ad4133",
    "Que risque-t-on à travailler au noir ?": "f1781e0c9169",
    "Dans quelle langue doit être mon contrat de travail ?": "26f3fe347196",
    "Comment sont payées les heures supplémentaires ?": "d241964d8e5c",
    "Je veux changer de travail, comment démissionner ?": "9d4b1b042df0",
-   "Mon CDD se termine, que se passe-t-il ?": "0d8fa95deb2d"
+   "Mon CDD se termine, que se passe-t-il ?": "0d8fa95deb2d",
+   "Mon employeur peut-il me changer de lieu de travail ou baisser mon salaire ?": "6c110e9d8229"
   },
   "chomage": {
    "corps": "4db5e95c91fe",
@@ -1253,7 +1271,8 @@
    "Mon permis vient d'un pays hors d'Europe, est-il valable ?": "6d962b7a0af6",
    "Combien de points sur mon permis, et comment en récupérer ?": "e3d8262ee92e",
    "Comment payer une amende de radar ?": "73d4da7a2c80",
-   "À quel âge peut-on conduire un scooter ou une moto ?": "ebe8d31ab2f0"
+   "À quel âge peut-on conduire un scooter ou une moto ?": "ebe8d31ab2f0",
+   "Mon permis est périmé, comment le renouveler ?": "f74ac4a6a46c"
   },
   "allocations": {
    "corps": "866b6e725801",
@@ -1478,7 +1497,8 @@
    "Je ne suis pas d'accord avec une décision de l'administration, que faire ?": "389fa808ae19",
    "Vers qui se tourner en cas de litige avec un professionnel ?": "f06b5837f607",
    "Mon vol est annulé ou en retard, à quoi ai-je droit ?": "41f8ff23dd30",
-   "Mon assurance refuse de me payer, que faire ?": "735a765ee6f8"
+   "Mon assurance refuse de me payer, que faire ?": "735a765ee6f8",
+   "J'ai commandé sur internet et rien n'est arrivé, que faire ?": "44c64c441e95"
   },
   "assurance_habitation": {
    "corps": "911fb5251bc3",

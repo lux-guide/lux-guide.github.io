@@ -218,6 +218,19 @@
   "fiche": "declaration_impot"
  },
  {
+  "id": "carburants-2027",
+  "date": "2026-12-24",
+  "theme": "Argent",
+  "titre": "Essence, mazout, gaz en bouteille : les taxes de 2027",
+  "resume": "La taxe CO2 monte le 1er janvier 2027, d'environ 1,1 centime par litre d'essence et 1,4 centime par litre de mazout, hors TVA. L'État retire en échange 15 centimes par litre de mazout et par kilo de gaz en bouteille, toute l'année 2027.",
+  "change": "Vous n'avez rien à demander : la réduction est déjà dans le prix payé. Pour l'essence et le gasoil, la taxe réduite prévue jusqu'à fin 2026 dure jusqu'au 28 février 2027.",
+  "source": [
+   "Loi du 18 décembre 2026, mazout et gaz en bouteille",
+   "https://legilux.public.lu/eli/etat/leg/loi/2026/12/18/a701/jo"
+  ],
+  "fiche": "energie"
+ },
+ {
   "id": "droit-oubli-2026",
   "date": "2026-11-20",
   "theme": "Logement",
