@@ -46,6 +46,14 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "Como encontro um médico ou um pediatra?": ["Preciso de um médico que fale português"],
+    "Que número de emergência devo ligar?": ["Chamar uma ambulância ou os bombeiros"],
+    "Quero despedir-me, que pré-aviso tenho de dar?": ["Quero despedir-me", "Como me demito"],
+    "Quanto tempo tenho para me inscrever na comuna?": ["Onde me registo quando chego ao Luxemburgo"],
+    "Como se procura casa para arrendar no Luxemburgo?": ["Procuro apartamento"],
+    "Vou mudar de casa dentro do Luxemburgo, o que declaro?": ["Quero mudar de apartamento"],
+    "Já não consigo pagar as contas, quem me ajuda?": ["Tenho dívidas"],
+    "Quanto dinheiro próprio preciso para comprar casa?": ["Quero comprar uma casa"],
     "Os meus ganhos em cripto ou na bolsa são tributados?": ["Imposto sobre bitcoin e ações"],
     "Não estou bem, com quem posso falar agora?": ["Quero morrer, não aguento mais", "Estou deprimido e preciso de ajuda", "Quero morrer", "Penso em suicídio", "Estou deprimido e preciso de falar com alguém"],
     "Onde posso ter aulas de francês ou de alemão?": ["Quero aprender francês"],
@@ -77,6 +85,13 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche"]
   },
   de: {
+    "Wie finde ich einen Arzt oder Kinderarzt?": ["Ich brauche einen Arzt"],
+    "Welche Notrufnummer soll ich wählen?": ["Krankenwagen oder Feuerwehr rufen"],
+    "Ich möchte kündigen. Welche Frist gilt?": ["Ich will meinen Job kündigen", "Ich will kündigen"],
+    "Wie schnell muss ich mich bei der Gemeinde anmelden?": ["Wo melde ich mich in der Gemeinde an"],
+    "Wie sucht man in Luxemburg eine Wohnung?": ["Ich suche eine Wohnung"],
+    "Ich kann meine Rechnungen nicht mehr zahlen. Wer hilft mir?": ["Ich habe Schulden"],
+    "Wie viel Eigenkapital brauche ich, um eine Wohnung zu kaufen?": ["Ich will ein Haus kaufen"],
     "Muss ich Gewinne mit Krypto oder an der Börse versteuern?": ["Steuer auf Bitcoin und Aktien"],
     "Mir geht es nicht gut. Mit wem kann ich jetzt reden?": ["Ich bin depressiv und brauche Hilfe", "Ich will nicht mehr leben", "Ich denke an Selbstmord Suizid", "Ich bin depressiv und brauche jemanden zum Reden"],
     "Wann muss ich meine Reifen wechseln?": ["Meine Reifen sind abgefahren"],
@@ -115,6 +130,15 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Come trovo un medico o un pediatra?": ["Ho bisogno di un medico"],
+    "Quale numero di emergenza devo chiamare?": ["Chiamare un'ambulanza o i vigili del fuoco"],
+    "Voglio dare le dimissioni, quale preavviso devo rispettare?": ["Voglio licenziarmi"],
+    "Entro quanto tempo devo registrarmi al comune?": ["Dove mi registro quando arrivo in Lussemburgo"],
+    "Quanto può chiedere il proprietario come cauzione?": ["Quanti mesi di caparra"],
+    "Come si cerca una casa in affitto in Lussemburgo?": ["Cerco un appartamento"],
+    "Cambio casa in Lussemburgo, che cosa devo dichiarare?": ["Vorrei cambiare appartamento", "Mi trasferisco in un altro comune"],
+    "Non riesco più a pagare le bollette, chi può aiutarmi?": ["Ho dei debiti"],
+    "Quanti soldi miei servono per comprare una casa?": ["Vorrei comprare una casa"],
     "Come si apre un ristorante o un bar?": ["Vorrei aprire un ristorante, come faccio?"],
     "I guadagni in cripto o in borsa sono tassati?": ["Tasse su bitcoin e azioni"],
     "Non sto bene, con chi posso parlare subito?": ["Voglio morire, non ce la faccio più", "Sono depresso e ho bisogno di aiuto", "Voglio morire", "Penso al suicidio", "Sono depresso e ho bisogno di parlare con qualcuno"],
@@ -149,6 +173,14 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido"]
   },
   es: {
+    "¿Cómo encuentro un médico o un pediatra?": ["Necesito un médico que hable español"],
+    "¿A qué número de emergencia llamo?": ["Llamar a una ambulancia o a los bomberos"],
+    "Quiero dejar mi trabajo, ¿qué preaviso tengo que dar?": ["Quiero dimitir, renunciar al trabajo"],
+    "¿Cuánto tiempo tengo para empadronarme en el municipio?": ["Dónde me registro al llegar a Luxemburgo"],
+    "¿Cómo se busca un piso de alquiler en Luxemburgo?": ["Busco piso, busco apartamento"],
+    "Me mudo dentro de Luxemburgo, ¿qué tengo que declarar?": ["Quiero cambiar de piso"],
+    "Ya no puedo pagar mis facturas, ¿quién me ayuda?": ["Tengo deudas"],
+    "¿Cuánto dinero propio necesito para comprar una casa?": ["Quiero comprar una casa"],
     "¿Tributan mis ganancias en criptomonedas o en bolsa?": ["Impuestos sobre bitcoin y acciones"],
     "¿Puede un familiar hacer mis trámites por mí?": ["Mi hijo puede hacer mis trámites"],
     "No estoy bien, ¿con quién puedo hablar ahora?": ["Quiero morir, no puedo más", "Estoy deprimido y necesito ayuda", "Quiero morir, quiero morirme", "Pienso en el suicidio", "Estoy deprimido y necesito hablar con alguien"],
