@@ -20,8 +20,8 @@ sont en français seulement.
 2. Fait le 29-12-2026 : le guide répond dans la langue de la question.
 3. Traduire l'accueil et les outils les plus utiles. Fait le 29-12-2026 : du brut au net, avec un calcul, et les loyers
    et trajets des cent communes (`_outils/outils_langues.js`), avec un filtre par loyer et par trajet. Fait aussi : la page des questions fréquentes.
-4. L'espagnol, commencé le 29-12-2026 : quinze fiches, les deux tableaux, les questions et le guide. 951 Espagnols sont arrivés en 2024,
-   cinquième nationalité des arrivées (STATEC). Restent les autres fiches, dans l'ordre des recherches : frontalier, titre de séjour, garde, congé parental d'abord.
+4. L'espagnol, commencé le 29-12-2026 : 21 fiches, les deux tableaux, les questions et le guide. 951 Espagnols sont arrivés en 2024,
+   cinquième nationalité des arrivées (STATEC). Restent les autres fiches, dans l'ordre des recherches : déclaration et déductions d'impôt, nationalité, retraite, transport d'abord.
 5. Faire relire chaque langue par une personne qui la parle.
 
 Garde-fous dans `_outils/pages.js` : il échoue si le français d'un texte traduit a changé, ou si un chiffre du
