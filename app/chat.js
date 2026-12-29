@@ -123,6 +123,8 @@ window.CHAT = (function () {
   // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
+    // « arrivé » ne dit rien ailleurs, mais un salaire qui n'est pas arrivé est un salaire impayé.
+    [/\b(salaire|paie|paye) (n est |n a )?(toujours |encore )?(pas |jamais )(encore |ete )?(arrivee?|versee?|recue?|tombee?|payee?|viree?)\b/g, "salaire impaye"],
     [/\b(mere|pere|maman|papa) (celibataire|seule?|solo)\b|\bparents? seuls?\b|\bfamille monoparentale\b/g, "monoparental"],
     [/\bfaire venir\b/g, "regroupement familial"], [/\bcarte grise\b/g, "immatriculation"], [/\bcaution\b|\bgarantie bancaire\b|\bdepot de garantie\b/g, "garantie locative"],
     [/\b(job|boulot|taf|poste|metier)\b/g, "emploi"], [/\b(patron|boss|chef|entreprise)\b/g, "employeur"], [/\b(proprio|proprietaire|loueur)s?\b/g, "bailleur"],

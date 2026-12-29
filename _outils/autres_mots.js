@@ -5,6 +5,10 @@
 "use strict";
 module.exports = {
   en: {
+    "My employer is not paying my salary. What can I do?": ["I haven't received my salary", "My wages are late"],
+    "Where can I take French or German classes?": ["I want to learn French", "Learn German English course"],
+    "What do I do with my Christmas tree after the holidays?": ["Where do I throw away my Christmas tree"],
+    "When do I need to change my tyres?": ["My tyres are worn", "Worn tyre tread depth"],
     "My driving licence has expired, how do I renew it?": ["My driving licence is expired", "Renew my driving licence"], "I ordered online and nothing arrived, what can I do?": ["I ordered something online and it never came", "My order was not delivered"], "I paid in instalments, can I cancel?": ["I paid with Klarna can I cancel", "Pay in 3 or 4 instalments, buy now pay later"], "The bank refuses me a loan, can I find out why?": ["Why did the bank refuse my loan", "My loan application was rejected"], "Can my employer move my workplace or cut my pay?": ["My boss wants to move me to another office", "My boss wants to lower my salary"],
     "My insurer refuses to pay, what can I do?": ["My insurance won't pay for the damage", "My insurer rejected my claim", "Insurance claim denied"], "I have had cancer, can I insure my home loan?": ["I had cancer, can I get a mortgage? Right to be forgotten"],
     "Which life insurance should I choose in Luxembourg?": ["which life insurance is best here"],
@@ -37,6 +41,9 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "Onde posso ter aulas de francês ou de alemão?": ["Quero aprender francês"],
+    "Quando devo mudar os pneus?": ["Os meus pneus estão gastos"],
+    "Posso usar o telemóvel ao volante?": ["Posso telefonar ao volante", "Falar ao telefone a conduzir"],
     "A minha carta de condução caducou, como a renovo?": ["A minha carta de condução está caducada", "Renovar a carta de condução"], "Encomendei pela internet e não chegou nada, o que faço?": ["Comprei na internet e não recebi nada", "A minha encomenda nunca chegou"], "Paguei em prestações, posso anular?": ["Paguei em 3 vezes e quero anular"], "O banco recusa-me um crédito, posso saber porquê?": ["Porque é que o banco recusou o meu crédito"], "O meu empregador pode mudar o meu local de trabalho ou baixar o meu salário?": ["O meu patrão quer baixar o meu salário", "O meu patrão quer mudar-me de sítio"],
     "O meu seguro recusa pagar, o que posso fazer?": ["O seguro não quer pagar os estragos", "A seguradora recusou a minha participação"],
     "Que seguro de vida escolher no Luxemburgo?": ["qual é o melhor seguro de vida aqui"],
@@ -56,13 +63,15 @@ module.exports = {
     "Os transportes públicos são mesmo gratuitos?": ["o autocarro é grátis", "preciso de bilhete para o autocarro ou o elétrico"],
     "O bebé nasceu. O que faço primeiro?": ["como registo o meu bebé", "registar o nascimento"],
     "Como pago uma multa de radar?": ["fui multado por excesso de velocidade", "recebi uma multa"],
-    "O patrão não me paga o salário. O que faço?": ["o meu patrão não me pagou", "salário em atraso", "não recebi o ordenado este mês"],
+    "O patrão não me paga o salário. O que faço?": ["Ainda não recebi o meu salário", "o meu patrão não me pagou", "salário em atraso", "não recebi o ordenado este mês"],
     "O senhorio não me devolve a caução. O que faço?": ["como recebo a caução de volta", "recuperar a caução"],
     "Como trazer os meus pais para o Luxemburgo?": ["trazer a minha mãe para viver comigo", "trazer o meu pai"],
     "Fui despedido. O que faço primeiro?": ["como me inscrevo no centro de emprego", "inscrever no desemprego ADEM", "perdi o emprego"],
     "Quanto paga o Estado pela creche?": ["quanto custa a creche"]
   },
   de: {
+    "Wann muss ich meine Reifen wechseln?": ["Meine Reifen sind abgefahren"],
+    "Darf ich am Steuer mein Handy benutzen?": ["Darf ich am Steuer telefonieren", "Telefon beim Fahren"],
     "Mein Führerschein ist abgelaufen, wie verlängere ich ihn?": ["Mein Führerschein ist abgelaufen", "Führerschein verlängern"], "Ich habe online bestellt und nichts ist angekommen, was tun?": ["Ich habe im Internet bestellt und nichts bekommen", "Meine Bestellung wurde nicht geliefert"], "Ich habe in Raten bezahlt, kann ich das widerrufen?": ["Ich habe in drei Raten bezahlt und bereue es", "Ratenzahlung widerrufen, Klarna"], "Die Bank lehnt meinen Kredit ab, darf ich wissen, warum?": ["Warum lehnt die Bank meinen Kredit ab", "Kreditantrag abgelehnt"], "Darf mein Arbeitgeber meinen Arbeitsort ändern oder meinen Lohn kürzen?": ["Mein Chef will meinen Lohn kürzen", "Mein Chef will mich versetzen"],
     "Meine Versicherung will nicht zahlen, was kann ich tun?": ["Meine Versicherung zahlt den Schaden nicht", "Der Versicherer lehnt ab"], "Darf die Bank mir ihre Kreditversicherung vorschreiben?": ["Muss ich die Versicherung der Bank nehmen?"],
     "Welche Lebensversicherung soll ich in Luxemburg wählen?": ["welche Lebensversicherung ist die beste"],
@@ -97,6 +106,9 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Dove posso seguire corsi di francese o di tedesco?": ["Vorrei imparare il francese"],
+    "Quanto tempo posso restare in malattia?": ["Quanto tempo posso stare in malattia"],
+    "Quando bisogna cambiare le gomme?": ["Le mie gomme sono consumate", "Pneumatici usurati"],
     "La mia patente è scaduta, come la rinnovo?": ["La mia patente è scaduta cosa devo fare", "Rinnovare la patente"], "Ho ordinato su internet e non è arrivato niente, che cosa faccio?": ["Ho comprato online e non ho ricevuto niente", "Il mio ordine non è arrivato"], "Ho pagato a rate, posso annullare?": ["Ho pagato in tre rate e voglio annullare"], "La banca mi rifiuta un credito, posso sapere perché?": ["Perché la banca mi ha rifiutato il prestito"], "Il datore di lavoro può cambiarmi sede o abbassarmi lo stipendio?": ["Il mio capo vuole abbassarmi lo stipendio", "Il mio capo vuole trasferirmi"],
     "La mia assicurazione si rifiuta di pagare, che cosa posso fare?": ["L'assicurazione non vuole pagare i danni"], "La banca può impormi la sua assicurazione sul mutuo?": ["La banca mi obbliga a prendere la sua assicurazione"],
     "Quale assicurazione sulla vita scegliere in Lussemburgo?": ["quale assicurazione sulla vita mi conviene"],
@@ -125,6 +137,9 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido"]
   },
   es: {
+    "¿Dónde puedo tomar clases de francés o de alemán?": ["Quiero aprender francés"],
+    "¿Cuándo hay que cambiar los neumáticos?": ["Mis neumáticos están gastados"],
+    "¿Puedo usar el móvil mientras conduzco?": ["Puedo llamar por teléfono al volante"],
     "Mi permiso de conducir ha caducado, ¿cómo lo renuevo?": ["Mi permiso de conducir está caducado", "Renovar el carné de conducir"], "He pedido por internet y no ha llegado nada, ¿qué hago?": ["Compré por internet y no he recibido nada", "Mi pedido no ha llegado"], "He pagado a plazos, ¿puedo anular?": ["Pagué en tres plazos y quiero anular"], "El banco me niega un crédito, ¿puedo saber por qué?": ["Por qué el banco me ha negado el préstamo"], "¿Puede mi empresa cambiarme de lugar de trabajo o bajarme el sueldo?": ["Mi jefe quiere bajarme el sueldo", "Mi jefe quiere trasladarme"],
     "Mi seguro se niega a pagar, ¿qué puedo hacer?": ["El seguro no quiere pagar los daños", "La aseguradora rechaza mi reclamación"],
     "¿Qué seguro de vida elegir en Luxemburgo?": ["cuál es el mejor seguro de vida aquí"],
@@ -145,7 +160,7 @@ module.exports = {
     "Ha nacido el bebé. ¿Qué hago primero?": ["cómo registro a mi bebé", "registrar el nacimiento"],
     "¿Cómo pago una multa de radar?": ["me han puesto una multa"],
     "Vuelvo a España o me voy a otro país: ¿qué hacer antes de irme?": ["dejar Luxemburgo"],
-    "La empresa no me paga el salario. ¿Qué hago?": ["mi jefe no me ha pagado el sueldo", "no he cobrado este mes", "me deben el sueldo"],
+    "La empresa no me paga el salario. ¿Qué hago?": ["No he recibido mi sueldo", "Mi sueldo llega tarde", "mi jefe no me ha pagado el sueldo", "no he cobrado este mes", "me deben el sueldo"],
     "El propietario no me devuelve la fianza. ¿Qué hago?": ["cómo recupero la fianza"],
     "¿Cómo traer a mis padres a Luxemburgo?": ["traer a mi madre a vivir conmigo"],
     "Me han despedido. ¿Qué hago primero?": ["cómo me apunto al paro", "inscribirme en el paro", "he perdido el trabajo"],

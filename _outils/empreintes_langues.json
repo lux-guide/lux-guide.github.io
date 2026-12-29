@@ -55,7 +55,7 @@
   "contrat_travail": {
    "corps": "da455144cbe4",
    "Puis-je avoir deux emplois en même temps ?": "7d9ac487b8c0",
-   "Mon salaire n'est pas payé ou arrive en retard, que faire ?": "718278ad4133",
+   "Mon salaire n'est pas arrivé ou pas payé, que faire ?": "718278ad4133",
    "Que risque-t-on à travailler au noir ?": "f1781e0c9169",
    "Dans quelle langue doit être mon contrat de travail ?": "26f3fe347196",
    "Comment sont payées les heures supplémentaires ?": "d241964d8e5c",
@@ -106,7 +106,8 @@
    "Mon enfant est malade, puis-je rester à la maison ?": "7164a0ddc048",
    "Peut-on être licencié pendant un arrêt maladie ?": "d1110a007bee",
    "Ai-je le droit de sortir ou de partir à l'étranger pendant un arrêt maladie ?": "44f0a50a544d",
-   "Je suis épuisé par mon travail, je pense au burn-out : que faire ?": "0c2cb7d6be19"
+   "Je suis épuisé par mon travail, je pense au burn-out : que faire ?": "0c2cb7d6be19",
+   "Combien de temps puis-je rester en arrêt maladie ?": "9d252a6e3ee9"
   },
   "frontalier": {
    "corps": "be9038450d3c",
@@ -138,7 +139,8 @@
    "Peut-on vivre au Luxembourg sans voiture ?": "62bfe6500bb8",
    "Où garer ma voiture sans payer cher à Luxembourg-Ville ?": "26d76bc09116",
    "Quelles règles pour rouler en trottinette électrique ?": "780d0919c790",
-   "Quelle aide pour acheter un vélo ?": "fb45ca01c018"
+   "Quelle aide pour acheter un vélo ?": "fb45ca01c018",
+   "Comment aller à l'aéroport ?": "b1a13ec7a0cf"
   },
   "permis": {
    "corps": "3964c9b3c54c",
@@ -146,7 +148,8 @@
    "Combien de points sur mon permis, et comment en récupérer ?": "e3d8262ee92e",
    "Comment payer une amende de radar ?": "73d4da7a2c80",
    "À quel âge peut-on conduire un scooter ou une moto ?": "ebe8d31ab2f0",
-   "Mon permis est périmé, comment le renouveler ?": "f74ac4a6a46c"
+   "Mon permis est périmé, comment le renouveler ?": "f74ac4a6a46c",
+   "Puis-je utiliser mon téléphone en conduisant ?": "9a03dc6c211d"
   },
   "probleme_logement": {
    "corps": "9cabe761e72c",
@@ -297,7 +300,8 @@
    "Comment apprendre le luxembourgeois gratuitement en ligne ?": "88e438e5df38",
    "Un adulte qui lit ou écrit mal peut-il prendre des cours gratuits ?": "fea658787df7",
    "Puis-je apprendre le luxembourgeois pendant mes heures de travail ?": "410d54ee1b3f",
-   "Comment rencontrer du monde au Luxembourg ?": "530ebbf162f1"
+   "Comment rencontrer du monde au Luxembourg ?": "530ebbf162f1",
+   "Où prendre des cours de français ou d'allemand ?": "b77244464e33"
   },
   "vote": {
    "corps": "b0d23785a33a",
@@ -324,7 +328,8 @@
    "Les pneus d'hiver sont-ils obligatoires ?": "b4119f26c6fa",
    "Quelles sont les limites de vitesse ?": "29821a9f31f3",
    "Combien d'alcool peut-on boire avant de conduire ?": "d6f3b412f55e",
-   "Comment résilier mon assurance auto ou habitation ?": "c603015fd008"
+   "Comment résilier mon assurance auto ou habitation ?": "c603015fd008",
+   "Quand faut-il changer ses pneus ?": "f7f8f907373c"
   },
   "quitter": {
    "corps": "77c00c9ee5be",
@@ -365,7 +370,8 @@
    "corps": "07744034348e",
    "Où garer ma voiture près de chez moi ?": "856afe86bd0f",
    "Où jeter un vieux canapé ou un meuble ?": "a64d3d35ad62",
-   "Que faire des vieux médicaments ?": "685bb84d0609"
+   "Que faire des vieux médicaments ?": "685bb84d0609",
+   "Que faire de mon sapin de Noël après les fêtes ?": "b89f3c780f34"
   },
   "choisir_commune": {
    "corps": "681b8f746416",
@@ -456,7 +462,7 @@
   "contrat_travail": {
    "corps": "da455144cbe4",
    "Puis-je avoir deux emplois en même temps ?": "7d9ac487b8c0",
-   "Mon salaire n'est pas payé ou arrive en retard, que faire ?": "718278ad4133",
+   "Mon salaire n'est pas arrivé ou pas payé, que faire ?": "718278ad4133",
    "Que risque-t-on à travailler au noir ?": "f1781e0c9169",
    "Dans quelle langue doit être mon contrat de travail ?": "26f3fe347196",
    "Comment sont payées les heures supplémentaires ?": "d241964d8e5c",
@@ -497,7 +503,8 @@
    "Mon enfant est malade, puis-je rester à la maison ?": "7164a0ddc048",
    "Peut-on être licencié pendant un arrêt maladie ?": "d1110a007bee",
    "Ai-je le droit de sortir ou de partir à l'étranger pendant un arrêt maladie ?": "44f0a50a544d",
-   "Après un long arrêt, puis-je reprendre le travail petit à petit ?": "6820d90b3684"
+   "Après un long arrêt, puis-je reprendre le travail petit à petit ?": "6820d90b3684",
+   "Combien de temps puis-je rester en arrêt maladie ?": "9d252a6e3ee9"
   },
   "frontalier": {
    "corps": "be9038450d3c",
@@ -531,7 +538,8 @@
    "Peut-on vivre au Luxembourg sans voiture ?": "62bfe6500bb8",
    "Où garer ma voiture sans payer cher à Luxembourg-Ville ?": "26d76bc09116",
    "Quelles règles pour rouler en trottinette électrique ?": "780d0919c790",
-   "Quelle aide pour acheter un vélo ?": "fb45ca01c018"
+   "Quelle aide pour acheter un vélo ?": "fb45ca01c018",
+   "Comment aller à l'aéroport ?": "b1a13ec7a0cf"
   },
   "permis": {
    "corps": "3964c9b3c54c",
@@ -539,7 +547,8 @@
    "Comment payer une amende de radar ?": "73d4da7a2c80",
    "Comment passer le permis de conduire, et à quel prix ?": "1a8c31c9addc",
    "À quel âge peut-on conduire un scooter ou une moto ?": "ebe8d31ab2f0",
-   "Mon permis est périmé, comment le renouveler ?": "f74ac4a6a46c"
+   "Mon permis est périmé, comment le renouveler ?": "f74ac4a6a46c",
+   "Puis-je utiliser mon téléphone en conduisant ?": "9a03dc6c211d"
   },
   "probleme_logement": {
    "corps": "9cabe761e72c",
@@ -691,7 +700,8 @@
    "Comment apprendre le luxembourgeois gratuitement en ligne ?": "88e438e5df38",
    "Puis-je apprendre le luxembourgeois pendant mes heures de travail ?": "410d54ee1b3f",
    "Un adulte qui lit ou écrit mal peut-il prendre des cours gratuits ?": "fea658787df7",
-   "Comment rencontrer du monde au Luxembourg ?": "530ebbf162f1"
+   "Comment rencontrer du monde au Luxembourg ?": "530ebbf162f1",
+   "Où prendre des cours de français ou d'allemand ?": "b77244464e33"
   },
   "vote": {
    "corps": "b0d23785a33a",
@@ -718,7 +728,8 @@
    "Les pneus d'hiver sont-ils obligatoires ?": "b4119f26c6fa",
    "Quelles sont les limites de vitesse ?": "29821a9f31f3",
    "Combien d'alcool peut-on boire avant de conduire ?": "d6f3b412f55e",
-   "Comment résilier mon assurance auto ou habitation ?": "c603015fd008"
+   "Comment résilier mon assurance auto ou habitation ?": "c603015fd008",
+   "Quand faut-il changer ses pneus ?": "f7f8f907373c"
   },
   "quitter": {
    "corps": "77c00c9ee5be",
@@ -759,7 +770,8 @@
    "corps": "07744034348e",
    "Où garer ma voiture près de chez moi ?": "856afe86bd0f",
    "Où jeter un vieux canapé ou un meuble ?": "a64d3d35ad62",
-   "Que faire des vieux médicaments ?": "685bb84d0609"
+   "Que faire des vieux médicaments ?": "685bb84d0609",
+   "Que faire de mon sapin de Noël après les fêtes ?": "b89f3c780f34"
   },
   "choisir_commune": {
    "corps": "681b8f746416",
@@ -850,7 +862,7 @@
   "contrat_travail": {
    "corps": "da455144cbe4",
    "Puis-je avoir deux emplois en même temps ?": "7d9ac487b8c0",
-   "Mon salaire n'est pas payé ou arrive en retard, que faire ?": "718278ad4133",
+   "Mon salaire n'est pas arrivé ou pas payé, que faire ?": "718278ad4133",
    "Que risque-t-on à travailler au noir ?": "f1781e0c9169",
    "Dans quelle langue doit être mon contrat de travail ?": "26f3fe347196",
    "Comment sont payées les heures supplémentaires ?": "d241964d8e5c",
@@ -891,7 +903,8 @@
    "Mon enfant est malade, puis-je rester à la maison ?": "7164a0ddc048",
    "Peut-on être licencié pendant un arrêt maladie ?": "d1110a007bee",
    "Ai-je le droit de sortir ou de partir à l'étranger pendant un arrêt maladie ?": "44f0a50a544d",
-   "Je suis épuisé par mon travail, je pense au burn-out : que faire ?": "0c2cb7d6be19"
+   "Je suis épuisé par mon travail, je pense au burn-out : que faire ?": "0c2cb7d6be19",
+   "Combien de temps puis-je rester en arrêt maladie ?": "9d252a6e3ee9"
   },
   "frontalier": {
    "corps": "be9038450d3c",
@@ -922,14 +935,16 @@
    "Peut-on vivre au Luxembourg sans voiture ?": "62bfe6500bb8",
    "Où garer ma voiture sans payer cher à Luxembourg-Ville ?": "26d76bc09116",
    "Quelles règles pour rouler en trottinette électrique ?": "780d0919c790",
-   "Quelle aide pour acheter un vélo ?": "fb45ca01c018"
+   "Quelle aide pour acheter un vélo ?": "fb45ca01c018",
+   "Comment aller à l'aéroport ?": "b1a13ec7a0cf"
   },
   "permis": {
    "corps": "3964c9b3c54c",
    "Combien de points sur mon permis, et comment en récupérer ?": "e3d8262ee92e",
    "Comment payer une amende de radar ?": "73d4da7a2c80",
    "À quel âge peut-on conduire un scooter ou une moto ?": "ebe8d31ab2f0",
-   "Mon permis est périmé, comment le renouveler ?": "f74ac4a6a46c"
+   "Mon permis est périmé, comment le renouveler ?": "f74ac4a6a46c",
+   "Puis-je utiliser mon téléphone en conduisant ?": "9a03dc6c211d"
   },
   "probleme_logement": {
    "corps": "9cabe761e72c",
@@ -1079,7 +1094,8 @@
    "Comment apprendre le luxembourgeois gratuitement en ligne ?": "88e438e5df38",
    "Puis-je apprendre le luxembourgeois pendant mes heures de travail ?": "410d54ee1b3f",
    "Un adulte qui lit ou écrit mal peut-il prendre des cours gratuits ?": "fea658787df7",
-   "Comment rencontrer du monde au Luxembourg ?": "530ebbf162f1"
+   "Comment rencontrer du monde au Luxembourg ?": "530ebbf162f1",
+   "Où prendre des cours de français ou d'allemand ?": "b77244464e33"
   },
   "vote": {
    "corps": "b0d23785a33a",
@@ -1106,7 +1122,8 @@
    "Les pneus d'hiver sont-ils obligatoires ?": "b4119f26c6fa",
    "Quelles sont les limites de vitesse ?": "29821a9f31f3",
    "Combien d'alcool peut-on boire avant de conduire ?": "d6f3b412f55e",
-   "Comment résilier mon assurance auto ou habitation ?": "c603015fd008"
+   "Comment résilier mon assurance auto ou habitation ?": "c603015fd008",
+   "Quand faut-il changer ses pneus ?": "f7f8f907373c"
   },
   "quitter": {
    "corps": "77c00c9ee5be",
@@ -1147,7 +1164,8 @@
    "corps": "07744034348e",
    "Où garer ma voiture près de chez moi ?": "856afe86bd0f",
    "Où jeter un vieux canapé ou un meuble ?": "a64d3d35ad62",
-   "Que faire des vieux médicaments ?": "685bb84d0609"
+   "Que faire des vieux médicaments ?": "685bb84d0609",
+   "Que faire de mon sapin de Noël après les fêtes ?": "b89f3c780f34"
   },
   "choisir_commune": {
    "corps": "681b8f746416",
@@ -1218,7 +1236,7 @@
   "contrat_travail": {
    "corps": "da455144cbe4",
    "Puis-je avoir deux emplois en même temps ?": "7d9ac487b8c0",
-   "Mon salaire n'est pas payé ou arrive en retard, que faire ?": "718278ad4133",
+   "Mon salaire n'est pas arrivé ou pas payé, que faire ?": "718278ad4133",
    "Que risque-t-on à travailler au noir ?": "f1781e0c9169",
    "Dans quelle langue doit être mon contrat de travail ?": "26f3fe347196",
    "Comment sont payées les heures supplémentaires ?": "d241964d8e5c",
@@ -1272,7 +1290,8 @@
    "Combien de points sur mon permis, et comment en récupérer ?": "e3d8262ee92e",
    "Comment payer une amende de radar ?": "73d4da7a2c80",
    "À quel âge peut-on conduire un scooter ou une moto ?": "ebe8d31ab2f0",
-   "Mon permis est périmé, comment le renouveler ?": "f74ac4a6a46c"
+   "Mon permis est périmé, comment le renouveler ?": "f74ac4a6a46c",
+   "Puis-je utiliser mon téléphone en conduisant ?": "9a03dc6c211d"
   },
   "allocations": {
    "corps": "866b6e725801",
@@ -1311,7 +1330,8 @@
    "Mon enfant est malade, puis-je rester à la maison ?": "7164a0ddc048",
    "Peut-on être licencié pendant un arrêt maladie ?": "d1110a007bee",
    "Ai-je le droit de sortir ou de partir à l'étranger pendant un arrêt maladie ?": "44f0a50a544d",
-   "Je suis épuisé par mon travail, je pense au burn-out : que faire ?": "0c2cb7d6be19"
+   "Je suis épuisé par mon travail, je pense au burn-out : que faire ?": "0c2cb7d6be19",
+   "Combien de temps puis-je rester en arrêt maladie ?": "9d252a6e3ee9"
   },
   "garde": {
    "corps": "f689bb139d06",
@@ -1349,7 +1369,8 @@
    "Peut-on vivre au Luxembourg sans voiture ?": "62bfe6500bb8",
    "Où garer ma voiture sans payer cher à Luxembourg-Ville ?": "26d76bc09116",
    "Quelles règles pour rouler en trottinette électrique ?": "780d0919c790",
-   "Quelle aide pour acheter un vélo ?": "fb45ca01c018"
+   "Quelle aide pour acheter un vélo ?": "fb45ca01c018",
+   "Comment aller à l'aéroport ?": "b1a13ec7a0cf"
   },
   "pension": {
    "corps": "49c619c98413",
@@ -1484,7 +1505,8 @@
    "Comment apprendre le luxembourgeois gratuitement en ligne ?": "88e438e5df38",
    "Un adulte qui lit ou écrit mal peut-il prendre des cours gratuits ?": "fea658787df7",
    "Puis-je apprendre le luxembourgeois pendant mes heures de travail ?": "410d54ee1b3f",
-   "Comment rencontrer du monde au Luxembourg ?": "530ebbf162f1"
+   "Comment rencontrer du monde au Luxembourg ?": "530ebbf162f1",
+   "Où prendre des cours de français ou d'allemand ?": "b77244464e33"
   },
   "vote": {
    "corps": "b0d23785a33a",
@@ -1511,7 +1533,8 @@
    "Les pneus d'hiver sont-ils obligatoires ?": "b4119f26c6fa",
    "Quelles sont les limites de vitesse ?": "29821a9f31f3",
    "Combien d'alcool peut-on boire avant de conduire ?": "d6f3b412f55e",
-   "Comment résilier mon assurance auto ou habitation ?": "c603015fd008"
+   "Comment résilier mon assurance auto ou habitation ?": "c603015fd008",
+   "Quand faut-il changer ses pneus ?": "f7f8f907373c"
   },
   "quitter": {
    "corps": "77c00c9ee5be",
@@ -1552,7 +1575,8 @@
    "corps": "07744034348e",
    "Où garer ma voiture près de chez moi ?": "856afe86bd0f",
    "Où jeter un vieux canapé ou un meuble ?": "a64d3d35ad62",
-   "Que faire des vieux médicaments ?": "685bb84d0609"
+   "Que faire des vieux médicaments ?": "685bb84d0609",
+   "Que faire de mon sapin de Noël après les fêtes ?": "b89f3c780f34"
   },
   "lire_adresse": {
    "corps": "932a0c40dbf2",
