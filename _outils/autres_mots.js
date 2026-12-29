@@ -5,6 +5,11 @@
 "use strict";
 module.exports = {
   en: {
+    "My purchase is broken or faulty, what can I ask for?": ["I bought a washing machine and it broke"],
+    "My ex wants to move away with the children, is that allowed?": ["My ex wants to leave with the kids"],
+    "Can I travel alone with my child?": ["Fly alone with my child"],
+    "Which surname can we give our baby?": ["Surname for baby, unmarried parents"],
+    "Alcohol, drugs, gambling: where can I find help?": ["My son or daughter takes drugs", "Alcohol problem, alcoholic"],
     "Where can I get a free, anonymous HIV test?": ["STD test, STI screening"],
     "Are music or dance lessons free for children?": ["Piano lessons for my daughter", "guitar violin lessons"],
     "How much does a summer job pay?": ["Can my 16 year old son or daughter work"],
@@ -80,6 +85,8 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "A minha compra está estragada ou tem defeito, o que posso pedir?": ["Comprei uma máquina e avariou"],
+    "Álcool, droga, jogo: onde encontrar ajuda?": ["O meu filho droga-se", "Problema de álcool"],
     "Como recorrer à comissão das rendas (commission des loyers)?": ["Contestar a renda na comissão"],
     "Onde fazer um teste do VIH gratuito e anónimo?": ["Teste de sida anónimo, doença sexual"],
     "As aulas de música ou dança são gratuitas para as crianças?": ["Aulas de piano para a minha filha"],
@@ -158,6 +165,10 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche"]
   },
   de: {
+    "Mein Einkauf ist kaputt oder fehlerhaft. Was kann ich verlangen?": ["Meine Waschmaschine ist kaputt gegangen, Garantie"],
+    "Darf ich allein mit meinem Kind reisen?": ["Allein mit Kind fliegen"],
+    "Welchen Familiennamen kann unser Baby bekommen?": ["Nachname für das Baby"],
+    "Alkohol, Drogen, Glücksspiel: Wo finde ich Hilfe?": ["Mein Sohn nimmt Drogen", "Alkoholproblem, Alkoholiker"],
     "Wie wende ich mich an die Mietkommission (commission des loyers)?": ["Mietkommission", "Miete anfechten"],
     "Ist Musik- oder Tanzunterricht für Kinder kostenlos?": ["Klavierunterricht für meine Tochter"],
     "Was verdient man mit einem Ferienjob?": ["Darf mein Sohn mit 16 arbeiten"],
@@ -246,6 +257,9 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Il mio acquisto è rotto o difettoso, cosa posso chiedere?": ["Ho comprato una lavatrice e si è rotta"],
+    "Il mio ex vuole trasferirsi con i figli, può farlo?": ["Il mio ex vuole portare via i bambini"],
+    "Alcol, droga, gioco: dove trovare aiuto?": ["Mio figlio si droga", "Problema con l'alcol"],
     "I corsi di musica o danza sono gratuiti per i bambini?": ["Lezioni di pianoforte per mia figlia"],
     "Quanto si guadagna con un lavoro estivo?": ["Mio figlio ha 16 anni, può lavorare"],
     "Da adulto posso riprendere gli studi o prendere il diploma?": ["Corsi serali per adulti, scuola serale"],
@@ -321,6 +335,8 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido"]
   },
   es: {
+    "Mi compra está rota o defectuosa, ¿qué puedo pedir?": ["Compré una lavadora y se rompió"],
+    "Alcohol, drogas, juego: ¿dónde encontrar ayuda?": ["Mi hijo toma drogas", "Problema con el alcohol"],
     "¿Cómo acudir a la comisión de alquileres (commission des loyers)?": ["Reclamar el alquiler a la comisión"],
     "¿Dónde hacerse una prueba del VIH gratis y anónima?": ["Prueba de sida anónima"],
     "¿Son gratis las clases de música o danza para los niños?": ["Clases de piano para mi hija"],

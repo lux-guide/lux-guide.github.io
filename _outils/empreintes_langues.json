@@ -296,7 +296,8 @@
    "Combien de jours de congé de paternité au Luxembourg ?": "30f394341ad0",
    "Combien dure le congé de maternité ?": "3279dc924d90",
    "Quand faut-il demander le congé parental à son employeur ?": "57f565109846",
-   "Comment adopter un enfant ?": "5b3ffc077e93"
+   "Comment adopter un enfant ?": "5b3ffc077e93",
+   "Quel nom de famille donner à notre bébé ?": "094c9ffe1946"
   },
   "pension": {
    "corps": "49c619c98413",
@@ -331,7 +332,8 @@
    "Le cannabis est-il autorisé au Luxembourg ?": "136ff8df4a6d",
    "Faut-il passer par un généraliste pour voir un spécialiste ?": "b2565f3e0f9e",
    "Suis-je donneur d'organes au Luxembourg ?": "2bf6c3f62e77",
-   "Où faire un test du VIH gratuit et anonyme ?": "6d1a17370e81"
+   "Où faire un test du VIH gratuit et anonyme ?": "6d1a17370e81",
+   "Alcool, drogue, jeux : où trouver de l'aide ?": "1db016ba94e0"
   },
   "declaration_impot": {
    "corps": "129d527d6c44",
@@ -452,7 +454,8 @@
   "separation": {
    "corps": "48a27db631b6",
    "Qui garde le logement en cas de divorce ?": "2e63e51a2dbe",
-   "Comment divorcer au Luxembourg ?": "d84c752498ea"
+   "Comment divorcer au Luxembourg ?": "d84c752498ea",
+   "Mon ex veut déménager avec les enfants, en a-t-il le droit ?": "5c2df03b51d1"
   },
   "deces": {
    "corps": "6e55d8ac6096",
@@ -499,7 +502,8 @@
    "Vers qui se tourner en cas de litige avec un professionnel ?": "f06b5837f607",
    "Mon vol est annulé ou en retard, à quoi ai-je droit ?": "41f8ff23dd30",
    "Mon assurance refuse de me payer, que faire ?": "735a765ee6f8",
-   "J'ai commandé sur internet et rien n'est arrivé, que faire ?": "44c64c441e95"
+   "J'ai commandé sur internet et rien n'est arrivé, que faire ?": "44c64c441e95",
+   "Mon achat est cassé ou défectueux, que puis-je demander ?": "38bf797958b7"
   },
   "assurance_habitation": {
    "corps": "911fb5251bc3",
@@ -537,7 +541,8 @@
    "Comment faire un passeport ?": "bc82ab898134",
    "Comment obtenir ou renouveler une carte d'identité ?": "cd0f0bf72f1c",
    "Peut-on changer de nom ou de prénom ?": "4f7b3f413572",
-   "J'ai trouvé un portefeuille ou un téléphone, que faire ?": "793a7b899c28"
+   "J'ai trouvé un portefeuille ou un téléphone, que faire ?": "793a7b899c28",
+   "Puis-je voyager seul avec mon enfant ?": "a060b9e7c6e6"
   },
   "administration": {
    "corps": "2fcedf1de262",
@@ -888,7 +893,8 @@
    "Combien de jours de congé de paternité au Luxembourg ?": "30f394341ad0",
    "Combien dure le congé de maternité ?": "3279dc924d90",
    "Quand faut-il demander le congé parental à son employeur ?": "57f565109846",
-   "Comment adopter un enfant ?": "5b3ffc077e93"
+   "Comment adopter un enfant ?": "5b3ffc077e93",
+   "Quel nom de famille donner à notre bébé ?": "094c9ffe1946"
   },
   "pension": {
    "corps": "49c619c98413",
@@ -923,7 +929,8 @@
    "Le cannabis est-il autorisé au Luxembourg ?": "136ff8df4a6d",
    "Les vaccins sont-ils obligatoires ?": "39a877e8f724",
    "Suis-je donneur d'organes au Luxembourg ?": "2bf6c3f62e77",
-   "Où faire un test du VIH gratuit et anonyme ?": "6d1a17370e81"
+   "Où faire un test du VIH gratuit et anonyme ?": "6d1a17370e81",
+   "Alcool, drogue, jeux : où trouver de l'aide ?": "1db016ba94e0"
   },
   "declaration_impot": {
    "corps": "129d527d6c44",
@@ -1044,7 +1051,8 @@
   "separation": {
    "corps": "48a27db631b6",
    "Qui garde le logement en cas de divorce ?": "2e63e51a2dbe",
-   "Comment divorcer au Luxembourg ?": "d84c752498ea"
+   "Comment divorcer au Luxembourg ?": "d84c752498ea",
+   "Mon ex veut déménager avec les enfants, en a-t-il le droit ?": "5c2df03b51d1"
   },
   "deces": {
    "corps": "6e55d8ac6096",
@@ -1091,7 +1099,8 @@
    "Vers qui se tourner en cas de litige avec un professionnel ?": "f06b5837f607",
    "Mon vol est annulé ou en retard, à quoi ai-je droit ?": "41f8ff23dd30",
    "Mon assurance refuse de me payer, que faire ?": "735a765ee6f8",
-   "J'ai commandé sur internet et rien n'est arrivé, que faire ?": "44c64c441e95"
+   "J'ai commandé sur internet et rien n'est arrivé, que faire ?": "44c64c441e95",
+   "Mon achat est cassé ou défectueux, que puis-je demander ?": "38bf797958b7"
   },
   "assurance_habitation": {
    "corps": "911fb5251bc3",
@@ -1129,7 +1138,8 @@
    "Comment faire un passeport ?": "bc82ab898134",
    "Comment obtenir ou renouveler une carte d'identité ?": "cd0f0bf72f1c",
    "Peut-on changer de nom ou de prénom ?": "4f7b3f413572",
-   "J'ai trouvé un portefeuille ou un téléphone, que faire ?": "793a7b899c28"
+   "J'ai trouvé un portefeuille ou un téléphone, que faire ?": "793a7b899c28",
+   "Puis-je voyager seul avec mon enfant ?": "a060b9e7c6e6"
   },
   "administration": {
    "corps": "2fcedf1de262",
@@ -1480,7 +1490,8 @@
    "Combien de jours de congé de paternité au Luxembourg ?": "30f394341ad0",
    "Combien dure le congé de maternité ?": "3279dc924d90",
    "Quand faut-il demander le congé parental à son employeur ?": "57f565109846",
-   "Comment adopter un enfant ?": "5b3ffc077e93"
+   "Comment adopter un enfant ?": "5b3ffc077e93",
+   "Quel nom de famille donner à notre bébé ?": "094c9ffe1946"
   },
   "pension": {
    "corps": "49c619c98413",
@@ -1515,7 +1526,8 @@
    "Le cannabis est-il autorisé au Luxembourg ?": "136ff8df4a6d",
    "Les vaccins sont-ils obligatoires ?": "39a877e8f724",
    "Suis-je donneur d'organes au Luxembourg ?": "2bf6c3f62e77",
-   "Où faire un test du VIH gratuit et anonyme ?": "6d1a17370e81"
+   "Où faire un test du VIH gratuit et anonyme ?": "6d1a17370e81",
+   "Alcool, drogue, jeux : où trouver de l'aide ?": "1db016ba94e0"
   },
   "declaration_impot": {
    "corps": "129d527d6c44",
@@ -1636,7 +1648,8 @@
   "separation": {
    "corps": "48a27db631b6",
    "Qui garde le logement en cas de divorce ?": "2e63e51a2dbe",
-   "Comment divorcer au Luxembourg ?": "d84c752498ea"
+   "Comment divorcer au Luxembourg ?": "d84c752498ea",
+   "Mon ex veut déménager avec les enfants, en a-t-il le droit ?": "5c2df03b51d1"
   },
   "deces": {
    "corps": "6e55d8ac6096",
@@ -1683,7 +1696,8 @@
    "Vers qui se tourner en cas de litige avec un professionnel ?": "f06b5837f607",
    "Mon vol est annulé ou en retard, à quoi ai-je droit ?": "41f8ff23dd30",
    "Mon assurance refuse de me payer, que faire ?": "735a765ee6f8",
-   "J'ai commandé sur internet et rien n'est arrivé, que faire ?": "44c64c441e95"
+   "J'ai commandé sur internet et rien n'est arrivé, que faire ?": "44c64c441e95",
+   "Mon achat est cassé ou défectueux, que puis-je demander ?": "38bf797958b7"
   },
   "assurance_habitation": {
    "corps": "911fb5251bc3",
@@ -1721,7 +1735,8 @@
    "Comment faire un passeport ?": "bc82ab898134",
    "Comment obtenir ou renouveler une carte d'identité ?": "cd0f0bf72f1c",
    "Peut-on changer de nom ou de prénom ?": "4f7b3f413572",
-   "J'ai trouvé un portefeuille ou un téléphone, que faire ?": "793a7b899c28"
+   "J'ai trouvé un portefeuille ou un téléphone, que faire ?": "793a7b899c28",
+   "Puis-je voyager seul avec mon enfant ?": "a060b9e7c6e6"
   },
   "administration": {
    "corps": "2fcedf1de262",
@@ -1908,7 +1923,8 @@
    "Le cannabis est-il autorisé au Luxembourg ?": "136ff8df4a6d",
    "Faut-il passer par un généraliste pour voir un spécialiste ?": "b2565f3e0f9e",
    "Suis-je donneur d'organes au Luxembourg ?": "2bf6c3f62e77",
-   "Où faire un test du VIH gratuit et anonyme ?": "6d1a17370e81"
+   "Où faire un test du VIH gratuit et anonyme ?": "6d1a17370e81",
+   "Alcool, drogue, jeux : où trouver de l'aide ?": "1db016ba94e0"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -2051,7 +2067,8 @@
    "Combien de jours de congé de paternité au Luxembourg ?": "30f394341ad0",
    "Combien dure le congé de maternité ?": "3279dc924d90",
    "Quand faut-il demander le congé parental à son employeur ?": "57f565109846",
-   "Comment adopter un enfant ?": "5b3ffc077e93"
+   "Comment adopter un enfant ?": "5b3ffc077e93",
+   "Quel nom de famille donner à notre bébé ?": "094c9ffe1946"
   },
   "choisir_commune": {
    "corps": "681b8f746416",
@@ -2251,7 +2268,8 @@
   "separation": {
    "corps": "48a27db631b6",
    "Qui garde le logement en cas de divorce ?": "2e63e51a2dbe",
-   "Comment divorcer au Luxembourg ?": "d84c752498ea"
+   "Comment divorcer au Luxembourg ?": "d84c752498ea",
+   "Mon ex veut déménager avec les enfants, en a-t-il le droit ?": "5c2df03b51d1"
   },
   "deces": {
    "corps": "6e55d8ac6096",
@@ -2298,7 +2316,8 @@
    "Vers qui se tourner en cas de litige avec un professionnel ?": "f06b5837f607",
    "Mon vol est annulé ou en retard, à quoi ai-je droit ?": "41f8ff23dd30",
    "Mon assurance refuse de me payer, que faire ?": "735a765ee6f8",
-   "J'ai commandé sur internet et rien n'est arrivé, que faire ?": "44c64c441e95"
+   "J'ai commandé sur internet et rien n'est arrivé, que faire ?": "44c64c441e95",
+   "Mon achat est cassé ou défectueux, que puis-je demander ?": "38bf797958b7"
   },
   "assurance_habitation": {
    "corps": "911fb5251bc3",
@@ -2336,7 +2355,8 @@
    "Comment faire un passeport ?": "bc82ab898134",
    "Comment obtenir ou renouveler une carte d'identité ?": "cd0f0bf72f1c",
    "Peut-on changer de nom ou de prénom ?": "4f7b3f413572",
-   "J'ai trouvé un portefeuille ou un téléphone, que faire ?": "793a7b899c28"
+   "J'ai trouvé un portefeuille ou un téléphone, que faire ?": "793a7b899c28",
+   "Puis-je voyager seul avec mon enfant ?": "a060b9e7c6e6"
   },
   "administration": {
    "corps": "2fcedf1de262",
