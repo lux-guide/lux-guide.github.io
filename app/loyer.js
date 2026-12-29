@@ -31,50 +31,63 @@
     return { coef: c, base: base, terrain: terrain, taux: taux, travaux: travaux, entretien: entretien, decote: decote,
              capital: capital, loyer: capital * .05 / 12, meubles: (d.meubles || 0) * .015 };
   }
-  racine.LOYER = { calculer: calculer, annee: ANNEE, coef: coef };
+  // « 1 800 », « 1.800 » et « 1,800 » valent 1800 ; « 1800,50 » et « 1,800.50 », non.
+  function nombre(t) {
+    var x = String(t || "").replace(/[\s\u00a0\u202f'€]/g, ""), d = Math.max(x.lastIndexOf(","), x.lastIndexOf("."));
+    if (/^\d{1,3}(\.\d{3})+$|^\d{1,3}(,\d{3})+$/.test(x)) x = x.replace(/[.,]/g, "");
+    else if (d >= 0) x = x.slice(0, d).replace(/[.,]/g, "") + "." + x.slice(d + 1);
+    x = parseFloat(x); return isFinite(x) && x >= 0 ? x : 0;
+  }
+  // Les phrases du résultat. Une page dans une autre langue apporte les siennes.
+  var T = {
+    vide_h: "Commencez par votre loyer", vide_p: "La page vous dira tout de suite combien le logement doit avoir coûté pour que ce loyer soit légal. Avec le prix payé et les dates, elle calcule le plafond.",
+    suppose_h: "Ce que votre loyer suppose", encore_h: "Encore une information", suppose: "Pour demander {0} par mois, le propriétaire doit avoir investi au moins cette somme, une fois réévaluée et diminuée de l'usure.",
+    loin: "Le logement vous paraît loin de cette valeur\u00a0? Ajoutez le prix payé et les années, si vous les connaissez.", manque: "Ajoutez l'année de construction pour calculer le plafond.",
+    plafond_h: "Le plafond calculé", parmois: "par mois, sans les charges", depasse: "Votre loyer dépasse ce plafond de <b>{0} par mois</b>.", sous: "Votre loyer reste sous ce plafond.", sousde: "Votre loyer reste sous ce plafond, de {0} par mois.",
+    meubles: "Pour les meubles, le supplément ne peut pas dépasser <b>{0}</b> par mois.", meublestrop: "Le vôtre dépasse de {0}.",
+    calcul: "Le calcul", prix: "Prix payé, frais compris", reevalue: "Réévalué, coefficient {0}", travaux: "Travaux d'amélioration, réévalués", usure: "Usure, {0} hors terrain", usuree: "Usure, {0} hors terrain, moins l'entretien", usure0: "Usure, aucune pour l'instant",
+    capital: "Capital investi", cinq: "5 % par an, soit par mois", terrain: "Terrain compté à 20 % du prix, soit {0}, faute de prix connu.", estimation: "Estimation avec les coefficients de {0}, comme si le loyer était fixé cette année. Seul le propriétaire connaît tous les travaux.",
+    suite: "Et maintenant\u00a0?", s1: "<b>Demandez le calcul au propriétaire.</b> C'est à lui de prouver le capital investi, avec l'acte et les factures.", s2: "<b>Contestez par écrit.</b> <a href=\"{0}\">La lettre est prête</a> : sans elle, la commission refuse la demande.",
+    s3: "<b>Sans accord après un mois,</b> saisissez la commission des loyers de votre commune. La location doit avoir au moins six mois.", passe: "Le trop-payé accepté dans le passé ne se récupère en principe pas : mieux vaut agir tôt."
+  };
+  racine.LOYER = { calculer: calculer, annee: ANNEE, coef: coef, nombre: nombre, phrases: T };
 
   var zone = typeof document !== "undefined" && document.getElementById("lm");
   if (!zone) return;
   var form = zone.querySelector("form"), res = zone.querySelector(".lm-res"), V = {};
+  var autre = document.getElementById("lm-l"), X = autre && JSON.parse(autre.textContent), LA = X ? document.documentElement.lang : "fr";
+  if (X) T = X.T;
   try { V = JSON.parse(localStorage.getItem(CLE)) || {}; } catch (e) { V = {}; }
 
-  function n(k) { var x = parseFloat(String(V[k] || "").replace(/[\s\u202f\u00a0]/g, "").replace(",", ".")); return isFinite(x) && x >= 0 ? x : 0; }
-  function eur(x) { return Math.round(x).toLocaleString("fr-FR") + "\u00a0€"; }
+  function n(k) { return nombre(V[k]); }
+  function dit(k, v) { return T[k].replace("{0}", v); }
+  function eur(x) {
+    var e = String(Math.round(x)).replace(/\B(?=(\d{3})+$)/g, LA === "en" ? "," : LA === "fr" ? "\u202f" : LA === "pt" ? "\u00a0" : ".");
+    return LA === "en" ? "€" + e : e + "\u00a0€";
+  }
   function an(k) { var a = n(k); return a >= 1500 && a <= ANNEE ? a : 0; }
 
   function ligne(t, v, fort) { return "<div" + (fort ? ' class="fort"' : "") + "><dt>" + t + "</dt><dd>" + v + "</dd></div>"; }
   function suite(depasse) {
-    return '<h3>Et maintenant&nbsp;?</h3><ol class="lm-suite"><li><b>Demandez le calcul au propriétaire.</b> C\'est à lui de prouver le capital investi, avec l\'acte et les factures.</li>' +
-      '<li><b>Contestez par écrit.</b> <a href="../lettres/#contester-loyer">La lettre est prête</a> : sans elle, la commission refuse la demande.</li>' +
-      '<li><b>Sans accord après un mois,</b> saisissez la commission des loyers de votre commune. La location doit avoir au moins six mois.</li></ol>' +
-      (depasse ? '<p class="hint">Le trop-payé accepté dans le passé ne se récupère en principe pas : mieux vaut agir tôt.</p>' : "");
+    return "<h3>" + T.suite + '</h3><ol class="lm-suite"><li>' + T.s1 + "</li><li>" + dit("s2", X ? X.lettre : "../lettres/#contester-loyer") + "</li><li>" + T.s3 + "</li></ol>" + (depasse ? '<p class="hint">' + T.passe + "</p>" : "");
   }
   function peindre() {
     var loyer = n("loyer"), meuble = n("supplement"), cons = an("construction"), h = "";
-    if (!loyer && !n("prix")) {
-      res.innerHTML = '<h2>Commencez par votre loyer</h2><p>La page vous dira tout de suite combien le logement doit avoir coûté pour que ce loyer soit légal. Avec le prix payé et les dates, elle calcule le plafond.</p>';
-      return;
-    }
+    if (!loyer && !n("prix")) { res.innerHTML = "<h2>" + T.vide_h + "</h2><p>" + T.vide_p + "</p>"; return; }
     if (!(n("prix") > 0 && cons)) {
-      h = "<h2>" + (loyer ? "Ce que votre loyer suppose" : "Encore une information") + "</h2>";
-      if (loyer) h += '<p class="lm-gros">' + eur(loyer * 240) + '</p><p>Pour demander ' + eur(loyer) + " par mois, le propriétaire doit avoir investi au moins cette somme, une fois réévaluée et diminuée de l'usure.</p><p>Le logement vous paraît loin de cette valeur ? Ajoutez le prix payé et les années, si vous les connaissez.</p>" + suite(false);
-      else h += "<p>Ajoutez l'année de construction pour calculer le plafond.</p>";
-      res.innerHTML = h; return;
+      res.innerHTML = "<h2>" + (loyer ? T.suppose_h : T.encore_h) + "</h2>" + (loyer
+        ? '<p class="lm-gros">' + eur(loyer * 240) + "</p><p>" + dit("suppose", eur(loyer)) + "</p><p>" + T.loin + "</p>" + suite(false) : "<p>" + T.manque + "</p>");
+      return;
     }
     var d = { construction: cons, achat: an("achat"), prix: n("prix"), terrain: V.terrain ? Math.min(n("terrain"), n("prix")) : null,
               travaux: n("travaux"), travauxAn: an("travauxAn"), entretien: n("entretien"), entretienAn: an("entretienAn"), meubles: n("meubles") };
-    var r = calculer(d), trop = loyer - r.loyer, tropM = meuble - r.meubles;
-    h = '<h2>Le plafond calculé</h2><p class="lm-gros">' + eur(r.loyer) + " <small>par mois, sans les charges</small></p>";
-    if (loyer) h += '<p class="lm-verdict ' + (trop > .5 ? "haut" : "bon") + '">' + (trop > .5
-      ? "Votre loyer dépasse ce plafond de <b>" + eur(trop) + " par mois</b>."
-      : "Votre loyer reste sous ce plafond" + (trop < -.5 ? ", de " + eur(-trop) + " par mois" : "") + ".") + "</p>";
-    if (r.meubles || meuble) h += "<p>Pour les meubles, le supplément ne peut pas dépasser <b>" + eur(r.meubles) + "</b> par mois." + (tropM > .5 ? " Le vôtre dépasse de " + eur(tropM) + "." : "") + "</p>";
-    h += "<h3>Le calcul</h3><dl>" + ligne("Prix payé, frais compris", eur(d.prix)) + ligne("Réévalué, coefficient " + String(r.coef).replace(".", ","), eur(r.base)) +
-      (r.travaux ? ligne("Travaux d'amélioration, réévalués", "+ " + eur(r.travaux)) : "") +
-      ligne("Usure" + (r.taux ? ", " + Math.round(r.taux * 100) + " % hors terrain" + (r.entretien ? ", moins l'entretien" : "") : ", aucune pour l'instant"), r.decote ? "− " + eur(r.decote) : eur(0)) +
-      ligne("Capital investi", eur(r.capital), 1) + ligne("5 % par an, soit par mois", eur(r.loyer), 1) + "</dl>" +
-      '<p class="hint">' + (d.terrain === null ? "Terrain compté à 20 % du prix, soit " + eur(r.terrain) + ", faute de prix connu. " : "") +
-      "Estimation avec les coefficients de " + ANNEE + ", comme si le loyer était fixé cette année. Seul le propriétaire connaît tous les travaux.</p>" + (trop > .5 || tropM > .5 ? suite(true) : "");
+    var r = calculer(d), trop = loyer - r.loyer, tropM = meuble - r.meubles, pct = Math.round(r.taux * 100) + (LA === "en" ? "%" : "\u00a0%");
+    h = "<h2>" + T.plafond_h + '</h2><p class="lm-gros">' + eur(r.loyer) + " <small>" + T.parmois + "</small></p>";
+    if (loyer) h += '<p class="lm-verdict ' + (trop > .5 ? "haut" : "bon") + '">' + (trop > .5 ? dit("depasse", eur(trop)) : trop < -.5 ? dit("sousde", eur(-trop)) : T.sous) + "</p>";
+    if (r.meubles || meuble) h += "<p>" + dit("meubles", eur(r.meubles)) + (tropM > .5 ? " " + dit("meublestrop", eur(tropM)) : "") + "</p>";
+    h += "<h3>" + T.calcul + "</h3><dl>" + ligne(T.prix, eur(d.prix)) + ligne(dit("reevalue", LA === "en" ? r.coef : String(r.coef).replace(".", ",")), eur(r.base)) + (r.travaux ? ligne(T.travaux, "+ " + eur(r.travaux)) : "") +
+      ligne(r.taux ? dit(r.entretien ? "usuree" : "usure", pct) : T.usure0, r.decote ? "− " + eur(r.decote) : eur(0)) + ligne(T.capital, eur(r.capital), 1) + ligne(T.cinq, eur(r.loyer), 1) + "</dl>" +
+      '<p class="hint">' + (d.terrain === null ? dit("terrain", eur(r.terrain)) + " " : "") + dit("estimation", ANNEE) + "</p>" + (trop > .5 || tropM > .5 ? suite(true) : "");
     res.innerHTML = h;
   }
 

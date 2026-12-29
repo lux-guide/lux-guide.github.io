@@ -31,6 +31,8 @@ Le même script fabrique `salaire-net/` (à relancer après un changement de bar
 Portugais, allemand, italien (`pt/`, `de/`, `it/`) : des résumés, dans `_outils/traductions_<langue>.js` ; l'habillage
 est dans `_outils/langues.js`. Le script échoue si le français d'un texte traduit change, ou si un chiffre manque à la
 traduction. Après avoir relu : `node _outils/pages.js --relu pt arrivee`.
+Les lettres, les échéances et le loyer maximal ont leurs mots à part (`lettres_langues.js`, `echeances_langues.js`,
+`loyer_langues.js`), et leur propre relecture : `--relu-lettres`, `--relu-echeances`, `--relu-loyer`.
 
 Les fiches en anglais (`en/`) viennent de `_outils/traductions_en.js`. Si le français d'une fiche traduite
 change, le script échoue et la nomme : relire le français, corriger l'anglais, reporter l'empreinte donnée par

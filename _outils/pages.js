@@ -25,7 +25,7 @@ function existant(f) { try { return lire(f); } catch (e) { return ""; } }
 var w = {}; w.window = w;
 var ctx = vm.createContext({ window: w, document: { getElementById: function () { return null; }, addEventListener: function () {} } });
 ["app/fiches/vehicule.js", "app/kb.js", "app/guide.js", "app/bareme.js", "app/simulateur.js", "app/avantages.js",
-  "app/lettres.js", "app/echeances.js", "cartes/communes_kb.js", "cartes/trajets_kb.js", "app/trajets.js"].forEach(function (f) { vm.runInContext(lire(f), ctx, { filename: f }); });
+  "app/lettres.js", "app/echeances.js", "app/loyer.js", "cartes/communes_kb.js", "cartes/trajets_kb.js", "app/trajets.js"].forEach(function (f) { vm.runInContext(lire(f), ctx, { filename: f }); });
 var KB = w.KB;
 
 // ---------- Les traductions ----------
@@ -78,8 +78,8 @@ function versions(id) {
   LANGUES.forEach(function (l) { if (TRAD[l][id]) o[l] = l + "/" + TRAD[l][id].fichier + ".html"; });
   return Object.keys(o).length > 1 ? o : null;
 }
-var OUTILS_LANGUES = require("./outils_langues.js"), LETTRES_LANGUES = require("./lettres_langues.js"), ECHEANCES_LANGUES = require("./echeances_langues.js");
-LANGUES.forEach(function (l) { OUTILS_LANGUES[l].lettres = LETTRES_LANGUES[l].ui; OUTILS_LANGUES[l].echeances = ECHEANCES_LANGUES[l].ui; });
+var OUTILS_LANGUES = require("./outils_langues.js"), LETTRES_LANGUES = require("./lettres_langues.js"), ECHEANCES_LANGUES = require("./echeances_langues.js"), LOYER_LANGUES = require("./loyer_langues.js");
+LANGUES.forEach(function (l) { OUTILS_LANGUES[l].lettres = LETTRES_LANGUES[l].ui; OUTILS_LANGUES[l].echeances = ECHEANCES_LANGUES[l].ui; OUTILS_LANGUES[l].loyer = LOYER_LANGUES[l].ui; });
 // Les lettres ont une empreinte à elles seules : ce qui se lit autour, et la lettre à trous.
 function empreinteLettres() { return court(w.LETTRES.liste.map(function (x) { return [x.titre, x.court, x.quand, x.a, x.regles, x.envoi, x.champs, w.LETTRES.papier(x, {}), String(x.delai)]; })); }
 function empreinteEcheances() { return court([w.ECHEANCES.evenements, w.ECHEANCES.regles.map(function (r) { return [r.id, r.e, r.si, String(r.t), r.quand, r.n, String(r.d || r.an)]; })]); }
@@ -87,12 +87,13 @@ if (process.argv.indexOf("--relu-echeances") !== -1) {
   RELUES.echeances = empreinteEcheances(); fs.writeFileSync(path.join(RACINE, EMPREINTES), JSON.stringify(RELUES, null, 1) + "\n");
   console.log("Échéances relues dans les autres langues."); process.exit(0);
 }
+function empreinteLoyer() { return court([LOYER_FR, w.LOYER.phrases]); }
 if (process.argv.indexOf("--relu-lettres") !== -1) {
   RELUES.lettres = empreinteLettres(); fs.writeFileSync(path.join(RACINE, EMPREINTES), JSON.stringify(RELUES, null, 1) + "\n");
   console.log("Lettres relues dans les autres langues."); process.exit(0);
 }
 function versionsOutil(quoi) {
-  var o = { fr: { salaire: "salaire-net/", communes: "communes/loyers-et-trajets.html", questions: "questions/", lettres: "lettres/", echeances: "echeances/" }[quoi] };
+  var o = { fr: { salaire: "salaire-net/", communes: "communes/loyers-et-trajets.html", questions: "questions/", lettres: "lettres/", echeances: "echeances/", loyer: "loyer-maximal/" }[quoi] };
   LANGUES.forEach(function (l) { o[l] = l + "/" + OUTILS_LANGUES[l][quoi].fichier + ".html"; });
   return o;
 }
@@ -461,7 +462,7 @@ function outilsDe(l) {
   return OUTILS_TRAD.map(function (u, i) {
     var x = LG[l].liens[i], o = [OUTILS_LANGUES[l].salaire, OUTILS_LANGUES[l].communes][i];
     return { u: o ? o.fichier + ".html" : u, la: o ? "" : ' hreflang="fr"', t: x[0] + (o ? "" : " (" + LG[l].source.fr + ")"), d: x[1] };
-  }).concat(["lettres", "echeances"].map(function (q) { var o = OUTILS_LANGUES[l][q]; return { u: o.fichier + ".html", la: "", t: o.h1, d: o.court }; }));
+  }).concat(["lettres", "echeances", "loyer"].map(function (q) { var o = OUTILS_LANGUES[l][q]; return { u: o.fichier + ".html", la: "", t: o.h1, d: o.court }; }));
 }
 function outilsTrad(l) { return "<h2>" + LG[l].outils + "</h2>" + outilsDe(l).map(function (o) { return '<a href="' + o.u + '"' + o.la + ">" + o.t + '</a><p class="hint">' + o.d + "</p>"; }).join("\n"); }
 // ---------- Les deux tableaux, dans les autres langues ----------
@@ -608,7 +609,8 @@ function outilsGuide(l) {
   return [["salaire", r, O.salaire.hypotheses], ["communes", O.communes.chapo, O.communes.notes(rangsCommunes().filter(function (x) { return x.v[0] != null; }).length)]].map(function (x) {
     var o = O[x[0]]; return { f: o.fichier, t: o.h1, m: o.mots, r: x[1], k: x[2], c: [], q: [[o.question, x[1]]] };
   }).concat([{ f: O.lettres.fichier, t: O.lettres.h1, m: O.lettres.mots, r: O.lettres.chapo, k: w.LETTRES.liste.map(function (x) { return LETTRES_LANGUES[l].l[x.id].t; }), c: [], q: [[O.lettres.question, O.lettres.chapo]] },
-    { f: O.echeances.fichier, t: O.echeances.h1, m: O.echeances.mots, r: O.echeances.chapo, k: ["commune", "voiture", "conge", "declarer", "chomage"].map(function (i) { var r = ECHEANCES_LANGUES[l].r[i]; return r[0] + ": " + r[1]; }), c: [], q: [[O.echeances.question, O.echeances.chapo]] }]);
+    { f: O.echeances.fichier, t: O.echeances.h1, m: O.echeances.mots, r: O.echeances.chapo, k: ["commune", "voiture", "conge", "declarer", "chomage"].map(function (i) { var r = ECHEANCES_LANGUES[l].r[i]; return r[0] + ": " + r[1]; }), c: [], q: [[O.echeances.question, O.echeances.chapo]] },
+    { f: O.loyer.fichier, t: O.loyer.h1, m: O.loyer.mots, r: O.loyer.chapo, k: LOYER_LANGUES[l].x.regles.slice(0, 1).concat(LOYER_LANGUES[l].x.exemple).map(function (t) { return t.replace(/<[^>]+>/g, ""); }), c: [], q: [[O.loyer.question, O.loyer.chapo]] }]);
 }
 function guideTrad(l) {
   var T = TRAD[l];
@@ -760,6 +762,21 @@ function echeancesTrad(l) {
 
 // ---------- Le loyer maximal ----------
 // Le calcul est dans app/loyer.js. Sans script, la page donne la règle et un exemple.
+// Le texte sous le calcul : à part, pour que les autres langues se comparent à lui.
+var LOYER_FR = {
+  regles: ["Le loyer d'une année ne dépasse pas <b>5 % du capital investi</b> : le prix du logement et du terrain, plus les travaux d'amélioration.",
+    "Ce capital est <b>réévalué</b> avec un tableau officiel, pour suivre l'inflation.",
+    "Il <b>baisse de 2 % tous les deux ans</b> quand le logement a plus de quinze ans, sauf pour le terrain et sauf si le propriétaire prouve des frais d'entretien.",
+    "Pour un logement acheté, le prix écrit dans l'acte et les frais servent de départ, à la date de l'achat.",
+    "Les <b>meubles</b> se paient à part : au plus 1,5 % par mois du total des factures de moins de dix ans.",
+    "En colocation, la somme des loyers respecte le même plafond."],
+  exemple: "Une maison construite en 1970 pour 50 000 euros, sans travaux depuis. Avec le coefficient 5,95, elle vaut 297 500 euros. L'usure retire 40 % hors terrain, soit 95 200 euros. Il reste 202 300 euros : le loyer ne peut pas dépasser 843 euros par mois.",
+  inconnu: "C'est le cas de la plupart des locataires. Demandez-le : la preuve du capital investi est à la charge du propriétaire. S'il n'a pas les pièces et que vous n'êtes pas d'accord, un expert assermenté peut évaluer le logement, et la commission des loyers peut trancher.",
+  hors: "Ces règles ne valent pas pour une résidence secondaire, une chambre d'hôtel, ni pour un logement locatif abordable, qui a son propre calcul. Ce résultat est une estimation, pas un avis juridique."
+};
+function texteLoyer(U, x) {
+  return '<div class="lm-texte"><h2>' + U.regle + "</h2><ul>" + x.regles.map(function (r) { return "<li>" + r + "</li>"; }).join("") + "</ul><h2>" + U.exemple + "</h2><p>" + x.exemple + "</p><h2>" + U.inconnu + "</h2><p>" + x.inconnu + "</p><p>" + x.hors + "</p>";
+}
 function pageLoyer() {
   var titre = "Mon loyer dépasse-t-il le plafond légal ?", L = "https://logement.public.lu/";
   var desc = "Au Luxembourg, un loyer ne peut pas dépasser 5 % du capital investi par an. Calculez le plafond de votre logement et sachez comment contester.";
@@ -775,15 +792,30 @@ function pageLoyer() {
     '<div class="duo">' + champ("travaux", "Travaux d'amélioration", "") + champ("travauxAn", "Année", "") + champ("entretien", "Entretien et réparations", "") + champ("entretienAn", "Année", "") +
     champ("supplement", "Supplément meubles payé par mois", "") + champ("meubles", "Factures des meubles", "De moins de dix ans.") + "</div></details>" +
     '<p class="hint">Vos montants restent sur cet appareil, sans compte à créer. <button type="button" class="lm-vider">Tout effacer</button></p></form><section class="lm-res" aria-label="Résultat" aria-live="polite"></section></div>\n' +
-    '<div class="lm-texte"><h2>La règle, en clair</h2><ul><li>Le loyer d\'une année ne dépasse pas <b>5 % du capital investi</b> : le prix du logement et du terrain, plus les travaux d\'amélioration.</li><li>Ce capital est <b>réévalué</b> avec un tableau officiel, pour suivre l\'inflation.</li><li>Il <b>baisse de 2 % tous les deux ans</b> quand le logement a plus de quinze ans, sauf pour le terrain et sauf si le propriétaire prouve des frais d\'entretien.</li><li>Pour un logement acheté, le prix écrit dans l\'acte et les frais servent de départ, à la date de l\'achat.</li><li>Les <b>meubles</b> se paient à part : au plus 1,5 % par mois du total des factures de moins de dix ans.</li><li>En colocation, la somme des loyers respecte le même plafond.</li></ul>' +
-    '<h2>Un exemple</h2><p>Une maison construite en 1970 pour 50 000 euros, sans travaux depuis. Avec le coefficient 5,95, elle vaut 297 500 euros. L\'usure retire 40 % hors terrain, soit 95 200 euros. Il reste 202 300 euros : le loyer ne peut pas dépasser 843 euros par mois.</p>' +
-    "<h2>Quand on ne connaît pas le prix</h2><p>C'est le cas de la plupart des locataires. Demandez-le : la preuve du capital investi est à la charge du propriétaire. S'il n'a pas les pièces et que vous n'êtes pas d'accord, un expert assermenté peut évaluer le logement, et la commission des loyers peut trancher.</p>" +
-    "<p>Ces règles ne valent pas pour une résidence secondaire, une chambre d'hôtel, ni pour un logement locatif abordable, qui a son propre calcul. Ce résultat est une estimation, pas un avis juridique.</p>" +
+    texteLoyer({ regle: "La règle, en clair", exemple: "Un exemple", inconnu: "Quand on ne connaît pas le prix" }, LOYER_FR) +
     '<h2>Sources</h2><p>' + [[L + "fr/locataire/bail-loyer.html", "Ministère du Logement, bail à loyer et calculatrice officielle"], [L + "dam-assets/documents/legislation/lois/bl-loi-modifiee-du-21-09-2006.pdf", "Loi modifiée du 21 septembre 2006, article 3"], [L + "dam-assets/documents/publications/bail/Brochure-capital-investi-Calcul-du-plafond-legal-du-loyer.pdf", "Brochure, comment déterminer le capital investi"]].map(function (s) { return lien(s[0], s[1]); }).join("<br>") + '</p><p class="hint">Pages lues le 27 décembre 2026.</p>' +
-    '<p><a href="../fiches/bail.html">Fiche : louer un logement</a></p></div>\n</main>\n<script src="../app/loyer.js?v=1"></script>\n';
+    '<p><a href="../fiches/bail.html">Fiche : louer un logement</a></p></div>\n</main>\n<script src="../app/loyer.js?v=2"></script>\n';
   return { fichier: "loyer-maximal/index.html", corps: corps, rendre: function () {
-    return tete({ titre: "Loyer maximal au Luxembourg : calculer le plafond légal de 5 %", desc: desc, url: SITE + "loyer-maximal/", type: "website", css: "loyer.css?v=1", ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Loyer maximal", "loyer-maximal/"]])] } }) + corps + PIED;
+    return tete({ titre: "Loyer maximal au Luxembourg : calculer le plafond légal de 5 %", desc: desc, url: SITE + "loyer-maximal/", type: "website", css: "loyer.css?v=1", langues: versionsOutil("loyer"), ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Loyer maximal", "loyer-maximal/"]])] } }) + corps + PIED;
   } };
+}
+
+function loyerTrad(l) {
+  var X = LOYER_LANGUES[l], U = X.ui, C = X.ch, x = X.x, G = "https://logement.public.lu/", fr = LG[l].source.fr, f = TRAD[l].bail;
+  if (process.argv.indexOf("--relu-loyer") !== -1) { RELUES.loyer = empreinteLoyer(); fs.writeFileSync(path.join(RACINE, EMPREINTES), JSON.stringify(RELUES, null, 1) + "\n"); }
+  if (RELUES.loyer !== empreinteLoyer()) perimees.push(l + "/loyer (puis --relu-loyer)");
+  if (Object.keys(w.LOYER.phrases).join() !== Object.keys(X.T).join() || x.regles.length !== LOYER_FR.regles.length) throw new Error(l + "/loyer : phrases manquantes ou en désordre");
+  ["regles", "exemple", "inconnu", "hors"].forEach(function (k) { memesNombres(l + "/loyer/" + k, [].concat(LOYER_FR[k]), [].concat(x[k])); });
+  function champ(k, ex) {
+    var c = C[k], p = c[2] || (ex && U.ex + " " + (/^\d{4}$/.test(ex) || l === "pt" ? ex : ex.replace(" ", l === "en" ? "," : ".")));
+    return "<label>" + c[0] + (c[1] ? " <small>" + c[1] + "</small>" : "") + '<input name="' + k + '" inputmode="decimal" autocomplete="off"' + (p ? ' placeholder="' + p + '"' : "") + "></label>";
+  }
+  var corps = debutOutil(l, U.h1, "../loyer-maximal/") + '<p class="chapo">' + U.chapo + '</p>\n<div id="lm" hidden><form aria-label="' + esc(U.votre) + '">' + champ("loyer", "1 800") + champ("prix", "450 000") +
+    '<div class="duo">' + champ("construction", "1998") + champ("achat") + "</div><details><summary>" + U.details + "</summary>" + champ("terrain") + '<div class="duo">' + ["travaux", "travauxAn", "entretien", "entretienAn", "supplement", "meubles"].map(function (k) { return champ(k); }).join("") + "</div></details>" +
+    '<p class="hint">' + U.garde + ' <button type="button" class="lm-vider">' + U.effacer + '</button></p></form><section class="lm-res" aria-label="' + esc(U.resultat) + '" aria-live="polite"></section></div>\n' + texteLoyer(U, x) +
+    "<h2>" + U.sources + "</h2><p>" + [[G + "fr/locataire/bail-loyer.html", "Ministère du Logement, bail à loyer et calculatrice officielle"], [G + "dam-assets/documents/legislation/lois/bl-loi-modifiee-du-21-09-2006.pdf", "Loi modifiée du 21 septembre 2006, article 3"], [G + "dam-assets/documents/publications/bail/Brochure-capital-investi-Calcul-du-plafond-legal-du-loyer.pdf", "Brochure, comment déterminer le capital investi"]].map(function (s) { return lien(s[0], s[1] + " (" + fr + ")").replace("<a ", '<a hreflang="fr" '); }).join("<br>") +
+    '</p><p><a href="' + f.fichier + '.html">' + U.guide + ": " + esc(f.titre) + '</a></p></div>\n</main>\n<script type="application/json" id="lm-l">' + JSON.stringify({ T: X.T, lettre: LETTRES_LANGUES[l].ui.fichier + ".html#contester-loyer" }).replace(/</g, "\\u003c") + '</script>\n<script src="../app/loyer.js?v=2"></script>\n';
+  return pageOutil(l, "loyer", U.titre, U.desc, corps, "../loyer-maximal/loyer.css?v=1");
 }
 
 // ---------- Les lois ----------
@@ -1071,7 +1103,7 @@ function ecrire(f, s) {
   fs.writeFileSync(path.join(RACINE, f), s);
 }
 var plan = [["", null], ["prevoyance/", null], ["immatriculation/", null]];
-var pages = [sommaire()].concat(KB.fiches.map(fiche), [salaires(), sommaireCommunes(), tableauCommunes()], PORTRAITS.communes.map(commune), [pageLettres(), pageEcheances(), pageLoyer(), pageLois(), pageComparaison(), pageConventions(), pageActualites(), pageFrontaliers(), pageQuestions(), pageTravail(), pageRestaurants(), pageEcoles(), pageSources()], [].concat.apply([], LANGUES.map(function (l) { return [sommaireTrad(l), questionsTrad(l), salaireTrad(l), communesTrad(l), lettresTrad(l), echeancesTrad(l)].concat(Object.keys(TRAD[l]).map(function (id) { return ficheTrad(l, id); })); })));
+var pages = [sommaire()].concat(KB.fiches.map(fiche), [salaires(), sommaireCommunes(), tableauCommunes()], PORTRAITS.communes.map(commune), [pageLettres(), pageEcheances(), pageLoyer(), pageLois(), pageComparaison(), pageConventions(), pageActualites(), pageFrontaliers(), pageQuestions(), pageTravail(), pageRestaurants(), pageEcoles(), pageSources()], [].concat.apply([], LANGUES.map(function (l) { return [sommaireTrad(l), questionsTrad(l), salaireTrad(l), communesTrad(l), lettresTrad(l), echeancesTrad(l), loyerTrad(l)].concat(Object.keys(TRAD[l]).map(function (id) { return ficheTrad(l, id); })); })));
 pages.forEach(function (p) {
   var adr = p.fichier.replace(/index\.html$/, ""), meme = existant(p.fichier).indexOf(p.corps) !== -1;
   var date = (meme && dateDe(SITE + adr)) || jour;
