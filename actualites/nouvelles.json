@@ -28,6 +28,34 @@
   ]
  },
  {
+  "id": "obligation-logement-2027",
+  "date": "2026-12-29",
+  "fin": "2027-01-31",
+  "theme": "Argent",
+  "titre": "L'État emprunte aux particuliers en janvier 2027",
+  "resume": "L'emprunt de 250 millions d'euros paiera des logements abordables. Il dure trois ans, et les intérêts ne sont pas imposés pour les résidents.",
+  "change": "Celui de janvier 2026 est parti en moins d'une journée. Si cela vous intéresse, demandez dès maintenant à votre banque la date et le taux.",
+  "source": [
+   "Chambre des députés, les « Housing Bonds » se précisent",
+   "https://www.chd.lu/en/node/3970"
+  ],
+  "fiche": "banque"
+ },
+ {
+  "id": "sport-ordonnance-2027",
+  "date": "2026-12-16",
+  "theme": "Santé",
+  "etat": "Publié",
+  "titre": "Le médecin pourra prescrire du sport en 2027",
+  "resume": "L'assurance maladie prend en charge une consultation pour prescrire une activité physique, du 1er janvier au 31 décembre 2027. Elle vise les adultes peu actifs avec un cancer, une maladie du cœur ou un diabète de type 2 stabilisé.",
+  "change": "Une seule fois par patient, chez un médecin formé pour cela. Demandez à votre généraliste s'il l'est, ou qui l'est près de chez vous.",
+  "source": [
+   "Règlement grand-ducal du 15 décembre 2026",
+   "https://legilux.public.lu/eli/etat/leg/rgd/2026/12/15/a634/jo"
+  ],
+  "fiche": "sante_pratique"
+ },
+ {
   "id": "geoportail",
   "date": "2026-12-23",
   "theme": "Services publics",
@@ -125,7 +153,7 @@
   "date": "2026-12-17",
   "une": true,
   "theme": "Argent",
-  "etat": "Voté",
+  "etat": "Publié",
   "titre": "Électricité, gaz, mazout : les aides continuent en 2027",
   "resume": "Toute l'année 2027, l'État garde 4 centimes par kWh d'électricité sous 25 000 kWh par an, 15 centimes par mètre cube de gaz et 15 centimes par litre de mazout.",
   "change": "Ces montants réduisent le prix lui-même, et le communiqué ne mentionne aucune démarche. À la pompe, la réduction de 5 centimes par litre dure jusqu'à fin février 2027.",

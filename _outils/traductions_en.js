@@ -106,11 +106,12 @@ module.exports = {
     aRetenir: ["A foreign SEPA IBAN cannot be refused for your salary.", "In practice you need a local account for the rental guarantee.", "Open the account before you sign a lease."],
     faq: [["I was scammed online, what should I do?", "Quickly, block your card: 49 10 10, then call your bank. Change your passwords. If someone had access to your computer, disconnect it from the internet and remove the software they made you install. Keep the messages, the numbers and the website address, and file a complaint with the police, even for a small amount."],
       ["I signed a consumer loan, can I change my mind?", "Yes, within 14 days, without giving a reason. Write by registered post to keep proof, and pay back the money received. After that, you can still repay early, in full or in part. Before you sign, compare the all-inclusive annual rate of several banks."],
+      ["Can I lend money to the Luxembourg State?", "Yes, by buying a government bond for private savers. The next one pays for affordable housing: 250 million euros, to subscribe in January 2027. It lasts 3 years, and a resident pays no tax on the interest. The rate had not been published when we wrote this answer. The 2026 bond paid 2.25% a year, from 1,000 euros, and it all went in less than a day. Ask your bank now whether it offers the bond, and on what date."],
       ["Can I receive my salary in a foreign bank account?", "Yes, an IBAN from the SEPA area cannot be refused for a salary or for rent. In practice, two things still push people to open a local account: the rental guarantee, which foreign banks generally do not issue, and LuxTrust, which Luxembourg banks often include for their customers."],
       ["What do I need to open a bank account?", "An identity document, proof of address and, most of the time, your employment contract. Compare price lists before you choose: account fees, cards and transfers vary widely from one bank to another."],
       ["Do I have to have a Luxembourg bank account?", "Not by law: a European IBAN is enough for salary and rent. In practice, a local account is still needed to issue a rental guarantee, and it often makes LuxTrust free."]],
-    sources: ["Guichet.lu, consumer credit", "Police, victim of a scam", "luxembourg.public.lu, living in Luxembourg"],
-    empreinte: "7e67b8cbcfb4"
+    sources: ["Government, 2026 bond sold in less than a day", "Government, State bond of January 2026", "Law of 8 December 2026, tax-free interest", "Parliament, the coming bond for housing", "Guichet.lu, consumer credit", "Police, victim of a scam", "luxembourg.public.lu, living in Luxembourg"],
+    empreinte: "1ff57bd5deff"
   },
   recherche_logement: {
     fichier: "finding-a-home", titre: "Finding a home to rent", seo: "Finding a flat to rent in Luxembourg", theme: "Housing",
