@@ -5,7 +5,9 @@
    "Dans quel ordre faire les démarches en arrivant ?": "c3f69d966a99",
    "Je suis hébergé chez quelqu'un, puis-je me déclarer à la commune ?": "94bf11d33546",
    "Comment obtient-on le matricule ?": "2fcffce6b4e6",
-   "Dans quel délai faut-il se déclarer à la commune ?": "6e67a0a2860f"
+   "Dans quel délai faut-il se déclarer à la commune ?": "6e67a0a2860f",
+   "Les délais d'arrivée sont-ils les mêmes hors Union européenne ?": "960ab43d7cf0",
+   "La déclaration à la commune suffit-elle ?": "a91b0b50a340"
   },
   "matricule": {
    "corps": "c58c521b24ba",
@@ -148,7 +150,9 @@
    "Combien de temps faut-il pour obtenir un titre de séjour ?": "5747ec8dbb76",
    "Quand renouveler mon titre de séjour ?": "7cf45626e909",
    "Puis-je changer d'employeur avec un titre de séjour ?": "327f6ca10b5f",
-   "Qu'est-ce que la carte bleue européenne ?": "6d01e3d39398"
+   "Qu'est-ce que la carte bleue européenne ?": "6d01e3d39398",
+   "Peut-on immigrer au Luxembourg sans contrat de travail ?": "3d7c72babda4",
+   "Quels examens médicaux pour obtenir mon titre de séjour ?": "0b1d3465943c"
   },
   "maladie": {
    "corps": "d1f9901755e6",
@@ -170,7 +174,9 @@
    "Puis-je travailler au Luxembourg et habiter en France, en Belgique ou en Allemagne ?": "04fa971f2dcc",
    "Combien de jours de télétravail un frontalier peut-il faire ?": "b3e189da5769",
    "Je suis marié et j'habite hors du Luxembourg, quelle est ma classe d'impôt ?": "1c06b820d9e2",
-   "Je travaille au Luxembourg et mon conjoint dans notre pays : comment sommes-nous imposés ?": "3223201fc4d1"
+   "Je travaille au Luxembourg et mon conjoint dans notre pays : comment sommes-nous imposés ?": "3223201fc4d1",
+   "Combien de cigarettes et d'alcool puis-je rapporter du Luxembourg ?": "70b1a0635364",
+   "Je travaille au Luxembourg, puis-je accoucher dans mon pays ?": "54730905ac64"
   },
   "assurance_sante": {
    "corps": "287bd67535c9",
@@ -320,7 +326,10 @@
    "Qui paie l'impôt foncier, le locataire ou le propriétaire ?": "c9f3a236335f",
    "Prêt à taux fixe ou à taux variable ?": "c54f1356a651",
    "Puis-je rembourser mon prêt immobilier plus tôt ?": "6585c14fa075",
-   "Puis-je louer mon logement sur Airbnb ?": "519da7b270b6"
+   "Puis-je louer mon logement sur Airbnb ?": "519da7b270b6",
+   "Le syndic de mon immeuble ne fait rien, que faire ?": "15c9afc5aa52",
+   "Comment sont partagées les charges de copropriété ?": "f8a2ec963cd6",
+   "La TVA sur un logement neuf est-elle toujours de 3 % ?": "9d4da8b3db72"
   },
   "vehicule": {
    "corps": "f6cb06fe922b",
@@ -328,7 +337,9 @@
    "Comment vendre ma voiture au Luxembourg ?": "2225ed0233c1",
    "Où recharger ma voiture électrique en ville ?": "a17e8c960cc4",
    "L'État aide-t-il à louer une voiture électrique ?": "6ab65d0be433",
-   "Faut-il repasser le contrôle technique en arrivant au Luxembourg ?": "4ef71a3dd625"
+   "Faut-il repasser le contrôle technique en arrivant au Luxembourg ?": "4ef71a3dd625",
+   "Faut-il une vignette pour rouler en Allemagne ?": "91fa05d90930",
+   "Ma vieille voiture part à la casse, que faire ?": "a51c99244f7d"
   },
   "demenager": {
    "corps": "abb2cdcfee58",
@@ -352,7 +363,8 @@
    "Existe-t-il un statut de micro-entrepreneur au Luxembourg ?": "768e75b7d06f",
    "Combien coûtent les cotisations sociales quand on est indépendant ?": "4f0adb52caca",
    "Comment un indépendant paie-t-il ses impôts ?": "192807a5a4de",
-   "Comment ouvrir un restaurant ou un café ?": "474cab035200"
+   "Comment ouvrir un restaurant ou un café ?": "474cab035200",
+   "Peut-on exercer une activité indépendante en plus d'un emploi salarié ?": "16d433df8b96"
   },
   "etudes": {
    "corps": "0653a7f266e7",
@@ -363,7 +375,10 @@
    "Quel est le salaire d'un job d'été ?": "775e45530a32",
    "Combien touche un étudiant avec l'aide de l'État luxembourgeois ?": "0924f4382cfe",
    "Mon enfant a-t-il droit à la bourse luxembourgeoise si je suis frontalier ?": "b90d8e8a9fd4",
-   "Quelle est la date limite pour demander la bourse d'études (AideFi) ?": "0f3b89754d3a"
+   "Quelle est la date limite pour demander la bourse d'études (AideFi) ?": "0f3b89754d3a",
+   "Comment obtenir un visa pour étudier au Luxembourg ?": "8ba17eafcd40",
+   "Un étudiant qui travaille garde-t-il son aide financière ?": "0840d238a6d8",
+   "Combien coûtent les frais d'inscription à l'université ?": "31afcd9f8e66"
   },
   "couple": {
    "corps": "0999c69841b4",
@@ -373,7 +388,8 @@
    "Comment faire venir mes parents au Luxembourg ?": "a016633c5134",
    "Change-t-on de nom après le mariage ?": "d001f1821342",
    "Peut-on se marier seulement à l'église ?": "9940f2063e44",
-   "Combien de temps à l'avance faut-il déposer un dossier de mariage à la commune ?": "580338fb678c"
+   "Combien de temps à l'avance faut-il déposer un dossier de mariage à la commune ?": "580338fb678c",
+   "On vient de se pacser, est-ce qu'on passe tout de suite en classe 2 ?": "c336770f67b5"
   },
   "emploi": {
    "corps": "8a7fa8a01ee4",
@@ -395,7 +411,8 @@
    "Combien de jours de congé pour un décès ?": "03fe29dfe8b6",
    "Qui aide à payer un enterrement ?": "f02728cfd78c",
    "Mes enfants paieront-ils un impôt sur mon héritage ?": "e74f48212ffe",
-   "Comment faire un testament ?": "ac059e4bb53c"
+   "Comment faire un testament ?": "ac059e4bb53c",
+   "Une donation, combien ça coûte et qui s'en occupe ?": "f0ebe9d35389"
   },
   "handicap": {
    "corps": "b4e74b802751",
@@ -413,7 +430,8 @@
    "Puis-je apprendre le luxembourgeois pendant mes heures de travail ?": "410d54ee1b3f",
    "Comment rencontrer du monde au Luxembourg ?": "530ebbf162f1",
    "Où prendre des cours de français ou d'allemand ?": "b77244464e33",
-   "Le luxembourgeois est-il nécessaire pour travailler ?": "223215c46192"
+   "Le luxembourgeois est-il nécessaire pour travailler ?": "223215c46192",
+   "Existe-t-il des cours de luxembourgeois en groupe à Luxembourg-Ville ?": "732442ef2a15"
   },
   "vote": {
    "corps": "b0d23785a33a",
@@ -433,7 +451,8 @@
    "corps": "911fb5251bc3",
    "Faut-il une assurance pour louer un logement ?": "d2fdf10d7ac0",
    "On m'a volé mon vélo ou mon téléphone, que faire ?": "f70047f4b893",
-   "À quel moment souscrire l'assurance habitation ?": "9f800933b8eb"
+   "À quel moment souscrire l'assurance habitation ?": "9f800933b8eb",
+   "Comment comparer deux contrats d'assurance ?": "296175d87db6"
   },
   "assurance_auto": {
    "corps": "74af756afb39",
@@ -442,7 +461,8 @@
    "Quelles sont les limites de vitesse ?": "29821a9f31f3",
    "Combien d'alcool peut-on boire avant de conduire ?": "d6f3b412f55e",
    "Comment résilier mon assurance auto ou habitation ?": "c603015fd008",
-   "Quand faut-il changer ses pneus ?": "f7f8f907373c"
+   "Quand faut-il changer ses pneus ?": "f7f8f907373c",
+   "Faut-il un relevé d'information pour assurer sa voiture au Luxembourg ?": "498d4814c276"
   },
   "quitter": {
    "corps": "77c00c9ee5be",
@@ -460,7 +480,8 @@
    "Un autre pays me demande une apostille, où l'obtenir ?": "7edd2c51e1da",
    "Où faire une copie certifiée conforme ?": "62fc268ffa0c",
    "Comment faire un passeport ?": "bc82ab898134",
-   "Comment obtenir ou renouveler une carte d'identité ?": "cd0f0bf72f1c"
+   "Comment obtenir ou renouveler une carte d'identité ?": "cd0f0bf72f1c",
+   "Peut-on changer de nom ou de prénom ?": "4f7b3f413572"
   },
   "administration": {
    "corps": "2fcedf1de262",
@@ -482,7 +503,8 @@
    "Mon animal est malade la nuit ou le dimanche, où aller ?": "b97476049067",
    "Mon chien ou mon chat vient d'un pays hors de l'Union européenne, que faut-il ?": "dc10805ad315",
    "J'ai trouvé ou perdu un chat ou un chien, que faire ?": "77b3e564a752",
-   "Mon chien doit-il être tenu en laisse au Luxembourg ?": "8093ab45174f"
+   "Mon chien doit-il être tenu en laisse au Luxembourg ?": "8093ab45174f",
+   "Combien coûte la taxe sur les chiens ?": "2803e3b10731"
   },
   "dechets": {
    "corps": "07744034348e",
@@ -531,7 +553,9 @@
    "Dans quel ordre faire les démarches en arrivant ?": "c3f69d966a99",
    "Je suis hébergé chez quelqu'un, puis-je me déclarer à la commune ?": "94bf11d33546",
    "Comment obtient-on le matricule ?": "2fcffce6b4e6",
-   "Dans quel délai faut-il se déclarer à la commune ?": "6e67a0a2860f"
+   "Dans quel délai faut-il se déclarer à la commune ?": "6e67a0a2860f",
+   "Les délais d'arrivée sont-ils les mêmes hors Union européenne ?": "960ab43d7cf0",
+   "La déclaration à la commune suffit-elle ?": "a91b0b50a340"
   },
   "matricule": {
    "corps": "c58c521b24ba",
@@ -679,7 +703,8 @@
    "Où un frontalier paie-t-il ses impôts ?": "ed048d117cd3",
    "Puis-je travailler au Luxembourg et habiter en France, en Belgique ou en Allemagne ?": "04fa971f2dcc",
    "Je suis marié et j'habite hors du Luxembourg, quelle est ma classe d'impôt ?": "1c06b820d9e2",
-   "Je travaille au Luxembourg et mon conjoint dans notre pays : comment sommes-nous imposés ?": "3223201fc4d1"
+   "Je travaille au Luxembourg et mon conjoint dans notre pays : comment sommes-nous imposés ?": "3223201fc4d1",
+   "Je travaille au Luxembourg, puis-je accoucher dans mon pays ?": "54730905ac64"
   },
   "assurance_sante": {
    "corps": "287bd67535c9",
@@ -825,7 +850,10 @@
    "C'est quoi le Bëllegen Akt ?": "d887c3816a15",
    "Qui paie l'impôt foncier, le locataire ou le propriétaire ?": "c9f3a236335f",
    "Prêt à taux fixe ou à taux variable ?": "c54f1356a651",
-   "Puis-je louer mon logement sur Airbnb ?": "519da7b270b6"
+   "Puis-je louer mon logement sur Airbnb ?": "519da7b270b6",
+   "Le syndic de mon immeuble ne fait rien, que faire ?": "15c9afc5aa52",
+   "Comment sont partagées les charges de copropriété ?": "f8a2ec963cd6",
+   "La TVA sur un logement neuf est-elle toujours de 3 % ?": "9d4da8b3db72"
   },
   "vehicule": {
    "corps": "f6cb06fe922b",
@@ -833,7 +861,9 @@
    "Faut-il repasser le contrôle technique en arrivant au Luxembourg ?": "4ef71a3dd625",
    "Comment vendre ma voiture au Luxembourg ?": "2225ed0233c1",
    "Où recharger ma voiture électrique en ville ?": "a17e8c960cc4",
-   "L'État aide-t-il à louer une voiture électrique ?": "6ab65d0be433"
+   "L'État aide-t-il à louer une voiture électrique ?": "6ab65d0be433",
+   "Faut-il une vignette pour rouler en Allemagne ?": "91fa05d90930",
+   "Ma vieille voiture part à la casse, que faire ?": "a51c99244f7d"
   },
   "demenager": {
    "corps": "abb2cdcfee58",
@@ -857,7 +887,8 @@
    "Existe-t-il un statut de micro-entrepreneur au Luxembourg ?": "768e75b7d06f",
    "Combien coûtent les cotisations sociales quand on est indépendant ?": "4f0adb52caca",
    "Comment un indépendant paie-t-il ses impôts ?": "192807a5a4de",
-   "Comment ouvrir un restaurant ou un café ?": "474cab035200"
+   "Comment ouvrir un restaurant ou un café ?": "474cab035200",
+   "Peut-on exercer une activité indépendante en plus d'un emploi salarié ?": "16d433df8b96"
   },
   "etudes": {
    "corps": "0653a7f266e7",
@@ -868,7 +899,10 @@
    "Quel est le salaire d'un job d'été ?": "775e45530a32",
    "Combien touche un étudiant avec l'aide de l'État luxembourgeois ?": "0924f4382cfe",
    "Mon enfant a-t-il droit à la bourse luxembourgeoise si je suis frontalier ?": "b90d8e8a9fd4",
-   "Quelle est la date limite pour demander la bourse d'études (AideFi) ?": "0f3b89754d3a"
+   "Quelle est la date limite pour demander la bourse d'études (AideFi) ?": "0f3b89754d3a",
+   "Comment obtenir un visa pour étudier au Luxembourg ?": "8ba17eafcd40",
+   "Un étudiant qui travaille garde-t-il son aide financière ?": "0840d238a6d8",
+   "Combien coûtent les frais d'inscription à l'université ?": "31afcd9f8e66"
   },
   "couple": {
    "corps": "0999c69841b4",
@@ -878,7 +912,8 @@
    "Comment faire venir mes parents au Luxembourg ?": "a016633c5134",
    "Change-t-on de nom après le mariage ?": "d001f1821342",
    "Peut-on se marier seulement à l'église ?": "9940f2063e44",
-   "Combien de temps à l'avance faut-il déposer un dossier de mariage à la commune ?": "580338fb678c"
+   "Combien de temps à l'avance faut-il déposer un dossier de mariage à la commune ?": "580338fb678c",
+   "On vient de se pacser, est-ce qu'on passe tout de suite en classe 2 ?": "c336770f67b5"
   },
   "emploi": {
    "corps": "8a7fa8a01ee4",
@@ -900,7 +935,8 @@
    "Combien de jours de congé pour un décès ?": "03fe29dfe8b6",
    "Qui aide à payer un enterrement ?": "f02728cfd78c",
    "Mes enfants paieront-ils un impôt sur mon héritage ?": "e74f48212ffe",
-   "Comment faire un testament ?": "ac059e4bb53c"
+   "Comment faire un testament ?": "ac059e4bb53c",
+   "Une donation, combien ça coûte et qui s'en occupe ?": "f0ebe9d35389"
   },
   "handicap": {
    "corps": "b4e74b802751",
@@ -918,7 +954,8 @@
    "Un adulte qui lit ou écrit mal peut-il prendre des cours gratuits ?": "fea658787df7",
    "Comment rencontrer du monde au Luxembourg ?": "530ebbf162f1",
    "Où prendre des cours de français ou d'allemand ?": "b77244464e33",
-   "Le luxembourgeois est-il nécessaire pour travailler ?": "223215c46192"
+   "Le luxembourgeois est-il nécessaire pour travailler ?": "223215c46192",
+   "Existe-t-il des cours de luxembourgeois en groupe à Luxembourg-Ville ?": "732442ef2a15"
   },
   "vote": {
    "corps": "b0d23785a33a",
@@ -938,7 +975,8 @@
    "corps": "911fb5251bc3",
    "Faut-il une assurance pour louer un logement ?": "d2fdf10d7ac0",
    "On m'a volé mon vélo ou mon téléphone, que faire ?": "f70047f4b893",
-   "À quel moment souscrire l'assurance habitation ?": "9f800933b8eb"
+   "À quel moment souscrire l'assurance habitation ?": "9f800933b8eb",
+   "Comment comparer deux contrats d'assurance ?": "296175d87db6"
   },
   "assurance_auto": {
    "corps": "74af756afb39",
@@ -947,7 +985,8 @@
    "Quelles sont les limites de vitesse ?": "29821a9f31f3",
    "Combien d'alcool peut-on boire avant de conduire ?": "d6f3b412f55e",
    "Comment résilier mon assurance auto ou habitation ?": "c603015fd008",
-   "Quand faut-il changer ses pneus ?": "f7f8f907373c"
+   "Quand faut-il changer ses pneus ?": "f7f8f907373c",
+   "Faut-il un relevé d'information pour assurer sa voiture au Luxembourg ?": "498d4814c276"
   },
   "quitter": {
    "corps": "77c00c9ee5be",
@@ -965,7 +1004,8 @@
    "Un autre pays me demande une apostille, où l'obtenir ?": "7edd2c51e1da",
    "Où faire une copie certifiée conforme ?": "62fc268ffa0c",
    "Comment faire un passeport ?": "bc82ab898134",
-   "Comment obtenir ou renouveler une carte d'identité ?": "cd0f0bf72f1c"
+   "Comment obtenir ou renouveler une carte d'identité ?": "cd0f0bf72f1c",
+   "Peut-on changer de nom ou de prénom ?": "4f7b3f413572"
   },
   "administration": {
    "corps": "2fcedf1de262",
@@ -987,7 +1027,8 @@
    "Mon animal est malade la nuit ou le dimanche, où aller ?": "b97476049067",
    "Mon chien ou mon chat vient d'un pays hors de l'Union européenne, que faut-il ?": "dc10805ad315",
    "J'ai trouvé ou perdu un chat ou un chien, que faire ?": "77b3e564a752",
-   "Mon chien doit-il être tenu en laisse au Luxembourg ?": "8093ab45174f"
+   "Mon chien doit-il être tenu en laisse au Luxembourg ?": "8093ab45174f",
+   "Combien coûte la taxe sur les chiens ?": "2803e3b10731"
   },
   "dechets": {
    "corps": "07744034348e",
@@ -1036,7 +1077,9 @@
    "Dans quel ordre faire les démarches en arrivant ?": "c3f69d966a99",
    "Je suis hébergé chez quelqu'un, puis-je me déclarer à la commune ?": "94bf11d33546",
    "Comment obtient-on le matricule ?": "2fcffce6b4e6",
-   "Dans quel délai faut-il se déclarer à la commune ?": "6e67a0a2860f"
+   "Dans quel délai faut-il se déclarer à la commune ?": "6e67a0a2860f",
+   "Les délais d'arrivée sont-ils les mêmes hors Union européenne ?": "960ab43d7cf0",
+   "La déclaration à la commune suffit-elle ?": "a91b0b50a340"
   },
   "matricule": {
    "corps": "c58c521b24ba",
@@ -1184,7 +1227,9 @@
    "Puis-je travailler au Luxembourg et habiter en France, en Belgique ou en Allemagne ?": "04fa971f2dcc",
    "Combien de jours de télétravail un frontalier peut-il faire ?": "b3e189da5769",
    "Je suis marié et j'habite hors du Luxembourg, quelle est ma classe d'impôt ?": "1c06b820d9e2",
-   "Je travaille au Luxembourg et mon conjoint dans notre pays : comment sommes-nous imposés ?": "3223201fc4d1"
+   "Je travaille au Luxembourg et mon conjoint dans notre pays : comment sommes-nous imposés ?": "3223201fc4d1",
+   "Combien de cigarettes et d'alcool puis-je rapporter du Luxembourg ?": "70b1a0635364",
+   "Je travaille au Luxembourg, puis-je accoucher dans mon pays ?": "54730905ac64"
   },
   "assurance_sante": {
    "corps": "287bd67535c9",
@@ -1331,7 +1376,10 @@
    "Qui paie l'impôt foncier, le locataire ou le propriétaire ?": "c9f3a236335f",
    "Prêt à taux fixe ou à taux variable ?": "c54f1356a651",
    "Puis-je rembourser mon prêt immobilier plus tôt ?": "6585c14fa075",
-   "Puis-je louer mon logement sur Airbnb ?": "519da7b270b6"
+   "Puis-je louer mon logement sur Airbnb ?": "519da7b270b6",
+   "Le syndic de mon immeuble ne fait rien, que faire ?": "15c9afc5aa52",
+   "Comment sont partagées les charges de copropriété ?": "f8a2ec963cd6",
+   "La TVA sur un logement neuf est-elle toujours de 3 % ?": "9d4da8b3db72"
   },
   "vehicule": {
    "corps": "f6cb06fe922b",
@@ -1339,7 +1387,9 @@
    "Comment vendre ma voiture au Luxembourg ?": "2225ed0233c1",
    "Où recharger ma voiture électrique en ville ?": "a17e8c960cc4",
    "L'État aide-t-il à louer une voiture électrique ?": "6ab65d0be433",
-   "Faut-il repasser le contrôle technique en arrivant au Luxembourg ?": "4ef71a3dd625"
+   "Faut-il repasser le contrôle technique en arrivant au Luxembourg ?": "4ef71a3dd625",
+   "Faut-il une vignette pour rouler en Allemagne ?": "91fa05d90930",
+   "Ma vieille voiture part à la casse, que faire ?": "a51c99244f7d"
   },
   "demenager": {
    "corps": "abb2cdcfee58",
@@ -1363,7 +1413,8 @@
    "Existe-t-il un statut de micro-entrepreneur au Luxembourg ?": "768e75b7d06f",
    "Combien coûtent les cotisations sociales quand on est indépendant ?": "4f0adb52caca",
    "Comment un indépendant paie-t-il ses impôts ?": "192807a5a4de",
-   "Comment ouvrir un restaurant ou un café ?": "474cab035200"
+   "Comment ouvrir un restaurant ou un café ?": "474cab035200",
+   "Peut-on exercer une activité indépendante en plus d'un emploi salarié ?": "16d433df8b96"
   },
   "etudes": {
    "corps": "0653a7f266e7",
@@ -1374,7 +1425,10 @@
    "Quel est le salaire d'un job d'été ?": "775e45530a32",
    "Combien touche un étudiant avec l'aide de l'État luxembourgeois ?": "0924f4382cfe",
    "Mon enfant a-t-il droit à la bourse luxembourgeoise si je suis frontalier ?": "b90d8e8a9fd4",
-   "Quelle est la date limite pour demander la bourse d'études (AideFi) ?": "0f3b89754d3a"
+   "Quelle est la date limite pour demander la bourse d'études (AideFi) ?": "0f3b89754d3a",
+   "Comment obtenir un visa pour étudier au Luxembourg ?": "8ba17eafcd40",
+   "Un étudiant qui travaille garde-t-il son aide financière ?": "0840d238a6d8",
+   "Combien coûtent les frais d'inscription à l'université ?": "31afcd9f8e66"
   },
   "couple": {
    "corps": "0999c69841b4",
@@ -1384,7 +1438,8 @@
    "Comment faire venir mes parents au Luxembourg ?": "a016633c5134",
    "Change-t-on de nom après le mariage ?": "d001f1821342",
    "Peut-on se marier seulement à l'église ?": "9940f2063e44",
-   "Combien de temps à l'avance faut-il déposer un dossier de mariage à la commune ?": "580338fb678c"
+   "Combien de temps à l'avance faut-il déposer un dossier de mariage à la commune ?": "580338fb678c",
+   "On vient de se pacser, est-ce qu'on passe tout de suite en classe 2 ?": "c336770f67b5"
   },
   "emploi": {
    "corps": "8a7fa8a01ee4",
@@ -1406,7 +1461,8 @@
    "Combien de jours de congé pour un décès ?": "03fe29dfe8b6",
    "Qui aide à payer un enterrement ?": "f02728cfd78c",
    "Mes enfants paieront-ils un impôt sur mon héritage ?": "e74f48212ffe",
-   "Comment faire un testament ?": "ac059e4bb53c"
+   "Comment faire un testament ?": "ac059e4bb53c",
+   "Une donation, combien ça coûte et qui s'en occupe ?": "f0ebe9d35389"
   },
   "handicap": {
    "corps": "b4e74b802751",
@@ -1424,7 +1480,8 @@
    "Un adulte qui lit ou écrit mal peut-il prendre des cours gratuits ?": "fea658787df7",
    "Comment rencontrer du monde au Luxembourg ?": "530ebbf162f1",
    "Où prendre des cours de français ou d'allemand ?": "b77244464e33",
-   "Le luxembourgeois est-il nécessaire pour travailler ?": "223215c46192"
+   "Le luxembourgeois est-il nécessaire pour travailler ?": "223215c46192",
+   "Existe-t-il des cours de luxembourgeois en groupe à Luxembourg-Ville ?": "732442ef2a15"
   },
   "vote": {
    "corps": "b0d23785a33a",
@@ -1444,7 +1501,8 @@
    "corps": "911fb5251bc3",
    "Faut-il une assurance pour louer un logement ?": "d2fdf10d7ac0",
    "On m'a volé mon vélo ou mon téléphone, que faire ?": "f70047f4b893",
-   "À quel moment souscrire l'assurance habitation ?": "9f800933b8eb"
+   "À quel moment souscrire l'assurance habitation ?": "9f800933b8eb",
+   "Comment comparer deux contrats d'assurance ?": "296175d87db6"
   },
   "assurance_auto": {
    "corps": "74af756afb39",
@@ -1453,7 +1511,8 @@
    "Quelles sont les limites de vitesse ?": "29821a9f31f3",
    "Combien d'alcool peut-on boire avant de conduire ?": "d6f3b412f55e",
    "Comment résilier mon assurance auto ou habitation ?": "c603015fd008",
-   "Quand faut-il changer ses pneus ?": "f7f8f907373c"
+   "Quand faut-il changer ses pneus ?": "f7f8f907373c",
+   "Faut-il un relevé d'information pour assurer sa voiture au Luxembourg ?": "498d4814c276"
   },
   "quitter": {
    "corps": "77c00c9ee5be",
@@ -1471,7 +1530,8 @@
    "Un autre pays me demande une apostille, où l'obtenir ?": "7edd2c51e1da",
    "Où faire une copie certifiée conforme ?": "62fc268ffa0c",
    "Comment faire un passeport ?": "bc82ab898134",
-   "Comment obtenir ou renouveler une carte d'identité ?": "cd0f0bf72f1c"
+   "Comment obtenir ou renouveler une carte d'identité ?": "cd0f0bf72f1c",
+   "Peut-on changer de nom ou de prénom ?": "4f7b3f413572"
   },
   "administration": {
    "corps": "2fcedf1de262",
@@ -1493,7 +1553,8 @@
    "Mon animal est malade la nuit ou le dimanche, où aller ?": "b97476049067",
    "Mon chien ou mon chat vient d'un pays hors de l'Union européenne, que faut-il ?": "dc10805ad315",
    "J'ai trouvé ou perdu un chat ou un chien, que faire ?": "77b3e564a752",
-   "Mon chien doit-il être tenu en laisse au Luxembourg ?": "8093ab45174f"
+   "Mon chien doit-il être tenu en laisse au Luxembourg ?": "8093ab45174f",
+   "Combien coûte la taxe sur les chiens ?": "2803e3b10731"
   },
   "dechets": {
    "corps": "07744034348e",
@@ -1542,7 +1603,9 @@
    "Dans quel ordre faire les démarches en arrivant ?": "c3f69d966a99",
    "Je suis hébergé chez quelqu'un, puis-je me déclarer à la commune ?": "94bf11d33546",
    "Comment obtient-on le matricule ?": "2fcffce6b4e6",
-   "Dans quel délai faut-il se déclarer à la commune ?": "6e67a0a2860f"
+   "Dans quel délai faut-il se déclarer à la commune ?": "6e67a0a2860f",
+   "Les délais d'arrivée sont-ils les mêmes hors Union européenne ?": "960ab43d7cf0",
+   "La déclaration à la commune suffit-elle ?": "a91b0b50a340"
   },
   "matricule": {
    "corps": "c58c521b24ba",
@@ -1665,7 +1728,9 @@
    "Comment vendre ma voiture au Luxembourg ?": "2225ed0233c1",
    "Où recharger ma voiture électrique en ville ?": "a17e8c960cc4",
    "L'État aide-t-il à louer une voiture électrique ?": "6ab65d0be433",
-   "Faut-il repasser le contrôle technique en arrivant au Luxembourg ?": "4ef71a3dd625"
+   "Faut-il repasser le contrôle technique en arrivant au Luxembourg ?": "4ef71a3dd625",
+   "Faut-il une vignette pour rouler en Allemagne ?": "91fa05d90930",
+   "Ma vieille voiture part à la casse, que faire ?": "a51c99244f7d"
   },
   "permis": {
    "corps": "3964c9b3c54c",
@@ -1712,7 +1777,9 @@
    "Combien de temps faut-il pour obtenir un titre de séjour ?": "5747ec8dbb76",
    "Quand renouveler mon titre de séjour ?": "7cf45626e909",
    "Puis-je changer d'employeur avec un titre de séjour ?": "327f6ca10b5f",
-   "Qu'est-ce que la carte bleue européenne ?": "6d01e3d39398"
+   "Qu'est-ce que la carte bleue européenne ?": "6d01e3d39398",
+   "Peut-on immigrer au Luxembourg sans contrat de travail ?": "3d7c72babda4",
+   "Quels examens médicaux pour obtenir mon titre de séjour ?": "0b1d3465943c"
   },
   "frontalier": {
    "corps": "be9038450d3c",
@@ -1724,7 +1791,9 @@
    "Puis-je travailler au Luxembourg et habiter en France, en Belgique ou en Allemagne ?": "04fa971f2dcc",
    "Combien de jours de télétravail un frontalier peut-il faire ?": "b3e189da5769",
    "Je suis marié et j'habite hors du Luxembourg, quelle est ma classe d'impôt ?": "1c06b820d9e2",
-   "Je travaille au Luxembourg et mon conjoint dans notre pays : comment sommes-nous imposés ?": "3223201fc4d1"
+   "Je travaille au Luxembourg et mon conjoint dans notre pays : comment sommes-nous imposés ?": "3223201fc4d1",
+   "Combien de cigarettes et d'alcool puis-je rapporter du Luxembourg ?": "70b1a0635364",
+   "Je travaille au Luxembourg, puis-je accoucher dans mon pays ?": "54730905ac64"
   },
   "maladie": {
    "corps": "d1f9901755e6",
@@ -1887,7 +1956,10 @@
    "Qui paie l'impôt foncier, le locataire ou le propriétaire ?": "c9f3a236335f",
    "Prêt à taux fixe ou à taux variable ?": "c54f1356a651",
    "Puis-je rembourser mon prêt immobilier plus tôt ?": "6585c14fa075",
-   "Puis-je louer mon logement sur Airbnb ?": "519da7b270b6"
+   "Puis-je louer mon logement sur Airbnb ?": "519da7b270b6",
+   "Le syndic de mon immeuble ne fait rien, que faire ?": "15c9afc5aa52",
+   "Comment sont partagées les charges de copropriété ?": "f8a2ec963cd6",
+   "La TVA sur un logement neuf est-elle toujours de 3 % ?": "9d4da8b3db72"
   },
   "telecom": {
    "corps": "ac4d81bd6a3a",
@@ -1902,7 +1974,8 @@
    "Existe-t-il un statut de micro-entrepreneur au Luxembourg ?": "768e75b7d06f",
    "Combien coûtent les cotisations sociales quand on est indépendant ?": "4f0adb52caca",
    "Comment un indépendant paie-t-il ses impôts ?": "192807a5a4de",
-   "Comment ouvrir un restaurant ou un café ?": "474cab035200"
+   "Comment ouvrir un restaurant ou un café ?": "474cab035200",
+   "Peut-on exercer une activité indépendante en plus d'un emploi salarié ?": "16d433df8b96"
   },
   "etudes": {
    "corps": "0653a7f266e7",
@@ -1913,7 +1986,10 @@
    "Quel est le salaire d'un job d'été ?": "775e45530a32",
    "Combien touche un étudiant avec l'aide de l'État luxembourgeois ?": "0924f4382cfe",
    "Mon enfant a-t-il droit à la bourse luxembourgeoise si je suis frontalier ?": "b90d8e8a9fd4",
-   "Quelle est la date limite pour demander la bourse d'études (AideFi) ?": "0f3b89754d3a"
+   "Quelle est la date limite pour demander la bourse d'études (AideFi) ?": "0f3b89754d3a",
+   "Comment obtenir un visa pour étudier au Luxembourg ?": "8ba17eafcd40",
+   "Un étudiant qui travaille garde-t-il son aide financière ?": "0840d238a6d8",
+   "Combien coûtent les frais d'inscription à l'université ?": "31afcd9f8e66"
   },
   "couple": {
    "corps": "0999c69841b4",
@@ -1923,7 +1999,8 @@
    "Comment faire venir mes parents au Luxembourg ?": "a016633c5134",
    "Change-t-on de nom après le mariage ?": "d001f1821342",
    "Peut-on se marier seulement à l'église ?": "9940f2063e44",
-   "Combien de temps à l'avance faut-il déposer un dossier de mariage à la commune ?": "580338fb678c"
+   "Combien de temps à l'avance faut-il déposer un dossier de mariage à la commune ?": "580338fb678c",
+   "On vient de se pacser, est-ce qu'on passe tout de suite en classe 2 ?": "c336770f67b5"
   },
   "separation": {
    "corps": "48a27db631b6",
@@ -1936,7 +2013,8 @@
    "Combien de jours de congé pour un décès ?": "03fe29dfe8b6",
    "Qui aide à payer un enterrement ?": "f02728cfd78c",
    "Mes enfants paieront-ils un impôt sur mon héritage ?": "e74f48212ffe",
-   "Comment faire un testament ?": "ac059e4bb53c"
+   "Comment faire un testament ?": "ac059e4bb53c",
+   "Une donation, combien ça coûte et qui s'en occupe ?": "f0ebe9d35389"
   },
   "handicap": {
    "corps": "b4e74b802751",
@@ -1954,7 +2032,8 @@
    "Puis-je apprendre le luxembourgeois pendant mes heures de travail ?": "410d54ee1b3f",
    "Comment rencontrer du monde au Luxembourg ?": "530ebbf162f1",
    "Où prendre des cours de français ou d'allemand ?": "b77244464e33",
-   "Le luxembourgeois est-il nécessaire pour travailler ?": "223215c46192"
+   "Le luxembourgeois est-il nécessaire pour travailler ?": "223215c46192",
+   "Existe-t-il des cours de luxembourgeois en groupe à Luxembourg-Ville ?": "732442ef2a15"
   },
   "vote": {
    "corps": "b0d23785a33a",
@@ -1974,7 +2053,8 @@
    "corps": "911fb5251bc3",
    "Faut-il une assurance pour louer un logement ?": "d2fdf10d7ac0",
    "On m'a volé mon vélo ou mon téléphone, que faire ?": "f70047f4b893",
-   "À quel moment souscrire l'assurance habitation ?": "9f800933b8eb"
+   "À quel moment souscrire l'assurance habitation ?": "9f800933b8eb",
+   "Comment comparer deux contrats d'assurance ?": "296175d87db6"
   },
   "assurance_auto": {
    "corps": "74af756afb39",
@@ -1983,7 +2063,8 @@
    "Quelles sont les limites de vitesse ?": "29821a9f31f3",
    "Combien d'alcool peut-on boire avant de conduire ?": "d6f3b412f55e",
    "Comment résilier mon assurance auto ou habitation ?": "c603015fd008",
-   "Quand faut-il changer ses pneus ?": "f7f8f907373c"
+   "Quand faut-il changer ses pneus ?": "f7f8f907373c",
+   "Faut-il un relevé d'information pour assurer sa voiture au Luxembourg ?": "498d4814c276"
   },
   "quitter": {
    "corps": "77c00c9ee5be",
@@ -2001,7 +2082,8 @@
    "Un autre pays me demande une apostille, où l'obtenir ?": "7edd2c51e1da",
    "Où faire une copie certifiée conforme ?": "62fc268ffa0c",
    "Comment faire un passeport ?": "bc82ab898134",
-   "Comment obtenir ou renouveler une carte d'identité ?": "cd0f0bf72f1c"
+   "Comment obtenir ou renouveler une carte d'identité ?": "cd0f0bf72f1c",
+   "Peut-on changer de nom ou de prénom ?": "4f7b3f413572"
   },
   "administration": {
    "corps": "2fcedf1de262",
@@ -2023,7 +2105,8 @@
    "Mon animal est malade la nuit ou le dimanche, où aller ?": "b97476049067",
    "Mon chien ou mon chat vient d'un pays hors de l'Union européenne, que faut-il ?": "dc10805ad315",
    "J'ai trouvé ou perdu un chat ou un chien, que faire ?": "77b3e564a752",
-   "Mon chien doit-il être tenu en laisse au Luxembourg ?": "8093ab45174f"
+   "Mon chien doit-il être tenu en laisse au Luxembourg ?": "8093ab45174f",
+   "Combien coûte la taxe sur les chiens ?": "2803e3b10731"
   },
   "dechets": {
    "corps": "07744034348e",

@@ -37,6 +37,7 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "quantos maços de tabaco posso levar para França": "frontalier", "quanto custa ter um cão": "animaux", "o meu carro vai para a sucata": "vehicule",
     "sou mãe solteira, que ajudas há": "coup_dur", "o meu inquilino não paga": "bail", "quero deixar de fumar": "sante_pratique", "penhoraram o meu salário": "contrat_travail",
     "o pai do meu filho não paga a pensão": "coup_dur", "posso ter um cão no apartamento": "bail", "o patrão mudou o meu horário": "contrat_travail", "um feriado calha num sábado, tenho direito a outro dia?": "conges",
     "quanto é o salário mínimo no Luxemburgo": "contrat_travail", "preciso de um médico que fale português": "sante_pratique", "quero comprar uma casa": "achat", "fui despedido sem razão, o que faço": "contrat_travail", "moro em França e trabalho no Luxemburgo": "frontalier", "tenho dor de dentes": "sante_pratique", "quero mudar de apartamento": "demenager",
@@ -66,6 +67,7 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "brauche ich eine grüne Plakette für Trier": "vehicule", "kann ich nebenbei selbstständig sein": "independant", "ich will meinen Namen ändern": "papiers",
     "mein Mieter zahlt nicht": "bail", "ich will mit dem Rauchen aufhören": "sante_pratique", "mein Dienstplan ändert sich ständig": "contrat_travail", "ich bin alleinerziehend": "coup_dur",
     "der Vater zahlt keinen Unterhalt": "coup_dur", "darf ich einen Hund in der Wohnung halten": "bail", "mein Chef ändert meine Arbeitszeiten": "contrat_travail", "kann ich mein deutsches Konto behalten": "banque",
     "wie hoch ist der Mindestlohn": "contrat_travail", "mein Nachbar ist zu laut": "probleme_logement", "ich will ein Haus kaufen": "achat", "ich habe Zahnschmerzen": "sante_pratique", "wo melde ich mich in der Gemeinde an": "arrivee", "ich brauche eine Brille": "assurance_sante", "kann ich beide Pässe behalten": "nationalite",
@@ -95,6 +97,7 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "devo rottamare la macchina": "vehicule", "quanto si paga per un cane?": "animaux", "vorrei studiare in Lussemburgo": "etudes",
     "ho preso una multa, posso contestarla?": "permis", "mi hanno pignorato lo stipendio": "contrat_travail", "posso affittare casa su Airbnb?": "achat",
     "il padre di mio figlio non paga il mantenimento": "coup_dur", "posso tenere un cane in appartamento?": "bail", "che cosa posso scaricare dalle tasse?": "deductions",
     "quanto è il salario minimo?": "contrat_travail", "vorrei comprare una casa in Lussemburgo": "achat", "mi hanno licenziato senza motivo": "contrat_travail", "ho mal di denti, chi chiamo?": "sante_pratique", "come iscrivo mio figlio a scuola?": "ecole", "ho bisogno di un medico": "sante_pratique",
@@ -124,6 +127,7 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "quiero cambiarme el apellido": "papiers", "cuánto se paga por tener un perro": "animaux", "mi coche va al desguace": "vehicule",
     "soy madre soltera, qué ayudas hay": "coup_dur", "mi inquilino no paga": "bail", "puedo poner mi piso en Airbnb": "achat",
     "el padre de mi hijo no paga la pensión": "coup_dur", "puedo tener un perro en el piso": "bail", "qué gastos puedo desgravar": "deductions",
     "cuánto es el salario mínimo": "contrat_travail", "quiero comprar una casa": "achat", "me han despedido sin motivo": "contrat_travail", "quiero casarme en Luxemburgo": "couple", "cómo inscribo a mi hijo en la escuela": "ecole", "mi empresa ha quebrado, ¿qué pasa ahora?": "contrat_travail", "quiero trabajar media jornada": "contrat_travail",

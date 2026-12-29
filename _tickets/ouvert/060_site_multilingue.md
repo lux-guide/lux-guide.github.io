@@ -37,4 +37,4 @@ français manque à la traduction. Après relecture : `node _outils/pages.js --r
 
 Fini quand : les fiches de l'étape 1 sont en ligne dans les quatre langues, et l'étape 2 fonctionne.
 
-**29 décembre 2026, soir.** Environ 110 réponses courantes de plus traduites dans chaque langue, ou presque (médecin, commune, banque, bail, travail, congés, retraite, impôts, frontaliers), et une nouvelle réponse sur le salaire minimum en six langues. Restent à traduire, sur 440 : 90 en portugais, 108 en allemand, 107 en italien, 90 en espagnol, dont les fiches energie, cout_vie et changements_2027 qui attendent le ticket 037.
+**29 décembre 2026, soir.** Environ 135 réponses courantes de plus traduites dans chaque langue, ou presque (médecin, commune, banque, bail, travail, congés, retraite, impôts, frontaliers), et une nouvelle réponse sur le salaire minimum en six langues. Restent à traduire, sur 440 : 68 en portugais, 89 en allemand, 87 en italien, 68 en espagnol, dont les fiches energie, cout_vie et changements_2027 qui attendent le ticket 037.

@@ -57,6 +57,8 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "Quanto custa o imposto sobre os cães?": ["Quanto custa ter um cão"],
+    "Quantos cigarros e quanto álcool posso levar do Luxemburgo?": ["Quantos maços de tabaco posso levar para França"],
     "O meu salário foi penhorado, quanto me têm de deixar?": ["Penhoraram o meu salário"],
     "Como contesto uma multa de trânsito?": ["Levei uma multa de radar, posso reclamar"],
     "Onde é proibido fumar?": ["Posso fumar na esplanada de um café"],
@@ -116,6 +118,9 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche"]
   },
   de: {
+    "Verliere ich die Studienbeihilfe, wenn ich arbeite?": ["Ich studiere und arbeite, was ist mit der Beihilfe"],
+    "Darf ich neben meinem Job selbstständig arbeiten?": ["Kann ich nebenbei selbstständig sein", "Nebengewerbe, Nebenjob als Selbstständiger"],
+    "Brauche ich für Deutschland eine Umweltplakette?": ["Brauche ich eine grüne Plakette für Trier"],
     "Mein Dienstplan ändert sich kurzfristig. Ist das erlaubt?": ["Mein Dienstplan ändert sich ständig"],
     "Dürfen meine Eltern mein Kind betreuen und dafür Geld bekommen?": ["Kann meine Oma auf mein Kind aufpassen"],
     "Ist Cannabis in Luxemburg erlaubt?": ["Ist Kiffen erlaubt"],
@@ -181,6 +186,9 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Come ottengo un visto per studiare in Lussemburgo?": ["Vorrei studiare in Lussemburgo"],
+    "La mia vecchia auto va allo sfasciacarrozze, che cosa faccio?": ["Devo rottamare la macchina, rottamazione"],
+    "Quanto costa la tassa sui cani?": ["Quanto si paga per un cane"],
     "Come contesto una multa stradale?": ["Ho preso una multa, posso contestarla"],
     "Cresco i figli da solo, quali aiuti ho?": ["Sono una mamma sola, ragazza madre"],
     "Il mio affitto è troppo caro secondo la legge?": ["Il mio affitto è troppo alto"],
@@ -239,6 +247,9 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido"]
   },
   es: {
+    "¿Cuánto tabaco y alcohol puedo llevarme de Luxemburgo?": ["Cuántos cartones de tabaco puedo llevar a Francia"],
+    "¿Cuánto cuesta el impuesto por tener perro?": ["Cuánto se paga por tener un perro"],
+    "¿Puedo cambiar de nombre o de apellido?": ["Quiero cambiarme el apellido"],
     "¿Puedo alquilar mi vivienda en Airbnb?": ["Puedo poner mi piso en Airbnb"],
     "Crío solo a mis hijos, ¿qué ayudas tengo?": ["Soy madre soltera"],
     "¿Qué puedo deducir de los impuestos?": ["Qué gastos puedo desgravar"],
