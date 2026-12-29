@@ -811,9 +811,10 @@ module.exports = {
     ],
     aRetenir: ["Flat amounts are a minimum, not a maximum.", "Commuting, old-age savings, home savings plans and childcare are deductible.", "Get help with your first return."],
     faq: [["How do I declare a cleaner?", "On MyGuichet, or with a paper form, within 8 days of their first day. You state the net pay: the CCSS, the contributions body, works out the rest and sends you the bill. You pay the contributions and a 10% tax. The person is then covered for sickness and accidents at work."],
+      ["Which life insurance should I choose in Luxembourg?", "Start from what you need. For retirement: a pension savings contract (prévoyance-vieillesse), with up to 4,500 euros deducted a year, but the money is locked until you are at least 60. To save and stay free: a savings life insurance, whose capital is not taxed here. To protect your family: a death insurance. For a home loan: an outstanding balance insurance (solde restant dû). Compare the fees and what is guaranteed, and ask for at least two quotes. AXA, Baloise, Foyer and Lalux are among the insurers that sell them."],
       ["What can be deducted from tax?", "Beyond the flat amounts applied automatically: commuting, old-age savings contributions, insurance premiums, home savings plans, childcare and, under certain conditions, maintenance payments."]],
-    sources: ["CCSS, housework and childcare", "Luxembourg tax office (ACD), subject index"],
-    empreinte: "821c330cc653"
+    sources: ["Tax administration, pension savings", "CCSS, housework and childcare", "Luxembourg tax office (ACD), subject index"],
+    empreinte: "96150340fe9c"
   },
   achat: {
     fichier: "buying-a-home", titre: "Buying a home", seo: "Buying a home in Luxembourg: deposit, Bëllegen Akt, 3% VAT, mortgage", theme: "Housing",

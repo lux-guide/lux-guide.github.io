@@ -162,7 +162,7 @@ function tete(o) {
     (o.la ? enteteTrad(o.la, o.langues) : '<header class="top" id="entete" data-racine="../"></header>\n<script src="../' + v("app/entete.js") + '"></script>\n\n');
 }
 var PIED = '\n<footer class="fp-pied"><p>Guide indépendant, sans lien avec l\'État luxembourgeois. Seules les pages officielles citées en source font foi.</p>\n' +
-  '<p><a href="../">Accueil</a> <a href="../questions/">Questions</a> <a href="../travail/">Travail</a> <a href="../restaurants/">Restaurants</a> <a href="../ecoles/">Écoles</a> <a href="../fiches/">Toutes les fiches</a> <a href="../communes/">Toutes les communes</a> <a href="../salaire-net/">Du brut au net</a> <a href="../lettres/">Lettres prêtes</a> <a href="../echeances/">Mes échéances</a> <a href="../loyer-maximal/">Loyer maximal</a> <a href="../lois/">Les lois</a> <a href="../frontaliers/">Frontaliers</a> <a href="../actualites/">Ce qui change</a> <a href="../#donnees">Données publiques</a> <a href="#" data-cookies>Cookies</a></p></footer>\n\n' +
+  '<p><a href="../">Accueil</a> <a href="../questions/">Questions</a> <a href="../travail/">Travail</a> <a href="../restaurants/">Restaurants</a> <a href="../ecoles/">Écoles</a> <a href="../fiches/">Toutes les fiches</a> <a href="../communes/">Toutes les communes</a> <a href="../salaire-net/">Du brut au net</a> <a href="../lettres/">Lettres prêtes</a> <a href="../echeances/">Mes échéances</a> <a href="../loyer-maximal/">Loyer maximal</a> <a href="../lois/">Les lois</a> <a href="../frontaliers/">Frontaliers</a> <a href="../assurance-vie/">Assurance vie</a> <a href="../actualites/">Ce qui change</a> <a href="../#donnees">Données publiques</a> <a href="#" data-cookies>Cookies</a></p></footer>\n\n' +
   '<script src="../' + v("app/palette.js") + '"></script>\n</body>\n</html>\n';
 
 function fil(etapes) {
@@ -913,6 +913,31 @@ function pageConventions() {
   } };
 }
 
+// ---------- L'assurance vie ----------
+// Le texte et les chiffres sont dans _outils/assurance_vie.js.
+function pageAssuranceVie() {
+  var A = require("./assurance_vie.js"), titre = "Assurance vie : quel contrat pour quel besoin ?";
+  var desc = "Comparer les assurances vie pour résidents au Luxembourg : retraite, épargne, décès, prêt. AXA, Baloise, Foyer et Lalux : garanties, frais publiés, impôt.";
+  // Les montants ne se coupent pas en fin de ligne.
+  function n(x) { return x.replace(/(\d) (?=\d{3}\b)/g, "$1\u00a0").replace(/ ([€%?:])/g, "\u00a0$1"); }
+  function p(x) { return "<p>" + n(x) + "</p>"; }
+  var corps = '<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> Assurance vie</nav>\n<h1>' + n(titre) + '</h1>\n<p class="chapo">Le même mot désigne quatre contrats très différents. Partez de votre besoin, puis comparez les quatre assureurs dont nous avons lu les pages.</p>\n<div class="detail-corps">\n<div class="detail-texte av">\n<ul class="av-besoins">' +
+    A.besoins.map(function (b) { return '<li><a href="' + b[2] + '"><b>' + b[0] + "</b><span>" + b[1] + "</span></a></li>"; }).join("") + "</ul>\n" +
+    A.sections.map(function (s) {
+      return '<section id="' + s.id + '"><h2>' + s.titre + "</h2>" + s.avant.map(p).join("") + '<table><thead><tr><th scope="col">' + (s.premier || "Assureur") + "</th>" + s.cols.map(function (c) { return '<th scope="col">' + n(c) + "</th>"; }).join("") + "</tr></thead><tbody>" +
+        s.lignes.map(function (l) {
+          if (l[3].length !== s.cols.length) throw new Error("assurance-vie, " + s.id + " : une case manque pour " + l[0]);
+          return '<tr><th scope="row"><b>' + l[0] + "</b>" + (l[2] ? lien(l[2], l[1]) : "") + "</th>" + l[3].map(function (c, i) { return '<td data-col="' + esc(n(s.cols[i])) + '">' + n(c) + "</td>"; }).join("") + "</tr>";
+        }).join("") + "</tbody></table>" + (s.apres || []).map(p).join("") + "</section>";
+    }).join("\n") +
+    '\n<section id="demander"><h2>Avant de signer, demandez</h2><ul>' + A.demander.map(function (q) { return "<li>" + n(q) + "</li>"; }).join("") + "</ul><p>Demandez un devis à deux assureurs au moins. Un courtier peut aussi le faire pour vous.</p></section>\n" +
+    '<section id="frontaliers"><h2>Si vous êtes frontalier</h2>' + p(A.frontaliers) + '<p><a href="../frontaliers/">Le guide des frontaliers</a></p></section>\n</div>\n<aside class="detail-cote">\n<div class="bloc cle"><h2>Pour aller plus loin</h2><a href="../prevoyance/">Épargne et retraite : le calcul</a><a href="../fiches/deductions.html">Ce qui réduit votre impôt</a><a href="../fiches/achat.html">Acheter un logement</a></div>\n<div class="bloc"><h2>Sources</h2>' +
+    A.sources.map(function (s) { return lien(s[1], s[0]); }).join("\n") + '<p class="hint">Pages lues le ' + A.lu + ". Les assureurs sont classés par ordre alphabétique. D'autres vendent aussi au Luxembourg : nous ne les avons pas tous lus. Ce n'est pas un conseil personnel.</p></div>\n</aside>\n</div>\n</main>\n";
+  return { fichier: "assurance-vie/index.html", corps: corps, rendre: function (date) {
+    return tete({ titre: "Assurance vie au Luxembourg : comparer les contrats", desc: desc, url: SITE + "assurance-vie/", type: "article", css: "assurance-vie.css?v=1", ld: graphe(titre, desc, SITE + "assurance-vie/", date, [["Accueil", ""], ["Assurance vie", "assurance-vie/"]]) }) + corps + PIED;
+  } };
+}
+
 // ---------- Les frontaliers ----------
 // Le texte est dans _outils/frontaliers.js. Les trois pays sont écrits à la suite ;
 // app/frontaliers.js n'en montre qu'un et pose le calcul du télétravail.
@@ -1184,7 +1209,7 @@ function llms() {
   KB.fiches.forEach(function (f) { if (cats.indexOf(f.cat) === -1) cats.push(f.cat); });
   function l(nom, adr, desc) { return "- [" + nom + "](" + SITE + adr + ")" + (desc ? ": " + desc : ""); }
   return "# Vivre au Luxembourg\n\n> Guide indépendant et gratuit pour les nouveaux arrivants, les habitants et les frontaliers du Luxembourg. Chaque fiche cite les pages officielles lues, avec leur date. Seules ces pages officielles font foi.\n\n" +
-    "## L'essentiel\n\n" + [l("Questions fréquentes", "questions/", "réponses courtes, classées par ce que les gens demandent sur les forums"), l("Trouver du travail", "travail/", "métiers qui recrutent, concours européens de 2027, emplois de l'État"), l("Choisir un lycée", "ecoles/", "39 lycées comparés : langue des cours, classe d'accueil, bac européen ou international, internat, dates d'inscription"), l("Trouver un restaurant", "restaurants/", "par plat et par critère : enfants, anniversaire, repas d'affaires, terrasse, dimanche"), l("Du brut au net", "salaire-net/", "salaires nets par classe d'impôt"), l("Loyers et trajets par commune", "communes/loyers-et-trajets.html"), l("Frontaliers", "frontaliers/", "impôt, télétravail, soins et allocations pour la France, la Belgique et l'Allemagne"), l("Lois comparées", "lois/comparer.html", "Luxembourg, France, Belgique"), l("Conventions collectives", "lois/conventions.html"), l("Ce qui change", "actualites/"), l("Sources officielles", "sources/"), l("Guides in English", "en/"), l("Guias em português", "pt/"), l("Ratgeber auf Deutsch", "de/"), l("Guide in italiano", "it/")].join("\n") + "\n\n" +
+    "## L'essentiel\n\n" + [l("Questions fréquentes", "questions/", "réponses courtes, classées par ce que les gens demandent sur les forums"), l("Trouver du travail", "travail/", "métiers qui recrutent, concours européens de 2027, emplois de l'État"), l("Choisir un lycée", "ecoles/", "39 lycées comparés : langue des cours, classe d'accueil, bac européen ou international, internat, dates d'inscription"), l("Trouver un restaurant", "restaurants/", "par plat et par critère : enfants, anniversaire, repas d'affaires, terrasse, dimanche"), l("Du brut au net", "salaire-net/", "salaires nets par classe d'impôt"), l("Loyers et trajets par commune", "communes/loyers-et-trajets.html"), l("Frontaliers", "frontaliers/", "impôt, télétravail, soins et allocations pour la France, la Belgique et l'Allemagne"), l("Assurance vie", "assurance-vie/", "quatre assureurs comparés par besoin : retraite, épargne, décès, prêt"), l("Lois comparées", "lois/comparer.html", "Luxembourg, France, Belgique"), l("Conventions collectives", "lois/conventions.html"), l("Ce qui change", "actualites/"), l("Sources officielles", "sources/"), l("Guides in English", "en/"), l("Guias em português", "pt/"), l("Ratgeber auf Deutsch", "de/"), l("Guide in italiano", "it/")].join("\n") + "\n\n" +
     cats.map(function (c) { return "## " + cat(c) + "\n\n" + KB.fiches.filter(function (f) { return f.cat === c; }).map(function (f) { return l(titreSeo(f), "fiches/" + page(f), f.resume); }).join("\n"); }).join("\n\n") + "\n";
 }
 
@@ -1200,7 +1225,7 @@ function ecrire(f, s) {
   fs.writeFileSync(path.join(RACINE, f), s);
 }
 var plan = [["", null], ["prevoyance/", null], ["immatriculation/", null]];
-var pages = [sommaire()].concat(KB.fiches.map(fiche), [salaires(), sommaireCommunes(), tableauCommunes()], PORTRAITS.communes.map(commune), [pageLettres(), pageEcheances(), pageLoyer(), pageLois(), pageComparaison(), pageConventions(), pageActualites(), pageFrontaliers(), pageQuestions(), pageTravail(), pageRestaurants(), pageEcoles(), pageSources()], [].concat.apply([], LANGUES.map(function (l) { return [sommaireTrad(l), questionsTrad(l), salaireTrad(l), communesTrad(l), lettresTrad(l), echeancesTrad(l), loyerTrad(l), frontaliersTrad(l), acteTrad(l), epargneTrad(l)].concat(Object.keys(TRAD[l]).map(function (id) { return ficheTrad(l, id); })); })));
+var pages = [sommaire()].concat(KB.fiches.map(fiche), [salaires(), sommaireCommunes(), tableauCommunes()], PORTRAITS.communes.map(commune), [pageLettres(), pageEcheances(), pageLoyer(), pageLois(), pageComparaison(), pageConventions(), pageActualites(), pageFrontaliers(), pageAssuranceVie(), pageQuestions(), pageTravail(), pageRestaurants(), pageEcoles(), pageSources()], [].concat.apply([], LANGUES.map(function (l) { return [sommaireTrad(l), questionsTrad(l), salaireTrad(l), communesTrad(l), lettresTrad(l), echeancesTrad(l), loyerTrad(l), frontaliersTrad(l), acteTrad(l), epargneTrad(l)].concat(Object.keys(TRAD[l]).map(function (id) { return ficheTrad(l, id); })); })));
 pages.forEach(function (p) {
   var adr = p.fichier.replace(/index\.html$/, ""), meme = existant(p.fichier).indexOf(p.corps) !== -1;
   var date = (meme && dateDe(SITE + adr)) || jour;

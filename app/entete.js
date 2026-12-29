@@ -52,7 +52,8 @@
       { panneau: "avantages", nom: "Économies et avantages fiscaux", aide: "Ce que l'État rend ou ne prélève pas, et s'il faut le demander" },
       // Une rubrique dans sa propre page, et non un panneau : son code ne se
       // charge que si on l'ouvre.
-      { rubrique: "epargne", page: "prevoyance/", nom: "Épargne et retraite", aide: "La déduction 111bis et les autres postes, chiffrée sur votre situation" }
+      { rubrique: "epargne", page: "prevoyance/", nom: "Épargne et retraite", aide: "La déduction 111bis et les autres postes, chiffrée sur votre situation" },
+      { rubrique: "assurance-vie", page: "assurance-vie/", nom: "Assurance vie", aide: "Retraite, épargne, décès, prêt : quatre assureurs comparés" }
     ] },
     { id: "lieu", libelle: "Où vivre", items: [
       { panneau: "trouver", nom: "Trouver ma commune", aide: "Votre budget, votre travail, vos critères : les cent communes classées" },

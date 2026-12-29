@@ -5,6 +5,7 @@
 "use strict";
 module.exports = {
   en: {
+    "Which life insurance should I choose in Luxembourg?": ["which life insurance is best here"],
     "Can I lend money to the Luxembourg State?": ["buy the housing bond", "invest in government bonds", "where to invest my savings"],
     "I am treated badly at work because of my origin. What can I do?": ["there is racism at my job", "my boss is racist"],
     "I got a payment order or a bailiff came. What do I do?": ["letter from the court about a debt"],
@@ -34,6 +35,7 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "Que seguro de vida escolher no Luxemburgo?": ["qual é o melhor seguro de vida aqui"],
     "Posso emprestar dinheiro ao Estado luxemburguês?": ["comprar obrigações do estado", "onde investir as minhas poupanças"],
     "Tratam-me mal no trabalho por causa da minha origem. O que faço?": ["sofro racismo no trabalho", "o meu chefe é racista"],
     "Recebi uma ordem de pagamento ou veio um oficial de justiça. O que faço?": ["carta do tribunal por uma dívida"],
@@ -57,6 +59,7 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche"]
   },
   de: {
+    "Welche Lebensversicherung soll ich in Luxemburg wählen?": ["welche Lebensversicherung ist die beste"],
     "Kann ich dem luxemburgischen Staat Geld leihen?": ["Staatsanleihen kaufen", "Housing Bond kaufen", "wo lege ich mein Erspartes an"],
     "Ich werde bei der Arbeit wegen meiner Herkunft schlecht behandelt. Was kann ich tun?": ["ich erlebe Rassismus bei der Arbeit", "mein Chef ist rassistisch"],
     "Ich habe einen Zahlungsbefehl oder Post vom Gerichtsvollzieher. Was tun?": ["der Gerichtsvollzieher war da", "ich habe einen Zahlungsbefehl bekommen"],
@@ -88,6 +91,7 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Quale assicurazione sulla vita scegliere in Lussemburgo?": ["quale assicurazione sulla vita mi conviene"],
     "Posso prestare soldi allo Stato lussemburghese?": ["comprare obbligazioni di stato", "come investire i miei risparmi"],
     "Al lavoro mi trattano male per la mia origine. Cosa faccio?": ["subisco razzismo al lavoro", "il mio capo è razzista"],
     "Ho ricevuto un'ingiunzione di pagamento o un ufficiale giudiziario. Cosa faccio?": ["è venuto un ufficiale giudiziario", "lettera del tribunale per un debito"],
@@ -113,6 +117,7 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido"]
   },
   es: {
+    "¿Qué seguro de vida elegir en Luxemburgo?": ["cuál es el mejor seguro de vida aquí"],
     "¿Puedo prestar dinero al Estado luxemburgués?": ["comprar bonos del estado", "dónde invertir mis ahorros"],
     "Me tratan mal en el trabajo por mi origen. ¿Qué hago?": ["sufro racismo en el trabajo", "mi jefe es racista"],
     "He recibido una orden de pago o ha venido un agente judicial. ¿Qué hago?": ["carta del juzgado por una deuda"],

@@ -567,8 +567,8 @@ module.exports = {
       "Uma pensão de alimentos paga ao ex-cônjuge pode ser deduzida em certas condições, mesmo que a pessoa viva no estrangeiro. Muita gente que chega esquece-o, e pode ser bastante.",
       "Os valores e os limites mudam com frequência. O simulador deste guia trata só do imposto retirado do salário. Para a declaração, use as páginas oficiais dos impostos, ou peça ajuda no primeiro ano."],
     aRetenir: ["Os valores fixos são um mínimo, não um máximo.", "Trajetos, reforma, poupança-habitação e guarda dos filhos deduzem-se.", "Pedir ajuda para a primeira declaração."],
-    faq: [
-      ["Comment déclarer une femme de ménage ?", "Como declaro uma empregada de limpeza?", "Em MyGuichet, ou com um formulário em papel, nos 8 dias depois do primeiro dia. Indica o salário líquido: o CCSS calcula o resto e envia-lhe a fatura. Paga as contribuições e um imposto de 10 %. A pessoa fica protegida em caso de doença ou acidente de trabalho."]]
+    faq: [["Comment déclarer une femme de ménage ?", "Como declaro uma empregada de limpeza?", "Em MyGuichet, ou com um formulário em papel, nos 8 dias depois do primeiro dia. Indica o salário líquido: o CCSS calcula o resto e envia-lhe a fatura. Paga as contribuições e um imposto de 10 %. A pessoa fica protegida em caso de doença ou acidente de trabalho."],
+      ["Quelle assurance vie choisir au Luxembourg ?", "Que seguro de vida escolher no Luxemburgo?", "Parta do que precisa. Para a reforma: um contrato de poupança-reforma (prévoyance-vieillesse), com até 4 500 euros deduzidos por ano, mas o dinheiro fica bloqueado até aos 60 anos, pelo menos. Para poupar e ficar livre: um seguro de vida de poupança, cujo capital não é tributado aqui. Para proteger a família: um seguro em caso de morte. Para um empréstimo: um seguro do capital em dívida (solde restant dû). Compare os custos e o que é garantido, e peça pelo menos dois orçamentos. A AXA, a Baloise, a Foyer e a Lalux estão entre as seguradoras que os vendem."]]
   },
   achat: {
     fichier: "comprar-casa", titre: "Comprar casa", seo: "Comprar casa no Luxemburgo: entrada, Bëllegen Akt, IVA de 3 %, crédito", theme: "Casa",

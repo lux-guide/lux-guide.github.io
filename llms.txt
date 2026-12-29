@@ -11,6 +11,7 @@
 - [Du brut au net](https://lux-guide.github.io/salaire-net/): salaires nets par classe d'impôt
 - [Loyers et trajets par commune](https://lux-guide.github.io/communes/loyers-et-trajets.html)
 - [Frontaliers](https://lux-guide.github.io/frontaliers/): impôt, télétravail, soins et allocations pour la France, la Belgique et l'Allemagne
+- [Assurance vie](https://lux-guide.github.io/assurance-vie/): quatre assureurs comparés par besoin : retraite, épargne, décès, prêt
 - [Lois comparées](https://lux-guide.github.io/lois/comparer.html): Luxembourg, France, Belgique
 - [Conventions collectives](https://lux-guide.github.io/lois/conventions.html)
 - [Ce qui change](https://lux-guide.github.io/actualites/)
