@@ -781,5 +781,65 @@ module.exports = {
       ["Qui aide à payer un enterrement ?", "Quem ajuda a pagar um funeral?", "A caixa de doença da pessoa paga até 1 289,91 euros a quem pagou. Envie-lhe as faturas pagas e um extrato da certidão de óbito. O valor cobre o caixão, o transporte, a campa, a cremação e as taxas da comuna. Peça dois orçamentos e os preços da sua comuna."],
       ["Mes enfants paieront-ils un impôt sur mon héritage ?", "Os meus filhos pagam imposto sobre a minha herança?", "Não, na parte que a lei lhes dá: a taxa é de 0 %. Se um testamento der a um deles mais do que a sua parte, paga 2,5 ou 5 % sobre o que recebe a mais. Mesmo sem imposto, é preciso entregar uma declaração, em 6 meses se a morte for no Luxemburgo."],
       ["Comment faire un testament ?", "Como fazer um testamento?", "O mais simples: escreva-o todo à mão, com data e assinatura. Feito no computador não vale nada. Para que seja encontrado, inscreva-o no registo das últimas vontades: 10 € online, 20 € em papel. Também o pode fazer num notário."]]
+  },
+  handicap: {
+    fichier: "deficiencia-e-dependencia", titre: "Deficiência e dependência", seo: "Deficiência no Luxemburgo: cartões, estacionamento, dependência", theme: "Saúde",
+    resume: "Cartões de invalidez, estacionamento, transporte a pedido, seguro de dependência: o que existe e onde pedir.",
+    corps: [
+      "Cada ajuda tem o seu pedido, e nenhuma chega sozinha. Duas estão abertas aos trabalhadores fronteiriços.",
+      { h: "O cartão de invalidez ou de prioridade" },
+      "É gratuito, para quem tem uma incapacidade de pelo menos 30 % e vive ou trabalha regularmente no Luxemburgo. O cartão A vai de 30 a 49 % de invalidez física, o cartão B começa nos 50 %. O cartão C é para quem não pode deslocar-se sem outra pessoa, e dá os mesmos direitos a essa pessoa. O cartão de prioridade garante um lugar sentado e prioridade nas filas.",
+      "O formulário envia-se em dois exemplares ao ministère des Affaires intérieures, com duas fotografias e um documento de identidade. Um fronteiriço junta um certificado de trabalho. Não é preciso atestado médico: o controlo médico contacta-o depois. Com um cartão B ou C, não paga o imposto do carro, se o pedir.",
+      { h: "Estacionar e deslocar-se" },
+      "O cartão azul de estacionamento dá acesso aos lugares reservados, no Luxemburgo e em toda a União. Pede-se ao Ministério da Mobilidade, com um atestado médico de menos de três meses. É preciso viver no país, e a deficiência deve em princípio durar mais de seis meses.",
+      "O Adapto é um transporte gratuito por marcação, a partir dos 12 anos, para quem vive no país e não pode, de forma definitiva, usar os transportes públicos. Uma incapacidade passageira, como uma perna partida, não dá direito.",
+      { h: "O seguro de dependência" },
+      "O seguro de dependência (assurance dépendance) paga a ajuda de outra pessoa para se lavar, ir à casa de banho, comer, vestir-se ou mexer-se. É preciso ter necessidade de pelo menos três horas e meia de ajuda por semana, durante mais de seis meses. A idade e o rendimento não contam. A ajuda vem de um profissional, pago diretamente pela CNS, ou de um familiar, e nesse caso é paga uma quantia por mês.",
+      "Também pode pagar material e a adaptação da casa, até 35 000 euros. Não compre nada antes do acordo: depois não há reembolso.",
+      "Envie o formulário à CNS, com o relatório do seu médico, gratuito para si. Um avaliador marca depois uma visita. Em caso de recusa, tem 40 dias para se opor, por carta registada.",
+      "Um fronteiriço com seguro no Luxemburgo pode receber a quantia mensal. Os cuidados e o material pedem-se à caixa de doença do país onde vive."
+    ],
+    aRetenir: ["Cartão de invalidez: gratuito, também para fronteiriços.", "Seguro de dependência: a partir de três horas e meia de ajuda por semana, sem condição de idade nem de rendimento.", "Espere pelo acordo antes de comprar material ou fazer obras."],
+    faq: [["Mon parent âgé ne peut plus vivre seul, quelles solutions ?", "O meu pai ou a minha mãe já não pode viver só: que soluções há?", "Primeiro, ajuda em casa: o seguro de dependência pode pagar cuidados e horas de ajuda. Se for preciso um estabelecimento, há lares e habitações com apoio, onde se mantém a própria casa. Peça vários preços e inscreva-se em várias listas. Se a pensão não chegar, o Estado pode pagar uma parte."],
+      ["La maison de retraite est trop chère, existe-t-il une aide ?", "O lar é caro demais: há alguma ajuda?", "Sim, o complemento para pessoas idosas, pago pelo fundo nacional de solidariedade (FNS). Ajuda a pagar um lar ou uma habitação com apoio, se forem aprovados, quando o rendimento não chega. O valor depende do preço do quarto e dos recursos da pessoa e do cônjuge. Peça-o logo que tenha lugar."],
+      ["Comment obtenir une carte d'invalidité ?", "Como obter um cartão de invalidez?", "É gratuito, a partir de 30 % de incapacidade, para quem vive ou trabalha no Luxemburgo. Envie o formulário em dois exemplares ao ministère des Affaires intérieures, com duas fotografias e um documento de identidade. Não é preciso atestado médico."],
+      ["Comment demander l'assurance dépendance ?", "Como pedir o seguro de dependência?", "Envie o formulário à CNS, com o relatório do seu médico, gratuito para si. É preciso ter necessidade de pelo menos três horas e meia de ajuda por semana, durante mais de seis meses. Um avaliador marca depois uma visita."]]
+  },
+  langues: {
+    fichier: "aprender-as-linguas", titre: "As línguas e a integração", seo: "Línguas no Luxemburgo: quais são precisas e onde ter aulas", theme: "Instalar-se",
+    resume: "Três línguas administrativas, muito inglês no trabalho, e cursos públicos para adultos.",
+    corps: [
+      "O país funciona com três línguas administrativas. O francês domina nos serviços públicos e nas lojas, o alemão na imprensa e na escola primária, o luxemburguês na vida social e nas associações. O inglês impôs-se nas finanças e nas instituições europeias, ao ponto de se poder trabalhar aí muito tempo sem falar as outras três.",
+      "Há porém um limite claro: o luxemburguês é indispensável para a naturalização e para muitos empregos públicos ou em contacto com o público. Se está nos seus planos, comece cedo: chegar ao nível leva tempo.",
+      "O instituto nacional de línguas, INLL, dá cursos para adultos em dez línguas, entre elas o luxemburguês, o francês, o alemão e o inglês. Organiza também o exame de luxemburguês pedido para a naturalização: nível B1 na compreensão oral, A2 na expressão oral. As comunas e o serviço de formação de adultos também dão cursos, por vezes mais perto de casa."
+    ],
+    aRetenir: ["Três línguas administrativas, e o inglês no trabalho.", "A naturalização depende do luxemburguês.", "Cursos para adultos no INLL e nas comunas."],
+    faq: [["Peut-on trouver un travail sans parler français ?", "Posso encontrar trabalho sem falar francês?", "Sim, em certas profissões. O inglês está muito presente nas empresas internacionais. Muitos lugares pedem ainda assim o francês ou o alemão, e a função pública muitas vezes as três línguas do país."],
+      ["Comment apprendre le luxembourgeois gratuitement en ligne ?", "Como aprender luxemburguês de graça na internet?", "Use LLO.LU, o site do Estado, no computador ou no telemóvel. É gratuito e funciona em francês, alemão, inglês ou luxemburguês. Um teste facultativo diz-lhe em que nível começar."],
+      ["Un adulte qui lit ou écrit mal peut-il prendre des cours gratuits ?", "Um adulto que lê ou escreve mal pode ter aulas gratuitas?", "Sim, o Estado dá aulas gratuitas para ler, escrever, calcular e usar um computador. Há em francês, alemão, português ou luxemburguês, de 2 a 6 horas por semana. Pode começar a meio do ano. Ligue para o 80 02 99 99: é gratuito e anónimo."],
+      ["Puis-je apprendre le luxembourgeois pendant mes heures de travail ?", "Posso aprender luxemburguês durante o horário de trabalho?", "Sim, com a licença linguística (congé linguistique): até 200 horas pagas, em duas partes de 80 a 120 horas, depois de 6 meses com o mesmo patrão. Envie o pedido ao Ministério do Trabalho antes do início do curso."],
+      ["Comment rencontrer du monde au Luxembourg ?", "Como conhecer pessoas no Luxemburgo?", "Os cursos de línguas da sua comuna são um bom começo: conhece gente do bairro. Uma associação, um clube desportivo ou o voluntariado têm o mesmo efeito. Algumas frases em luxemburguês ajudam: é a língua das associações."]]
+  },
+  vote: {
+    fichier: "votar", titre: "Votar e participar", seo: "Votar no Luxemburgo sendo estrangeiro: inscrição e prazos", theme: "Instalar-se",
+    resume: "Qualquer residente estrangeiro pode votar nas eleições comunais, sem tempo mínimo de residência. Depois de inscrito, o voto é obrigatório.",
+    corps: [
+      "Quase metade dos habitantes do país não tem a nacionalidade luxemburguesa, e muitos não sabem que podem votar. O direito existe, e é amplo nas eleições comunais. Mas é preciso inscrever-se, e a inscrição é um compromisso.",
+      { h: "Comunais: abertas a todos os residentes" },
+      "As eleições comunais escolhem o conselho da sua comuna, que decide sobre as escolas, as creches, o urbanismo e as taxas locais. Desde uma reforma de 2022, qualquer residente estrangeiro pode votar, da União ou de fora dela, sem tempo mínimo de residência. A antiga condição de cinco anos acabou. Basta ter dezoito anos no dia do voto, viver no Luxemburgo e, se vem de fora da União, ter uma autorização de residência válida.",
+      "A inscrição não é automática para um estrangeiro: pede-se na comuna ou no MyGuichet, o mais tardar no 55.º dia antes do voto, quase dois meses antes. É aqui que mais gente perde o direito: o interesse nasce durante a campanha, quando as listas já fecharam.",
+      { h: "Depois de inscrito, votar é uma obrigação" },
+      "O voto é obrigatório para todos os inscritos, seja qual for a nacionalidade. A inscrição vale para as eleições seguintes, enquanto não pedir para sair. Estão dispensados os eleitores com mais de 75 anos e quem, no momento da eleição, vive noutra comuna.",
+      "Faltar sem justificação pode custar uma multa, de 100 a 250 euros na primeira vez, e de 500 a 1 000 euros se voltar a acontecer em cinco anos. Se não puder votar, avise por escrito o procurador do Estado, com provas. Se sabe que vai estar fora, peça na comuna o voto por correspondência, no máximo doze semanas e no mínimo 25 dias antes, ou 40 dias se os papéis têm de seguir para o estrangeiro: não há voto por procuração.",
+      { h: "Europeias e legislativas" },
+      "Nas eleições europeias, os cidadãos de outro país da União que vivem no Luxemburgo podem votar nos seis deputados eleitos aqui. Também é preciso inscrever-se, com o mesmo prazo, e só na primeira vez. Quem escolhe votar aqui não pode votar também no país de origem na mesma eleição. Os cidadãos de países fora da União não têm este direito.",
+      "As eleições legislativas, para a Câmara dos Deputados, são só para quem tem a nacionalidade luxemburguesa e dezoito anos. É uma das razões práticas para pedir a nacionalidade, que do lado luxemburguês se pode acumular com a de origem.",
+      { h: "As próximas datas" },
+      "As próximas legislativas são esperadas em 2028, cinco anos depois das de outubro de 2023. As próximas comunais são em 2029, seis anos depois das de junho de 2023, e as europeias também em 2029, cinco anos depois das de junho de 2024. As datas exatas estão no site oficial das eleições."
+    ],
+    aRetenir: ["Comunais: qualquer residente estrangeiro pode votar, sem tempo mínimo de residência.", "Inscrever-se o mais tardar 55 dias antes do voto.", "Depois de inscrito, o voto é obrigatório, sob pena de multa."],
+    faq: [["Je suis étranger, est-ce que je peux voter au Luxembourg ?", "Sou estrangeiro: posso votar no Luxemburgo?", "Nas comunais, sim, seja qual for a nacionalidade e sem tempo mínimo de residência. Nas europeias, sim, se é cidadão de outro país da União. As legislativas são só para os luxemburgueses."],
+      ["Jusqu'à quand peut-on s'inscrire sur les listes électorales ?", "Até quando me posso inscrever para votar?", "O mais tardar 55 dias antes do voto, para as comunais e para as europeias. Pede-se na comuna ou online. A inscrição vale depois para as eleições seguintes."],
+      ["Le vote est-il vraiment obligatoire pour un étranger inscrit ?", "O voto é mesmo obrigatório para um estrangeiro inscrito?", "Sim, seja qual for a nacionalidade. Faltar sem justificação pode custar de 100 a 250 euros, e de 500 a 1 000 euros se voltar a acontecer em cinco anos. Quem tem mais de 75 anos está dispensado."]]
   }
 };

@@ -253,6 +253,27 @@
    "Qui aide à payer un enterrement ?": "f02728cfd78c",
    "Mes enfants paieront-ils un impôt sur mon héritage ?": "e74f48212ffe",
    "Comment faire un testament ?": "ac059e4bb53c"
+  },
+  "handicap": {
+   "corps": "b4e74b802751",
+   "Mon parent âgé ne peut plus vivre seul, quelles solutions ?": "2e74febdead0",
+   "La maison de retraite est trop chère, existe-t-il une aide ?": "27d02ce0f35c",
+   "Comment obtenir une carte d'invalidité ?": "c92a372707d7",
+   "Comment demander l'assurance dépendance ?": "59f9c651a17d"
+  },
+  "langues": {
+   "corps": "6ca2027f382b",
+   "Peut-on trouver un travail sans parler français ?": "610431bb621d",
+   "Comment apprendre le luxembourgeois gratuitement en ligne ?": "88e438e5df38",
+   "Un adulte qui lit ou écrit mal peut-il prendre des cours gratuits ?": "fea658787df7",
+   "Puis-je apprendre le luxembourgeois pendant mes heures de travail ?": "410d54ee1b3f",
+   "Comment rencontrer du monde au Luxembourg ?": "530ebbf162f1"
+  },
+  "vote": {
+   "corps": "b0d23785a33a",
+   "Je suis étranger, est-ce que je peux voter au Luxembourg ?": "83f37b17d63d",
+   "Jusqu'à quand peut-on s'inscrire sur les listes électorales ?": "4ccbc6c2f33f",
+   "Le vote est-il vraiment obligatoire pour un étranger inscrit ?": "09eacb509626"
   }
  },
  "de": {
@@ -503,6 +524,27 @@
    "Qui aide à payer un enterrement ?": "f02728cfd78c",
    "Mes enfants paieront-ils un impôt sur mon héritage ?": "e74f48212ffe",
    "Comment faire un testament ?": "ac059e4bb53c"
+  },
+  "handicap": {
+   "corps": "b4e74b802751",
+   "Mon parent âgé ne peut plus vivre seul, quelles solutions ?": "2e74febdead0",
+   "La maison de retraite est trop chère, existe-t-il une aide ?": "27d02ce0f35c",
+   "Comment obtenir une carte d'invalidité ?": "c92a372707d7",
+   "Comment demander l'assurance dépendance ?": "59f9c651a17d"
+  },
+  "langues": {
+   "corps": "6ca2027f382b",
+   "Peut-on trouver un travail sans parler français ?": "610431bb621d",
+   "Comment apprendre le luxembourgeois gratuitement en ligne ?": "88e438e5df38",
+   "Puis-je apprendre le luxembourgeois pendant mes heures de travail ?": "410d54ee1b3f",
+   "Un adulte qui lit ou écrit mal peut-il prendre des cours gratuits ?": "fea658787df7",
+   "Comment rencontrer du monde au Luxembourg ?": "530ebbf162f1"
+  },
+  "vote": {
+   "corps": "b0d23785a33a",
+   "Je suis étranger, est-ce que je peux voter au Luxembourg ?": "83f37b17d63d",
+   "Jusqu'à quand peut-on s'inscrire sur les listes électorales ?": "4ccbc6c2f33f",
+   "Le vote est-il vraiment obligatoire pour un étranger inscrit ?": "09eacb509626"
   }
  },
  "it": {
@@ -747,6 +789,27 @@
    "Qui aide à payer un enterrement ?": "f02728cfd78c",
    "Mes enfants paieront-ils un impôt sur mon héritage ?": "e74f48212ffe",
    "Comment faire un testament ?": "ac059e4bb53c"
+  },
+  "handicap": {
+   "corps": "b4e74b802751",
+   "Mon parent âgé ne peut plus vivre seul, quelles solutions ?": "2e74febdead0",
+   "La maison de retraite est trop chère, existe-t-il une aide ?": "27d02ce0f35c",
+   "Comment obtenir une carte d'invalidité ?": "c92a372707d7",
+   "Comment demander l'assurance dépendance ?": "59f9c651a17d"
+  },
+  "langues": {
+   "corps": "6ca2027f382b",
+   "Peut-on trouver un travail sans parler français ?": "610431bb621d",
+   "Comment apprendre le luxembourgeois gratuitement en ligne ?": "88e438e5df38",
+   "Puis-je apprendre le luxembourgeois pendant mes heures de travail ?": "410d54ee1b3f",
+   "Un adulte qui lit ou écrit mal peut-il prendre des cours gratuits ?": "fea658787df7",
+   "Comment rencontrer du monde au Luxembourg ?": "530ebbf162f1"
+  },
+  "vote": {
+   "corps": "b0d23785a33a",
+   "Je suis étranger, est-ce que je peux voter au Luxembourg ?": "83f37b17d63d",
+   "Jusqu'à quand peut-on s'inscrire sur les listes électorales ?": "4ccbc6c2f33f",
+   "Le vote est-il vraiment obligatoire pour un étranger inscrit ?": "09eacb509626"
   }
  }
 }

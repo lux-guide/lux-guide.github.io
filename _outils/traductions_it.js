@@ -750,5 +750,65 @@ module.exports = {
       ["Qui aide à payer un enterrement ?", "Chi aiuta a pagare un funerale?", "La cassa malattia della persona versa al massimo 1.289,91 euro a chi ha pagato. Le mandi le fatture pagate e un estratto dell'atto di morte. L'importo copre la bara, il trasporto, la tomba, la cremazione e le tasse del comune. Chieda due preventivi e le tariffe del Suo comune."],
       ["Mes enfants paieront-ils un impôt sur mon héritage ?", "I miei figli pagheranno una tassa sulla mia eredità?", "Non sulla parte che la legge dà loro: l'aliquota è dello 0 %. Se un testamento dà a uno più della sua parte, paga il 2,5 o il 5 % su quello che riceve in più. Anche senza tasse, bisogna presentare una dichiarazione, entro 6 mesi se il decesso avviene in Lussemburgo."],
       ["Comment faire un testament ?", "Come fare testamento?", "Il più semplice: lo scriva tutto a mano, con data e firma. Scritto al computer non vale nulla. Perché si ritrovi, lo iscriva nel registro delle ultime volontà: 10 € online, 20 € su carta. Può anche farlo da un notaio."]]
+  },
+  handicap: {
+    fichier: "disabilita-e-assistenza", titre: "Disabilità e non autosufficienza", seo: "Disabilità in Lussemburgo: tessere, parcheggio, assistenza", theme: "Salute",
+    resume: "Tessere d'invalidità, parcheggio, trasporto su prenotazione, assicurazione dipendenza: cosa esiste e dove chiederlo.",
+    corps: [
+      "Ogni aiuto ha la sua domanda, e nessuno arriva da solo. Due sono aperti anche ai frontalieri.",
+      { h: "La tessera d'invalidità o di priorità" },
+      "È gratuita, per chi ha un'invalidità di almeno il 30 % e vive o lavora regolarmente in Lussemburgo. La tessera A va dal 30 al 49 % di invalidità fisica, la tessera B comincia dal 50 %. La tessera C è per chi non può spostarsi senza un'altra persona, e dà gli stessi diritti a quella persona. La tessera di priorità garantisce un posto a sedere e la precedenza nelle file.",
+      "Il modulo si manda in due copie al ministère des Affaires intérieures, con due foto e un documento d'identità. Un frontaliero aggiunge un certificato di lavoro. Non serve un certificato medico: il controllo medico La contatta dopo. Con una tessera B o C non paga la tassa sull'auto, se lo chiede.",
+      { h: "Parcheggiare e spostarsi" },
+      "La tessera blu di parcheggio dà accesso ai posti riservati, in Lussemburgo e in tutta l'Unione. Si chiede al Ministero della Mobilità, con un certificato medico di meno di tre mesi. Bisogna vivere nel Paese, e la disabilità deve in linea di principio durare più di sei mesi.",
+      "Adapto è un trasporto gratuito su prenotazione, dai 12 anni, per chi vive nel Paese e non può in modo definitivo usare i trasporti pubblici. Un problema passeggero, come una gamba rotta, non dà diritto.",
+      { h: "L'assicurazione dipendenza" },
+      "L'assicurazione dipendenza (assurance dépendance) paga l'aiuto di un'altra persona per lavarsi, andare in bagno, mangiare, vestirsi o muoversi. Bisogna aver bisogno di almeno tre ore e mezza di aiuto a settimana, per più di sei mesi. L'età e il reddito non contano. L'aiuto viene da un professionista, pagato direttamente dalla CNS, o da un familiare, e allora ogni mese è versata una somma.",
+      "Può anche pagare apparecchi e l'adattamento della casa, fino a 35.000 euro. Non compri nulla prima dell'accordo: dopo non c'è rimborso.",
+      "Mandi il modulo alla CNS, con la relazione del Suo medico, gratuita per Lei. Un valutatore prende poi appuntamento. In caso di rifiuto ha 40 giorni per opporsi, per raccomandata.",
+      "Un frontaliero assicurato in Lussemburgo può ricevere la somma mensile. Le cure e gli apparecchi si chiedono alla cassa malattia del Paese in cui vive."
+    ],
+    aRetenir: ["Tessera d'invalidità: gratuita, anche per i frontalieri.", "Assicurazione dipendenza: da tre ore e mezza di aiuto a settimana, senza condizioni di età o di reddito.", "Aspetti l'accordo prima di comprare apparecchi o fare lavori."],
+    faq: [["Mon parent âgé ne peut plus vivre seul, quelles solutions ?", "Mio padre o mia madre non può più vivere da solo: che soluzioni ci sono?", "Prima un aiuto a casa: l'assicurazione dipendenza può pagare cure e ore di aiuto. Se serve una struttura, ci sono case per anziani e alloggi assistiti, dove si tiene la propria casa. Chieda più prezzi e si iscriva a più liste. Se la pensione non basta, lo Stato può pagarne una parte."],
+      ["La maison de retraite est trop chère, existe-t-il une aide ?", "La casa di riposo è troppo cara: c'è un aiuto?", "Sì, il complemento per persone anziane, versato dal fondo nazionale di solidarietà (FNS). Aiuta a pagare una struttura o un alloggio assistito, se sono autorizzati, quando il reddito non basta. L'importo dipende dal prezzo della camera e dalle risorse della persona e del coniuge. Lo chieda appena ha un posto."],
+      ["Comment obtenir une carte d'invalidité ?", "Come ottenere una tessera d'invalidità?", "È gratuita, dal 30 % di invalidità, per chi vive o lavora in Lussemburgo. Mandi il modulo in due copie al ministère des Affaires intérieures, con due foto e un documento d'identità. Non serve un certificato medico."],
+      ["Comment demander l'assurance dépendance ?", "Come chiedere l'assicurazione dipendenza?", "Mandi il modulo alla CNS, con la relazione del Suo medico, gratuita per Lei. Bisogna aver bisogno di almeno tre ore e mezza di aiuto a settimana, per più di sei mesi. Un valutatore prende poi appuntamento."]]
+  },
+  langues: {
+    fichier: "imparare-le-lingue", titre: "Lingue e integrazione", seo: "Lingue in Lussemburgo: quali servono e dove seguire corsi", theme: "Ambientarsi",
+    resume: "Tre lingue amministrative, molto inglese al lavoro, e corsi pubblici per adulti.",
+    corps: [
+      "Il Paese funziona con tre lingue amministrative. Il francese domina negli uffici e nei negozi, il tedesco nella stampa e nella scuola elementare, il lussemburghese nella vita sociale e nelle associazioni. L'inglese si è imposto nella finanza e nelle istituzioni europee, al punto che ci si può lavorare a lungo senza parlare le altre tre.",
+      "C'è però un limite netto: il lussemburghese è indispensabile per la naturalizzazione e per molti impieghi pubblici o a contatto con il pubblico. Se è nei Suoi progetti, cominci presto: raggiungere il livello richiede tempo.",
+      "L'istituto nazionale delle lingue, INLL, offre corsi per adulti in dieci lingue, tra cui lussemburghese, francese, tedesco e inglese. Organizza anche l'esame di lussemburghese richiesto per la naturalizzazione: livello B1 nell'ascolto, A2 nel parlato. Anche i comuni e il servizio di formazione degli adulti offrono corsi, a volte più vicini a casa."
+    ],
+    aRetenir: ["Tre lingue amministrative, più l'inglese al lavoro.", "La naturalizzazione dipende dal lussemburghese.", "Corsi per adulti all'INLL e nei comuni."],
+    faq: [["Peut-on trouver un travail sans parler français ?", "Posso trovare lavoro senza parlare francese?", "Sì, in certi mestieri. L'inglese è molto presente nelle imprese internazionali. Molti posti chiedono però il francese o il tedesco, e il pubblico impiego spesso le tre lingue del Paese."],
+      ["Comment apprendre le luxembourgeois gratuitement en ligne ?", "Come imparare il lussemburghese gratis online?", "Usi LLO.LU, il sito dello Stato, al computer o sul telefono. È gratuito e funziona in francese, tedesco, inglese o lussemburghese. Un test facoltativo Le dice da quale livello cominciare."],
+      ["Puis-je apprendre le luxembourgeois pendant mes heures de travail ?", "Posso imparare il lussemburghese durante l'orario di lavoro?", "Sì, con il congedo linguistico (congé linguistique): fino a 200 ore pagate, in due parti da 80 a 120 ore, dopo 6 mesi presso lo stesso datore di lavoro. Mandi la domanda al Ministero del Lavoro prima dell'inizio del corso."],
+      ["Un adulte qui lit ou écrit mal peut-il prendre des cours gratuits ?", "Un adulto che legge o scrive male può seguire corsi gratuiti?", "Sì, lo Stato offre corsi gratuiti per leggere, scrivere, calcolare e usare un computer. Ci sono in francese, tedesco, portoghese o lussemburghese, da 2 a 6 ore a settimana. Si può cominciare durante l'anno. Chiami l'80 02 99 99: è gratuito e anonimo."],
+      ["Comment rencontrer du monde au Luxembourg ?", "Come conoscere gente in Lussemburgo?", "I corsi di lingua del Suo comune sono un buon inizio: si incontra gente del quartiere. Un'associazione, un club sportivo o il volontariato hanno lo stesso effetto. Qualche frase in lussemburghese aiuta: è la lingua delle associazioni."]]
+  },
+  vote: {
+    fichier: "votare", titre: "Votare e partecipare", seo: "Votare in Lussemburgo da stranieri: elezioni comunali e scadenze", theme: "Ambientarsi",
+    resume: "Ogni residente straniero può votare alle comunali, senza durata minima di residenza. Una volta iscritti, il voto è obbligatorio.",
+    corps: [
+      "Quasi la metà degli abitanti non ha la nazionalità lussemburghese, e molti non sanno di poter votare. Il diritto esiste, ed è ampio per le elezioni comunali. Ma bisogna iscriversi da soli, e l'iscrizione è un impegno.",
+      { h: "Comunali: aperte a tutti i residenti" },
+      "Le elezioni comunali scelgono il consiglio del Suo comune, che decide su scuole, asili, urbanistica e tasse locali. Da una riforma del 2022, ogni residente straniero può votare, dell'Unione o di fuori, senza durata minima di residenza. La vecchia condizione di cinque anni è sparita. Basta avere diciotto anni il giorno del voto, vivere in Lussemburgo e, se viene da fuori dell'Unione, avere un permesso di soggiorno valido.",
+      "L'iscrizione non è automatica per uno straniero: si chiede al comune o su MyGuichet, al più tardi 55 giorni prima del voto, quasi due mesi prima. È qui che il diritto si perde più spesso: l'interesse nasce durante la campagna, quando le liste sono già chiuse.",
+      { h: "Una volta iscritti, votare è un obbligo" },
+      "Il voto è obbligatorio per tutti gli iscritti, qualunque sia la nazionalità. L'iscrizione vale per le elezioni seguenti finché non chiede la cancellazione. Sono scusati gli elettori con più di 75 anni e chi, al momento del voto, vive in un altro comune.",
+      "Non votare senza motivo può costare una multa, da 100 a 250 euro la prima volta, e da 500 a 1.000 euro se succede di nuovo entro cinque anni. Se non può votare, lo scriva al procuratore di Stato (procureur d'État), con le prove. Se sa che sarà assente, chieda al comune il voto per corrispondenza, al più presto dodici settimane e al più tardi 25 giorni prima, o 40 giorni se i documenti vanno spediti all'estero: il voto per procura non esiste.",
+      { h: "Europee e legislative" },
+      "Alle elezioni europee, i cittadini di un altro Stato dell'Unione che vivono in Lussemburgo possono votare per i sei deputati eletti qui. Anche qui bisogna iscriversi, con la stessa scadenza, e solo la prima volta. Chi vota qui non può votare anche nel Paese d'origine per la stessa elezione. I cittadini di Paesi fuori dall'Unione non hanno questo diritto.",
+      "Le elezioni legislative, per la Camera dei deputati, sono riservate a chi ha la nazionalità lussemburghese e diciotto anni. È una delle ragioni pratiche per chiedere la nazionalità, che da parte lussemburghese si può cumulare con quella d'origine.",
+      { h: "Le prossime date" },
+      "Le prossime legislative sono attese nel 2028, cinque anni dopo quelle di ottobre 2023. Le prossime comunali saranno nel 2029, sei anni dopo quelle di giugno 2023, e anche le europee tornano nel 2029, cinque anni dopo quelle di giugno 2024. Le date esatte sono sul sito ufficiale delle elezioni."
+    ],
+    aRetenir: ["Comunali: ogni residente straniero può votare, senza durata minima di residenza.", "Iscriversi al più tardi 55 giorni prima del voto.", "Una volta iscritti, il voto è obbligatorio, con multa per chi non vota."],
+    faq: [["Je suis étranger, est-ce que je peux voter au Luxembourg ?", "Sono straniero: posso votare in Lussemburgo?", "Alle comunali sì, qualunque sia la nazionalità e senza durata minima di residenza. Alle europee sì, se è cittadino di un altro Stato dell'Unione. Le legislative sono riservate ai lussemburghesi."],
+      ["Jusqu'à quand peut-on s'inscrire sur les listes électorales ?", "Fino a quando ci si può iscrivere per votare?", "Al più tardi 55 giorni prima del voto, per le comunali e per le europee. Si chiede al comune o online. L'iscrizione vale poi per le elezioni seguenti."],
+      ["Le vote est-il vraiment obligatoire pour un étranger inscrit ?", "Il voto è davvero obbligatorio per uno straniero iscritto?", "Sì, qualunque sia la nazionalità. Non votare senza motivo può costare da 100 a 250 euro, e da 500 a 1.000 euro se succede di nuovo entro cinque anni. Chi ha più di 75 anni è scusato."]]
   }
 };

@@ -40,13 +40,13 @@
 <url><loc>https://lux-guide.github.io/fiches/assurance-auto.html</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://lux-guide.github.io/fiches/transport.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://lux-guide.github.io/fiches/telecom.html</loc><lastmod>2026-12-29</lastmod></url>
-<url><loc>https://lux-guide.github.io/fiches/langues.html</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://lux-guide.github.io/fiches/langues.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://lux-guide.github.io/fiches/nationalite.html</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://lux-guide.github.io/fiches/dechets.html</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://lux-guide.github.io/fiches/pension.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://lux-guide.github.io/fiches/chomage.html</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://lux-guide.github.io/fiches/contrat-travail.html</loc><lastmod>2026-12-28</lastmod></url>
-<url><loc>https://lux-guide.github.io/fiches/handicap.html</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://lux-guide.github.io/fiches/handicap.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://lux-guide.github.io/fiches/violences.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://lux-guide.github.io/fiches/probleme-travail.html</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://lux-guide.github.io/fiches/probleme-logement.html</loc><lastmod>2026-12-29</lastmod></url>
@@ -63,7 +63,7 @@
 <url><loc>https://lux-guide.github.io/fiches/titre-sejour.html</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://lux-guide.github.io/fiches/animaux.html</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://lux-guide.github.io/fiches/metiers-sante.html</loc><lastmod>2026-12-28</lastmod></url>
-<url><loc>https://lux-guide.github.io/fiches/vote.html</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://lux-guide.github.io/fiches/vote.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://lux-guide.github.io/fiches/energie.html</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://lux-guide.github.io/salaire-net/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://lux-guide.github.io/communes/</loc><lastmod>2026-12-28</lastmod></url>
@@ -220,6 +220,9 @@
 <url><loc>https://lux-guide.github.io/en/finding-a-job.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://lux-guide.github.io/en/separation-and-divorce.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://lux-guide.github.io/en/after-a-death.html</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://lux-guide.github.io/en/disability-and-care.html</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://lux-guide.github.io/en/learning-the-languages.html</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://lux-guide.github.io/en/voting.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://lux-guide.github.io/pt/</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://lux-guide.github.io/pt/chegada.html</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://lux-guide.github.io/pt/seguranca-social.html</loc><lastmod>2026-12-28</lastmod></url>
@@ -259,6 +262,9 @@
 <url><loc>https://lux-guide.github.io/pt/procurar-emprego.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://lux-guide.github.io/pt/separacao-e-divorcio.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://lux-guide.github.io/pt/depois-de-uma-morte.html</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://lux-guide.github.io/pt/deficiencia-e-dependencia.html</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://lux-guide.github.io/pt/aprender-as-linguas.html</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://lux-guide.github.io/pt/votar.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://lux-guide.github.io/de/</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://lux-guide.github.io/de/ankunft.html</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://lux-guide.github.io/de/sozialversicherung.html</loc><lastmod>2026-12-28</lastmod></url>
@@ -297,6 +303,9 @@
 <url><loc>https://lux-guide.github.io/de/arbeit-finden.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://lux-guide.github.io/de/trennung-und-scheidung.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://lux-guide.github.io/de/nach-einem-todesfall.html</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://lux-guide.github.io/de/behinderung-und-pflege.html</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://lux-guide.github.io/de/sprachen-lernen.html</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://lux-guide.github.io/de/waehlen.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://lux-guide.github.io/it/</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://lux-guide.github.io/it/arrivo.html</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://lux-guide.github.io/it/previdenza-sociale.html</loc><lastmod>2026-12-28</lastmod></url>
@@ -335,4 +344,7 @@
 <url><loc>https://lux-guide.github.io/it/cercare-lavoro.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://lux-guide.github.io/it/separazione-e-divorzio.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://lux-guide.github.io/it/dopo-un-decesso.html</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://lux-guide.github.io/it/disabilita-e-assistenza.html</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://lux-guide.github.io/it/imparare-le-lingue.html</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://lux-guide.github.io/it/votare.html</loc><lastmod>2026-12-29</lastmod></url>
 </urlset>
