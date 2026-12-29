@@ -118,6 +118,7 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche"]
   },
   de: {
+    "Ich bin von der Arbeit völlig erschöpft und denke an Burn-out. Was tun?": ["Ich habe Burnout"],
     "Verliere ich die Studienbeihilfe, wenn ich arbeite?": ["Ich studiere und arbeite, was ist mit der Beihilfe"],
     "Darf ich neben meinem Job selbstständig arbeiten?": ["Kann ich nebenbei selbstständig sein", "Nebengewerbe, Nebenjob als Selbstständiger"],
     "Brauche ich für Deutschland eine Umweltplakette?": ["Brauche ich eine grüne Plakette für Trier"],
