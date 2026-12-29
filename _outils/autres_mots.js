@@ -5,6 +5,8 @@
 "use strict";
 module.exports = {
   en: {
+    "Where can I get a free, anonymous HIV test?": ["STD test, STI screening"],
+    "Are music or dance lessons free for children?": ["Piano lessons for my daughter", "guitar violin lessons"],
     "How much does a summer job pay?": ["Can my 16 year old son or daughter work"],
     "Can we buy a home together without being married?": ["Buy a house with my boyfriend, not married"],
     "As an adult, can I go back to school or get my diploma?": ["I want to go back to school at 35"],
@@ -78,6 +80,9 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "Como recorrer à comissão das rendas (commission des loyers)?": ["Contestar a renda na comissão"],
+    "Onde fazer um teste do VIH gratuito e anónimo?": ["Teste de sida anónimo, doença sexual"],
+    "As aulas de música ou dança são gratuitas para as crianças?": ["Aulas de piano para a minha filha"],
     "Quanto se ganha num trabalho de verão?": ["O meu filho tem 16 anos, pode trabalhar"],
     "Sou dador de órgãos no Luxemburgo?": ["Doação de órgãos"],
     "Podemos comprar casa os dois sem sermos casados?": ["Comprar casa com o namorado sem casar"],
@@ -153,6 +158,8 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche"]
   },
   de: {
+    "Wie wende ich mich an die Mietkommission (commission des loyers)?": ["Mietkommission", "Miete anfechten"],
+    "Ist Musik- oder Tanzunterricht für Kinder kostenlos?": ["Klavierunterricht für meine Tochter"],
     "Was verdient man mit einem Ferienjob?": ["Darf mein Sohn mit 16 arbeiten"],
     "Können wir zusammen kaufen, ohne verheiratet zu sein?": ["Haus kaufen mit Freund, nicht verheiratet"],
     "Kann ich als Erwachsener wieder zur Schule gehen oder einen Abschluss machen?": ["Ich will das Abitur nachholen", "Abendschule für Erwachsene"],
@@ -239,6 +246,7 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "I corsi di musica o danza sono gratuiti per i bambini?": ["Lezioni di pianoforte per mia figlia"],
     "Quanto si guadagna con un lavoro estivo?": ["Mio figlio ha 16 anni, può lavorare"],
     "Da adulto posso riprendere gli studi o prendere il diploma?": ["Corsi serali per adulti, scuola serale"],
     "La logopedia è rimborsata?": ["Mio figlio ha bisogno del logopedista"],
@@ -313,6 +321,9 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido"]
   },
   es: {
+    "¿Cómo acudir a la comisión de alquileres (commission des loyers)?": ["Reclamar el alquiler a la comisión"],
+    "¿Dónde hacerse una prueba del VIH gratis y anónima?": ["Prueba de sida anónima"],
+    "¿Son gratis las clases de música o danza para los niños?": ["Clases de piano para mi hija"],
     "¿Cuánto se gana en un trabajo de verano?": ["Mi hijo tiene 16 años, puede trabajar"],
     "¿Podemos comprar una vivienda entre dos sin estar casados?": ["Comprar casa con mi novio sin casarnos"],
     "Soy adulto, ¿puedo volver a estudiar o sacar el título?": ["Clases por la noche para adultos, graduado escolar"],

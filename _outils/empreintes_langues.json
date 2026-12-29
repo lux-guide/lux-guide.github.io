@@ -47,7 +47,8 @@
    "Le loyer en espèces, est-ce permis ?": "6be76c68144c",
    "Mon loyer est-il trop cher selon la loi ?": "e30cb5d7573a",
    "Mon locataire ne paie plus, que faire ?": "71165ddd26cb",
-   "Un logement meublé peut-il coûter beaucoup plus cher ?": "3dbe76919ec5"
+   "Un logement meublé peut-il coûter beaucoup plus cher ?": "3dbe76919ec5",
+   "Comment saisir la commission des loyers ?": "1f425fffc9ec"
   },
   "chomage": {
    "corps": "4db5e95c91fe",
@@ -120,7 +121,8 @@
    "Mon enfant peut-il aller à l'école dans une autre commune ?": "f587b1221249",
    "Est-il facile d'avoir une place en école européenne publique ?": "6d5da2f132e0",
    "Quel lycée choisir pour mon enfant ?": "587ec9e5fbaa",
-   "Je travaille pour une institution européenne, dans quelle école va mon enfant ?": "70a6185c934d"
+   "Je travaille pour une institution européenne, dans quelle école va mon enfant ?": "70a6185c934d",
+   "Les cours de musique ou de danse sont-ils gratuits pour les enfants ?": "7cdea1d7ef86"
   },
   "impots_classes": {
    "corps": "b7128ff7443e",
@@ -328,7 +330,8 @@
    "Ai-je droit à une sage-femme à domicile après la naissance ?": "24601027fac9",
    "Le cannabis est-il autorisé au Luxembourg ?": "136ff8df4a6d",
    "Faut-il passer par un généraliste pour voir un spécialiste ?": "b2565f3e0f9e",
-   "Suis-je donneur d'organes au Luxembourg ?": "2bf6c3f62e77"
+   "Suis-je donneur d'organes au Luxembourg ?": "2bf6c3f62e77",
+   "Où faire un test du VIH gratuit et anonyme ?": "6d1a17370e81"
   },
   "declaration_impot": {
    "corps": "129d527d6c44",
@@ -443,7 +446,8 @@
    "Comment travailler comme enseignant au Luxembourg ?": "e54ccfa1eb76",
    "Comment travailler pour les institutions européennes à Luxembourg ?": "5121800b0009",
    "Comment se passe le recrutement dans la fonction publique ?": "2361812b747c",
-   "Adulte, puis-je reprendre des études ou passer mon diplôme ?": "d1339e20d6e0"
+   "Adulte, puis-je reprendre des études ou passer mon diplôme ?": "d1339e20d6e0",
+   "Comment devenir chauffeur de bus au Luxembourg ?": "58dfc384140e"
   },
   "separation": {
    "corps": "48a27db631b6",
@@ -654,7 +658,8 @@
    "Le loyer en espèces, est-ce permis ?": "6be76c68144c",
    "Mon loyer est-il trop cher selon la loi ?": "e30cb5d7573a",
    "Mon locataire ne paie plus, que faire ?": "71165ddd26cb",
-   "Un logement meublé peut-il coûter beaucoup plus cher ?": "3dbe76919ec5"
+   "Un logement meublé peut-il coûter beaucoup plus cher ?": "3dbe76919ec5",
+   "Comment saisir la commission des loyers ?": "1f425fffc9ec"
   },
   "chomage": {
    "corps": "4db5e95c91fe",
@@ -727,7 +732,8 @@
    "Est-il facile d'avoir une place en école européenne publique ?": "6d5da2f132e0",
    "Quel lycée choisir pour mon enfant ?": "587ec9e5fbaa",
    "Je ne comprends pas l'enseignant de mon enfant, qui peut traduire ?": "9239baee56cd",
-   "Je travaille pour une institution européenne, dans quelle école va mon enfant ?": "70a6185c934d"
+   "Je travaille pour une institution européenne, dans quelle école va mon enfant ?": "70a6185c934d",
+   "Les cours de musique ou de danse sont-ils gratuits pour les enfants ?": "7cdea1d7ef86"
   },
   "impots_classes": {
    "corps": "b7128ff7443e",
@@ -916,7 +922,8 @@
    "Ai-je droit à une sage-femme à domicile après la naissance ?": "24601027fac9",
    "Le cannabis est-il autorisé au Luxembourg ?": "136ff8df4a6d",
    "Les vaccins sont-ils obligatoires ?": "39a877e8f724",
-   "Suis-je donneur d'organes au Luxembourg ?": "2bf6c3f62e77"
+   "Suis-je donneur d'organes au Luxembourg ?": "2bf6c3f62e77",
+   "Où faire un test du VIH gratuit et anonyme ?": "6d1a17370e81"
   },
   "declaration_impot": {
    "corps": "129d527d6c44",
@@ -1031,7 +1038,8 @@
    "Comment travailler comme enseignant au Luxembourg ?": "e54ccfa1eb76",
    "Comment travailler pour les institutions européennes à Luxembourg ?": "5121800b0009",
    "Comment se passe le recrutement dans la fonction publique ?": "2361812b747c",
-   "Adulte, puis-je reprendre des études ou passer mon diplôme ?": "d1339e20d6e0"
+   "Adulte, puis-je reprendre des études ou passer mon diplôme ?": "d1339e20d6e0",
+   "Comment devenir chauffeur de bus au Luxembourg ?": "58dfc384140e"
   },
   "separation": {
    "corps": "48a27db631b6",
@@ -1242,7 +1250,8 @@
    "Le loyer en espèces, est-ce permis ?": "6be76c68144c",
    "Mon loyer est-il trop cher selon la loi ?": "e30cb5d7573a",
    "Mon locataire ne paie plus, que faire ?": "71165ddd26cb",
-   "Un logement meublé peut-il coûter beaucoup plus cher ?": "3dbe76919ec5"
+   "Un logement meublé peut-il coûter beaucoup plus cher ?": "3dbe76919ec5",
+   "Comment saisir la commission des loyers ?": "1f425fffc9ec"
   },
   "chomage": {
    "corps": "4db5e95c91fe",
@@ -1315,7 +1324,8 @@
    "Est-il facile d'avoir une place en école européenne publique ?": "6d5da2f132e0",
    "Quel lycée choisir pour mon enfant ?": "587ec9e5fbaa",
    "Je ne comprends pas l'enseignant de mon enfant, qui peut traduire ?": "9239baee56cd",
-   "Je travaille pour une institution européenne, dans quelle école va mon enfant ?": "70a6185c934d"
+   "Je travaille pour une institution européenne, dans quelle école va mon enfant ?": "70a6185c934d",
+   "Les cours de musique ou de danse sont-ils gratuits pour les enfants ?": "7cdea1d7ef86"
   },
   "impots_classes": {
    "corps": "b7128ff7443e",
@@ -1504,7 +1514,8 @@
    "Ai-je droit à une sage-femme à domicile après la naissance ?": "24601027fac9",
    "Le cannabis est-il autorisé au Luxembourg ?": "136ff8df4a6d",
    "Les vaccins sont-ils obligatoires ?": "39a877e8f724",
-   "Suis-je donneur d'organes au Luxembourg ?": "2bf6c3f62e77"
+   "Suis-je donneur d'organes au Luxembourg ?": "2bf6c3f62e77",
+   "Où faire un test du VIH gratuit et anonyme ?": "6d1a17370e81"
   },
   "declaration_impot": {
    "corps": "129d527d6c44",
@@ -1619,7 +1630,8 @@
    "Comment travailler comme enseignant au Luxembourg ?": "e54ccfa1eb76",
    "Comment travailler pour les institutions européennes à Luxembourg ?": "5121800b0009",
    "Comment se passe le recrutement dans la fonction publique ?": "2361812b747c",
-   "Adulte, puis-je reprendre des études ou passer mon diplôme ?": "d1339e20d6e0"
+   "Adulte, puis-je reprendre des études ou passer mon diplôme ?": "d1339e20d6e0",
+   "Comment devenir chauffeur de bus au Luxembourg ?": "58dfc384140e"
   },
   "separation": {
    "corps": "48a27db631b6",
@@ -1829,7 +1841,8 @@
    "Le loyer en espèces, est-ce permis ?": "6be76c68144c",
    "Mon loyer est-il trop cher selon la loi ?": "e30cb5d7573a",
    "Mon locataire ne paie plus, que faire ?": "71165ddd26cb",
-   "Un logement meublé peut-il coûter beaucoup plus cher ?": "3dbe76919ec5"
+   "Un logement meublé peut-il coûter beaucoup plus cher ?": "3dbe76919ec5",
+   "Comment saisir la commission des loyers ?": "1f425fffc9ec"
   },
   "contrat_travail": {
    "corps": "da455144cbe4",
@@ -1894,7 +1907,8 @@
    "Ai-je droit à une sage-femme à domicile après la naissance ?": "24601027fac9",
    "Le cannabis est-il autorisé au Luxembourg ?": "136ff8df4a6d",
    "Faut-il passer par un généraliste pour voir un spécialiste ?": "b2565f3e0f9e",
-   "Suis-je donneur d'organes au Luxembourg ?": "2bf6c3f62e77"
+   "Suis-je donneur d'organes au Luxembourg ?": "2bf6c3f62e77",
+   "Où faire un test du VIH gratuit et anonyme ?": "6d1a17370e81"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -1909,7 +1923,8 @@
    "Mon enfant peut-il aller à l'école dans une autre commune ?": "f587b1221249",
    "Est-il facile d'avoir une place en école européenne publique ?": "6d5da2f132e0",
    "Quel lycée choisir pour mon enfant ?": "587ec9e5fbaa",
-   "Je travaille pour une institution européenne, dans quelle école va mon enfant ?": "70a6185c934d"
+   "Je travaille pour une institution européenne, dans quelle école va mon enfant ?": "70a6185c934d",
+   "Les cours de musique ou de danse sont-ils gratuits pour les enfants ?": "7cdea1d7ef86"
   },
   "impots_classes": {
    "corps": "b7128ff7443e",
@@ -2139,7 +2154,8 @@
    "Comment travailler comme enseignant au Luxembourg ?": "e54ccfa1eb76",
    "Comment travailler pour les institutions européennes à Luxembourg ?": "5121800b0009",
    "Comment se passe le recrutement dans la fonction publique ?": "2361812b747c",
-   "Adulte, puis-je reprendre des études ou passer mon diplôme ?": "d1339e20d6e0"
+   "Adulte, puis-je reprendre des études ou passer mon diplôme ?": "d1339e20d6e0",
+   "Comment devenir chauffeur de bus au Luxembourg ?": "58dfc384140e"
   },
   "demenager": {
    "corps": "abb2cdcfee58",

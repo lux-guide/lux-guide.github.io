@@ -8,6 +8,7 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "piano lessons for my daughter": "ecole", "I want to be a bus driver": "emploi", "rent commission how does it work": "bail",
     "buy a house with my boyfriend not married": "achat", "can my 16 year old son work": "etudes", "am I an organ donor": "sante_pratique",
     "my child needs a speech therapist": "assurance_sante", "I found a wallet on the street": "papiers", "I want to go back to school at 35": "emploi",
     "my company is laying off many people": "chomage", "my boss wants me to sign a mutual termination agreement": "contrat_travail", "new job pays less than before": "chomage",
@@ -43,6 +44,7 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "aulas de piano para a minha filha": "ecole", "contestar a renda na comissão": "bail",
     "comprar casa com o namorado sem casar": "achat", "estou grávida com contrato a prazo": "probleme_travail",
     "o meu filho precisa de terapia da fala": "assurance_sante", "quero voltar a estudar": "emploi",
     "a empresa vai despedir muita gente": "chomage", "o novo trabalho paga menos": "chomage",
@@ -79,6 +81,7 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "Klavierunterricht für meine Tochter": "ecole", "ich möchte Busfahrer werden": "emploi",
     "Haus kaufen mit Freund nicht verheiratet": "achat", "darf mein Sohn mit 16 arbeiten": "etudes",
     "mein Kind braucht einen Logopäden": "assurance_sante", "ich habe ein Portemonnaie gefunden": "papiers", "ich will das Abitur nachholen": "emploi",
     "mein Chef will mein Gehalt kürzen": "contrat_travail", "Meine Firma macht eine Massenentlassung": "chomage", "neue Arbeit weniger Lohn als vorher": "chomage",
@@ -115,6 +118,7 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "lezioni di pianoforte per mia figlia": "ecole",
     "mio figlio ha 16 anni può lavorare": "etudes", "sono incinta e ho un contratto a termine": "probleme_travail",
     "ho trovato un portafoglio per strada": "papiers", "mio figlio ha bisogno del logopedista": "assurance_sante",
     "il capo vuole ridurre il mio stipendio": "contrat_travail", "la mia azienda licenzia molte persone": "chomage",
@@ -151,6 +155,7 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "clases de piano para mi hija": "ecole", "reclamar el alquiler a la comisión": "bail",
     "comprar casa con mi novio sin casarnos": "achat", "mi hijo tiene 16 años puede trabajar": "etudes",
     "soy diabético, los sensores se pagan": "assurance_sante", "mi hijo necesita un logopeda": "assurance_sante", "quiero volver a estudiar": "emploi",
     "firmar un acuerdo para dejar el trabajo": "contrat_travail", "mi empresa va a despedir a mucha gente": "chomage",
