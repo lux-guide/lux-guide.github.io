@@ -5,6 +5,9 @@
 "use strict";
 module.exports = {
   en: {
+    "I am treated badly at work because of my origin. What can I do?": ["there is racism at my job", "my boss is racist"],
+    "I got a payment order or a bailiff came. What do I do?": ["letter from the court about a debt"],
+    "Can a relative do my paperwork for me?": ["can my son do my paperwork online"],
     "Is contraception free?": ["is the pill free", "free birth control"],
     "At what age can you buy alcohol or cigarettes?": ["what is the drinking age", "legal age for alcohol"],
     "What help is there to buy a bike?": ["grant for electric bikes", "subsidy for an electric bike"],
@@ -30,6 +33,8 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "Tratam-me mal no trabalho por causa da minha origem. O que faço?": ["sofro racismo no trabalho", "o meu chefe é racista"],
+    "Recebi uma ordem de pagamento ou veio um oficial de justiça. O que faço?": ["carta do tribunal por uma dívida"],
     "A contraceção é gratuita?": ["a pílula é gratuita", "pílula de graça"],
     "Com que idade se pode comprar álcool ou cigarros?": ["com que idade se pode beber álcool", "idade para beber álcool"],
     "Não consigo entrar no MyGuichet. A quem ligo?": ["a minha luxtrust não funciona"],
@@ -50,6 +55,9 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche"]
   },
   de: {
+    "Ich werde bei der Arbeit wegen meiner Herkunft schlecht behandelt. Was kann ich tun?": ["ich erlebe Rassismus bei der Arbeit", "mein Chef ist rassistisch"],
+    "Ich habe einen Zahlungsbefehl oder Post vom Gerichtsvollzieher. Was tun?": ["der Gerichtsvollzieher war da", "ich habe einen Zahlungsbefehl bekommen"],
+    "Kann ein Angehöriger meine Behördengänge für mich erledigen?": ["kann mein Sohn meine Anträge machen", "Vollmacht geben"],
     "Ist Verhütung kostenlos?": ["ist die pille kostenlos", "Antibabypille"],
     "Wie bekomme ich in Luxemburg einen Schwangerschaftsabbruch?": ["wo kann ich abtreiben", "Abtreibung"],
     "Welche Regeln gelten für E-Scooter?": ["brauche ich einen helm auf dem e-scooter", "E-Scooter Regeln Helm"],
@@ -77,6 +85,9 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Al lavoro mi trattano male per la mia origine. Cosa faccio?": ["subisco razzismo al lavoro", "il mio capo è razzista"],
+    "Ho ricevuto un'ingiunzione di pagamento o un ufficiale giudiziario. Cosa faccio?": ["è venuto un ufficiale giudiziario", "lettera del tribunale per un debito"],
+    "Un familiare può sbrigare le mie pratiche al posto mio?": ["mio figlio può fare le pratiche per me", "dare una delega"],
     "La contraccezione è gratuita?": ["la pillola è gratuita"],
     "Come si fa un'interruzione di gravidanza in Lussemburgo?": ["dove posso abortire", "aborto"],
     "Dove è vietato fumare?": ["posso fumare ai tavolini all'aperto", "fumare fuori al bar"],
@@ -98,6 +109,8 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido"]
   },
   es: {
+    "Me tratan mal en el trabajo por mi origen. ¿Qué hago?": ["sufro racismo en el trabajo", "mi jefe es racista"],
+    "He recibido una orden de pago o ha venido un agente judicial. ¿Qué hago?": ["carta del juzgado por una deuda"],
     "¿Son gratis los anticonceptivos?": ["la píldora es gratis"],
     "¿Dónde está prohibido fumar?": ["puedo fumar en la terraza de un café"],
     "¿A qué edad se puede comprar alcohol o tabaco?": ["a qué edad se puede beber alcohol", "edad para beber alcohol"],
