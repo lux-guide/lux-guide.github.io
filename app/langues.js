@@ -18,10 +18,10 @@
   };
   // Des mots courants, qui disent la langue mais comptent aussi pour le sujet.
   var SIGNES = {
-    en: "got fine ticket salary salaries calculator earn was stolen lost bike phone bill wrong work job home house flat rent landlord pay tax school child children husband wife money car doctor help find open register holiday salary boss neighbour",
+    en: "really free transport bus got fine ticket salary salaries calculator earn was stolen lost bike phone bill wrong work job home house flat rent landlord pay tax school child children husband wife money car doctor help find open register holiday salary boss neighbour",
     pt: "abrir empresa trabalhar votar apartamento bicicleta quero despedir preciso aprender pagar divorcio divorciar morreu mae pai bolsa estudo estudar casar consigo perdi emprego trabalho casa renda senhorio carro filho filha filhos marido mulher dinheiro escola imposto impostos medico autocarro comboio custa carta creche ajuda ferias receber vizinho patrao noite demito demitir faz",
-    de: "wurde gestohlen verloren fahrrad braucht pflege vater mutter arbeit wohnung miete vermieter zahlen geld kind kinder schule steuer steuern auto arzt hilfe krank urlaub mann frau kostet kostenlos schwanger nachbar chef lohn rente",
-    it: "appartamento bicicletta aprire internet dichiaro trovo licenziato licenziata lavorare pagare divorzio divorziare morto morta padre madre borsa studio studiare sposarsi riesco lavoro casa affitto proprietario soldi figlio figlia figli scuola tasse auto medico aiuto marito moglie costa andare diritto assegni ferie gratuito patente pensione vicino notte capo stipendio",
+    de: "wird diplom anerkannt wurde gestohlen verloren fahrrad braucht pflege vater mutter arbeit wohnung miete vermieter zahlen geld kind kinder schule steuer steuern auto arzt hilfe krank urlaub mann frau kostet kostenlos schwanger nachbar chef lohn rente",
+    it: "davvero mettermi proprio malato neonato appartamento bicicletta aprire internet dichiaro trovo licenziato licenziata lavorare pagare divorzio divorziare morto morta padre madre borsa studio studiare sposarsi riesco lavoro casa affitto proprietario soldi figlio figlia figli scuola tasse auto medico aiuto marito moglie costa andare diritto assegni ferie gratuito patente pensione vicino notte capo stipendio",
     es: "salario sueldo cobro cobrar bruto pagar paga divorcio divorciarme murio madre padre beca estudios estudiar casarme perdi perdido empleo trabajo trabajar trabajando casa piso vivienda alquiler alquilar dueno propietario coche hijo hija hijos hijas marido mujer dinero escuela colegio impuesto impuestos medico autobus tren cuesta permiso carnet guarderia ayuda ayudas vacaciones vecino jefe empresa noche despedido despedida despedir dimitir paro jubilarme fianza abrir cuenta buscar encontrar encuentro aprender embarazada enfermo enferma bebe multa ciudadano espanol espanola hablo habla vivo vivir autonomo autonoma tarjeta aparcamiento discapacitado discapacitados hacerme montar becas padres boda idioma idiomas votar reclamar reclamacion seguro mudarme mudo basura perro robado robaron ordenador hipoteca nevera"
   };
   var FINS = {
@@ -95,6 +95,9 @@
     guide.forEach(function (f) {
       I.fiches.push({ f: f, p: doc([[f.t + " " + f.m, 1], [f.r + " " + f.q.map(function (x) { return x[0]; }).join(" "), .7], [f.c.join(" ") + " " + f.k.join(" "), .45]]) });
       f.q.forEach(function (x) { I.faq.push({ f: f, q: x, titre: racines(l, x[0]), p: doc([[x[0], 1], [f.t + " " + f.m, .6], [x[1], .4]]) }); });
+      // La même question dite autrement (_outils/autres_mots.js) : on compare à cette
+      // phrase-là, on affiche la question d'origine.
+      Object.keys(f.a || {}).forEach(function (i) { var x = f.q[i]; f.a[i].forEach(function (t) { I.faq.push({ f: f, q: x, titre: racines(l, t), p: doc([[t, 1], [x[0], .8], [f.t + " " + f.m, .6], [x[1], .4]]) }); }); });
     });
     I.poids = function (r) { return Math.log(1 + n / ((df[r] || 0) + .5)); };
     return I;

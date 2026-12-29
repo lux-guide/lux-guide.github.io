@@ -625,12 +625,16 @@ function outilsGuide(l) {
     { f: O.epargne.fichier, t: O.epargne.h1, m: O.epargne.mots, r: O.epargne.chapo, k: [O.epargne.desc], c: [], q: [[O.epargne.question, O.epargne.desc]].concat(EPARGNE_LANGUES[l].qr) }]);
 }
 function guideTrad(l) {
-  var T = TRAD[l];
-  return Object.keys(T).map(function (id) {
+  var T = TRAD[l], A = require("./autres_mots.js")[l], servies = 0;
+  var G = Object.keys(T).map(function (id) {
     var t = T[id], m = MOTS_LANGUES[id];
     if (!(m && m[l])) throw new Error("Mots de recherche absents pour " + l + "/" + id + " : les ajouter dans _outils/mots_langues.js");
     return { f: t.fichier, t: t.titre, m: m[l], r: t.resume, k: t.aRetenir, c: t.corps.map(function (p) { return p.h || (p.l ? p.l.join(" ") : p); }), q: t.faq.map(function (x) { return l === "en" ? x : [x[1], x[2]]; }) };
-  }).concat(outilsGuide(l));
+  });
+  // Les autres façons de dire une question, rangées par le numéro de la question.
+  G.forEach(function (f) { f.q.forEach(function (x, i) { if (A[x[0]]) { (f.a = f.a || {})[i] = A[x[0]]; servies++; } }); });
+  if (servies !== Object.keys(A).length) throw new Error("_outils/autres_mots.js, " + l + " : question inconnue ou en double : " + Object.keys(A).filter(function (q) { return !G.some(function (f) { return f.q.some(function (x) { return x[0] === q; }); }); }).join(" | "));
+  return G.concat(outilsGuide(l));
 }
 // L'aide aux victimes de violences n'est jamais mesurée : la liste est dans app/mesure.js.
 LANGUES.forEach(function (l) { if (lire("app/mesure.js").indexOf(TRAD[l].violences.fichier) < 0) throw new Error(l + "/violences : ajouter « " + TRAD[l].violences.fichier + " » à la liste de app/mesure.js."); });
