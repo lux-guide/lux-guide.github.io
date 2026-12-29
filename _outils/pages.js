@@ -31,7 +31,7 @@ var KB = w.KB;
 // ---------- Les traductions ----------
 // TRAD[langue][fiche]. L'anglais traduit toutes les questions d'une fiche ; les autres
 // langues sont des résumés : le corps en entier, et les questions qui comptent le plus.
-var LG = require("./langues.js"), TRAD = {}, LANGUES = ["en", "pt", "de", "it"];
+var LG = require("./langues.js"), MOTS_LANGUES = require("./mots_langues.js"), TRAD = {}, LANGUES = ["en", "pt", "de", "it"];
 LANGUES.forEach(function (l) { TRAD[l] = require("./traductions_" + l + ".js"); });
 var EN = TRAD.en, EMPREINTES = "_outils/empreintes_langues.json", RELUES = JSON.parse(lire(EMPREINTES));
 function court(x) { return require("crypto").createHash("sha1").update(JSON.stringify(x)).digest("hex").slice(0, 12); }
@@ -132,7 +132,7 @@ function tete(o) {
     '<link rel="preload" href="../assets/polices/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>\n' +
     '<link rel="preload" href="../assets/polices/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>\n' +
     '<link rel="stylesheet" href="../' + v("app/styles.css") + '">\n<link rel="stylesheet" href="../' + v("app/entete.css") + '">\n' +
-    '<link rel="stylesheet" href="../fiches/page.css?v=7">\n' + (o.css ? '<link rel="stylesheet" href="' + o.css + '">\n' : "") +
+    '<link rel="stylesheet" href="../fiches/page.css?v=8">\n' + (o.css ? '<link rel="stylesheet" href="' + o.css + '">\n' : "") +
     '<script type="application/ld+json">' + JSON.stringify(o.ld).replace(/</g, "\\u003c") + "</script>\n" +
     '<script src="../' + v("app/mesure.js") + '" defer></script>\n</head>\n<body>\n\n' +
     (o.la ? enteteTrad(o.la, o.langues) : '<header class="top" id="entete" data-racine="../"></header>\n<script src="../' + v("app/entete.js") + '"></script>\n\n');
@@ -473,14 +473,27 @@ function sommaireTrad(l) {
   var L = LG[l], I = L.index, T = TRAD[l], ids = Object.keys(T), themes = [];
   ids.forEach(function (id) { if (themes.indexOf(T[id].theme) < 0) themes.push(T[id].theme); });
   var h = '<main id="contenu" class="fp">\n<h1>' + I.h1 + '</h1>\n<p class="lead">' + I.chapo(ids.length) + "</p>\n" +
+    '<form id="demande" class="fp-demande"><label for="q">' + L.demande[0] + '</label><div><input id="q" type="text" autocomplete="off" maxlength="200" placeholder="' + esc(L.demande[1]) + '"><button type="submit">' + L.demande[2] + '</button></div></form>\n<div id="reponse" class="fp-reponse" role="status"></div>\n' +
     themes.map(function (th) { return "<section><h2>" + esc(th) + '</h2>\n<ul class="fp-liste">\n' + ids.filter(function (id) { return T[id].theme === th; }).map(function (id) {
       return '<li><a href="' + T[id].fichier + '.html">' + esc(T[id].titre) + "</a><p>" + esc(T[id].resume) + "</p></li>"; }).join("\n") + "\n</ul></section>\n"; }).join("") +
     "<section><h2>" + I.outils + '</h2>\n<p class="lead">' + I.outilsChapo + '</p>\n<ul class="fp-liste">\n' +
-    OUTILS_TRAD.map(function (u, i) { return '<li><a href="' + u + '" hreflang="fr">' + L.liens[i][0] + "</a><p>" + L.liens[i][1] + ".</p></li>"; }).join("\n") + "\n</ul></section>\n</main>\n";
+    OUTILS_TRAD.map(function (u, i) { return '<li><a href="' + u + '" hreflang="fr">' + L.liens[i][0] + "</a><p>" + L.liens[i][1] + ".</p></li>"; }).join("\n") + "\n</ul></section>\n</main>\n" + '<script src="../' + v("app/langues.js") + '" defer></script>\n';
   return { fichier: l + "/index.html", corps: h, rendre: function () {
     return tete({ la: l, titre: I.titre(ids.length), desc: I.desc(ids.length), url: SITE + l + "/", type: "website", langues: SOMMAIRES, ld: { "@context": "https://schema.org", "@graph": [fil([[I.ariane, l + "/"]])] } }) + h + piedTrad(l);
   } };
 }
+
+// Ce que app/langues.js lit pour répondre dans la langue : les fiches traduites, sans habillage.
+function guideTrad(l) {
+  var T = TRAD[l];
+  return Object.keys(T).map(function (id) {
+    var t = T[id], m = MOTS_LANGUES[id];
+    if (!(m && m[l])) throw new Error("Mots de recherche absents pour " + l + "/" + id + " : les ajouter dans _outils/mots_langues.js");
+    return { f: t.fichier, t: t.titre, m: m[l], r: t.resume, k: t.aRetenir, c: t.corps.map(function (p) { return p.h || (p.l ? p.l.join(" ") : p); }), q: t.faq.map(function (x) { return l === "en" ? x : [x[1], x[2]]; }) };
+  });
+}
+// L'aide aux victimes de violences n'est jamais mesurée : la liste est dans app/mesure.js.
+LANGUES.forEach(function (l) { if (lire("app/mesure.js").indexOf(TRAD[l].violences.fichier) < 0) throw new Error(l + "/violences : ajouter « " + TRAD[l].violences.fichier + " » à la liste de app/mesure.js."); });
 
 // ---------- Les lettres ----------
 // Les modèles à trous, écrits dans la page ; app/lettres.js y pose les formulaires.
@@ -888,6 +901,7 @@ pages.forEach(function (p) {
   ecrire(p.fichier, p.rendre(date)); plan.push([adr, date]);
 });
 ecrire("actualites/flux.xml", flux());
+LANGUES.forEach(function (l) { ecrire(l + "/guide.json", JSON.stringify(guideTrad(l)) + "\n"); });
 // L'accueil garde sa marque d'ordre d'octets : lire() l'enlève, on la remet.
 ecrireAccueil();
 function ecrireAccueil() {

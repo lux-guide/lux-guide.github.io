@@ -1,0 +1,178 @@
+// Répondre dans la langue de la question : anglais, portugais, allemand, italien.
+//
+// Les réponses viennent des fiches traduites, dans <langue>/guide.json (fabriqué par
+// _outils/pages.js), chargé seulement quand quelqu'un pose une question. Rien de ce qui
+// est écrit ne quitte l'appareil. Sert à deux endroits : le sommaire de chaque langue
+// (la boîte #demande), et le guide de l'accueil, qui reconnaît la langue.
+// Vérifié par _outils/questions_langues.js.
+(function (w) {
+  "use strict";
+  // Les petits mots de chaque langue : ils disent la langue, et ne comptent pas pour le sujet.
+  var PETITS = {
+    fr: "le la les l un une des de du d au aux et ou a en pour dans sur par avec est sont il elle je j tu nous vous ils que qu qui quoi comment quand combien dois doit puis peux peut mon ma mes mais ce cette ces son sa ses y n ne pas plus s se si faut quel quelle quels quelles c ai suis etre avoir faire fait me moi mon votre notre leur chez sans sous apres avant pourquoi on t m cela ca trop au",
+    en: "the i my how much many do does did can could is are am be a an to where when what which who why in on of for and or it its me we you your our they need have has had must should would will want get if with without from at not no this that there any some by about after before as luxembourg won don didn doesn t s give gives back today he she me us so just",
+    pt: "o a os as um uma de do da dos das no na nos nas em e ou que como quanto quanta quantos quantas onde quando qual quais quem posso pode devo tenho tem ter meu minha meus minhas eu me nao se para por com sem ao aos sou estou esta e ser fazer faco foi ha isso este esta mais preciso quero porque depois antes luxemburgo peco pedir hoje vou ja ate minha me te lhe",
+    de: "der die das den dem des ein eine einen einem einer ich du er sie es wir ihr mein meine meinen meinem meiner wie viel viele wo wann was wer warum welche welcher welches ist sind bin war hat habe haben kann muss darf soll will mochte und oder zu zum zur im in an am auf fur von vom mit ohne nicht kein keine bei nach aus um wenn man mir mich sich noch vor bekomme brauche mache machen tun luxemburg heute gibt jetzt schon",
+    it: "il l d c lo la i gli le un uno una di del della dei delle dello al alla ai alle da dal dalla in nel nella nei e ed o che come quanto quanta quanti quante dove quando quale quali chi posso puo devo ho ha avere mio mia miei mie io mi non si per con senza su sul sono sei essere fare faccio cosa questo questa piu voglio serve perche dopo prima lussemburgo oggi adesso entro ci mi ti gia"
+  };
+  // Des mots courants, qui disent la langue mais comptent aussi pour le sujet.
+  var SIGNES = {
+    en: "work job home house flat rent landlord pay tax school child children husband wife money car doctor help find open register holiday salary boss neighbour",
+    pt: "pagar consigo perdi emprego trabalho casa renda senhorio carro filho filha filhos marido mulher dinheiro escola imposto impostos medico autocarro comboio custa carta creche ajuda ferias receber vizinho patrao noite demito demitir faz",
+    de: "arbeit wohnung miete vermieter zahlen geld kind kinder schule steuer steuern auto arzt hilfe krank urlaub mann frau kostet kostenlos schwanger nachbar chef lohn rente",
+    it: "pagare riesco lavoro casa affitto proprietario soldi figlio figlia figli scuola tasse auto medico aiuto marito moglie costa andare diritto assegni ferie gratuito patente pensione vicino notte capo stipendio"
+  };
+  var FINS = {
+    en: /(ations?|ments?|ings?|ed|ies|es|s|ly|e|y)$/, pt: /(coes|cao|mentos?|ados?|adas?|idos?|idas?|ar|er|ir|os|as|es|o|a|e|s)$/,
+    de: /(ungen|ung|ern|en|er|es|em|e|n|s|t)$/, it: /(zioni|zione|menti|mento|are|ere|ire|at[oaie]|ut[oaie]|i|o|a|e)$/
+  };
+  var DIT = {
+    en: { entree: "Get the answer in English", proche: "Closest question", fiche: "From the guide", lire: "Read the guide", aussi: "See also", rien: "The guide has no sure answer to that question. Try one or two simple words, or look through the guides.", toutes: "All guides in English", attente: "Searching…", panne: "The answers could not be loaded. Check your connection and try again.", officiel: ["Guichet.lu, official procedures (in English)", "https://guichet.public.lu/en/citoyens.html"] },
+    pt: { entree: "Ver a resposta em português", proche: "Pergunta mais próxima", fiche: "Segundo o guia", lire: "Ler o guia", aussi: "Ver também", rien: "O guia não tem uma resposta segura para esta pergunta. Tente uma ou duas palavras simples, ou veja a lista dos guias.", toutes: "Todos os guias em português", attente: "A procurar…", panne: "Não foi possível carregar as respostas. Verifique a ligação e tente outra vez.", officiel: ["Guichet.lu, site oficial (em francês)", "https://guichet.public.lu/fr/citoyens.html"] },
+    de: { entree: "Antwort auf Deutsch anzeigen", proche: "Ähnlichste Frage", fiche: "Aus dem Ratgeber", lire: "Ratgeber lesen", aussi: "Siehe auch", rien: "Der Ratgeber hat keine sichere Antwort auf diese Frage. Versuchen Sie ein oder zwei einfache Wörter, oder sehen Sie die Liste durch.", toutes: "Alle Ratgeber auf Deutsch", attente: "Suche läuft…", panne: "Die Antworten konnten nicht geladen werden. Prüfen Sie die Verbindung und versuchen Sie es noch einmal.", officiel: ["Guichet.lu, amtliche Website (auf Deutsch)", "https://guichet.public.lu/de/citoyens.html"] },
+    it: { entree: "Vedere la risposta in italiano", proche: "Domanda più vicina", fiche: "Dalla guida", lire: "Leggere la guida", aussi: "Vedi anche", rien: "La guida non ha una risposta sicura a questa domanda. Provi con una o due parole semplici, o guardi l'elenco delle guide.", toutes: "Tutte le guide in italiano", attente: "Ricerca in corso…", panne: "Impossibile caricare le risposte. Controlli la connessione e riprovi.", officiel: ["Guichet.lu, sito ufficiale (in francese)", "https://guichet.public.lu/fr/citoyens.html"] }
+  };
+  var LISTES = {};
+  var LUS = {};
+  Object.keys(PETITS).forEach(function (l) {
+    LISTES[l] = {}; LUS[l] = {};
+    PETITS[l].split(" ").forEach(function (m) { LISTES[l][m] = LUS[l][m] = 1; });
+    (SIGNES[l] || "").split(" ").forEach(function (m) { if (m) LUS[l][m] = 1; });
+  });
+
+  function mots(t) {
+    return String(t || "").toLowerCase().replace(/ß/g, "ss").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, " ").trim().split(" ").filter(Boolean);
+  }
+
+  // La langue, d'après les petits mots. Un mot partagé par plusieurs langues compte moins.
+  // Le français l'emporte dès qu'il y a doute : c'est la langue du site.
+  function detecter(q) {
+    var m = mots(q), pts = {}, net = {};
+    Object.keys(LUS).forEach(function (l) { pts[l] = 0; net[l] = 0; });
+    m.forEach(function (x) {
+      var ou = Object.keys(LUS).filter(function (l) { return LUS[l][x]; });
+      ou.forEach(function (l) { pts[l] += 1 / ou.length; if (ou.length === 1) net[l]++; });
+    });
+    var l = Object.keys(pts).sort(function (a, b) { return pts[b] - pts[a]; })[0];
+    return l !== "fr" && net[l] && pts[l] >= 1.5 && pts[l] > pts.fr + .5 ? l : null;
+  }
+
+  // Ne pas pouvoir payer n'est pas demander combien on paie : la négation change le sujet.
+  var PHRASES = { en: [/\b(can ?t|cannot|can not|unable to|don ?t have (enough )?money to) (pay|afford)\b/, " debt "], pt: [/\bnao (consigo|posso|tenho dinheiro para) (mais )?pagar\b/, " dividas "],
+    de: [/\b(nicht|kein geld)\b.*\b(be)?zahlen\b/, " schulden "], it: [/\bnon (riesco|posso) (piu )?(a )?pagare\b/, " debiti "] };
+  function racines(l, t) {
+    var brut = mots(t).join(" "); if (PHRASES[l][0].test(brut)) t += PHRASES[l][1];
+    return mots(t).filter(function (m) { return m.length > 1 && !LISTES[l][m]; }).map(function (m) {
+      if (m.length < 4) return m;
+      var r = m.replace(FINS[l], "");
+      return r.length > 2 ? r : m;
+    });
+  }
+
+  function indexer(l, guide) {
+    var df = {}, n = 0;
+    function doc(champs) {
+      var p = {};
+      champs.forEach(function (c) { racines(l, c[0]).forEach(function (r) { if (!(p[r] >= c[1])) p[r] = c[1]; }); });
+      Object.keys(p).forEach(function (r) { df[r] = (df[r] || 0) + 1; }); n++;
+      return p;
+    }
+    var I = { fiches: [], faq: [] };
+    guide.forEach(function (f) {
+      I.fiches.push({ f: f, p: doc([[f.t + " " + f.m, 1], [f.r + " " + f.q.map(function (x) { return x[0]; }).join(" "), .7], [f.c.join(" ") + " " + f.k.join(" "), .45]]) });
+      f.q.forEach(function (x) { I.faq.push({ f: f, q: x, titre: racines(l, x[0]), p: doc([[x[0], 1], [f.t + " " + f.m, .6], [x[1], .4]]) }); });
+    });
+    I.poids = function (r) { return Math.log(1 + n / ((df[r] || 0) + .5)); };
+    return I;
+  }
+  // Le même mot, ou le début du même mot ; en allemand, aussi une partie d'un mot composé.
+  function present(l, p, t) {
+    var v = p[t] || 0;
+    if (t.length < 4) return v;
+    for (var k in p) {
+      if (p[k] * .8 <= v || k.length < 4) continue;
+      if (k.indexOf(t) === 0 || (t.indexOf(k) === 0 && (l === "de" || t.length - k.length < 4)) || (l === "de" && t.length > 4 && k.indexOf(t) > 0)) v = p[k] * .8;
+    }
+    return v;
+  }
+  function couverture(l, I, p, termes) {
+    var a = 0, b = 0;
+    termes.forEach(function (t) { var x = I.poids(t); a += x * present(l, p, t); b += x; });
+    return b ? a / b : 0;
+  }
+
+  // { sure, question, texte, fiche, aussi } : la question voisine, sinon la fiche, sinon rien.
+  function chercher(l, I, q) {
+    var termes = racines(l, q).filter(function (t, i, a) { return a.indexOf(t) === i; });
+    if (!termes.length) return { sure: false, aussi: [] };
+    var fiches = I.fiches.map(function (d) { return { f: d.f, s: couverture(l, I, d.p, termes) }; }).sort(function (a, b) { return b.s - a.s; });
+    var faq = I.faq.map(function (d) {
+      var communs = d.titre.filter(function (r) { var o = {}; o[r] = 1; return termes.some(function (t) { return present(l, o, t); }); }).length;
+      var c = communs ? couverture(l, I, d.p, termes) : 0;
+      return { d: d, part: communs / d.titre.length, s: c >= .6 && communs / d.titre.length >= .4 ? c + .25 * communs / d.titre.length : 0 };
+    }).sort(function (a, b) { return b.s - a.s; })[0];
+    var aussi = function (moins) { return fiches.filter(function (x) { return x.f !== moins && x.s >= .35; }).slice(0, 2).map(function (x) { return x.f; }); };
+    // « Quelle est ma classe, je suis marié ? » n'est pas « je suis marié et j'habite hors du
+    // pays » : quand une autre fiche couvre tout, une question voisine à moitié ne passe pas.
+    if (faq && faq.part < .65 && faq.d.f !== fiches[0].f && fiches[0].s >= .9) faq = null;
+    if (faq && faq.s >= .72 && faq.s >= fiches[0].s) return { sure: true, question: faq.d.q[0], texte: faq.d.q[1], fiche: faq.d.f, aussi: aussi(faq.d.f) };
+    if (fiches[0].s >= .5) return { sure: true, texte: fiches[0].f.r, points: fiches[0].f.k.slice(0, 3), fiche: fiches[0].f, aussi: aussi(fiches[0].f) };
+    return { sure: false, aussi: aussi(null) };
+  }
+
+  var GUIDES = {};
+  function charger(l, racine) {
+    if (!GUIDES[l]) GUIDES[l] = fetch(racine + l + "/guide.json").then(function (r) {
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      return r.json();
+    }).then(function (g) { return indexer(l, g); }).catch(function (e) { delete GUIDES[l]; throw e; });
+    return GUIDES[l];
+  }
+
+  w.LANGUES = {
+    detecter: detecter, indexer: indexer, chercher: chercher, DIT: DIT,
+    // Pour le guide de l'accueil : une réponse de la même forme que celles de CHAT.
+    repondre: function (q, l, racine) {
+      return charger(l, racine).then(function (I) {
+        var r = chercher(l, I, q), D = DIT[l], de = function (f) { return { t: f.t, u: racine + l + "/" + f.f + ".html" }; };
+        // liens : des boutons, qui portent le nom du guide dans la langue.
+        if (!r.sure) return { texte: D.rien, langue: l, fiches: [], sources: [{ t: D.officiel[0], u: D.officiel[1] }], liens: r.aussi.map(de).concat([{ t: D.toutes, u: racine + l + "/" }]) };
+        return { texte: (r.question ? D.proche + ": « " + r.question + " »\n" : D.fiche + " « " + r.fiche.t + " »: ") + r.texte + (r.points ? "\n\n" + r.points.map(function (x) { return "- " + x; }).join("\n") : ""),
+          langue: l, fiches: [], sources: [], liens: [r.fiche].concat(r.aussi).map(de) };
+      });
+    }
+  };
+
+  // ---------- La boîte du sommaire ----------
+  var boite = typeof document !== "undefined" && document.getElementById("demande");
+  if (!boite) return;
+  var l = document.documentElement.lang, D = DIT[l], champ = boite.querySelector("input"), sortie = document.getElementById("reponse");
+  function el(n, texte, c) { var e = document.createElement(n); if (texte) e.textContent = texte; if (c) e.className = c; return e; }
+  function lien(t, u) { var a = el("a", t); a.href = u; return a; }
+  champ.addEventListener("focus", function () { charger(l, "../").catch(function () { /* dit à l'envoi */ }); });
+  boite.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var q = champ.value.trim();
+    if (!q) return champ.focus();
+    sortie.textContent = D.attente;
+    charger(l, "../").then(function (I) {
+      var r = chercher(l, I, q), p;
+      sortie.textContent = "";
+      if (!r.sure) {
+        sortie.appendChild(el("p", D.rien));
+        p = el("p"); p.appendChild(lien(D.officiel[0], D.officiel[1])); sortie.appendChild(p);
+      } else {
+        sortie.appendChild(el("p", r.question ? D.proche : D.fiche, "hint"));
+        sortie.appendChild(el("h3", r.question || r.fiche.t));
+        sortie.appendChild(el("p", r.texte));
+        if (r.points) { var ul = el("ul"); r.points.forEach(function (x) { ul.appendChild(el("li", x)); }); sortie.appendChild(ul); }
+        p = el("p"); p.appendChild(lien(r.question ? D.lire + " « " + r.fiche.t + " »" : D.lire, r.fiche.f + ".html")); sortie.appendChild(p);
+      }
+      if (r.aussi.length) {
+        p = el("p", D.aussi + ": ", "hint");
+        r.aussi.forEach(function (f, i) { if (i) p.appendChild(document.createTextNode(", ")); p.appendChild(lien(f.t, f.f + ".html")); });
+        sortie.appendChild(p);
+      }
+    }).catch(function () { sortie.textContent = D.panne; });
+  });
+})(typeof window !== "undefined" ? window : globalThis);

@@ -31,9 +31,9 @@
 <link rel="preload" href="../assets/polices/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../app/styles.css?v=56">
 <link rel="stylesheet" href="../app/entete.css?v=9">
-<link rel="stylesheet" href="../fiches/page.css?v=7">
+<link rel="stylesheet" href="../fiches/page.css?v=8">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ratgeber auf Deutsch","item":"https://lux-guide.github.io/de/"}]}]}</script>
-<script src="../app/mesure.js?v=5" defer></script>
+<script src="../app/mesure.js?v=6" defer></script>
 </head>
 <body>
 
@@ -43,6 +43,8 @@
 <main id="contenu" class="fp">
 <h1>Leben in Luxemburg</h1>
 <p class="lead">29 praktische Ratgeber: was zu tun ist, in welcher Reihenfolge und bis wann. Jeder fasst offizielle Seiten auf Deutsch zusammen und verlinkt sie.</p>
+<form id="demande" class="fp-demande"><label for="q">Stellen Sie Ihre Frage</label><div><input id="q" type="text" autocomplete="off" maxlength="200" placeholder="Zum Beispiel: Wie melde ich mein Auto an?"><button type="submit">Fragen</button></div></form>
+<div id="reponse" class="fp-reponse" role="status"></div>
 <section><h2>Ankommen</h2>
 <ul class="fp-liste">
 <li><a href="ankunft.html">Die ersten acht Tage</a><p>Alles beginnt bei der Gemeinde. Ohne diese Anmeldung gibt es keine Identifikationsnummer, keine Sozialversicherung, kein Konto und keine Schule.</p></li>
@@ -105,6 +107,7 @@
 <li><a href="../#cartes" hreflang="fr">Karten</a><p>Mieten, Preise, Schulen und Bevölkerung, Gemeinde für Gemeinde.</p></li>
 </ul></section>
 </main>
+<script src="../app/langues.js?v=1" defer></script>
 
 <footer class="fp-pied"><p>Unabhängiger Ratgeber, ohne Verbindung zum luxemburgischen Staat. Verbindlich sind nur die als Quellen genannten offiziellen Seiten.</p>
 <p><a href="./">Alle Ratgeber auf Deutsch</a> <a href="../" lang="fr" hreflang="fr"><img class="drapeau" src="../assets/drapeaux/fr.svg" alt="" width="20" height="15">Français</a> <a href="../en/" lang="en" hreflang="en"><img class="drapeau" src="../assets/drapeaux/en.svg" alt="" width="20" height="15">English</a> <a href="../pt/" lang="pt" hreflang="pt"><img class="drapeau" src="../assets/drapeaux/pt.svg" alt="" width="20" height="15">Português</a> <a href="../it/" lang="it" hreflang="it"><img class="drapeau" src="../assets/drapeaux/it.svg" alt="" width="20" height="15">Italiano</a> <a href="#" data-cookies>Cookies</a></p></footer>

@@ -474,6 +474,10 @@ window.CHAT = (function () {
   // ---------- Point d'entree unique ----------
 
   function repondre(question, profil, historique) {
+    // Une question en anglais, en portugais, en allemand ou en italien reçoit sa réponse
+    // dans cette langue, tirée des fiches traduites. En cas de panne, le français répond.
+    var l = window.LANGUES && window.LANGUES.detecter(question);
+    if (l) return window.LANGUES.repondre(question, l, "").then(function (r) { r.via = "local"; return r; }, function () { return reponseLocale(question, profil); });
     return testerApi().then(function (ok) {
       if (!ok) {
         var r = reponseLocale(question, profil);

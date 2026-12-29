@@ -11,6 +11,7 @@ module.exports = {
   en: {
     locale: "en_GB", marque: ["Living", "in Luxembourg"], toutes: "All guides", accueilAria: "Living in Luxembourg, all guides in English", menu: "Main", choix: "Language", fil: "Breadcrumb",
     mois: ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"], date: function (j, m, a) { return j + " " + m + " " + a; }, lue: "read on",
+    demande: ["Ask your question", "For example: how do I register my car?", "Ask"],
     questions: ["Common question", "Common questions"], cle: "Key points", sources: "Official sources", suite: "Read next", outils: "Useful tools, in French",
     resume: "This page is our summary in English. The official pages are in another language, shown after each link: they alone are authoritative.",
     source: { fr: "in French", de: "in German", en: "in English" },
@@ -25,6 +26,7 @@ module.exports = {
   pt: {
     locale: "pt_PT", marque: ["Viver", "no Luxemburgo"], toutes: "Todos os guias", accueilAria: "Viver no Luxemburgo, todos os guias em português", menu: "Principal", choix: "Idioma", fil: "Localização",
     mois: ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"], date: function (j, m, a) { return j + " de " + m + " de " + a; }, lue: "lida em",
+    demande: ["Faça a sua pergunta", "Por exemplo: como matriculo o meu carro?", "Perguntar"],
     questions: ["Pergunta frequente", "Perguntas frequentes"], cle: "O essencial", sources: "Fontes oficiais", suite: "Ler a seguir", outils: "Ferramentas úteis, em francês",
     resume: "Esta página é o nosso resumo em português. As páginas oficiais estão noutra língua, indicada depois de cada ligação: só elas fazem fé.",
     source: { fr: "em francês", de: "em alemão", en: "em inglês" },
@@ -39,6 +41,7 @@ module.exports = {
   de: {
     locale: "de_DE", marque: ["Leben", "in Luxemburg"], toutes: "Alle Ratgeber", accueilAria: "Leben in Luxemburg, alle Ratgeber auf Deutsch", menu: "Hauptmenü", choix: "Sprache", fil: "Brotkrümelnavigation",
     mois: ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"], date: function (j, m, a) { return j + ". " + m + " " + a; }, lue: "gelesen am",
+    demande: ["Stellen Sie Ihre Frage", "Zum Beispiel: Wie melde ich mein Auto an?", "Fragen"],
     questions: ["Häufige Frage", "Häufige Fragen"], cle: "Das Wichtigste", sources: "Offizielle Quellen", suite: "Weiterlesen", outils: "Nützliche Werkzeuge, auf Französisch",
     resume: "Diese Seite ist unsere Zusammenfassung auf Deutsch. Die Sprache der offiziellen Seiten steht hinter jedem Link. Verbindlich sind nur die offiziellen Seiten.",
     source: { fr: "auf Französisch", de: "auf Deutsch", en: "auf Englisch" },
@@ -53,6 +56,7 @@ module.exports = {
   it: {
     locale: "it_IT", marque: ["Vivere", "in Lussemburgo"], toutes: "Tutte le guide", accueilAria: "Vivere in Lussemburgo, tutte le guide in italiano", menu: "Principale", choix: "Lingua", fil: "Percorso",
     mois: ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre"], date: function (j, m, a) { return j + " " + m + " " + a; }, lue: "letta il",
+    demande: ["Faccia la Sua domanda", "Per esempio: come immatricolo la mia auto?", "Chiedere"],
     questions: ["Domanda frequente", "Domande frequenti"], cle: "In breve", sources: "Fonti ufficiali", suite: "Da leggere dopo", outils: "Strumenti utili, in francese",
     resume: "Questa pagina è il nostro riassunto in italiano. Le pagine ufficiali sono in un'altra lingua, indicata dopo ogni link: solo quelle fanno fede.",
     source: { fr: "in francese", de: "in tedesco", en: "in inglese" },

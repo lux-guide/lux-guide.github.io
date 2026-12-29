@@ -65,3 +65,14 @@
 .src-liste { list-style: none; margin: 0 0 34px; padding: 0; }
 .src-liste li { padding: 13px 0; border-top: 1px solid var(--border); overflow-wrap: anywhere; }
 .src-liste p { margin: 4px 0 0; font-size: 14px; line-height: 1.5; color: var(--muted); }
+/* La question posée dans une autre langue, en haut du sommaire */
+.fp-demande { margin: 0 0 14px; }
+.fp-demande label { display: block; margin: 0 0 8px; font-weight: 650; }
+.fp-demande div { display: flex; gap: 8px; max-width: 640px; }
+.fp-demande input { flex: 1; min-width: 0; min-height: 48px; padding: 0 14px; border: 1px solid var(--border-fort); border-radius: 10px; background: var(--surface); color: var(--text); font: inherit; font-size: 16px; }
+.fp-demande button { flex: none; min-height: 48px; padding: 0 18px; border: 0; border-radius: 10px; background: var(--accent); color: var(--surface); font: inherit; font-weight: 650; cursor: pointer; }
+.fp-demande input:focus-visible, .fp-demande button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.fp-reponse { max-width: 640px; margin: 0 0 34px; }
+.fp-reponse:not(:empty) { padding: 16px 18px; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); }
+.fp-reponse h3 { margin: 4px 0 8px; }
+.fp-reponse > :last-child { margin-bottom: 0; }

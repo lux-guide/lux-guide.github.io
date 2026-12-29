@@ -24,6 +24,7 @@ fi
 case "$1" in garder) ;; prod|urgence) [ -n "$2" ] && [ -f "$3" ] || non "il faut un titre et un fichier de texte" ;; *) non "garder, prod ou urgence" ;; esac
 
 node _outils/questions.js | grep -q RATÉ && non "des questions ratées"
+node _outils/questions_langues.js >/dev/null || non "des questions en anglais, portugais, allemand ou italien ratées (node _outils/questions_langues.js)"
 node _outils/pages.js 2>&1 | grep -q "écrites" || non "les pages ne se refont pas"
 [ -z "$(git status --porcelain)" ] || non "il reste des changements à commiter"
 git push -q -u origin "$B" && git push -q origin HEAD:pre-prod || non "envoi impossible"
