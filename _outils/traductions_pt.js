@@ -52,7 +52,7 @@ module.exports = {
     aRetenir: ["Ter o processo completo antes da primeira visita.", "A garantia bancária é o que mais bloqueia os candidatos estrangeiros.", "Escolher um município pelos transportes, não pela distância."],
     faq: [
       ["Comment repérer une fausse annonce de logement ?", "Como reconhecer um anúncio falso?", "Um preço bom demais, uma casa que não se pode visitar e um valor a pagar para reservar: é exatamente a burla que a polícia descreve, e visa sobretudo quem ainda está no estrangeiro. Não pague nada antes de visitar e assinar, e corte o contacto à menor dúvida."],
-      ["Combien paient vraiment les locataires ?", "Quanto pagam mesmo os inquilinos?", "Mais de metade das rendas de apartamentos vai de 1 000 a 1 750 € por mês. Na cidade do Luxemburgo, a renda mediana é de 25,56 € por m². O leste e o norte do país são bem mais baratos. Atenção antes de mudar: os contratos recentes custam bastante mais do que os antigos."],
+      ["Combien paient vraiment les locataires ?", "Quanto pagam mesmo os inquilinos?", "Mais de metade das rendas de apartamentos vai de 1 000 a 1 750 € por mês. Na cidade do Luxemburgo, a renda mediana é de 25,56 € por m². O leste e o norte do país são bem mais baratos. Atenção antes de mudar: os contratos recentes custam bastante mais do que os antigos."],
       ["Où trouver une colocation au Luxembourg ?", "Onde encontrar um quarto ou uma casa partilhada?", "O portal oficial Luxembourg.lu aconselha o Appartager.lu, um site de anúncios. Alguns anúncios podem ser pagos. Visite antes de pagar seja o que for. Antes de assinar, pergunte se há um só contrato para todos ou um contrato por quarto: com um só contrato, cada um pode ter de pagar a parte dos outros."]]
   },
   coup_dur: {
@@ -89,7 +89,7 @@ module.exports = {
       "Muitos contratos proíbem, sem acordo escrito do senhorio, furar paredes e fazer alterações, subarrendar e ter animais. Assim evita comprar móveis de parede que não vai poder montar. Em geral não é proibido furar: é preciso um acordo escrito, e muitas vezes basta um e-mail. Se não concorda com a renda ou com as despesas, escreva primeiro ao senhorio: um mês depois pode recorrer à comissão das rendas do município (commission des loyers), e nunca antes de seis meses de contrato. Os outros conflitos vão para o juiz de paz até 10 000 euros, e para o tribunal de comarca (tribunal d'arrondissement) acima disso."],
     aRetenir: ["Caução: dois meses no máximo desde 1 de agosto de 2024.", "Despesas de agência divididas a meio.", "Fotografar tudo na vistoria de entrada, sem exceção."],
     faq: [
-      ["Mon loyer est trop lourd, l'État peut-il m'aider ?", "A renda é demasiado pesada. O Estado pode ajudar?", "Sim, com 10 a 520 € por mês. A renda sem despesas tem de passar de 25 % do rendimento líquido da casa. Esse rendimento não pode passar de 45 473,65 € por ano para uma pessoa só, ou 86 396,09 € com um filho. O pedido faz-se a qualquer momento, e tem de o refazer se mudar de casa."],
+      ["Mon loyer est trop lourd, l'État peut-il m'aider ?", "A renda é demasiado pesada. O Estado pode ajudar?", "Sim, com 10 a 520 € por mês. A renda sem despesas tem de passar de 25 % do rendimento líquido da casa. Esse rendimento não pode passar de 45 473,65 € por ano para uma pessoa só, ou 86 396,09 € com um filho. O pedido faz-se a qualquer momento, e tem de o refazer se mudar de casa."],
       ["Je n'ai pas l'argent pour la garantie locative, que faire ?", "Não tenho dinheiro para a caução. O que posso fazer?", "O Estado pode ser seu fiador junto do senhorio. Em troca, poupa esse valor em 3 anos. Peça o certificado antes de assinar: é válido 3 meses e dá confiança ao senhorio. É preciso ter rendimentos regulares há pelo menos 3 meses."],
       ["Le propriétaire ne me rend pas ma garantie locative, que faire ?", "O senhorio não me devolve a caução. O que faço?", "A primeira metade é devida o mais tardar um mês depois de entregar as chaves, se a vistoria de saída estiver conforme e não houver rendas em dívida. Passado esse prazo, envie uma carta registada a exigir o pagamento: há uma carta pronta no site, em francês. Sem resposta, decide o juiz de paz."],
       ["Mon propriétaire augmente le loyer, en a-t-il le droit ?", "O senhorio aumenta a renda. Pode fazê-lo?", "Sim, mas o aumento não pode passar de 10 %. Se lhe parecer demais, escreva-lhe primeiro. Sem acordo ao fim de um mês, pode recorrer à comissão das rendas do município, nunca antes de seis meses de contrato."],
@@ -128,7 +128,7 @@ module.exports = {
       "Estes valores valem até 31 de dezembro de 2026. A partir de 1 de janeiro de 2027, a lei de 10 de novembro de 2026 aumenta o valor de base e o suplemento a partir dos doze anos. Uma criança com menos de seis anos recebe então 361,18 euros por mês, dos seis aos onze anos 384,99 euros, e a partir dos doze anos 435,99 euros. O subsídio de agosto passa para 179,40 euros a partir dos seis anos e para 333,19 euros a partir dos doze anos, e passa a acompanhar a indexação dos salários.",
       "Só o primeiro pedido depende de si: faz-se à CAE, na internet pelo MyGuichet ou por formulário. Os valores sobem com cada indexação dos salários, e por isso um valor lido há um ano já não está certo."],
     aRetenir: ["Sem condição de nacionalidade: só conta a residência.", "O subsídio de regresso às aulas é automático.", "Os valores sobem com cada indexação.", "Mais 46,14 euros por mês e por criança a 1 de janeiro de 2027, e mais 61,51 euros a partir dos doze anos."],
-    faq: [["Combien touche-t-on à la naissance d'un enfant ?", "Quanto se recebe quando nasce uma criança?", "1 740,09 €, em 3 partes de 580,03 €. É preciso fazer os exames previstos durante a gravidez, depois do parto e, para a criança, até aos 2 anos. Peça cada parte no prazo de um ano. Uma mulher que trabalha aqui e vive num país vizinho também pode ter direito, se o país dela não pagar a mesma ajuda."]]
+    faq: [["Combien touche-t-on à la naissance d'un enfant ?", "Quanto se recebe quando nasce uma criança?", "1 740,09 €, em 3 partes de 580,03 €. É preciso fazer os exames previstos durante a gravidez, depois do parto e, para a criança, até aos 2 anos. Peça cada parte no prazo de um ano. Uma mulher que trabalha aqui e vive num país vizinho também pode ter direito, se o país dela não pagar a mesma ajuda."]]
   },
   garde: {
     fichier: "creche-e-guarda", titre: "Creche, guarda de crianças e chèque-service", seo: "Creche no Luxemburgo: ajuda do Estado, preços e inscrição", theme: "Família",
@@ -140,7 +140,7 @@ module.exports = {
       "Inscreva-se muito cedo nas listas de espera, sem esperar pela casa definitiva nem por uma data certa de chegada. Nos municípios mais procurados, a espera é de meses, às vezes mais para os bebés."],
     aRetenir: ["Tratar no município, depois do registo.", "Confirmar o acordo com o Estado antes de assinar.", "Inscrever-se nas listas de espera o mais cedo possível."],
     faq: [
-      ["Combien l'État paie-t-il pour la crèche ?", "Quanto paga o Estado pela creche?", "Até 7 € por hora na creche e 5,40 € numa ama reconhecida (assistant parental), para 60 horas por semana no máximo. O resto paga você, conforme o rendimento e o número de filhos. Pergunte o preço exato à creche antes de assinar, porque ela pode cobrar mais do que este limite."],
+      ["Combien l'État paie-t-il pour la crèche ?", "Quanto paga o Estado pela creche?", "Até 7 € por hora na creche e 5,40 € numa ama reconhecida (assistant parental), para 60 horas por semana no máximo. O resto paga você, conforme o rendimento e o número de filhos. Pergunte o preço exato à creche antes de assinar, porque ela pode cobrar mais do que este limite."],
       ["La garde avant et après l'école est-elle payante ?", "A guarda antes e depois da escola é paga?", "Não. Em semana de escola é gratuita para as crianças que já andam na escola, de segunda a sexta, das 7h às 19h, nas maisons relais. Se o preço for maior do que o limite do Estado, paga a diferença. Nas férias, paga conforme o rendimento, com o chèque-service accueil."],
       ["Je suis frontalier, ai-je droit au chèque-service pour la crèche ?", "Vivo num país vizinho. Tenho direito ao chèque-service?", "Sim, se trabalha no Luxemburgo, vive na União Europeia e recebe o abono de família luxemburguês para a criança. O pedido faz-se por correio à CAE. Renove-o antes de acabar, senão paga o preço completo."],
       ["Comment employer une nounou ou une baby-sitter à la maison ?", "Como contratar uma ama ou uma baby-sitter para casa?", "Declare-a no prazo de 8 dias no MyGuichet, assine um contrato escrito e pague pelo menos o salário mínimo. O CCSS calcula por si os descontos e o imposto. Se o seu filho estiver doente, o serviço Krank Kanner Doheem pode mandar alguém a sua casa: inscreva-se antes de precisar."]]
@@ -163,7 +163,7 @@ module.exports = {
     aRetenir: ["Experiência: seis meses no máximo no caso geral, não se renova e tem de estar escrita no contrato.", "Aviso prévio: dois, quatro ou seis meses para o patrão, metade para o trabalhador.", "Pedir os motivos por carta registada no prazo de um mês, depois três meses para ir ao tribunal."],
     faq: [
       ["Mon employeur ne me paie pas mon salaire, que faire ?", "O patrão não me paga o salário. O que faço?", "O salário é devido o mais tardar no último dia do mês. Envie uma carta registada a exigir o pagamento, com um prazo de 8 ou 15 dias. Se não pagar, faça queixa à Inspeção do Trabalho (ITM) ou vá ao tribunal do trabalho. Tem três anos para reclamar."],
-      ["Que risque-t-on à travailler au noir ?", "O que arrisco se trabalhar sem ser declarado?", "Uma multa de 251 a 5 000 €, para quem trabalha e para quem dá o trabalho. Se se repetir nos cinco anos seguintes, pode haver prisão. E sem declaração não tem descontos para a reforma nem desemprego. O patrão não o declarou? Ligue para a Inspeção do Trabalho (ITM), 247-76100."],
+      ["Que risque-t-on à travailler au noir ?", "O que arrisco se trabalhar sem ser declarado?", "Uma multa de 251 a 5 000 €, para quem trabalha e para quem dá o trabalho. Se se repetir nos cinco anos seguintes, pode haver prisão. E sem declaração não tem descontos para a reforma nem desemprego. O patrão não o declarou? Ligue para a Inspeção do Trabalho (ITM), 247-76100."],
       ["Dans quelle langue doit être mon contrat de travail ?", "Em que língua deve estar o meu contrato?", "Numa língua que você e o patrão compreendam: o francês não é obrigatório. Um contrato numa língua que não compreende pode ser anulado. Não assine à pressa: peça uma tradução, ou pelo menos que lhe expliquem o salário, os horários e a experiência."],
       ["Comment sont payées les heures supplémentaires ?", "Como se pagam as horas extraordinárias?", "Primeiro em descanso: uma hora e meia de descanso pago por cada hora a mais. Se não for possível, ou se sair antes, cada hora é paga com mais 40 %, sem imposto. Uma convenção coletiva pode dar mais: 50 % nos bancos e nos seguros. Os quadros superiores não têm direito."],
       ["Je veux changer de travail, comment démissionner ?", "Quero mudar de trabalho. Como me demito?", "Envie uma carta registada, ou peça ao patrão que assine a sua cópia. O aviso prévio é de um mês até cinco anos de casa, dois meses entre cinco e dez anos, três meses depois. Começa no dia 15 do mês ou no dia 1 do mês seguinte. Assine primeiro o novo contrato."],
@@ -353,8 +353,8 @@ module.exports = {
       ["Combien est remboursé un rendez-vous chez le médecin ?", "Quanto se recebe de volta de uma consulta?", "88 % da tarifa oficial para um adulto, 100 % antes dos 18 anos, 80 % se o médico for a sua casa. Em geral paga tudo e a CNS devolve depois. Se o médico tiver o pagamento imediato direto, só paga a sua parte."],
       ["Les soins chez le dentiste sont-ils remboursés ?", "O dentista é reembolsado?", "Sim: 88 % da tarifa oficial para um adulto, 100 % antes dos 18 anos. A limpeza é paga duas vezes por ano. As próteses e os aparelhos seguem outras regras, com orçamento: pergunte antes de começar."],
       ["Mon conjoint ne travaille pas, a-t-il l'assurance maladie avec moi ?", "O meu cônjuge não trabalha. Está segurado comigo?", "Sim, sem pagar mais, se são casados ou parceiros registados e se não tiver seguro próprio. Mas não é automático: peça à CNS, pelo (+352) 2757-1 ou pelo formulário de contacto. Se vive num país vizinho, decidem as regras desse país."],
-      ["Je n'ai pas de travail, comment avoir une assurance maladie ?", "Não tenho trabalho. Como tenho seguro de saúde?", "Veja primeiro se o seu cônjuge o pode segurar gratuitamente. Senão, peça o seguro voluntário ao CCSS: custa 155,19 € por mês. Se acabou de perder o seguro, faça o pedido no prazo de 3 meses. Se nunca esteve segurado cá, os tratamentos dos 3 primeiros meses não são pagos."],
-      ["Combien coûte un séjour à l'hôpital ?", "Quanto custa estar internado?", "Num quarto normal paga 26,79 € por dia, durante 30 dias por ano no máximo. É grátis antes dos 18 anos, e nos 12 primeiros dias de um parto. Num quarto individual paga o suplemento, e os médicos podem pedir mais 66 %."],
+      ["Je n'ai pas de travail, comment avoir une assurance maladie ?", "Não tenho trabalho. Como tenho seguro de saúde?", "Veja primeiro se o seu cônjuge o pode segurar gratuitamente. Senão, peça o seguro voluntário ao CCSS: custa 155,19 € por mês. Se acabou de perder o seguro, faça o pedido no prazo de 3 meses. Se nunca esteve segurado cá, os tratamentos dos 3 primeiros meses não são pagos."],
+      ["Combien coûte un séjour à l'hôpital ?", "Quanto custa estar internado?", "Num quarto normal paga 26,79 € por dia, durante 30 dias por ano no máximo. É grátis antes dos 18 anos, e nos 12 primeiros dias de um parto. Num quarto individual paga o suplemento, e os médicos podem pedir mais 66 %."],
       ["Suis-je couvert si je tombe malade en vacances à l'étranger ?", "Estou coberto se ficar doente em férias no meu país?", "Sim na União Europeia, na Noruega, na Islândia, no Listenstaine e na Suíça, e também na Macedónia, no Montenegro, na Sérvia e no Reino Unido, com o cartão europeu de seguro de doença. Verifique a data antes de partir e peça-o pelo menos três semanas antes. Para outros países, veja antes o que a CNS paga."]]
   },
   banque: {
@@ -380,7 +380,7 @@ module.exports = {
     aRetenir: ["Gratuito em todo o país em segunda classe, sem bilhete.", "Pagos: a primeira classe e o trajeto para lá da fronteira.", "Ver as ligações reais antes de escolher um município.", "Pode evitar a compra de um segundo carro."],
     faq: [
       ["Peut-on vivre au Luxembourg sans voiture ?", "Pode-se viver no Luxemburgo sem carro?", "Sim, na capital, à volta dela e ao longo das linhas de comboio. No campo é mais difícil. Antes de escolher casa, veja os horários da paragem mais próxima às horas de que precisa."],
-      ["Où garer ma voiture sans payer cher à Luxembourg-Ville ?", "Onde estacionar barato na cidade do Luxemburgo?", "Deixe o carro num parque P+R à entrada da cidade e siga de autocarro ou elétrico, que são gratuitos. No P+R Bouillon as primeiras 24 horas são grátis, depois são 10 € por dia. No centro, um dia pode custar até 28 €."]]
+      ["Où garer ma voiture sans payer cher à Luxembourg-Ville ?", "Onde estacionar barato na cidade do Luxemburgo?", "Deixe o carro num parque P+R à entrada da cidade e siga de autocarro ou elétrico, que são gratuitos. No P+R Bouillon as primeiras 24 horas são grátis, depois são 10 € por dia. No centro, um dia pode custar até 28 €."]]
   },
   permis: {
     fichier: "carta-de-conducao", titre: "Carta de condução", seo: "Carta de condução no Luxemburgo: carta portuguesa, brasileira ou de outro país", theme: "Deslocar-se",
@@ -572,24 +572,24 @@ module.exports = {
     faq: [
       ["Quels frais s'ajoutent au prix d'achat d'un logement ?", "Que despesas se juntam ao preço?", "As da escritura: direitos de registo e de transcrição, e o notário. O Bëllegen Akt apaga uma parte se for viver na casa. Em geral, um banco não as empresta: conte com a sua poupança."],
       ["J'ai signé un compromis de vente, puis-je changer d'avis ?", "Assinei um compromis. Posso desistir?", "Em princípio não: a assinatura compromete-o. Desistir custa quase sempre 10 % do preço. Antes de assinar, faça juntar uma cláusula que anula a venda se o banco recusar o crédito, com pelo menos 4 a 6 semanas para o obter."],
-      ["Existe-t-il une prime de l'État pour acheter son logement ?", "Há uma ajuda do Estado para comprar casa?", "Sim, de 500 a 10 000 €, e mais para um apartamento ou uma casa em banda. O rendimento anual não pode passar de 52 233,65 € para uma pessoa só, ou 99 239,18 € com um filho. Peça-a no ano a seguir à escritura."],
+      ["Existe-t-il une prime de l'État pour acheter son logement ?", "Há uma ajuda do Estado para comprar casa?", "Sim, de 500 a 10 000 €, e mais para um apartamento ou uma casa em banda. O rendimento anual não pode passar de 52 233,65 € para uma pessoa só, ou 99 239,18 € com um filho. Peça-a no ano a seguir à escritura."],
       ["Acheter un logement à deux sans être mariés, à quoi faire attention ?", "Comprar a dois sem estar casados: a que ter atenção?", "Cada um pode pedir o Bëllegen Akt, até 45 000 euros por pessoa, ou seja, 90 000 euros a dois. Faça escrever no notário a parte de cada um. Se um morrer, o outro só está protegido por um testamento e pagaria pelo menos 15 % de imposto, salvo com uma parceria registada há três anos."]]
   },
   vehicule: {
     fichier: "matricular-o-carro", titre: "Matricular o carro", seo: "Matricular um carro estrangeiro no Luxemburgo, passo a passo", theme: "Deslocar-se",
     resume: "Uma ordem a respeitar, um documento em cada passo, e seis meses depois de declarar a chegada para acabar.",
     corps: [
-      { l: ["Prazo: 6 meses depois de declarar a chegada no município.", "Custo: 50 € de taxa (droit de chancellerie), sem contar as chapas e a inspeção.", "Onde: na SNCA, com marcação e com as chapas já feitas."] },
+      { l: ["Prazo: 6 meses depois de declarar a chegada no município.", "Custo: 50 € de taxa (droit de chancellerie), sem contar as chapas e a inspeção.", "Onde: na SNCA, com marcação e com as chapas já feitas."] },
       { h: "A sua situação" },
-      { l: ["O carro vem de um país da União: siga todos os passos abaixo.", "Compra um carro usado já matriculado no Luxemburgo: o vendedor dá-lhe as duas partes do certificado de matrícula e um documento que serve de fatura. Faz o seguro e matricula-o em seu nome na SNCA, com marcação, o selo de 50 € e a inspeção válida.", "Compra um carro novo num stand: o stand trata da matrícula. Você só faz o seguro."] },
+      { l: ["O carro vem de um país da União: siga todos os passos abaixo.", "Compra um carro usado já matriculado no Luxemburgo: o vendedor dá-lhe as duas partes do certificado de matrícula e um documento que serve de fatura. Faz o seguro e matricula-o em seu nome na SNCA, com marcação, o selo de 50 € e a inspeção válida.", "Compra um carro novo num stand: o stand trata da matrícula. Você só faz o seguro."] },
       { h: "Os cinco passos" },
       "Nesta ordem: cada passo dá um documento de que o seguinte precisa, e a SNCA recusa um processo incompleto.",
       { h: "1. Reservar um número e mandar fazer as chapas" },
-      "Escolha um número da série atual ou um personalizado. Assim que estiver confirmado, mande fazer as chapas num fabricante aprovado no Luxemburgo: precisa delas na marcação. Reserva-se em MyGuichet.lu, ou por nplaques@snca.lu, (+352) 26 62 64 00. A série atual não tem custo extra; um número personalizado custa 200 €.",
+      "Escolha um número da série atual ou um personalizado. Assim que estiver confirmado, mande fazer as chapas num fabricante aprovado no Luxemburgo: precisa delas na marcação. Reserva-se em MyGuichet.lu, ou por nplaques@snca.lu, (+352) 26 62 64 00. A série atual não tem custo extra; um número personalizado custa 200 €.",
       { h: "2. Fazer o seguro" },
       "Precisa de um seguro de responsabilidade civil numa seguradora aprovada no Luxemburgo. O certificado faz parte do processo: o seguro vem antes da marcação.",
       { h: "3. Pagar a taxa" },
-      "Pague 50 € num balcão da AED ou por transferência para AED-GUICHET UNIQUE-TIMBRES, IBAN LU76 0019 5955 4404 7000, BIC BCEELULL. O selo vende-se também na SNCA, com mais 3 €.",
+      "Pague 50 € num balcão da AED ou por transferência para AED-GUICHET UNIQUE-TIMBRES, IBAN LU76 0019 5955 4404 7000, BIC BCEELULL. O selo vende-se também na SNCA, com mais 3 €.",
       "Na referência da transferência escreva: apelido, nome, motivo, número de matrícula e número do quadro. Muitos bancos cortam por volta dos cinquenta caracteres: tire as palavras inúteis, por exemplo APELIDO NOME TIMBRE IMMAT seguido dos dois números.",
       { h: "4. Obter o selo 705 na alfândega" },
       "O selo 705 (vignette 705) é obrigatório para todos os carros de outro país da União, mesmo sem IVA a pagar. Tem de levar o carro se tiver mais de seis meses e mais de 6 000 km. Leve o certificado de matrícula estrangeiro, a fatura ou o contrato de venda e um documento de identidade.",
@@ -604,7 +604,7 @@ module.exports = {
       "No Luxemburgo o processo é igual para todos. O que muda são os documentos do vendedor e o que ele tem de fazer no país dele.",
       { l: ["França. Recebe: o certificado (carte grise) riscado com « vendu le », data, hora e assinatura; o certificado de cessão, Cerfa 15776, em dois exemplares; o código de cessão; um certificado de situação administrativa com menos de 15 dias; a inspeção, com menos de 6 meses, se o carro tiver mais de 4 anos. O vendedor declara a venda pela internet no prazo de 15 dias.", "Bélgica. Recebe: as duas partes do certificado de matrícula; o certificado de conformidade; o Car-Pass obrigatório, com os quilómetros; a inspeção para venda. O vendedor fica com a chapa, que é pessoal, e manda-a anular na DIV.", "Alemanha. Recebe: as duas partes, Zulassungsbescheinigung Teil I e Teil II; o relatório da última inspeção. O vendedor entrega as chapas alemãs, ou pede uma chapa de exportação para vir até cá."] },
       { h: "O que custa" },
-      { l: ["Taxa: 50 €", "Selo comprado na SNCA: + 3 €", "Número da série atual: sem custo extra", "Número personalizado: + 200 €", "Transferência de um número personalizado: + 24 €", "Chapas: preço do fabricante", "Inspeção no Luxemburgo, se for precisa: 98,50 €, ou seja, 77 € para um carro mais 21,50 € para um veículo importado (SNCT, preços de 2 de maio de 2025)", "IVA: 17 %, só se o carro for novo para os impostos: no máximo seis meses, ou no máximo 6 000 km", "Imposto do carro: depende do carro, cobrado pela alfândega"] },
+      { l: ["Taxa: 50 €", "Selo comprado na SNCA: + 3 €", "Número da série atual: sem custo extra", "Número personalizado: + 200 €", "Transferência de um número personalizado: + 24 €", "Chapas: preço do fabricante", "Inspeção no Luxemburgo, se for precisa: 98,50 €, ou seja, 77 € para um carro mais 21,50 € para um veículo importado (SNCT, preços de 2 de maio de 2025)", "IVA: 17 %, só se o carro for novo para os impostos: no máximo seis meses, ou no máximo 6 000 km", "Imposto do carro: depende do carro, cobrado pela alfândega"] },
       { h: "Casos especiais" },
       "O certificado não está em nome do vendedor. Um contrato de venda assinado pelos dois, com a data e o número do quadro, prova que o carro é seu. Uma fatura de um stand também. Se está em nome de outra pessoa, peça todos os contratos: o dela com o seu vendedor, e depois o seu.",
       "Inspeção feita no estrangeiro. Vale se for de outro país da União ou da Suíça, mas pelo prazo da lei luxemburguesa: a primeira 4 anos depois da primeira matrícula, a seguinte 2 anos depois, e depois todos os anos. O mais simples é fazê-la no país de origem antes de entregar o processo. Um centro luxemburguês pode recusar um carro ainda com chapas estrangeiras: aconteceu em setembro de 2026.",
@@ -780,7 +780,7 @@ module.exports = {
       ["Combien de jours de congé pour un décès ?", "Quantos dias posso faltar por morte de um familiar?", "Três dias por um cônjuge, um parceiro, um pai, uma mãe, um sogro ou um filho. Cinco dias por um filho menor. Um dia por um avô, um neto, um irmão ou uma irmã. Estes dias não se tiram das suas férias."],
       ["Qui aide à payer un enterrement ?", "Quem ajuda a pagar um funeral?", "A caixa de doença da pessoa paga até 1 289,91 euros a quem pagou. Envie-lhe as faturas pagas e um extrato da certidão de óbito. O valor cobre o caixão, o transporte, a campa, a cremação e as taxas da comuna. Peça dois orçamentos e os preços da sua comuna."],
       ["Mes enfants paieront-ils un impôt sur mon héritage ?", "Os meus filhos pagam imposto sobre a minha herança?", "Não, na parte que a lei lhes dá: a taxa é de 0 %. Se um testamento der a um deles mais do que a sua parte, paga 2,5 ou 5 % sobre o que recebe a mais. Mesmo sem imposto, é preciso entregar uma declaração, em 6 meses se a morte for no Luxemburgo."],
-      ["Comment faire un testament ?", "Como fazer um testamento?", "O mais simples: escreva-o todo à mão, com data e assinatura. Feito no computador não vale nada. Para que seja encontrado, inscreva-o no registo das últimas vontades: 10 € online, 20 € em papel. Também o pode fazer num notário."]]
+      ["Comment faire un testament ?", "Como fazer um testamento?", "O mais simples: escreva-o todo à mão, com data e assinatura. Feito no computador não vale nada. Para que seja encontrado, inscreva-o no registo das últimas vontades: 10 € online, 20 € em papel. Também o pode fazer num notário."]]
   },
   handicap: {
     fichier: "deficiencia-e-dependencia", titre: "Deficiência e dependência", seo: "Deficiência no Luxemburgo: cartões, estacionamento, dependência", theme: "Saúde",
@@ -1015,5 +1015,132 @@ module.exports = {
     aRetenir: ["Tudo passa pela comuna.", "Encontrar o centro de reciclagem logo que entrar em casa.", "Pedir o calendário de recolha."],
     faq: [["Où garer ma voiture près de chez moi ?", "Onde estacionar o carro perto de casa?", "Muitos bairros são reservados aos residentes. Peça uma autorização (vignette) à comuna, com o documento do carro: serve também para um carro da empresa. O preço muda: na capital, a primeira é gratuita e a segunda custa 60 euros por ano. Sem ela, conte com 0,50 a 2 euros por hora, das 8 às 18 horas. Para ir ao centro, deixe o carro num parque à entrada da cidade (P+R) e apanhe o autocarro ou o elétrico, gratuitos. No Bouillon e em Kockelscheuer, as primeiras 24 horas são gratuitas, depois são 10 euros por dia."],
       ["Où jeter un vieux canapé ou un meuble ?", "Onde deitar fora um sofá velho ou um móvel?", "No centro de reciclagem da comuna, muitas vezes com uma prova de morada. Algumas comunas também recolhem os objetos grandes em casa: pergunte as datas."]]
+  },
+  choisir_commune: {
+    fichier: "escolher-onde-viver", titre: "Escolher onde viver", seo: "Onde viver no Luxemburgo: como escolher a comuna certa", theme: "Casa",
+    resume: "O bom critério não é a distância, mas a forma como se desloca e os trajetos de todos os dias.",
+    corps: [
+      "Muita gente escolhe a comuna no mapa, com um círculo à volta do trabalho. É a melhor maneira de se enganar: duas comunas à mesma distância podem dar vidas muito diferentes.",
+      { h: "Primeira pergunta: carro ou transportes?" },
+      "De carro, a distância pesa pouco e pode alargar a zona, o que baixa bastante a renda. Veja o tempo às horas de ponta, e não os quilómetros: vinte quilómetros podem demorar quarenta e cinco minutos de manhã. Verifique também o estacionamento, em casa e no trabalho.",
+      "De transportes, é o contrário. Serem gratuitos não serve de nada se não passa nenhuma linha. Veja os horários reais na paragem mais próxima, às horas que lhe interessam, também à noite e ao fim de semana. Uma comuna com autocarro de dez em dez minutos à semana pode ter só um por hora ao sábado.",
+      { h: "Segunda pergunta: os trajetos com hora fixa" },
+      "Para uma família, o que organiza o dia é a escola e sobretudo a creche ou os tempos livres, duas vezes por dia a hora certa. Se os filhos vão para uma escola precisa, procure casa à volta dela, não do escritório. Antes de assinar, simule um dia completo: se não funciona no papel, não funcionará na vida real.",
+      { h: "O que se esquece" },
+      "Veja a distância a pé até à paragem ou à estação, um parque de estacionamento para apanhar o comboio, as lojas próximas, a creche da comuna e o centro de reciclagem. A comuna é também o balcão para o registo, o chèque-service e a escola: os seus horários contam."
+    ],
+    aRetenir: ["De carro, alargar a zona e ver o tempo às horas de ponta.", "De transportes, verificar os horários reais na paragem mais próxima.", "Procurar à volta da escola, e não do escritório."],
+    faq: [["Sur quels critères choisir sa commune ?", "Como escolher a comuna onde viver?", "Não pela distância. De carro, alargue a zona e veja o tempo às horas de ponta. De transportes, verifique os horários reais, também ao fim de semana. E procure à volta da escola, não do escritório."]]
+  },
+  lire_adresse: {
+    fichier: "verificar-uma-morada", titre: "Verificar uma morada antes de assinar", seo: "Zonas de cheias, ruído e obras no Luxemburgo, morada a morada", theme: "Casa",
+    resume: "Cheias, chuvas fortes, ruído, projetos de construção, património, terreno: o Estado publica estes mapas, e leem-se em poucos minutos.",
+    corps: [
+      "Uma visita dura vinte minutos, um contrato ou um empréstimo muito mais. O que a morada sofre nem sempre se vê nesse dia. O Estado publica mapas que o dizem.",
+      { h: "A água: três cheias, e as chuvas fortes" },
+      "A administração da água (Administration de la gestion de l'eau) desenha três cenários. A cheia decenal tem uma hipótese em dez de acontecer cada ano. A centenal tem uma em cem, ou seja, cerca de uma em quatro durante um empréstimo de trinta anos. A cheia extrema é o cenário mais largo. Uma morada pode estar fora da primeira zona e dentro da terceira: leia as três.",
+      "Um quarto mapa mostra as chuvas fortes, a água que corre pelo chão numa trovoada, longe de qualquer rio, como no vale do Ernz em 2016 e no Mullerthal em 2018.",
+      { h: "O ruído: o que o mapa mede" },
+      "Os mapas de ruído são feitos pela Administration de l'environnement, segundo a diretiva europeia 2002/49/CE. Mostram as grandes estradas, todas as ruas da zona urbana cartografada, as grandes linhas de comboio e o aeroporto. São de 2021. O indicador chama-se Lden: uma média do ano, em que a tarde e a noite contam mais do que o dia. Os mapas começam nos 55 decibéis.",
+      { h: "A vida da rua" },
+      "Não encontrámos nenhum mapa oficial que diga se uma rua é animada ou calma. Volte lá numa noite de semana e num sábado, à hora a que dorme e à hora a que sai para o trabalho.",
+      { h: "O que vai ser construído, o que está protegido, o terreno" },
+      "Os planos aprovados (plans d'aménagement particulier, PAP) mostram onde se vai construir um bairro: obras, e depois vizinhos. O mapa dos sítios e monumentos protegidos conta para quem compra, porque um prédio protegido não se transforma livremente. O plano cadastral mostra os limites de cada terreno: compare-os com o que viu na visita.",
+      { h: "Onde ler estes mapas" },
+      "Neste site, a ferramenta Comparer des logements (em francês) põe estes mapas sobre as suas moradas. A resposta é uma de três: na zona, fora da zona, ou não lido. Um serviço que não respondeu não quer dizer fora da zona. Os mesmos mapas estão em map.geoportail.lu. Antes de se comprometer, o que vale é a página oficial.",
+      { h: "O que os mapas não dizem" },
+      "Um mapa não examina o prédio: não diz se a cave já teve água. Faça perguntas ao vendedor ou ao senhorio. Abaixo de 55 decibéis o mapa do ruído está vazio, e vazio não quer dizer silencioso: uma estrada secundária ou uma rua de cafés não aparecem."
+    ],
+    aRetenir: ["Ler os três mapas de cheias e o das chuvas fortes: uma morada pode estar fora de um e dentro de outro.", "O mapa do ruído começa nos 55 decibéis: vazio não quer dizer silencioso.", "Um mapa situa o terreno, não examina o prédio. A rua verifica-se no local, a várias horas."],
+    faq: [["Comment savoir si une adresse est en zone inondable au Luxembourg ?", "Como saber se uma morada está em zona de cheias?", "A administração da água publica três mapas de cheias, decenal, centenal e extrema, e um das chuvas fortes. Estão no geoportal nacional e na ferramenta Comparer des logements deste site, que responde para cada morada: na zona, fora da zona, ou não lido."],
+      ["Que vérifier autour d'un logement avant de louer ou d'acheter ?", "O que verificar à volta de uma casa antes de arrendar ou comprar?", "Primeiro a água e o ruído, depois os planos de construção aprovados, os monumentos protegidos e o terreno no plano cadastral. Um mapa situa o terreno, não examina o prédio."]]
+  },
+  logement_abordable: {
+    fichier: "habitacao-acessivel", titre: "Comprar uma casa a preço acessível", seo: "Habitação acessível no Luxemburgo: limites de rendimento", theme: "Casa",
+    resume: "Um preço abaixo do mercado, em troca de limites de rendimento e de uma revenda controlada.",
+    corps: [
+      "Promotores públicos vendem casas abaixo do preço do mercado. É preciso um certificado do balcão das ajudas à habitação (Guichet unique des aides au logement), válido no ano em que é passado e pelo menos seis meses. Há duas condições, ao mesmo tempo, e a primeira elimina mais gente do que a segunda.",
+      { h: "Não ter outra casa" },
+      "Nem o senhor ou a senhora, nem ninguém que viva consigo, pode ter mais de um terço de outra casa, no Luxemburgo ou no estrangeiro, o mais tardar nove meses depois da entrega das chaves. É o que diz a lei; o site do ministério conta a partir da escritura. Na dúvida, conte a partir da escritura. Um apartamento guardado em Portugal, mesmo arrendado, basta para excluir toda a família.",
+      { h: "Ficar abaixo do limite de rendimento" },
+      "Conta o rendimento de todas as pessoas que vivem na casa, menos o dos filhos a cargo. Junte todos os rendimentos, também os do estrangeiro: é o Guichet unique que faz as contas.",
+      "Limites do rendimento líquido anual, para a venda acessível (vente abordable) e depois para a venda a custo moderado (vente à coût modéré):",
+      { l: ["1 adulto sem filhos a cargo: 61 422,07 €, depois 72 339,21 €", "Casal ou família sem filhos a cargo: 92 137,91 €, depois 108 518,41 €", "Com 1 filho a cargo: 116 708,66 €, depois 137 448,34 €", "Com 2 filhos a cargo: 141 279,41 €, depois 166 387,86 €", "Com 3 filhos a cargo: 165 850,16 €, depois 195 327,38 €", "Por cada filho a mais: mais 18 425,66 €, depois mais 21 699,84 €"] },
+      "São os limites de 2026. A 24 de dezembro de 2026 não tínhamos encontrado limites próprios para 2027: confirme antes de pedir.",
+      "Acolher um pai ou uma mãe idosos não aumenta o limite, que só sobe com os filhos a cargo, mas junta o rendimento deles às contas, e também a casa que possam ter.",
+      { h: "Uma revenda a preço controlado" },
+      "Estas casas são vendidas com um direito sobre o terreno (bail emphytéotique) de 99 anos, durante o qual o promotor público pode recomprar. O preço de recompra parte do que pagou, menos as ajudas recebidas, sobe com o índice do custo da construção e desce com o desgaste. Não conte com um lucro de mercado: é uma casa para viver, não um investimento."
+    ],
+    aRetenir: ["Uma casa no estrangeiro exclui toda a família.", "O limite só sobe com os filhos a cargo.", "Revenda a preço controlado: para viver, não para investir."],
+    faq: [["Qui peut prétendre à un logement à coût modéré ?", "Quem pode comprar uma casa a custo moderado?", "É preciso ficar abaixo de um limite de rendimento líquido e não ter outra casa, no Luxemburgo ou no estrangeiro, o mais tardar nove meses depois da entrega das chaves. Isto vale também para todas as pessoas que vivem consigo."]]
+  },
+  conseil_fiscal: {
+    fichier: "primeiro-ano-impostos", titre: "Impostos no primeiro ano: o que fazer", seo: "Primeiro ano no Luxemburgo: classe de imposto e poupanças", theme: "Dinheiro e impostos",
+    resume: "Verificar a classe de imposto e corrigi-la, depois usar as deduções que compensam: 111bis a 4 500 € em 2026 e a poupança-habitação.",
+    corps: [
+      "No primeiro ano, algumas decisões simples pesam mais no imposto do que todo o resto.",
+      { h: "Primeiro, verificar a classe de imposto" },
+      "O imposto de cada mês depende da ficha de imposto (fiche de retenue d'impôt). Para um trabalhador que começa, as finanças emitem-na sozinhas depois da inscrição na segurança social feita pelo patrão, em cerca de trinta dias úteis: não é preciso pedi-la. O que é preciso é verificá-la, porque a situação familiar é por vezes mal registada. Nem o trabalhador nem o patrão a podem corrigir.",
+      "Peça logo a correção ao serviço de finanças RTS da sua comuna, de preferência com o formulário 164 R. A diferença acerta-se mais tarde, mas é melhor não adiantar esse dinheiro durante meses.",
+      { h: "O contrato de poupança-reforma, chamado 111bis" },
+      "O que paga para um contrato de poupança-reforma (prévoyance-vieillesse) deduz-se até 4 500 euros por ano e por contribuinte desde 1 de janeiro de 2026, em vez de 3 200 euros antes. O limite é igual em qualquer idade, e cada cônjuge com contrato próprio tem o seu. Em troca, o dinheiro fica preso: contrato de dez anos no mínimo, pago entre os 60 e os 75 anos, de uma vez, como renda ou dos dois modos. Não se pode levantar antes, salvo doença grave ou invalidez.",
+      { h: "A poupança-habitação" },
+      "O que põe numa poupança-habitação (épargne-logement) deduz-se até 1 344 euros por ano e por pessoa da família se o titular tem entre 18 e 40 anos no início do ano, e 672 euros acima dessa idade. O limite aumenta com o cônjuge tributado em conjunto e com cada filho. O dinheiro tem de servir para a sua casa: usado para outra coisa antes de dez anos, a dedução é retirada.",
+      "Esta condição de idade vale até 31 de dezembro de 2026. A partir do ano de 2027, uma lei de 18 de novembro de 2026 acaba com ela: o limite é de 1 344 euros em qualquer idade.",
+      { h: "O resto" },
+      "Despesas reais, seguros, guarda dos filhos e juros do empréstimo têm cada um o seu guia. Para um casal em que um trabalha fora do Luxemburgo, a escolha da classe 2 merece uma conta: veja o guia das classes de imposto. Os limites mudam: antes de assinar um contrato por razões fiscais, vale a página oficial."
+    ],
+    aRetenir: ["Classe errada: pedir logo a correção ao serviço RTS, formulário 164 R.", "111bis: até 4 500 € por ano e por contribuinte desde 2026, dinheiro preso pelo menos até aos 60 anos.", "Poupança-habitação: 1 344 € por pessoa até aos 40 anos, 672 € depois. A partir de 2027, 1 344 € em qualquer idade."],
+    faq: [["Comment faire corriger une classe d'impôt inexacte ?", "Como corrigir uma classe de imposto errada?", "Acontece, sobretudo no primeiro ano. Nem o trabalhador nem o patrão a podem corrigir: peça a mudança ao serviço RTS da sua comuna, de preferência com o formulário 164 R, sem esperar."],
+      ["Comment obtient-on sa fiche de retenue d'impôt ?", "Como recebo a ficha de imposto?", "Sem fazer nada: as finanças emitem-na depois da inscrição na segurança social feita pelo patrão, em cerca de trinta dias úteis. O que deve fazer é verificar a classe assim que a receber."]]
+  },
+  impatries: {
+    fichier: "regime-dos-impatriados", titre: "O regime fiscal dos impatriados", seo: "Regime dos impatriados no Luxemburgo: metade sem imposto", theme: "Dinheiro e impostos",
+    resume: "Só para perfis precisos: metade do salário bruto sem imposto, durante nove anos no máximo.",
+    corps: [
+      "Este regime só diz respeito a uma minoria, mas o efeito é grande. Desde 1 de janeiro de 2025, 50 % do salário bruto anual fica sem imposto, até 400 000 euros de salário. Já não é um prémio à parte: vale para todo o salário.",
+      { h: "Quem pode ter direito" },
+      "É para quem veio mesmo do estrangeiro para o posto. Nos cinco anos anteriores, não pode ter sido residente fiscal no Luxemburgo, nem ter trabalhado cá, nem ter vivido a menos de cento e cinquenta quilómetros da fronteira. É preciso também um salário fixo bruto de cerca de 75 000 euros por ano, sem benefícios em espécie. Na empresa, os impatriados não podem passar 30 % do pessoal, com regras mais leves para empresas recentes.",
+      { h: "Dois efeitos que se esquecem" },
+      "O rendimento líquido sobe, e pode passar limites usados noutro lado, por exemplo para a habitação acessível ou certas ajudas.",
+      "E o regime acaba. Vale para o ano em que começa a trabalhar cá mais os oito seguintes, ou seja, nove anos no máximo. Um empréstimo de vinte e cinco ou trinta anos deve ser calculado com o salário depois do regime, não com o de hoje.",
+      "Não é automático: pede-se através do patrão, que tem declarações a fazer. Verifique-o nos primeiros recibos de salário."
+    ],
+    aRetenir: ["Condições estritas, entre elas ter vivido longe da fronteira nos cinco anos anteriores.", "Nove anos no máximo, depois acaba.", "Calcular um empréstimo longo com o salário depois do regime."],
+    faq: [["Qu'est-ce que le régime des impatriés ?", "O que é o regime dos impatriados?", "Metade do salário bruto sem imposto, durante nove anos no máximo. As condições são estritas: por exemplo, não ter vivido a menos de 150 km da fronteira nos cinco anos anteriores."]]
+  },
+  interets: {
+    fichier: "deduzir-juros-do-credito", titre: "Deduzir os juros do crédito da casa", seo: "Juros do crédito à habitação no Luxemburgo: quanto se deduz", theme: "Dinheiro e impostos",
+    resume: "O limite multiplica-se pelo número de pessoas da família, o que muda tudo.",
+    corps: [
+      "Os juros do empréstimo da casa onde vive deduzem-se do imposto. Desde o ano fiscal de 2024, o limite depende de há quanto tempo lá vive: dedução completa no ano em que é fixado o valor locativo e no seguinte, depois 4 000 euros por ano durante quatro anos, 3 000 euros durante os cinco seguintes, e 2 000 euros a partir daí.",
+      { h: "O que decide: quem vive em casa" },
+      "O limite soma-se de novo para o cônjuge ou parceiro tributado em conjunto e para cada filho que dá direito a uma redução de imposto. Para um casal com dois filhos é portanto quatro vezes maior: 16 000 euros por ano, depois 12 000, depois 8 000.",
+      { l: ["Anos 1 e 2: sem limite", "Anos 3 a 6: 4 000 € para uma pessoa, 8 000 € para um casal, 16 000 € para um casal com 2 filhos", "Anos 7 a 11: 3 000 €, 6 000 € e 12 000 €", "Depois: 2 000 €, 4 000 € e 8 000 €"] },
+      "Num empréstimo de 800 000 euros a 4,3 %, os juros do primeiro ano rondam 34 000 euros. Os dois primeiros anos passam por inteiro, mas a partir do terceiro o limite corta quase metade dos juros. Faça as contas antes de se comprometer.",
+      "As ajudas do Estado aos juros descontam-se da despesa, e os juros de uma segunda casa não se deduzem."
+    ],
+    aRetenir: ["O limite multiplica-se pelo número de pessoas da família.", "Os dois primeiros anos não têm limite.", "Só para a casa principal."],
+    faq: [["Les intérêts d'un prêt immobilier sont-ils déductibles ?", "Os juros do crédito da casa são dedutíveis?", "Sim, para a casa principal. A dedução é completa nos dois primeiros anos, depois tem limite, e esse limite multiplica-se pelo número de pessoas da família, com cônjuge e filhos."]]
+  },
+  metiers_sante: {
+    fichier: "trabalhar-na-saude", titre: "Trabalhar na saúde", seo: "Auxiliar, enfermeiro ou médico no Luxemburgo: diploma e licença", theme: "Trabalho",
+    resume: "Auxiliar de saúde, enfermeiro, médico: primeiro o reconhecimento do diploma estrangeiro, depois a autorização para exercer. Conte 2 a 6 semanas para uma equivalência, 3 meses no máximo.",
+    corps: [
+      "Uma profissão da saúde não se exerce no Luxemburgo sem autorização do Ministério da Saúde, mesmo com diploma e contrato assinado. Vale para auxiliares, enfermeiros, parteiras, fisioterapeutas, assistentes sociais, técnicos de laboratório e outras profissões. Há dois passos: o diploma, depois a autorização.",
+      { h: "Primeiro passo: reconhecer o diploma" },
+      "Um diploma luxemburguês não precisa de mais nada. Um diploma estrangeiro tem de ser reconhecido. Até ao nível do ensino secundário, como muitas vezes o de auxiliar, o pedido vai para o Ministério da Educação. Acima, para o Ministério do Ensino Superior. Custa 75 euros nos dois casos.",
+      "Na Educação, a resposta chega em princípio em 2 a 6 semanas com o processo completo, e em 3 meses no máximo. Não é automático: comparam a duração e o conteúdo da formação. Podem pedir um estágio de adaptação ou uma prova, por mais 300 euros. Uma recusa não é reembolsada.",
+      "Os enfermeiros de cuidados gerais e as parteiras formados na União saltam este passo se o diploma está na lista da diretiva europeia. É o caso a verificar para um diploma português: pedem logo a autorização.",
+      { h: "Um diploma de fora da União" },
+      "É bem mais difícil. O diploma já tem de estar reconhecido num país da União, com três anos de experiência nesse país. Também para um médico, o reconhecimento noutro país da União, com o direito de lá exercer, vem primeiro. É preciso ainda uma autorização de residência válida ou proteção internacional.",
+      { h: "Segundo passo: a autorização para exercer" },
+      "Pede-se no MyGuichet, mesmo sem LuxTrust. Custa 75 euros, e 450 euros para um médico. Junte o documento de identidade, um registo criminal e um atestado de boa saúde com menos de três meses, o diploma e a decisão de reconhecimento.",
+      "A língua conta. Se a sua língua materna não é o francês, o alemão nem o luxemburguês, prove o nível B2 em francês ou em alemão: um diploma nessa língua, experiência num país onde se fala, ou um exame no Institut national des langues."
+    ],
+    aRetenir: ["Primeiro o reconhecimento do diploma, depois a autorização para exercer.", "Enfermeiro ou parteira formado na União: muitas vezes logo a autorização.", "Diploma de fora da União: já tem de estar reconhecido num país da União."],
+    faq: [["Mon diplôme d'aide-soignant est-il reconnu au Luxembourg ?", "O meu diploma de auxiliar de saúde é reconhecido?", "Não automaticamente. Peça a equivalência ao Ministério da Educação: 75 euros, resposta em 2 a 6 semanas em princípio, 3 meses no máximo. Podem exigir um estágio ou uma prova, por mais 300 euros. Depois peça a autorização para exercer ao Ministério da Saúde, também 75 euros."],
+      ["Je suis infirmier ou infirmière, comment travailler au Luxembourg ?", "Sou enfermeiro ou enfermeira: como trabalhar no Luxemburgo?", "Peça a autorização para exercer no MyGuichet, por 75 euros. Se o diploma é da União e está na lista europeia, não precisa de o reconhecer antes. Senão, o reconhecimento vem primeiro. É preciso também falar francês, alemão ou luxemburguês."],
+      ["Comment exercer comme médecin au Luxembourg ?", "Como exercer medicina no Luxemburgo?", "Peça a autorização ao Ministério da Saúde, no MyGuichet, por 450 euros. Um diploma de fora da União tem primeiro de ser reconhecido noutro país da União, com o direito de lá exercer. Prove o nível B2 em francês ou em alemão se nenhuma língua do país é a sua língua materna."]]
   }
 };
