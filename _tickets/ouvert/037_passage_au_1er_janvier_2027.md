@@ -23,3 +23,5 @@ conge_parental, animaux, vote, energie, et trois questions. Voir aussi app/avant
 - `coup_dur`, « Qu'est-ce que le REVIS » : retirer le montant de 2026 une fois l'année passée, et vérifier les 2 018 euros de 2027 sur les paramètres sociaux de janvier (2 × 101,70 à l'indice 992,24). Même chose dans les cinq langues.
 - `transport`, « Quelle aide pour acheter un vélo ? », et `vehicule`, « L'État aide-t-il à louer une voiture électrique ? » : passer au présent, et relire Guichet.lu, dont la page vélo parlait encore de juin 2026.
 - `banque`, « Peut-on prêter son argent à l'État luxembourgeois ? » : mettre le taux et la date dès le communiqué officiel (attendu mi-janvier), puis passer au passé quand l'emprunt est vendu. Six langues.
+
+- Carburants et tabac : les réponses « L'essence, le mazout et le gaz en bouteille… » (energie) et « Le tabac va-t-il augmenter… » (cout_vie) sont au futur. La taxe réduite sur les carburants finit le 28 février 2027 : relire Legilux à cette date.
