@@ -52,6 +52,7 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "Crio os meus filhos sozinho, que ajudas tenho?": ["Sou mãe solteira"],
     "A minha carta não é europeia. É válida?": ["Como trocar a carta de condução brasileira"],
     "Uma consulta no psicólogo é reembolsada?": ["Quanto paga a CNS por um psicólogo"],
     "O patrão pode mudar o meu horário sem o meu acordo?": ["O patrão mudou o meu horário"],
@@ -107,6 +108,7 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche"]
   },
   de: {
+    "Ich bin alleinerziehend. Welche Hilfen gibt es?": ["Ich bin alleinerziehende Mutter"],
     "Kann mein Gehalt auf ein ausländisches Konto gehen?": ["Kann ich mein deutsches Konto behalten"],
     "Darf der Arbeitgeber meine Arbeitszeiten ohne meine Zustimmung ändern?": ["Mein Chef ändert meine Arbeitszeiten"],
     "Darf der Vermieter Haustiere verbieten?": ["Darf ich einen Hund oder eine Katze in der Wohnung halten"],
@@ -166,6 +168,7 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Cresco i figli da solo, quali aiuti ho?": ["Sono una mamma sola, ragazza madre"],
     "Il mio affitto è troppo caro secondo la legge?": ["Il mio affitto è troppo alto"],
     "Che cosa posso detrarre dalle tasse?": ["Che cosa posso scaricare dalle tasse"],
     "Il proprietario può vietare gli animali?": ["Posso tenere un cane o un gatto in appartamento"],
@@ -222,6 +225,7 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido"]
   },
   es: {
+    "Crío solo a mis hijos, ¿qué ayudas tengo?": ["Soy madre soltera"],
     "¿Qué puedo deducir de los impuestos?": ["Qué gastos puedo desgravar"],
     "¿Puede el propietario prohibir animales?": ["Puedo tener un perro o un gato en el piso"],
     "El otro progenitor no paga la pensión de alimentos, ¿qué hago?": ["El padre de mi hijo no paga la pensión", "La madre de mis hijos no paga la pensión"],
