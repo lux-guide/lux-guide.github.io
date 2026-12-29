@@ -176,6 +176,20 @@ Object.keys(ATTENDU).forEach(function (l) {
     else console.log(l + " « " + q + " » : attendu " + veut + ", ouvert " + a + (r.question ? " (« " + r.question + " »)" : "") + (dite === l ? "" : ", langue lue : " + dite));
   });
 });
+// « 3500 brut, combien net ? » : le calcul répond, et seulement quand on donne un salaire brut.
+["../app/bareme.js", "../app/simulateur.js"].forEach(function (f) { require("vm").runInThisContext("window = globalThis;" + fs.readFileSync(path.join(__dirname, f), "utf8")); });
+var BRUTS = {
+  en: { "I earn 3500 gross how much net": 3500, "€60,000 gross a year": 5000, "gross salary in 2027": 0, "is 3500 gross a good salary": 0, "I have 3000 net": 0 },
+  pt: { "ganho 3500 brutos quanto fico": 3500, "salário bruto de 45 000 por ano": 3750, "ganho 3000 líquidos": 0 },
+  de: { "ich verdiene 3500 brutto, wie viel netto": 3500, "4.200 € brutto": 4200, "ist 3500 brutto gut": 0 },
+  it: { "guadagno 3500 lordi quanto netto": 3500, "60.000 lordi all'anno": 5000 },
+  es: { "gano 3500 brutos cuánto neto": 3500, "12000 brutos al mes": 12000 }
+};
+Object.keys(BRUTS).forEach(function (l) { Object.keys(BRUTS[l]).forEach(function (q) {
+  total++;
+  if (L.brutDemande(l, q) === BRUTS[l][q] && (!/3500.*(net|fico)/.test(q) || L.detecter(q) === l)) bons++;
+  else console.log(l + " « " + q + " » : brut attendu " + BRUTS[l][q] + ", lu " + L.brutDemande(l, q) + ", langue lue : " + L.detecter(q));
+}); });
 // Les questions françaises de _outils/questions.js et de la base restent françaises.
 var fr = (fs.readFileSync(path.join(__dirname, "questions.js"), "utf8").match(/^  "(?:[^"\\]|\\.)*"/gm) || []).map(function (x) { return JSON.parse(x.trim()); });
 var perdues = fr.filter(function (q) { return L.detecter(q); });
