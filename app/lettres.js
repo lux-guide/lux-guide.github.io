@@ -43,7 +43,13 @@
     r.setDate(Math.min(d.getDate(), fin)); return r;
   }
   function jours(d, n) { return new Date(d.getFullYear(), d.getMonth(), d.getDate() + n); }
-  function nombre(t) { var n = parseFloat(String(t || "").replace(/[\s\u00a0]/g, "").replace(",", ".")); return isFinite(n) ? n : null; }
+  // « 1 650 », « 1.650 » et « 1,650 » valent 1650 ; « 1650,50 » et « 1,650.50 », non.
+  function nombre(t) {
+    var x = String(t || "").replace(/[\s\u00a0\u202f'€]/g, ""), d = Math.max(x.lastIndexOf(","), x.lastIndexOf("."));
+    if (/^\d{1,3}(\.\d{3})+$|^\d{1,3}(,\d{3})+$/.test(x)) x = x.replace(/[.,]/g, "");
+    else if (d >= 0) x = x.slice(0, d).replace(/[.,]/g, "") + "." + x.slice(d + 1);
+    var n = parseFloat(x); return isFinite(n) ? n : null;
+  }
   function euros(n) { var p = n.toFixed(2).split("."); return p[0].replace(/\B(?=(\d{3})+$)/g, "\u00a0") + (p[1] === "00" ? "" : "," + p[1]) + "\u00a0€"; }
 
   // Un trou du modèle : \u0001libellé\u0002. La page le surligne, la copie met des
@@ -54,7 +60,9 @@
   var ADRESSE = ["logement", "Adresse du logement loué", "texte"];
 
   // champs : [clé, libellé, type, options ou aide]. v(clé) rend la valeur ou le trou.
-  // delai(lire, auj) rend { t: phrase, alerte: vrai si c'est trop tard ou trop tôt }.
+  // delai(lire, auj) rend { t: phrase, alerte: vrai si c'est trop tard ou trop tôt }, avec
+  // k et p, le cas et ses valeurs : la même phrase s'écrit ainsi dans les autres langues
+  // (_outils/lettres_langues.js, « dl »).
   var LETTRES = [
     { id: "conge-bail", groupe: "Logement", titre: "Quitter son logement", court: "Donner congé à la fin du bail",
       a: "Le propriétaire", quand: "Votre bail arrive à son terme et vous ne voulez pas le renouveler.",
@@ -62,8 +70,8 @@
       delai: function (g, auj) {
         var f = lire(g("fin")); if (!f) return null;
         var l = mois(f, -g("preavis"));
-        return l < auj ? { alerte: true, t: "Pour un bail qui finit le " + dit(f) + ", le congé devait être donné avant le " + dit(l) + ". Une fois cette date passée, le bail continue sans date de fin et vous pouvez partir avec trois mois de préavis. Pour partir plus vite, proposez un accord." }
-          : { t: "Votre propriétaire doit avoir la lettre au plus tard le " + dit(l) + ". Postez-la au moins une semaine avant." };
+        return l < auj ? { k: "tard", p: [f, l], alerte: true, t: "Pour un bail qui finit le " + dit(f) + ", le congé devait être donné avant le " + dit(l) + ". Une fois cette date passée, le bail continue sans date de fin et vous pouvez partir avec trois mois de préavis. Pour partir plus vite, proposez un accord." }
+          : { k: "ok", p: [l], t: "Votre propriétaire doit avoir la lettre au plus tard le " + dit(l) + ". Postez-la au moins une semaine avant." };
       },
       objet: function () { return "Congé du bail à son échéance"; },
       corps: function (v) {
@@ -92,7 +100,7 @@
     { id: "quitter-colocation", groupe: "Logement", titre: "Quitter une colocation", court: "Partir seul, les autres restent",
       a: "Le propriétaire et chaque colocataire", quand: "Vous partez avant la fin du bail et les autres colocataires restent.",
       champs: [ADRESSE, ["envoi", "Date d'envoi", "date"]],
-      delai: function (g) { var d = lire(g("envoi")); return d && { t: "Votre préavis de trois mois se termine autour du " + dit(mois(d, 3)) + ". Lancez la recherche d'un remplaçant dans les 15 jours." }; },
+      delai: function (g) { var d = lire(g("envoi")); return d && { k: "ok", p: [mois(d, 3)], t: "Votre préavis de trois mois se termine autour du " + dit(mois(d, 3)) + ". Lancez la recherche d'un remplaçant dans les 15 jours." }; },
       objet: function () { return "Départ d'un colocataire, préavis de trois mois"; },
       corps: function (v) {
         return ["Je suis colocataire du logement situé " + v("logement") + ".",
@@ -109,9 +117,9 @@
       champs: [ADRESSE, ["cles", "Date de remise des clés", "date"], ["part", "Ce que vous réclamez", "choix", [["moitie", "La première moitié"], ["solde", "Le solde"]]], ["montant", "Montant réclamé, en euros", "nombre"], ["iban", "Votre IBAN (facultatif)", "option"]],
       delai: function (g, auj) {
         var c = lire(g("cles")); if (!c) return null;
-        if (g("part") === "solde") return { t: "Le solde est dû un mois après les décomptes de charges, ou après l'approbation des comptes de l'immeuble en copropriété. Demandez où ils en sont avant d'envoyer." };
+        if (g("part") === "solde") return { k: "solde", t: "Le solde est dû un mois après les décomptes de charges, ou après l'approbation des comptes de l'immeuble en copropriété. Demandez où ils en sont avant d'envoyer." };
         var l = mois(c, 1);
-        return l > auj ? { alerte: true, t: "Il est encore tôt : la première moitié est due au plus tard le " + dit(l) + "." } : { t: "La première moitié était due au plus tard le " + dit(l) + ". Vous pouvez envoyer la mise en demeure." };
+        return l > auj ? { k: "tot", p: [l], alerte: true, t: "Il est encore tôt : la première moitié est due au plus tard le " + dit(l) + "." } : { k: "ok", p: [l], t: "La première moitié était due au plus tard le " + dit(l) + ". Vous pouvez envoyer la mise en demeure." };
       },
       objet: function () { return "Mise en demeure, restitution de la garantie locative"; },
       corps: function (v, g) {
@@ -132,8 +140,8 @@
       delai: function (g) {
         var a = nombre(g("ancien")), n = nombre(g("nouveau")); if (!a || !n) return null;
         var m = a * 1.1;
-        return n > m + 0.005 ? { t: "La hausse est de " + String(Math.round((n / a - 1) * 1000) / 10).replace(".", ",") + " %. Le loyer ne peut pas dépasser " + euros(m) + " : " + euros(n - m) + " par mois ne sont pas dus après votre réclamation." }
-          : { alerte: true, t: "La hausse ne dépasse pas 10 %. Cette lettre ne s'applique pas, mais vous pouvez contester le loyer lui-même." };
+        return n > m + 0.005 ? { k: "ok", p: [{ pct: Math.round((n / a - 1) * 1000) / 10 }, m, n - m], t: "La hausse est de " + String(Math.round((n / a - 1) * 1000) / 10).replace(".", ",") + " %. Le loyer ne peut pas dépasser " + euros(m) + " : " + euros(n - m) + " par mois ne sont pas dus après votre réclamation." }
+          : { k: "non", alerte: true, t: "La hausse ne dépasse pas 10 %. Cette lettre ne s'applique pas, mais vous pouvez contester le loyer lui-même." };
       },
       objet: function () { return "Réclamation sur une hausse de loyer supérieure à 10 %"; },
       corps: function (v, g) {
@@ -152,7 +160,7 @@
       delai: function (g) {
         var d = lire(g("debut")), e = lire(g("envoi")); if (!d || !e) return null;
         var six = mois(d, 6), un = mois(e, 1), l = six > un ? six : un;
-        return { t: "Sans accord, vous pourrez saisir la commission des loyers à partir du " + dit(l) + (six > un ? ", six mois après le début de la location." : ", un mois après cette lettre.") };
+        return { k: six > un ? "six" : "un", p: [l], t: "Sans accord, vous pourrez saisir la commission des loyers à partir du " + dit(l) + (six > un ? ", six mois après le début de la location." : ", un mois après cette lettre.") };
       },
       objet: function (g) { return "Contestation : " + g("quoi"); },
       corps: function (v, g) {
@@ -169,7 +177,7 @@
       champs: [["mois", "Salaire de quel mois", "texte"], ["montant", "Somme due, en euros", "nombre"], ["jours", "Délai laissé à l'employeur", "choix", [["8", "8 jours"], ["15", "15 jours"]]], ["envoi", "Date d'envoi", "date"]],
       delai: function (g) {
         var e = lire(g("envoi")); if (!e) return null;
-        return { t: "Sans paiement le " + dit(jours(e, Number(g("jours")) || 8)) + ", vous pourrez porter plainte à l'ITM ou saisir le tribunal du travail." };
+        return { k: "ok", p: [jours(e, Number(g("jours")) || 8)], t: "Sans paiement le " + dit(jours(e, Number(g("jours")) || 8)) + ", vous pourrez porter plainte à l'ITM ou saisir le tribunal du travail." };
       },
       objet: function () { return "Mise en demeure : salaire non payé"; },
       corps: function (v, g) {
@@ -185,7 +193,7 @@
       champs: [["poste", "Votre poste", "texte"], ["anciennete", "Votre ancienneté", "choix", [["1", "Moins de 5 ans"], ["2", "De 5 à moins de 10 ans"], ["3", "10 ans ou plus"]]], ["envoi", "Date d'envoi", "date"]],
       delai: function (g) {
         var p = preavis(g); if (!p) return null;
-        return { t: "Le préavis commence le " + dit(p.debut) + " et se termine le " + dit(p.fin) + "." + (p.debut.getDate() === 1 ? " Une lettre postée avant le 15 du mois l'aurait fait commencer le 15." : "") };
+        return { k: p.debut.getDate() === 1 ? "apres" : "ok", p: [p.debut, p.fin], t: "Le préavis commence le " + dit(p.debut) + " et se termine le " + dit(p.fin) + "." + (p.debut.getDate() === 1 ? " Une lettre postée avant le 15 du mois l'aurait fait commencer le 15." : "") };
       },
       objet: function () { return "Démission avec préavis"; },
       corps: function (v, g) {
@@ -202,7 +210,7 @@
       champs: [["recue", "Lettre de licenciement reçue le", "date"]],
       delai: function (g, auj) {
         var r = lire(g("recue")); if (!r) return null; var l = mois(r, 1);
-        return l < auj ? { alerte: true, t: "Le délai d'un mois s'est terminé le " + dit(l) + ". Demandez conseil sans attendre : le délai pour aller au tribunal est court lui aussi." } : { t: "À envoyer au plus tard le " + dit(l) + "." };
+        return l < auj ? { k: "tard", p: [l], alerte: true, t: "Le délai d'un mois s'est terminé le " + dit(l) + ". Demandez conseil sans attendre : le délai pour aller au tribunal est court lui aussi." } : { k: "ok", p: [l], t: "À envoyer au plus tard le " + dit(l) + "." };
       },
       objet: function () { return "Demande des motifs de mon licenciement"; },
       corps: function (v) {
@@ -231,7 +239,7 @@
       delai: function (g, auj) {
         var un = g("rang") === "1", d = lire(g(un ? "maternite" : "debut")); if (!d) return null;
         var l = mois(d, un ? -2 : -4);
-        return { alerte: l < auj, t: (l < auj ? "Le délai est dépassé : la demande devait partir avant le " + dit(l) + ". Contactez l'employeur et la Caisse pour l'avenir des enfants." : "À envoyer au plus tard le " + dit(l) + ", " + (un ? "deux mois avant le congé de maternité." : "quatre mois avant le début du congé.")) };
+        return { k: l < auj ? "tard" : un ? "un" : "deux", p: [l], alerte: l < auj, t: (l < auj ? "Le délai est dépassé : la demande devait partir avant le " + dit(l) + ". Contactez l'employeur et la Caisse pour l'avenir des enfants." : "À envoyer au plus tard le " + dit(l) + ", " + (un ? "deux mois avant le congé de maternité." : "quatre mois avant le début du congé.")) };
       },
       objet: function (g) { return "Demande de " + (g("rang") === "1" ? "premier" : "second") + " congé parental à plein temps"; },
       corps: function (v, g) {
@@ -248,7 +256,7 @@
       a: "Le professionnel", quand: "Une facture est fausse ou un service n'a pas été rendu.",
       champs: [["type", "De qui vient la facture", "choix", [["ilr", "Énergie, télécom ou poste"], ["caa", "Assurance"], ["cssf", "Banque"], ["autre", "Un autre professionnel"]]], ["reference", "Numéro de client ou de facture", "texte"], ["dateFacture", "Date de la facture", "date"], ["montant", "Montant contesté, en euros", "nombre"], ["raison", "Pourquoi, en une phrase", "texte"]],
       delai: function (g) {
-        return { t: { ilr: "Sans réponse après environ deux semaines, la médiation de l'ILR est gratuite.", caa: "Sans réponse satisfaisante dans les 90 jours, le Commissariat aux assurances examine le litige gratuitement.", cssf: "Sans réponse satisfaisante, l'organisme à saisir est la CSSF.", autre: "Sans accord, le Médiateur de la consommation est gratuit." }[g("type")] };
+        return { k: g("type"), t: { ilr: "Sans réponse après environ deux semaines, la médiation de l'ILR est gratuite.", caa: "Sans réponse satisfaisante dans les 90 jours, le Commissariat aux assurances examine le litige gratuitement.", cssf: "Sans réponse satisfaisante, l'organisme à saisir est la CSSF.", autre: "Sans accord, le Médiateur de la consommation est gratuit." }[g("type")] };
       },
       objet: function (g) { return "Réclamation, " + (g("reference") ? "référence " + g("reference") : "facture contestée"); },
       corps: function (v, g) {
@@ -266,7 +274,7 @@
       champs: [["contrat", "Assurance concernée", "texte"], ["numero", "Numéro de contrat", "texte"], ["echeance", "Prochaine échéance de la prime", "date"]],
       delai: function (g, auj) {
         var e = lire(g("echeance")); if (!e) return null; var l = jours(e, -30);
-        return l < auj ? { alerte: true, t: "Le préavis de trente jours est dépassé depuis le " + dit(l) + " : le contrat repart en général pour un an." } : { t: "À envoyer avant le " + dit(l) + ", trente jours avant l'échéance." };
+        return l < auj ? { k: "tard", p: [l], alerte: true, t: "Le préavis de trente jours est dépassé depuis le " + dit(l) + " : le contrat repart en général pour un an." } : { k: "ok", p: [l], t: "À envoyer avant le " + dit(l) + ", trente jours avant l'échéance." };
       },
       objet: function (g) { return "Résiliation du contrat" + (g("numero") ? " n° " + g("numero") : ""); },
       corps: function (v) {
@@ -323,12 +331,27 @@
   // ---------- La page ----------
   var auj = new Date(); auj = new Date(auj.getFullYear(), auj.getMonth(), auj.getDate());
   var VALS = { jour: iso(auj), envoi: iso(auj) }, zone = document.getElementById("lettres"), actif = null;
+  // Dans une autre langue, la page porte ses mots : la lettre reste en français, le
+  // formulaire et le délai se lisent dans la langue.
+  var autre = document.getElementById("lettres-l"), X = autre && JSON.parse(autre.textContent), LA = document.documentElement.lang;
+  function ui(k, fr) { return X ? X.ui[k] : fr; }
+  function valeur(x) {
+    if (x instanceof Date) return x.toLocaleDateString({ en: "en-GB", pt: "pt-PT" }[LA] || LA, { day: "numeric", month: "long", year: "numeric" });
+    if (x.pct) return LA === "en" ? x.pct + "%" : String(x.pct).replace(".", ",") + "\u00a0%";
+    var p = x.toFixed(2).split("."), e = p[0].replace(/\B(?=(\d{3})+$)/g, LA === "en" ? "," : LA === "pt" ? "\u00a0" : ".") + (p[1] === "00" ? "" : (LA === "en" ? "." : ",") + p[1]);
+    return LA === "en" ? "€" + e : e + "\u00a0€";
+  }
+  function phrase(l, d) { return X ? X.l[l.id].dl[d.k].replace(/\{(\d)\}/g, function (_, i) { return valeur(d.p[i]); }) : d.t; }
   var COMMUNS = [["nom", "Votre nom", "texte", "name"], ["adresse", "Votre adresse", "texte", "street-address"], ["ville", "Ville où vous signez", "texte", "address-level2"], ["dest", "", "texte", "off"], ["destAdresse", "Son adresse", "texte", "off"]];
 
   function champ(l, c) {
-    var id = "lt-" + l.id + "-" + c[0], val = VALS[c[0]] || "", lib = c[0] === "dest" ? "Nom du destinataire (" + l.a.charAt(0).toLowerCase() + l.a.slice(1) + ")" : c[1];
+    var id = "lt-" + l.id + "-" + c[0], val = VALS[c[0]] || "", lib = c[0] === "dest" ? "Nom du destinataire (" + l.a.charAt(0).toLowerCase() + l.a.slice(1) + ")" : c[1], choix = c[3];
+    if (X) {
+      var m = X.l[l.id].ch[c[0]] || X.ui[c[0]]; lib = typeof m === "string" ? m.replace("{0}", X.l[l.id].a) : m[0];
+      if (c[2] === "choix") choix = c[3].map(function (o, i) { return [o[0], m[i + 1]]; });
+    }
     var h = '<div class="lt-champ' + (c[2] === "texte" || c[2] === "option" ? " large" : "") + '" data-champ="' + c[0] + '"><label for="' + id + '">' + esc(lib) + "</label>";
-    if (c[2] === "choix") h += '<select id="' + id + '" data-k="' + c[0] + '">' + c[3].map(function (o) { return '<option value="' + esc(o[0]) + '"' + (val === o[0] ? " selected" : "") + ">" + esc(o[1]) + "</option>"; }).join("") + "</select>";
+    if (c[2] === "choix") h += '<select id="' + id + '" data-k="' + c[0] + '">' + choix.map(function (o) { return '<option value="' + esc(o[0]) + '"' + (val === o[0] ? " selected" : "") + ">" + esc(o[1]) + "</option>"; }).join("") + "</select>";
     else h += '<input id="' + id + '" data-k="' + c[0] + '" type="' + (c[2] === "date" ? "date" : "text") + '"' + (c[2] === "nombre" ? ' inputmode="decimal"' : "") + (typeof c[3] === "string" && c[2] === "texte" ? ' autocomplete="' + c[3] + '"' : ' autocomplete="off"') + ' value="' + esc(val) + '">';
     return h + "</div>";
   }
@@ -338,7 +361,7 @@
     var l = actif.l, s = actif.s, g = composer(l, VALS).g, d = l.delai && l.delai(g, auj), z = s.querySelector(".lt-delai");
     s.querySelector(".lt-papier").innerHTML = papier(l, VALS);
     z.hidden = !d; z.className = "lt-delai" + (d && d.alerte ? " alerte" : "");
-    var t = d ? d.t : "";
+    var t = d ? phrase(l, d) : "";
     if (z.textContent !== t) z.textContent = t; // une phrase inchangée n'est pas relue à voix haute
     // Le début de la maternité ne concerne que le premier congé parental.
     var m = s.querySelector('[data-champ="maternite"]'); if (m) m.hidden = g("rang") !== "1";
@@ -352,8 +375,8 @@
     if (!l) { actif = null; return; }
     var s = document.getElementById(id), f = s.querySelector(".lt-form");
     actif = { l: l, s: s };
-    f.innerHTML = '<p class="lt-delai" role="status" hidden></p><div class="lt-champs">' + l.champs.map(function (c) { return champ(l, c); }).join("") + '</div><details class="lt-qui"' + (VALS.nom ? "" : " open") + "><summary>Vos coordonnées et le destinataire</summary><div class=\"lt-champs\">" + COMMUNS.map(function (c) { return champ(l, c); }).join("") +
-      '</div></details><p class="lt-actions"><button type="button" class="btn" data-a="copier">Copier</button><button type="button" class="btn ghost" data-a="imprimer">Imprimer ou PDF</button><button type="button" class="btn ghost" data-a="word">Ouvrir dans Word</button></p><p class="lt-dit" role="status"></p><p class="hint">Rien n\'est envoyé ni gardé. Fermer la page efface tout.</p>';
+    f.innerHTML = '<p class="lt-delai" role="status" hidden></p><div class="lt-champs">' + l.champs.map(function (c) { return champ(l, c); }).join("") + '</div><details class="lt-qui"' + (VALS.nom ? "" : " open") + "><summary>" + ui("qui", "Vos coordonnées et le destinataire") + "</summary><div class=\"lt-champs\">" + COMMUNS.map(function (c) { return champ(l, c); }).join("") +
+      '</div></details><p class="lt-actions"><button type="button" class="btn" data-a="copier">' + ui("copier", "Copier") + '</button><button type="button" class="btn ghost" data-a="imprimer">' + ui("imprimer", "Imprimer ou PDF") + '</button><button type="button" class="btn ghost" data-a="word">' + ui("word", "Ouvrir dans Word") + '</button></p><p class="lt-dit" role="status"></p><p class="hint">' + ui("garde", "Rien n'est envoyé ni gardé. Fermer la page efface tout.") + "</p>";
     peindre();
     if (focus) { var h = s.querySelector("h2"); h.focus({ preventScroll: true }); s.scrollIntoView({ block: "start" }); }
   }
@@ -367,14 +390,14 @@
   zone.addEventListener("click", function (e) {
     var b = e.target.closest("[data-a]"); if (!b || !actif) return;
     var texte = brut(actif.l, VALS), dit2 = actif.s.querySelector(".lt-dit"), reste = (texte.match(/\[[^\]]+\]/g) || []).length;
-    var note = reste ? " Il reste " + reste + (reste > 1 ? " passages" : " passage") + " entre crochets à compléter." : "";
+    var note = reste ? X ? " " + X.ui.reste.replace("{0}", reste) : " Il reste " + reste + (reste > 1 ? " passages" : " passage") + " entre crochets à compléter." : "";
     if (b.getAttribute("data-a") === "imprimer") { window.print(); return; }
     if (b.getAttribute("data-a") === "word") {
       var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([rtf(texte)], { type: "application/rtf" })); a.download = "lettre-" + actif.l.id + ".rtf";
       document.body.appendChild(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(a.href); }, 2000);
-      dit2.textContent = "Document téléchargé." + note; return;
+      dit2.textContent = ui("telecharge", "Document téléchargé.") + note; return;
     }
-    (navigator.clipboard ? navigator.clipboard.writeText(texte) : Promise.reject()).then(function () { dit2.textContent = "Lettre copiée." + note; }, function () { dit2.textContent = "La copie a échoué : sélectionnez la lettre à la main."; });
+    (navigator.clipboard ? navigator.clipboard.writeText(texte) : Promise.reject()).then(function () { dit2.textContent = ui("copiee", "Lettre copiée.") + note; }, function () { dit2.textContent = ui("echec", "La copie a échoué : sélectionnez la lettre à la main."); });
   });
   document.documentElement.classList.add("lt-vif");
   window.addEventListener("hashchange", function () { ouvrir(location.hash.slice(1), true); });

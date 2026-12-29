@@ -78,9 +78,16 @@ function versions(id) {
   LANGUES.forEach(function (l) { if (TRAD[l][id]) o[l] = l + "/" + TRAD[l][id].fichier + ".html"; });
   return Object.keys(o).length > 1 ? o : null;
 }
-var OUTILS_LANGUES = require("./outils_langues.js");
+var OUTILS_LANGUES = require("./outils_langues.js"), LETTRES_LANGUES = require("./lettres_langues.js");
+LANGUES.forEach(function (l) { OUTILS_LANGUES[l].lettres = LETTRES_LANGUES[l].ui; });
+// Les lettres ont une empreinte à elles seules : ce qui se lit autour, et la lettre à trous.
+function empreinteLettres() { return court(w.LETTRES.liste.map(function (x) { return [x.titre, x.court, x.quand, x.a, x.regles, x.envoi, x.champs, w.LETTRES.papier(x, {}), String(x.delai)]; })); }
+if (process.argv.indexOf("--relu-lettres") !== -1) {
+  RELUES.lettres = empreinteLettres(); fs.writeFileSync(path.join(RACINE, EMPREINTES), JSON.stringify(RELUES, null, 1) + "\n");
+  console.log("Lettres relues dans les autres langues."); process.exit(0);
+}
 function versionsOutil(quoi) {
-  var o = { fr: { salaire: "salaire-net/", communes: "communes/loyers-et-trajets.html", questions: "questions/" }[quoi] };
+  var o = { fr: { salaire: "salaire-net/", communes: "communes/loyers-et-trajets.html", questions: "questions/", lettres: "lettres/" }[quoi] };
   LANGUES.forEach(function (l) { o[l] = l + "/" + OUTILS_LANGUES[l][quoi].fichier + ".html"; });
   return o;
 }
@@ -449,7 +456,7 @@ function outilsDe(l) {
   return OUTILS_TRAD.map(function (u, i) {
     var x = LG[l].liens[i], o = [OUTILS_LANGUES[l].salaire, OUTILS_LANGUES[l].communes][i];
     return { u: o ? o.fichier + ".html" : u, la: o ? "" : ' hreflang="fr"', t: x[0] + (o ? "" : " (" + LG[l].source.fr + ")"), d: x[1] };
-  });
+  }).concat([{ u: OUTILS_LANGUES[l].lettres.fichier + ".html", la: "", t: OUTILS_LANGUES[l].lettres.h1, d: OUTILS_LANGUES[l].lettres.court }]);
 }
 function outilsTrad(l) { return "<h2>" + LG[l].outils + "</h2>" + outilsDe(l).map(function (o) { return '<a href="' + o.u + '"' + o.la + ">" + o.t + '</a><p class="hint">' + o.d + "</p>"; }).join("\n"); }
 // ---------- Les deux tableaux, dans les autres langues ----------
@@ -557,6 +564,8 @@ function ficheTrad(l, id) {
     var la = langueSource(s.u), dits = [la && L.source[la], lue(s.t, l)].filter(Boolean).join(", ");
     return lien(s.u, (t.sources ? t.sources[i] : s.t.replace(/ \((?:page|texte|document)?[^()]*lue? le [^)]*\)$/, "")) + (dits ? " (" + dits + ")" : "")).replace("<a ", "<a " + (la ? 'hreflang="' + la + '" ' : ""));
   }).join("\n") + "</div>\n");
+  var lt = w.LETTRES.liste.filter(function (x) { return x.fiche[0] === id; }), XL = LETTRES_LANGUES[l];
+  if (lt.length) h.push('<div class="bloc"><h2>' + XL.ui.h1 + "</h2>" + lt.map(function (x) { return '<a href="' + XL.ui.fichier + ".html#" + x.id + '">' + esc(XL.l[x.id].t) + "</a>"; }).join("\n") + "</div>\n");
   h.push('<div class="bloc">' + outilsTrad(l) + '</div>\n<div class="bloc"><h2>' + L.suite + "</h2>");
   var ids = Object.keys(T), k = ids.indexOf(id);
   h.push(ids.slice(k + 1).concat(ids.slice(0, k)).slice(0, 4).map(function (x) { return '<a href="' + T[x].fichier + '.html">' + esc(T[x].titre) + "</a>"; }).join("\n") + "</div>\n</aside>\n</div>\n</main>\n");
@@ -593,7 +602,7 @@ function outilsGuide(l) {
   var r = O.salaire.chapo(an, eurL(l, S.calcul({ brut: 60000, classe: "classe1", mois: 12, forfaits: true }).netMensuel)).replace(/<[^>]+>/g, "");
   return [["salaire", r, O.salaire.hypotheses], ["communes", O.communes.chapo, O.communes.notes(rangsCommunes().filter(function (x) { return x.v[0] != null; }).length)]].map(function (x) {
     var o = O[x[0]]; return { f: o.fichier, t: o.h1, m: o.mots, r: x[1], k: x[2], c: [], q: [[o.question, x[1]]] };
-  });
+  }).concat([{ f: O.lettres.fichier, t: O.lettres.h1, m: O.lettres.mots, r: O.lettres.chapo, k: w.LETTRES.liste.map(function (x) { return LETTRES_LANGUES[l].l[x.id].t; }), c: [], q: [[O.lettres.question, O.lettres.chapo]] }]);
 }
 function guideTrad(l) {
   var T = TRAD[l];
@@ -620,11 +629,38 @@ function pageLettres() {
     h.push('<section class="lt" id="' + l.id + '"><h2 tabindex="-1">' + esc(l.titre) + "</h2><p>" + esc(l.quand) + '</p>\n<div class="lt-grille"><div class="lt-form"></div>\n<article class="lt-papier" aria-label="La lettre">' + L.papier(l, {}) + '</article>\n<div class="lt-regles"><h3>À savoir</h3><ul>' +
       l.regles.map(function (r) { return "<li>" + esc(r) + "</li>"; }).join("") + "</ul><h3>Comment l'envoyer</h3><p>" + esc(l.envoi) + '</p><p class="lt-sources">' + l.sources.map(function (s) { return lien(s.u, s.t); }).join("\n") + '<a href="../fiches/' + l.fiche[0].replace(/_/g, "-") + '.html">La fiche : ' + esc(l.fiche[1]) + "</a></p></div></div></section>\n");
   });
-  h.push('</div>\n<p class="hint" style="margin-top:34px">Ce sont des modèles, pas un conseil juridique. En cas de litige, relisez votre contrat et demandez conseil avant d\'envoyer.</p>\n</main>\n<script src="../app/lettres.js?v=3"></script>\n');
+  h.push('</div>\n<p class="hint" style="margin-top:34px">Ce sont des modèles, pas un conseil juridique. En cas de litige, relisez votre contrat et demandez conseil avant d\'envoyer.</p>\n</main>\n<script src="../app/lettres.js?v=4"></script>\n');
   var corps = h.join("");
   return { fichier: "lettres/index.html", corps: corps, rendre: function () {
-    return tete({ titre: "Lettres types au Luxembourg : bail, garantie, démission", desc: desc, url: SITE + "lettres/", type: "website", css: "lettres.css?v=1", ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Lettres", "lettres/"]])] } }) + corps + PIED;
+    return tete({ titre: "Lettres types au Luxembourg : bail, garantie, démission", desc: desc, url: SITE + "lettres/", type: "website", css: "lettres.css?v=1", langues: versionsOutil("lettres"), ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Lettres", "lettres/"]])] } }) + corps + PIED;
   } };
+}
+
+// La même page dans une autre langue : tout s'y lit dans la langue, sauf la lettre.
+function lettresTrad(l) {
+  var L = w.LETTRES, X = LETTRES_LANGUES[l], U = X.ui, h = [], G = ["Logement", "Travail", "Quotidien"];
+  if (U.desc.indexOf(L.liste.length + " ") !== 0) throw new Error(l + "/lettres : la description doit annoncer " + L.liste.length + " lettres.");
+  if (RELUES.lettres !== empreinteLettres()) perimees.push(l + "/lettres (puis --relu-lettres)");
+  h.push(debutOutil(l, U.h1, "../lettres/") + '<p class="chapo">' + U.chapo + '</p>\n<nav class="lt-choix" aria-label="' + esc(U.choisir) + '">');
+  G.forEach(function (g, i) {
+    h.push("<div><h2>" + U.groupes[i] + "</h2><ul>" + L.liste.filter(function (x) { return x.groupe === g; }).map(function (x) { return '<li><a href="#' + x.id + '"><b>' + esc(X.l[x.id].t) + "</b><span>" + esc(X.l[x.id].c) + "</span></a></li>"; }).join("") + "</ul></div>");
+  });
+  h.push('</nav>\n<div id="lettres">');
+  L.liste.forEach(function (x) {
+    var t = X.l[x.id], f = TRAD[l][x.fiche[0]], ou = l + "/lettres/" + x.id;
+    if (!t || t.r.length !== x.regles.length) throw new Error("Lettre incomplète : " + ou);
+    x.champs.forEach(function (c) { var m = t.ch[c[0]] || U[c[0]]; if (!m || (c[2] === "choix" && m.length !== c[3].length + 1)) throw new Error(ou + " : libellé absent, " + c[0]); });
+    if (!x.delai !== !t.dl) throw new Error(ou + " : phrases du délai");
+    memesNombres(ou, [x.quand, x.regles, x.envoi], [t.q, t.r, t.e]);
+    h.push('<section class="lt" id="' + x.id + '"><h2 tabindex="-1">' + esc(t.t) + "</h2><p>" + esc(t.q) + '</p>\n<div class="lt-grille"><div class="lt-form"></div>\n<article class="lt-papier" lang="fr" aria-label="' + esc(U.lettre) + '">' + L.papier(x, {}) + '</article>\n<div class="lt-regles"><h3>' + U.dit + "</h3><p>" + esc(t.d) + "</p><h3>" + U.savoir + "</h3><ul>" +
+      t.r.map(function (r) { return "<li>" + esc(r) + "</li>"; }).join("") + "</ul><h3>" + U.envoyer + "</h3><p>" + esc(t.e) + '</p><p class="lt-sources">' + x.sources.map(function (s) { return lien(s.u, s.t.replace(/ \([^()]*lue? le [^)]*\)$/, "") + " (" + [LG[l].source.fr, lue(s.t, l)].filter(Boolean).join(", ") + ")").replace("<a ", '<a hreflang="fr" '); }).join("\n") +
+      '<a href="' + f.fichier + '.html">' + U.guide + ": " + esc(f.titre) + "</a></p></div></div></section>\n");
+  });
+  var mots = { ui: {}, l: {} };
+  ["qui", "nom", "adresse", "ville", "dest", "destAdresse", "copier", "imprimer", "word", "garde", "copiee", "telecharge", "echec", "reste", "logement", "envoi"].forEach(function (k) { mots.ui[k] = U[k]; });
+  L.liste.forEach(function (x) { var t = X.l[x.id]; mots.l[x.id] = { a: t.a, ch: t.ch, dl: t.dl }; });
+  h.push('</div>\n<p class="hint" style="margin-top:34px">' + U.avis + '</p>\n</main>\n<script type="application/json" id="lettres-l">' + JSON.stringify(mots).replace(/</g, "\\u003c") + '</script>\n<script src="../app/lettres.js?v=4"></script>\n');
+  return pageOutil(l, "lettres", U.titre, U.desc, h.join(""), "../lettres/lettres.css?v=1");
 }
 
 // ---------- Ce qui change ----------
@@ -1005,7 +1041,7 @@ function ecrire(f, s) {
   fs.writeFileSync(path.join(RACINE, f), s);
 }
 var plan = [["", null], ["prevoyance/", null], ["immatriculation/", null]];
-var pages = [sommaire()].concat(KB.fiches.map(fiche), [salaires(), sommaireCommunes(), tableauCommunes()], PORTRAITS.communes.map(commune), [pageLettres(), pageEcheances(), pageLoyer(), pageLois(), pageComparaison(), pageConventions(), pageActualites(), pageFrontaliers(), pageQuestions(), pageTravail(), pageRestaurants(), pageEcoles(), pageSources()], [].concat.apply([], LANGUES.map(function (l) { return [sommaireTrad(l), questionsTrad(l), salaireTrad(l), communesTrad(l)].concat(Object.keys(TRAD[l]).map(function (id) { return ficheTrad(l, id); })); })));
+var pages = [sommaire()].concat(KB.fiches.map(fiche), [salaires(), sommaireCommunes(), tableauCommunes()], PORTRAITS.communes.map(commune), [pageLettres(), pageEcheances(), pageLoyer(), pageLois(), pageComparaison(), pageConventions(), pageActualites(), pageFrontaliers(), pageQuestions(), pageTravail(), pageRestaurants(), pageEcoles(), pageSources()], [].concat.apply([], LANGUES.map(function (l) { return [sommaireTrad(l), questionsTrad(l), salaireTrad(l), communesTrad(l), lettresTrad(l)].concat(Object.keys(TRAD[l]).map(function (id) { return ficheTrad(l, id); })); })));
 pages.forEach(function (p) {
   var adr = p.fichier.replace(/index\.html$/, ""), meme = existant(p.fichier).indexOf(p.corps) !== -1;
   var date = (meme && dateDe(SITE + adr)) || jour;
