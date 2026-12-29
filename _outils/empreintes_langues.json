@@ -27,7 +27,8 @@
    "J'ai trop de dettes, existe-t-il une procédure ?": "86e6d238110c",
    "Qu'est-ce que le REVIS et qui y a droit ?": "31afb71dafd7",
    "J'ai reçu une ordonnance de paiement ou un huissier, que faire ?": "c4aa978dd894",
-   "Je n'arrive plus à payer mes factures, qui peut m'aider ?": "647a17853090"
+   "Je n'arrive plus à payer mes factures, qui peut m'aider ?": "647a17853090",
+   "L'autre parent ne paie pas la pension alimentaire, que faire ?": "ec7bd94f72bc"
   },
   "bail": {
    "corps": "81b6da98f612",
@@ -38,7 +39,10 @@
    "En colocation, dois-je payer si un colocataire ne paie plus ?": "99d8e2cd219d",
    "Quelle garantie locative un bailleur peut-il demander ?": "16a207c170cc",
    "Qui paie les frais d'agence d'une location ?": "894215056e7a",
-   "Le propriétaire peut-il demander plusieurs mois de loyer d'avance ?": "007686aee0f4"
+   "Le propriétaire peut-il demander plusieurs mois de loyer d'avance ?": "007686aee0f4",
+   "Mon propriétaire peut-il interdire un animal ?": "5a288412f67b",
+   "Le loyer en espèces, est-ce permis ?": "6be76c68144c",
+   "Mon loyer est-il trop cher selon la loi ?": "e30cb5d7573a"
   },
   "chomage": {
    "corps": "4db5e95c91fe",
@@ -58,7 +62,8 @@
    "La garde avant et après l'école est-elle payante ?": "7888d772cd60",
    "Je suis frontalier, ai-je droit au chèque-service pour la crèche ?": "819e36eb293f",
    "Comment employer une nounou ou une baby-sitter à la maison ?": "2f35d00658bc",
-   "Existe-t-il une aide pour la crèche ?": "2f5ccae02d44"
+   "Existe-t-il une aide pour la crèche ?": "2f5ccae02d44",
+   "Qui peut garder mon enfant avant et après l'école ?": "16ac0f08879e"
   },
   "contrat_travail": {
    "corps": "da455144cbe4",
@@ -79,7 +84,9 @@
    "Le travail de nuit est-il payé plus cher ?": "53dbe029b483",
    "Puis-je demander à passer à temps partiel ?": "d9e5295d6bfb",
    "Que se passe-t-il si mon entreprise fait faillite ?": "bba3908049e3",
-   "Quel est le salaire minimum au Luxembourg ?": "89827cf0e082"
+   "Quel est le salaire minimum au Luxembourg ?": "89827cf0e082",
+   "Combien vaut un chèque-repas ?": "5b8af4529545",
+   "Mon employeur peut-il changer mes horaires sans mon accord ?": "69c131889da7"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -97,7 +104,8 @@
    "Quelle classe d'impôt pour un parent seul ?": "15b01285f552",
    "Pourquoi la déclaration se solde-t-elle souvent par un montant à payer ?": "d0d354479ec3",
    "Un divorce ou un décès fait-il changer de classe d'impôt immédiatement ?": "4df1fa6d5a40",
-   "Pourquoi mon salaire net est-il plus bas que le brut ?": "596ec9b40e37"
+   "Pourquoi mon salaire net est-il plus bas que le brut ?": "596ec9b40e37",
+   "Qui relève de la classe 1a ?": "ea66ed73e088"
   },
   "nationalite": {
    "corps": "a863b0f46ea7",
@@ -128,7 +136,8 @@
    "Je ne suis pas européen, comment obtenir un titre de séjour ?": "65d94bdc03d4",
    "Combien de temps faut-il pour obtenir un titre de séjour ?": "5747ec8dbb76",
    "Quand renouveler mon titre de séjour ?": "7cf45626e909",
-   "Puis-je changer d'employeur avec un titre de séjour ?": "327f6ca10b5f"
+   "Puis-je changer d'employeur avec un titre de séjour ?": "327f6ca10b5f",
+   "Qu'est-ce que la carte bleue européenne ?": "6d01e3d39398"
   },
   "maladie": {
    "corps": "d1f9901755e6",
@@ -147,7 +156,8 @@
    "J'ai un emploi au Luxembourg et un petit travail dans mon pays : quelle sécurité sociale ?": "f58f67853b00",
    "Où un frontalier paie-t-il ses impôts ?": "ed048d117cd3",
    "Puis-je travailler au Luxembourg et habiter en France, en Belgique ou en Allemagne ?": "04fa971f2dcc",
-   "Combien de jours de télétravail un frontalier peut-il faire ?": "b3e189da5769"
+   "Combien de jours de télétravail un frontalier peut-il faire ?": "b3e189da5769",
+   "Je suis marié et j'habite hors du Luxembourg, quelle est ma classe d'impôt ?": "1c06b820d9e2"
   },
   "assurance_sante": {
    "corps": "287bd67535c9",
@@ -157,7 +167,10 @@
    "Je n'ai pas de travail, comment avoir une assurance maladie ?": "2c5423bed025",
    "Combien coûte un séjour à l'hôpital ?": "b0b52002f99f",
    "Suis-je couvert si je tombe malade en vacances à l'étranger ?": "bd3f354c7dc2",
-   "Les lunettes sont-elles remboursées ?": "5eb32729857c"
+   "Les lunettes sont-elles remboursées ?": "5eb32729857c",
+   "Mon enfant a 18 ans, est-il encore assuré avec moi ?": "d8e83b5c88b7",
+   "Une séance chez le psy est-elle remboursée ?": "7b8d00ee7ff8",
+   "Je suis sans papiers et sans assurance, puis-je me soigner ?": "6fa5ec0f740f"
   },
   "banque": {
    "corps": "018bb76126ed",
@@ -167,7 +180,8 @@
    "J'ai payé en plusieurs fois, puis-je annuler ?": "6d9ef23c3ef4",
    "La banque me refuse un crédit, puis-je savoir pourquoi ?": "989ddd4ef681",
    "Ma carte a été débitée deux fois ou sans mon accord, que faire ?": "b62b70deb7b5",
-   "Que faut-il pour ouvrir un compte bancaire ?": "b7d9c431b663"
+   "Que faut-il pour ouvrir un compte bancaire ?": "b7d9c431b663",
+   "Un compte bancaire étranger peut-il servir à recevoir le salaire ?": "9dcd06daf95c"
   },
   "transport": {
    "corps": "ac618b6fa728",
@@ -176,7 +190,8 @@
    "Où garer ma voiture sans payer cher à Luxembourg-Ville ?": "26d76bc09116",
    "Quelles règles pour rouler en trottinette électrique ?": "780d0919c790",
    "Quelle aide pour acheter un vélo ?": "fb45ca01c018",
-   "Comment aller à l'aéroport ?": "b1a13ec7a0cf"
+   "Comment aller à l'aéroport ?": "b1a13ec7a0cf",
+   "Mon train est en retard, puis-je être remboursé ?": "a83e35601526"
   },
   "permis": {
    "corps": "3964c9b3c54c",
@@ -186,7 +201,8 @@
    "À quel âge peut-on conduire un scooter ou une moto ?": "ebe8d31ab2f0",
    "Mon permis est périmé, comment le renouveler ?": "f74ac4a6a46c",
    "Puis-je utiliser mon téléphone en conduisant ?": "9a03dc6c211d",
-   "Comment passer le permis de conduire, et à quel prix ?": "1a8c31c9addc"
+   "Comment passer le permis de conduire, et à quel prix ?": "1a8c31c9addc",
+   "Un permis de conduire européen reste-t-il valable ?": "9289e7838520"
   },
   "probleme_logement": {
    "corps": "9cabe761e72c",
@@ -212,7 +228,10 @@
    "Mon employeur peut-il refuser mes dates de congé ?": "41c0a570b4ee",
    "Combien de jours de congé pour un mariage ou un déménagement ?": "3eba38addeea",
    "Je travaille à temps partiel, combien de jours de congé ai-je ?": "312994b45d1a",
-   "Combien de jours de congé donne la loi ?": "46b6d50ee76e"
+   "Combien de jours de congé donne la loi ?": "46b6d50ee76e",
+   "Un jour férié tombe un samedi : est-ce que je le récupère ?": "7580aee595f5",
+   "Qu'est-ce qu'une convention collective, et comment savoir si j'en ai une ?": "f23d3e082a8d",
+   "Puis-je prendre un congé sans solde ?": "58b5971b894a"
   },
   "conge_parental": {
    "corps": "840e32dcb4bc",
@@ -222,7 +241,8 @@
    "Comment devenir famille d'accueil pour un enfant ?": "5e201dc19a67",
    "Combien de temps dure le congé parental et combien est-il payé ?": "d6d62858505f",
    "Combien de jours de congé de paternité au Luxembourg ?": "30f394341ad0",
-   "Combien dure le congé de maternité ?": "3279dc924d90"
+   "Combien dure le congé de maternité ?": "3279dc924d90",
+   "Quand faut-il demander le congé parental à son employeur ?": "57f565109846"
   },
   "pension": {
    "corps": "49c619c98413",
@@ -246,7 +266,9 @@
    "Je ne vais pas bien, à qui parler tout de suite ?": "2bca8b68e708",
    "Comment trouver un médecin ou un pédiatre ?": "8ea52c03a636",
    "Quel numéro d'urgence appeler ?": "fa53773b6e81",
-   "J'ai mal aux dents la nuit ou le week-end, qui appeler ?": "0f100c87ca6b"
+   "J'ai mal aux dents la nuit ou le week-end, qui appeler ?": "0f100c87ca6b",
+   "Où se faire vacciner, et est-ce remboursé ?": "d64b0c136b3a",
+   "C'est quoi un médecin référent ou médecin traitant ?": "2ae632328004"
   },
   "declaration_impot": {
    "corps": "129d527d6c44",
@@ -259,7 +281,8 @@
   "deductions": {
    "corps": "9fb149ce3cf6",
    "Comment déclarer une femme de ménage ?": "5f1e00394d1c",
-   "Quelle assurance vie choisir au Luxembourg ?": "1738bea1a48f"
+   "Quelle assurance vie choisir au Luxembourg ?": "1738bea1a48f",
+   "Qu'est-ce qui se déduit des impôts ?": "2621f6b07d83"
   },
   "achat": {
    "corps": "64be16e8e6a0",
@@ -269,7 +292,8 @@
    "Acheter un logement à deux sans être mariés, à quoi faire attention ?": "eee0763d1109",
    "La banque peut-elle m'imposer son assurance de prêt ?": "4e8df635f6fb",
    "J'ai eu un cancer, puis-je assurer mon prêt immobilier ?": "91c8b08eee5f",
-   "Combien d'apport faut-il pour acheter un logement ?": "0748f431284d"
+   "Combien d'apport faut-il pour acheter un logement ?": "0748f431284d",
+   "C'est quoi le Bëllegen Akt ?": "d887c3816a15"
   },
   "vehicule": {
    "corps": "f6cb06fe922b",
@@ -357,7 +381,8 @@
    "Un adulte qui lit ou écrit mal peut-il prendre des cours gratuits ?": "fea658787df7",
    "Puis-je apprendre le luxembourgeois pendant mes heures de travail ?": "410d54ee1b3f",
    "Comment rencontrer du monde au Luxembourg ?": "530ebbf162f1",
-   "Où prendre des cours de français ou d'allemand ?": "b77244464e33"
+   "Où prendre des cours de français ou d'allemand ?": "b77244464e33",
+   "Le luxembourgeois est-il nécessaire pour travailler ?": "223215c46192"
   },
   "vote": {
    "corps": "b0d23785a33a",
@@ -376,7 +401,8 @@
   "assurance_habitation": {
    "corps": "911fb5251bc3",
    "Faut-il une assurance pour louer un logement ?": "d2fdf10d7ac0",
-   "On m'a volé mon vélo ou mon téléphone, que faire ?": "f70047f4b893"
+   "On m'a volé mon vélo ou mon téléphone, que faire ?": "f70047f4b893",
+   "À quel moment souscrire l'assurance habitation ?": "9f800933b8eb"
   },
   "assurance_auto": {
    "corps": "74af756afb39",
@@ -391,7 +417,8 @@
    "corps": "77c00c9ee5be",
    "Je pars vivre dans un autre pays, que faire avant de quitter le Luxembourg ?": "46926d7e34f1",
    "Est-ce que je récupère mes impôts si je pars du Luxembourg en cours d'année ?": "61df3261b840",
-   "Est-ce que je perds ma retraite luxembourgeoise si je quitte le pays ?": "b9d409dd2ca9"
+   "Est-ce que je perds ma retraite luxembourgeoise si je quitte le pays ?": "b9d409dd2ca9",
+   "Que faut-il faire à la commune quand on quitte le Luxembourg ?": "2b34d53863b4"
   },
   "papiers": {
    "corps": "9309b8511cf3",
@@ -430,7 +457,8 @@
    "Où garer ma voiture près de chez moi ?": "856afe86bd0f",
    "Où jeter un vieux canapé ou un meuble ?": "a64d3d35ad62",
    "Que faire des vieux médicaments ?": "685bb84d0609",
-   "Que faire de mon sapin de Noël après les fêtes ?": "b89f3c780f34"
+   "Que faire de mon sapin de Noël après les fêtes ?": "b89f3c780f34",
+   "Comment fonctionne le tri des déchets ?": "6d8074ea284e"
   },
   "choisir_commune": {
    "corps": "681b8f746416",
@@ -493,7 +521,8 @@
    "J'ai trop de dettes, existe-t-il une procédure ?": "86e6d238110c",
    "Qu'est-ce que le REVIS et qui y a droit ?": "31afb71dafd7",
    "J'ai reçu une ordonnance de paiement ou un huissier, que faire ?": "c4aa978dd894",
-   "Je n'arrive plus à payer mes factures, qui peut m'aider ?": "647a17853090"
+   "Je n'arrive plus à payer mes factures, qui peut m'aider ?": "647a17853090",
+   "L'autre parent ne paie pas la pension alimentaire, que faire ?": "ec7bd94f72bc"
   },
   "bail": {
    "corps": "81b6da98f612",
@@ -504,7 +533,10 @@
    "En colocation, dois-je payer si un colocataire ne paie plus ?": "99d8e2cd219d",
    "Quelle garantie locative un bailleur peut-il demander ?": "16a207c170cc",
    "Qui paie les frais d'agence d'une location ?": "894215056e7a",
-   "Le propriétaire peut-il demander plusieurs mois de loyer d'avance ?": "007686aee0f4"
+   "Le propriétaire peut-il demander plusieurs mois de loyer d'avance ?": "007686aee0f4",
+   "Mon propriétaire peut-il interdire un animal ?": "5a288412f67b",
+   "Le loyer en espèces, est-ce permis ?": "6be76c68144c",
+   "Mon loyer est-il trop cher selon la loi ?": "e30cb5d7573a"
   },
   "chomage": {
    "corps": "4db5e95c91fe",
@@ -524,7 +556,8 @@
    "La garde avant et après l'école est-elle payante ?": "7888d772cd60",
    "Je suis frontalier, ai-je droit au chèque-service pour la crèche ?": "819e36eb293f",
    "Comment employer une nounou ou une baby-sitter à la maison ?": "2f35d00658bc",
-   "Existe-t-il une aide pour la crèche ?": "2f5ccae02d44"
+   "Existe-t-il une aide pour la crèche ?": "2f5ccae02d44",
+   "Qui peut garder mon enfant avant et après l'école ?": "16ac0f08879e"
   },
   "contrat_travail": {
    "corps": "da455144cbe4",
@@ -545,7 +578,9 @@
    "Le travail de nuit est-il payé plus cher ?": "53dbe029b483",
    "Puis-je demander à passer à temps partiel ?": "d9e5295d6bfb",
    "Que se passe-t-il si mon entreprise fait faillite ?": "bba3908049e3",
-   "Quel est le salaire minimum au Luxembourg ?": "89827cf0e082"
+   "Quel est le salaire minimum au Luxembourg ?": "89827cf0e082",
+   "Combien vaut un chèque-repas ?": "5b8af4529545",
+   "Mon employeur peut-il changer mes horaires sans mon accord ?": "69c131889da7"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -563,7 +598,8 @@
    "Quelle classe d'impôt pour un parent seul ?": "15b01285f552",
    "Pourquoi la déclaration se solde-t-elle souvent par un montant à payer ?": "d0d354479ec3",
    "Un divorce ou un décès fait-il changer de classe d'impôt immédiatement ?": "4df1fa6d5a40",
-   "Pourquoi mon salaire net est-il plus bas que le brut ?": "596ec9b40e37"
+   "Pourquoi mon salaire net est-il plus bas que le brut ?": "596ec9b40e37",
+   "Qui relève de la classe 1a ?": "ea66ed73e088"
   },
   "nationalite": {
    "corps": "a863b0f46ea7",
@@ -599,7 +635,8 @@
    "Je suis frontalier, puis-je voir un médecin dans mon pays ?": "e65789686459",
    "Combien de cigarettes et d'alcool puis-je rapporter du Luxembourg ?": "70b1a0635364",
    "Où un frontalier paie-t-il ses impôts ?": "ed048d117cd3",
-   "Puis-je travailler au Luxembourg et habiter en France, en Belgique ou en Allemagne ?": "04fa971f2dcc"
+   "Puis-je travailler au Luxembourg et habiter en France, en Belgique ou en Allemagne ?": "04fa971f2dcc",
+   "Je suis marié et j'habite hors du Luxembourg, quelle est ma classe d'impôt ?": "1c06b820d9e2"
   },
   "assurance_sante": {
    "corps": "287bd67535c9",
@@ -609,7 +646,10 @@
    "Je n'ai pas de travail, comment avoir une assurance maladie ?": "2c5423bed025",
    "Combien coûte un séjour à l'hôpital ?": "b0b52002f99f",
    "J'habite au Luxembourg mais je travaille dans un pays voisin, où suis-je assuré ?": "0616c154a969",
-   "Les lunettes sont-elles remboursées ?": "5eb32729857c"
+   "Les lunettes sont-elles remboursées ?": "5eb32729857c",
+   "Mon enfant a 18 ans, est-il encore assuré avec moi ?": "d8e83b5c88b7",
+   "Une séance chez le psy est-elle remboursée ?": "7b8d00ee7ff8",
+   "Je suis sans papiers et sans assurance, puis-je me soigner ?": "6fa5ec0f740f"
   },
   "banque": {
    "corps": "018bb76126ed",
@@ -619,7 +659,8 @@
    "J'ai payé en plusieurs fois, puis-je annuler ?": "6d9ef23c3ef4",
    "La banque me refuse un crédit, puis-je savoir pourquoi ?": "989ddd4ef681",
    "Ma carte a été débitée deux fois ou sans mon accord, que faire ?": "b62b70deb7b5",
-   "Que faut-il pour ouvrir un compte bancaire ?": "b7d9c431b663"
+   "Que faut-il pour ouvrir un compte bancaire ?": "b7d9c431b663",
+   "Un compte bancaire étranger peut-il servir à recevoir le salaire ?": "9dcd06daf95c"
   },
   "transport": {
    "corps": "ac618b6fa728",
@@ -629,7 +670,8 @@
    "Où garer ma voiture sans payer cher à Luxembourg-Ville ?": "26d76bc09116",
    "Quelles règles pour rouler en trottinette électrique ?": "780d0919c790",
    "Quelle aide pour acheter un vélo ?": "fb45ca01c018",
-   "Comment aller à l'aéroport ?": "b1a13ec7a0cf"
+   "Comment aller à l'aéroport ?": "b1a13ec7a0cf",
+   "Mon train est en retard, puis-je être remboursé ?": "a83e35601526"
   },
   "permis": {
    "corps": "3964c9b3c54c",
@@ -664,7 +706,10 @@
    "Mon employeur peut-il refuser mes dates de congé ?": "41c0a570b4ee",
    "Combien de jours de congé pour un mariage ou un déménagement ?": "3eba38addeea",
    "Je travaille à temps partiel, combien de jours de congé ai-je ?": "312994b45d1a",
-   "Combien de jours de congé donne la loi ?": "46b6d50ee76e"
+   "Combien de jours de congé donne la loi ?": "46b6d50ee76e",
+   "Un jour férié tombe un samedi : est-ce que je le récupère ?": "7580aee595f5",
+   "Qu'est-ce qu'une convention collective, et comment savoir si j'en ai une ?": "f23d3e082a8d",
+   "Puis-je prendre un congé sans solde ?": "58b5971b894a"
   },
   "conge_parental": {
    "corps": "840e32dcb4bc",
@@ -674,7 +719,8 @@
    "Comment devenir famille d'accueil pour un enfant ?": "5e201dc19a67",
    "Combien de temps dure le congé parental et combien est-il payé ?": "d6d62858505f",
    "Combien de jours de congé de paternité au Luxembourg ?": "30f394341ad0",
-   "Combien dure le congé de maternité ?": "3279dc924d90"
+   "Combien dure le congé de maternité ?": "3279dc924d90",
+   "Quand faut-il demander le congé parental à son employeur ?": "57f565109846"
   },
   "pension": {
    "corps": "49c619c98413",
@@ -698,7 +744,9 @@
    "Je ne vais pas bien, à qui parler tout de suite ?": "2bca8b68e708",
    "Comment trouver un médecin ou un pédiatre ?": "8ea52c03a636",
    "Quel numéro d'urgence appeler ?": "fa53773b6e81",
-   "J'ai mal aux dents la nuit ou le week-end, qui appeler ?": "0f100c87ca6b"
+   "J'ai mal aux dents la nuit ou le week-end, qui appeler ?": "0f100c87ca6b",
+   "Où se faire vacciner, et est-ce remboursé ?": "d64b0c136b3a",
+   "C'est quoi un médecin référent ou médecin traitant ?": "2ae632328004"
   },
   "declaration_impot": {
    "corps": "129d527d6c44",
@@ -711,7 +759,8 @@
   "deductions": {
    "corps": "9fb149ce3cf6",
    "Comment déclarer une femme de ménage ?": "5f1e00394d1c",
-   "Quelle assurance vie choisir au Luxembourg ?": "1738bea1a48f"
+   "Quelle assurance vie choisir au Luxembourg ?": "1738bea1a48f",
+   "Qu'est-ce qui se déduit des impôts ?": "2621f6b07d83"
   },
   "achat": {
    "corps": "64be16e8e6a0",
@@ -721,7 +770,8 @@
    "Puis-je rembourser mon prêt immobilier plus tôt ?": "6585c14fa075",
    "La banque peut-elle m'imposer son assurance de prêt ?": "4e8df635f6fb",
    "J'ai eu un cancer, puis-je assurer mon prêt immobilier ?": "91c8b08eee5f",
-   "Combien d'apport faut-il pour acheter un logement ?": "0748f431284d"
+   "Combien d'apport faut-il pour acheter un logement ?": "0748f431284d",
+   "C'est quoi le Bëllegen Akt ?": "d887c3816a15"
   },
   "vehicule": {
    "corps": "f6cb06fe922b",
@@ -810,7 +860,8 @@
    "Puis-je apprendre le luxembourgeois pendant mes heures de travail ?": "410d54ee1b3f",
    "Un adulte qui lit ou écrit mal peut-il prendre des cours gratuits ?": "fea658787df7",
    "Comment rencontrer du monde au Luxembourg ?": "530ebbf162f1",
-   "Où prendre des cours de français ou d'allemand ?": "b77244464e33"
+   "Où prendre des cours de français ou d'allemand ?": "b77244464e33",
+   "Le luxembourgeois est-il nécessaire pour travailler ?": "223215c46192"
   },
   "vote": {
    "corps": "b0d23785a33a",
@@ -829,7 +880,8 @@
   "assurance_habitation": {
    "corps": "911fb5251bc3",
    "Faut-il une assurance pour louer un logement ?": "d2fdf10d7ac0",
-   "On m'a volé mon vélo ou mon téléphone, que faire ?": "f70047f4b893"
+   "On m'a volé mon vélo ou mon téléphone, que faire ?": "f70047f4b893",
+   "À quel moment souscrire l'assurance habitation ?": "9f800933b8eb"
   },
   "assurance_auto": {
    "corps": "74af756afb39",
@@ -844,7 +896,8 @@
    "corps": "77c00c9ee5be",
    "Je pars vivre dans un autre pays, que faire avant de quitter le Luxembourg ?": "46926d7e34f1",
    "Est-ce que je récupère mes impôts si je pars du Luxembourg en cours d'année ?": "61df3261b840",
-   "Est-ce que je perds ma retraite luxembourgeoise si je quitte le pays ?": "b9d409dd2ca9"
+   "Est-ce que je perds ma retraite luxembourgeoise si je quitte le pays ?": "b9d409dd2ca9",
+   "Que faut-il faire à la commune quand on quitte le Luxembourg ?": "2b34d53863b4"
   },
   "papiers": {
    "corps": "9309b8511cf3",
@@ -883,7 +936,8 @@
    "Où garer ma voiture près de chez moi ?": "856afe86bd0f",
    "Où jeter un vieux canapé ou un meuble ?": "a64d3d35ad62",
    "Que faire des vieux médicaments ?": "685bb84d0609",
-   "Que faire de mon sapin de Noël après les fêtes ?": "b89f3c780f34"
+   "Que faire de mon sapin de Noël après les fêtes ?": "b89f3c780f34",
+   "Comment fonctionne le tri des déchets ?": "6d8074ea284e"
   },
   "choisir_commune": {
    "corps": "681b8f746416",
@@ -946,7 +1000,8 @@
    "J'ai trop de dettes, existe-t-il une procédure ?": "86e6d238110c",
    "Qu'est-ce que le REVIS et qui y a droit ?": "31afb71dafd7",
    "J'ai reçu une ordonnance de paiement ou un huissier, que faire ?": "c4aa978dd894",
-   "Je n'arrive plus à payer mes factures, qui peut m'aider ?": "647a17853090"
+   "Je n'arrive plus à payer mes factures, qui peut m'aider ?": "647a17853090",
+   "L'autre parent ne paie pas la pension alimentaire, que faire ?": "ec7bd94f72bc"
   },
   "bail": {
    "corps": "81b6da98f612",
@@ -957,7 +1012,10 @@
    "En colocation, dois-je payer si un colocataire ne paie plus ?": "99d8e2cd219d",
    "Quelle garantie locative un bailleur peut-il demander ?": "16a207c170cc",
    "Qui paie les frais d'agence d'une location ?": "894215056e7a",
-   "Le propriétaire peut-il demander plusieurs mois de loyer d'avance ?": "007686aee0f4"
+   "Le propriétaire peut-il demander plusieurs mois de loyer d'avance ?": "007686aee0f4",
+   "Mon propriétaire peut-il interdire un animal ?": "5a288412f67b",
+   "Le loyer en espèces, est-ce permis ?": "6be76c68144c",
+   "Mon loyer est-il trop cher selon la loi ?": "e30cb5d7573a"
   },
   "chomage": {
    "corps": "4db5e95c91fe",
@@ -977,7 +1035,8 @@
    "La garde avant et après l'école est-elle payante ?": "7888d772cd60",
    "Je suis frontalier, ai-je droit au chèque-service pour la crèche ?": "819e36eb293f",
    "Comment employer une nounou ou une baby-sitter à la maison ?": "2f35d00658bc",
-   "Existe-t-il une aide pour la crèche ?": "2f5ccae02d44"
+   "Existe-t-il une aide pour la crèche ?": "2f5ccae02d44",
+   "Qui peut garder mon enfant avant et après l'école ?": "16ac0f08879e"
   },
   "contrat_travail": {
    "corps": "da455144cbe4",
@@ -998,7 +1057,9 @@
    "Le travail de nuit est-il payé plus cher ?": "53dbe029b483",
    "Puis-je demander à passer à temps partiel ?": "d9e5295d6bfb",
    "Que se passe-t-il si mon entreprise fait faillite ?": "bba3908049e3",
-   "Quel est le salaire minimum au Luxembourg ?": "89827cf0e082"
+   "Quel est le salaire minimum au Luxembourg ?": "89827cf0e082",
+   "Combien vaut un chèque-repas ?": "5b8af4529545",
+   "Mon employeur peut-il changer mes horaires sans mon accord ?": "69c131889da7"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -1016,7 +1077,8 @@
    "Quelle classe d'impôt pour un parent seul ?": "15b01285f552",
    "Pourquoi la déclaration se solde-t-elle souvent par un montant à payer ?": "d0d354479ec3",
    "Un divorce ou un décès fait-il changer de classe d'impôt immédiatement ?": "4df1fa6d5a40",
-   "Pourquoi mon salaire net est-il plus bas que le brut ?": "596ec9b40e37"
+   "Pourquoi mon salaire net est-il plus bas que le brut ?": "596ec9b40e37",
+   "Qui relève de la classe 1a ?": "ea66ed73e088"
   },
   "nationalite": {
    "corps": "a863b0f46ea7",
@@ -1051,7 +1113,8 @@
    "J'habite en France : dois-je déclarer mon compte luxembourgeois ?": "923b0e9ca90a",
    "Où un frontalier paie-t-il ses impôts ?": "ed048d117cd3",
    "Puis-je travailler au Luxembourg et habiter en France, en Belgique ou en Allemagne ?": "04fa971f2dcc",
-   "Combien de jours de télétravail un frontalier peut-il faire ?": "b3e189da5769"
+   "Combien de jours de télétravail un frontalier peut-il faire ?": "b3e189da5769",
+   "Je suis marié et j'habite hors du Luxembourg, quelle est ma classe d'impôt ?": "1c06b820d9e2"
   },
   "assurance_sante": {
    "corps": "287bd67535c9",
@@ -1061,7 +1124,10 @@
    "Je n'ai pas de travail, comment avoir une assurance maladie ?": "2c5423bed025",
    "Combien coûte un séjour à l'hôpital ?": "b0b52002f99f",
    "Suis-je couvert si je tombe malade en vacances à l'étranger ?": "bd3f354c7dc2",
-   "Les lunettes sont-elles remboursées ?": "5eb32729857c"
+   "Les lunettes sont-elles remboursées ?": "5eb32729857c",
+   "Mon enfant a 18 ans, est-il encore assuré avec moi ?": "d8e83b5c88b7",
+   "Une séance chez le psy est-elle remboursée ?": "7b8d00ee7ff8",
+   "Je suis sans papiers et sans assurance, puis-je me soigner ?": "6fa5ec0f740f"
   },
   "banque": {
    "corps": "018bb76126ed",
@@ -1071,7 +1137,8 @@
    "J'ai payé en plusieurs fois, puis-je annuler ?": "6d9ef23c3ef4",
    "La banque me refuse un crédit, puis-je savoir pourquoi ?": "989ddd4ef681",
    "Ma carte a été débitée deux fois ou sans mon accord, que faire ?": "b62b70deb7b5",
-   "Que faut-il pour ouvrir un compte bancaire ?": "b7d9c431b663"
+   "Que faut-il pour ouvrir un compte bancaire ?": "b7d9c431b663",
+   "Un compte bancaire étranger peut-il servir à recevoir le salaire ?": "9dcd06daf95c"
   },
   "transport": {
    "corps": "ac618b6fa728",
@@ -1080,7 +1147,8 @@
    "Où garer ma voiture sans payer cher à Luxembourg-Ville ?": "26d76bc09116",
    "Quelles règles pour rouler en trottinette électrique ?": "780d0919c790",
    "Quelle aide pour acheter un vélo ?": "fb45ca01c018",
-   "Comment aller à l'aéroport ?": "b1a13ec7a0cf"
+   "Comment aller à l'aéroport ?": "b1a13ec7a0cf",
+   "Mon train est en retard, puis-je être remboursé ?": "a83e35601526"
   },
   "permis": {
    "corps": "3964c9b3c54c",
@@ -1089,7 +1157,8 @@
    "À quel âge peut-on conduire un scooter ou une moto ?": "ebe8d31ab2f0",
    "Mon permis est périmé, comment le renouveler ?": "f74ac4a6a46c",
    "Puis-je utiliser mon téléphone en conduisant ?": "9a03dc6c211d",
-   "Comment passer le permis de conduire, et à quel prix ?": "1a8c31c9addc"
+   "Comment passer le permis de conduire, et à quel prix ?": "1a8c31c9addc",
+   "Un permis de conduire européen reste-t-il valable ?": "9289e7838520"
   },
   "probleme_logement": {
    "corps": "9cabe761e72c",
@@ -1114,7 +1183,10 @@
    "Mon employeur peut-il refuser mes dates de congé ?": "41c0a570b4ee",
    "Combien de jours de congé pour un mariage ou un déménagement ?": "3eba38addeea",
    "Je travaille à temps partiel, combien de jours de congé ai-je ?": "312994b45d1a",
-   "Combien de jours de congé donne la loi ?": "46b6d50ee76e"
+   "Combien de jours de congé donne la loi ?": "46b6d50ee76e",
+   "Un jour férié tombe un samedi : est-ce que je le récupère ?": "7580aee595f5",
+   "Qu'est-ce qu'une convention collective, et comment savoir si j'en ai une ?": "f23d3e082a8d",
+   "Puis-je prendre un congé sans solde ?": "58b5971b894a"
   },
   "conge_parental": {
    "corps": "840e32dcb4bc",
@@ -1124,7 +1196,8 @@
    "Comment devenir famille d'accueil pour un enfant ?": "5e201dc19a67",
    "Combien de temps dure le congé parental et combien est-il payé ?": "d6d62858505f",
    "Combien de jours de congé de paternité au Luxembourg ?": "30f394341ad0",
-   "Combien dure le congé de maternité ?": "3279dc924d90"
+   "Combien dure le congé de maternité ?": "3279dc924d90",
+   "Quand faut-il demander le congé parental à son employeur ?": "57f565109846"
   },
   "pension": {
    "corps": "49c619c98413",
@@ -1148,7 +1221,9 @@
    "Je ne vais pas bien, à qui parler tout de suite ?": "2bca8b68e708",
    "Comment trouver un médecin ou un pédiatre ?": "8ea52c03a636",
    "Quel numéro d'urgence appeler ?": "fa53773b6e81",
-   "J'ai mal aux dents la nuit ou le week-end, qui appeler ?": "0f100c87ca6b"
+   "J'ai mal aux dents la nuit ou le week-end, qui appeler ?": "0f100c87ca6b",
+   "Où se faire vacciner, et est-ce remboursé ?": "d64b0c136b3a",
+   "C'est quoi un médecin référent ou médecin traitant ?": "2ae632328004"
   },
   "declaration_impot": {
    "corps": "129d527d6c44",
@@ -1161,7 +1236,8 @@
   "deductions": {
    "corps": "9fb149ce3cf6",
    "Comment déclarer une femme de ménage ?": "5f1e00394d1c",
-   "Quelle assurance vie choisir au Luxembourg ?": "1738bea1a48f"
+   "Quelle assurance vie choisir au Luxembourg ?": "1738bea1a48f",
+   "Qu'est-ce qui se déduit des impôts ?": "2621f6b07d83"
   },
   "achat": {
    "corps": "64be16e8e6a0",
@@ -1171,7 +1247,8 @@
    "Quel impôt quand je vends ma maison ou mon appartement ?": "32d43c12ad7e",
    "La banque peut-elle m'imposer son assurance de prêt ?": "4e8df635f6fb",
    "J'ai eu un cancer, puis-je assurer mon prêt immobilier ?": "91c8b08eee5f",
-   "Combien d'apport faut-il pour acheter un logement ?": "0748f431284d"
+   "Combien d'apport faut-il pour acheter un logement ?": "0748f431284d",
+   "C'est quoi le Bëllegen Akt ?": "d887c3816a15"
   },
   "vehicule": {
    "corps": "f6cb06fe922b",
@@ -1259,7 +1336,8 @@
    "Puis-je apprendre le luxembourgeois pendant mes heures de travail ?": "410d54ee1b3f",
    "Un adulte qui lit ou écrit mal peut-il prendre des cours gratuits ?": "fea658787df7",
    "Comment rencontrer du monde au Luxembourg ?": "530ebbf162f1",
-   "Où prendre des cours de français ou d'allemand ?": "b77244464e33"
+   "Où prendre des cours de français ou d'allemand ?": "b77244464e33",
+   "Le luxembourgeois est-il nécessaire pour travailler ?": "223215c46192"
   },
   "vote": {
    "corps": "b0d23785a33a",
@@ -1278,7 +1356,8 @@
   "assurance_habitation": {
    "corps": "911fb5251bc3",
    "Faut-il une assurance pour louer un logement ?": "d2fdf10d7ac0",
-   "On m'a volé mon vélo ou mon téléphone, que faire ?": "f70047f4b893"
+   "On m'a volé mon vélo ou mon téléphone, que faire ?": "f70047f4b893",
+   "À quel moment souscrire l'assurance habitation ?": "9f800933b8eb"
   },
   "assurance_auto": {
    "corps": "74af756afb39",
@@ -1293,7 +1372,8 @@
    "corps": "77c00c9ee5be",
    "Je pars vivre dans un autre pays, que faire avant de quitter le Luxembourg ?": "46926d7e34f1",
    "Est-ce que je récupère mes impôts si je pars du Luxembourg en cours d'année ?": "61df3261b840",
-   "Est-ce que je perds ma retraite luxembourgeoise si je quitte le pays ?": "b9d409dd2ca9"
+   "Est-ce que je perds ma retraite luxembourgeoise si je quitte le pays ?": "b9d409dd2ca9",
+   "Que faut-il faire à la commune quand on quitte le Luxembourg ?": "2b34d53863b4"
   },
   "papiers": {
    "corps": "9309b8511cf3",
@@ -1332,7 +1412,8 @@
    "Où garer ma voiture près de chez moi ?": "856afe86bd0f",
    "Où jeter un vieux canapé ou un meuble ?": "a64d3d35ad62",
    "Que faire des vieux médicaments ?": "685bb84d0609",
-   "Que faire de mon sapin de Noël après les fêtes ?": "b89f3c780f34"
+   "Que faire de mon sapin de Noël après les fêtes ?": "b89f3c780f34",
+   "Comment fonctionne le tri des déchets ?": "6d8074ea284e"
   },
   "choisir_commune": {
    "corps": "681b8f746416",
@@ -1387,7 +1468,8 @@
    "J'ai payé en plusieurs fois, puis-je annuler ?": "6d9ef23c3ef4",
    "La banque me refuse un crédit, puis-je savoir pourquoi ?": "989ddd4ef681",
    "Ma carte a été débitée deux fois ou sans mon accord, que faire ?": "b62b70deb7b5",
-   "Que faut-il pour ouvrir un compte bancaire ?": "b7d9c431b663"
+   "Que faut-il pour ouvrir un compte bancaire ?": "b7d9c431b663",
+   "Un compte bancaire étranger peut-il servir à recevoir le salaire ?": "9dcd06daf95c"
   },
   "recherche_logement": {
    "corps": "65df36f09ffb",
@@ -1405,7 +1487,10 @@
    "En colocation, dois-je payer si un colocataire ne paie plus ?": "99d8e2cd219d",
    "Quelle garantie locative un bailleur peut-il demander ?": "16a207c170cc",
    "Qui paie les frais d'agence d'une location ?": "894215056e7a",
-   "Le propriétaire peut-il demander plusieurs mois de loyer d'avance ?": "007686aee0f4"
+   "Le propriétaire peut-il demander plusieurs mois de loyer d'avance ?": "007686aee0f4",
+   "Mon propriétaire peut-il interdire un animal ?": "5a288412f67b",
+   "Le loyer en espèces, est-ce permis ?": "6be76c68144c",
+   "Mon loyer est-il trop cher selon la loi ?": "e30cb5d7573a"
   },
   "contrat_travail": {
    "corps": "da455144cbe4",
@@ -1426,7 +1511,9 @@
    "Le travail de nuit est-il payé plus cher ?": "53dbe029b483",
    "Puis-je demander à passer à temps partiel ?": "d9e5295d6bfb",
    "Que se passe-t-il si mon entreprise fait faillite ?": "bba3908049e3",
-   "Quel est le salaire minimum au Luxembourg ?": "89827cf0e082"
+   "Quel est le salaire minimum au Luxembourg ?": "89827cf0e082",
+   "Combien vaut un chèque-repas ?": "5b8af4529545",
+   "Mon employeur peut-il changer mes horaires sans mon accord ?": "69c131889da7"
   },
   "chomage": {
    "corps": "4db5e95c91fe",
@@ -1448,7 +1535,9 @@
    "Je ne vais pas bien, à qui parler tout de suite ?": "2bca8b68e708",
    "Comment trouver un médecin ou un pédiatre ?": "8ea52c03a636",
    "Quel numéro d'urgence appeler ?": "fa53773b6e81",
-   "J'ai mal aux dents la nuit ou le week-end, qui appeler ?": "0f100c87ca6b"
+   "J'ai mal aux dents la nuit ou le week-end, qui appeler ?": "0f100c87ca6b",
+   "Où se faire vacciner, et est-ce remboursé ?": "d64b0c136b3a",
+   "C'est quoi un médecin référent ou médecin traitant ?": "2ae632328004"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -1466,7 +1555,8 @@
    "Quelle classe d'impôt pour un parent seul ?": "15b01285f552",
    "Pourquoi la déclaration se solde-t-elle souvent par un montant à payer ?": "d0d354479ec3",
    "Un divorce ou un décès fait-il changer de classe d'impôt immédiatement ?": "4df1fa6d5a40",
-   "Pourquoi mon salaire net est-il plus bas que le brut ?": "596ec9b40e37"
+   "Pourquoi mon salaire net est-il plus bas que le brut ?": "596ec9b40e37",
+   "Qui relève de la classe 1a ?": "ea66ed73e088"
   },
   "vehicule": {
    "corps": "f6cb06fe922b",
@@ -1483,7 +1573,8 @@
    "À quel âge peut-on conduire un scooter ou une moto ?": "ebe8d31ab2f0",
    "Mon permis est périmé, comment le renouveler ?": "f74ac4a6a46c",
    "Puis-je utiliser mon téléphone en conduisant ?": "9a03dc6c211d",
-   "Comment passer le permis de conduire, et à quel prix ?": "1a8c31c9addc"
+   "Comment passer le permis de conduire, et à quel prix ?": "1a8c31c9addc",
+   "Un permis de conduire européen reste-t-il valable ?": "9289e7838520"
   },
   "allocations": {
    "corps": "866b6e725801",
@@ -1500,7 +1591,10 @@
    "Mon employeur peut-il refuser mes dates de congé ?": "41c0a570b4ee",
    "Combien de jours de congé pour un mariage ou un déménagement ?": "3eba38addeea",
    "Je travaille à temps partiel, combien de jours de congé ai-je ?": "312994b45d1a",
-   "Combien de jours de congé donne la loi ?": "46b6d50ee76e"
+   "Combien de jours de congé donne la loi ?": "46b6d50ee76e",
+   "Un jour férié tombe un samedi : est-ce que je le récupère ?": "7580aee595f5",
+   "Qu'est-ce qu'une convention collective, et comment savoir si j'en ai une ?": "f23d3e082a8d",
+   "Puis-je prendre un congé sans solde ?": "58b5971b894a"
   },
   "titre_sejour": {
    "corps": "a9d4ecab39a8",
@@ -1514,7 +1608,8 @@
    "Je ne suis pas européen, comment obtenir un titre de séjour ?": "65d94bdc03d4",
    "Combien de temps faut-il pour obtenir un titre de séjour ?": "5747ec8dbb76",
    "Quand renouveler mon titre de séjour ?": "7cf45626e909",
-   "Puis-je changer d'employeur avec un titre de séjour ?": "327f6ca10b5f"
+   "Puis-je changer d'employeur avec un titre de séjour ?": "327f6ca10b5f",
+   "Qu'est-ce que la carte bleue européenne ?": "6d01e3d39398"
   },
   "frontalier": {
    "corps": "be9038450d3c",
@@ -1524,7 +1619,8 @@
    "J'ai un emploi au Luxembourg et un petit travail dans mon pays : quelle sécurité sociale ?": "f58f67853b00",
    "Où un frontalier paie-t-il ses impôts ?": "ed048d117cd3",
    "Puis-je travailler au Luxembourg et habiter en France, en Belgique ou en Allemagne ?": "04fa971f2dcc",
-   "Combien de jours de télétravail un frontalier peut-il faire ?": "b3e189da5769"
+   "Combien de jours de télétravail un frontalier peut-il faire ?": "b3e189da5769",
+   "Je suis marié et j'habite hors du Luxembourg, quelle est ma classe d'impôt ?": "1c06b820d9e2"
   },
   "maladie": {
    "corps": "d1f9901755e6",
@@ -1541,7 +1637,8 @@
    "La garde avant et après l'école est-elle payante ?": "7888d772cd60",
    "Je suis frontalier, ai-je droit au chèque-service pour la crèche ?": "819e36eb293f",
    "Comment employer une nounou ou une baby-sitter à la maison ?": "2f35d00658bc",
-   "Existe-t-il une aide pour la crèche ?": "2f5ccae02d44"
+   "Existe-t-il une aide pour la crèche ?": "2f5ccae02d44",
+   "Qui peut garder mon enfant avant et après l'école ?": "16ac0f08879e"
   },
   "conge_parental": {
    "corps": "840e32dcb4bc",
@@ -1551,7 +1648,8 @@
    "Comment devenir famille d'accueil pour un enfant ?": "5e201dc19a67",
    "Combien de temps dure le congé parental et combien est-il payé ?": "d6d62858505f",
    "Combien de jours de congé de paternité au Luxembourg ?": "30f394341ad0",
-   "Combien dure le congé de maternité ?": "3279dc924d90"
+   "Combien dure le congé de maternité ?": "3279dc924d90",
+   "Quand faut-il demander le congé parental à son employeur ?": "57f565109846"
   },
   "choisir_commune": {
    "corps": "681b8f746416",
@@ -1580,7 +1678,8 @@
    "Où garer ma voiture sans payer cher à Luxembourg-Ville ?": "26d76bc09116",
    "Quelles règles pour rouler en trottinette électrique ?": "780d0919c790",
    "Quelle aide pour acheter un vélo ?": "fb45ca01c018",
-   "Comment aller à l'aéroport ?": "b1a13ec7a0cf"
+   "Comment aller à l'aéroport ?": "b1a13ec7a0cf",
+   "Mon train est en retard, puis-je être remboursé ?": "a83e35601526"
   },
   "pension": {
    "corps": "49c619c98413",
@@ -1594,7 +1693,8 @@
   "deductions": {
    "corps": "9fb149ce3cf6",
    "Comment déclarer une femme de ménage ?": "5f1e00394d1c",
-   "Quelle assurance vie choisir au Luxembourg ?": "1738bea1a48f"
+   "Quelle assurance vie choisir au Luxembourg ?": "1738bea1a48f",
+   "Qu'est-ce qui se déduit des impôts ?": "2621f6b07d83"
   },
   "coup_dur": {
    "corps": "09948adf1730",
@@ -1605,7 +1705,8 @@
    "J'ai trop de dettes, existe-t-il une procédure ?": "86e6d238110c",
    "Qu'est-ce que le REVIS et qui y a droit ?": "31afb71dafd7",
    "J'ai reçu une ordonnance de paiement ou un huissier, que faire ?": "c4aa978dd894",
-   "Je n'arrive plus à payer mes factures, qui peut m'aider ?": "647a17853090"
+   "Je n'arrive plus à payer mes factures, qui peut m'aider ?": "647a17853090",
+   "L'autre parent ne paie pas la pension alimentaire, que faire ?": "ec7bd94f72bc"
   },
   "probleme_travail": {
    "corps": "022a06615a9c",
@@ -1656,7 +1757,10 @@
    "Je n'ai pas de travail, comment avoir une assurance maladie ?": "2c5423bed025",
    "Combien coûte un séjour à l'hôpital ?": "b0b52002f99f",
    "Suis-je couvert si je tombe malade en vacances à l'étranger ?": "bd3f354c7dc2",
-   "Les lunettes sont-elles remboursées ?": "5eb32729857c"
+   "Les lunettes sont-elles remboursées ?": "5eb32729857c",
+   "Mon enfant a 18 ans, est-il encore assuré avec moi ?": "d8e83b5c88b7",
+   "Une séance chez le psy est-elle remboursée ?": "7b8d00ee7ff8",
+   "Je suis sans papiers et sans assurance, puis-je me soigner ?": "6fa5ec0f740f"
   },
   "achat": {
    "corps": "64be16e8e6a0",
@@ -1666,7 +1770,8 @@
    "Acheter un logement à deux sans être mariés, à quoi faire attention ?": "eee0763d1109",
    "La banque peut-elle m'imposer son assurance de prêt ?": "4e8df635f6fb",
    "J'ai eu un cancer, puis-je assurer mon prêt immobilier ?": "91c8b08eee5f",
-   "Combien d'apport faut-il pour acheter un logement ?": "0748f431284d"
+   "Combien d'apport faut-il pour acheter un logement ?": "0748f431284d",
+   "C'est quoi le Bëllegen Akt ?": "d887c3816a15"
   },
   "telecom": {
    "corps": "ac4d81bd6a3a",
@@ -1729,7 +1834,8 @@
    "Un adulte qui lit ou écrit mal peut-il prendre des cours gratuits ?": "fea658787df7",
    "Puis-je apprendre le luxembourgeois pendant mes heures de travail ?": "410d54ee1b3f",
    "Comment rencontrer du monde au Luxembourg ?": "530ebbf162f1",
-   "Où prendre des cours de français ou d'allemand ?": "b77244464e33"
+   "Où prendre des cours de français ou d'allemand ?": "b77244464e33",
+   "Le luxembourgeois est-il nécessaire pour travailler ?": "223215c46192"
   },
   "vote": {
    "corps": "b0d23785a33a",
@@ -1748,7 +1854,8 @@
   "assurance_habitation": {
    "corps": "911fb5251bc3",
    "Faut-il une assurance pour louer un logement ?": "d2fdf10d7ac0",
-   "On m'a volé mon vélo ou mon téléphone, que faire ?": "f70047f4b893"
+   "On m'a volé mon vélo ou mon téléphone, que faire ?": "f70047f4b893",
+   "À quel moment souscrire l'assurance habitation ?": "9f800933b8eb"
   },
   "assurance_auto": {
    "corps": "74af756afb39",
@@ -1763,7 +1870,8 @@
    "corps": "77c00c9ee5be",
    "Je pars vivre dans un autre pays, que faire avant de quitter le Luxembourg ?": "46926d7e34f1",
    "Est-ce que je récupère mes impôts si je pars du Luxembourg en cours d'année ?": "61df3261b840",
-   "Est-ce que je perds ma retraite luxembourgeoise si je quitte le pays ?": "b9d409dd2ca9"
+   "Est-ce que je perds ma retraite luxembourgeoise si je quitte le pays ?": "b9d409dd2ca9",
+   "Que faut-il faire à la commune quand on quitte le Luxembourg ?": "2b34d53863b4"
   },
   "papiers": {
    "corps": "9309b8511cf3",
@@ -1802,7 +1910,8 @@
    "Où garer ma voiture près de chez moi ?": "856afe86bd0f",
    "Où jeter un vieux canapé ou un meuble ?": "a64d3d35ad62",
    "Que faire des vieux médicaments ?": "685bb84d0609",
-   "Que faire de mon sapin de Noël après les fêtes ?": "b89f3c780f34"
+   "Que faire de mon sapin de Noël après les fêtes ?": "b89f3c780f34",
+   "Comment fonctionne le tri des déchets ?": "6d8074ea284e"
   },
   "lire_adresse": {
    "corps": "932a0c40dbf2",

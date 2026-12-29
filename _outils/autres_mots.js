@@ -52,6 +52,12 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "A minha carta não é europeia. É válida?": ["Como trocar a carta de condução brasileira"],
+    "Uma consulta no psicólogo é reembolsada?": ["Quanto paga a CNS por um psicólogo"],
+    "O patrão pode mudar o meu horário sem o meu acordo?": ["O patrão mudou o meu horário"],
+    "Posso receber o salário numa conta de outro país?": ["Posso ter uma conta em Portugal para receber o salário"],
+    "O senhorio pode proibir animais?": ["Posso ter um cão ou um gato no apartamento"],
+    "O outro progenitor não paga a pensão de alimentos, o que faço?": ["O pai do meu filho não paga a pensão", "A mãe do meu filho não paga a pensão dos filhos"],
     "Quanto é o salário mínimo no Luxemburgo?": ["Quanto é o salário mínimo"],
     "Posso ter dupla nacionalidade?": ["Posso ter duas nacionalidades"],
     "O que acontece se a minha empresa falir?": ["A empresa faliu, falência"],
@@ -101,6 +107,9 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche"]
   },
   de: {
+    "Kann mein Gehalt auf ein ausländisches Konto gehen?": ["Kann ich mein deutsches Konto behalten"],
+    "Darf der Arbeitgeber meine Arbeitszeiten ohne meine Zustimmung ändern?": ["Mein Chef ändert meine Arbeitszeiten"],
+    "Darf der Vermieter Haustiere verbieten?": ["Darf ich einen Hund oder eine Katze in der Wohnung halten"],
     "Wie hoch ist der Mindestlohn in Luxemburg?": ["Wie hoch ist der Mindestlohn"],
     "Wer zahlt den Makler bei einer Mietwohnung?": ["Was kostet der Makler, Maklergebühr"],
     "Wie lange dauert die Probezeit?": ["Wie lange ist die Probezeit"],
@@ -157,6 +166,10 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Il mio affitto è troppo caro secondo la legge?": ["Il mio affitto è troppo alto"],
+    "Che cosa posso detrarre dalle tasse?": ["Che cosa posso scaricare dalle tasse"],
+    "Il proprietario può vietare gli animali?": ["Posso tenere un cane o un gatto in appartamento"],
+    "L'altro genitore non paga il mantenimento, che cosa faccio?": ["Il padre di mio figlio non paga il mantenimento"],
     "Come sposarsi in Lussemburgo?": ["Vorrei sposarmi"],
     "Quanto è il salario minimo in Lussemburgo?": ["Quanto è il salario minimo"],
     "Ho mal di denti di notte o nel fine settimana, chi chiamo?": ["Ho mal di denti"],
@@ -209,6 +222,9 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido"]
   },
   es: {
+    "¿Qué puedo deducir de los impuestos?": ["Qué gastos puedo desgravar"],
+    "¿Puede el propietario prohibir animales?": ["Puedo tener un perro o un gato en el piso"],
+    "El otro progenitor no paga la pensión de alimentos, ¿qué hago?": ["El padre de mi hijo no paga la pensión", "La madre de mis hijos no paga la pensión"],
     "¿Cómo casarse en Luxemburgo?": ["Quiero casarme"],
     "¿Cuánto es el salario mínimo en Luxemburgo?": ["Cuánto es el salario mínimo"],
     "¿Puedo pedir pasar a tiempo parcial?": ["Quiero trabajar media jornada"],
