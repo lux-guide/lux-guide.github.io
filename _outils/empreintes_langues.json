@@ -94,6 +94,34 @@
    "Mon conjoint peut-il travailler avec un titre de séjour « membre de famille » ?": "f85b90e2430a",
    "Comment inviter un proche qui a besoin d'un visa ?": "e21ca3481596",
    "Mon visa est refusé, comment faire un recours ?": "04a931a0608a"
+  },
+  "maladie": {
+   "corps": "5c9c112865cf",
+   "Mon enfant est malade, puis-je rester à la maison ?": "7164a0ddc048",
+   "Peut-on être licencié pendant un arrêt maladie ?": "d1110a007bee",
+   "Ai-je le droit de sortir ou de partir à l'étranger pendant un arrêt maladie ?": "c85be538e7bc",
+   "Je suis épuisé par mon travail, je pense au burn-out : que faire ?": "0c2cb7d6be19"
+  },
+  "frontalier": {
+   "corps": "be9038450d3c",
+   "Vaut-il mieux habiter au Luxembourg ou de l'autre côté de la frontière ?": "256c4eaf2614",
+   "Je suis frontalier, puis-je voir un médecin dans mon pays ?": "e65789686459",
+   "J'habite en France : dois-je déclarer mon compte luxembourgeois ?": "923b0e9ca90a",
+   "J'ai un emploi au Luxembourg et un petit travail dans mon pays : quelle sécurité sociale ?": "f58f67853b00"
+  },
+  "assurance_sante": {
+   "corps": "287bd67535c9",
+   "Combien est remboursé un rendez-vous chez le médecin ?": "d769b842192e",
+   "Les soins chez le dentiste sont-ils remboursés ?": "77d8b5987fe5",
+   "Mon conjoint ne travaille pas, a-t-il l'assurance maladie avec moi ?": "c219b5d09c0b",
+   "Je n'ai pas de travail, comment avoir une assurance maladie ?": "2c5423bed025",
+   "Combien coûte un séjour à l'hôpital ?": "b0b52002f99f",
+   "Suis-je couvert si je tombe malade en vacances à l'étranger ?": "bd3f354c7dc2"
+  },
+  "banque": {
+   "corps": "018bb76126ed",
+   "Je me suis fait arnaquer sur internet, que faire ?": "f0e83cd51e3d",
+   "J'ai signé un crédit à la consommation, puis-je changer d'avis ?": "55c86d6c545e"
   }
  },
  "de": {
@@ -182,6 +210,35 @@
    "Je subis un harcèlement au travail, que faire ?": "d7095f2643ca",
    "Suis-je protégée contre le licenciement si je suis enceinte ?": "b10ed34d7a0f",
    "Que faire après un accident du travail ou de trajet ?": "e65ceec8c048"
+  },
+  "maladie": {
+   "corps": "5c9c112865cf",
+   "Mon enfant est malade, puis-je rester à la maison ?": "7164a0ddc048",
+   "Peut-on être licencié pendant un arrêt maladie ?": "d1110a007bee",
+   "Ai-je le droit de sortir ou de partir à l'étranger pendant un arrêt maladie ?": "c85be538e7bc",
+   "Après un long arrêt, puis-je reprendre le travail petit à petit ?": "6820d90b3684"
+  },
+  "frontalier": {
+   "corps": "be9038450d3c",
+   "Vaut-il mieux habiter au Luxembourg ou de l'autre côté de la frontière ?": "256c4eaf2614",
+   "Combien de jours de télétravail un frontalier peut-il faire ?": "b3e189da5769",
+   "J'ai un emploi au Luxembourg et un petit travail dans mon pays : quelle sécurité sociale ?": "f58f67853b00",
+   "Je suis frontalier, puis-je voir un médecin dans mon pays ?": "e65789686459",
+   "Combien de cigarettes et d'alcool puis-je rapporter du Luxembourg ?": "70b1a0635364"
+  },
+  "assurance_sante": {
+   "corps": "287bd67535c9",
+   "Combien est remboursé un rendez-vous chez le médecin ?": "d769b842192e",
+   "Les soins chez le dentiste sont-ils remboursés ?": "77d8b5987fe5",
+   "Mon conjoint ne travaille pas, a-t-il l'assurance maladie avec moi ?": "c219b5d09c0b",
+   "Je n'ai pas de travail, comment avoir une assurance maladie ?": "2c5423bed025",
+   "Combien coûte un séjour à l'hôpital ?": "b0b52002f99f",
+   "J'habite au Luxembourg mais je travaille dans un pays voisin, où suis-je assuré ?": "0616c154a969"
+  },
+  "banque": {
+   "corps": "018bb76126ed",
+   "Je me suis fait arnaquer sur internet, que faire ?": "f0e83cd51e3d",
+   "J'ai signé un crédit à la consommation, puis-je changer d'avis ?": "55c86d6c545e"
   }
  },
  "it": {
@@ -270,6 +327,33 @@
    "Je subis un harcèlement au travail, que faire ?": "d7095f2643ca",
    "Suis-je protégée contre le licenciement si je suis enceinte ?": "b10ed34d7a0f",
    "Que faire après un accident du travail ou de trajet ?": "e65ceec8c048"
+  },
+  "maladie": {
+   "corps": "5c9c112865cf",
+   "Mon enfant est malade, puis-je rester à la maison ?": "7164a0ddc048",
+   "Peut-on être licencié pendant un arrêt maladie ?": "d1110a007bee",
+   "Ai-je le droit de sortir ou de partir à l'étranger pendant un arrêt maladie ?": "c85be538e7bc",
+   "Je suis épuisé par mon travail, je pense au burn-out : que faire ?": "0c2cb7d6be19"
+  },
+  "frontalier": {
+   "corps": "be9038450d3c",
+   "Vaut-il mieux habiter au Luxembourg ou de l'autre côté de la frontière ?": "256c4eaf2614",
+   "Je suis frontalier, puis-je voir un médecin dans mon pays ?": "e65789686459",
+   "J'habite en France : dois-je déclarer mon compte luxembourgeois ?": "923b0e9ca90a"
+  },
+  "assurance_sante": {
+   "corps": "287bd67535c9",
+   "Combien est remboursé un rendez-vous chez le médecin ?": "d769b842192e",
+   "Les soins chez le dentiste sont-ils remboursés ?": "77d8b5987fe5",
+   "Mon conjoint ne travaille pas, a-t-il l'assurance maladie avec moi ?": "c219b5d09c0b",
+   "Je n'ai pas de travail, comment avoir une assurance maladie ?": "2c5423bed025",
+   "Combien coûte un séjour à l'hôpital ?": "b0b52002f99f",
+   "Suis-je couvert si je tombe malade en vacances à l'étranger ?": "bd3f354c7dc2"
+  },
+  "banque": {
+   "corps": "018bb76126ed",
+   "Je me suis fait arnaquer sur internet, que faire ?": "f0e83cd51e3d",
+   "J'ai signé un crédit à la consommation, puis-je changer d'avis ?": "55c86d6c545e"
   }
  }
 }
