@@ -19,7 +19,7 @@ des questions sont en français seulement.
    handicap, langues, vote, énergie, coût de la vie, puis les autres
 2. Fait le 29-12-2026 : le guide répond dans la langue de la question.
 3. Traduire l'accueil et les outils les plus utiles. Fait le 29-12-2026 : du brut au net, avec un calcul, et les loyers
-   et trajets des cent communes (`_outils/outils_langues.js`). Restent « trouver ma commune » et les questions fréquentes.
+   et trajets des cent communes (`_outils/outils_langues.js`), avec un filtre par loyer et par trajet. Reste la page des questions fréquentes.
 4. Ensuite, l'espagnol et d'autres langues, d'après la population. Chiffre espagnol à lire chez STATEC.
 5. Faire relire chaque langue par une personne qui la parle.
 

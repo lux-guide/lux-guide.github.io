@@ -498,13 +498,15 @@ function communesTrad(l) {
   var s = w.TRAJET.source(), m = s.match(/(gtfs-[\d-]+\.zip).*?(\d\d)\/(\d\d)\/(\d{4})/);
   if (!m) throw new Error("Source des trajets illisible : " + s);
   var h = debutOutil(l, X.h1, "../communes/loyers-et-trajets.html") + '<p class="lead">' + X.chapo + "</p>\n" +
+    // Sans script, les filtres ne serviraient à rien : app/filtre.js les montre.
+    '<form id="com-filtre" class="fp-net" data-n="' + X.filtre.n + '" data-sans="' + X.filtre.sans + '" hidden aria-label="' + esc(X.filtre.titre) + '"><label>' + X.filtre.loyer + '<input name="loyer" type="number" inputmode="numeric" min="0" step="50" placeholder="1500"></label><label>' + X.filtre.vers + '<select name="vers"><option value="4">' + X.filtre.lieux[0] + '</option><option value="5">' + X.filtre.lieux[1] + '</option></select></label><label>' + X.filtre.min + '<select name="min"><option value="0">' + X.filtre.tous + "</option>" + [20, 30, 45, 60, 90].map(function (n) { return '<option value="' + n + '">' + n + " min</option>"; }).join("") + '</select></label></form>\n<p id="com-dit" class="hint" role="status"></p>\n' +
     '<div class="table-wrap fp-large" tabindex="0" role="region" aria-label="' + X.region + '"><table id="tab-communes"><thead><tr>' + X.cols.map(function (c, i) { return "<th" + (i ? ' class="num"' : "") + ">" + c + "</th>"; }).join("") + "</tr></thead><tbody>\n" +
     rangs.map(function (x) { return '<tr><th scope="row"><a href="../communes/' + fichierCommune(x.nom) + '" hreflang="fr">' + esc(x.nom) + "</a></th>" + x.v.map(function (n, i) {
       if (i === 3 && x.sur) return '<td class="num" data-v="0">' + X.place + "</td>";
       return n == null ? '<td class="num vide">' + X.non[i < 3 ? 0 : 1] + "</td>" : '<td class="num" data-v="' + n + '">' + (i < 3 ? eurL(l, n) : w.TRAJET.duree(n)) + "</td>";
     }).join("") + "</tr>"; }).join("\n") +
     "\n</tbody></table></div>\n<h2>" + X.lire + "</h2>\n<ul>" + X.notes(publies).map(function (t) { return "<li>" + t + "</li>"; }).join("") + '</ul>\n<p class="hint">' + X.source(m[1], LG[l].date(+m[2], LG[l].mois[+m[3] - 1], m[4])) + "</p>\n" +
-    '<p><a href="' + TRAD[l].choisir_commune.fichier + '.html"><b>' + esc(TRAD[l].choisir_commune.titre) + "</b></a></p>\n</main>\n" + '<script src="../communes/tri.js?v=1"></script>\n';
+    '<p><a href="' + TRAD[l].choisir_commune.fichier + '.html"><b>' + esc(TRAD[l].choisir_commune.titre) + "</b></a></p>\n</main>\n" + '<script src="../communes/tri.js?v=1"></script>\n' + '<script src="../app/filtre.js?v=1"></script>\n';
   return pageOutil(l, "communes", X.titre, X.desc, h);
 }
 var perimees = [];

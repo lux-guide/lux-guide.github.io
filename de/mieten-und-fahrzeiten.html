@@ -44,6 +44,8 @@
 <nav class="fp-fil" aria-label="Brotkrümelnavigation"><a href="./">Alle Ratgeber</a><a class="fp-langue" lang="fr" hreflang="fr" href="../communes/loyers-et-trajets.html"><img class="drapeau" src="../assets/drapeaux/fr.svg" alt="" width="20" height="15">Lire en français</a></nav>
 <h1>Mieten und Fahrzeiten</h1>
 <p class="lead">Was eine Wohnung kostet und wie lange Sie mit Bus und Bahn in die Hauptstadt brauchen. Tippen Sie auf einen Spaltentitel, um zu sortieren.</p>
+<form id="com-filtre" class="fp-net" data-n="Gefundene Gemeinden: #." data-sans="Ohne veröffentlichte Zahl, daher nicht gezeigt: #." hidden aria-label="Gemeinden für Ihr Budget finden"><label>Höchste Miete, in Euro<input name="loyer" type="number" inputmode="numeric" min="0" step="50" placeholder="1500"></label><label>Fahrt zum Ziel<select name="vers"><option value="4">Hauptstadt</option><option value="5">Kirchberg</option></select></label><label>Längste Fahrt<select name="min"><option value="0">Ohne Grenze</option><option value="20">20 min</option><option value="30">30 min</option><option value="45">45 min</option><option value="60">60 min</option><option value="90">90 min</option></select></label></form>
+<p id="com-dit" class="hint" role="status"></p>
 <div class="table-wrap fp-large" tabindex="0" role="region" aria-label="Tabelle der hundert Gemeinden"><table id="tab-communes"><thead><tr><th>Gemeinde</th><th class="num">Miete</th><th class="num">Wohnung, pro m²</th><th class="num">Haus, pro m²</th><th class="num">In die Hauptstadt</th><th class="num">Zum Kirchberg</th></tr></thead><tbody>
 <tr><th scope="row"><a href="../communes/luxembourg.html" hreflang="fr">Luxembourg</a></th><td class="num" data-v="1988">1.988 €</td><td class="num" data-v="11884">11.884 €</td><td class="num" data-v="8474">8.474 €</td><td class="num" data-v="0">vor Ort</td><td class="num" data-v="16">16 min</td></tr>
 <tr><th scope="row"><a href="../communes/strassen.html" hreflang="fr">Strassen</a></th><td class="num" data-v="2076">2.076 €</td><td class="num" data-v="10572">10.572 €</td><td class="num" data-v="8405">8.405 €</td><td class="num" data-v="15">15 min</td><td class="num" data-v="26">26 min</td></tr>
@@ -152,6 +154,7 @@
 <p><a href="wo-wohnen.html"><b>Die richtige Gemeinde wählen</b></a></p>
 </main>
 <script src="../communes/tri.js?v=1"></script>
+<script src="../app/filtre.js?v=1"></script>
 
 <footer class="fp-pied"><p>Unabhängiger Ratgeber, ohne Verbindung zum luxemburgischen Staat. Verbindlich sind nur die als Quellen genannten offiziellen Seiten.</p>
 <p><a href="./">Alle Ratgeber auf Deutsch</a> <a href="../" lang="fr" hreflang="fr"><img class="drapeau" src="../assets/drapeaux/fr.svg" alt="" width="20" height="15">Français</a> <a href="../en/" lang="en" hreflang="en"><img class="drapeau" src="../assets/drapeaux/en.svg" alt="" width="20" height="15">English</a> <a href="../pt/" lang="pt" hreflang="pt"><img class="drapeau" src="../assets/drapeaux/pt.svg" alt="" width="20" height="15">Português</a> <a href="../it/" lang="it" hreflang="it"><img class="drapeau" src="../assets/drapeaux/it.svg" alt="" width="20" height="15">Italiano</a> <a href="#" data-cookies>Cookies</a></p></footer>
