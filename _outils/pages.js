@@ -78,16 +78,21 @@ function versions(id) {
   LANGUES.forEach(function (l) { if (TRAD[l][id]) o[l] = l + "/" + TRAD[l][id].fichier + ".html"; });
   return Object.keys(o).length > 1 ? o : null;
 }
-var OUTILS_LANGUES = require("./outils_langues.js"), LETTRES_LANGUES = require("./lettres_langues.js");
-LANGUES.forEach(function (l) { OUTILS_LANGUES[l].lettres = LETTRES_LANGUES[l].ui; });
+var OUTILS_LANGUES = require("./outils_langues.js"), LETTRES_LANGUES = require("./lettres_langues.js"), ECHEANCES_LANGUES = require("./echeances_langues.js");
+LANGUES.forEach(function (l) { OUTILS_LANGUES[l].lettres = LETTRES_LANGUES[l].ui; OUTILS_LANGUES[l].echeances = ECHEANCES_LANGUES[l].ui; });
 // Les lettres ont une empreinte à elles seules : ce qui se lit autour, et la lettre à trous.
 function empreinteLettres() { return court(w.LETTRES.liste.map(function (x) { return [x.titre, x.court, x.quand, x.a, x.regles, x.envoi, x.champs, w.LETTRES.papier(x, {}), String(x.delai)]; })); }
+function empreinteEcheances() { return court([w.ECHEANCES.evenements, w.ECHEANCES.regles.map(function (r) { return [r.id, r.e, r.si, String(r.t), r.quand, r.n, String(r.d || r.an)]; })]); }
+if (process.argv.indexOf("--relu-echeances") !== -1) {
+  RELUES.echeances = empreinteEcheances(); fs.writeFileSync(path.join(RACINE, EMPREINTES), JSON.stringify(RELUES, null, 1) + "\n");
+  console.log("Échéances relues dans les autres langues."); process.exit(0);
+}
 if (process.argv.indexOf("--relu-lettres") !== -1) {
   RELUES.lettres = empreinteLettres(); fs.writeFileSync(path.join(RACINE, EMPREINTES), JSON.stringify(RELUES, null, 1) + "\n");
   console.log("Lettres relues dans les autres langues."); process.exit(0);
 }
 function versionsOutil(quoi) {
-  var o = { fr: { salaire: "salaire-net/", communes: "communes/loyers-et-trajets.html", questions: "questions/", lettres: "lettres/" }[quoi] };
+  var o = { fr: { salaire: "salaire-net/", communes: "communes/loyers-et-trajets.html", questions: "questions/", lettres: "lettres/", echeances: "echeances/" }[quoi] };
   LANGUES.forEach(function (l) { o[l] = l + "/" + OUTILS_LANGUES[l][quoi].fichier + ".html"; });
   return o;
 }
@@ -456,7 +461,7 @@ function outilsDe(l) {
   return OUTILS_TRAD.map(function (u, i) {
     var x = LG[l].liens[i], o = [OUTILS_LANGUES[l].salaire, OUTILS_LANGUES[l].communes][i];
     return { u: o ? o.fichier + ".html" : u, la: o ? "" : ' hreflang="fr"', t: x[0] + (o ? "" : " (" + LG[l].source.fr + ")"), d: x[1] };
-  }).concat([{ u: OUTILS_LANGUES[l].lettres.fichier + ".html", la: "", t: OUTILS_LANGUES[l].lettres.h1, d: OUTILS_LANGUES[l].lettres.court }]);
+  }).concat(["lettres", "echeances"].map(function (q) { var o = OUTILS_LANGUES[l][q]; return { u: o.fichier + ".html", la: "", t: o.h1, d: o.court }; }));
 }
 function outilsTrad(l) { return "<h2>" + LG[l].outils + "</h2>" + outilsDe(l).map(function (o) { return '<a href="' + o.u + '"' + o.la + ">" + o.t + '</a><p class="hint">' + o.d + "</p>"; }).join("\n"); }
 // ---------- Les deux tableaux, dans les autres langues ----------
@@ -602,7 +607,8 @@ function outilsGuide(l) {
   var r = O.salaire.chapo(an, eurL(l, S.calcul({ brut: 60000, classe: "classe1", mois: 12, forfaits: true }).netMensuel)).replace(/<[^>]+>/g, "");
   return [["salaire", r, O.salaire.hypotheses], ["communes", O.communes.chapo, O.communes.notes(rangsCommunes().filter(function (x) { return x.v[0] != null; }).length)]].map(function (x) {
     var o = O[x[0]]; return { f: o.fichier, t: o.h1, m: o.mots, r: x[1], k: x[2], c: [], q: [[o.question, x[1]]] };
-  }).concat([{ f: O.lettres.fichier, t: O.lettres.h1, m: O.lettres.mots, r: O.lettres.chapo, k: w.LETTRES.liste.map(function (x) { return LETTRES_LANGUES[l].l[x.id].t; }), c: [], q: [[O.lettres.question, O.lettres.chapo]] }]);
+  }).concat([{ f: O.lettres.fichier, t: O.lettres.h1, m: O.lettres.mots, r: O.lettres.chapo, k: w.LETTRES.liste.map(function (x) { return LETTRES_LANGUES[l].l[x.id].t; }), c: [], q: [[O.lettres.question, O.lettres.chapo]] },
+    { f: O.echeances.fichier, t: O.echeances.h1, m: O.echeances.mots, r: O.echeances.chapo, k: ["commune", "voiture", "conge", "declarer", "chomage"].map(function (i) { var r = ECHEANCES_LANGUES[l].r[i]; return r[0] + ": " + r[1]; }), c: [], q: [[O.echeances.question, O.echeances.chapo]] }]);
 }
 function guideTrad(l) {
   var T = TRAD[l];
@@ -721,11 +727,35 @@ function pageEcheances() {
       return "<li><b>" + esc(typeof r.t === "function" ? r.t(null) : r.t) + " :</b> " + esc(r.quand.charAt(0).toLowerCase() + r.quand.slice(1)) + ". " + lien(r.s[1], r.s[0]) + "</li>";
     }).join("") + "</ul>");
   });
-  h.push('<p class="hint">Pages lues le 27 décembre 2026. Les dates calculées sont une aide : en cas de doute, l\'administration fait foi.</p></div>\n</main>\n<script src="../app/echeances.js?v=3"></script>\n');
+  h.push('<p class="hint">Pages lues le 27 décembre 2026. Les dates calculées sont une aide : en cas de doute, l\'administration fait foi.</p></div>\n</main>\n<script src="../app/echeances.js?v=4"></script>\n');
   var corps = h.join("");
   return { fichier: "echeances/index.html", corps: corps, rendre: function () {
-    return tete({ titre: "Mes échéances au Luxembourg : tous les délais à respecter", desc: desc, url: SITE + "echeances/", type: "website", css: "echeances.css?v=1", ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Mes échéances", "echeances/"]])] } }) + corps + PIED;
+    return tete({ titre: "Mes échéances au Luxembourg : tous les délais à respecter", desc: desc, url: SITE + "echeances/", type: "website", css: "echeances.css?v=1", langues: versionsOutil("echeances"), ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Mes échéances", "echeances/"]])] } }) + corps + PIED;
   } };
+}
+
+// Les mêmes délais dans une autre langue, avec les mots de _outils/echeances_langues.js.
+function echeancesTrad(l) {
+  var E = w.ECHEANCES, X = ECHEANCES_LANGUES[l], U = X.ui, XL = LETTRES_LANGUES[l], h = [], fr = LG[l].source.fr, mots = { ui: {}, ev: X.ev, r: X.r, lettres: {}, fiches: {} };
+  if (RELUES.echeances !== empreinteEcheances()) perimees.push(l + "/echeances (puis --relu-echeances)");
+  E.evenements.forEach(function (e) {
+    var m = X.ev[e[0]], o = e[2] || [];
+    if (!m || m.length !== o.length + 1 || o.some(function (x, i) { return x[2] && m[i + 1].length !== x[2].length + 1; })) throw new Error(l + "/echeances : questions de " + e[0]);
+  });
+  h.push(debutOutil(l, U.h1, "../echeances/") + '<p class="chapo">' + U.chapo + '</p>\n<div id="ec" hidden><form aria-label="' + esc(U.vos) + '"></form><div class="ec-barre" role="status" hidden><b></b><button type="button">' + U.voir + '</button></div><section class="ec-res" aria-label="' + esc(U.vosEch) + '"></section></div>\n<div class="ec-regles"><h2>' + U.tous + "</h2>");
+  E.evenements.map(function (e) { return e[0]; }).concat("").forEach(function (e) {
+    h.push("<h3>" + esc(e ? X.ev[e][0] : U.pour) + "</h3><ul>" + E.regles.filter(function (r) { return r.e === e; }).map(function (r) {
+      var m = X.r[r.id], f = TRAD[l][r.f[0]];
+      if (!m || m.length !== 3 || !f) throw new Error(l + "/echeances : " + r.id);
+      memesNombres(l + "/echeances/" + r.id, [r.quand, r.n], [m[1], m[2]]);
+      mots.fiches[r.f[0]] = [f.fichier + ".html", f.titre];
+      if (r.l) mots.lettres[r.l[0]] = [XL.ui.fichier + ".html#" + r.l[0], XL.l[r.l[0]].t];
+      return "<li><b>" + esc(typeof m[0] === "string" ? m[0] : m[0][0]) + ":</b> " + esc(l === "de" ? m[1] : m[1].charAt(0).toLowerCase() + m[1].slice(1)) + ". " + lien(r.s[1], r.s[0] + " (" + fr + ")").replace("<a ", '<a hreflang="fr" ') + "</li>";
+    }).join("") + "</ul>");
+  });
+  Object.keys(U).forEach(function (k) { if (["fichier", "h1", "titre", "desc", "chapo", "court", "question", "mots", "tous", "pour", "avis", "vos", "vosEch", "voir"].indexOf(k) === -1) mots.ui[k] = U[k]; });
+  h.push('<p class="hint">' + U.avis + '</p></div>\n</main>\n<script type="application/json" id="ec-l">' + JSON.stringify(mots).replace(/</g, "\\u003c") + '</script>\n<script src="../app/echeances.js?v=4"></script>\n');
+  return pageOutil(l, "echeances", U.titre, U.desc, h.join(""), "../echeances/echeances.css?v=1");
 }
 
 // ---------- Le loyer maximal ----------
@@ -1041,7 +1071,7 @@ function ecrire(f, s) {
   fs.writeFileSync(path.join(RACINE, f), s);
 }
 var plan = [["", null], ["prevoyance/", null], ["immatriculation/", null]];
-var pages = [sommaire()].concat(KB.fiches.map(fiche), [salaires(), sommaireCommunes(), tableauCommunes()], PORTRAITS.communes.map(commune), [pageLettres(), pageEcheances(), pageLoyer(), pageLois(), pageComparaison(), pageConventions(), pageActualites(), pageFrontaliers(), pageQuestions(), pageTravail(), pageRestaurants(), pageEcoles(), pageSources()], [].concat.apply([], LANGUES.map(function (l) { return [sommaireTrad(l), questionsTrad(l), salaireTrad(l), communesTrad(l), lettresTrad(l)].concat(Object.keys(TRAD[l]).map(function (id) { return ficheTrad(l, id); })); })));
+var pages = [sommaire()].concat(KB.fiches.map(fiche), [salaires(), sommaireCommunes(), tableauCommunes()], PORTRAITS.communes.map(commune), [pageLettres(), pageEcheances(), pageLoyer(), pageLois(), pageComparaison(), pageConventions(), pageActualites(), pageFrontaliers(), pageQuestions(), pageTravail(), pageRestaurants(), pageEcoles(), pageSources()], [].concat.apply([], LANGUES.map(function (l) { return [sommaireTrad(l), questionsTrad(l), salaireTrad(l), communesTrad(l), lettresTrad(l), echeancesTrad(l)].concat(Object.keys(TRAD[l]).map(function (id) { return ficheTrad(l, id); })); })));
 pages.forEach(function (p) {
   var adr = p.fichier.replace(/index\.html$/, ""), meme = existant(p.fichier).indexOf(p.corps) !== -1;
   var date = (meme && dateDe(SITE + adr)) || jour;

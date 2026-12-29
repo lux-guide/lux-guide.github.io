@@ -22,7 +22,8 @@ sont en français seulement.
    et trajets des cent communes (`_outils/outils_langues.js`), avec un filtre par loyer et par trajet. Fait aussi : la page des questions fréquentes.
    Fait aussi : les 13 lettres prêtes (`_outils/lettres_langues.js`). La lettre reste en français, le formulaire, le délai et les
    règles sont traduits. Quand une lettre change en français : relire les cinq langues, puis `node _outils/pages.js --relu-lettres`.
-   Restent en français seulement : l'accueil, les échéances, l'âge de la retraite et l'épargne, l'immatriculation, les frontaliers.
+   Fait aussi : les échéances (`_outils/echeances_langues.js`, relecture avec `--relu-echeances`).
+   Restent en français seulement : l'accueil, le loyer maximal, l'âge de la retraite et l'épargne, l'immatriculation, les frontaliers.
 4. Fait le 29-12-2026, l'espagnol : 58 fiches sur 61, comme l'anglais et le portugais, les deux tableaux, les questions et le guide. 951 Espagnols sont arrivés en 2024,
    cinquième nationalité des arrivées (STATEC).
 5. Faire relire chaque langue par une personne qui la parle.
