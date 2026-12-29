@@ -25,7 +25,8 @@ sont en français seulement.
    Fait aussi : les échéances (`_outils/echeances_langues.js`, relecture avec `--relu-echeances`).
    Fait aussi : le loyer maximal (`_outils/loyer_langues.js`, relecture avec `--relu-loyer`).
    Fait aussi : les frontaliers, avec le calcul du télétravail (`_outils/frontaliers_langues.js`, `--relu-frontaliers`).
-   Restent en français seulement : l'accueil, l'âge de la retraite et l'épargne, l'immatriculation.
+   Fait aussi : l'acte de vente d'une voiture, en français et dans la langue côte à côte (`_outils/acte_langues.js`, lu depuis la page française).
+   Restent en français seulement : l'accueil, l'épargne et la retraite, le dossier d'immatriculation à imprimer (la fiche traduite dit la même chose).
 4. Fait le 29-12-2026, l'espagnol : 58 fiches sur 61, comme l'anglais et le portugais, les deux tableaux, les questions et le guide. 951 Espagnols sont arrivés en 2024,
    cinquième nationalité des arrivées (STATEC).
 5. Faire relire chaque langue par une personne qui la parle.
