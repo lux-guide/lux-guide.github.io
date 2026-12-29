@@ -61,7 +61,9 @@
    "Comment sont payées les heures supplémentaires ?": "d241964d8e5c",
    "Je veux changer de travail, comment démissionner ?": "9d4b1b042df0",
    "Mon CDD se termine, que se passe-t-il ?": "0d8fa95deb2d",
-   "Mon employeur peut-il me changer de lieu de travail ou baisser mon salaire ?": "6c110e9d8229"
+   "Mon employeur peut-il me changer de lieu de travail ou baisser mon salaire ?": "6c110e9d8229",
+   "Mon collègue gagne plus que moi pour le même travail, est-ce légal ?": "57fffbf3f0b1",
+   "Quel contrat pour les vendanges ou un travail saisonnier ?": "de22f75ed64f"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -203,7 +205,8 @@
    "corps": "129d527d6c44",
    "Comment récupérer un trop-payé d'impôt sur mon salaire ?": "b6866f1cc48b",
    "Suis-je obligé de faire une déclaration d'impôt au Luxembourg ?": "7e000bce8895",
-   "Je ne suis pas d'accord avec mon bulletin d'impôt, que faire ?": "8f7955b8b6b7"
+   "Je ne suis pas d'accord avec mon bulletin d'impôt, que faire ?": "8f7955b8b6b7",
+   "Mes gains en crypto ou en bourse sont-ils imposés ?": "f32b74cb8aae"
   },
   "deductions": {
    "corps": "9fb149ce3cf6",
@@ -246,7 +249,8 @@
    "Comment créer ma société au Luxembourg ?": "b9c9e97cd9bf",
    "Existe-t-il un statut de micro-entrepreneur au Luxembourg ?": "768e75b7d06f",
    "Combien coûtent les cotisations sociales quand on est indépendant ?": "4f0adb52caca",
-   "Comment un indépendant paie-t-il ses impôts ?": "192807a5a4de"
+   "Comment un indépendant paie-t-il ses impôts ?": "192807a5a4de",
+   "Comment ouvrir un restaurant ou un café ?": "474cab035200"
   },
   "etudes": {
    "corps": "0653a7f266e7",
@@ -344,7 +348,8 @@
    "Comment obtenir un extrait de casier judiciaire ?": "8ddafdbd4ddc",
    "Où faire traduire un document officiel ?": "fba18e85a15a",
    "Où faire légaliser une signature ?": "0267b0d4cdef",
-   "Un autre pays me demande une apostille, où l'obtenir ?": "7edd2c51e1da"
+   "Un autre pays me demande une apostille, où l'obtenir ?": "7edd2c51e1da",
+   "Où faire une copie certifiée conforme ?": "62fc268ffa0c"
   },
   "administration": {
    "corps": "2fcedf1de262",
@@ -469,7 +474,9 @@
    "Comment sont payées les heures supplémentaires ?": "d241964d8e5c",
    "Je veux changer de travail, comment démissionner ?": "9d4b1b042df0",
    "Mon CDD se termine, que se passe-t-il ?": "0d8fa95deb2d",
-   "Mon employeur peut-il me changer de lieu de travail ou baisser mon salaire ?": "6c110e9d8229"
+   "Mon employeur peut-il me changer de lieu de travail ou baisser mon salaire ?": "6c110e9d8229",
+   "Mon collègue gagne plus que moi pour le même travail, est-ce légal ?": "57fffbf3f0b1",
+   "Quel contrat pour les vendanges ou un travail saisonnier ?": "de22f75ed64f"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -603,7 +610,8 @@
    "corps": "129d527d6c44",
    "Comment récupérer un trop-payé d'impôt sur mon salaire ?": "b6866f1cc48b",
    "Suis-je obligé de faire une déclaration d'impôt au Luxembourg ?": "7e000bce8895",
-   "Je ne suis pas d'accord avec mon bulletin d'impôt, que faire ?": "8f7955b8b6b7"
+   "Je ne suis pas d'accord avec mon bulletin d'impôt, que faire ?": "8f7955b8b6b7",
+   "Mes gains en crypto ou en bourse sont-ils imposés ?": "f32b74cb8aae"
   },
   "deductions": {
    "corps": "9fb149ce3cf6",
@@ -647,7 +655,8 @@
    "Comment créer ma société au Luxembourg ?": "b9c9e97cd9bf",
    "Existe-t-il un statut de micro-entrepreneur au Luxembourg ?": "768e75b7d06f",
    "Combien coûtent les cotisations sociales quand on est indépendant ?": "4f0adb52caca",
-   "Comment un indépendant paie-t-il ses impôts ?": "192807a5a4de"
+   "Comment un indépendant paie-t-il ses impôts ?": "192807a5a4de",
+   "Comment ouvrir un restaurant ou un café ?": "474cab035200"
   },
   "etudes": {
    "corps": "0653a7f266e7",
@@ -745,7 +754,8 @@
    "Comment obtenir un extrait de casier judiciaire ?": "8ddafdbd4ddc",
    "Où faire traduire un document officiel ?": "fba18e85a15a",
    "Où faire légaliser une signature ?": "0267b0d4cdef",
-   "Un autre pays me demande une apostille, où l'obtenir ?": "7edd2c51e1da"
+   "Un autre pays me demande une apostille, où l'obtenir ?": "7edd2c51e1da",
+   "Où faire une copie certifiée conforme ?": "62fc268ffa0c"
   },
   "administration": {
    "corps": "2fcedf1de262",
@@ -870,7 +880,9 @@
    "Comment sont payées les heures supplémentaires ?": "d241964d8e5c",
    "Je veux changer de travail, comment démissionner ?": "9d4b1b042df0",
    "Mon CDD se termine, que se passe-t-il ?": "0d8fa95deb2d",
-   "Mon employeur peut-il me changer de lieu de travail ou baisser mon salaire ?": "6c110e9d8229"
+   "Mon employeur peut-il me changer de lieu de travail ou baisser mon salaire ?": "6c110e9d8229",
+   "Mon collègue gagne plus que moi pour le même travail, est-ce légal ?": "57fffbf3f0b1",
+   "Quel contrat pour les vendanges ou un travail saisonnier ?": "de22f75ed64f"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -999,7 +1011,8 @@
    "corps": "129d527d6c44",
    "Comment récupérer un trop-payé d'impôt sur mon salaire ?": "b6866f1cc48b",
    "Suis-je obligé de faire une déclaration d'impôt au Luxembourg ?": "7e000bce8895",
-   "Je ne suis pas d'accord avec mon bulletin d'impôt, que faire ?": "8f7955b8b6b7"
+   "Je ne suis pas d'accord avec mon bulletin d'impôt, que faire ?": "8f7955b8b6b7",
+   "Mes gains en crypto ou en bourse sont-ils imposés ?": "f32b74cb8aae"
   },
   "deductions": {
    "corps": "9fb149ce3cf6",
@@ -1042,7 +1055,8 @@
    "Comment créer ma société au Luxembourg ?": "b9c9e97cd9bf",
    "Existe-t-il un statut de micro-entrepreneur au Luxembourg ?": "768e75b7d06f",
    "Combien coûtent les cotisations sociales quand on est indépendant ?": "4f0adb52caca",
-   "Comment un indépendant paie-t-il ses impôts ?": "192807a5a4de"
+   "Comment un indépendant paie-t-il ses impôts ?": "192807a5a4de",
+   "Comment ouvrir un restaurant ou un café ?": "474cab035200"
   },
   "etudes": {
    "corps": "0653a7f266e7",
@@ -1140,7 +1154,8 @@
    "Comment obtenir un extrait de casier judiciaire ?": "8ddafdbd4ddc",
    "Où faire traduire un document officiel ?": "fba18e85a15a",
    "Où faire légaliser une signature ?": "0267b0d4cdef",
-   "Un autre pays me demande une apostille, où l'obtenir ?": "7edd2c51e1da"
+   "Un autre pays me demande une apostille, où l'obtenir ?": "7edd2c51e1da",
+   "Où faire une copie certifiée conforme ?": "62fc268ffa0c"
   },
   "administration": {
    "corps": "2fcedf1de262",
@@ -1245,7 +1260,9 @@
    "Comment sont payées les heures supplémentaires ?": "d241964d8e5c",
    "Je veux changer de travail, comment démissionner ?": "9d4b1b042df0",
    "Mon CDD se termine, que se passe-t-il ?": "0d8fa95deb2d",
-   "Mon employeur peut-il me changer de lieu de travail ou baisser mon salaire ?": "6c110e9d8229"
+   "Mon employeur peut-il me changer de lieu de travail ou baisser mon salaire ?": "6c110e9d8229",
+   "Mon collègue gagne plus que moi pour le même travail, est-ce légal ?": "57fffbf3f0b1",
+   "Quel contrat pour les vendanges ou un travail saisonnier ?": "de22f75ed64f"
   },
   "chomage": {
    "corps": "4db5e95c91fe",
@@ -1359,7 +1376,8 @@
    "corps": "129d527d6c44",
    "Comment récupérer un trop-payé d'impôt sur mon salaire ?": "b6866f1cc48b",
    "Suis-je obligé de faire une déclaration d'impôt au Luxembourg ?": "7e000bce8895",
-   "Je ne suis pas d'accord avec mon bulletin d'impôt, que faire ?": "8f7955b8b6b7"
+   "Je ne suis pas d'accord avec mon bulletin d'impôt, que faire ?": "8f7955b8b6b7",
+   "Mes gains en crypto ou en bourse sont-ils imposés ?": "f32b74cb8aae"
   },
   "nationalite": {
    "corps": "a863b0f46ea7",
@@ -1463,7 +1481,8 @@
    "Comment créer ma société au Luxembourg ?": "b9c9e97cd9bf",
    "Existe-t-il un statut de micro-entrepreneur au Luxembourg ?": "768e75b7d06f",
    "Combien coûtent les cotisations sociales quand on est indépendant ?": "4f0adb52caca",
-   "Comment un indépendant paie-t-il ses impôts ?": "192807a5a4de"
+   "Comment un indépendant paie-t-il ses impôts ?": "192807a5a4de",
+   "Comment ouvrir un restaurant ou un café ?": "474cab035200"
   },
   "etudes": {
    "corps": "0653a7f266e7",
@@ -1552,7 +1571,8 @@
    "Comment obtenir un extrait de casier judiciaire ?": "8ddafdbd4ddc",
    "Où faire traduire un document officiel ?": "fba18e85a15a",
    "Où faire légaliser une signature ?": "0267b0d4cdef",
-   "Un autre pays me demande une apostille, où l'obtenir ?": "7edd2c51e1da"
+   "Un autre pays me demande une apostille, où l'obtenir ?": "7edd2c51e1da",
+   "Où faire une copie certifiée conforme ?": "62fc268ffa0c"
   },
   "administration": {
    "corps": "2fcedf1de262",

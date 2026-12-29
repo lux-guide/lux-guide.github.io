@@ -5,6 +5,9 @@
 "use strict";
 module.exports = {
   en: {
+    "Are my crypto or stock market gains taxed?": ["Tax on bitcoin and shares"],
+    "How do I open a restaurant or a café?": ["I want to open a food truck"],
+    "What contract do I get for the grape harvest or seasonal work?": ["I work in the vineyards, seasonal job"],
     "I am not doing well, who can I talk to right now?": ["I want to kill myself", "I think about suicide", "I am depressed and need someone to talk to", "helpline SOS Détresse"],
     "My employer is not paying my salary. What can I do?": ["I haven't received my salary", "My wages are late"],
     "Where can I take French or German classes?": ["I want to learn French", "Learn German English course"],
@@ -42,6 +45,7 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "Os meus ganhos em cripto ou na bolsa são tributados?": ["Imposto sobre bitcoin e ações"],
     "Não estou bem, com quem posso falar agora?": ["Quero morrer, não aguento mais", "Estou deprimido e preciso de ajuda", "Quero morrer", "Penso em suicídio", "Estou deprimido e preciso de falar com alguém"],
     "Onde posso ter aulas de francês ou de alemão?": ["Quero aprender francês"],
     "Quando devo mudar os pneus?": ["Os meus pneus estão gastos"],
@@ -72,6 +76,7 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche"]
   },
   de: {
+    "Muss ich Gewinne mit Krypto oder an der Börse versteuern?": ["Steuer auf Bitcoin und Aktien"],
     "Mir geht es nicht gut. Mit wem kann ich jetzt reden?": ["Ich bin depressiv und brauche Hilfe", "Ich will nicht mehr leben", "Ich denke an Selbstmord Suizid", "Ich bin depressiv und brauche jemanden zum Reden"],
     "Wann muss ich meine Reifen wechseln?": ["Meine Reifen sind abgefahren"],
     "Darf ich am Steuer mein Handy benutzen?": ["Darf ich am Steuer telefonieren", "Telefon beim Fahren"],
@@ -109,6 +114,8 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Come si apre un ristorante o un bar?": ["Vorrei aprire un ristorante, come faccio?"],
+    "I guadagni in cripto o in borsa sono tassati?": ["Tasse su bitcoin e azioni"],
     "Non sto bene, con chi posso parlare subito?": ["Voglio morire, non ce la faccio più", "Sono depresso e ho bisogno di aiuto", "Voglio morire", "Penso al suicidio", "Sono depresso e ho bisogno di parlare con qualcuno"],
     "Dove posso seguire corsi di francese o di tedesco?": ["Vorrei imparare il francese"],
     "Quanto tempo posso restare in malattia?": ["Quanto tempo posso stare in malattia"],
@@ -141,6 +148,7 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido"]
   },
   es: {
+    "¿Tributan mis ganancias en criptomonedas o en bolsa?": ["Impuestos sobre bitcoin y acciones"],
     "¿Puede un familiar hacer mis trámites por mí?": ["Mi hijo puede hacer mis trámites"],
     "No estoy bien, ¿con quién puedo hablar ahora?": ["Quiero morir, no puedo más", "Estoy deprimido y necesito ayuda", "Quiero morir, quiero morirme", "Pienso en el suicidio", "Estoy deprimido y necesito hablar con alguien"],
     "¿Dónde puedo tomar clases de francés o de alemán?": ["Quiero aprender francés"],
