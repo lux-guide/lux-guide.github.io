@@ -144,6 +144,26 @@
   "violences": {
    "corps": "c91e3299a1fd",
    "Je subis des violences à la maison, qui appeler ?": "d69db71ab058"
+  },
+  "conges": {
+   "corps": "ccb7c24b7cab",
+   "Quels sont les jours fériés au Luxembourg ?": "53e1204610c9",
+   "Mon employeur peut-il refuser mes dates de congé ?": "41c0a570b4ee",
+   "Combien de jours de congé pour un mariage ou un déménagement ?": "3eba38addeea",
+   "Je travaille à temps partiel, combien de jours de congé ai-je ?": "312994b45d1a"
+  },
+  "conge_parental": {
+   "corps": "840e32dcb4bc",
+   "Je suis enceinte, que dois-je faire ?": "3b4e28b18784",
+   "Mon enfant naît au Luxembourg : où et quand le déclarer ?": "b70f80694269",
+   "Bébé est né, quelles démarches faire en premier ?": "dfc592766f4b"
+  },
+  "pension": {
+   "corps": "49c619c98413",
+   "Puis-je toucher ma pension luxembourgeoise à l'étranger ?": "4ee62ec3932c",
+   "Je pars bientôt à la retraite, quelles démarches faire ?": "365963f3ca7a",
+   "Puis-je travailler en touchant ma pension ?": "5247888c17a6",
+   "Combien vais-je toucher de pension ?": "1a38a930a0cc"
   }
  },
  "de": {
@@ -284,6 +304,26 @@
   "violences": {
    "corps": "c91e3299a1fd",
    "Je subis des violences à la maison, qui appeler ?": "d69db71ab058"
+  },
+  "conges": {
+   "corps": "ccb7c24b7cab",
+   "Quels sont les jours fériés au Luxembourg ?": "53e1204610c9",
+   "Mon employeur peut-il refuser mes dates de congé ?": "41c0a570b4ee",
+   "Combien de jours de congé pour un mariage ou un déménagement ?": "3eba38addeea",
+   "Je travaille à temps partiel, combien de jours de congé ai-je ?": "312994b45d1a"
+  },
+  "conge_parental": {
+   "corps": "840e32dcb4bc",
+   "Je suis enceinte, que dois-je faire ?": "3b4e28b18784",
+   "Mon enfant naît au Luxembourg : où et quand le déclarer ?": "b70f80694269",
+   "Bébé est né, quelles démarches faire en premier ?": "dfc592766f4b"
+  },
+  "pension": {
+   "corps": "49c619c98413",
+   "Je vis au Luxembourg avec une pension française, belge ou allemande : où payer l'impôt ?": "ee9c4007276f",
+   "Je pars bientôt à la retraite, quelles démarches faire ?": "365963f3ca7a",
+   "Puis-je travailler en touchant ma pension ?": "5247888c17a6",
+   "Combien vais-je toucher de pension ?": "1a38a930a0cc"
   }
  },
  "it": {
@@ -419,6 +459,26 @@
   "violences": {
    "corps": "c91e3299a1fd",
    "Je subis des violences à la maison, qui appeler ?": "d69db71ab058"
+  },
+  "conges": {
+   "corps": "ccb7c24b7cab",
+   "Quels sont les jours fériés au Luxembourg ?": "53e1204610c9",
+   "Mon employeur peut-il refuser mes dates de congé ?": "41c0a570b4ee",
+   "Combien de jours de congé pour un mariage ou un déménagement ?": "3eba38addeea",
+   "Je travaille à temps partiel, combien de jours de congé ai-je ?": "312994b45d1a"
+  },
+  "conge_parental": {
+   "corps": "840e32dcb4bc",
+   "Je suis enceinte, que dois-je faire ?": "3b4e28b18784",
+   "Mon enfant naît au Luxembourg : où et quand le déclarer ?": "b70f80694269",
+   "Bébé est né, quelles démarches faire en premier ?": "dfc592766f4b"
+  },
+  "pension": {
+   "corps": "49c619c98413",
+   "Puis-je toucher ma pension luxembourgeoise à l'étranger ?": "4ee62ec3932c",
+   "Je pars bientôt à la retraite, quelles démarches faire ?": "365963f3ca7a",
+   "Puis-je travailler en touchant ma pension ?": "5247888c17a6",
+   "Combien vais-je toucher de pension ?": "1a38a930a0cc"
   }
  }
 }
