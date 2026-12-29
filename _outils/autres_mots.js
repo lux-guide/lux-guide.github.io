@@ -5,6 +5,9 @@
 "use strict";
 module.exports = {
   en: {
+    "Broken lock, window or fridge in my rented home: who pays?": ["My fridge broke, I am a tenant"],
+    "Where do I take my car for inspection and how much does it cost?": ["Car inspection price"],
+    "How many breaks am I entitled to at work?": ["Lunch break at work"],
     "How can I go to concerts or the theatre on a low income?": ["Cheap theatre tickets, low income"],
     "Which festivals take place every year in Luxembourg?": ["When is the Schueberfouer"],
     "Where can I go walking or hiking in Luxembourg?": ["Best hikes"],
@@ -90,12 +93,15 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "Fechadura, vidro ou frigorífico avariado na casa arrendada: quem paga?": ["O frigorífico avariou, sou inquilino"],
+    "Onde fazer a inspeção do carro e quanto custa?": ["Preço da inspeção do carro"],
+    "A quantas pausas tenho direito no trabalho?": ["Pausa para almoço"],
     "Que festas há todos os anos no Luxemburgo?": ["Quando é a Schueberfouer"],
     "Onde sair com crianças?": ["Onde ir com as crianças"],
     "O que visitar no Luxemburgo?": ["O que fazer no fim de semana"],
     "Onde tomar banho no Luxemburgo no verão?": ["Onde nadar no verão"],
     "A minha compra está estragada ou tem defeito, o que posso pedir?": ["Comprei uma máquina e avariou"],
-    "Álcool, droga, jogo: onde encontrar ajuda?": ["O meu filho droga-se", "Problema de álcool"],
+    "Álcool, droga, jogo: onde encontrar ajuda?": ["O meu marido tem um problema de álcool", "O meu filho droga-se", "Problema de álcool"],
     "Como recorrer à comissão das rendas (commission des loyers)?": ["Contestar a renda na comissão"],
     "Onde fazer um teste do VIH gratuito e anónimo?": ["Teste de sida anónimo, doença sexual"],
     "As aulas de música ou dança são gratuitas para as crianças?": ["Aulas de piano para a minha filha"],
@@ -174,6 +180,9 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche"]
   },
   de: {
+    "Schloss, Fenster oder Kühlschrank in der Mietwohnung kaputt: Wer zahlt?": ["Kühlschrank kaputt, Mieter"],
+    "Wo macht man die technische Kontrolle und was kostet sie?": ["TÜV in Luxemburg, technische Kontrolle Preis"],
+    "Wie viele Pausen stehen mir bei der Arbeit zu?": ["Mittagspause bei der Arbeit"],
     "Welche Feste gibt es jedes Jahr in Luxemburg?": ["Wann ist die Schueberfouer"],
     "Wohin mit Kindern?": ["Ausflug mit Kindern"],
     "Was kann man in Luxemburg besichtigen?": ["Was kann man am Wochenende machen"],
@@ -269,6 +278,9 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Serratura, vetro o frigo rotto nella casa in affitto: chi paga?": ["Il frigo è rotto, sono in affitto"],
+    "Dove fare la revisione dell'auto e quanto costa?": ["Prezzo della revisione"],
+    "A quante pause ho diritto al lavoro?": ["Pausa pranzo al lavoro"],
     "Quali feste ci sono ogni anno in Lussemburgo?": ["Quando è la Schueberfouer"],
     "Dove uscire con i bambini?": ["Dove andare con i bambini"],
     "Che cosa visitare in Lussemburgo?": ["Cosa fare nel fine settimana"],
@@ -350,6 +362,9 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido"]
   },
   es: {
+    "Cerradura, cristal o nevera rota en el piso de alquiler: ¿quién paga?": ["Se rompió la nevera, soy inquilino"],
+    "¿Dónde pasar la inspección del coche y cuánto cuesta?": ["ITV en Luxemburgo precio"],
+    "¿A cuántas pausas tengo derecho en el trabajo?": ["Pausa para comer en el trabajo"],
     "¿Qué fiestas hay cada año en Luxemburgo?": ["Cuándo es la Schueberfouer"],
     "¿Qué visitar en Luxemburgo?": ["Qué hacer el fin de semana"],
     "Mi compra está rota o defectuosa, ¿qué puedo pedir?": ["Compré una lavadora y se rompió"],

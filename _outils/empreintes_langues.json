@@ -106,7 +106,9 @@
    "Mon employeur est décédé, qu'est-ce que je deviens ?": "708fd0ebf322",
    "Mon secteur a-t-il un salaire minimum plus élevé que la loi ?": "88ec40b9c693",
    "Quelles différences entre la loi du Luxembourg, de la France et de la Belgique ?": "e964be7bddcb",
-   "Mon employeur me propose de partir d'un commun accord, dois-je signer ?": "d80ebe754719"
+   "Mon employeur me propose de partir d'un commun accord, dois-je signer ?": "d80ebe754719",
+   "Combien de pauses ai-je droit au travail ?": "32afd8f0f81c",
+   "Mon employeur ne me donne pas mon certificat de travail, que faire ?": "56fe823e9f30"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -268,7 +270,8 @@
    "Mon bail arrive à sa fin, dois-je partir ?": "0f0ec96f67ba",
    "La fumée ou les odeurs de mon voisin me gênent, que faire ?": "55dd83e0ded8",
    "Les branches de l'arbre du voisin dépassent chez moi, que faire ?": "f5ecbdbbad08",
-   "Mon voisin construit trop près de chez moi, que faire ?": "4faa71c46866"
+   "Mon voisin construit trop près de chez moi, que faire ?": "4faa71c46866",
+   "Serrure, vitre ou frigo du logement en panne : qui paie ?": "3ee23bdadd82"
   },
   "violences": {
    "corps": "c91e3299a1fd",
@@ -381,7 +384,8 @@
    "Ma vieille voiture part à la casse, que faire ?": "a51c99244f7d",
    "La carte grise n'est pas au nom du vendeur, est-ce bloquant ?": "edff403545be",
    "Comment s'immatricule un véhicule importé ?": "b0a88f786dc4",
-   "Ma voiture est refusée au contrôle technique, que faire ?": "fe2a6d2d9c00"
+   "Ma voiture est refusée au contrôle technique, que faire ?": "fe2a6d2d9c00",
+   "Où passer le contrôle technique et combien ça coûte ?": "1d8916ab48a4"
   },
   "demenager": {
    "corps": "abb2cdcfee58",
@@ -733,7 +737,9 @@
    "Mon employeur est décédé, qu'est-ce que je deviens ?": "708fd0ebf322",
    "Mon secteur a-t-il un salaire minimum plus élevé que la loi ?": "88ec40b9c693",
    "Quelles différences entre la loi du Luxembourg, de la France et de la Belgique ?": "e964be7bddcb",
-   "Mon employeur me propose de partir d'un commun accord, dois-je signer ?": "d80ebe754719"
+   "Mon employeur me propose de partir d'un commun accord, dois-je signer ?": "d80ebe754719",
+   "Combien de pauses ai-je droit au travail ?": "32afd8f0f81c",
+   "Mon employeur ne me donne pas mon certificat de travail, que faire ?": "56fe823e9f30"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -876,7 +882,8 @@
    "Mon bail arrive à sa fin, dois-je partir ?": "0f0ec96f67ba",
    "La fumée ou les odeurs de mon voisin me gênent, que faire ?": "55dd83e0ded8",
    "Les branches de l'arbre du voisin dépassent chez moi, que faire ?": "f5ecbdbbad08",
-   "Mon voisin construit trop près de chez moi, que faire ?": "4faa71c46866"
+   "Mon voisin construit trop près de chez moi, que faire ?": "4faa71c46866",
+   "Serrure, vitre ou frigo du logement en panne : qui paie ?": "3ee23bdadd82"
   },
   "violences": {
    "corps": "c91e3299a1fd",
@@ -989,7 +996,8 @@
    "Ma vieille voiture part à la casse, que faire ?": "a51c99244f7d",
    "La carte grise n'est pas au nom du vendeur, est-ce bloquant ?": "edff403545be",
    "Comment s'immatricule un véhicule importé ?": "b0a88f786dc4",
-   "Ma voiture est refusée au contrôle technique, que faire ?": "fe2a6d2d9c00"
+   "Ma voiture est refusée au contrôle technique, que faire ?": "fe2a6d2d9c00",
+   "Où passer le contrôle technique et combien ça coûte ?": "1d8916ab48a4"
   },
   "demenager": {
    "corps": "abb2cdcfee58",
@@ -1341,7 +1349,9 @@
    "Mon employeur est décédé, qu'est-ce que je deviens ?": "708fd0ebf322",
    "Mon secteur a-t-il un salaire minimum plus élevé que la loi ?": "88ec40b9c693",
    "Quelles différences entre la loi du Luxembourg, de la France et de la Belgique ?": "e964be7bddcb",
-   "Mon employeur me propose de partir d'un commun accord, dois-je signer ?": "d80ebe754719"
+   "Mon employeur me propose de partir d'un commun accord, dois-je signer ?": "d80ebe754719",
+   "Combien de pauses ai-je droit au travail ?": "32afd8f0f81c",
+   "Mon employeur ne me donne pas mon certificat de travail, que faire ?": "56fe823e9f30"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -1484,7 +1494,8 @@
    "La fumée ou les odeurs de mon voisin me gênent, que faire ?": "55dd83e0ded8",
    "On me refuse un logement à cause de mon origine, que faire ?": "ad342ed63ad0",
    "Les branches de l'arbre du voisin dépassent chez moi, que faire ?": "f5ecbdbbad08",
-   "Mon voisin construit trop près de chez moi, que faire ?": "4faa71c46866"
+   "Mon voisin construit trop près de chez moi, que faire ?": "4faa71c46866",
+   "Serrure, vitre ou frigo du logement en panne : qui paie ?": "3ee23bdadd82"
   },
   "violences": {
    "corps": "c91e3299a1fd",
@@ -1597,7 +1608,8 @@
    "Ma vieille voiture part à la casse, que faire ?": "a51c99244f7d",
    "La carte grise n'est pas au nom du vendeur, est-ce bloquant ?": "edff403545be",
    "Comment s'immatricule un véhicule importé ?": "b0a88f786dc4",
-   "Ma voiture est refusée au contrôle technique, que faire ?": "fe2a6d2d9c00"
+   "Ma voiture est refusée au contrôle technique, que faire ?": "fe2a6d2d9c00",
+   "Où passer le contrôle technique et combien ça coûte ?": "1d8916ab48a4"
   },
   "demenager": {
    "corps": "abb2cdcfee58",
@@ -1922,7 +1934,9 @@
    "Mon employeur est décédé, qu'est-ce que je deviens ?": "708fd0ebf322",
    "Mon secteur a-t-il un salaire minimum plus élevé que la loi ?": "88ec40b9c693",
    "Quelles différences entre la loi du Luxembourg, de la France et de la Belgique ?": "e964be7bddcb",
-   "Mon employeur me propose de partir d'un commun accord, dois-je signer ?": "d80ebe754719"
+   "Mon employeur me propose de partir d'un commun accord, dois-je signer ?": "d80ebe754719",
+   "Combien de pauses ai-je droit au travail ?": "32afd8f0f81c",
+   "Mon employeur ne me donne pas mon certificat de travail, que faire ?": "56fe823e9f30"
   },
   "chomage": {
    "corps": "4db5e95c91fe",
@@ -1998,7 +2012,8 @@
    "Ma vieille voiture part à la casse, que faire ?": "a51c99244f7d",
    "La carte grise n'est pas au nom du vendeur, est-ce bloquant ?": "edff403545be",
    "Comment s'immatricule un véhicule importé ?": "b0a88f786dc4",
-   "Ma voiture est refusée au contrôle technique, que faire ?": "fe2a6d2d9c00"
+   "Ma voiture est refusée au contrôle technique, que faire ?": "fe2a6d2d9c00",
+   "Où passer le contrôle technique et combien ça coûte ?": "1d8916ab48a4"
   },
   "permis": {
    "corps": "3964c9b3c54c",
@@ -2191,7 +2206,8 @@
    "Mon bail arrive à sa fin, dois-je partir ?": "0f0ec96f67ba",
    "La fumée ou les odeurs de mon voisin me gênent, que faire ?": "55dd83e0ded8",
    "Les branches de l'arbre du voisin dépassent chez moi, que faire ?": "f5ecbdbbad08",
-   "Mon voisin construit trop près de chez moi, que faire ?": "4faa71c46866"
+   "Mon voisin construit trop près de chez moi, que faire ?": "4faa71c46866",
+   "Serrure, vitre ou frigo du logement en panne : qui paie ?": "3ee23bdadd82"
   },
   "emploi": {
    "corps": "8a7fa8a01ee4",
