@@ -37,4 +37,6 @@ français manque à la traduction. Après relecture : `node _outils/pages.js --r
 
 Fini quand : les fiches de l'étape 1 sont en ligne dans les quatre langues, et l'étape 2 fonctionne.
 
-**29 décembre 2026, soir.** Environ 135 réponses courantes de plus traduites dans chaque langue, ou presque (médecin, commune, banque, bail, travail, congés, retraite, impôts, frontaliers), et une nouvelle réponse sur le salaire minimum en six langues. Restent à traduire, sur 440 : 68 en portugais, 89 en allemand, 87 en italien, 68 en espagnol, dont les fiches energie, cout_vie et changements_2027 qui attendent le ticket 037.
+**29 décembre 2026, soir.** Environ 180 réponses courantes de plus traduites dans chaque langue, ou presque (médecin, commune, banque, bail, travail, congés, retraite, impôts, frontaliers), et une nouvelle réponse sur le salaire minimum en six langues. Restent à traduire, sur 440 : 25 en portugais, 41 en allemand, 41 en italien, 25 en espagnol, dont les fiches energie, cout_vie et changements_2027 qui attendent le ticket 037.
+
+**29 décembre 2026, 17 h.** Les fiches traduites sont complètes : ce qui reste tient aux trois fiches qui attendent le ticket 037 (energie, cout_vie, changements_2027), au titre de séjour, laissé hors de l'allemand et de l'italien, et à trois questions volontairement non traduites parce qu'une autre y répond déjà (compte luxembourgeois obligatoire, part du prix financée par la banque, faut-il apprendre le luxembourgeois). Restent la relecture par des personnes dont c'est la langue, et l'accueil, en français seulement.

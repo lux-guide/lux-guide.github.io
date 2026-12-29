@@ -5,6 +5,12 @@
 "use strict";
 module.exports = {
   en: {
+    "How do I register an imported car?": ["We bought a car in Germany, how do I register it"],
+    "Are vaccines compulsory?": ["Are vaccines mandatory for school"],
+    "Where can I train as a nurse in Luxembourg?": ["I want to become a nurse here"],
+    "How do I work for the European institutions in Luxembourg?": ["I want to work for the EU"],
+    "How do I set up an association?": ["How do I set up a non-profit", "Start a club, charity"],
+    "How do I have a parent placed under guardianship?": ["My dad has dementia, who decides for him", "Mother with Alzheimer cannot decide any more"],
     "Work has worn me out, I think it is burnout: what should I do?": ["I am burnt out", "Burned out, exhausted by my job"],
     "What help is there for a parent raising children alone?": ["I am a single mum, what help can I get", "Single mother, single parent, single dad"],
     "My schedule changes at the last minute. Is that allowed?": ["My boss changes my shifts at the last minute"],
@@ -57,6 +63,9 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "Trouxe o carro do meu país, como o matriculo?": ["Comprei um carro na Alemanha, como faço"],
+    "Como ponho um familiar sob tutela?": ["O meu pai tem Alzheimer ou demência, quem decide por ele"],
+    "Os ramos da árvore do vizinho entram no meu terreno, o que faço?": ["A árvore do vizinho está no meu jardim"],
     "Quanto custa o imposto sobre os cães?": ["Quanto custa ter um cão"],
     "Quantos cigarros e quanto álcool posso levar do Luxemburgo?": ["Quantos maços de tabaco posso levar para França"],
     "O meu salário foi penhorado, quanto me têm de deixar?": ["Penhoraram o meu salário"],
@@ -118,6 +127,10 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche"]
   },
   de: {
+    "Was kostet es, mein Haus den Kindern zu schenken?": ["Ich will mein Haus den Kindern überschreiben"],
+    "Wie bekomme ich eine Betreuung oder Vormundschaft für einen Angehörigen?": ["Mein Vater hat Demenz, wer entscheidet für ihn"],
+    "Äste vom Baum des Nachbarn ragen zu mir. Was tun?": ["Der Baum vom Nachbarn hängt in meinen Garten"],
+    "Wie wird ein Firmenwagen besteuert?": ["Wie wird mein Firmenwagen versteuert, Dienstwagen"],
     "Ich bin von der Arbeit völlig erschöpft und denke an Burn-out. Was tun?": ["Ich habe Burnout"],
     "Verliere ich die Studienbeihilfe, wenn ich arbeite?": ["Ich studiere und arbeite, was ist mit der Beihilfe"],
     "Darf ich neben meinem Job selbstständig arbeiten?": ["Kann ich nebenbei selbstständig sein", "Nebengewerbe, Nebenjob als Selbstständiger"],
@@ -187,6 +200,10 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Come creo un'associazione?": ["Vogliamo fondare un'associazione"],
+    "Come metto un familiare sotto tutela?": ["Mio padre ha la demenza, chi decide per lui"],
+    "I rami dell'albero del vicino arrivano da me, che cosa faccio?": ["L'albero del vicino invade il mio giardino"],
+    "Come posso fare l'insegnante in Lussemburgo?": ["Vorrei fare l'insegnante"],
     "Come ottengo un visto per studiare in Lussemburgo?": ["Vorrei studiare in Lussemburgo"],
     "La mia vecchia auto va allo sfasciacarrozze, che cosa faccio?": ["Devo rottamare la macchina, rottamazione"],
     "Quanto costa la tassa sui cani?": ["Quanto si paga per un cane"],
@@ -248,6 +265,9 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido"]
   },
   es: {
+    "¿Cómo creo una asociación?": ["Queremos montar una asociación"],
+    "¿Cómo pongo a un familiar bajo tutela?": ["Mi padre tiene demencia, quién decide por él"],
+    "¿Cómo trabajo en las instituciones europeas en Luxemburgo?": ["Quiero trabajar para la Unión Europea"],
     "¿Cuánto tabaco y alcohol puedo llevarme de Luxemburgo?": ["Cuántos cartones de tabaco puedo llevar a Francia"],
     "¿Cuánto cuesta el impuesto por tener perro?": ["Cuánto se paga por tener un perro"],
     "¿Puedo cambiar de nombre o de apellido?": ["Quiero cambiarme el apellido"],

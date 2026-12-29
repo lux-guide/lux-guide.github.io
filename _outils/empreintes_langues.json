@@ -112,7 +112,10 @@
    "Mon enfant est harcelé à l'école, que faire ?": "6885b609161c",
    "Comment se fait l'inscription à l'école ?": "9119da2bfc55",
    "Quand sont les vacances scolaires ?": "1cf13e247b14",
-   "Quelle école choisir : publique, européenne ou privée ?": "03149b07aca2"
+   "Quelle école choisir : publique, européenne ou privée ?": "03149b07aca2",
+   "Mon enfant peut-il aller à l'école dans une autre commune ?": "f587b1221249",
+   "Est-il facile d'avoir une place en école européenne publique ?": "6d5da2f132e0",
+   "Quel lycée choisir pour mon enfant ?": "587ec9e5fbaa"
   },
   "impots_classes": {
    "corps": "b7128ff7443e",
@@ -122,7 +125,9 @@
    "Un divorce ou un décès fait-il changer de classe d'impôt immédiatement ?": "4df1fa6d5a40",
    "Pourquoi mon salaire net est-il plus bas que le brut ?": "596ec9b40e37",
    "Qui relève de la classe 1a ?": "ea66ed73e088",
-   "Comment l'impôt est-il prélevé quand on est deux à travailler ?": "3fd2f44393e1"
+   "Comment l'impôt est-il prélevé quand on est deux à travailler ?": "3fd2f44393e1",
+   "Existe-t-il une classe d'impôt 1b ?": "f0448478719d",
+   "Quelle différence entre classe 1 et classe 2 ?": "767dbcca697b"
   },
   "nationalite": {
    "corps": "a863b0f46ea7",
@@ -156,7 +161,9 @@
    "Puis-je changer d'employeur avec un titre de séjour ?": "327f6ca10b5f",
    "Qu'est-ce que la carte bleue européenne ?": "6d01e3d39398",
    "Peut-on immigrer au Luxembourg sans contrat de travail ?": "3d7c72babda4",
-   "Quels examens médicaux pour obtenir mon titre de séjour ?": "0b1d3465943c"
+   "Quels examens médicaux pour obtenir mon titre de séjour ?": "0b1d3465943c",
+   "Je viens d'Ukraine, comment être protégé au Luxembourg ?": "664360fc4dfb",
+   "Après cinq ans ici, comment obtenir un titre de séjour de longue durée ?": "24e6e42ce4b4"
   },
   "maladie": {
    "corps": "d1f9901755e6",
@@ -181,7 +188,8 @@
    "Je travaille au Luxembourg et mon conjoint dans notre pays : comment sommes-nous imposés ?": "3223201fc4d1",
    "Combien de cigarettes et d'alcool puis-je rapporter du Luxembourg ?": "70b1a0635364",
    "Je travaille au Luxembourg, puis-je accoucher dans mon pays ?": "54730905ac64",
-   "J'habite en France, en Belgique ou en Allemagne sans être européen : puis-je travailler au Luxembourg ?": "f33965a97f9f"
+   "J'habite en France, en Belgique ou en Allemagne sans être européen : puis-je travailler au Luxembourg ?": "f33965a97f9f",
+   "Qu'est-ce qui coûte moins cher de l'autre côté de la frontière ?": "22d969eceac6"
   },
   "assurance_sante": {
    "corps": "287bd67535c9",
@@ -195,7 +203,8 @@
    "Mon enfant a 18 ans, est-il encore assuré avec moi ?": "d8e83b5c88b7",
    "Une séance chez le psy est-elle remboursée ?": "7b8d00ee7ff8",
    "Je suis sans papiers et sans assurance, puis-je me soigner ?": "6fa5ec0f740f",
-   "Une complémentaire santé est-elle utile ?": "49758887f0ab"
+   "Une complémentaire santé est-elle utile ?": "49758887f0ab",
+   "J'habite au Luxembourg mais je travaille dans un pays voisin, où suis-je assuré ?": "0616c154a969"
   },
   "banque": {
    "corps": "018bb76126ed",
@@ -245,7 +254,9 @@
    "Puis-je sous-louer mon logement ou une chambre ?": "392b14c1e516",
    "Le propriétaire refuse de faire des réparations, que faire ?": "e9b3ab9ff4c0",
    "Mon bail arrive à sa fin, dois-je partir ?": "0f0ec96f67ba",
-   "La fumée ou les odeurs de mon voisin me gênent, que faire ?": "55dd83e0ded8"
+   "La fumée ou les odeurs de mon voisin me gênent, que faire ?": "55dd83e0ded8",
+   "Les branches de l'arbre du voisin dépassent chez moi, que faire ?": "f5ecbdbbad08",
+   "Mon voisin construit trop près de chez moi, que faire ?": "4faa71c46866"
   },
   "violences": {
    "corps": "c91e3299a1fd",
@@ -272,7 +283,8 @@
    "Combien de temps dure le congé parental et combien est-il payé ?": "d6d62858505f",
    "Combien de jours de congé de paternité au Luxembourg ?": "30f394341ad0",
    "Combien dure le congé de maternité ?": "3279dc924d90",
-   "Quand faut-il demander le congé parental à son employeur ?": "57f565109846"
+   "Quand faut-il demander le congé parental à son employeur ?": "57f565109846",
+   "Comment adopter un enfant ?": "5b3ffc077e93"
   },
   "pension": {
    "corps": "49c619c98413",
@@ -281,7 +293,9 @@
    "Puis-je travailler en touchant ma pension ?": "5247888c17a6",
    "Combien vais-je toucher de pension ?": "1a38a930a0cc",
    "À quel âge peut-on partir à la retraite au Luxembourg ?": "f0f7c6905760",
-   "J'ai travaillé en France puis au Luxembourg, est-ce que mes années françaises comptent ?": "887309b0dc68"
+   "J'ai travaillé en France puis au Luxembourg, est-ce que mes années françaises comptent ?": "887309b0dc68",
+   "Je vis au Luxembourg avec une pension française, belge ou allemande : où payer l'impôt ?": "ee9c4007276f",
+   "Où voir mon relevé de carrière pour la pension ?": "a6243143db7d"
   },
   "sante_pratique": {
    "corps": "9c3e15276e63",
@@ -346,7 +360,9 @@
    "L'État aide-t-il à louer une voiture électrique ?": "6ab65d0be433",
    "Faut-il repasser le contrôle technique en arrivant au Luxembourg ?": "4ef71a3dd625",
    "Faut-il une vignette pour rouler en Allemagne ?": "91fa05d90930",
-   "Ma vieille voiture part à la casse, que faire ?": "a51c99244f7d"
+   "Ma vieille voiture part à la casse, que faire ?": "a51c99244f7d",
+   "La carte grise n'est pas au nom du vendeur, est-ce bloquant ?": "edff403545be",
+   "Comment s'immatricule un véhicule importé ?": "b0a88f786dc4"
   },
   "demenager": {
    "corps": "abb2cdcfee58",
@@ -399,7 +415,8 @@
    "Change-t-on de nom après le mariage ?": "d001f1821342",
    "Peut-on se marier seulement à l'église ?": "9940f2063e44",
    "Combien de temps à l'avance faut-il déposer un dossier de mariage à la commune ?": "580338fb678c",
-   "On vient de se pacser, est-ce qu'on passe tout de suite en classe 2 ?": "c336770f67b5"
+   "On vient de se pacser, est-ce qu'on passe tout de suite en classe 2 ?": "c336770f67b5",
+   "Mon PACS français ou ma cohabitation légale belge est-il reconnu au Luxembourg ?": "e9753d0929bd"
   },
   "emploi": {
    "corps": "8a7fa8a01ee4",
@@ -425,7 +442,8 @@
    "Qui aide à payer un enterrement ?": "f02728cfd78c",
    "Mes enfants paieront-ils un impôt sur mon héritage ?": "e74f48212ffe",
    "Comment faire un testament ?": "ac059e4bb53c",
-   "Une donation, combien ça coûte et qui s'en occupe ?": "f0ebe9d35389"
+   "Une donation, combien ça coûte et qui s'en occupe ?": "f0ebe9d35389",
+   "Combien coûte une donation de sa maison à ses enfants ?": "61a2a7243fa6"
   },
   "handicap": {
    "corps": "b4e74b802751",
@@ -433,7 +451,8 @@
    "La maison de retraite est trop chère, existe-t-il une aide ?": "27d02ce0f35c",
    "Comment obtenir une carte d'invalidité ?": "c92a372707d7",
    "Comment demander l'assurance dépendance ?": "59f9c651a17d",
-   "Mon enfant a un handicap, quelle aide financière ?": "2e638d16d300"
+   "Mon enfant a un handicap, quelle aide financière ?": "2e638d16d300",
+   "Comment mettre un parent sous tutelle ?": "6c61489c5357"
   },
   "langues": {
    "corps": "6ca2027f382b",
@@ -444,7 +463,10 @@
    "Comment rencontrer du monde au Luxembourg ?": "530ebbf162f1",
    "Où prendre des cours de français ou d'allemand ?": "b77244464e33",
    "Le luxembourgeois est-il nécessaire pour travailler ?": "223215c46192",
-   "Existe-t-il des cours de luxembourgeois en groupe à Luxembourg-Ville ?": "732442ef2a15"
+   "Existe-t-il des cours de luxembourgeois en groupe à Luxembourg-Ville ?": "732442ef2a15",
+   "Qu'est-ce que le Biergerpakt, et à quoi me sert-il ?": "fcac85a9c209",
+   "Comment créer une association ?": "41ea99d1eba8",
+   "Pompier volontaire : quelles conditions ?": "95b331f9fd2d"
   },
   "vote": {
    "corps": "b0d23785a33a",
@@ -475,7 +497,8 @@
    "Combien d'alcool peut-on boire avant de conduire ?": "d6f3b412f55e",
    "Comment résilier mon assurance auto ou habitation ?": "c603015fd008",
    "Quand faut-il changer ses pneus ?": "f7f8f907373c",
-   "Faut-il un relevé d'information pour assurer sa voiture au Luxembourg ?": "498d4814c276"
+   "Faut-il un relevé d'information pour assurer sa voiture au Luxembourg ?": "498d4814c276",
+   "J'ai conduit la voiture d'un proche sans être inscrit au contrat, est-ce que ça compte ?": "f0a2fee88d04"
   },
   "quitter": {
    "corps": "77c00c9ee5be",
@@ -534,7 +557,8 @@
   "lire_adresse": {
    "corps": "932a0c40dbf2",
    "Comment savoir si une adresse est en zone inondable au Luxembourg ?": "7579cf4bff17",
-   "Que vérifier autour d'un logement avant de louer ou d'acheter ?": "d422ccd37869"
+   "Que vérifier autour d'un logement avant de louer ou d'acheter ?": "d422ccd37869",
+   "Une adresse hors de la carte du bruit est-elle au calme ?": "746d15473b73"
   },
   "logement_abordable": {
    "corps": "c7141f6ebbd6",
@@ -547,7 +571,8 @@
   },
   "impatries": {
    "corps": "6985f477f3a0",
-   "Qu'est-ce que le régime des impatriés ?": "0e41678cc748"
+   "Qu'est-ce que le régime des impatriés ?": "0e41678cc748",
+   "Le régime des impatriés dépend-il de la classe d'impôt ?": "3a12b83a87e9"
   },
   "interets": {
    "corps": "a55731f8cd1d",
@@ -677,7 +702,11 @@
    "Mon ado arrive au Luxembourg, dans quelle classe ira-t-il ?": "2d9e9c35e399",
    "Mon enfant est harcelé à l'école, que faire ?": "6885b609161c",
    "Comment se fait l'inscription à l'école ?": "9119da2bfc55",
-   "Quand sont les vacances scolaires ?": "1cf13e247b14"
+   "Quand sont les vacances scolaires ?": "1cf13e247b14",
+   "Mon enfant peut-il aller à l'école dans une autre commune ?": "f587b1221249",
+   "Est-il facile d'avoir une place en école européenne publique ?": "6d5da2f132e0",
+   "Quel lycée choisir pour mon enfant ?": "587ec9e5fbaa",
+   "Je ne comprends pas l'enseignant de mon enfant, qui peut traduire ?": "9239baee56cd"
   },
   "impots_classes": {
    "corps": "b7128ff7443e",
@@ -687,7 +716,9 @@
    "Un divorce ou un décès fait-il changer de classe d'impôt immédiatement ?": "4df1fa6d5a40",
    "Pourquoi mon salaire net est-il plus bas que le brut ?": "596ec9b40e37",
    "Qui relève de la classe 1a ?": "ea66ed73e088",
-   "Comment l'impôt est-il prélevé quand on est deux à travailler ?": "3fd2f44393e1"
+   "Comment l'impôt est-il prélevé quand on est deux à travailler ?": "3fd2f44393e1",
+   "Existe-t-il une classe d'impôt 1b ?": "f0448478719d",
+   "Quelle différence entre classe 1 et classe 2 ?": "767dbcca697b"
   },
   "nationalite": {
    "corps": "a863b0f46ea7",
@@ -728,7 +759,9 @@
    "Je suis marié et j'habite hors du Luxembourg, quelle est ma classe d'impôt ?": "1c06b820d9e2",
    "Je travaille au Luxembourg et mon conjoint dans notre pays : comment sommes-nous imposés ?": "3223201fc4d1",
    "Je travaille au Luxembourg, puis-je accoucher dans mon pays ?": "54730905ac64",
-   "J'habite en France, en Belgique ou en Allemagne sans être européen : puis-je travailler au Luxembourg ?": "f33965a97f9f"
+   "J'habite en France, en Belgique ou en Allemagne sans être européen : puis-je travailler au Luxembourg ?": "f33965a97f9f",
+   "J'habite en France : dois-je déclarer mon compte luxembourgeois ?": "923b0e9ca90a",
+   "Qu'est-ce qui coûte moins cher de l'autre côté de la frontière ?": "22d969eceac6"
   },
   "assurance_sante": {
    "corps": "287bd67535c9",
@@ -776,7 +809,9 @@
    "À quel âge peut-on conduire un scooter ou une moto ?": "ebe8d31ab2f0",
    "Mon permis est périmé, comment le renouveler ?": "f74ac4a6a46c",
    "Puis-je utiliser mon téléphone en conduisant ?": "9a03dc6c211d",
-   "Comment contester une amende de la route ?": "5dfefe0d2d28"
+   "Comment contester une amende de la route ?": "5dfefe0d2d28",
+   "Mon permis vient d'un pays hors d'Europe, est-il valable ?": "6d962b7a0af6",
+   "Un permis de conduire européen reste-t-il valable ?": "9289e7838520"
   },
   "probleme_logement": {
    "corps": "9cabe761e72c",
@@ -791,7 +826,9 @@
    "Puis-je sous-louer mon logement ou une chambre ?": "392b14c1e516",
    "Le propriétaire refuse de faire des réparations, que faire ?": "e9b3ab9ff4c0",
    "Mon bail arrive à sa fin, dois-je partir ?": "0f0ec96f67ba",
-   "La fumée ou les odeurs de mon voisin me gênent, que faire ?": "55dd83e0ded8"
+   "La fumée ou les odeurs de mon voisin me gênent, que faire ?": "55dd83e0ded8",
+   "Les branches de l'arbre du voisin dépassent chez moi, que faire ?": "f5ecbdbbad08",
+   "Mon voisin construit trop près de chez moi, que faire ?": "4faa71c46866"
   },
   "violences": {
    "corps": "c91e3299a1fd",
@@ -818,7 +855,8 @@
    "Combien de temps dure le congé parental et combien est-il payé ?": "d6d62858505f",
    "Combien de jours de congé de paternité au Luxembourg ?": "30f394341ad0",
    "Combien dure le congé de maternité ?": "3279dc924d90",
-   "Quand faut-il demander le congé parental à son employeur ?": "57f565109846"
+   "Quand faut-il demander le congé parental à son employeur ?": "57f565109846",
+   "Comment adopter un enfant ?": "5b3ffc077e93"
   },
   "pension": {
    "corps": "49c619c98413",
@@ -827,7 +865,9 @@
    "Puis-je travailler en touchant ma pension ?": "5247888c17a6",
    "Combien vais-je toucher de pension ?": "1a38a930a0cc",
    "À quel âge peut-on partir à la retraite au Luxembourg ?": "f0f7c6905760",
-   "J'ai travaillé en France puis au Luxembourg, est-ce que mes années françaises comptent ?": "887309b0dc68"
+   "J'ai travaillé en France puis au Luxembourg, est-ce que mes années françaises comptent ?": "887309b0dc68",
+   "Où voir mon relevé de carrière pour la pension ?": "a6243143db7d",
+   "Puis-je toucher ma pension luxembourgeoise à l'étranger ?": "4ee62ec3932c"
   },
   "sante_pratique": {
    "corps": "9c3e15276e63",
@@ -880,7 +920,9 @@
    "Puis-je louer mon logement sur Airbnb ?": "519da7b270b6",
    "Le syndic de mon immeuble ne fait rien, que faire ?": "15c9afc5aa52",
    "Comment sont partagées les charges de copropriété ?": "f8a2ec963cd6",
-   "La TVA sur un logement neuf est-elle toujours de 3 % ?": "9d4da8b3db72"
+   "La TVA sur un logement neuf est-elle toujours de 3 % ?": "9d4da8b3db72",
+   "Existe-t-il une prime de l'État pour acheter son logement ?": "d21f5bd41dba",
+   "Acheter un logement à deux sans être mariés, à quoi faire attention ?": "eee0763d1109"
   },
   "vehicule": {
    "corps": "f6cb06fe922b",
@@ -890,7 +932,9 @@
    "Où recharger ma voiture électrique en ville ?": "a17e8c960cc4",
    "L'État aide-t-il à louer une voiture électrique ?": "6ab65d0be433",
    "Faut-il une vignette pour rouler en Allemagne ?": "91fa05d90930",
-   "Ma vieille voiture part à la casse, que faire ?": "a51c99244f7d"
+   "Ma vieille voiture part à la casse, que faire ?": "a51c99244f7d",
+   "La carte grise n'est pas au nom du vendeur, est-ce bloquant ?": "edff403545be",
+   "Comment s'immatricule un véhicule importé ?": "b0a88f786dc4"
   },
   "demenager": {
    "corps": "abb2cdcfee58",
@@ -943,7 +987,8 @@
    "Change-t-on de nom après le mariage ?": "d001f1821342",
    "Peut-on se marier seulement à l'église ?": "9940f2063e44",
    "Combien de temps à l'avance faut-il déposer un dossier de mariage à la commune ?": "580338fb678c",
-   "On vient de se pacser, est-ce qu'on passe tout de suite en classe 2 ?": "c336770f67b5"
+   "On vient de se pacser, est-ce qu'on passe tout de suite en classe 2 ?": "c336770f67b5",
+   "Mon PACS français ou ma cohabitation légale belge est-il reconnu au Luxembourg ?": "e9753d0929bd"
   },
   "emploi": {
    "corps": "8a7fa8a01ee4",
@@ -969,7 +1014,8 @@
    "Qui aide à payer un enterrement ?": "f02728cfd78c",
    "Mes enfants paieront-ils un impôt sur mon héritage ?": "e74f48212ffe",
    "Comment faire un testament ?": "ac059e4bb53c",
-   "Une donation, combien ça coûte et qui s'en occupe ?": "f0ebe9d35389"
+   "Une donation, combien ça coûte et qui s'en occupe ?": "f0ebe9d35389",
+   "Combien coûte une donation de sa maison à ses enfants ?": "61a2a7243fa6"
   },
   "handicap": {
    "corps": "b4e74b802751",
@@ -977,7 +1023,8 @@
    "La maison de retraite est trop chère, existe-t-il une aide ?": "27d02ce0f35c",
    "Comment obtenir une carte d'invalidité ?": "c92a372707d7",
    "Comment demander l'assurance dépendance ?": "59f9c651a17d",
-   "Mon enfant a un handicap, quelle aide financière ?": "2e638d16d300"
+   "Mon enfant a un handicap, quelle aide financière ?": "2e638d16d300",
+   "Comment mettre un parent sous tutelle ?": "6c61489c5357"
   },
   "langues": {
    "corps": "6ca2027f382b",
@@ -988,7 +1035,10 @@
    "Comment rencontrer du monde au Luxembourg ?": "530ebbf162f1",
    "Où prendre des cours de français ou d'allemand ?": "b77244464e33",
    "Le luxembourgeois est-il nécessaire pour travailler ?": "223215c46192",
-   "Existe-t-il des cours de luxembourgeois en groupe à Luxembourg-Ville ?": "732442ef2a15"
+   "Existe-t-il des cours de luxembourgeois en groupe à Luxembourg-Ville ?": "732442ef2a15",
+   "Qu'est-ce que le Biergerpakt, et à quoi me sert-il ?": "fcac85a9c209",
+   "Comment créer une association ?": "41ea99d1eba8",
+   "Pompier volontaire : quelles conditions ?": "95b331f9fd2d"
   },
   "vote": {
    "corps": "b0d23785a33a",
@@ -1019,7 +1069,8 @@
    "Combien d'alcool peut-on boire avant de conduire ?": "d6f3b412f55e",
    "Comment résilier mon assurance auto ou habitation ?": "c603015fd008",
    "Quand faut-il changer ses pneus ?": "f7f8f907373c",
-   "Faut-il un relevé d'information pour assurer sa voiture au Luxembourg ?": "498d4814c276"
+   "Faut-il un relevé d'information pour assurer sa voiture au Luxembourg ?": "498d4814c276",
+   "J'ai conduit la voiture d'un proche sans être inscrit au contrat, est-ce que ça compte ?": "f0a2fee88d04"
   },
   "quitter": {
    "corps": "77c00c9ee5be",
@@ -1078,7 +1129,8 @@
   "lire_adresse": {
    "corps": "932a0c40dbf2",
    "Comment savoir si une adresse est en zone inondable au Luxembourg ?": "7579cf4bff17",
-   "Que vérifier autour d'un logement avant de louer ou d'acheter ?": "d422ccd37869"
+   "Que vérifier autour d'un logement avant de louer ou d'acheter ?": "d422ccd37869",
+   "Une adresse hors de la carte du bruit est-elle au calme ?": "746d15473b73"
   },
   "logement_abordable": {
    "corps": "c7141f6ebbd6",
@@ -1091,7 +1143,8 @@
   },
   "impatries": {
    "corps": "6985f477f3a0",
-   "Qu'est-ce que le régime des impatriés ?": "0e41678cc748"
+   "Qu'est-ce que le régime des impatriés ?": "0e41678cc748",
+   "Le régime des impatriés dépend-il de la classe d'impôt ?": "3a12b83a87e9"
   },
   "interets": {
    "corps": "a55731f8cd1d",
@@ -1221,7 +1274,11 @@
    "Mon ado arrive au Luxembourg, dans quelle classe ira-t-il ?": "2d9e9c35e399",
    "Mon enfant est harcelé à l'école, que faire ?": "6885b609161c",
    "Comment se fait l'inscription à l'école ?": "9119da2bfc55",
-   "Quand sont les vacances scolaires ?": "1cf13e247b14"
+   "Quand sont les vacances scolaires ?": "1cf13e247b14",
+   "Mon enfant peut-il aller à l'école dans une autre commune ?": "f587b1221249",
+   "Est-il facile d'avoir une place en école européenne publique ?": "6d5da2f132e0",
+   "Quel lycée choisir pour mon enfant ?": "587ec9e5fbaa",
+   "Je ne comprends pas l'enseignant de mon enfant, qui peut traduire ?": "9239baee56cd"
   },
   "impots_classes": {
    "corps": "b7128ff7443e",
@@ -1231,7 +1288,9 @@
    "Un divorce ou un décès fait-il changer de classe d'impôt immédiatement ?": "4df1fa6d5a40",
    "Pourquoi mon salaire net est-il plus bas que le brut ?": "596ec9b40e37",
    "Qui relève de la classe 1a ?": "ea66ed73e088",
-   "Comment l'impôt est-il prélevé quand on est deux à travailler ?": "3fd2f44393e1"
+   "Comment l'impôt est-il prélevé quand on est deux à travailler ?": "3fd2f44393e1",
+   "Existe-t-il une classe d'impôt 1b ?": "f0448478719d",
+   "Quelle différence entre classe 1 et classe 2 ?": "767dbcca697b"
   },
   "nationalite": {
    "corps": "a863b0f46ea7",
@@ -1272,7 +1331,9 @@
    "Je travaille au Luxembourg et mon conjoint dans notre pays : comment sommes-nous imposés ?": "3223201fc4d1",
    "Combien de cigarettes et d'alcool puis-je rapporter du Luxembourg ?": "70b1a0635364",
    "Je travaille au Luxembourg, puis-je accoucher dans mon pays ?": "54730905ac64",
-   "J'habite en France, en Belgique ou en Allemagne sans être européen : puis-je travailler au Luxembourg ?": "f33965a97f9f"
+   "J'habite en France, en Belgique ou en Allemagne sans être européen : puis-je travailler au Luxembourg ?": "f33965a97f9f",
+   "J'ai un emploi au Luxembourg et un petit travail dans mon pays : quelle sécurité sociale ?": "f58f67853b00",
+   "Qu'est-ce qui coûte moins cher de l'autre côté de la frontière ?": "22d969eceac6"
   },
   "assurance_sante": {
    "corps": "287bd67535c9",
@@ -1286,7 +1347,8 @@
    "Mon enfant a 18 ans, est-il encore assuré avec moi ?": "d8e83b5c88b7",
    "Une séance chez le psy est-elle remboursée ?": "7b8d00ee7ff8",
    "Je suis sans papiers et sans assurance, puis-je me soigner ?": "6fa5ec0f740f",
-   "Une complémentaire santé est-elle utile ?": "49758887f0ab"
+   "Une complémentaire santé est-elle utile ?": "49758887f0ab",
+   "J'habite au Luxembourg mais je travaille dans un pays voisin, où suis-je assuré ?": "0616c154a969"
   },
   "banque": {
    "corps": "018bb76126ed",
@@ -1320,7 +1382,8 @@
    "Puis-je utiliser mon téléphone en conduisant ?": "9a03dc6c211d",
    "Comment passer le permis de conduire, et à quel prix ?": "1a8c31c9addc",
    "Un permis de conduire européen reste-t-il valable ?": "9289e7838520",
-   "Comment contester une amende de la route ?": "5dfefe0d2d28"
+   "Comment contester une amende de la route ?": "5dfefe0d2d28",
+   "Mon permis vient d'un pays hors d'Europe, est-il valable ?": "6d962b7a0af6"
   },
   "probleme_logement": {
    "corps": "9cabe761e72c",
@@ -1334,7 +1397,10 @@
    "Puis-je sous-louer mon logement ou une chambre ?": "392b14c1e516",
    "Le propriétaire refuse de faire des réparations, que faire ?": "e9b3ab9ff4c0",
    "Mon bail arrive à sa fin, dois-je partir ?": "0f0ec96f67ba",
-   "La fumée ou les odeurs de mon voisin me gênent, que faire ?": "55dd83e0ded8"
+   "La fumée ou les odeurs de mon voisin me gênent, que faire ?": "55dd83e0ded8",
+   "On me refuse un logement à cause de mon origine, que faire ?": "ad342ed63ad0",
+   "Les branches de l'arbre du voisin dépassent chez moi, que faire ?": "f5ecbdbbad08",
+   "Mon voisin construit trop près de chez moi, que faire ?": "4faa71c46866"
   },
   "violences": {
    "corps": "c91e3299a1fd",
@@ -1361,7 +1427,8 @@
    "Combien de temps dure le congé parental et combien est-il payé ?": "d6d62858505f",
    "Combien de jours de congé de paternité au Luxembourg ?": "30f394341ad0",
    "Combien dure le congé de maternité ?": "3279dc924d90",
-   "Quand faut-il demander le congé parental à son employeur ?": "57f565109846"
+   "Quand faut-il demander le congé parental à son employeur ?": "57f565109846",
+   "Comment adopter un enfant ?": "5b3ffc077e93"
   },
   "pension": {
    "corps": "49c619c98413",
@@ -1370,7 +1437,9 @@
    "Puis-je travailler en touchant ma pension ?": "5247888c17a6",
    "Combien vais-je toucher de pension ?": "1a38a930a0cc",
    "À quel âge peut-on partir à la retraite au Luxembourg ?": "f0f7c6905760",
-   "J'ai travaillé en France puis au Luxembourg, est-ce que mes années françaises comptent ?": "887309b0dc68"
+   "J'ai travaillé en France puis au Luxembourg, est-ce que mes années françaises comptent ?": "887309b0dc68",
+   "Je vis au Luxembourg avec une pension française, belge ou allemande : où payer l'impôt ?": "ee9c4007276f",
+   "Où voir mon relevé de carrière pour la pension ?": "a6243143db7d"
   },
   "sante_pratique": {
    "corps": "9c3e15276e63",
@@ -1424,7 +1493,8 @@
    "Puis-je louer mon logement sur Airbnb ?": "519da7b270b6",
    "Le syndic de mon immeuble ne fait rien, que faire ?": "15c9afc5aa52",
    "Comment sont partagées les charges de copropriété ?": "f8a2ec963cd6",
-   "La TVA sur un logement neuf est-elle toujours de 3 % ?": "9d4da8b3db72"
+   "La TVA sur un logement neuf est-elle toujours de 3 % ?": "9d4da8b3db72",
+   "Acheter un logement à deux sans être mariés, à quoi faire attention ?": "eee0763d1109"
   },
   "vehicule": {
    "corps": "f6cb06fe922b",
@@ -1434,7 +1504,9 @@
    "L'État aide-t-il à louer une voiture électrique ?": "6ab65d0be433",
    "Faut-il repasser le contrôle technique en arrivant au Luxembourg ?": "4ef71a3dd625",
    "Faut-il une vignette pour rouler en Allemagne ?": "91fa05d90930",
-   "Ma vieille voiture part à la casse, que faire ?": "a51c99244f7d"
+   "Ma vieille voiture part à la casse, que faire ?": "a51c99244f7d",
+   "La carte grise n'est pas au nom du vendeur, est-ce bloquant ?": "edff403545be",
+   "Comment s'immatricule un véhicule importé ?": "b0a88f786dc4"
   },
   "demenager": {
    "corps": "abb2cdcfee58",
@@ -1487,7 +1559,8 @@
    "Change-t-on de nom après le mariage ?": "d001f1821342",
    "Peut-on se marier seulement à l'église ?": "9940f2063e44",
    "Combien de temps à l'avance faut-il déposer un dossier de mariage à la commune ?": "580338fb678c",
-   "On vient de se pacser, est-ce qu'on passe tout de suite en classe 2 ?": "c336770f67b5"
+   "On vient de se pacser, est-ce qu'on passe tout de suite en classe 2 ?": "c336770f67b5",
+   "Mon PACS français ou ma cohabitation légale belge est-il reconnu au Luxembourg ?": "e9753d0929bd"
   },
   "emploi": {
    "corps": "8a7fa8a01ee4",
@@ -1513,7 +1586,8 @@
    "Qui aide à payer un enterrement ?": "f02728cfd78c",
    "Mes enfants paieront-ils un impôt sur mon héritage ?": "e74f48212ffe",
    "Comment faire un testament ?": "ac059e4bb53c",
-   "Une donation, combien ça coûte et qui s'en occupe ?": "f0ebe9d35389"
+   "Une donation, combien ça coûte et qui s'en occupe ?": "f0ebe9d35389",
+   "Combien coûte une donation de sa maison à ses enfants ?": "61a2a7243fa6"
   },
   "handicap": {
    "corps": "b4e74b802751",
@@ -1521,7 +1595,8 @@
    "La maison de retraite est trop chère, existe-t-il une aide ?": "27d02ce0f35c",
    "Comment obtenir une carte d'invalidité ?": "c92a372707d7",
    "Comment demander l'assurance dépendance ?": "59f9c651a17d",
-   "Mon enfant a un handicap, quelle aide financière ?": "2e638d16d300"
+   "Mon enfant a un handicap, quelle aide financière ?": "2e638d16d300",
+   "Comment mettre un parent sous tutelle ?": "6c61489c5357"
   },
   "langues": {
    "corps": "6ca2027f382b",
@@ -1532,7 +1607,10 @@
    "Comment rencontrer du monde au Luxembourg ?": "530ebbf162f1",
    "Où prendre des cours de français ou d'allemand ?": "b77244464e33",
    "Le luxembourgeois est-il nécessaire pour travailler ?": "223215c46192",
-   "Existe-t-il des cours de luxembourgeois en groupe à Luxembourg-Ville ?": "732442ef2a15"
+   "Existe-t-il des cours de luxembourgeois en groupe à Luxembourg-Ville ?": "732442ef2a15",
+   "Qu'est-ce que le Biergerpakt, et à quoi me sert-il ?": "fcac85a9c209",
+   "Comment créer une association ?": "41ea99d1eba8",
+   "Pompier volontaire : quelles conditions ?": "95b331f9fd2d"
   },
   "vote": {
    "corps": "b0d23785a33a",
@@ -1563,7 +1641,8 @@
    "Combien d'alcool peut-on boire avant de conduire ?": "d6f3b412f55e",
    "Comment résilier mon assurance auto ou habitation ?": "c603015fd008",
    "Quand faut-il changer ses pneus ?": "f7f8f907373c",
-   "Faut-il un relevé d'information pour assurer sa voiture au Luxembourg ?": "498d4814c276"
+   "Faut-il un relevé d'information pour assurer sa voiture au Luxembourg ?": "498d4814c276",
+   "J'ai conduit la voiture d'un proche sans être inscrit au contrat, est-ce que ça compte ?": "f0a2fee88d04"
   },
   "quitter": {
    "corps": "77c00c9ee5be",
@@ -1622,7 +1701,8 @@
   "lire_adresse": {
    "corps": "932a0c40dbf2",
    "Comment savoir si une adresse est en zone inondable au Luxembourg ?": "7579cf4bff17",
-   "Que vérifier autour d'un logement avant de louer ou d'acheter ?": "d422ccd37869"
+   "Que vérifier autour d'un logement avant de louer ou d'acheter ?": "d422ccd37869",
+   "Une adresse hors de la carte du bruit est-elle au calme ?": "746d15473b73"
   },
   "logement_abordable": {
    "corps": "c7141f6ebbd6",
@@ -1635,7 +1715,8 @@
   },
   "impatries": {
    "corps": "6985f477f3a0",
-   "Qu'est-ce que le régime des impatriés ?": "0e41678cc748"
+   "Qu'est-ce que le régime des impatriés ?": "0e41678cc748",
+   "Le régime des impatriés dépend-il de la classe d'impôt ?": "3a12b83a87e9"
   },
   "interets": {
    "corps": "a55731f8cd1d",
@@ -1771,7 +1852,10 @@
    "Mon enfant est harcelé à l'école, que faire ?": "6885b609161c",
    "Comment se fait l'inscription à l'école ?": "9119da2bfc55",
    "Quand sont les vacances scolaires ?": "1cf13e247b14",
-   "Quelle école choisir : publique, européenne ou privée ?": "03149b07aca2"
+   "Quelle école choisir : publique, européenne ou privée ?": "03149b07aca2",
+   "Mon enfant peut-il aller à l'école dans une autre commune ?": "f587b1221249",
+   "Est-il facile d'avoir une place en école européenne publique ?": "6d5da2f132e0",
+   "Quel lycée choisir pour mon enfant ?": "587ec9e5fbaa"
   },
   "impots_classes": {
    "corps": "b7128ff7443e",
@@ -1781,7 +1865,9 @@
    "Un divorce ou un décès fait-il changer de classe d'impôt immédiatement ?": "4df1fa6d5a40",
    "Pourquoi mon salaire net est-il plus bas que le brut ?": "596ec9b40e37",
    "Qui relève de la classe 1a ?": "ea66ed73e088",
-   "Comment l'impôt est-il prélevé quand on est deux à travailler ?": "3fd2f44393e1"
+   "Comment l'impôt est-il prélevé quand on est deux à travailler ?": "3fd2f44393e1",
+   "Existe-t-il une classe d'impôt 1b ?": "f0448478719d",
+   "Quelle différence entre classe 1 et classe 2 ?": "767dbcca697b"
   },
   "vehicule": {
    "corps": "f6cb06fe922b",
@@ -1791,7 +1877,9 @@
    "L'État aide-t-il à louer une voiture électrique ?": "6ab65d0be433",
    "Faut-il repasser le contrôle technique en arrivant au Luxembourg ?": "4ef71a3dd625",
    "Faut-il une vignette pour rouler en Allemagne ?": "91fa05d90930",
-   "Ma vieille voiture part à la casse, que faire ?": "a51c99244f7d"
+   "Ma vieille voiture part à la casse, que faire ?": "a51c99244f7d",
+   "La carte grise n'est pas au nom du vendeur, est-ce bloquant ?": "edff403545be",
+   "Comment s'immatricule un véhicule importé ?": "b0a88f786dc4"
   },
   "permis": {
    "corps": "3964c9b3c54c",
@@ -1841,7 +1929,9 @@
    "Puis-je changer d'employeur avec un titre de séjour ?": "327f6ca10b5f",
    "Qu'est-ce que la carte bleue européenne ?": "6d01e3d39398",
    "Peut-on immigrer au Luxembourg sans contrat de travail ?": "3d7c72babda4",
-   "Quels examens médicaux pour obtenir mon titre de séjour ?": "0b1d3465943c"
+   "Quels examens médicaux pour obtenir mon titre de séjour ?": "0b1d3465943c",
+   "Je viens d'Ukraine, comment être protégé au Luxembourg ?": "664360fc4dfb",
+   "Après cinq ans ici, comment obtenir un titre de séjour de longue durée ?": "24e6e42ce4b4"
   },
   "frontalier": {
    "corps": "be9038450d3c",
@@ -1856,7 +1946,8 @@
    "Je travaille au Luxembourg et mon conjoint dans notre pays : comment sommes-nous imposés ?": "3223201fc4d1",
    "Combien de cigarettes et d'alcool puis-je rapporter du Luxembourg ?": "70b1a0635364",
    "Je travaille au Luxembourg, puis-je accoucher dans mon pays ?": "54730905ac64",
-   "J'habite en France, en Belgique ou en Allemagne sans être européen : puis-je travailler au Luxembourg ?": "f33965a97f9f"
+   "J'habite en France, en Belgique ou en Allemagne sans être européen : puis-je travailler au Luxembourg ?": "f33965a97f9f",
+   "Qu'est-ce qui coûte moins cher de l'autre côté de la frontière ?": "22d969eceac6"
   },
   "maladie": {
    "corps": "d1f9901755e6",
@@ -1887,7 +1978,8 @@
    "Combien de temps dure le congé parental et combien est-il payé ?": "d6d62858505f",
    "Combien de jours de congé de paternité au Luxembourg ?": "30f394341ad0",
    "Combien dure le congé de maternité ?": "3279dc924d90",
-   "Quand faut-il demander le congé parental à son employeur ?": "57f565109846"
+   "Quand faut-il demander le congé parental à son employeur ?": "57f565109846",
+   "Comment adopter un enfant ?": "5b3ffc077e93"
   },
   "choisir_commune": {
    "corps": "681b8f746416",
@@ -1928,7 +2020,9 @@
    "Puis-je travailler en touchant ma pension ?": "5247888c17a6",
    "Combien vais-je toucher de pension ?": "1a38a930a0cc",
    "À quel âge peut-on partir à la retraite au Luxembourg ?": "f0f7c6905760",
-   "J'ai travaillé en France puis au Luxembourg, est-ce que mes années françaises comptent ?": "887309b0dc68"
+   "J'ai travaillé en France puis au Luxembourg, est-ce que mes années françaises comptent ?": "887309b0dc68",
+   "Je vis au Luxembourg avec une pension française, belge ou allemande : où payer l'impôt ?": "ee9c4007276f",
+   "Où voir mon relevé de carrière pour la pension ?": "a6243143db7d"
   },
   "deductions": {
    "corps": "9fb149ce3cf6",
@@ -1971,7 +2065,9 @@
    "Puis-je sous-louer mon logement ou une chambre ?": "392b14c1e516",
    "Le propriétaire refuse de faire des réparations, que faire ?": "e9b3ab9ff4c0",
    "Mon bail arrive à sa fin, dois-je partir ?": "0f0ec96f67ba",
-   "La fumée ou les odeurs de mon voisin me gênent, que faire ?": "55dd83e0ded8"
+   "La fumée ou les odeurs de mon voisin me gênent, que faire ?": "55dd83e0ded8",
+   "Les branches de l'arbre du voisin dépassent chez moi, que faire ?": "f5ecbdbbad08",
+   "Mon voisin construit trop près de chez moi, que faire ?": "4faa71c46866"
   },
   "emploi": {
    "corps": "8a7fa8a01ee4",
@@ -2006,7 +2102,8 @@
    "Mon enfant a 18 ans, est-il encore assuré avec moi ?": "d8e83b5c88b7",
    "Une séance chez le psy est-elle remboursée ?": "7b8d00ee7ff8",
    "Je suis sans papiers et sans assurance, puis-je me soigner ?": "6fa5ec0f740f",
-   "Une complémentaire santé est-elle utile ?": "49758887f0ab"
+   "Une complémentaire santé est-elle utile ?": "49758887f0ab",
+   "J'habite au Luxembourg mais je travaille dans un pays voisin, où suis-je assuré ?": "0616c154a969"
   },
   "achat": {
    "corps": "64be16e8e6a0",
@@ -2069,7 +2166,8 @@
    "Change-t-on de nom après le mariage ?": "d001f1821342",
    "Peut-on se marier seulement à l'église ?": "9940f2063e44",
    "Combien de temps à l'avance faut-il déposer un dossier de mariage à la commune ?": "580338fb678c",
-   "On vient de se pacser, est-ce qu'on passe tout de suite en classe 2 ?": "c336770f67b5"
+   "On vient de se pacser, est-ce qu'on passe tout de suite en classe 2 ?": "c336770f67b5",
+   "Mon PACS français ou ma cohabitation légale belge est-il reconnu au Luxembourg ?": "e9753d0929bd"
   },
   "separation": {
    "corps": "48a27db631b6",
@@ -2083,7 +2181,8 @@
    "Qui aide à payer un enterrement ?": "f02728cfd78c",
    "Mes enfants paieront-ils un impôt sur mon héritage ?": "e74f48212ffe",
    "Comment faire un testament ?": "ac059e4bb53c",
-   "Une donation, combien ça coûte et qui s'en occupe ?": "f0ebe9d35389"
+   "Une donation, combien ça coûte et qui s'en occupe ?": "f0ebe9d35389",
+   "Combien coûte une donation de sa maison à ses enfants ?": "61a2a7243fa6"
   },
   "handicap": {
    "corps": "b4e74b802751",
@@ -2091,7 +2190,8 @@
    "La maison de retraite est trop chère, existe-t-il une aide ?": "27d02ce0f35c",
    "Comment obtenir une carte d'invalidité ?": "c92a372707d7",
    "Comment demander l'assurance dépendance ?": "59f9c651a17d",
-   "Mon enfant a un handicap, quelle aide financière ?": "2e638d16d300"
+   "Mon enfant a un handicap, quelle aide financière ?": "2e638d16d300",
+   "Comment mettre un parent sous tutelle ?": "6c61489c5357"
   },
   "langues": {
    "corps": "6ca2027f382b",
@@ -2102,7 +2202,10 @@
    "Comment rencontrer du monde au Luxembourg ?": "530ebbf162f1",
    "Où prendre des cours de français ou d'allemand ?": "b77244464e33",
    "Le luxembourgeois est-il nécessaire pour travailler ?": "223215c46192",
-   "Existe-t-il des cours de luxembourgeois en groupe à Luxembourg-Ville ?": "732442ef2a15"
+   "Existe-t-il des cours de luxembourgeois en groupe à Luxembourg-Ville ?": "732442ef2a15",
+   "Qu'est-ce que le Biergerpakt, et à quoi me sert-il ?": "fcac85a9c209",
+   "Comment créer une association ?": "41ea99d1eba8",
+   "Pompier volontaire : quelles conditions ?": "95b331f9fd2d"
   },
   "vote": {
    "corps": "b0d23785a33a",
@@ -2133,7 +2236,8 @@
    "Combien d'alcool peut-on boire avant de conduire ?": "d6f3b412f55e",
    "Comment résilier mon assurance auto ou habitation ?": "c603015fd008",
    "Quand faut-il changer ses pneus ?": "f7f8f907373c",
-   "Faut-il un relevé d'information pour assurer sa voiture au Luxembourg ?": "498d4814c276"
+   "Faut-il un relevé d'information pour assurer sa voiture au Luxembourg ?": "498d4814c276",
+   "J'ai conduit la voiture d'un proche sans être inscrit au contrat, est-ce que ça compte ?": "f0a2fee88d04"
   },
   "quitter": {
    "corps": "77c00c9ee5be",
@@ -2188,7 +2292,8 @@
   "lire_adresse": {
    "corps": "932a0c40dbf2",
    "Comment savoir si une adresse est en zone inondable au Luxembourg ?": "7579cf4bff17",
-   "Que vérifier autour d'un logement avant de louer ou d'acheter ?": "d422ccd37869"
+   "Que vérifier autour d'un logement avant de louer ou d'acheter ?": "d422ccd37869",
+   "Une adresse hors de la carte du bruit est-elle au calme ?": "746d15473b73"
   },
   "logement_abordable": {
    "corps": "c7141f6ebbd6",
@@ -2201,7 +2306,8 @@
   },
   "impatries": {
    "corps": "6985f477f3a0",
-   "Qu'est-ce que le régime des impatriés ?": "0e41678cc748"
+   "Qu'est-ce que le régime des impatriés ?": "0e41678cc748",
+   "Le régime des impatriés dépend-il de la classe d'impôt ?": "3a12b83a87e9"
   },
   "interets": {
    "corps": "a55731f8cd1d",
