@@ -5,6 +5,9 @@
 "use strict";
 module.exports = {
   en: {
+    "I have no fixed home, can I get an official address?": ["Homeless, official address"],
+    "My husband or wife has died, am I entitled to a pension?": ["Widow's pension"],
+    "My boss shouts at me or humiliates me, is it harassment?": ["My boss yells at me"],
     "How do I legally recognise my child if we are not married?": ["Recognise my child, unmarried"],
     "I cannot pay my electricity bill, can they cut off my power?": ["They will cut off my electricity"],
     "Broken lock, window or fridge in my rented home: who pays?": ["My fridge broke, I am a tenant"],
@@ -95,6 +98,9 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "Não tenho casa fixa, posso ter uma morada oficial?": ["Sem-abrigo, morada oficial"],
+    "Há autocarros à noite para voltar para casa?": ["Autocarro noturno"],
+    "O meu marido ou a minha mulher morreu, tenho direito a uma pensão?": ["Pensão de viúva"],
     "Quanto tempo dura o subsídio de desemprego?": ["Quantos meses de desemprego"],
     "Não consigo pagar a eletricidade, podem cortar-me a luz?": ["Vão cortar-me a luz"],
     "Fechadura, vidro ou frigorífico avariado na casa arrendada: quem paga?": ["O frigorífico avariou, sou inquilino"],
@@ -184,6 +190,8 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche"]
   },
   de: {
+    "Ich habe keinen festen Wohnsitz. Kann ich eine offizielle Adresse bekommen?": ["Obdachlos, Adresse"],
+    "Mein Ehepartner ist gestorben. Habe ich Anspruch auf eine Rente?": ["Witwenrente beantragen"],
     "Ich wohne in Frankreich: Muss ich mein Luxemburger Gehalt dort angeben?": ["Gehalt in Frankreich angeben"],
     "Wie lange bekommt man Arbeitslosengeld?": ["Wie viele Monate Arbeitslosengeld"],
     "Wie erkenne ich mein Kind an, wenn wir nicht verheiratet sind?": ["Vaterschaft anerkennen, unverheiratet"],
@@ -286,6 +294,9 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Non ho una casa fissa, posso avere un indirizzo ufficiale?": ["Senza casa, indirizzo ufficiale"],
+    "Mio marito o mia moglie è morto, ho diritto a una pensione?": ["Pensione di reversibilità"],
+    "Sono pagato sotto il salario minimo, che fare?": ["Pagato meno del minimo"],
     "Quanto dura la disoccupazione?": ["Quanti mesi di disoccupazione"],
     "Non riesco a pagare l'elettricità, possono staccarmi la corrente?": ["Mi staccano la luce"],
     "Serratura, vetro o frigo rotto nella casa in affitto: chi paga?": ["Il frigo è rotto, sono in affitto"],
@@ -372,6 +383,8 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido"]
   },
   es: {
+    "No tengo domicilio fijo, ¿puedo tener una dirección oficial?": ["Sin hogar, dirección oficial"],
+    "Mi marido o mi mujer ha muerto, ¿tengo derecho a una pensión?": ["Pensión de viudedad"],
     "¿Cuánto dura el paro?": ["Cuántos meses de paro"],
     "No puedo pagar la electricidad, ¿me pueden cortar la luz?": ["Me van a cortar la luz"],
     "Cerradura, cristal o nevera rota en el piso de alquiler: ¿quién paga?": ["Se rompió la nevera, soy inquilino"],
