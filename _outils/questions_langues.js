@@ -8,7 +8,7 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
-    "Can I see a specialist directly?": null, "How much notice must I give to leave my flat?": "bail|probleme_logement", "What is the 705 sticker?": "vehicule", "Can my landlord come in without telling me?": "probleme_logement", "Is Good Friday a public holiday?": "conges", "How do I resign?": "contrat_travail", "When do I get my first salary?": "contrat_travail|impots_classes", "My boss does not pay me": "probleme_travail",
+    "Can I see a specialist directly?": "sante_pratique", "When is the tax return due?": "declaration_impot", "How much deposit do I need to buy a house?": "achat", "How do I declare my cleaning lady?": "deductions", "Which pharmacy is open tonight?": "sante_pratique", "How much notice must I give to leave my flat?": "bail|probleme_logement", "What is the 705 sticker?": "vehicule", "Can my landlord come in without telling me?": "probleme_logement", "Is Good Friday a public holiday?": "conges", "How do I resign?": "contrat_travail", "When do I get my first salary?": "contrat_travail|impots_classes", "My boss does not pay me": "probleme_travail",
     "How do I register my car?": "vehicule", "What do I have to do when I arrive in Luxembourg?": "arrivee", "How many days of holiday do I get?": "conges",
     "My landlord won't give my deposit back": "bail", "Can my boss fire me while I am sick?": "maladie", "How long is parental leave?": "conge_parental",
     "I lost my job, how much benefit will I get?": "chomage", "How do I find a flat?": "recherche_logement", "Is the bus free?": "transport",
