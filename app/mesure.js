@@ -10,13 +10,14 @@
   if (!ID || location.protocol === "file:") return;
   // La page d'aide aux victimes de violences n'est jamais mesurée, même après un accord,
   // dans aucune langue : _outils/pages.js refuse une traduction absente de cette liste.
-  if (/\/(violences|violence-help|violencia|gewalt-hilfe|violenza)\.html$/.test(location.pathname)) return;
+  if (/\/(violences|violence-help|violencia|violencia-ayuda|gewalt-hilfe|violenza)\.html$/.test(location.pathname)) return;
   var MOTS = {
     fr: ["Ce site utilise des cookies.", "Détails", "Refuser", "Accepter", "Si vous acceptez, Google Analytics compte les visites. Ce que vous remplissez, comme votre salaire ou votre commune, reste sur votre appareil dans tous les cas, pour ne pas avoir à le saisir de nouveau. Vous pouvez l'effacer dans les réglages, « Mes données »."],
     en: ["This site uses cookies.", "Details", "Decline", "Accept", "If you accept, Google Analytics counts visits. What you enter, such as your salary or your commune, is kept on your device either way, so you do not have to fill it in again. You can erase it in the settings, under “Mes données”."],
     pt: ["Este site usa cookies.", "Detalhes", "Recusar", "Aceitar", "Se aceitar, o Google Analytics conta as visitas. O que preenche, como o seu salário ou o seu município, fica sempre no seu aparelho, para não ter de o escrever outra vez. Pode apagá-lo nas definições, em « Mes données »."],
     de: ["Diese Website verwendet Cookies.", "Details", "Ablehnen", "Annehmen", "Wenn Sie annehmen, zählt Google Analytics die Besuche. Was Sie eingeben, etwa Ihr Gehalt oder Ihre Gemeinde, bleibt in jedem Fall auf Ihrem Gerät, damit Sie es nicht noch einmal eingeben müssen. Löschen können Sie es in den Einstellungen unter « Mes données »."],
-    it: ["Questo sito usa i cookie.", "Dettagli", "Rifiuta", "Accetta", "Se accetta, Google Analytics conta le visite. Quello che inserisce, come lo stipendio o il comune, resta in ogni caso sul Suo dispositivo, per non doverlo scrivere di nuovo. Può cancellarlo nelle impostazioni, in « Mes données »."]
+    it: ["Questo sito usa i cookie.", "Dettagli", "Rifiuta", "Accetta", "Se accetta, Google Analytics conta le visite. Quello che inserisce, come lo stipendio o il comune, resta in ogni caso sul Suo dispositivo, per non doverlo scrivere di nuovo. Può cancellarlo nelle impostazioni, in « Mes données »."],
+    es: ["Este sitio usa cookies.", "Detalles", "Rechazar", "Aceptar", "Si acepta, Google Analytics cuenta las visitas. Lo que usted escribe, como su salario o su municipio, se queda siempre en su dispositivo, para no tener que escribirlo otra vez. Puede borrarlo en los ajustes, en « Mes données »."]
   };
   var charge = false, bandeau = null, retour = null;
 

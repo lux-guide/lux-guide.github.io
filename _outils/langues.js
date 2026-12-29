@@ -1,11 +1,13 @@
-// Les mots de l'habillage, langue par langue, pour les fiches traduites (en/, pt/, de/, it/).
+// Les mots de l'habillage, langue par langue, pour les fiches traduites (en/, pt/, de/, it/, es/).
 // Le texte des fiches est dans traductions_<langue>.js. Pour ajouter une langue : une entrée
 // ici, un fichier de traductions, puis son nom dans LANGUES (app/entete.js).
 //
 // L'ordre suit la population : au 1er janvier 2026, 88 300 Portugais, 25 500 Italiens et
-// 12 100 Allemands vivent au Luxembourg (STATEC, page lue le 28 décembre 2026).
+// 12 100 Allemands vivent au Luxembourg (STATEC, page lue le 28 décembre 2026). L'espagnol
+// ensuite : 951 Espagnols arrivés en 2024, cinquième nationalité parmi les arrivées (STATEC,
+// « La population en chiffres 2025 », lu le 29 décembre 2026).
 "use strict";
-var PETIT = { fr: "Français", en: "English", pt: "Português", de: "Deutsch", it: "Italiano" };
+var PETIT = { fr: "Français", en: "English", pt: "Português", de: "Deutsch", it: "Italiano", es: "Español" };
 module.exports = {
   NOMS: PETIT,
   en: {
@@ -67,5 +69,20 @@ module.exports = {
       chapo: function (n) { return n + " guide pratiche: cosa fare, in che ordine ed entro quando. Ognuna riassume in italiano pagine ufficiali scritte in un'altra lingua e ne indica il link."; },
       outils: "Strumenti utili", outilsChapo: "I primi due sono in italiano. Gli altri aprono il sito in francese, ma sono soprattutto numeri e mappe." },
     liens: [["Dal lordo al netto", "Quanto resta al mese, da 3.000 a 12.000 € lordi, per classe d'imposta"], ["Affitti e tempi di viaggio", "I cento comuni in una tabella ordinabile"], ["Trovare il mio comune", "Il budget, il lavoro, ciò che conta per Lei: i comuni in classifica"], ["Mappe", "Affitti, prezzi, scuole e popolazione, comune per comune"]]
+  },
+  es: {
+    locale: "es_ES", marque: ["Vivir", "en Luxemburgo"], toutes: "Todas las guías", accueilAria: "Vivir en Luxemburgo, todas las guías en español", menu: "Principal", choix: "Idioma", fil: "Ruta",
+    mois: ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"], date: function (j, m, a) { return j + " de " + m + " de " + a; }, lue: "leída el",
+    demande: ["Haga su pregunta", "Por ejemplo: ¿cómo matriculo mi coche?", "Preguntar"],
+    questions: ["Pregunta frecuente", "Preguntas frecuentes"], cle: "Lo esencial", sources: "Fuentes oficiales", suite: "Leer después", outils: "Herramientas útiles",
+    resume: "Esta página es nuestro resumen en español. Las páginas oficiales están en otro idioma, indicado después de cada enlace: solo ellas tienen valor oficial.",
+    source: { fr: "en francés", de: "en alemán", en: "en inglés" },
+    pied: "Guía independiente, sin relación con el Estado luxemburgués. Solo tienen valor oficial las páginas citadas como fuentes.", piedToutes: "Todas las guías en español",
+    index: { h1: "Vivir en Luxemburgo", ariane: "Guías en español",
+      titre: function (n) { return "Vivir en Luxemburgo: " + n + " guías prácticas en español"; },
+      desc: function (n) { return "Declarar la llegada, seguridad social, buscar vivienda, trabajo e impuestos: " + n + " guías prácticas en español, con las fuentes oficiales de Luxemburgo."; },
+      chapo: function (n) { return n + " guías prácticas: qué hacer, en qué orden y hasta cuándo. Cada una resume en español páginas oficiales escritas en otro idioma y da el enlace."; },
+      outils: "Herramientas útiles", outilsChapo: "Las dos primeras están en español. Las otras abren el sitio en francés, pero son sobre todo cifras y mapas." },
+    liens: [["Del salario bruto al neto", "Lo que queda al mes, de 3.000 a 12.000 € brutos, por clase de impuesto"], ["Alquileres y tiempos de viaje", "Los cien municipios en una tabla que se puede ordenar"], ["Encontrar mi municipio", "Su presupuesto, su trabajo, lo que le importa: los municipios clasificados"], ["Mapas", "Alquileres, precios, escuelas y población, municipio a municipio"]]
   }
 };

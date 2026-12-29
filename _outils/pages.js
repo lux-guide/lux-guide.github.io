@@ -31,7 +31,7 @@ var KB = w.KB;
 // ---------- Les traductions ----------
 // TRAD[langue][fiche]. L'anglais traduit toutes les questions d'une fiche ; les autres
 // langues sont des résumés : le corps en entier, et les questions qui comptent le plus.
-var LG = require("./langues.js"), MOTS_LANGUES = require("./mots_langues.js"), TRAD = {}, LANGUES = ["en", "pt", "de", "it"];
+var LG = require("./langues.js"), MOTS_LANGUES = require("./mots_langues.js"), TRAD = {}, LANGUES = ["en", "pt", "de", "it", "es"];
 LANGUES.forEach(function (l) { TRAD[l] = require("./traductions_" + l + ".js"); });
 var EN = TRAD.en, EMPREINTES = "_outils/empreintes_langues.json", RELUES = JSON.parse(lire(EMPREINTES));
 function court(x) { return require("crypto").createHash("sha1").update(JSON.stringify(x)).digest("hex").slice(0, 12); }
@@ -59,7 +59,7 @@ if (process.argv.indexOf("--empreintes") !== -1) {
 // node _outils/pages.js --relu pt arrivee : le portugais de la fiche a été relu sur le français.
 if (process.argv.indexOf("--relu") !== -1) {
   var k = process.argv.indexOf("--relu"), la = process.argv[k + 1], ids = process.argv.slice(k + 2);
-  if (!TRAD[la] || la === "en" || !ids.length) throw new Error("Usage : --relu <pt|de|it> <fiche> [<fiche>...]");
+  if (!TRAD[la] || la === "en" || !ids.length) throw new Error("Usage : --relu <pt|de|it|es> <fiche> [<fiche>...]");
   RELUES[la] = RELUES[la] || {};
   ids.forEach(function (id) { RELUES[la][id] = empreintesResume(la, id); });
   fs.writeFileSync(path.join(RACINE, EMPREINTES), JSON.stringify(RELUES, null, 1) + "\n");
@@ -494,7 +494,7 @@ function salaireTrad(l) {
   return pageOutil(l, "salaire", X.titre(an), X.desc(an, net5), h.join(""));
 }
 function communesTrad(l) {
-  var X = OUTILS_LANGUES[l].communes, rangs = rangsCommunes(), publies = rangs.filter(function (x) { return x.v[0] != null; }).length;
+  var X = OUTILS_LANGUES[l].communes, lieu = TRAD[l].choisir_commune || TRAD[l].recherche_logement, rangs = rangsCommunes(), publies = rangs.filter(function (x) { return x.v[0] != null; }).length;
   var s = w.TRAJET.source(), m = s.match(/(gtfs-[\d-]+\.zip).*?(\d\d)\/(\d\d)\/(\d{4})/);
   if (!m) throw new Error("Source des trajets illisible : " + s);
   var h = debutOutil(l, X.h1, "../communes/loyers-et-trajets.html") + '<p class="lead">' + X.chapo + "</p>\n" +
@@ -506,7 +506,7 @@ function communesTrad(l) {
       return n == null ? '<td class="num vide">' + X.non[i < 3 ? 0 : 1] + "</td>" : '<td class="num" data-v="' + n + '">' + (i < 3 ? eurL(l, n) : w.TRAJET.duree(n)) + "</td>";
     }).join("") + "</tr>"; }).join("\n") +
     "\n</tbody></table></div>\n<h2>" + X.lire + "</h2>\n<ul>" + X.notes(publies).map(function (t) { return "<li>" + t + "</li>"; }).join("") + '</ul>\n<p class="hint">' + X.source(m[1], LG[l].date(+m[2], LG[l].mois[+m[3] - 1], m[4])) + "</p>\n" +
-    '<p><a href="' + TRAD[l].choisir_commune.fichier + '.html"><b>' + esc(TRAD[l].choisir_commune.titre) + "</b></a></p>\n</main>\n" + '<script src="../communes/tri.js?v=1"></script>\n' + '<script src="../app/filtre.js?v=1"></script>\n';
+    '<p><a href="' + lieu.fichier + '.html"><b>' + esc(lieu.titre) + "</b></a></p>\n</main>\n" + '<script src="../communes/tri.js?v=1"></script>\n' + '<script src="../app/filtre.js?v=1"></script>\n';
   return pageOutil(l, "communes", X.titre, X.desc, h);
 }
 // Les questions des fiches traduites. En tête, la première traduite de chaque thème des forums.

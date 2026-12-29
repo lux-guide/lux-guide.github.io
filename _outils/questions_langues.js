@@ -1,4 +1,4 @@
-// De vraies questions en anglais, portugais, allemand et italien : la langue est-elle
+// De vraies questions en anglais, portugais, allemand, italien et espagnol : la langue est-elle
 // reconnue, et la bonne fiche s'ouvre-t-elle ? « null » : le guide doit dire qu'il ne
 // sait pas. Puis toutes les questions françaises : aucune ne doit passer pour étrangère.
 //   node _outils/questions_langues.js
@@ -51,6 +51,14 @@ var ATTENDU = {
     "Come apro un conto in banca?": "banque", "Quando posso andare in pensione?": "pension", "Mio marito mi picchia": "violences", "Come iscrivo mio figlio a scuola?": "ecole", "Quanto costa l'asilo nido?": "garde",
     "C'è la muffa in casa, chi paga?": "probleme_logement", "Non riesco a pagare l'affitto": "coup_dur", "Ho diritto agli assegni familiari?": "allocations", "Quale farmacia è aperta di notte?": "sante_pratique",
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
+  },
+  es: {
+    "¿Qué tengo que hacer al llegar a Luxemburgo?": "arrivee", "¿Cómo matriculo mi coche?": "vehicule", "como busco piso en luxemburgo": "recherche_logement", "el casero no me devuelve la fianza": "bail", "me suben el alquiler": "bail",
+    "me han despedido": "chomage|contrat_travail", "he perdido el trabajo, cuanto cobro de paro": "chomage", "mi jefe no me paga": "contrat_travail", "quiero dimitir": "contrat_travail", "¿Es válido mi carnet de conducir español?": "permis",
+    "mi permiso de conducir es de Colombia": "permis", "¿Cómo abro una cuenta en el banco?": "banque", "¿Cuántos días de vacaciones tengo?": "conges", "¿Cuáles son los festivos?": "conges", "necesito un médico": "sante_pratique",
+    "¿Dónde hay una farmacia abierta por la noche?": "sante_pratique", "¿Cómo inscribo a mi hijo en el colegio?": "ecole", "mi hijo no habla francés": "ecole", "¿Qué clase de impuesto tengo si estoy casado?": "impots_classes", "¿Cuántos impuestos voy a pagar?": "impots_classes",
+    "¿Qué ayudas hay para los hijos?": "allocations", "vamos a tener un bebé, ¿qué ayudas hay?": "allocations", "mi marido me pega": "violences", "¿Cuánto cobro neto con 4000 brutos?": "salaire", "¿Cuál es el municipio más barato para alquilar?": "communes",
+    "¿Cómo pago una multa de radar?": "permis", "¿Dónde puedo comprar un loro?": null, "¿Cuál es la mejor pizzería?": null
   }
 };
 var total = 0, bons = 0;
@@ -68,5 +76,5 @@ Object.keys(ATTENDU).forEach(function (l) {
 var fr = (fs.readFileSync(path.join(__dirname, "questions.js"), "utf8").match(/^  "(?:[^"\\]|\\.)*"/gm) || []).map(function (x) { return JSON.parse(x.trim()); });
 var perdues = fr.filter(function (q) { return L.detecter(q); });
 perdues.forEach(function (q) { console.log("fr « " + q + " » : prise pour " + L.detecter(q)); });
-console.log(bons + "/" + total + " questions en quatre langues, " + (fr.length - perdues.length) + "/" + fr.length + " questions françaises reconnues.");
+console.log(bons + "/" + total + " questions en cinq langues, " + (fr.length - perdues.length) + "/" + fr.length + " questions françaises reconnues.");
 process.exit(bons === total && !perdues.length ? 0 : 1);
