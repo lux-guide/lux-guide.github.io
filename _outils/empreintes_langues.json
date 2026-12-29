@@ -188,6 +188,11 @@
    "J'ai signé un compromis de vente, puis-je changer d'avis ?": "4cfb2859c9ce",
    "Existe-t-il une prime de l'État pour acheter son logement ?": "d21f5bd41dba",
    "Acheter un logement à deux sans être mariés, à quoi faire attention ?": "eee0763d1109"
+  },
+  "vehicule": {
+   "corps": "f6cb06fe922b",
+   "Dans quel délai immatriculer un véhicule qu'on amène avec soi ?": "f08e4f5849fd",
+   "Comment vendre ma voiture au Luxembourg ?": "2225ed0233c1"
   }
  },
  "de": {
@@ -372,6 +377,12 @@
    "J'ai signé un compromis de vente, puis-je changer d'avis ?": "4cfb2859c9ce",
    "Quel impôt quand je vends ma maison ou mon appartement ?": "32d43c12ad7e",
    "Puis-je rembourser mon prêt immobilier plus tôt ?": "6585c14fa075"
+  },
+  "vehicule": {
+   "corps": "f6cb06fe922b",
+   "Dans quel délai immatriculer un véhicule qu'on amène avec soi ?": "f08e4f5849fd",
+   "Faut-il repasser le contrôle technique en arrivant au Luxembourg ?": "4ef71a3dd625",
+   "Comment vendre ma voiture au Luxembourg ?": "2225ed0233c1"
   }
  },
  "it": {
@@ -551,6 +562,11 @@
    "J'ai signé un compromis de vente, puis-je changer d'avis ?": "4cfb2859c9ce",
    "Existe-t-il une prime de l'État pour acheter son logement ?": "d21f5bd41dba",
    "Quel impôt quand je vends ma maison ou mon appartement ?": "32d43c12ad7e"
+  },
+  "vehicule": {
+   "corps": "f6cb06fe922b",
+   "Dans quel délai immatriculer un véhicule qu'on amène avec soi ?": "f08e4f5849fd",
+   "Comment vendre ma voiture au Luxembourg ?": "2225ed0233c1"
   }
  }
 }
