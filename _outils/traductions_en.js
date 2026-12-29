@@ -960,5 +960,76 @@ module.exports = {
       ["How far ahead must we hand in a marriage file to the commune?", "At the latest one month before the date you want, and it is advised to go two to three months ahead. The birth certificate must be less than six months old. It is the documents from abroad and their translations that take time, not the commune."]],
     sources: ["Guichet.lu, recognition of a marriage held abroad", "Ministry of Justice, questions on names", "Guichet.lu, inheritance tax", "Guichet.lu, partnership declaration (PACS)", "Guichet.lu, registering a foreign partnership", "Guichet.lu, preparing a civil marriage in Luxembourg", "Luxembourg tax office (ACD), partnership"],
     empreinte: "2c9521b3d148"
+  },
+  emploi: {
+    fichier: "finding-a-job", titre: "Finding a job", seo: "Finding a job in Luxembourg: ADEM, EU institutions, civil service", theme: "Work",
+    resume: "A very international market, where vacancies must be declared to the public employment service.",
+    corps: [
+      "The ADEM (Agence pour le développement de l'emploi) is the public employment service. Registering gives you access to support, training and, under conditions, unemployment benefit. One detail alone makes it worthwhile: employers are legally bound to declare their vacancies to it, so it holds offers that do not always circulate elsewhere.",
+      "The market is deeply international. A considerable share of employees come every day from France, Belgium and Germany. That widens the competition for each job, but also explains why speaking several languages is a real selection criterion. The most active sectors remain finance, technology, logistics, health and the European institutions.",
+      "As for applications, the local style is plain, in French or in English depending on the employer. State your level in each language, rather than a list with no detail: it is the first thing a recruiter looks for, and leaving it out is often read as an admission.",
+      { h: "The European institutions and the State" },
+      "More than 14,000 people work in Luxembourg for the European institutions. You get in through a competition, a permanent registration for a contract, or by answering an offer. You must be an EU citizen and know two of its official languages.",
+      "The Luxembourg State opens most of its posts to EU citizens, but asks for Luxembourgish, French and German. The police, the army, the judiciary and, in principle, the ministries remain reserved for Luxembourg nationals.",
+      { h: "A degree from abroad" },
+      "There are two procedures, not to be confused. Academic recognition enters your higher education degree in the register of diplomas: it lets you use the title and shows its level. Professional recognition is for regulated professions, before the permit to practise from the ministry in charge. Each costs 75 euros. Degrees from the University of Luxembourg and Luxembourg BTS diplomas are recognised automatically."
+    ],
+    aRetenir: ["Registering with the ADEM opens up offers not published elsewhere.", "State the level you have reached in each language.", "Competition is wider because of the neighbouring regions."],
+    faq: [["How can I work as a teacher in Luxembourg?", "To teach in a public primary school: a teaching degree that is recognised and entered in the register of diplomas, preliminary tests, a competition, then a training period. A foreign degree can be suitable if it prepares for this profession. The country's languages weigh heavily: read about the tests before you register."],
+      ["What kind of CV should I write for Luxembourg?", "A plain CV, in French or in English depending on the employer. Write your level in each language: it is the first thing the recruiter looks for."],
+      ["How do I work for the European institutions in Luxembourg?", "Three ways in: an EPSO competition to become an official, a permanent registration for a contract, or a direct offer. You must be an EU citizen and know two of its official languages. The « Trouver du travail » page (in French) lists the 2027 competitions and the offers open in Luxembourg."],
+      ["Do you have to be a Luxembourg national to work in the civil service?", "Not always. Most State posts are open to EU citizens. The police, the army, the judiciary and, in principle, the ministries are reserved for Luxembourg nationals. Above all you must know Luxembourgish, French and German: B2 in one language, B1 in the other two."],
+      ["How does recruitment work in the civil service?", "You apply for a GovJobs offer, on MyGuichet. You then take the general aptitude test, in French or German, on a working day of your choice. Next comes the test of the department that is recruiting, and finally the language check. A pass in the aptitude test is valid for one year."],
+      ["Which jobs are most in demand in Luxembourg?", "Over one year, up to the end of November 2026, employers mostly looked for IT specialists, accountants, cleaners, kitchen staff and secretaries. Nurses, educators and lawyers are among the twenty occupations with a shortage. The « Trouver du travail » page (in French) gives the number of offers for your occupation."],
+      ["What work can I find in Luxembourg without a diploma?", "Cleaning, kitchens, dishwashing, shelf stacking and green spaces have hundreds of offers a year. The State also hires employees with no training required. Competition is strong in cleaning: register with the ADEM and state which languages you speak."],
+      ["How do I find work in Luxembourg?", "Register with the ADEM, the public employment service: employers must declare their vacancies to it. Write your CV in French or in English depending on the employer, with your level in each language. Health, finance, logistics and IT recruit a lot."],
+      ["Is my foreign degree recognised in Luxembourg?", "Not always automatically. To use the title, have a higher education degree entered in the register of diplomas: 75 euros per degree. For a regulated profession, you need professional recognition, then a permit to practise. The two requests are separate."]],
+    sources: ["Luxembourg portal, the European institutions", "ADEM, key figures on the job market", "GovJobs, general aptitude test", "GovJobs, languages and nationality in the civil service", "EPSO, competitions planned for 2027", "EPSO, conditions for working in the European institutions", "Ministry of Education, becoming a primary teacher", "Guichet.lu, academic recognition of a degree", "Guichet.lu, professional recognition of a degree", "ADEM, registering as a jobseeker", "ADEM, browsing job offers", "ADEM, declaring a vacancy"],
+    empreinte: "6a491b37f4cb"
+  },
+  separation: {
+    fichier: "separation-and-divorce", titre: "Separation and divorce", seo: "Divorce in Luxembourg: the two forms, lawyer, home and children", theme: "When things go wrong",
+    resume: "Two forms of divorce, a lawyer almost always needed, and temporary measures possible from the start.",
+    corps: [
+      "Luxembourg has two forms of divorce. The choice depends on one question: do you agree on everything?",
+      { h: "You agree on everything: mutual consent" },
+      "There is no condition of age or length of marriage. A notary draws up the inventory and the division of property, if there is any. A lawyer admitted to the Court (avocat à la Cour) or a notary then writes an agreement: each person's home, parental authority, where the children live, contributions and maintenance.",
+      { h: "You do not agree: irretrievable breakdown" },
+      "One spouse, or both, applies to the family court judge through a lawyer admitted to the Court. The spouses are summoned within 15 days of the documents being filed, to a hearing set at the latest one month and eight days later. Foreign certificates must be recent and translated by a sworn translator, and legalised if they come from a foreign authority.",
+      { h: "While waiting for the judgment" },
+      "The court can set temporary measures at any time: who keeps the home, where the children live, what maintenance is paid. Family mediation is possible, and the judge can allow up to one month to find out about it.",
+      "Legal separation (séparation de corps) ends the duty to live together, but not the marriage. Think about tax too: a divorce changes your class, but not straight away."
+    ],
+    aRetenir: ["Full agreement: an agreement written by a lawyer or notary.", "Disagreement: a lawyer admitted to the Court and the family court judge.", "Temporary measures can protect you from the start."],
+    faq: [["Who keeps the home in a divorce?", "If you are married and a child under 12 lives with you, you can ask the judge to let you stay in the home. This is possible even if it belongs to the other person, for two years at most, and you pay them compensation. During the proceedings, the judge can also decide who lives where."],
+      ["How do I get divorced in Luxembourg?", "If you agree on everything, a lawyer or a notary writes an agreement for divorce by mutual consent. Otherwise, a lawyer admitted to the Court applies to the family court judge. The court can set temporary measures for the home, the children and maintenance."]],
+    sources: ["Guichet.lu, divorce by mutual consent", "Guichet.lu, divorce for irretrievable breakdown"],
+    empreinte: "fb4984d055ac"
+  },
+  deces: {
+    fichier: "after-a-death", titre: "After a death in the family", seo: "After a death in Luxembourg: what to do, leave, funeral aid, inheritance", theme: "When things go wrong",
+    resume: "What to do in the first days, who to tell next, and the help you have to ask for.",
+    corps: [
+      "You do not have to do everything alone: the funeral director can declare the death for you.",
+      { h: "The first days" },
+      "The doctor issues a certificate. The death is declared at the commune where it took place, with this certificate and the deceased person's papers. The commune gives you the death certificate and the permits for transport and burial. Ask for several copies of the certificate: almost every organisation wants one.",
+      "An employee is entitled to special leave: 3 days for a spouse, a partner, a parent, a parent-in-law or a child, 5 days for a child under 18, 1 day for a grandparent, a grandchild, a brother or a sister.",
+      { h: "Who to tell" },
+      "The health insurance fund, the pension fund, the employer, the bank, the insurers, the children's school, and the consulate if the person was a foreign national. For the bank and for a vehicle in their name, a notary must draw up a document proving who the heirs are (acte de notoriété).",
+      { h: "What you must ask for" },
+      "The funeral allowance (indemnité funéraire) is 1,289.91 euros at the current index, up to the costs paid. Send the paid invoices to the deceased person's health insurance fund, with an extract of the death certificate. The survivor's pension for the spouse or partner is not automatic: you apply for it to the national pension fund (Caisse nationale d'assurance pension), under conditions.",
+      { h: "The inheritance" },
+      "The inheritance declaration is filed with the Administration de l'enregistrement within 6 months of a death in Luxembourg. The time limit is 8 months if the death took place in another European country, and longer beyond. For tax, a widow or widower keeps class 2 for three years, then moves to class 1a."
+    ],
+    aRetenir: ["Declare at the commune where the death took place, with the doctor's certificate.", "Survivor's pension and funeral allowance: you must ask for them.", "Inheritance declaration: 6 months for a death in Luxembourg."],
+    faq: [["How much does a gift of property or money cost, and who handles it?", "A gift made before a Luxembourg notary is subject to duties, which are higher when the family link is more distant: 4.8% between spouses, for example. For a house or land in Luxembourg, the notary is compulsory, and 1% is added. Ask them for the calculation before you sign."],
+      ["How do I make a will?", "The simplest way: write it entirely by hand, date it and sign it. Typed on a computer, it is worth nothing. So that it can be found, enter it in the register of last wills: €10 online, €20 on paper. You can also make it at a notary's."],
+      ["Will my children pay tax on my inheritance?", "Not on the share the law gives them: the rate is 0%. If a will gives one of them more than their share, they pay 2.5 or 5% on the extra. Even with no tax to pay, an inheritance declaration must be filed, within 6 months if the death takes place in Luxembourg."],
+      ["How much does it cost to give my house to my children?", "You must go through a notary. The duties are 1.8% of the value, or 2.4% if the gift comes on top of the child's share of the inheritance, plus 1% for transcription. In Luxembourg City, a municipal tax is added. If you keep the right to live in the house, the amount used for the calculation goes down, depending on your age."],
+      ["Who helps to pay for a funeral?", "The deceased person's health insurance fund pays up to 1,289.91 euros to whoever paid. Send it the paid invoices and an extract of the death certificate. This amount covers the coffin, transport, the grave, cremation and the commune's fees. The total price varies: ask for two quotes and your commune's rates."],
+      ["A relative has died, what do I need to do?", "Declare the death at the commune where it took place, with the doctor's certificate. The funeral director can do it for you. Ask for several copies of the certificate, then tell the health insurance fund, the pension fund, the employer and the bank."],
+      ["How many days off do I get for a death?", "Three days for a spouse, a partner, a parent, a parent-in-law or a child. Five days for a child under 18. One day for a grandparent, a grandchild, a brother or a sister. These days are not taken from your ordinary leave."]],
+    sources: ["Guichet.lu, funeral allowance", "Guichet.lu, gifts and rates", "Guichet.lu, inheritance tax rates", "Guichet.lu, inheritance declaration", "Guichet.lu, wills", "Guichet.lu, making a gift", "Guichet.lu, declaring a death", "Guichet.lu, special leave", "Guichet.lu, funeral allowance", "Guichet.lu, survivor's pension", "Guichet.lu, inheritance declaration", "Guichet.lu, tax after the death of a spouse"],
+    empreinte: "189f862dc73a"
   }
 };

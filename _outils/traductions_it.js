@@ -690,5 +690,65 @@ module.exports = {
       ["Je me suis marié à l'étranger, comment le faire reconnaître ici ?", "Mi sono sposato all'estero: come farlo riconoscere qui?", "Andate insieme in comune con l'atto di matrimonio, autenticato secondo le regole del Paese in cui vi siete sposati. Se non è in francese, tedesco o inglese, lo faccia tradurre. Avvisi poi il datore di lavoro, la CNS e il fisco se la Sua situazione cambia."],
       ["Comment faire venir mes parents au Luxembourg ?", "Come far venire i miei genitori in Lussemburgo?", "Cittadino dell'Unione: i Suoi genitori hanno diritto di soggiorno se sono a Suo carico. Cittadino di un altro Paese: il ministro può concederlo se sono a Suo carico e senza sostegno familiare nel loro Paese. I documenti devono provare questa dipendenza."],
       ["Change-t-on de nom après le mariage ?", "Si cambia nome dopo il matrimonio?", "Ufficialmente no: ognuno tiene il proprio. Può usare quello del coniuge nella vita di tutti i giorni e far aggiungere in comune « époux de » o « épouse de » sui Suoi documenti. Per cambiare davvero nome, un lussemburghese si rivolge al Ministero della Giustizia; gli altri, al Paese d'origine."]]
+  },
+  emploi: {
+    fichier: "cercare-lavoro", titre: "Cercare lavoro", seo: "Lavorare in Lussemburgo: ADEM, curriculum, lingue e diplomi", theme: "Lavoro",
+    resume: "Un mercato molto internazionale, dove i posti liberi vanno dichiarati al servizio pubblico per l'impiego.",
+    corps: [
+      "L'ADEM (Agence pour le développement de l'emploi) è il servizio pubblico per l'impiego. Iscriversi dà accesso a un accompagnamento, a corsi e, a certe condizioni, all'indennità di disoccupazione. Basta un dettaglio per convincersi: i datori di lavoro sono tenuti per legge a dichiararle i posti liberi, e così ha offerte che non sempre girano altrove.",
+      "Il mercato è molto internazionale. Una gran parte dei dipendenti arriva ogni giorno dalla Francia, dal Belgio e dalla Germania. C'è quindi più concorrenza per ogni posto, e parlare più lingue è un vero criterio di scelta. I settori più attivi sono la finanza, la tecnologia, la logistica, la sanità e le istituzioni europee.",
+      "La candidatura è sobria, in francese o in inglese secondo il datore di lavoro. Scriva il Suo livello in ogni lingua, e non un elenco senza dettagli: è la prima cosa che il selezionatore cerca.",
+      { h: "Le istituzioni europee e lo Stato" },
+      "Più di 14.000 persone lavorano in Lussemburgo per le istituzioni europee. Ci si entra con un concorso, con un'iscrizione permanente per un contratto, o rispondendo a un'offerta. Bisogna essere cittadini dell'Unione e conoscere due delle sue lingue ufficiali.",
+      "Lo Stato lussemburghese apre la maggior parte dei posti ai cittadini dell'Unione, ma chiede il lussemburghese, il francese e il tedesco. La polizia, l'esercito, la magistratura e, in linea di principio, i ministeri restano riservati ai lussemburghesi.",
+      { h: "Un titolo di studio ottenuto all'estero" },
+      "Ci sono due procedure da non confondere. Il riconoscimento accademico iscrive il Suo titolo universitario nel registro dei titoli: permette di usare il titolo e ne indica il livello. Il riconoscimento professionale serve per le professioni regolamentate, prima dell'autorizzazione del ministero competente. Ognuno costa 75 euro. I titoli dell'Università del Lussemburgo e i BTS lussemburghesi sono riconosciuti automaticamente."
+    ],
+    aRetenir: ["L'iscrizione all'ADEM dà accesso a offerte non pubblicate altrove.", "Indicare il livello raggiunto in ogni lingua.", "Più concorrenza per via delle regioni vicine."],
+    faq: [["Comment trouver un travail au Luxembourg ?", "Come trovare lavoro in Lussemburgo?", "Si iscriva all'ADEM, il servizio pubblico per l'impiego: i datori di lavoro devono dichiararle i posti liberi. Scriva il curriculum in francese o in inglese secondo il datore di lavoro, con il Suo livello in ogni lingua. Sanità, finanza, logistica e informatica assumono molto."],
+      ["Quel travail trouver sans diplôme au Luxembourg ?", "Che lavoro si trova senza diploma in Lussemburgo?", "Le pulizie, la cucina, il lavaggio dei piatti, gli scaffali e il verde pubblico hanno centinaia di offerte all'anno. Anche lo Stato assume persone senza formazione richiesta. Nelle pulizie la concorrenza è forte: si iscriva all'ADEM e indichi le lingue che parla."],
+      ["Quel CV faire pour le Luxembourg ?", "Che curriculum fare per il Lussemburgo?", "Un curriculum sobrio, in francese o in inglese secondo il datore di lavoro. Scriva il Suo livello in ogni lingua: è la prima cosa che il selezionatore cerca."],
+      ["Quels métiers recrutent le plus au Luxembourg ?", "Quali mestieri sono più richiesti in Lussemburgo?", "In un anno, fino alla fine di novembre 2026, i datori di lavoro hanno cercato soprattutto informatici, contabili, addetti alle pulizie, personale di cucina e segretari. Infermieri, educatori e giuristi sono tra i venti mestieri in cui manca personale."],
+      ["Mon diplôme étranger est-il reconnu au Luxembourg ?", "Il mio titolo di studio straniero è riconosciuto?", "Non sempre automaticamente. Per usare il titolo, iscriva un titolo universitario nel registro dei titoli: 75 euro per titolo. Per una professione regolamentata serve un riconoscimento professionale e poi un'autorizzazione. Sono due domande distinte."],
+      ["Faut-il être luxembourgeois pour travailler dans la fonction publique ?", "Bisogna essere lussemburghesi per lavorare nel pubblico?", "Non sempre. La maggior parte dei posti è aperta ai cittadini dell'Unione, tranne la polizia, l'esercito, la magistratura e, in linea di principio, i ministeri. Bisogna soprattutto conoscere il lussemburghese, il francese e il tedesco: B2 in una lingua, B1 nelle altre due."]]
+  },
+  separation: {
+    fichier: "separazione-e-divorzio", titre: "Separazione e divorzio", seo: "Divorzio in Lussemburgo: le due forme, avvocato, casa e figli", theme: "In caso di difficoltà",
+    resume: "Due forme di divorzio, un avvocato quasi sempre necessario, e misure provvisorie possibili fin dall'inizio.",
+    corps: [
+      "Il Lussemburgo conosce due forme di divorzio. La scelta dipende da una sola domanda: siete d'accordo su tutto?",
+      { h: "D'accordo su tutto: il mutuo consenso" },
+      "Non ci sono condizioni di età né di durata del matrimonio. Un notaio fa l'inventario e la divisione dei beni, se ce ne sono. Poi un avvocato (avocat à la Cour) o un notaio scrive un accordo: la casa di ciascuno, l'autorità parentale, dove vivono i figli, i contributi e gli assegni.",
+      { h: "Senza accordo: la rottura irrimediabile" },
+      "Uno dei coniugi, o entrambi, si rivolge al giudice della famiglia tramite un avvocato (avocat à la Cour). Sono convocati entro 15 giorni dal deposito dei documenti, a un'udienza fissata al più tardi un mese e otto giorni dopo. Gli atti stranieri devono essere recenti e tradotti da un traduttore giurato, e legalizzati se vengono da un'autorità straniera.",
+      { h: "In attesa della sentenza" },
+      "Il tribunale può fissare in ogni momento misure provvisorie: chi resta nella casa, dove vivono i figli, quale assegno si versa. Una mediazione familiare è possibile, e il giudice può dare fino a un mese per informarsi.",
+      "La separazione personale (séparation de corps) mette fine all'obbligo di vivere insieme, ma non al matrimonio. Pensi anche alle tasse: un divorzio cambia la classe, ma non subito."
+    ],
+    aRetenir: ["Accordo completo: un accordo scritto da avvocato o notaio.", "Disaccordo: avvocato e giudice della famiglia.", "Misure provvisorie possono proteggere fin dall'inizio."],
+    faq: [["Qui garde le logement en cas de divorce ?", "Chi tiene la casa in caso di divorzio?", "Se è sposato e vive con Lei un figlio di meno di 12 anni, può chiedere al giudice di restare nella casa. È possibile anche se appartiene all'altro, per due anni al massimo, versandogli un'indennità. Durante la procedura, il giudice può anche decidere chi abita dove."],
+      ["Comment divorcer au Luxembourg ?", "Come divorziare in Lussemburgo?", "Se siete d'accordo su tutto, un avvocato o un notaio scrive un accordo di divorzio per mutuo consenso. Altrimenti un avvocato si rivolge al giudice della famiglia. Il tribunale può fissare misure provvisorie per la casa, i figli e gli assegni."]]
+  },
+  deces: {
+    fichier: "dopo-un-decesso", titre: "Dopo la morte di un familiare", seo: "Decesso in Lussemburgo: cosa fare, permessi, aiuti e successione", theme: "In caso di difficoltà",
+    resume: "Cosa si fa nei primi giorni, chi avvisare dopo, e gli aiuti che bisogna chiedere.",
+    corps: [
+      "Non deve fare tutto da solo: l'impresa di pompe funebri può dichiarare il decesso al Suo posto.",
+      { h: "I primi giorni" },
+      "Il medico rilascia un certificato. Il decesso si dichiara nel comune in cui è avvenuto, con questo certificato e i documenti della persona. Il comune consegna l'atto di morte e i permessi per il trasporto e la sepoltura. Chieda più copie dell'atto: quasi tutti gli uffici ne vogliono una.",
+      "Un dipendente ha diritto a un congedo straordinario: 3 giorni per un coniuge, un partner, un genitore, un suocero o un figlio, 5 giorni per un figlio minorenne, 1 giorno per un nonno, un nipote, un fratello o una sorella.",
+      { h: "Chi avvisare" },
+      "La cassa malattia, la cassa pensioni, il datore di lavoro, la banca, le assicurazioni, la scuola dei figli, e il consolato se la persona era straniera. Per la banca e per un veicolo a suo nome, un notaio deve preparare un atto che prova chi sono gli eredi (acte de notoriété).",
+      { h: "Cosa bisogna chiedere" },
+      "L'indennità funeraria (indemnité funéraire) è di 1.289,91 euro all'indice attuale, nel limite delle spese pagate. Mandi le fatture pagate alla cassa malattia della persona, con un estratto dell'atto di morte. La pensione di reversibilità del coniuge o del partner non è automatica: si chiede alla cassa nazionale delle pensioni, a certe condizioni.",
+      { h: "La successione" },
+      "La dichiarazione di successione si presenta all'Administration de l'enregistrement entro 6 mesi da un decesso in Lussemburgo. Il termine è di 8 mesi se il decesso è avvenuto in un altro Paese d'Europa, e più lungo oltre. Per le tasse, un vedovo o una vedova tiene la classe 2 per tre anni, poi passa in classe 1a."
+    ],
+    aRetenir: ["Dichiarare nel comune del decesso, con il certificato del medico.", "Pensione di reversibilità e indennità funeraria: bisogna chiederle.", "Dichiarazione di successione: 6 mesi per un decesso in Lussemburgo."],
+    faq: [["Un proche est décédé, que faut-il faire ?", "È morto un familiare: cosa devo fare?", "Dichiari il decesso nel comune in cui è avvenuto, con il certificato del medico. Le pompe funebri possono farlo per Lei. Chieda più copie dell'atto, poi avvisi la cassa malattia, la cassa pensioni, il datore di lavoro e la banca."],
+      ["Combien de jours de congé pour un décès ?", "Quanti giorni di permesso per un lutto?", "Tre giorni per un coniuge, un partner, un genitore, un suocero o un figlio. Cinque giorni per un figlio minorenne. Un giorno per un nonno, un nipote, un fratello o una sorella. Questi giorni non si tolgono dalle ferie ordinarie."],
+      ["Qui aide à payer un enterrement ?", "Chi aiuta a pagare un funerale?", "La cassa malattia della persona versa al massimo 1.289,91 euro a chi ha pagato. Le mandi le fatture pagate e un estratto dell'atto di morte. L'importo copre la bara, il trasporto, la tomba, la cremazione e le tasse del comune. Chieda due preventivi e le tariffe del Suo comune."],
+      ["Mes enfants paieront-ils un impôt sur mon héritage ?", "I miei figli pagheranno una tassa sulla mia eredità?", "Non sulla parte che la legge dà loro: l'aliquota è dello 0 %. Se un testamento dà a uno più della sua parte, paga il 2,5 o il 5 % su quello che riceve in più. Anche senza tasse, bisogna presentare una dichiarazione, entro 6 mesi se il decesso avviene in Lussemburgo."],
+      ["Comment faire un testament ?", "Come fare testamento?", "Il più semplice: lo scriva tutto a mano, con data e firma. Scritto al computer non vale nulla. Perché si ritrovi, lo iscriva nel registro delle ultime volontà: 10 € online, 20 € su carta. Può anche farlo da un notaio."]]
   }
 };

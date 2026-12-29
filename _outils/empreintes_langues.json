@@ -231,6 +231,28 @@
    "Je me suis marié à l'étranger, comment le faire reconnaître ici ?": "d7c3f15bd30b",
    "Comment faire venir mes parents au Luxembourg ?": "a016633c5134",
    "Change-t-on de nom après le mariage ?": "d001f1821342"
+  },
+  "emploi": {
+   "corps": "8a7fa8a01ee4",
+   "Comment trouver un travail au Luxembourg ?": "70d799f2103d",
+   "Quel travail trouver sans diplôme au Luxembourg ?": "7b254f3d9fa7",
+   "Quel CV faire pour le Luxembourg ?": "a9fadbdba173",
+   "Quels métiers recrutent le plus au Luxembourg ?": "99efb93abff7",
+   "Mon diplôme étranger est-il reconnu au Luxembourg ?": "427ffaadc50d",
+   "Faut-il être luxembourgeois pour travailler dans la fonction publique ?": "a47dec687ce0"
+  },
+  "separation": {
+   "corps": "48a27db631b6",
+   "Qui garde le logement en cas de divorce ?": "2e63e51a2dbe",
+   "Comment divorcer au Luxembourg ?": "d84c752498ea"
+  },
+  "deces": {
+   "corps": "6e55d8ac6096",
+   "Un proche est décédé, que faut-il faire ?": "1efef6d797d0",
+   "Combien de jours de congé pour un décès ?": "03fe29dfe8b6",
+   "Qui aide à payer un enterrement ?": "f02728cfd78c",
+   "Mes enfants paieront-ils un impôt sur mon héritage ?": "e74f48212ffe",
+   "Comment faire un testament ?": "ac059e4bb53c"
   }
  },
  "de": {
@@ -459,6 +481,28 @@
    "Je me suis marié à l'étranger, comment le faire reconnaître ici ?": "d7c3f15bd30b",
    "Comment faire venir mes parents au Luxembourg ?": "a016633c5134",
    "Change-t-on de nom après le mariage ?": "d001f1821342"
+  },
+  "emploi": {
+   "corps": "8a7fa8a01ee4",
+   "Comment trouver un travail au Luxembourg ?": "70d799f2103d",
+   "Quel travail trouver sans diplôme au Luxembourg ?": "7b254f3d9fa7",
+   "Quel CV faire pour le Luxembourg ?": "a9fadbdba173",
+   "Quels métiers recrutent le plus au Luxembourg ?": "99efb93abff7",
+   "Mon diplôme étranger est-il reconnu au Luxembourg ?": "427ffaadc50d",
+   "Faut-il être luxembourgeois pour travailler dans la fonction publique ?": "a47dec687ce0"
+  },
+  "separation": {
+   "corps": "48a27db631b6",
+   "Qui garde le logement en cas de divorce ?": "2e63e51a2dbe",
+   "Comment divorcer au Luxembourg ?": "d84c752498ea"
+  },
+  "deces": {
+   "corps": "6e55d8ac6096",
+   "Un proche est décédé, que faut-il faire ?": "1efef6d797d0",
+   "Combien de jours de congé pour un décès ?": "03fe29dfe8b6",
+   "Qui aide à payer un enterrement ?": "f02728cfd78c",
+   "Mes enfants paieront-ils un impôt sur mon héritage ?": "e74f48212ffe",
+   "Comment faire un testament ?": "ac059e4bb53c"
   }
  },
  "it": {
@@ -681,6 +725,28 @@
    "Je me suis marié à l'étranger, comment le faire reconnaître ici ?": "d7c3f15bd30b",
    "Comment faire venir mes parents au Luxembourg ?": "a016633c5134",
    "Change-t-on de nom après le mariage ?": "d001f1821342"
+  },
+  "emploi": {
+   "corps": "8a7fa8a01ee4",
+   "Comment trouver un travail au Luxembourg ?": "70d799f2103d",
+   "Quel travail trouver sans diplôme au Luxembourg ?": "7b254f3d9fa7",
+   "Quel CV faire pour le Luxembourg ?": "a9fadbdba173",
+   "Quels métiers recrutent le plus au Luxembourg ?": "99efb93abff7",
+   "Mon diplôme étranger est-il reconnu au Luxembourg ?": "427ffaadc50d",
+   "Faut-il être luxembourgeois pour travailler dans la fonction publique ?": "a47dec687ce0"
+  },
+  "separation": {
+   "corps": "48a27db631b6",
+   "Qui garde le logement en cas de divorce ?": "2e63e51a2dbe",
+   "Comment divorcer au Luxembourg ?": "d84c752498ea"
+  },
+  "deces": {
+   "corps": "6e55d8ac6096",
+   "Un proche est décédé, que faut-il faire ?": "1efef6d797d0",
+   "Combien de jours de congé pour un décès ?": "03fe29dfe8b6",
+   "Qui aide à payer un enterrement ?": "f02728cfd78c",
+   "Mes enfants paieront-ils un impôt sur mon héritage ?": "e74f48212ffe",
+   "Comment faire un testament ?": "ac059e4bb53c"
   }
  }
 }

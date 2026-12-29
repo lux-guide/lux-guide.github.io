@@ -696,5 +696,65 @@ module.exports = {
       ["Je me suis marié à l'étranger, comment le faire reconnaître ici ?", "Ich habe im Ausland geheiratet: Wie wird das hier anerkannt?", "Gehen Sie zusammen mit der Heiratsurkunde zur Gemeinde. Sie muss nach den Regeln des Landes beglaubigt sein, in dem Sie geheiratet haben. Ist sie nicht auf Französisch, Deutsch oder Englisch, lassen Sie sie übersetzen. Informieren Sie dann Arbeitgeber, CNS und Finanzamt, wenn sich Ihre Lage ändert."],
       ["Comment faire venir mes parents au Luxembourg ?", "Wie hole ich meine Eltern nach Luxemburg?", "EU-Bürger: Ihre Eltern haben ein Aufenthaltsrecht, wenn sie von Ihnen abhängig sind. Bürger anderer Staaten: Der Minister kann es erlauben, wenn sie von Ihnen abhängig sind und zu Hause keine familiäre Hilfe haben. Die Akte muss diese Abhängigkeit beweisen."],
       ["Change-t-on de nom après le mariage ?", "Ändert sich der Name nach der Heirat?", "Amtlich nicht: Jeder behält seinen Namen. Im Alltag können Sie den Ihres Partners benutzen und in der Gemeinde « époux de » oder « épouse de » in Ihre Papiere eintragen lassen. Für eine echte Namensänderung wenden sich Luxemburger an das Justizministerium, andere an ihr Herkunftsland."]]
+  },
+  emploi: {
+    fichier: "arbeit-finden", titre: "Arbeit finden", seo: "Arbeit finden in Luxemburg: ADEM, Lebenslauf, Sprachen, Diplome", theme: "Arbeit",
+    resume: "Ein sehr internationaler Markt, auf dem freie Stellen der staatlichen Arbeitsagentur gemeldet werden müssen.",
+    corps: [
+      "Die ADEM (Agence pour le développement de l'emploi) ist die staatliche Arbeitsagentur. Wer sich anmeldet, bekommt Begleitung, Weiterbildung und unter Bedingungen Arbeitslosengeld. Schon ein Punkt lohnt die Anmeldung: Arbeitgeber müssen ihr freie Stellen melden, deshalb hat sie Angebote, die anderswo nicht immer erscheinen.",
+      "Der Markt ist sehr international. Ein großer Teil der Beschäftigten kommt jeden Tag aus Frankreich, Belgien und Deutschland. Das bringt mehr Konkurrenz um jede Stelle und erklärt, warum mehrere Sprachen ein echtes Auswahlkriterium sind. Am aktivsten sind Finanzen, Technologie, Logistik, Gesundheit und die europäischen Institutionen.",
+      "Bewerbungen sind schlicht, auf Französisch oder Englisch, je nach Arbeitgeber. Schreiben Sie Ihr Niveau in jeder Sprache dazu, statt nur eine Liste: Danach schaut man zuerst.",
+      { h: "Die europäischen Institutionen und der Staat" },
+      "Mehr als 14.000 Menschen arbeiten in Luxemburg für die europäischen Institutionen. Hinein kommt man über einen Wettbewerb, eine ständige Registrierung für einen Vertrag oder eine Bewerbung auf ein Angebot. Sie müssen EU-Bürger sein und zwei Amtssprachen der EU können.",
+      "Der luxemburgische Staat öffnet die meisten Stellen für EU-Bürger, verlangt aber Luxemburgisch, Französisch und Deutsch. Polizei, Armee, Justiz und grundsätzlich die Ministerien bleiben Luxemburgern vorbehalten.",
+      { h: "Ein Abschluss aus dem Ausland" },
+      "Es gibt zwei verschiedene Verfahren. Die akademische Anerkennung trägt Ihren Hochschulabschluss in das Titelregister ein: Sie dürfen den Titel führen, und sein Niveau steht fest. Die berufliche Anerkennung ist für reglementierte Berufe, vor der Erlaubnis des zuständigen Ministeriums. Jede kostet 75 Euro. Abschlüsse der Universität Luxemburg und luxemburgische BTS sind automatisch anerkannt."
+    ],
+    aRetenir: ["Die Anmeldung bei der ADEM bringt Angebote, die anderswo nicht stehen.", "Das Niveau in jeder Sprache angeben.", "Mehr Konkurrenz durch die Grenzregionen."],
+    faq: [["Comment trouver un travail au Luxembourg ?", "Wie finde ich Arbeit in Luxemburg?", "Melden Sie sich bei der ADEM an, der staatlichen Arbeitsagentur: Arbeitgeber müssen ihr freie Stellen melden. Schreiben Sie Ihren Lebenslauf je nach Arbeitgeber auf Französisch oder Englisch, mit Ihrem Niveau in jeder Sprache. Gesundheit, Finanzen, Logistik und Informatik suchen viele Leute."],
+      ["Quel travail trouver sans diplôme au Luxembourg ?", "Welche Arbeit gibt es ohne Abschluss?", "Reinigung, Küche, Spülen, Regale einräumen und Grünpflege haben Hunderte Angebote im Jahr. Auch der Staat stellt Leute ohne verlangte Ausbildung ein. In der Reinigung ist die Konkurrenz groß: Melden Sie sich bei der ADEM an und nennen Sie Ihre Sprachen."],
+      ["Quel CV faire pour le Luxembourg ?", "Welcher Lebenslauf passt für Luxemburg?", "Ein schlichter Lebenslauf, auf Französisch oder Englisch, je nach Arbeitgeber. Schreiben Sie Ihr Niveau in jeder Sprache dazu: Danach schaut man zuerst."],
+      ["Quels métiers recrutent le plus au Luxembourg ?", "Welche Berufe werden am meisten gesucht?", "In einem Jahr bis Ende November 2026 suchten Arbeitgeber vor allem Informatiker, Buchhalter, Reinigungskräfte, Küchenpersonal und Sekretariatskräfte. Pflegekräfte, Erzieher und Juristen gehören zu den zwanzig Mangelberufen."],
+      ["Mon diplôme étranger est-il reconnu au Luxembourg ?", "Wird mein ausländischer Abschluss in Luxemburg anerkannt?", "Nicht immer automatisch. Um den Titel zu führen, lassen Sie einen Hochschulabschluss in das Titelregister eintragen: 75 Euro pro Abschluss. Für einen reglementierten Beruf brauchen Sie eine berufliche Anerkennung und danach eine Erlaubnis. Das sind zwei getrennte Anträge."],
+      ["Faut-il être luxembourgeois pour travailler dans la fonction publique ?", "Muss man Luxemburger sein, um beim Staat zu arbeiten?", "Nicht immer. Die meisten Stellen stehen EU-Bürgern offen, außer bei Polizei, Armee, Justiz und grundsätzlich in den Ministerien. Vor allem müssen Sie Luxemburgisch, Französisch und Deutsch können: B2 in einer Sprache, B1 in den beiden anderen."]]
+  },
+  separation: {
+    fichier: "trennung-und-scheidung", titre: "Trennung und Scheidung", seo: "Scheidung in Luxemburg: zwei Wege, Anwalt, Wohnung und Kinder", theme: "In schwierigen Lagen",
+    resume: "Zwei Formen der Scheidung, fast immer mit Anwalt, und vorläufige Regelungen von Anfang an.",
+    corps: [
+      "Luxemburg kennt zwei Formen der Scheidung. Es kommt auf eine einzige Frage an: Sind Sie sich in allem einig?",
+      { h: "In allem einig: einvernehmliche Scheidung" },
+      "Alter und Dauer der Ehe spielen keine Rolle. Ein Notar macht das Inventar und teilt das Vermögen auf, falls es welches gibt. Ein Anwalt mit Zulassung (avocat à la Cour) oder ein Notar schreibt dann eine Vereinbarung: Wohnung jedes Einzelnen, elterliche Sorge, Wohnort der Kinder, Beiträge und Unterhalt.",
+      { h: "Nicht einig: unheilbare Zerrüttung" },
+      "Einer der Ehepartner oder beide wenden sich über einen Anwalt (avocat à la Cour) an den Familienrichter. Die Ladung kommt innerhalb von 15 Tagen nach Abgabe der Unterlagen, für einen Termin spätestens einen Monat und acht Tage danach. Ausländische Urkunden müssen neu und vereidigt übersetzt sein, und legalisiert, wenn sie von einer ausländischen Behörde kommen.",
+      { h: "Bis zum Urteil" },
+      "Das Gericht kann jederzeit vorläufig regeln, wer in der Wohnung bleibt, wo die Kinder wohnen und welcher Unterhalt gezahlt wird. Eine Familienmediation ist möglich, und der Richter kann bis zu einen Monat Zeit geben, sich darüber zu informieren.",
+      "Die Trennung von Tisch und Bett (séparation de corps) beendet die Pflicht, zusammen zu wohnen, aber nicht die Ehe. Denken Sie auch an die Steuer: Eine Scheidung ändert die Klasse, aber nicht sofort."
+    ],
+    aRetenir: ["Volle Einigung: Vereinbarung durch Anwalt oder Notar.", "Keine Einigung: Anwalt und Familienrichter.", "Vorläufige Regelungen können von Anfang an schützen."],
+    faq: [["Qui garde le logement en cas de divorce ?", "Wer behält bei einer Scheidung die Wohnung?", "Sind Sie verheiratet und wohnt ein Kind unter 12 Jahren bei Ihnen, können Sie den Richter bitten, in der Wohnung bleiben zu dürfen. Das geht auch, wenn sie dem anderen gehört, höchstens zwei Jahre, und Sie zahlen ihm eine Entschädigung. Während des Verfahrens kann der Richter auch festlegen, wer wo wohnt."],
+      ["Comment divorcer au Luxembourg ?", "Wie lasse ich mich in Luxemburg scheiden?", "Sind Sie sich in allem einig, schreibt ein Anwalt oder Notar eine Vereinbarung für eine einvernehmliche Scheidung. Sonst wendet sich ein Anwalt an den Familienrichter. Das Gericht kann Wohnung, Kinder und Unterhalt vorläufig regeln."]]
+  },
+  deces: {
+    fichier: "nach-einem-todesfall", titre: "Nach einem Todesfall", seo: "Todesfall in Luxemburg: was tun, freie Tage, Hilfe und Erbe", theme: "In schwierigen Lagen",
+    resume: "Was in den ersten Tagen zu tun ist, wen Sie danach informieren, und welche Hilfen Sie beantragen müssen.",
+    corps: [
+      "Sie müssen nicht alles allein machen: Das Bestattungsunternehmen kann den Todesfall für Sie melden.",
+      { h: "Die ersten Tage" },
+      "Der Arzt stellt eine Bescheinigung aus. Der Todesfall wird bei der Gemeinde gemeldet, in der er eingetreten ist, mit dieser Bescheinigung und den Papieren der verstorbenen Person. Die Gemeinde gibt Ihnen die Sterbeurkunde und die Genehmigungen für Transport und Bestattung. Verlangen Sie mehrere Exemplare: Fast jede Stelle will eine.",
+      "Beschäftigte bekommen Sonderurlaub: 3 Tage für Ehepartner, Partner, Eltern, Schwiegereltern oder ein Kind, 5 Tage für ein minderjähriges Kind, 1 Tag für Großeltern, Enkel, Bruder oder Schwester.",
+      { h: "Wen Sie informieren" },
+      "Die Krankenkasse, die Rentenkasse, den Arbeitgeber, die Bank, die Versicherungen, die Schule der Kinder und das Konsulat, wenn die Person Ausländer war. Für die Bank und für ein Fahrzeug auf ihren Namen muss ein Notar eine Urkunde über die Erben ausstellen (acte de notoriété).",
+      { h: "Was Sie beantragen müssen" },
+      "Das Sterbegeld (indemnité funéraire) beträgt beim jetzigen Index 1.289,91 Euro, höchstens aber die gezahlten Kosten. Schicken Sie die bezahlten Rechnungen an die Krankenkasse der verstorbenen Person, mit einem Auszug der Sterbeurkunde. Die Hinterbliebenenrente für Ehepartner oder Partner kommt nicht von selbst: Sie beantragen sie bei der nationalen Rentenkasse, unter Bedingungen.",
+      { h: "Das Erbe" },
+      "Die Erbschaftserklärung geht innerhalb von 6 Monaten nach einem Todesfall in Luxemburg an die Administration de l'enregistrement. Bei einem Todesfall in einem anderen Land Europas sind es 8 Monate, außerhalb Europas länger. Bei der Steuer behalten Witwen und Witwer drei Jahre lang Klasse 2 und kommen dann in Klasse 1a."
+    ],
+    aRetenir: ["Bei der Gemeinde des Sterbeorts melden, mit der Bescheinigung des Arztes.", "Hinterbliebenenrente und Sterbegeld: Sie müssen sie beantragen.", "Erbschaftserklärung: 6 Monate bei einem Todesfall in Luxemburg."],
+    faq: [["Un proche est décédé, que faut-il faire ?", "Ein Angehöriger ist gestorben: Was muss ich tun?", "Melden Sie den Todesfall bei der Gemeinde, in der er eingetreten ist, mit der Bescheinigung des Arztes. Das Bestattungsunternehmen kann es für Sie tun. Verlangen Sie mehrere Exemplare der Urkunde, und informieren Sie dann Krankenkasse, Rentenkasse, Arbeitgeber und Bank."],
+      ["Combien de jours de congé pour un décès ?", "Wie viele Tage frei bekomme ich bei einem Todesfall?", "Drei Tage für Ehepartner, Partner, Eltern, Schwiegereltern oder ein Kind. Fünf Tage für ein minderjähriges Kind. Einen Tag für Großeltern, Enkel, Bruder oder Schwester. Diese Tage gehen nicht von Ihrem Urlaub ab."],
+      ["Qui aide à payer un enterrement ?", "Wer hilft, eine Beerdigung zu bezahlen?", "Die Krankenkasse der verstorbenen Person zahlt höchstens 1.289,91 Euro an die Person, die gezahlt hat. Schicken Sie die bezahlten Rechnungen und einen Auszug der Sterbeurkunde. Der Betrag gilt für Sarg, Transport, Grab, Einäscherung und Gebühren der Gemeinde. Verlangen Sie zwei Angebote und die Tarife Ihrer Gemeinde."],
+      ["Mes enfants paieront-ils un impôt sur mon héritage ?", "Zahlen meine Kinder Steuern auf mein Erbe?", "Nicht auf den gesetzlichen Anteil: Der Satz ist 0 %. Bekommt ein Kind durch ein Testament mehr als seinen Anteil, zahlt es 2,5 oder 5 % auf das, was darüber liegt. Auch ohne Steuer ist eine Erklärung nötig, innerhalb von 6 Monaten bei einem Todesfall in Luxemburg."],
+      ["Comment faire un testament ?", "Wie mache ich ein Testament?", "Am einfachsten: Schreiben Sie es ganz mit der Hand, mit Datum und Unterschrift. Am Computer geschrieben ist es ungültig. Damit man es findet, tragen Sie es in das Register der letzten Verfügungen ein: 10 € online, 20 € auf Papier. Sie können es auch beim Notar machen."]]
   }
 };

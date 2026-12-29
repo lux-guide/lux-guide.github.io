@@ -721,5 +721,65 @@ module.exports = {
       ["Je me suis marié à l'étranger, comment le faire reconnaître ici ?", "Casei no estrangeiro: como fazer reconhecer o casamento aqui?", "Vão juntos à comuna com a certidão de casamento, autenticada segundo as regras do país onde casaram. Se não estiver em francês, alemão ou inglês, mande traduzi-la. Avise depois o patrão, a CNS e as finanças se a sua situação mudar."],
       ["Comment faire venir mes parents au Luxembourg ?", "Como trazer os meus pais para o Luxemburgo?", "Cidadão da União: os seus pais têm direito de residência se estiverem a seu cargo. Cidadão de outro país: o ministro pode autorizar se estiverem a seu cargo e sem apoio familiar no país deles. O processo tem de provar essa dependência."],
       ["Change-t-on de nom après le mariage ?", "Muda-se de nome depois do casamento?", "Oficialmente não: cada um guarda o seu. Pode usar o do cônjuge no dia a dia e pedir na comuna que se junte « époux de » ou « épouse de » aos seus papéis. Para mudar mesmo de nome, um luxemburguês dirige-se ao Ministério da Justiça; os outros, ao país de origem."]]
+  },
+  emploi: {
+    fichier: "procurar-emprego", titre: "Procurar emprego", seo: "Trabalhar no Luxemburgo: ADEM, currículo, línguas e diplomas", theme: "Trabalho",
+    resume: "Um mercado muito internacional, onde as vagas têm de ser declaradas ao serviço público de emprego.",
+    corps: [
+      "A ADEM (Agence pour le développement de l'emploi) é o serviço público de emprego. Inscrever-se dá acesso a acompanhamento, a formações e, com condições, ao subsídio de desemprego. Só por um pormenor vale a pena: os empregadores são obrigados por lei a declarar-lhe as vagas, e por isso tem ofertas que nem sempre aparecem noutro lado.",
+      "O mercado é muito internacional. Uma grande parte dos trabalhadores vem todos os dias de França, da Bélgica e da Alemanha. Há por isso mais concorrência para cada lugar, e falar várias línguas conta muito. Os setores mais ativos são as finanças, a tecnologia, a logística, a saúde e as instituições europeias.",
+      "A candidatura é sóbria, em francês ou em inglês conforme o empregador. Escreva o seu nível em cada língua, e não uma lista sem detalhe: é a primeira coisa que o recrutador procura.",
+      { h: "As instituições europeias e o Estado" },
+      "Mais de 14 000 pessoas trabalham no Luxemburgo para as instituições europeias. Entra-se por concurso, por uma inscrição permanente para um contrato, ou respondendo a uma oferta. É preciso ser cidadão da União e conhecer duas das suas línguas oficiais.",
+      "O Estado luxemburguês abre a maior parte dos lugares aos cidadãos da União, mas pede o luxemburguês, o francês e o alemão. A polícia, o exército, a magistratura e, em princípio, os ministérios ficam reservados aos luxemburgueses.",
+      { h: "Um diploma obtido no estrangeiro" },
+      "Há dois pedidos, que não se devem confundir. O reconhecimento académico inscreve o seu diploma do ensino superior no registo dos títulos: permite usar o título e indica o nível. O reconhecimento profissional serve para as profissões regulamentadas, antes da autorização do ministério competente. Cada um custa 75 euros. Os diplomas da Universidade do Luxemburgo e os BTS luxemburgueses são reconhecidos automaticamente."
+    ],
+    aRetenir: ["Inscrever-se na ADEM dá acesso a ofertas não publicadas noutro lado.", "Indicar o nível em cada língua.", "Mais concorrência por causa das regiões vizinhas."],
+    faq: [["Comment trouver un travail au Luxembourg ?", "Como encontrar trabalho no Luxemburgo?", "Inscreva-se na ADEM, o serviço público de emprego: os empregadores têm de lhe declarar as vagas. Escreva o currículo em francês ou em inglês conforme o empregador, com o seu nível em cada língua. A saúde, as finanças, a logística e a informática recrutam muito."],
+      ["Quel travail trouver sans diplôme au Luxembourg ?", "Que trabalho há sem diploma no Luxemburgo?", "A limpeza, a cozinha, a lavagem de loiça, a reposição nas lojas e os espaços verdes têm centenas de ofertas por ano. O Estado também contrata pessoas sem formação exigida. Na limpeza a concorrência é forte: inscreva-se na ADEM e indique as línguas que fala."],
+      ["Quel CV faire pour le Luxembourg ?", "Que currículo fazer para o Luxemburgo?", "Um currículo sóbrio, em francês ou em inglês conforme o empregador. Escreva o seu nível em cada língua: é o que o recrutador procura primeiro."],
+      ["Quels métiers recrutent le plus au Luxembourg ?", "Que profissões recrutam mais no Luxemburgo?", "Num ano, até ao fim de novembro de 2026, os empregadores procuraram sobretudo informáticos, contabilistas, pessoal de limpeza, pessoal de cozinha e secretários. Os enfermeiros, os educadores e os juristas estão entre as vinte profissões com falta de pessoal."],
+      ["Mon diplôme étranger est-il reconnu au Luxembourg ?", "O meu diploma estrangeiro é reconhecido no Luxemburgo?", "Nem sempre automaticamente. Para usar o título, inscreva um diploma do ensino superior no registo dos títulos: 75 euros por diploma. Para uma profissão regulamentada, é preciso um reconhecimento profissional e depois uma autorização. São dois pedidos diferentes."],
+      ["Faut-il être luxembourgeois pour travailler dans la fonction publique ?", "É preciso ser luxemburguês para trabalhar na função pública?", "Nem sempre. A maior parte dos lugares está aberta aos cidadãos da União, exceto a polícia, o exército, a magistratura e, em princípio, os ministérios. É preciso sobretudo saber luxemburguês, francês e alemão: B2 numa língua, B1 nas outras duas."]]
+  },
+  separation: {
+    fichier: "separacao-e-divorcio", titre: "Separação e divórcio", seo: "Divórcio no Luxemburgo: as duas formas, advogado, casa e filhos", theme: "Em caso de dificuldades",
+    resume: "Duas formas de divórcio, um advogado quase sempre necessário, e medidas provisórias possíveis desde o início.",
+    corps: [
+      "O Luxemburgo tem duas formas de divórcio. A escolha depende de uma só pergunta: estão de acordo em tudo?",
+      { h: "De acordo em tudo: o mútuo consentimento" },
+      "Não há condição de idade nem de duração do casamento. Um notário faz o inventário e a partilha dos bens, se os houver. Depois, um advogado (avocat à la Cour) ou um notário escreve um acordo: a casa de cada um, a autoridade parental, onde vivem os filhos, as contribuições e as pensões.",
+      { h: "Sem acordo: a rutura irremediável" },
+      "Um dos cônjuges, ou os dois, dirige-se ao juiz de família através de um advogado (avocat à la Cour). São chamados nos 15 dias a seguir à entrega dos documentos, para uma audiência marcada o mais tardar um mês e oito dias depois. As certidões estrangeiras devem ser recentes e traduzidas por um tradutor ajuramentado, e legalizadas se vêm de uma autoridade estrangeira.",
+      { h: "Enquanto se espera pela decisão" },
+      "O tribunal pode, a qualquer momento, fixar medidas provisórias: quem fica na casa, onde vivem os filhos, que pensão se paga. Uma mediação familiar é possível, e o juiz pode dar até um mês para se informarem.",
+      "A separação de corpos (séparation de corps) acaba com a obrigação de viver juntos, mas não com o casamento. Pense também no imposto: um divórcio muda a classe, mas não logo."
+    ],
+    aRetenir: ["Acordo total: um acordo escrito por advogado ou notário.", "Desacordo: advogado e juiz de família.", "Medidas provisórias podem proteger desde o início."],
+    faq: [["Qui garde le logement en cas de divorce ?", "Quem fica com a casa em caso de divórcio?", "Se é casado e tem um filho com menos de 12 anos a viver consigo, pode pedir ao juiz para ficar na casa. É possível mesmo que ela pertença ao outro, no máximo dois anos, e paga-lhe uma indemnização. Durante o processo, o juiz também pode decidir quem vive onde."],
+      ["Comment divorcer au Luxembourg ?", "Como divorciar-se no Luxemburgo?", "Se estão de acordo em tudo, um advogado ou um notário escreve um acordo de divórcio por mútuo consentimento. Se não, um advogado dirige-se ao juiz de família. O tribunal pode fixar medidas provisórias para a casa, os filhos e as pensões."]]
+  },
+  deces: {
+    fichier: "depois-de-uma-morte", titre: "Depois da morte de um familiar", seo: "Morte de um familiar no Luxemburgo: que fazer, apoios e herança", theme: "Em caso de dificuldades",
+    resume: "O que se faz nos primeiros dias, quem avisar depois, e os apoios que é preciso pedir.",
+    corps: [
+      "Não tem de fazer tudo sozinho: a agência funerária pode declarar a morte por si.",
+      { h: "Os primeiros dias" },
+      "O médico passa um atestado. A morte declara-se na comuna onde aconteceu, com esse atestado e os documentos da pessoa. A comuna dá a certidão de óbito e as autorizações para o transporte e o enterro. Peça vários exemplares da certidão: quase todos os serviços querem uma.",
+      "Um trabalhador tem direito a dias especiais: 3 dias por um cônjuge, um parceiro, um pai, uma mãe, um sogro ou um filho, 5 dias por um filho menor, 1 dia por um avô, um neto, um irmão ou uma irmã.",
+      { h: "Quem avisar" },
+      "A caixa de doença, a caixa de pensões, o patrão, o banco, os seguros, a escola dos filhos, e o consulado se a pessoa era estrangeira. Para o banco e para um carro em nome dela, um notário tem de fazer um documento que prova quem são os herdeiros (acte de notoriété).",
+      { h: "O que é preciso pedir" },
+      "O subsídio de funeral (indemnité funéraire) é de 1 289,91 euros no índice atual, até ao valor das despesas pagas. Envie as faturas pagas à caixa de doença da pessoa, com um extrato da certidão de óbito. A pensão de sobrevivência do cônjuge ou do parceiro não é automática: pede-se à caixa nacional de pensões, com condições.",
+      { h: "A herança" },
+      "A declaração de sucessão entrega-se à Administration de l'enregistrement nos 6 meses a seguir a uma morte no Luxemburgo. São 8 meses se a morte aconteceu noutro país da Europa, e mais para além dela. No imposto, um viúvo ou uma viúva fica na classe 2 durante três anos, e passa depois à classe 1a."
+    ],
+    aRetenir: ["Declarar na comuna onde a morte aconteceu, com o atestado do médico.", "Pensão de sobrevivência e subsídio de funeral: é preciso pedi-los.", "Declaração de sucessão: 6 meses para uma morte no Luxemburgo."],
+    faq: [["Un proche est décédé, que faut-il faire ?", "Morreu um familiar: que devo fazer?", "Declare a morte na comuna onde aconteceu, com o atestado do médico. A agência funerária pode fazê-lo por si. Peça vários exemplares da certidão, e avise depois a caixa de doença, a caixa de pensões, o patrão e o banco."],
+      ["Combien de jours de congé pour un décès ?", "Quantos dias posso faltar por morte de um familiar?", "Três dias por um cônjuge, um parceiro, um pai, uma mãe, um sogro ou um filho. Cinco dias por um filho menor. Um dia por um avô, um neto, um irmão ou uma irmã. Estes dias não se tiram das suas férias."],
+      ["Qui aide à payer un enterrement ?", "Quem ajuda a pagar um funeral?", "A caixa de doença da pessoa paga até 1 289,91 euros a quem pagou. Envie-lhe as faturas pagas e um extrato da certidão de óbito. O valor cobre o caixão, o transporte, a campa, a cremação e as taxas da comuna. Peça dois orçamentos e os preços da sua comuna."],
+      ["Mes enfants paieront-ils un impôt sur mon héritage ?", "Os meus filhos pagam imposto sobre a minha herança?", "Não, na parte que a lei lhes dá: a taxa é de 0 %. Se um testamento der a um deles mais do que a sua parte, paga 2,5 ou 5 % sobre o que recebe a mais. Mesmo sem imposto, é preciso entregar uma declaração, em 6 meses se a morte for no Luxemburgo."],
+      ["Comment faire un testament ?", "Como fazer um testamento?", "O mais simples: escreva-o todo à mão, com data e assinatura. Feito no computador não vale nada. Para que seja encontrado, inscreva-o no registo das últimas vontades: 10 € online, 20 € em papel. Também o pode fazer num notário."]]
   }
 };

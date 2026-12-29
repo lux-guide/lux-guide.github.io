@@ -18,9 +18,9 @@
   // Des mots courants, qui disent la langue mais comptent aussi pour le sujet.
   var SIGNES = {
     en: "work job home house flat rent landlord pay tax school child children husband wife money car doctor help find open register holiday salary boss neighbour",
-    pt: "pagar bolsa estudo estudar casar consigo perdi emprego trabalho casa renda senhorio carro filho filha filhos marido mulher dinheiro escola imposto impostos medico autocarro comboio custa carta creche ajuda ferias receber vizinho patrao noite demito demitir faz",
+    pt: "pagar divorcio divorciar morreu mae pai bolsa estudo estudar casar consigo perdi emprego trabalho casa renda senhorio carro filho filha filhos marido mulher dinheiro escola imposto impostos medico autocarro comboio custa carta creche ajuda ferias receber vizinho patrao noite demito demitir faz",
     de: "arbeit wohnung miete vermieter zahlen geld kind kinder schule steuer steuern auto arzt hilfe krank urlaub mann frau kostet kostenlos schwanger nachbar chef lohn rente",
-    it: "pagare borsa studio studiare sposarsi riesco lavoro casa affitto proprietario soldi figlio figlia figli scuola tasse auto medico aiuto marito moglie costa andare diritto assegni ferie gratuito patente pensione vicino notte capo stipendio"
+    it: "pagare divorzio divorziare morto morta padre madre borsa studio studiare sposarsi riesco lavoro casa affitto proprietario soldi figlio figlia figli scuola tasse auto medico aiuto marito moglie costa andare diritto assegni ferie gratuito patente pensione vicino notte capo stipendio"
   };
   var FINS = {
     en: /(ations?|ments?|ings?|ed|ies|es|s|ly|e|y)$/, pt: /(coes|cao|mentos?|ados?|adas?|idos?|idas?|ar|er|ir|os|as|es|o|a|e|s)$/,
