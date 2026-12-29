@@ -25,7 +25,7 @@ module.exports = {
     "How do I contest a road fine?": ["How do I fight a speeding ticket", "Appeal a parking ticket"],
     "What is the minimum wage in Luxembourg?": ["How much is minimum wage"],
     "I am moving within Luxembourg, what do I declare?": ["I want to change flat", "I am moving to another commune"],
-    "My landlord is raising the rent. Is that allowed?": ["My rent went up"],
+    "My landlord is raising the rent. Is that allowed?": ["My rent doubled", "My rent went up"],
     "What costs come on top of the price of a home?": ["I want to buy a house", "Buying a house or a flat"],
     "My neighbour is noisy at night. What can I do?": ["My neighbour is too loud"],
     "How do I find a doctor or a paediatrician?": ["I need a doctor who speaks English", "Doctor who speaks my language"],
@@ -70,6 +70,7 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "O senhorio aumenta a renda. Pode fazê-lo?": ["A minha renda duplicou"],
     "O meu filho faz 18 anos, continuo a receber o abono?": ["O meu filho fez 18 anos, ainda recebo abono"],
     "Como trazer a minha família para o Luxemburgo?": ["A minha mulher chega do Brasil no próximo mês"],
     "O dentista é reembolsado?": ["O dentista pede 800 euros"],
@@ -138,6 +139,9 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche"]
   },
   de: {
+    "Wann bekomme ich meine Steuererstattung?": ["Geld vom Finanzamt zurück"],
+    "Meine Mutter oder mein Vater kann nicht mehr allein leben: Was gibt es?": ["Meine Mutter ist alt und braucht Hilfe"],
+    "Der Vermieter erhöht die Miete. Darf er das?": ["Meine Miete wurde verdoppelt"],
     "Mein Kind wird 18. Bekomme ich weiter Kindergeld?": ["Mein Sohn ist 18, bekomme ich noch Kindergeld"],
     "Wird der Zahnarzt erstattet?": ["Der Zahnarzt will 800 Euro von mir"],
     "Die Polizei hat mir den Führerschein abgenommen. Was tun?": ["Mein Führerschein wurde entzogen, Fahrverbot"],
@@ -214,6 +218,7 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Il proprietario aumenta l'affitto. Può farlo?": ["L'affitto è raddoppiato"],
     "Mio figlio compie 18 anni, gli assegni continuano?": ["Mio figlio ha 18 anni, prendo ancora gli assegni"],
     "Il dentista è rimborsato?": ["Il dentista chiede 800 euro"],
     "La polizia mi ha ritirato la patente, che cosa faccio?": ["Mi hanno ritirato la patente"],
@@ -282,6 +287,8 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido"]
   },
   es: {
+    "¿Cuándo recibo la devolución de impuestos?": ["Cuándo me devuelven los impuestos"],
+    "El propietario me sube el alquiler. ¿Puede hacerlo?": ["Me han doblado el alquiler"],
     "Ha fallecido un familiar: ¿qué hay que hacer?": ["Mi marido ha muerto"],
     "¿Cómo traer a mi familia a Luxemburgo?": ["Mi mujer llega de Brasil el mes que viene"],
     "¿Cuánto tiempo puedo estar de baja por enfermedad?": ["Llevo dos meses de baja"],

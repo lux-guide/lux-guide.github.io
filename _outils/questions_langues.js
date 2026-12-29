@@ -8,6 +8,7 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "my bank is closing my account": "banque", "my car failed inspection": "vehicule", "when do I get my tax refund": "declaration_impot",
     "my driving licence was taken away": "permis", "my boss wants me to work on Sunday": "probleme_travail", "my son is 18 do I still get child benefit": "allocations", "my flatmate left without paying": "bail",
     "my dad has dementia, who decides for him": "handicap", "how do I set up a non-profit": "langues", "I want to work for the EU": "emploi", "are vaccines mandatory for school": "sante_pratique",
     "I am a single mum, what help can I get": "coup_dur", "my boss changes my shifts at the last minute": "contrat_travail", "how do I fight a speeding ticket": "permis", "I am burnt out from my job": "maladie", "is weed legal in this country": "sante_pratique",
@@ -39,6 +40,7 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "o banco fechou a minha conta": "banque", "quando recebo o dinheiro dos impostos": "declaration_impot", "a minha renda duplicou": "bail",
     "fiquei sem carta de condução": "permis", "o meu filho fez 18 anos, ainda recebo abono": "allocations", "a minha mulher chega do Brasil no próximo mês": "titre_sejour",
     "a árvore do vizinho está no meu jardim": "probleme_logement", "o meu pai tem Alzheimer, quem decide por ele": "handicap", "quero ser professora": "emploi",
     "quantos maços de tabaco posso levar para França": "frontalier", "quanto custa ter um cão": "animaux", "o meu carro vai para a sucata": "vehicule",
@@ -71,6 +73,7 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "die Bank kündigt mein Konto": "banque", "meine Miete wurde verdoppelt": "bail", "meine Mutter ist alt und braucht Hilfe": "handicap",
     "mein Führerschein wurde entzogen": "permis", "mein Sohn ist 18, bekomme ich noch Kindergeld": "allocations",
     "wie wird mein Firmenwagen versteuert": "contrat_travail", "mein Vater hat Demenz, wer entscheidet für ihn": "handicap", "ich will mein Haus den Kindern überschreiben": "deces", "wir wollen einen Verein gründen": "langues",
     "brauche ich eine grüne Plakette für Trier": "vehicule", "kann ich nebenbei selbstständig sein": "independant", "ich will meinen Namen ändern": "papiers",
@@ -103,6 +106,7 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "la banca chiude il mio conto": "banque", "l'affitto è raddoppiato": "bail", "l'auto non ha passato la revisione": "vehicule",
     "mi hanno ritirato la patente": "permis", "mio figlio ha 18 anni, prendo ancora gli assegni": "allocations", "il proprietario non mi ridà la cauzione": "bail",
     "vorrei fare l'insegnante": "emploi", "mio padre ha la demenza, chi decide per lui?": "handicap", "vogliamo fondare un'associazione": "langues",
     "devo rottamare la macchina": "vehicule", "quanto si paga per un cane?": "animaux", "vorrei studiare in Lussemburgo": "etudes",
@@ -135,6 +139,7 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "el banco me cierra la cuenta": "banque", "me han doblado el alquiler": "bail", "cuándo me devuelven los impuestos": "declaration_impot",
     "me han retirado el carné": "permis", "mi marido ha muerto": "deces", "llevo dos meses de baja por enfermedad": "maladie",
     "quiero trabajar para la Unión Europea": "emploi", "mi padre tiene demencia, quién decide por él": "handicap", "queremos montar una asociación": "langues",
     "quiero cambiarme el apellido": "papiers", "cuánto se paga por tener un perro": "animaux", "mi coche va al desguace": "vehicule",

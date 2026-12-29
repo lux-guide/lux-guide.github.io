@@ -216,7 +216,8 @@
    "La banque me refuse un crédit, puis-je savoir pourquoi ?": "989ddd4ef681",
    "Ma carte a été débitée deux fois ou sans mon accord, que faire ?": "b62b70deb7b5",
    "Que faut-il pour ouvrir un compte bancaire ?": "b7d9c431b663",
-   "Un compte bancaire étranger peut-il servir à recevoir le salaire ?": "9dcd06daf95c"
+   "Un compte bancaire étranger peut-il servir à recevoir le salaire ?": "9dcd06daf95c",
+   "La banque ferme mon compte ou me le refuse, que faire ?": "17c3d6671063"
   },
   "transport": {
    "corps": "ac618b6fa728",
@@ -327,7 +328,8 @@
    "Suis-je obligé de faire une déclaration d'impôt au Luxembourg ?": "7e000bce8895",
    "Je ne suis pas d'accord avec mon bulletin d'impôt, que faire ?": "8f7955b8b6b7",
    "Mes gains en crypto ou en bourse sont-ils imposés ?": "f32b74cb8aae",
-   "Quelle est la date limite pour la déclaration d'impôt ?": "41cac951b318"
+   "Quelle est la date limite pour la déclaration d'impôt ?": "41cac951b318",
+   "Quand vais-je recevoir mon remboursement d'impôt ?": "f762d15a4a6b"
   },
   "deductions": {
    "corps": "9fb149ce3cf6",
@@ -364,7 +366,8 @@
    "Faut-il une vignette pour rouler en Allemagne ?": "91fa05d90930",
    "Ma vieille voiture part à la casse, que faire ?": "a51c99244f7d",
    "La carte grise n'est pas au nom du vendeur, est-ce bloquant ?": "edff403545be",
-   "Comment s'immatricule un véhicule importé ?": "b0a88f786dc4"
+   "Comment s'immatricule un véhicule importé ?": "b0a88f786dc4",
+   "Ma voiture est refusée au contrôle technique, que faire ?": "fe2a6d2d9c00"
   },
   "demenager": {
    "corps": "abb2cdcfee58",
@@ -790,7 +793,8 @@
    "La banque me refuse un crédit, puis-je savoir pourquoi ?": "989ddd4ef681",
    "Ma carte a été débitée deux fois ou sans mon accord, que faire ?": "b62b70deb7b5",
    "Que faut-il pour ouvrir un compte bancaire ?": "b7d9c431b663",
-   "Un compte bancaire étranger peut-il servir à recevoir le salaire ?": "9dcd06daf95c"
+   "Un compte bancaire étranger peut-il servir à recevoir le salaire ?": "9dcd06daf95c",
+   "La banque ferme mon compte ou me le refuse, que faire ?": "17c3d6671063"
   },
   "transport": {
    "corps": "ac618b6fa728",
@@ -901,7 +905,8 @@
    "Suis-je obligé de faire une déclaration d'impôt au Luxembourg ?": "7e000bce8895",
    "Je ne suis pas d'accord avec mon bulletin d'impôt, que faire ?": "8f7955b8b6b7",
    "Mes gains en crypto ou en bourse sont-ils imposés ?": "f32b74cb8aae",
-   "Quelle est la date limite pour la déclaration d'impôt ?": "41cac951b318"
+   "Quelle est la date limite pour la déclaration d'impôt ?": "41cac951b318",
+   "Quand vais-je recevoir mon remboursement d'impôt ?": "f762d15a4a6b"
   },
   "deductions": {
    "corps": "9fb149ce3cf6",
@@ -938,7 +943,8 @@
    "Faut-il une vignette pour rouler en Allemagne ?": "91fa05d90930",
    "Ma vieille voiture part à la casse, que faire ?": "a51c99244f7d",
    "La carte grise n'est pas au nom du vendeur, est-ce bloquant ?": "edff403545be",
-   "Comment s'immatricule un véhicule importé ?": "b0a88f786dc4"
+   "Comment s'immatricule un véhicule importé ?": "b0a88f786dc4",
+   "Ma voiture est refusée au contrôle technique, que faire ?": "fe2a6d2d9c00"
   },
   "demenager": {
    "corps": "abb2cdcfee58",
@@ -1364,7 +1370,8 @@
    "La banque me refuse un crédit, puis-je savoir pourquoi ?": "989ddd4ef681",
    "Ma carte a été débitée deux fois ou sans mon accord, que faire ?": "b62b70deb7b5",
    "Que faut-il pour ouvrir un compte bancaire ?": "b7d9c431b663",
-   "Un compte bancaire étranger peut-il servir à recevoir le salaire ?": "9dcd06daf95c"
+   "Un compte bancaire étranger peut-il servir à recevoir le salaire ?": "9dcd06daf95c",
+   "La banque ferme mon compte ou me le refuse, que faire ?": "17c3d6671063"
   },
   "transport": {
    "corps": "ac618b6fa728",
@@ -1475,7 +1482,8 @@
    "Suis-je obligé de faire une déclaration d'impôt au Luxembourg ?": "7e000bce8895",
    "Je ne suis pas d'accord avec mon bulletin d'impôt, que faire ?": "8f7955b8b6b7",
    "Mes gains en crypto ou en bourse sont-ils imposés ?": "f32b74cb8aae",
-   "Quelle est la date limite pour la déclaration d'impôt ?": "41cac951b318"
+   "Quelle est la date limite pour la déclaration d'impôt ?": "41cac951b318",
+   "Quand vais-je recevoir mon remboursement d'impôt ?": "f762d15a4a6b"
   },
   "deductions": {
    "corps": "9fb149ce3cf6",
@@ -1512,7 +1520,8 @@
    "Faut-il une vignette pour rouler en Allemagne ?": "91fa05d90930",
    "Ma vieille voiture part à la casse, que faire ?": "a51c99244f7d",
    "La carte grise n'est pas au nom du vendeur, est-ce bloquant ?": "edff403545be",
-   "Comment s'immatricule un véhicule importé ?": "b0a88f786dc4"
+   "Comment s'immatricule un véhicule importé ?": "b0a88f786dc4",
+   "Ma voiture est refusée au contrôle technique, que faire ?": "fe2a6d2d9c00"
   },
   "demenager": {
    "corps": "abb2cdcfee58",
@@ -1763,7 +1772,8 @@
    "La banque me refuse un crédit, puis-je savoir pourquoi ?": "989ddd4ef681",
    "Ma carte a été débitée deux fois ou sans mon accord, que faire ?": "b62b70deb7b5",
    "Que faut-il pour ouvrir un compte bancaire ?": "b7d9c431b663",
-   "Un compte bancaire étranger peut-il servir à recevoir le salaire ?": "9dcd06daf95c"
+   "Un compte bancaire étranger peut-il servir à recevoir le salaire ?": "9dcd06daf95c",
+   "La banque ferme mon compte ou me le refuse, que faire ?": "17c3d6671063"
   },
   "recherche_logement": {
    "corps": "65df36f09ffb",
@@ -1885,7 +1895,8 @@
    "Faut-il une vignette pour rouler en Allemagne ?": "91fa05d90930",
    "Ma vieille voiture part à la casse, que faire ?": "a51c99244f7d",
    "La carte grise n'est pas au nom du vendeur, est-ce bloquant ?": "edff403545be",
-   "Comment s'immatricule un véhicule importé ?": "b0a88f786dc4"
+   "Comment s'immatricule un véhicule importé ?": "b0a88f786dc4",
+   "Ma voiture est refusée au contrôle technique, que faire ?": "fe2a6d2d9c00"
   },
   "permis": {
    "corps": "3964c9b3c54c",
@@ -1999,7 +2010,8 @@
    "Suis-je obligé de faire une déclaration d'impôt au Luxembourg ?": "7e000bce8895",
    "Je ne suis pas d'accord avec mon bulletin d'impôt, que faire ?": "8f7955b8b6b7",
    "Mes gains en crypto ou en bourse sont-ils imposés ?": "f32b74cb8aae",
-   "Quelle est la date limite pour la déclaration d'impôt ?": "41cac951b318"
+   "Quelle est la date limite pour la déclaration d'impôt ?": "41cac951b318",
+   "Quand vais-je recevoir mon remboursement d'impôt ?": "f762d15a4a6b"
   },
   "nationalite": {
    "corps": "a863b0f46ea7",

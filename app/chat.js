@@ -129,6 +129,7 @@ window.CHAT = (function () {
     [/\b(salaire|paie|paye) (n est |n a )?(toujours |encore )?(pas |jamais )(encore |ete )?(arrivee?|versee?|recue?|tombee?|payee?|viree?)\b/g, "salaire payer"],
     [/\b(mere|pere|maman|papa) (celibataire|seule?|solo)\b|\bparents? seuls?\b|\bfamille monoparentale\b/g, "monoparental"],
     [/\bfaire venir\b/g, "regroupement familial"], [/\b(femme|mari|epoux|epouse|conjointe?|famille) (arrive|vient|viendra|va venir|va me rejoindre|me rejoint|veut (me rejoindre|venir))\b/g, "regroupement familial visa"],
+    [/\bpayer moins d impots?\b|\b(reduire|baisser|diminuer) (mes|ses|les|mon|l) ?impots?\b/g, "deduire impots"],
     // Un crédit qu'on ne peut plus payer est une dette, pas un achat à crédit.
     [/\b(n arrive|arrive|peux|peut|pouvons) (plus |pas )(a )?(payer|rembourser) (mon|mes|le|notre|nos) (credit|pret|emprunt)s?\b/g, "payer factures dettes"], [/\bcarte grise\b/g, "immatriculation"], [/\bcaution\b|\bgarantie bancaire\b|\bdepot de garantie\b/g, "garantie locative"],
     [/\b(job|boulot|taf|poste|metier)\b/g, "emploi"], [/\b(patron|boss|chef|entreprise)\b/g, "employeur"], [/\b(proprio|proprietaire|loueur)s?\b/g, "bailleur"],
