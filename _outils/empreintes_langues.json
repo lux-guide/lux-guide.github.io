@@ -193,6 +193,44 @@
    "corps": "f6cb06fe922b",
    "Dans quel délai immatriculer un véhicule qu'on amène avec soi ?": "f08e4f5849fd",
    "Comment vendre ma voiture au Luxembourg ?": "2225ed0233c1"
+  },
+  "demenager": {
+   "corps": "abb2cdcfee58",
+   "Je déménage, faut-il changer l'adresse de la carte grise ?": "a90c4a6e1990",
+   "Puis-je partir avant la fin de mon bail ?": "c8bba6dbbe17",
+   "Quel préavis pour quitter mon appartement ?": "507387a25f64",
+   "Sous quel délai le propriétaire doit-il rendre la garantie locative ?": "e691da411c05",
+   "Le propriétaire peut-il me demander de partir ?": "288dc3433846"
+  },
+  "telecom": {
+   "corps": "ac4d81bd6a3a",
+   "Puis-je garder mon numéro de téléphone si je change d'opérateur ?": "410d3ce13b8e",
+   "Comment comparer les offres d'internet et de téléphone ?": "c68b01cad8ab",
+   "Combien de temps pour avoir internet ?": "fb3b5db316b8"
+  },
+  "independant": {
+   "corps": "e7d1dbb4ec4e",
+   "Comment créer ma société au Luxembourg ?": "b9c9e97cd9bf",
+   "Existe-t-il un statut de micro-entrepreneur au Luxembourg ?": "768e75b7d06f",
+   "Combien coûtent les cotisations sociales quand on est indépendant ?": "4f0adb52caca",
+   "Comment un indépendant paie-t-il ses impôts ?": "192807a5a4de"
+  },
+  "etudes": {
+   "corps": "0653a7f266e7",
+   "Un étudiant étranger peut-il travailler pendant ses études ?": "0a531daf89d3",
+   "Mon stage doit-il être payé ?": "067ec3c2c65e",
+   "Mon bac étranger est-il valable au Luxembourg ?": "68b3a9a0a50f",
+   "Comment faire un apprentissage au Luxembourg ?": "13b1ecf09434",
+   "Quel est le salaire d'un job d'été ?": "775e45530a32",
+   "Combien touche un étudiant avec l'aide de l'État luxembourgeois ?": "0924f4382cfe"
+  },
+  "couple": {
+   "corps": "0999c69841b4",
+   "Comment se marier au Luxembourg ?": "865634883306",
+   "Comment faire un PACS au Luxembourg ?": "14c4ef79df04",
+   "Je me suis marié à l'étranger, comment le faire reconnaître ici ?": "d7c3f15bd30b",
+   "Comment faire venir mes parents au Luxembourg ?": "a016633c5134",
+   "Change-t-on de nom après le mariage ?": "d001f1821342"
   }
  },
  "de": {
@@ -383,6 +421,44 @@
    "Dans quel délai immatriculer un véhicule qu'on amène avec soi ?": "f08e4f5849fd",
    "Faut-il repasser le contrôle technique en arrivant au Luxembourg ?": "4ef71a3dd625",
    "Comment vendre ma voiture au Luxembourg ?": "2225ed0233c1"
+  },
+  "demenager": {
+   "corps": "abb2cdcfee58",
+   "Je déménage, faut-il changer l'adresse de la carte grise ?": "a90c4a6e1990",
+   "Puis-je partir avant la fin de mon bail ?": "c8bba6dbbe17",
+   "Quel préavis pour quitter mon appartement ?": "507387a25f64",
+   "Sous quel délai le propriétaire doit-il rendre la garantie locative ?": "e691da411c05",
+   "Le propriétaire peut-il me demander de partir ?": "288dc3433846"
+  },
+  "telecom": {
+   "corps": "ac4d81bd6a3a",
+   "Puis-je garder mon numéro de téléphone si je change d'opérateur ?": "410d3ce13b8e",
+   "Comment comparer les offres d'internet et de téléphone ?": "c68b01cad8ab",
+   "Combien de temps pour avoir internet ?": "fb3b5db316b8"
+  },
+  "independant": {
+   "corps": "e7d1dbb4ec4e",
+   "Comment créer ma société au Luxembourg ?": "b9c9e97cd9bf",
+   "Existe-t-il un statut de micro-entrepreneur au Luxembourg ?": "768e75b7d06f",
+   "Combien coûtent les cotisations sociales quand on est indépendant ?": "4f0adb52caca",
+   "Comment un indépendant paie-t-il ses impôts ?": "192807a5a4de"
+  },
+  "etudes": {
+   "corps": "0653a7f266e7",
+   "Un étudiant étranger peut-il travailler pendant ses études ?": "0a531daf89d3",
+   "Mon stage doit-il être payé ?": "067ec3c2c65e",
+   "Mon bac étranger est-il valable au Luxembourg ?": "68b3a9a0a50f",
+   "Comment faire un apprentissage au Luxembourg ?": "13b1ecf09434",
+   "Quel est le salaire d'un job d'été ?": "775e45530a32",
+   "Combien touche un étudiant avec l'aide de l'État luxembourgeois ?": "0924f4382cfe"
+  },
+  "couple": {
+   "corps": "0999c69841b4",
+   "Comment se marier au Luxembourg ?": "865634883306",
+   "Comment faire un PACS au Luxembourg ?": "14c4ef79df04",
+   "Je me suis marié à l'étranger, comment le faire reconnaître ici ?": "d7c3f15bd30b",
+   "Comment faire venir mes parents au Luxembourg ?": "a016633c5134",
+   "Change-t-on de nom après le mariage ?": "d001f1821342"
   }
  },
  "it": {
@@ -567,6 +643,44 @@
    "corps": "f6cb06fe922b",
    "Dans quel délai immatriculer un véhicule qu'on amène avec soi ?": "f08e4f5849fd",
    "Comment vendre ma voiture au Luxembourg ?": "2225ed0233c1"
+  },
+  "demenager": {
+   "corps": "abb2cdcfee58",
+   "Je déménage, faut-il changer l'adresse de la carte grise ?": "a90c4a6e1990",
+   "Puis-je partir avant la fin de mon bail ?": "c8bba6dbbe17",
+   "Quel préavis pour quitter mon appartement ?": "507387a25f64",
+   "Sous quel délai le propriétaire doit-il rendre la garantie locative ?": "e691da411c05",
+   "Le propriétaire peut-il me demander de partir ?": "288dc3433846"
+  },
+  "telecom": {
+   "corps": "ac4d81bd6a3a",
+   "Puis-je garder mon numéro de téléphone si je change d'opérateur ?": "410d3ce13b8e",
+   "Comment comparer les offres d'internet et de téléphone ?": "c68b01cad8ab",
+   "Combien de temps pour avoir internet ?": "fb3b5db316b8"
+  },
+  "independant": {
+   "corps": "e7d1dbb4ec4e",
+   "Comment créer ma société au Luxembourg ?": "b9c9e97cd9bf",
+   "Existe-t-il un statut de micro-entrepreneur au Luxembourg ?": "768e75b7d06f",
+   "Combien coûtent les cotisations sociales quand on est indépendant ?": "4f0adb52caca",
+   "Comment un indépendant paie-t-il ses impôts ?": "192807a5a4de"
+  },
+  "etudes": {
+   "corps": "0653a7f266e7",
+   "Un étudiant étranger peut-il travailler pendant ses études ?": "0a531daf89d3",
+   "Mon stage doit-il être payé ?": "067ec3c2c65e",
+   "Mon bac étranger est-il valable au Luxembourg ?": "68b3a9a0a50f",
+   "Comment faire un apprentissage au Luxembourg ?": "13b1ecf09434",
+   "Quel est le salaire d'un job d'été ?": "775e45530a32",
+   "Combien touche un étudiant avec l'aide de l'État luxembourgeois ?": "0924f4382cfe"
+  },
+  "couple": {
+   "corps": "0999c69841b4",
+   "Comment se marier au Luxembourg ?": "865634883306",
+   "Comment faire un PACS au Luxembourg ?": "14c4ef79df04",
+   "Je me suis marié à l'étranger, comment le faire reconnaître ici ?": "d7c3f15bd30b",
+   "Comment faire venir mes parents au Luxembourg ?": "a016633c5134",
+   "Change-t-on de nom après le mariage ?": "d001f1821342"
   }
  }
 }
