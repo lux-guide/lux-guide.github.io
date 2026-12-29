@@ -1194,6 +1194,42 @@
   "choisir_commune": {
    "corps": "681b8f746416",
    "Sur quels critères choisir sa commune ?": "b4fdf6ec221f"
+  },
+  "declaration_impot": {
+   "corps": "129d527d6c44",
+   "Comment récupérer un trop-payé d'impôt sur mon salaire ?": "b6866f1cc48b",
+   "Suis-je obligé de faire une déclaration d'impôt au Luxembourg ?": "7e000bce8895",
+   "Je ne suis pas d'accord avec mon bulletin d'impôt, que faire ?": "8f7955b8b6b7"
+  },
+  "nationalite": {
+   "corps": "a863b0f46ea7",
+   "L'examen de luxembourgeois pour la nationalité, quel niveau et quel prix ?": "dabe9bfaac29",
+   "Peut-on devenir luxembourgeois sans réussir l'examen de langue ?": "17c06bee54c3",
+   "Mon enfant est né au Luxembourg, est-il luxembourgeois ?": "8dcebbb18fd3"
+  },
+  "transport": {
+   "corps": "ac618b6fa728",
+   "Peut-on vivre au Luxembourg sans voiture ?": "62bfe6500bb8",
+   "Où garer ma voiture sans payer cher à Luxembourg-Ville ?": "26d76bc09116"
+  },
+  "pension": {
+   "corps": "49c619c98413",
+   "Puis-je toucher ma pension luxembourgeoise à l'étranger ?": "4ee62ec3932c",
+   "Je pars bientôt à la retraite, quelles démarches faire ?": "365963f3ca7a",
+   "Puis-je travailler en touchant ma pension ?": "5247888c17a6",
+   "Combien vais-je toucher de pension ?": "1a38a930a0cc"
+  },
+  "deductions": {
+   "corps": "9fb149ce3cf6",
+   "Comment déclarer une femme de ménage ?": "5f1e00394d1c"
+  },
+  "coup_dur": {
+   "corps": "09948adf1730",
+   "Je n'ai nulle part où dormir ce soir, où aller ?": "91252f5399e5",
+   "Je n'ai plus d'argent pour manger, où trouver de l'aide ?": "1e98048701f7",
+   "Je n'arrive plus à payer mon loyer, qui peut m'aider ?": "b82eb5235822",
+   "Comment avoir un avocat gratuit ?": "02a4573756e5",
+   "J'ai trop de dettes, existe-t-il une procédure ?": "86e6d238110c"
   }
  }
 }

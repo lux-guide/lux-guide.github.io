@@ -437,5 +437,118 @@ module.exports = {
     aRetenir: ["En coche, ampliar la zona y mirar el tiempo en hora punta.", "En transporte público, comprobar los horarios reales en la parada más cercana.", "Buscar alrededor de la escuela, y no de la oficina."],
     faq: [
       ["Sur quels critères choisir sa commune ?", "¿Cómo elijo el municipio donde vivir?", "No por la distancia. En coche, amplíe la zona y mire el tiempo en hora punta. En transporte público, compruebe los horarios reales, también el fin de semana. Y busque alrededor de la escuela, no de la oficina."]]
+  },
+  declaration_impot: {
+    fichier: "declaracion-de-la-renta", titre: "Hacer la declaración de impuestos", seo: "Declaración de la renta en Luxemburgo: quién debe hacerla, plazos y devolución", theme: "Dinero e impuestos",
+    resume: "Muchos asalariados no están obligados, pero les conviene hacerla. Solo cuenta una fecha: el 31 de diciembre del año siguiente.",
+    corps: [
+      "En Luxemburgo la empresa descuenta el impuesto del salario cada mes, y para mucha gente todo queda ahí. La declaración anual solo es obligatoria en ciertos casos. Pero puede valer la pena hacerla: muchas devoluciones no se cobran nunca, porque nadie las pide por usted.",
+      { h: "Quién está obligado" },
+      "Debe presentar la declaración, en el modelo 100, si su renta imponible pasa de 100.000 euros. También a partir de 36.000 euros, o de 30.000 euros en la clase 1a, cuando junta varios ingresos con retención: dos empresas, un salario y una pensión, o una pareja que declara junta y en la que los dos cobran salario. Muchas parejas con dos salarios están por eso obligadas sin saberlo.",
+      "También está obligado, sea cual sea el salario, si tiene más de 600 euros netos al año de ingresos sin retención: alquileres, trabajo por cuenta propia, ingresos del extranjero. Y siempre debe responder si Hacienda le pide una declaración.",
+      { h: "A quién le conviene hacerla" },
+      "Si no está obligado, puede declarar voluntariamente para contar gastos que la retención mensual ignora: intereses de una hipoteca, seguros y ahorro para la jubilación, ahorro vivienda, donaciones, cuidado de los hijos o gastos extraordinarios. El año en que llega o se va, el cálculo anual sale casi siempre a su favor, porque el impuesto se descontó como si ganara ese salario todo el año.",
+      "Hay dos formularios. El décompte annuel, modelo 163, es una solicitud sencilla, para asalariados y pensionistas que no presentan declaración. La declaración modelo 100 es más completa y hace falta en cuanto hay algo más que salarios. En los dos casos, si pagó de más, Hacienda le devuelve la diferencia.",
+      { h: "Los plazos" },
+      "Desde el año fiscal 2022, la declaración se presenta como muy tarde el 31 de diciembre del año siguiente. La antigua fecha del 31 de marzo, que todavía aparece en muchos sitios, ya no vale. Para los ingresos de 2025, los formularios se abrieron en abril de 2026 y el plazo es el 31 de diciembre de 2026. Para los de 2026, es el 31 de diciembre de 2027.",
+      "Si está obligado, un retraso puede costar un recargo o una multa. Si declara voluntariamente es más duro: una solicitud presentada después del 31 de diciembre no cuenta, sin prórroga posible. La devolución se pierde. No espere a la última semana del año.",
+      { h: "Presentar, y después comprobar" },
+      "Se presenta por internet, en MyGuichet.lu, con un asistente que hace las preguntas una a una y permite adjuntar los documentos. También se acepta en papel, enviado a su oficina de impuestos. Reúna antes los certificados anuales de salario, los documentos del banco y de los seguros, y las pruebas de los ingresos del extranjero.",
+      "Unos meses después recibe la liquidación (bulletin d'impôt), con una cantidad que pagar o que cobrar. Léala línea por línea: una deducción olvidada o una clase equivocada no se corrige sola. Tiene tres meses para reclamar por escrito al director de la administración de impuestos. Sin respuesta al cabo de seis meses, puede ir al tribunal administrativo. Pasados los tres meses, la liquidación es definitiva, incluso con un error evidente."],
+    aRetenir: ["Obligatoria por encima de 100.000 euros, o a partir de 36.000 euros con varios salarios.", "Plazo: 31 de diciembre del año siguiente, sin segunda oportunidad para una solicitud voluntaria.", "Tres meses para reclamar contra la liquidación, por escrito, al director."],
+    faq: [
+      ["Comment récupérer un trop-payé d'impôt sur mon salaire ?", "¿Cómo recupero el impuesto que pagué de más?", "Pida un décompte annuel, modelo 163, o presente una declaración modelo 100, en MyGuichet.lu o en papel. Es útil sobre todo si solo trabajó parte del año o si tiene gastos que deducir. La solicitud se hace antes del 31 de diciembre del año siguiente."],
+      ["Suis-je obligé de faire une déclaration d'impôt au Luxembourg ?", "¿Estoy obligado a hacer la declaración de la renta?", "Sí, si la renta imponible pasa de 100.000 euros, si pasa de 36.000 euros con varios salarios o pensiones en casa, o si tiene más de 600 euros de ingresos sin retención, como alquileres. En los demás casos es voluntaria, pero a menudo compensa."],
+      ["Je ne suis pas d'accord avec mon bulletin d'impôt, que faire ?", "No estoy de acuerdo con la liquidación de Hacienda. ¿Qué hago?", "Tiene tres meses desde que la recibe para reclamar, en MyGuichet, por correo o en mano. Para un simple error, pida primero una corrección a su oficina. Pague igualmente mientras espera. Sin respuesta después de seis meses, puede ir al Tribunal administrativo, con o sin abogado."]]
+  },
+  nationalite: {
+    fichier: "nacionalidad-luxemburguesa", titre: "Nacionalidad luxemburguesa", seo: "Nacionalidad luxemburguesa: condiciones, examen de idioma y doble nacionalidad", theme: "Instalarse",
+    resume: "Puede tener dos nacionalidades, pero hay que llevar aquí varios años y aprobar un examen de idioma.",
+    corps: [
+      "Luxemburgo acepta la doble nacionalidad: para hacerse luxemburgués no tiene que dejar su nacionalidad de origen. Es una diferencia importante con otros países, y muchas personas que viven aquí desde hace tiempo se interesan por ello.",
+      "El camino principal es la naturalización. Hay que ser mayor de edad y vivir legalmente en Luxemburgo desde hace al menos cinco años, el último sin interrupción. También debe aprobar el examen de luxemburgués y seguir el curso « Vivre ensemble au Grand-Duché de Luxembourg », o aprobar el examen sobre ese curso. La solicitud se entrega en persona en el municipio donde vive, y es gratuita. Hay otros caminos según la familia, por ejemplo para los niños nacidos en Luxemburgo o para quien tiene un antepasado luxemburgués.",
+      "A una persona condenada a una pena de prisión de cierta duración se le puede rechazar la solicitud. Compruebe las condiciones en la página oficial antes de reunir los papeles, y empiece pronto por el idioma: es lo que más tiempo lleva."],
+    aRetenir: ["Doble nacionalidad aceptada.", "Examen de luxemburgués y curso « Vivre ensemble ».", "Cinco años de residencia legal, el último sin interrupción."],
+    faq: [
+      ["L'examen de luxembourgeois pour la nationalité, quel niveau et quel prix ?", "¿Qué nivel y qué precio tiene el examen de luxemburgués?", "La inscripción cuesta 75 euros, que se pueden devolver en ciertas condiciones. Hace falta el nivel A2 para hablar y B1 para comprender. Debe tener la mitad de los puntos en la parte oral, o de media en las dos pruebas. Inscríbase en el sitio del instituto de idiomas (INLL) y siga también el curso « Vivre ensemble », que es gratuito."],
+      ["Peut-on devenir luxembourgeois sans réussir l'examen de langue ?", "¿Puedo ser luxemburgués sin aprobar el examen de idioma?", "Sí, en ciertos casos: después de 20 años de residencia basta un curso de luxemburgués de 24 horas. Hay otros casos: siete años de escuela en Luxemburgo, o un padre, madre o abuelo luxemburgués. Si está casado con una persona luxemburguesa, el examen hace falta, pero no se pide tiempo de residencia si vive aquí. La solicitud se hace en su municipio."],
+      ["Mon enfant est né au Luxembourg, est-il luxembourgeois ?", "Mi hijo ha nacido en Luxemburgo. ¿Es luxemburgués?", "Sí, desde el nacimiento, si uno de los padres es luxemburgués o también nació aquí. Si no, lo será automáticamente a los 18 años, con dos condiciones: haber vivido aquí legalmente los últimos 5 años, y que uno de los padres viviera aquí legalmente desde hacía al menos 12 meses cuando nació."]]
+  },
+  transport: {
+    fichier: "transporte-publico-gratis", titre: "Transporte público gratis", seo: "Transporte gratis en Luxemburgo: qué se paga y qué no", theme: "Transporte",
+    resume: "Gratis en todo el país desde marzo de 2020, pero no todos los municipios están bien comunicados.",
+    corps: [
+      "Desde el 1 de marzo de 2020, los autobuses, los tranvías y los trenes en segunda clase son gratis para todos, en todo el país, sin billete. Quien vive al otro lado de la frontera también lo aprovecha, pero solo en la parte luxemburguesa del trayecto. Dos cosas se siguen pagando: la primera clase de los trenes y el trayecto más allá de la frontera.",
+      "La primera clase cuesta 3 euros por dos horas, 6 euros al día, 60 euros al mes o 500 euros al año. En los autobuses RegioZone que cruzan la frontera, cuente 3 euros por dos horas, 5 euros al día, 40 euros al mes o 360 euros al año. El billete se compra antes de subir, en la aplicación CFL go o en las máquinas de los CFL. En tren, la segunda clase es gratis hasta Athus, Audun-le-Tiche y Volmerange-les-Mines.",
+      "Para una familia el ahorro es grande, y puede evitar comprar un segundo coche. Pero tiene que haber conexiones: la red es buena alrededor de la capital y a lo largo de las líneas de tren, y mucho más débil en el campo, donde el coche suele ser indispensable.",
+      "Antes de elegir un municipio, mire los horarios de la parada más cercana a las horas que necesita, y no solo si hay una línea. También hay aparcamientos a la entrada de la ciudad (P+R), gratis las primeras 24 horas en Bouillon y en Kockelscheuer, para dejar el coche y seguir en transporte público."],
+    aRetenir: ["Gratis en todo el país en segunda clase, sin billete.", "De pago: la primera clase y el trayecto más allá de la frontera.", "Mirar las conexiones reales antes de elegir un municipio.", "Puede evitar la compra de un segundo coche."],
+    faq: [
+      ["Peut-on vivre au Luxembourg sans voiture ?", "¿Se puede vivir en Luxemburgo sin coche?", "Sí, en la capital, alrededor de ella y a lo largo de las líneas de tren. En el campo es más difícil. Antes de elegir vivienda, mire los horarios de la parada más cercana a las horas que necesita."],
+      ["Où garer ma voiture sans payer cher à Luxembourg-Ville ?", "¿Dónde aparco barato en la ciudad de Luxemburgo?", "Deje el coche en un aparcamiento P+R a la entrada de la ciudad y siga en autobús o tranvía, que son gratis. En el P+R Bouillon las primeras 24 horas son gratis, después son 10 € al día. En el centro, un día puede costar hasta 28 €."]]
+  },
+  pension: {
+    fichier: "jubilacion", titre: "Jubilación", seo: "Jubilación en Luxemburgo: edad, años en España, solicitud y cantidad", theme: "Dinero e impuestos",
+    resume: "Con diez años cotizados tiene derecho a la jubilación a los 65 años. Los años en otros países de la Unión cuentan para llegar.",
+    corps: [
+      "En el sector privado, la jubilación la gestiona la Caisse nationale d'assurance pension, la CNAP. Cotiza automáticamente desde el primer salario luxemburgués. Muchos no saben que los años trabajados en otro país de Europa, como España, no se pierden: se suman a los de Luxemburgo, según reglas que conviene conocer pronto.",
+      { h: "Las tres edades" },
+      "La edad legal es de 65 años, con al menos 120 meses, es decir, diez años de seguro. Nada es automático: tiene que presentar la solicitud.",
+      "Se puede salir antes en dos casos. A los 57 años, con 480 meses, cuarenta años, solo de cotización obligatoria. A los 60 años, también con 480 meses, pero aquí cuentan otros periodos, como los años de estudios o de crianza de los hijos, siempre que al menos 120 meses sean de cotización real.",
+      { h: "Lo que cambió la reforma" },
+      "La ley votada el 18 de diciembre de 2025 no tocó los 65 años ni la salida a los 57 años. Subió las cotizaciones del 24 % al 25,5 % el 1 de enero de 2026, repartidas por igual entre trabajador, empresa y Estado: 8,5 % cada uno.",
+      "Alargó sobre todo la salida a los 60 años. A los 480 meses se añaden meses de más: un mes desde el 1 de julio de 2026, dos meses a partir del 1 de enero de 2027, cuatro en 2028, seis en 2029 y ocho a partir de 2030. Hay que hacerlos después de tener a la vez 60 años y 480 meses de seguro. Quien tiene cuarenta años de cotización obligatoria no se ve afectado.",
+      "Para quien ya cobra una pensión, la CNAP anuncia una subida del 2,3 % de la cantidad bruta a partir del 1 de enero de 2027, sin solicitud.",
+      "Tres medidas más. Los años de estudios cuentan desde los 18 años, hasta nueve años, y ya no existe el límite de los 27 años. Ahora hay en el sector privado una jubilación progresiva, para trabajar menos y cobrar ya una parte, con el acuerdo de la empresa. Y hay una rebaja de impuestos para quien sigue trabajando cuando ya podía jubilarse: se pide en MyGuichet, con un certificado de la CNAP.",
+      { h: "Ha trabajado en varios países" },
+      "Cada país de la Unión paga su propia pensión, solo por los años cotizados allí. Pero los periodos en el extranjero cuentan para tener derecho. Para una pensión luxemburguesa hacen falta al menos un año de seguro en Luxemburgo y diez años en total con los demás países de la Unión. Con menos de un año, los meses luxemburgueses los asume el otro país.",
+      "Las edades cambian de un país a otro. Por eso es frecuente cobrar la parte luxemburguesa unos años antes que la otra, o al revés, y vivir un tiempo con una pensión incompleta. La CNAP aconseja hacer la solicitud varios meses antes, para que las cajas extranjeras tengan tiempo de enviar los datos.",
+      { h: "Comprobar y completar la carrera" },
+      "Cada año la CNAP envía un extracto de la carrera a quien cotizó en Luxemburgo el año anterior y todavía no cobra pensión. Léalo: un periodo que falta se corrige fácilmente mientras hay pruebas, mucho menos veinte años después. También puede pedir una estimación de la cantidad.",
+      "Puede rellenar un hueco. El seguro continuado permite cotizar por su cuenta después de un empleo, si tiene doce meses de seguro obligatorio en los tres años anteriores y lo pide en un plazo de seis meses. La compra retroactiva permite recuperar ciertos periodos, sobre todo los dedicados a la familia: hay que tener al menos doce meses de seguro obligatorio, no cobrar todavía una pensión y no haber pasado de los 65 años. El plazo de seis meses es el que más gente pierde, porque nadie se lo recuerda cuando deja el empleo."],
+    aRetenir: ["Diez años de seguro para jubilarse a los 65 años, y la solicitud nunca es automática.", "Los años en otros países de la Unión cuentan para tener derecho, pero cada país paga su parte.", "La salida a los 60 años pide meses de más desde julio de 2026, hasta ocho en 2030."],
+    faq: [
+      ["Puis-je toucher ma pension luxembourgeoise à l'étranger ?", "¿Puedo cobrar la pensión luxemburguesa en España?", "Sí. La CNAP puede pagar en la cuenta bancaria que usted quiera, también en el extranjero. Una transferencia internacional puede tardar varios días. Avísela si cambia de dirección."],
+      ["Je pars bientôt à la retraite, quelles démarches faire ?", "Me voy a jubilar pronto. ¿Qué tengo que hacer?", "La pensión no llega sola: hay que pedirla. En Luxemburgo, escriba a la CNAP de 2 a 6 meses antes de la fecha que quiere, o al menos 6 meses antes si también trabajó en el extranjero. Si vive en un país vecino, pasa en principio por la caja de ese país, que avisa a Luxemburgo."],
+      ["Puis-je travailler en touchant ma pension ?", "¿Puedo trabajar y cobrar la pensión?", "Sí. Con la jubilación a partir de los 65 años puede trabajar sin que baje. Con una jubilación anticipada, antes de los 65 años, hay otras reglas: pregunte a la CNAP antes de firmar un contrato."],
+      ["Combien vais-je toucher de pension ?", "¿Cuánto voy a cobrar de jubilación?", "La pensión suma dos partes: una depende de los años de seguro, 40 como máximo, la otra de los salarios por los que cotizó. Solo la CNAP conoce su carrera: pídale un cálculo, en el (+352) 22 41 41 - 6500."]]
+  },
+  deductions: {
+    fichier: "deducciones-de-impuestos", titre: "Lo que baja su impuesto", seo: "Deducciones de impuestos en Luxemburgo: trayectos, seguros, cuidado de los hijos", theme: "Dinero e impuestos",
+    resume: "Además de la clase, varios gastos se deducen: trayectos, jubilación, ahorro vivienda, cuidado de los hijos.",
+    corps: [
+      "Lo que cobra cada mes no lo dice todo: una parte del impuesto se ajusta en la declaración, y varios gastos se pueden deducir. Para una familia, conocerlos puede cambiar el resultado en varios miles de euros.",
+      { h: "Las cantidades que se aplican solas" },
+      "Una cantidad fija para gastos de trabajo y otra para gastos especiales cuentan automáticamente, sin pruebas. Son un mínimo: si sus gastos reales son mayores, vale la pena declararlos.",
+      { h: "Los principales gastos que se deducen" },
+      "Los trayectos entre casa y trabajo se deducen según una tabla basada en la distancia, lo que cuenta sobre todo para quien vive lejos. Los intereses de la hipoteca de la vivienda donde vive tienen sus propias reglas.",
+      "Cuentan también el ahorro para la jubilación, los seguros de vida y de responsabilidad civil, el ahorro vivienda y, para quien tiene hijos, su cuidado. Cada gasto tiene su límite, que a veces depende del hogar.",
+      { h: "Las pensiones que paga" },
+      "Una pensión alimenticia pagada al excónyuge se puede deducir en ciertas condiciones, aunque la persona viva en el extranjero. Muchos recién llegados lo olvidan, y puede ser bastante.",
+      "Las cantidades y los límites cambian con frecuencia. El simulador de esta guía solo trata del impuesto descontado del salario. Para la declaración, use las páginas oficiales de la administración de impuestos, o pida ayuda el primer año."],
+    aRetenir: ["Las cantidades fijas son un mínimo, no un máximo.", "Se deducen los trayectos, la jubilación, el ahorro vivienda y el cuidado de los hijos.", "Pedir ayuda para la primera declaración."],
+    faq: [
+      ["Comment déclarer une femme de ménage ?", "¿Cómo declaro a una empleada de la limpieza?", "En MyGuichet, o con un formulario en papel, en los 8 días siguientes al primer día. Indica el salario neto: el CCSS calcula lo demás y le envía la factura. Usted paga las cotizaciones y un impuesto del 10 %. La persona queda protegida en caso de enfermedad o de accidente de trabajo."]]
+  },
+  coup_dur: {
+    fichier: "falta-de-dinero", titre: "Cuando falta dinero", seo: "Ayudas en Luxemburgo cuando falta dinero: alquiler, deudas, comida, alojamiento", theme: "En caso de dificultades",
+    resume: "Alquiler atrasado, deudas, pensión alimenticia sin pagar: a quién acudir y qué ayudas existen.",
+    corps: [
+      "No espere a tener varios meses de retraso. El primer contacto es el servicio social de su municipio, el office social: ve a qué tiene derecho, ayuda a rellenar las solicitudes y puede adelantar una ayuda si un subsidio tarda.",
+      { h: "El office social" },
+      "Quien está legalmente en Luxemburgo tiene en principio derecho a la ayuda social. Puede ser acompañamiento, ayuda en dinero o en especie y, si hace falta, un alojamiento de urgencia. Un ciudadano de la Unión Europea sin empleo no tiene derecho a la ayuda en dinero durante los primeros tres meses, ni mientras busca su primer empleo.",
+      { h: "El REVIS, renta de inclusión social" },
+      "Completa los ingresos de una familia que queda por debajo de cierto límite. En general hay que tener al menos 25 años, vivir legalmente en Luxemburgo y estar inscrito en la ADEM, el servicio de empleo, si puede trabajar. Quien viene de un país de fuera de la Unión Europea debe haber vivido aquí en principio cinco años en los últimos veinte. La solicitud se hace al Fonds national de solidarité.",
+      { h: "Una pensión alimenticia que no llega" },
+      "Si un tribunal fijó la pensión y los medios legales no han dado resultado, el Fonds national de solidarité puede adelantar el dinero y reclamarlo después al otro progenitor. Hay que vivir en Luxemburgo desde hace cinco años sin interrupción y estar en dificultades económicas.",
+      { h: "Demasiadas deudas" },
+      "Existe un procedimiento de sobreendeudamiento para particulares que viven en Luxemburgo. Empieza con un intento de acuerdo en la comisión de mediación y, si no hay acuerdo, pasa al juez de paz. Mientras tanto no pida otro crédito: puede quedar excluido del procedimiento."],
+    aRetenir: ["Primer paso: el office social de su municipio.", "REVIS y pensión alimenticia sin pagar: Fonds national de solidarité.", "Alquiler atrasado: escriba al propietario y proponga un plan de pago antes de que actúe."],
+    faq: [
+      ["Je n'ai nulle part où dormir ce soir, où aller ?", "No tengo dónde dormir esta noche. ¿Adónde puedo ir?", "En invierno, del 15 de noviembre al 15 de abril, un albergue de urgencia en Findel recibe a adultos sin hogar, con cama y comidas. El invierno pasado la inscripción era en el lugar, de 11:30 a 16 h, y las puertas abrían de 19 h a 23 h. Llame al 621 148 508 para confirmar. El resto del año, el office social de su municipio puede encontrar un alojamiento de urgencia."],
+      ["Je n'ai plus d'argent pour manger, où trouver de l'aide ?", "No tengo dinero para comer. ¿Dónde encuentro ayuda?", "Vaya al office social de su municipio: puede darle acceso a una tienda social. En la ciudad de Luxemburgo paga 2 euros con una tarjeta del office social. Si vive en la calle, la Cruz Roja sirve sopa y comidas calientes en el 1a, rue Willy Goergen."],
+      ["Je n'arrive plus à payer mon loyer, qui peut m'aider ?", "Ya no puedo pagar el alquiler. ¿Quién me puede ayudar?", "El office social de su municipio: ve a qué tiene derecho, ayuda con las solicitudes y puede adelantar una ayuda. Avise también al propietario y proponga un plan de pago por escrito. Mire además si tiene derecho a la ayuda al alquiler."],
+      ["Comment avoir un avocat gratuit ?", "¿Cómo consigo un abogado gratis?", "Pida la asistencia jurídica (assistance judiciaire) al decano del Colegio de Abogados, en Luxemburgo o en Diekirch. La solicitud es gratuita. Los ingresos deben estar al nivel del REVIS, con excepciones según su situación. Un menor puede obtenerla sean cuales sean los ingresos de los padres."],
+      ["J'ai trop de dettes, existe-t-il une procédure ?", "Tengo demasiadas deudas. ¿Hay algún procedimiento?", "Sí, el de sobreendeudamiento, para particulares que viven en Luxemburgo. Empieza con un intento de acuerdo en la comisión de mediación y, sin acuerdo, pasa al juez de paz. Evite cualquier crédito nuevo durante ese tiempo."]]
   }
 };
