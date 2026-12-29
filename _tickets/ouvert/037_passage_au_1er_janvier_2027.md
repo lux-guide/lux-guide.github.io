@@ -13,6 +13,7 @@ conge_parental, animaux, vote, energie, et trois questions. Voir aussi app/avant
 - Puis `node _outils/pages.js`.
 
 - Le tableau des coefficients de `app/loyer.js` (ANNEE, COEF) : prendre celui de 2027 dès que logement.public.lu publie sa calculatrice à jour.
+- Réponse « Quel est le salaire minimum au Luxembourg ? » (six langues) : retirer le montant de 2026, garder 2 876,60 et 3 451,92 euros.
 - `_outils/comparaison.js` : salaire minimum du Luxembourg (2 876,60 en premier) et de la France (le Smic change au 1er janvier).
 - `node _outils/lois.js` : le 1er janvier, il prendra seul les versions 2027 du Code du travail, du Revis et des aides au logement (vérifié le 28-12 : les textes sont déjà publiés).
 - `_outils/conventions.js` : relire l'indice sur la page des paramètres sociaux du CCSS et corriger `salaires.indice` s'il a changé.

@@ -36,7 +36,9 @@
    "Le propriétaire ne me rend pas ma garantie locative, que faire ?": "925c2cf4de85",
    "Mon propriétaire augmente le loyer, en a-t-il le droit ?": "702fab344f9d",
    "En colocation, dois-je payer si un colocataire ne paie plus ?": "99d8e2cd219d",
-   "Quelle garantie locative un bailleur peut-il demander ?": "16a207c170cc"
+   "Quelle garantie locative un bailleur peut-il demander ?": "16a207c170cc",
+   "Qui paie les frais d'agence d'une location ?": "894215056e7a",
+   "Le propriétaire peut-il demander plusieurs mois de loyer d'avance ?": "007686aee0f4"
   },
   "chomage": {
    "corps": "4db5e95c91fe",
@@ -55,7 +57,8 @@
    "Combien l'État paie-t-il pour la crèche ?": "b58ddf9169cc",
    "La garde avant et après l'école est-elle payante ?": "7888d772cd60",
    "Je suis frontalier, ai-je droit au chèque-service pour la crèche ?": "819e36eb293f",
-   "Comment employer une nounou ou une baby-sitter à la maison ?": "2f35d00658bc"
+   "Comment employer une nounou ou une baby-sitter à la maison ?": "2f35d00658bc",
+   "Existe-t-il une aide pour la crèche ?": "2f5ccae02d44"
   },
   "contrat_travail": {
    "corps": "da455144cbe4",
@@ -69,7 +72,14 @@
    "Mon employeur peut-il me changer de lieu de travail ou baisser mon salaire ?": "6c110e9d8229",
    "Mon collègue gagne plus que moi pour le même travail, est-ce légal ?": "57fffbf3f0b1",
    "Quel contrat pour les vendanges ou un travail saisonnier ?": "de22f75ed64f",
-   "Quel préavis pour démissionner d'un CDI ?": "912e4c5accd0"
+   "Quel préavis pour démissionner d'un CDI ?": "912e4c5accd0",
+   "Quelle est la durée de la période d'essai au Luxembourg ?": "b30405d3ed66",
+   "Mon employeur m'a licencié sans donner de raison, est-ce légal ?": "959b4daa61d7",
+   "Combien d'heures travaille-t-on par semaine ?": "5eb52387e5a8",
+   "Le travail de nuit est-il payé plus cher ?": "53dbe029b483",
+   "Puis-je demander à passer à temps partiel ?": "d9e5295d6bfb",
+   "Que se passe-t-il si mon entreprise fait faillite ?": "bba3908049e3",
+   "Quel est le salaire minimum au Luxembourg ?": "89827cf0e082"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -86,21 +96,25 @@
    "C'est quoi la fiche de retenue d'impôt ?": "f3186acab231",
    "Quelle classe d'impôt pour un parent seul ?": "15b01285f552",
    "Pourquoi la déclaration se solde-t-elle souvent par un montant à payer ?": "d0d354479ec3",
-   "Un divorce ou un décès fait-il changer de classe d'impôt immédiatement ?": "4df1fa6d5a40"
+   "Un divorce ou un décès fait-il changer de classe d'impôt immédiatement ?": "4df1fa6d5a40",
+   "Pourquoi mon salaire net est-il plus bas que le brut ?": "596ec9b40e37"
   },
   "nationalite": {
    "corps": "a863b0f46ea7",
    "L'examen de luxembourgeois pour la nationalité, quel niveau et quel prix ?": "dabe9bfaac29",
    "Peut-on devenir luxembourgeois sans réussir l'examen de langue ?": "17c06bee54c3",
    "Mon enfant est né au Luxembourg, est-il luxembourgeois ?": "8dcebbb18fd3",
-   "Combien de temps faut-il pour obtenir la nationalité ?": "ab6e42498441"
+   "Combien de temps faut-il pour obtenir la nationalité ?": "ab6e42498441",
+   "Peut-on avoir la double nationalité ?": "aa468bd6ec74"
   },
   "probleme_travail": {
    "corps": "022a06615a9c",
    "Je subis un harcèlement au travail, que faire ?": "d7095f2643ca",
    "Suis-je protégée contre le licenciement si je suis enceinte ?": "b10ed34d7a0f",
    "Que faire après un accident du travail ou de trajet ?": "e65ceec8c048",
-   "On me traite mal au travail à cause de mon origine, que faire ?": "b22d6137ad70"
+   "On me traite mal au travail à cause de mon origine, que faire ?": "b22d6137ad70",
+   "Combien suis-je payé si je travaille le dimanche ?": "15990c60b10e",
+   "Mon employeur ne me donne pas de fiche de salaire": "e10372f3738b"
   },
   "titre_sejour": {
    "corps": "a9d4ecab39a8",
@@ -110,7 +124,11 @@
    "Mon conjoint peut-il travailler avec un titre de séjour « membre de famille » ?": "f85b90e2430a",
    "Comment inviter un proche qui a besoin d'un visa ?": "e21ca3481596",
    "Comment faire venir ma famille au Luxembourg ?": "dc97c61a02f0",
-   "Mon visa est refusé, comment faire un recours ?": "04a931a0608a"
+   "Mon visa est refusé, comment faire un recours ?": "04a931a0608a",
+   "Je ne suis pas européen, comment obtenir un titre de séjour ?": "65d94bdc03d4",
+   "Combien de temps faut-il pour obtenir un titre de séjour ?": "5747ec8dbb76",
+   "Quand renouveler mon titre de séjour ?": "7cf45626e909",
+   "Puis-je changer d'employeur avec un titre de séjour ?": "327f6ca10b5f"
   },
   "maladie": {
    "corps": "d1f9901755e6",
@@ -118,14 +136,18 @@
    "Peut-on être licencié pendant un arrêt maladie ?": "d1110a007bee",
    "Ai-je le droit de sortir ou de partir à l'étranger pendant un arrêt maladie ?": "44f0a50a544d",
    "Je suis épuisé par mon travail, je pense au burn-out : que faire ?": "0c2cb7d6be19",
-   "Combien de temps puis-je rester en arrêt maladie ?": "9d252a6e3ee9"
+   "Combien de temps puis-je rester en arrêt maladie ?": "9d252a6e3ee9",
+   "Faut-il un certificat médical pour un seul jour de maladie ?": "3291a04bf0be"
   },
   "frontalier": {
    "corps": "be9038450d3c",
    "Vaut-il mieux habiter au Luxembourg ou de l'autre côté de la frontière ?": "256c4eaf2614",
    "Je suis frontalier, puis-je voir un médecin dans mon pays ?": "e65789686459",
    "J'habite en France : dois-je déclarer mon compte luxembourgeois ?": "923b0e9ca90a",
-   "J'ai un emploi au Luxembourg et un petit travail dans mon pays : quelle sécurité sociale ?": "f58f67853b00"
+   "J'ai un emploi au Luxembourg et un petit travail dans mon pays : quelle sécurité sociale ?": "f58f67853b00",
+   "Où un frontalier paie-t-il ses impôts ?": "ed048d117cd3",
+   "Puis-je travailler au Luxembourg et habiter en France, en Belgique ou en Allemagne ?": "04fa971f2dcc",
+   "Combien de jours de télétravail un frontalier peut-il faire ?": "b3e189da5769"
   },
   "assurance_sante": {
    "corps": "287bd67535c9",
@@ -134,7 +156,8 @@
    "Mon conjoint ne travaille pas, a-t-il l'assurance maladie avec moi ?": "c219b5d09c0b",
    "Je n'ai pas de travail, comment avoir une assurance maladie ?": "2c5423bed025",
    "Combien coûte un séjour à l'hôpital ?": "b0b52002f99f",
-   "Suis-je couvert si je tombe malade en vacances à l'étranger ?": "bd3f354c7dc2"
+   "Suis-je couvert si je tombe malade en vacances à l'étranger ?": "bd3f354c7dc2",
+   "Les lunettes sont-elles remboursées ?": "5eb32729857c"
   },
   "banque": {
    "corps": "018bb76126ed",
@@ -174,7 +197,10 @@
    "Mon voisin fait du bruit la nuit, que faire ?": "05d20fe2e868",
    "Puis-je tondre ma pelouse le dimanche ?": "6edc820381fe",
    "Qui doit enlever la neige du trottoir ?": "2588ecb983c1",
-   "Le bruit des avions me gêne, que faire ?": "460a097f9716"
+   "Le bruit des avions me gêne, que faire ?": "460a097f9716",
+   "Puis-je sous-louer mon logement ou une chambre ?": "392b14c1e516",
+   "Le propriétaire refuse de faire des réparations, que faire ?": "e9b3ab9ff4c0",
+   "Mon bail arrive à sa fin, dois-je partir ?": "0f0ec96f67ba"
   },
   "violences": {
    "corps": "c91e3299a1fd",
@@ -204,7 +230,8 @@
    "Je pars bientôt à la retraite, quelles démarches faire ?": "365963f3ca7a",
    "Puis-je travailler en touchant ma pension ?": "5247888c17a6",
    "Combien vais-je toucher de pension ?": "1a38a930a0cc",
-   "À quel âge peut-on partir à la retraite au Luxembourg ?": "f0f7c6905760"
+   "À quel âge peut-on partir à la retraite au Luxembourg ?": "f0f7c6905760",
+   "J'ai travaillé en France puis au Luxembourg, est-ce que mes années françaises comptent ?": "887309b0dc68"
   },
   "sante_pratique": {
    "corps": "9c3e15276e63",
@@ -218,7 +245,8 @@
    "À quel âge peut-on acheter de l'alcool ou des cigarettes ?": "4babd3f74938",
    "Je ne vais pas bien, à qui parler tout de suite ?": "2bca8b68e708",
    "Comment trouver un médecin ou un pédiatre ?": "8ea52c03a636",
-   "Quel numéro d'urgence appeler ?": "fa53773b6e81"
+   "Quel numéro d'urgence appeler ?": "fa53773b6e81",
+   "J'ai mal aux dents la nuit ou le week-end, qui appeler ?": "0f100c87ca6b"
   },
   "declaration_impot": {
    "corps": "129d527d6c44",
@@ -474,7 +502,9 @@
    "Le propriétaire ne me rend pas ma garantie locative, que faire ?": "925c2cf4de85",
    "Mon propriétaire augmente le loyer, en a-t-il le droit ?": "702fab344f9d",
    "En colocation, dois-je payer si un colocataire ne paie plus ?": "99d8e2cd219d",
-   "Quelle garantie locative un bailleur peut-il demander ?": "16a207c170cc"
+   "Quelle garantie locative un bailleur peut-il demander ?": "16a207c170cc",
+   "Qui paie les frais d'agence d'une location ?": "894215056e7a",
+   "Le propriétaire peut-il demander plusieurs mois de loyer d'avance ?": "007686aee0f4"
   },
   "chomage": {
    "corps": "4db5e95c91fe",
@@ -493,7 +523,8 @@
    "Combien l'État paie-t-il pour la crèche ?": "b58ddf9169cc",
    "La garde avant et après l'école est-elle payante ?": "7888d772cd60",
    "Je suis frontalier, ai-je droit au chèque-service pour la crèche ?": "819e36eb293f",
-   "Comment employer une nounou ou une baby-sitter à la maison ?": "2f35d00658bc"
+   "Comment employer une nounou ou une baby-sitter à la maison ?": "2f35d00658bc",
+   "Existe-t-il une aide pour la crèche ?": "2f5ccae02d44"
   },
   "contrat_travail": {
    "corps": "da455144cbe4",
@@ -507,7 +538,14 @@
    "Mon employeur peut-il me changer de lieu de travail ou baisser mon salaire ?": "6c110e9d8229",
    "Mon collègue gagne plus que moi pour le même travail, est-ce légal ?": "57fffbf3f0b1",
    "Quel contrat pour les vendanges ou un travail saisonnier ?": "de22f75ed64f",
-   "Quel préavis pour démissionner d'un CDI ?": "912e4c5accd0"
+   "Quel préavis pour démissionner d'un CDI ?": "912e4c5accd0",
+   "Quelle est la durée de la période d'essai au Luxembourg ?": "b30405d3ed66",
+   "Mon employeur m'a licencié sans donner de raison, est-ce légal ?": "959b4daa61d7",
+   "Combien d'heures travaille-t-on par semaine ?": "5eb52387e5a8",
+   "Le travail de nuit est-il payé plus cher ?": "53dbe029b483",
+   "Puis-je demander à passer à temps partiel ?": "d9e5295d6bfb",
+   "Que se passe-t-il si mon entreprise fait faillite ?": "bba3908049e3",
+   "Quel est le salaire minimum au Luxembourg ?": "89827cf0e082"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -524,21 +562,25 @@
    "C'est quoi la fiche de retenue d'impôt ?": "f3186acab231",
    "Quelle classe d'impôt pour un parent seul ?": "15b01285f552",
    "Pourquoi la déclaration se solde-t-elle souvent par un montant à payer ?": "d0d354479ec3",
-   "Un divorce ou un décès fait-il changer de classe d'impôt immédiatement ?": "4df1fa6d5a40"
+   "Un divorce ou un décès fait-il changer de classe d'impôt immédiatement ?": "4df1fa6d5a40",
+   "Pourquoi mon salaire net est-il plus bas que le brut ?": "596ec9b40e37"
   },
   "nationalite": {
    "corps": "a863b0f46ea7",
    "L'examen de luxembourgeois pour la nationalité, quel niveau et quel prix ?": "dabe9bfaac29",
    "Peut-on devenir luxembourgeois sans réussir l'examen de langue ?": "17c06bee54c3",
    "Mon enfant est né au Luxembourg, est-il luxembourgeois ?": "8dcebbb18fd3",
-   "Combien de temps faut-il pour obtenir la nationalité ?": "ab6e42498441"
+   "Combien de temps faut-il pour obtenir la nationalité ?": "ab6e42498441",
+   "Peut-on avoir la double nationalité ?": "aa468bd6ec74"
   },
   "probleme_travail": {
    "corps": "022a06615a9c",
    "Je subis un harcèlement au travail, que faire ?": "d7095f2643ca",
    "Suis-je protégée contre le licenciement si je suis enceinte ?": "b10ed34d7a0f",
    "Que faire après un accident du travail ou de trajet ?": "e65ceec8c048",
-   "On me traite mal au travail à cause de mon origine, que faire ?": "b22d6137ad70"
+   "On me traite mal au travail à cause de mon origine, que faire ?": "b22d6137ad70",
+   "Combien suis-je payé si je travaille le dimanche ?": "15990c60b10e",
+   "Mon employeur ne me donne pas de fiche de salaire": "e10372f3738b"
   },
   "maladie": {
    "corps": "d1f9901755e6",
@@ -546,7 +588,8 @@
    "Peut-on être licencié pendant un arrêt maladie ?": "d1110a007bee",
    "Ai-je le droit de sortir ou de partir à l'étranger pendant un arrêt maladie ?": "44f0a50a544d",
    "Après un long arrêt, puis-je reprendre le travail petit à petit ?": "6820d90b3684",
-   "Combien de temps puis-je rester en arrêt maladie ?": "9d252a6e3ee9"
+   "Combien de temps puis-je rester en arrêt maladie ?": "9d252a6e3ee9",
+   "Faut-il un certificat médical pour un seul jour de maladie ?": "3291a04bf0be"
   },
   "frontalier": {
    "corps": "be9038450d3c",
@@ -554,7 +597,9 @@
    "Combien de jours de télétravail un frontalier peut-il faire ?": "b3e189da5769",
    "J'ai un emploi au Luxembourg et un petit travail dans mon pays : quelle sécurité sociale ?": "f58f67853b00",
    "Je suis frontalier, puis-je voir un médecin dans mon pays ?": "e65789686459",
-   "Combien de cigarettes et d'alcool puis-je rapporter du Luxembourg ?": "70b1a0635364"
+   "Combien de cigarettes et d'alcool puis-je rapporter du Luxembourg ?": "70b1a0635364",
+   "Où un frontalier paie-t-il ses impôts ?": "ed048d117cd3",
+   "Puis-je travailler au Luxembourg et habiter en France, en Belgique ou en Allemagne ?": "04fa971f2dcc"
   },
   "assurance_sante": {
    "corps": "287bd67535c9",
@@ -563,7 +608,8 @@
    "Mon conjoint ne travaille pas, a-t-il l'assurance maladie avec moi ?": "c219b5d09c0b",
    "Je n'ai pas de travail, comment avoir une assurance maladie ?": "2c5423bed025",
    "Combien coûte un séjour à l'hôpital ?": "b0b52002f99f",
-   "J'habite au Luxembourg mais je travaille dans un pays voisin, où suis-je assuré ?": "0616c154a969"
+   "J'habite au Luxembourg mais je travaille dans un pays voisin, où suis-je assuré ?": "0616c154a969",
+   "Les lunettes sont-elles remboursées ?": "5eb32729857c"
   },
   "banque": {
    "corps": "018bb76126ed",
@@ -603,7 +649,10 @@
    "On me refuse un logement à cause de mon origine, que faire ?": "ad342ed63ad0",
    "Puis-je tondre ma pelouse le dimanche ?": "6edc820381fe",
    "Qui doit enlever la neige du trottoir ?": "2588ecb983c1",
-   "Le bruit des avions me gêne, que faire ?": "460a097f9716"
+   "Le bruit des avions me gêne, que faire ?": "460a097f9716",
+   "Puis-je sous-louer mon logement ou une chambre ?": "392b14c1e516",
+   "Le propriétaire refuse de faire des réparations, que faire ?": "e9b3ab9ff4c0",
+   "Mon bail arrive à sa fin, dois-je partir ?": "0f0ec96f67ba"
   },
   "violences": {
    "corps": "c91e3299a1fd",
@@ -633,7 +682,8 @@
    "Je pars bientôt à la retraite, quelles démarches faire ?": "365963f3ca7a",
    "Puis-je travailler en touchant ma pension ?": "5247888c17a6",
    "Combien vais-je toucher de pension ?": "1a38a930a0cc",
-   "À quel âge peut-on partir à la retraite au Luxembourg ?": "f0f7c6905760"
+   "À quel âge peut-on partir à la retraite au Luxembourg ?": "f0f7c6905760",
+   "J'ai travaillé en France puis au Luxembourg, est-ce que mes années françaises comptent ?": "887309b0dc68"
   },
   "sante_pratique": {
    "corps": "9c3e15276e63",
@@ -647,7 +697,8 @@
    "À quel âge peut-on acheter de l'alcool ou des cigarettes ?": "4babd3f74938",
    "Je ne vais pas bien, à qui parler tout de suite ?": "2bca8b68e708",
    "Comment trouver un médecin ou un pédiatre ?": "8ea52c03a636",
-   "Quel numéro d'urgence appeler ?": "fa53773b6e81"
+   "Quel numéro d'urgence appeler ?": "fa53773b6e81",
+   "J'ai mal aux dents la nuit ou le week-end, qui appeler ?": "0f100c87ca6b"
   },
   "declaration_impot": {
    "corps": "129d527d6c44",
@@ -904,7 +955,9 @@
    "Le propriétaire ne me rend pas ma garantie locative, que faire ?": "925c2cf4de85",
    "Mon propriétaire augmente le loyer, en a-t-il le droit ?": "702fab344f9d",
    "En colocation, dois-je payer si un colocataire ne paie plus ?": "99d8e2cd219d",
-   "Quelle garantie locative un bailleur peut-il demander ?": "16a207c170cc"
+   "Quelle garantie locative un bailleur peut-il demander ?": "16a207c170cc",
+   "Qui paie les frais d'agence d'une location ?": "894215056e7a",
+   "Le propriétaire peut-il demander plusieurs mois de loyer d'avance ?": "007686aee0f4"
   },
   "chomage": {
    "corps": "4db5e95c91fe",
@@ -923,7 +976,8 @@
    "Combien l'État paie-t-il pour la crèche ?": "b58ddf9169cc",
    "La garde avant et après l'école est-elle payante ?": "7888d772cd60",
    "Je suis frontalier, ai-je droit au chèque-service pour la crèche ?": "819e36eb293f",
-   "Comment employer une nounou ou une baby-sitter à la maison ?": "2f35d00658bc"
+   "Comment employer une nounou ou une baby-sitter à la maison ?": "2f35d00658bc",
+   "Existe-t-il une aide pour la crèche ?": "2f5ccae02d44"
   },
   "contrat_travail": {
    "corps": "da455144cbe4",
@@ -937,7 +991,14 @@
    "Mon employeur peut-il me changer de lieu de travail ou baisser mon salaire ?": "6c110e9d8229",
    "Mon collègue gagne plus que moi pour le même travail, est-ce légal ?": "57fffbf3f0b1",
    "Quel contrat pour les vendanges ou un travail saisonnier ?": "de22f75ed64f",
-   "Quel préavis pour démissionner d'un CDI ?": "912e4c5accd0"
+   "Quel préavis pour démissionner d'un CDI ?": "912e4c5accd0",
+   "Quelle est la durée de la période d'essai au Luxembourg ?": "b30405d3ed66",
+   "Mon employeur m'a licencié sans donner de raison, est-ce légal ?": "959b4daa61d7",
+   "Combien d'heures travaille-t-on par semaine ?": "5eb52387e5a8",
+   "Le travail de nuit est-il payé plus cher ?": "53dbe029b483",
+   "Puis-je demander à passer à temps partiel ?": "d9e5295d6bfb",
+   "Que se passe-t-il si mon entreprise fait faillite ?": "bba3908049e3",
+   "Quel est le salaire minimum au Luxembourg ?": "89827cf0e082"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -954,21 +1015,25 @@
    "C'est quoi la fiche de retenue d'impôt ?": "f3186acab231",
    "Quelle classe d'impôt pour un parent seul ?": "15b01285f552",
    "Pourquoi la déclaration se solde-t-elle souvent par un montant à payer ?": "d0d354479ec3",
-   "Un divorce ou un décès fait-il changer de classe d'impôt immédiatement ?": "4df1fa6d5a40"
+   "Un divorce ou un décès fait-il changer de classe d'impôt immédiatement ?": "4df1fa6d5a40",
+   "Pourquoi mon salaire net est-il plus bas que le brut ?": "596ec9b40e37"
   },
   "nationalite": {
    "corps": "a863b0f46ea7",
    "L'examen de luxembourgeois pour la nationalité, quel niveau et quel prix ?": "dabe9bfaac29",
    "Peut-on devenir luxembourgeois sans réussir l'examen de langue ?": "17c06bee54c3",
    "Mon enfant est né au Luxembourg, est-il luxembourgeois ?": "8dcebbb18fd3",
-   "Combien de temps faut-il pour obtenir la nationalité ?": "ab6e42498441"
+   "Combien de temps faut-il pour obtenir la nationalité ?": "ab6e42498441",
+   "Peut-on avoir la double nationalité ?": "aa468bd6ec74"
   },
   "probleme_travail": {
    "corps": "022a06615a9c",
    "Je subis un harcèlement au travail, que faire ?": "d7095f2643ca",
    "Suis-je protégée contre le licenciement si je suis enceinte ?": "b10ed34d7a0f",
    "Que faire après un accident du travail ou de trajet ?": "e65ceec8c048",
-   "On me traite mal au travail à cause de mon origine, que faire ?": "b22d6137ad70"
+   "On me traite mal au travail à cause de mon origine, que faire ?": "b22d6137ad70",
+   "Combien suis-je payé si je travaille le dimanche ?": "15990c60b10e",
+   "Mon employeur ne me donne pas de fiche de salaire": "e10372f3738b"
   },
   "maladie": {
    "corps": "d1f9901755e6",
@@ -976,13 +1041,17 @@
    "Peut-on être licencié pendant un arrêt maladie ?": "d1110a007bee",
    "Ai-je le droit de sortir ou de partir à l'étranger pendant un arrêt maladie ?": "44f0a50a544d",
    "Je suis épuisé par mon travail, je pense au burn-out : que faire ?": "0c2cb7d6be19",
-   "Combien de temps puis-je rester en arrêt maladie ?": "9d252a6e3ee9"
+   "Combien de temps puis-je rester en arrêt maladie ?": "9d252a6e3ee9",
+   "Faut-il un certificat médical pour un seul jour de maladie ?": "3291a04bf0be"
   },
   "frontalier": {
    "corps": "be9038450d3c",
    "Vaut-il mieux habiter au Luxembourg ou de l'autre côté de la frontière ?": "256c4eaf2614",
    "Je suis frontalier, puis-je voir un médecin dans mon pays ?": "e65789686459",
-   "J'habite en France : dois-je déclarer mon compte luxembourgeois ?": "923b0e9ca90a"
+   "J'habite en France : dois-je déclarer mon compte luxembourgeois ?": "923b0e9ca90a",
+   "Où un frontalier paie-t-il ses impôts ?": "ed048d117cd3",
+   "Puis-je travailler au Luxembourg et habiter en France, en Belgique ou en Allemagne ?": "04fa971f2dcc",
+   "Combien de jours de télétravail un frontalier peut-il faire ?": "b3e189da5769"
   },
   "assurance_sante": {
    "corps": "287bd67535c9",
@@ -991,7 +1060,8 @@
    "Mon conjoint ne travaille pas, a-t-il l'assurance maladie avec moi ?": "c219b5d09c0b",
    "Je n'ai pas de travail, comment avoir une assurance maladie ?": "2c5423bed025",
    "Combien coûte un séjour à l'hôpital ?": "b0b52002f99f",
-   "Suis-je couvert si je tombe malade en vacances à l'étranger ?": "bd3f354c7dc2"
+   "Suis-je couvert si je tombe malade en vacances à l'étranger ?": "bd3f354c7dc2",
+   "Les lunettes sont-elles remboursées ?": "5eb32729857c"
   },
   "banque": {
    "corps": "018bb76126ed",
@@ -1029,7 +1099,10 @@
    "Mon voisin fait du bruit la nuit, que faire ?": "05d20fe2e868",
    "Puis-je tondre ma pelouse le dimanche ?": "6edc820381fe",
    "Qui doit enlever la neige du trottoir ?": "2588ecb983c1",
-   "Le bruit des avions me gêne, que faire ?": "460a097f9716"
+   "Le bruit des avions me gêne, que faire ?": "460a097f9716",
+   "Puis-je sous-louer mon logement ou une chambre ?": "392b14c1e516",
+   "Le propriétaire refuse de faire des réparations, que faire ?": "e9b3ab9ff4c0",
+   "Mon bail arrive à sa fin, dois-je partir ?": "0f0ec96f67ba"
   },
   "violences": {
    "corps": "c91e3299a1fd",
@@ -1059,7 +1132,8 @@
    "Je pars bientôt à la retraite, quelles démarches faire ?": "365963f3ca7a",
    "Puis-je travailler en touchant ma pension ?": "5247888c17a6",
    "Combien vais-je toucher de pension ?": "1a38a930a0cc",
-   "À quel âge peut-on partir à la retraite au Luxembourg ?": "f0f7c6905760"
+   "À quel âge peut-on partir à la retraite au Luxembourg ?": "f0f7c6905760",
+   "J'ai travaillé en France puis au Luxembourg, est-ce que mes années françaises comptent ?": "887309b0dc68"
   },
   "sante_pratique": {
    "corps": "9c3e15276e63",
@@ -1073,7 +1147,8 @@
    "À quel âge peut-on acheter de l'alcool ou des cigarettes ?": "4babd3f74938",
    "Je ne vais pas bien, à qui parler tout de suite ?": "2bca8b68e708",
    "Comment trouver un médecin ou un pédiatre ?": "8ea52c03a636",
-   "Quel numéro d'urgence appeler ?": "fa53773b6e81"
+   "Quel numéro d'urgence appeler ?": "fa53773b6e81",
+   "J'ai mal aux dents la nuit ou le week-end, qui appeler ?": "0f100c87ca6b"
   },
   "declaration_impot": {
    "corps": "129d527d6c44",
@@ -1328,7 +1403,9 @@
    "Le propriétaire ne me rend pas ma garantie locative, que faire ?": "925c2cf4de85",
    "Mon propriétaire augmente le loyer, en a-t-il le droit ?": "702fab344f9d",
    "En colocation, dois-je payer si un colocataire ne paie plus ?": "99d8e2cd219d",
-   "Quelle garantie locative un bailleur peut-il demander ?": "16a207c170cc"
+   "Quelle garantie locative un bailleur peut-il demander ?": "16a207c170cc",
+   "Qui paie les frais d'agence d'une location ?": "894215056e7a",
+   "Le propriétaire peut-il demander plusieurs mois de loyer d'avance ?": "007686aee0f4"
   },
   "contrat_travail": {
    "corps": "da455144cbe4",
@@ -1342,7 +1419,14 @@
    "Mon employeur peut-il me changer de lieu de travail ou baisser mon salaire ?": "6c110e9d8229",
    "Mon collègue gagne plus que moi pour le même travail, est-ce légal ?": "57fffbf3f0b1",
    "Quel contrat pour les vendanges ou un travail saisonnier ?": "de22f75ed64f",
-   "Quel préavis pour démissionner d'un CDI ?": "912e4c5accd0"
+   "Quel préavis pour démissionner d'un CDI ?": "912e4c5accd0",
+   "Quelle est la durée de la période d'essai au Luxembourg ?": "b30405d3ed66",
+   "Mon employeur m'a licencié sans donner de raison, est-ce légal ?": "959b4daa61d7",
+   "Combien d'heures travaille-t-on par semaine ?": "5eb52387e5a8",
+   "Le travail de nuit est-il payé plus cher ?": "53dbe029b483",
+   "Puis-je demander à passer à temps partiel ?": "d9e5295d6bfb",
+   "Que se passe-t-il si mon entreprise fait faillite ?": "bba3908049e3",
+   "Quel est le salaire minimum au Luxembourg ?": "89827cf0e082"
   },
   "chomage": {
    "corps": "4db5e95c91fe",
@@ -1363,7 +1447,8 @@
    "À quel âge peut-on acheter de l'alcool ou des cigarettes ?": "4babd3f74938",
    "Je ne vais pas bien, à qui parler tout de suite ?": "2bca8b68e708",
    "Comment trouver un médecin ou un pédiatre ?": "8ea52c03a636",
-   "Quel numéro d'urgence appeler ?": "fa53773b6e81"
+   "Quel numéro d'urgence appeler ?": "fa53773b6e81",
+   "J'ai mal aux dents la nuit ou le week-end, qui appeler ?": "0f100c87ca6b"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -1380,7 +1465,8 @@
    "C'est quoi la fiche de retenue d'impôt ?": "f3186acab231",
    "Quelle classe d'impôt pour un parent seul ?": "15b01285f552",
    "Pourquoi la déclaration se solde-t-elle souvent par un montant à payer ?": "d0d354479ec3",
-   "Un divorce ou un décès fait-il changer de classe d'impôt immédiatement ?": "4df1fa6d5a40"
+   "Un divorce ou un décès fait-il changer de classe d'impôt immédiatement ?": "4df1fa6d5a40",
+   "Pourquoi mon salaire net est-il plus bas que le brut ?": "596ec9b40e37"
   },
   "vehicule": {
    "corps": "f6cb06fe922b",
@@ -1424,14 +1510,21 @@
    "Mon conjoint peut-il travailler avec un titre de séjour « membre de famille » ?": "f85b90e2430a",
    "Comment inviter un proche qui a besoin d'un visa ?": "e21ca3481596",
    "Comment faire venir ma famille au Luxembourg ?": "dc97c61a02f0",
-   "Mon visa est refusé, comment faire un recours ?": "04a931a0608a"
+   "Mon visa est refusé, comment faire un recours ?": "04a931a0608a",
+   "Je ne suis pas européen, comment obtenir un titre de séjour ?": "65d94bdc03d4",
+   "Combien de temps faut-il pour obtenir un titre de séjour ?": "5747ec8dbb76",
+   "Quand renouveler mon titre de séjour ?": "7cf45626e909",
+   "Puis-je changer d'employeur avec un titre de séjour ?": "327f6ca10b5f"
   },
   "frontalier": {
    "corps": "be9038450d3c",
    "Vaut-il mieux habiter au Luxembourg ou de l'autre côté de la frontière ?": "256c4eaf2614",
    "Je suis frontalier, puis-je voir un médecin dans mon pays ?": "e65789686459",
    "J'habite en France : dois-je déclarer mon compte luxembourgeois ?": "923b0e9ca90a",
-   "J'ai un emploi au Luxembourg et un petit travail dans mon pays : quelle sécurité sociale ?": "f58f67853b00"
+   "J'ai un emploi au Luxembourg et un petit travail dans mon pays : quelle sécurité sociale ?": "f58f67853b00",
+   "Où un frontalier paie-t-il ses impôts ?": "ed048d117cd3",
+   "Puis-je travailler au Luxembourg et habiter en France, en Belgique ou en Allemagne ?": "04fa971f2dcc",
+   "Combien de jours de télétravail un frontalier peut-il faire ?": "b3e189da5769"
   },
   "maladie": {
    "corps": "d1f9901755e6",
@@ -1439,14 +1532,16 @@
    "Peut-on être licencié pendant un arrêt maladie ?": "d1110a007bee",
    "Ai-je le droit de sortir ou de partir à l'étranger pendant un arrêt maladie ?": "44f0a50a544d",
    "Je suis épuisé par mon travail, je pense au burn-out : que faire ?": "0c2cb7d6be19",
-   "Combien de temps puis-je rester en arrêt maladie ?": "9d252a6e3ee9"
+   "Combien de temps puis-je rester en arrêt maladie ?": "9d252a6e3ee9",
+   "Faut-il un certificat médical pour un seul jour de maladie ?": "3291a04bf0be"
   },
   "garde": {
    "corps": "f689bb139d06",
    "Combien l'État paie-t-il pour la crèche ?": "b58ddf9169cc",
    "La garde avant et après l'école est-elle payante ?": "7888d772cd60",
    "Je suis frontalier, ai-je droit au chèque-service pour la crèche ?": "819e36eb293f",
-   "Comment employer une nounou ou une baby-sitter à la maison ?": "2f35d00658bc"
+   "Comment employer une nounou ou une baby-sitter à la maison ?": "2f35d00658bc",
+   "Existe-t-il une aide pour la crèche ?": "2f5ccae02d44"
   },
   "conge_parental": {
    "corps": "840e32dcb4bc",
@@ -1475,7 +1570,8 @@
    "L'examen de luxembourgeois pour la nationalité, quel niveau et quel prix ?": "dabe9bfaac29",
    "Peut-on devenir luxembourgeois sans réussir l'examen de langue ?": "17c06bee54c3",
    "Mon enfant est né au Luxembourg, est-il luxembourgeois ?": "8dcebbb18fd3",
-   "Combien de temps faut-il pour obtenir la nationalité ?": "ab6e42498441"
+   "Combien de temps faut-il pour obtenir la nationalité ?": "ab6e42498441",
+   "Peut-on avoir la double nationalité ?": "aa468bd6ec74"
   },
   "transport": {
    "corps": "ac618b6fa728",
@@ -1492,7 +1588,8 @@
    "Je pars bientôt à la retraite, quelles démarches faire ?": "365963f3ca7a",
    "Puis-je travailler en touchant ma pension ?": "5247888c17a6",
    "Combien vais-je toucher de pension ?": "1a38a930a0cc",
-   "À quel âge peut-on partir à la retraite au Luxembourg ?": "f0f7c6905760"
+   "À quel âge peut-on partir à la retraite au Luxembourg ?": "f0f7c6905760",
+   "J'ai travaillé en France puis au Luxembourg, est-ce que mes années françaises comptent ?": "887309b0dc68"
   },
   "deductions": {
    "corps": "9fb149ce3cf6",
@@ -1515,7 +1612,9 @@
    "Je subis un harcèlement au travail, que faire ?": "d7095f2643ca",
    "Suis-je protégée contre le licenciement si je suis enceinte ?": "b10ed34d7a0f",
    "Que faire après un accident du travail ou de trajet ?": "e65ceec8c048",
-   "On me traite mal au travail à cause de mon origine, que faire ?": "b22d6137ad70"
+   "On me traite mal au travail à cause de mon origine, que faire ?": "b22d6137ad70",
+   "Combien suis-je payé si je travaille le dimanche ?": "15990c60b10e",
+   "Mon employeur ne me donne pas de fiche de salaire": "e10372f3738b"
   },
   "probleme_logement": {
    "corps": "9cabe761e72c",
@@ -1526,7 +1625,10 @@
    "Mon voisin fait du bruit la nuit, que faire ?": "05d20fe2e868",
    "Puis-je tondre ma pelouse le dimanche ?": "6edc820381fe",
    "Qui doit enlever la neige du trottoir ?": "2588ecb983c1",
-   "Le bruit des avions me gêne, que faire ?": "460a097f9716"
+   "Le bruit des avions me gêne, que faire ?": "460a097f9716",
+   "Puis-je sous-louer mon logement ou une chambre ?": "392b14c1e516",
+   "Le propriétaire refuse de faire des réparations, que faire ?": "e9b3ab9ff4c0",
+   "Mon bail arrive à sa fin, dois-je partir ?": "0f0ec96f67ba"
   },
   "emploi": {
    "corps": "8a7fa8a01ee4",
@@ -1553,7 +1655,8 @@
    "Mon conjoint ne travaille pas, a-t-il l'assurance maladie avec moi ?": "c219b5d09c0b",
    "Je n'ai pas de travail, comment avoir une assurance maladie ?": "2c5423bed025",
    "Combien coûte un séjour à l'hôpital ?": "b0b52002f99f",
-   "Suis-je couvert si je tombe malade en vacances à l'étranger ?": "bd3f354c7dc2"
+   "Suis-je couvert si je tombe malade en vacances à l'étranger ?": "bd3f354c7dc2",
+   "Les lunettes sont-elles remboursées ?": "5eb32729857c"
   },
   "achat": {
    "corps": "64be16e8e6a0",

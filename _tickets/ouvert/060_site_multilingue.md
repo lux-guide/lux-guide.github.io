@@ -36,3 +36,5 @@ Garde-fous dans `_outils/pages.js` : il échoue si le français d'un texte tradu
 français manque à la traduction. Après relecture : `node _outils/pages.js --relu pt arrivee`.
 
 Fini quand : les fiches de l'étape 1 sont en ligne dans les quatre langues, et l'étape 2 fonctionne.
+
+**29 décembre 2026, soir.** 51 réponses courantes de plus traduites (médecin, commune, banque, bail, travail, congés, retraite, titre de séjour, frontaliers) et une nouvelle réponse sur le salaire minimum en six langues. Restent à traduire, sur 440 réponses : 150 en pt, 160 en de, 164 en it, 150 en es.
