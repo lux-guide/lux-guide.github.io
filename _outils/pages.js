@@ -462,14 +462,16 @@ function langueSource(u) {
 }
 // Les outils du site sont en français, mais ce sont surtout des chiffres et des cartes.
 var OUTILS_TRAD = ["../salaire-net/", "../communes/loyers-et-trajets.html", "../#trouver", "../#cartes"];
-// Les deux premiers existent dans la langue ; les autres s'ouvrent en français, on le dit.
+// Les outils qui existent dans la langue d'abord ; les autres s'ouvrent en français, on le dit.
 function outilsDe(l) {
-  return OUTILS_TRAD.map(function (u, i) {
-    var x = LG[l].liens[i], o = [OUTILS_LANGUES[l].salaire, OUTILS_LANGUES[l].communes][i];
-    return { u: o ? o.fichier + ".html" : u, la: o ? "" : ' hreflang="fr"', t: x[0] + (o ? "" : " (" + LG[l].source.fr + ")"), d: x[1] };
-  }).concat(["lettres", "echeances", "loyer", "frontaliers", "acte"].map(function (q) { var o = OUTILS_LANGUES[l][q]; return { u: o.fichier + ".html", la: "", t: o.h1, d: o.court }; }));
+  var O = OUTILS_LANGUES[l], x = OUTILS_TRAD.map(function (u, i) {
+    var n = LG[l].liens[i], o = [O.salaire, O.communes][i];
+    return { u: o ? o.fichier + ".html" : u, la: o ? "" : ' hreflang="fr"', t: n[0] + (o ? "" : " (" + LG[l].source.fr + ")"), d: n[1] };
+  });
+  return x.slice(0, 2).concat(["lettres", "echeances", "loyer", "frontaliers", "acte"].map(function (q) { return { u: O[q].fichier + ".html", la: "", t: O[q].h1, d: O[q].court }; }), x.slice(2));
 }
-function outilsTrad(l) { return "<h2>" + LG[l].outils + "</h2>" + outilsDe(l).map(function (o) { return '<a href="' + o.u + '"' + o.la + ">" + o.t + '</a><p class="hint">' + o.d + "</p>"; }).join("\n"); }
+// À côté d'une fiche, les noms suffisent : les descriptions sont sur le sommaire.
+function outilsTrad(l) { return "<h2>" + LG[l].outils + "</h2>" + outilsDe(l).map(function (o) { return '<a href="' + o.u + '"' + o.la + ">" + o.t + "</a>"; }).join("\n"); }
 // ---------- Les deux tableaux, dans les autres langues ----------
 function eurL(l, n) { var s = String(Math.round(n)).replace(/\B(?=(\d{3})+$)/g, l === "en" ? "," : l === "pt" ? "\u00a0" : "."); return l === "en" ? "€" + s : s + "\u00a0€"; }
 function pageOutil(l, quoi, titre, desc, corps, css) {
@@ -598,10 +600,12 @@ function sommaireTrad(l) {
     boiteDemande(l) +
     // Une cinquantaine de fiches : sans ces liens, il faut tout faire défiler sur un téléphone.
     '<nav class="fp-themes" aria-label="' + esc(L.toutes) + '">' + '<a href="#t0">' + I.outils + '</a><a href="' + OUTILS_LANGUES[l].questions.fichier + '.html">' + OUTILS_LANGUES[l].questions.court + "</a>" + themes.map(function (th, i) { return '<a href="#t' + (i + 1) + '">' + esc(th) + "</a>"; }).join("") + "</nav>\n" +
+    // Les outils d'abord : ce sont eux qui donnent une réponse à soi.
+    '<section id="t0"><h2>' + I.outils + '</h2>\n<p class="lead">' + I.outilsChapo + '</p>\n<ul class="fp-liste">\n' +
+    outilsDe(l).map(function (o) { return '<li><a href="' + o.u + '"' + o.la + ">" + o.t + "</a><p>" + o.d + ".</p></li>"; }).join("\n") + "\n</ul></section>\n" +
     themes.map(function (th, i) { return '<section id="t' + (i + 1) + '"><h2>' + esc(th) + '</h2>\n<ul class="fp-liste">\n' + ids.filter(function (id) { return T[id].theme === th; }).map(function (id) {
       return '<li><a href="' + T[id].fichier + '.html">' + esc(T[id].titre) + "</a><p>" + esc(T[id].resume) + "</p></li>"; }).join("\n") + "\n</ul></section>\n"; }).join("") +
-    '<section id="t0"><h2>' + I.outils + '</h2>\n<p class="lead">' + I.outilsChapo + '</p>\n<ul class="fp-liste">\n' +
-    outilsDe(l).map(function (o) { return '<li><a href="' + o.u + '"' + o.la + ">" + o.t + "</a><p>" + o.d + ".</p></li>"; }).join("\n") + "\n</ul></section>\n</main>\n" + '<script src="../' + v("app/langues.js") + '" defer></script>\n';
+    "</main>\n" + '<script src="../' + v("app/langues.js") + '" defer></script>\n';
   return { fichier: l + "/index.html", corps: h, rendre: function () {
     return tete({ la: l, titre: I.titre(ids.length), desc: I.desc(ids.length), url: SITE + l + "/", type: "website", langues: SOMMAIRES, ld: { "@context": "https://schema.org", "@graph": [fil([[I.ariane, l + "/"]])] } }) + h + piedTrad(l);
   } };

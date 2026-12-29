@@ -22,7 +22,7 @@ module.exports = {
       titre: function (n) { return "Moving to Luxembourg: " + n + " practical guides in English"; },
       desc: function (n) { return "Registering with your commune, renting a home, tax classes, schools, driving licence, car, healthcare: " + n + " practical guides to Luxembourg, each with its official sources."; },
       chapo: function (n) { return n + " practical guides: what to do, in what order, by when. Each one cites its official sources."; },
-      outils: "Useful tools", outilsChapo: "The first two are in English. The others open the French site, but they are mostly figures and maps." },
+      outils: "Useful tools", outilsChapo: "They work out the answer for your own situation. The last two open the French site, but they are mostly figures and maps." },
     liens: [["Gross to net salary", "Monthly take-home pay from €3,000 to €12,000 gross, by tax class"], ["Rents and travel times", "All one hundred communes in one table you can sort"], ["Find my commune", "Your budget, your workplace, what matters to you: the communes ranked"], ["Maps", "Rents, prices, schools and population, commune by commune"]]
   },
   pt: {
@@ -37,7 +37,7 @@ module.exports = {
       titre: function (n) { return "Viver no Luxemburgo: " + n + " guias práticos em português"; },
       desc: function (n) { return "Declarar a chegada, segurança social, procurar casa, ajuda em caso de dificuldades: " + n + " guias práticos em português, com as fontes oficiais do Luxemburgo."; },
       chapo: function (n) { return n + " guias práticos: o que fazer, por que ordem e até quando. Cada um resume em português páginas oficiais escritas noutra língua e indica a ligação."; },
-      outils: "Ferramentas úteis", outilsChapo: "As duas primeiras estão em português. As outras abrem o site em francês, mas são sobretudo números e mapas." },
+      outils: "Ferramentas úteis", outilsChapo: "Calculam a resposta para a sua situação. As duas últimas abrem o site em francês, mas são sobretudo números e mapas." },
     liens: [["Do salário bruto ao líquido", "O que recebe por mês, de 3 000 a 12 000 € brutos, por classe de imposto"], ["Rendas e tempos de viagem", "As cem comunas num quadro que pode ordenar"], ["Encontrar a minha comuna", "O seu orçamento, o seu trabalho, o que conta para si: as comunas classificadas"], ["Mapas", "Rendas, preços, escolas e população, comuna a comuna"]]
   },
   de: {
@@ -52,7 +52,7 @@ module.exports = {
       titre: function (n) { return "Leben in Luxemburg: " + n + " praktische Ratgeber auf Deutsch"; },
       desc: function (n) { return "Anmeldung bei der Gemeinde, Sozialversicherung, Wohnungssuche, Hilfe in schwierigen Lagen: " + n + " praktische Ratgeber auf Deutsch, mit offiziellen Quellen aus Luxemburg."; },
       chapo: function (n) { return n + " praktische Ratgeber: was zu tun ist, in welcher Reihenfolge und bis wann. Jeder fasst offizielle Seiten auf Deutsch zusammen und verlinkt sie."; },
-      outils: "Nützliche Werkzeuge", outilsChapo: "Die ersten zwei sind auf Deutsch. Die anderen öffnen die französische Website, bestehen aber vor allem aus Zahlen und Karten." },
+      outils: "Nützliche Werkzeuge", outilsChapo: "Sie geben die Antwort für Ihre eigene Lage. Die letzten zwei öffnen die französische Website, bestehen aber vor allem aus Zahlen und Karten." },
     liens: [["Vom Brutto zum Netto", "Was monatlich bleibt, von 3.000 bis 12.000 € brutto, nach Steuerklasse"], ["Mieten und Fahrzeiten", "Alle hundert Gemeinden in einer sortierbaren Tabelle"], ["Meine Gemeinde finden", "Ihr Budget, Ihr Arbeitsort, was Ihnen wichtig ist: die Gemeinden als Rangliste"], ["Karten", "Mieten, Preise, Schulen und Bevölkerung, Gemeinde für Gemeinde"]]
   },
   it: {
@@ -67,7 +67,7 @@ module.exports = {
       titre: function (n) { return "Vivere in Lussemburgo: " + n + " guide pratiche in italiano"; },
       desc: function (n) { return "Dichiarare l'arrivo, previdenza sociale, cercare casa, aiuti in caso di difficoltà: " + n + " guide pratiche in italiano, con le fonti ufficiali del Lussemburgo."; },
       chapo: function (n) { return n + " guide pratiche: cosa fare, in che ordine ed entro quando. Ognuna riassume in italiano pagine ufficiali scritte in un'altra lingua e ne indica il link."; },
-      outils: "Strumenti utili", outilsChapo: "I primi due sono in italiano. Gli altri aprono il sito in francese, ma sono soprattutto numeri e mappe." },
+      outils: "Strumenti utili", outilsChapo: "Danno la risposta per la Sua situazione. Gli ultimi due aprono il sito in francese, ma sono soprattutto numeri e mappe." },
     liens: [["Dal lordo al netto", "Quanto resta al mese, da 3.000 a 12.000 € lordi, per classe d'imposta"], ["Affitti e tempi di viaggio", "I cento comuni in una tabella ordinabile"], ["Trovare il mio comune", "Il budget, il lavoro, ciò che conta per Lei: i comuni in classifica"], ["Mappe", "Affitti, prezzi, scuole e popolazione, comune per comune"]]
   },
   es: {
@@ -82,7 +82,7 @@ module.exports = {
       titre: function (n) { return "Vivir en Luxemburgo: " + n + " guías prácticas en español"; },
       desc: function (n) { return "Declarar la llegada, seguridad social, buscar vivienda, trabajo e impuestos: " + n + " guías prácticas en español, con las fuentes oficiales de Luxemburgo."; },
       chapo: function (n) { return n + " guías prácticas: qué hacer, en qué orden y hasta cuándo. Cada una resume en español páginas oficiales escritas en otro idioma y da el enlace."; },
-      outils: "Herramientas útiles", outilsChapo: "Las dos primeras están en español. Las otras abren el sitio en francés, pero son sobre todo cifras y mapas." },
+      outils: "Herramientas útiles", outilsChapo: "Dan la respuesta para su situación. Las dos últimas abren el sitio en francés, pero son sobre todo cifras y mapas." },
     liens: [["Del salario bruto al neto", "Lo que queda al mes, de 3.000 a 12.000 € brutos, por clase de impuesto"], ["Alquileres y tiempos de viaje", "Los cien municipios en una tabla que se puede ordenar"], ["Encontrar mi municipio", "Su presupuesto, su trabajo, lo que le importa: los municipios clasificados"], ["Mapas", "Alquileres, precios, escuelas y población, municipio a municipio"]]
   }
 };
