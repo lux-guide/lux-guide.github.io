@@ -914,5 +914,81 @@ module.exports = {
     faq: [["J'ai perdu mon portefeuille ou mes papiers, que faire ?", "Ich habe mein Portemonnaie oder meine Papiere verloren: Was tun?", "Rufen Sie zuerst Ihre Bank an, um die Karten zu sperren. Melden Sie dann Verlust oder Diebstahl der Polizei, auf der Wache oder auf MyGuichet: Mit der Bescheinigung beantragen Sie neue Papiere. Informieren Sie auch die Gemeinde. Einen neuen Ausweis oder Pass bekommen Sie bei Ihrem Konsulat."],
       ["Comment obtenir un extrait de casier judiciaire ?", "Wie bekomme ich ein Führungszeugnis?", "Kostenlos: auf MyGuichet, per E-Mail, per Post oder vor Ort. Üblich ist Bulletin Nr. 3. Nr. 5 ist für die Arbeit mit Kindern. Sind Sie nicht Luxemburger, zeigt der Auszug nur Verurteilungen in Luxemburg: Man kann auch den aus Ihrem Land verlangen."],
       ["Où faire traduire un document officiel ?", "Wo lasse ich ein amtliches Dokument übersetzen?", "Bei einem vereidigten Übersetzer: Behörden akzeptieren meist nur solche. Das Justizministerium veröffentlicht ihre Namen nach Sprachen. Fragen Sie mehrere nach dem Preis. Prüfen Sie vorher, ob es nötig ist: Dokumente auf Französisch, Deutsch oder Englisch werden oft so angenommen."]]
+  },
+  administration: {
+    fichier: "behoerden", titre: "Wie die Behörden arbeiten", seo: "Behörden in Luxemburg: was schnell geht und was Papier braucht", theme: "Ankommen",
+    resume: "Ein kleines Land mit kurzen Wegen und erreichbaren Ansprechpartnern. Manches geht aber nur per Post oder persönlich.",
+    corps: [
+      "Die Behörden überraschen die meisten Neuankömmlinge angenehm. Das Land ist klein, die Wege sind kurz, und oft bekommen Sie bei einem Besuch, was anderswo mehrere Wochen und drei Formulare braucht.",
+      { h: "Was schnell geht" },
+      "Viele Dokumente gibt es sofort am Schalter: Wohnsitzbescheinigung, Anmeldebescheinigung, beglaubigte Kopien. Die Gemeinden arbeiten meist mit Terminen, das erspart Schlangen, und man antwortet auf Französisch, Deutsch und oft auf Englisch. Auf einen Anruf oder eine E-Mail antwortet meist jemand, der Ihre Akte kennt.",
+      { h: "Was langsam oder auf Papier bleibt" },
+      "Nicht alles geht online. Manches wird nur per Post oder persönlich erledigt, zum Beispiel die Eintragung eines ausländischen Führerscheins. Anderes verlangt eine Bescheinigung von woanders: Ohne Anmeldung bei der Gemeinde keine Wohnsitzbescheinigung, also auch kein chèque-service und keine Schulanmeldung. Diese Ketten verlängern die Ankunft mehr als langsame Dienste. Darum hilft es, die Reihenfolge zu kennen.",
+      { h: "Drei nützliche Gewohnheiten" },
+      "Buchen Sie Termine früh online, vor allem zum Schulanfang. Prüfen Sie die Liste der Unterlagen auf der Seite Ihrer Gemeinde, denn sie ist überall etwas anders. Und halten Sie schriftlich fest, was man Ihnen sagt: Freundlichkeit ersetzt kein Dokument mit Datum."
+    ],
+    aRetenir: ["Viele Dokumente gibt es sofort am Schalter.", "Zeit kosten die Ketten von Schritten, nicht die Bearbeitung.", "Früh einen Termin buchen und die Unterlagen bei der Gemeinde prüfen."],
+    faq: []
+  },
+  luxtrust: {
+    fichier: "luxtrust-und-myguichet", titre: "LuxTrust und MyGuichet", seo: "LuxTrust und MyGuichet: so bekommen Sie Ihren Online-Zugang", theme: "Ankommen",
+    resume: "Die digitale Identität für Online-Dienste. Viel günstiger über Ihre Bank.",
+    corps: [
+      "LuxTrust ist die meistgenutzte digitale Identität in Luxemburg. Damit kommen Sie auf MyGuichet.lu, wo die meisten Anträge laufen, und bestätigen Bankgeschäfte online. Sie ist nicht der einzige Schlüssel: MyGuichet.lu nimmt auch den elektronischen luxemburgischen Ausweis und eIDAS-Ausweise anderer europäischer Länder an, und manches geht ohne Anmeldung.",
+      { h: "Zum besten Preis" },
+      "Am günstigsten ist der Weg über eine luxemburgische Bank, die sie Kunden oft kostenlos gibt. Ohne Konto hier bestellen Sie sie direkt und zahlen dafür. Noch ein Grund, das Konto früh zu eröffnen. Auch der luxemburgische Ausweis funktioniert, wenn seine Zertifikate beim Antrag aktiviert wurden: Später geht es nicht mehr, und sie laufen nach fünf Jahren ab.",
+      { h: "Was online nicht geht" },
+      "Nicht alles ist online. Ein ausländischer Führerschein wird zum Beispiel nur per Post oder am Schalter eingetragen. Dafür können Sie im Portal den Stand eines Antrags verfolgen, was mit einem Brief nicht geht."
+    ],
+    aRetenir: ["Zuerst das Bankkonto: LuxTrust folgt und kostet weniger.", "Im Portal sehen Sie den Stand eines Antrags.", "Manches bleibt auf Papier, etwa der Führerschein."],
+    faq: []
+  },
+  emmenagement: {
+    fichier: "einziehen-und-einrichten", titre: "Einziehen und einrichten", seo: "Einziehen in Luxemburg: Lampen, Möbel und kleine Bauarbeiten", theme: "Wohnen",
+    resume: "Wohnungen werden oft ohne Lampen übergeben, und Geschäfte in vier Ländern sind mit dem Auto erreichbar.",
+    corps: [
+      "Zwei Dinge überraschen beim Einzug: was in der Wohnung ist, wenn Sie die Schlüssel bekommen, und dass Geschäfte in vier Ländern mit dem Auto erreichbar sind.",
+      { h: "Wohnungen werden oft ohne Lampen vermietet" },
+      "Viele Wohnungen werden mit Kabeln an der Decke und ohne eine einzige Lampe übergeben. Das ist kein Mangel und nicht vergessen, es ist hier üblich. Planen Sie Lampen und ihre Montage vom ersten Tag an ein, und prüfen Sie den Punkt beim Übergabeprotokoll, nicht danach.",
+      { h: "Auf beiden Seiten der Grenze einkaufen" },
+      "Möbel- und Elektroketten haben Filialen auf beiden Seiten der Grenze, und ihre Angebote laufen nicht gleichzeitig. Bei einem großen Kauf lohnt sich oft der Vergleich in Belgien, Frankreich oder Deutschland. Rechnen Sie die Lieferung über die Grenze mit ein."
+    ],
+    aRetenir: ["Vor einem großen Kauf Preise auf beiden Seiten der Grenze vergleichen.", "Lampen einplanen: Sie sind bei der Schlüsselübergabe selten montiert."],
+    faq: [["Faut-il un permis pour un abri de jardin ou de petits travaux ?", "Brauche ich eine Genehmigung für ein Gartenhaus oder kleine Arbeiten?", "Fragen Sie immer zuerst die Gemeinde: Sie legt fest, welche kleinen Arbeiten ohne Genehmigung gehen. Im Januar 2025 kündigte das Wohnungsministerium an, dass Gartenhäuser unter 12 m² nichts mehr brauchen und solche von 12 bis 20 m² nur eine Meldung. Ob das schon überall gilt, konnten wir nicht prüfen."]]
+  },
+  animaux: {
+    fichier: "hunde-und-haustiere", titre: "Hunde und andere Haustiere", seo: "Hund in Luxemburg: anmelden, Hundesteuer, Leine und Reisen", theme: "Familie",
+    resume: "Einen Hund melden Sie bei der Gemeinde an, mit Chip, Tierarztbescheinigung und Versicherung. Dazu kommt eine jährliche Steuer der Gemeinde.",
+    corps: [
+      "In Luxemburg muss jeder Hund gekennzeichnet, angemeldet und versichert sein, und er kostet eine jährliche Steuer. Kompliziert ist das nicht, aber die Reihenfolge zählt.",
+      { h: "Drei Schritte, in dieser Reihenfolge" },
+      "Zuerst der Tierarzt. Der Hund braucht einen Chip, spätestens vier Monate nach der Geburt von einem zugelassenen Tierarzt gesetzt. Der Tierarzt stellt eine Bescheinigung aus, mit Rasse, Geschlecht, Farbe, Chipnummer und gültiger Tollwutimpfung.",
+      "Dann die Versicherung. Sie brauchen einen Nachweis, dass eine Haftpflicht bei einem in Luxemburg zugelassenen Versicherer Schäden durch den Hund deckt. Viele private Haftpflichtverträge tun das, aber nicht alle: Verlangen Sie eine Bescheinigung, die den Hund nennt.",
+      "Zuletzt die Anmeldung bei der Gemeinde, mit beiden Bescheinigungen. Das Gesetz gibt dafür vier Monate ab der Geburt. Die Gemeinde gibt Ihnen eine Quittung, die Sie gut aufbewahren. Kommen Sie mit einem Hund aus dem Ausland, haben Sie einen Monat: Am einfachsten erledigen Sie es zusammen mit Ihrer eigenen Anmeldung.",
+      { h: "Die Steuer und Änderungen" },
+      "Alle Gemeinden erheben eine jährliche Hundesteuer. Das Gesetz schreibt mindestens zehn Euro vor, den Betrag legt jede Gemeinde selbst fest. Assistenz- und Rettungshunde sind befreit. Stirbt der Hund oder geht er im Jahr verloren, gibt es nichts zurück.",
+      "Ziehen Sie in eine andere Gemeinde, haben Sie einen Monat, um den Hund dort mit der alten Quittung anzumelden. Die Steuer ist dort erst ab dem folgenden 1. Januar fällig, wenn Sie die Zahlung in der alten Gemeinde beweisen. Dieselbe Frist gilt, wenn Sie einen schon angemeldeten Hund übernehmen.",
+      { h: "Leine und Hunde mit besonderen Regeln" },
+      "Innerorts gehört der Hund an die Leine, ebenso in öffentlichen Verkehrsmitteln, Gemeinschaftsräumen von Häusern, auf öffentlichen Parkplätzen, an Tankstellen, auf Sportplätzen und Radwegen. Außerorts muss er unter Kontrolle bleiben.",
+      "Vier Rassen gelten als möglicherweise gefährlich: Staffordshire Bullterrier, Mastiff, American Staffordshire Terrier und Tosa, dazu ähnliche Hunde. Sie brauchen eine Genehmigung des Landwirtschaftsministers, bevor Sie den Hund anschaffen, einen Kurs für den Halter, eine Ausbildung mit Prüfung, deren Diplom drei Jahre gilt, und eine zweite Anmeldung innerhalb von achtzehn Monaten nach der Geburt. Informieren Sie sich vorher.",
+      { h: "Mit dem Tier reisen" },
+      "Für eine Grenze innerhalb der EU brauchen Hund, Katze oder Frettchen einen europäischen Heimtierausweis, einen Chip und eine gültige Tollwutimpfung. Der Chip muss vor der Impfung gesetzt sein. Die erste Impfung geht erst ab zwölf Wochen, danach warten Sie mindestens einundzwanzig Tage. Eine verspätete Auffrischung zählt als erste Impfung, und die Wartezeit beginnt neu. Für Länder außerhalb der EU erkundigen Sie sich mehrere Monate vorher."
+    ],
+    aRetenir: ["Chip, Tierarztbescheinigung, Versicherung, dann Anmeldung bei der Gemeinde.", "Jährliche Steuer der Gemeinde, mindestens zehn Euro, ohne Erstattung.", "Innerorts gilt die Leine."],
+    faq: [["Comment déclarer son chien au Luxembourg ?", "Wie melde ich meinen Hund in Luxemburg an?", "Lassen Sie beim Tierarzt einen Chip setzen und eine Bescheinigung ausstellen, und besorgen Sie einen Haftpflichtnachweis für den Hund. Mit beidem melden Sie ihn bei Ihrer Gemeinde an und bekommen eine Quittung. Sie haben vier Monate ab der Geburt, einen Monat, wenn Sie aus dem Ausland kommen."],
+      ["Mon animal est malade la nuit ou le dimanche, où aller ?", "Mein Tier ist nachts oder am Sonntag krank: Wohin?", "Zu einem Tierarzt im Notdienst: Er dauert von 8 Uhr bis 8 Uhr am nächsten Tag. Das Portail Santé verweist auf den Tierärzteverband, der sagt, wer Dienst hat."],
+      ["Mon chien ou mon chat vient d'un pays hors de l'Union européenne, que faut-il ?", "Mein Hund oder meine Katze kommt von außerhalb der EU: Was brauche ich?", "Einen Chip, eine Tollwutimpfung mindestens 21 Tage vor der Abreise und eine Bescheinigung des Amtstierarztes. Für manche Länder auch einen Bluttest und dann 3 Monate Wartezeit: Fangen Sie früh an. Ein Tier ohne gültige Papiere kann beschlagnahmt werden."]]
+  },
+  dechets: {
+    fichier: "muell-und-parken", titre: "Müll, Recycling und Parken", seo: "Müll trennen in Luxemburg, Recyclinghof und Anwohnerparken", theme: "Wohnen",
+    resume: "Die Gemeinde stellt die Tonnen, veröffentlicht den Kalender und gibt Zugang zum Recyclinghof.",
+    corps: [
+      "Müll ist Sache der Gemeinde: Sie stellt die Tonnen, veröffentlicht den Abfuhrkalender und gibt Zugang zum Recyclinghof. Man trennt genau, mit eigenen Tagen für Hausmüll, Papier und Karton, Glas, Verpackungen, Bioabfall und Gartenabfall.",
+      "Sperrmüll und Sonderabfall bringen Sie zum Recyclinghof, oft mit einem Nachweis der Adresse. Schauen Sie gleich beim Einzug, wo er ist und wann er öffnet.",
+      "Die Gemeinde ist auch für viele andere Dinge zuständig: Bescheinigungen, Anwohnerparkausweise, Anmeldung für Schule und Betreuung, chèque-service."
+    ],
+    aRetenir: ["Alles läuft über die Gemeinde.", "Den Recyclinghof gleich beim Einzug suchen.", "Den Abfuhrkalender besorgen."],
+    faq: [["Où garer ma voiture près de chez moi ?", "Wo parke ich in der Nähe meiner Wohnung?", "Viele Viertel sind für Anwohner reserviert. Beantragen Sie bei der Gemeinde einen Parkausweis (vignette), mit dem Fahrzeugschein: Er gilt auch für einen Firmenwagen. Der Preis hängt von der Gemeinde ab: In der Hauptstadt ist der erste kostenlos, der zweite kostet 60 Euro im Jahr. Ohne Ausweis zahlen Sie 0,50 bis 2 Euro pro Stunde, von 8 bis 18 Uhr. Für die Stadt parken Sie auf einem P+R und nehmen Bus oder Tram, kostenlos. In Bouillon und Kockelscheuer sind die ersten 24 Stunden kostenlos, danach 10 Euro pro Tag."],
+      ["Où jeter un vieux canapé ou un meuble ?", "Wohin mit einem alten Sofa oder Möbelstück?", "Zum Recyclinghof Ihrer Gemeinde, oft mit einem Nachweis der Adresse. Manche Gemeinden holen Sperrmüll auch ab: Fragen Sie nach den Terminen."]]
   }
 };

@@ -53,6 +53,8 @@
       var ou = Object.keys(LUS).filter(function (l) { return LUS[l][x]; });
       ou.forEach(function (l) { pts[l] += 1 / ou.length; if (ou.length === 1) net[l]++; });
     });
+    // « O que é a LuxTrust? » : que des petits mots partagés, mais la tournure n'existe qu'en portugais.
+    if (/^o que (e|sao) /.test(m.join(" "))) { pts.pt += 1; net.pt++; }
     var l = Object.keys(pts).sort(function (a, b) { return pts[b] - pts[a]; })[0];
     return l !== "fr" && net[l] && pts[l] >= 1.5 && pts[l] > pts.fr + .5 ? l : null;
   }

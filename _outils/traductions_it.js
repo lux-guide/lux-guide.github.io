@@ -908,5 +908,81 @@ module.exports = {
     faq: [["J'ai perdu mon portefeuille ou mes papiers, que faire ?", "Ho perso il portafoglio o i documenti: cosa fare?", "Chiami prima la banca per bloccare le carte. Poi dichiari la perdita o il furto alla polizia, in commissariato o su MyGuichet: il certificato serve per rifare i documenti. Avvisi anche il comune. Per una nuova carta o un passaporto, si rivolga al Suo consolato."],
       ["Comment obtenir un extrait de casier judiciaire ?", "Come ottenere un certificato penale?", "È gratuito: su MyGuichet, per e-mail, per posta o sul posto. Il bollettino n. 3 è il più comune. Il n. 5 serve per lavorare con i bambini. Se non è lussemburghese, mostra solo le condanne in Lussemburgo: possono chiederLe anche quello del Suo Paese."],
       ["Où faire traduire un document officiel ?", "Dove far tradurre un documento ufficiale?", "Da un traduttore giurato: gli uffici di solito accettano solo quelli. Il Ministero della Giustizia pubblica i nomi, lingua per lingua. Chieda il prezzo a più di uno. Prima di pagare, verifichi se serve: un documento in francese, tedesco o inglese è spesso accettato così com'è."]]
+  },
+  administration: {
+    fichier: "uffici-pubblici", titre: "Come funzionano gli uffici pubblici", seo: "Uffici pubblici in Lussemburgo: cosa è rapido e cosa è su carta", theme: "Ambientarsi",
+    resume: "Un Paese piccolo, con persone raggiungibili. Ma la posta e la presenza restano la regola per certe pratiche.",
+    corps: [
+      "Gli uffici pubblici del Lussemburgo sorprendono in bene la maggior parte di chi arriva. Il Paese è piccolo, e in una visita si ottiene spesso ciò che altrove richiederebbe diverse settimane e tre moduli.",
+      { h: "Cosa è rapido" },
+      "Molti documenti sono dati subito allo sportello: certificato di residenza, attestato di registrazione, copie autenticate. I comuni lavorano soprattutto su appuntamento, il che evita le code, e rispondono in francese, in tedesco e spesso in inglese. A una telefonata o a un'e-mail risponde di solito una persona che conosce la pratica.",
+      { h: "Cosa resta lento, o su carta" },
+      "Non tutto è online. Certe pratiche si fanno solo per posta o di persona, come la registrazione di una patente straniera. Altre chiedono un certificato ottenuto altrove: senza dichiarazione al comune, niente certificato di residenza, quindi né chèque-service né iscrizione a scuola. Sono queste catene, più della lentezza, ad allungare l'arrivo. Conoscere l'ordine dei passi aiuta molto.",
+      { h: "Tre abitudini utili" },
+      "Prenoti online appena possibile, soprattutto all'inizio dell'anno scolastico. Verifichi l'elenco dei documenti sul sito del Suo comune, perché cambia da uno all'altro. E tenga per iscritto ciò che Le dicono: la gentilezza non sostituisce un documento con la data."
+    ],
+    aRetenir: ["Molti documenti sono dati subito allo sportello.", "È la catena delle pratiche a richiedere tempo, non la loro durata.", "Prenotare presto, e verificare i documenti presso il comune."],
+    faq: []
+  },
+  luxtrust: {
+    fichier: "luxtrust-e-myguichet", titre: "LuxTrust e MyGuichet", seo: "LuxTrust e MyGuichet: come avere l'accesso online in Lussemburgo", theme: "Ambientarsi",
+    resume: "L'identità digitale che apre i servizi online. Molto meno cara passando dalla banca.",
+    corps: [
+      "LuxTrust è l'identità digitale più usata in Lussemburgo. Dà accesso a MyGuichet.lu, dove si fa la maggior parte delle pratiche, e serve anche a confermare le operazioni bancarie. Non è l'unica chiave: MyGuichet.lu accetta anche la carta d'identità elettronica lussemburghese e l'identificazione eIDAS di altri Paesi europei, e certe pratiche non chiedono accesso.",
+      { h: "Averla al prezzo migliore" },
+      "La via meno cara è una banca lussemburghese, che spesso la dà gratis ai clienti. Senza un conto qui si ordina direttamente, e si paga. È una ragione in più per aprire presto il conto. Funziona anche la carta d'identità lussemburghese, se i certificati sono stati attivati al momento della domanda: dopo non è più possibile, e scadono dopo cinque anni.",
+      { h: "Cosa non si fa online" },
+      "Non tutto è online. La registrazione di una patente straniera, per esempio, si fa solo per posta o allo sportello. In compenso il portale permette di seguire una pratica, cosa che una lettera non permette."
+    ],
+    aRetenir: ["Aprire prima il conto in banca: LuxTrust segue e costa meno.", "Il portale permette di seguire lo stato di una pratica.", "Certe pratiche restano su carta, tra cui la patente."],
+    faq: []
+  },
+  emmenagement: {
+    fichier: "entrare-in-casa", titre: "Entrare in casa e arredare", seo: "Entrare in una casa in Lussemburgo: lampade, mobili, piccoli lavori", theme: "Casa",
+    resume: "La casa è spesso consegnata senza lampade, e i negozi di quattro Paesi sono raggiungibili in auto.",
+    corps: [
+      "Due cose sorprendono chi entra in una casa qui: cosa contiene alla consegna delle chiavi, e i negozi di quattro Paesi raggiungibili in auto.",
+      { h: "Molte case si affittano senza lampade" },
+      "Molte case sono consegnate con i fili al soffitto e nessuna luce montata. Non è un difetto né una dimenticanza, è l'uso qui. Preveda le lampade e il montaggio dal primo giorno, e verifichi il punto nel verbale di entrata, non dopo.",
+      { h: "Comprare dalle due parti del confine" },
+      "Le catene di mobili ed elettrodomestici hanno negozi dalle due parti del confine, e le promozioni non coincidono. Per una spesa importante conviene spesso confrontare in Belgio, in Francia o in Germania, contando il costo della consegna oltre confine."
+    ],
+    aRetenir: ["Confrontare i prezzi dalle due parti del confine prima di una spesa importante.", "Prevedere le lampade: raramente sono montate alla consegna delle chiavi."],
+    faq: [["Faut-il un permis pour un abri de jardin ou de petits travaux ?", "Serve un permesso per una casetta da giardino o piccoli lavori?", "Chieda sempre al comune prima di cominciare: è lui che fissa l'elenco dei piccoli lavori senza permesso. A gennaio 2025 il Ministero dell'Alloggio ha annunciato che le casette sotto i 12 m² non avrebbero più bisogno di nulla, e quelle da 12 a 20 m² solo di una dichiarazione. Non abbiamo potuto verificare che la regola valga già ovunque."]]
+  },
+  animaux: {
+    fichier: "cani-e-animali", titre: "Cani e altri animali", seo: "Avere un cane in Lussemburgo: registrazione, tassa, guinzaglio", theme: "Famiglia",
+    resume: "Un cane si dichiara al comune, con microchip, certificato del veterinario e assicurazione. Segue una tassa annuale, fissata da ogni comune.",
+    corps: [
+      "In Lussemburgo ogni cane deve essere identificato, dichiarato e assicurato, e paga una tassa annuale. Non è complicato, ma i documenti si raccolgono in un ordine preciso.",
+      { h: "Tre passi, in quest'ordine" },
+      "Prima il veterinario. Il cane deve avere un microchip, messo da un veterinario autorizzato al più tardi quattro mesi dopo la nascita. Il veterinario rilascia un certificato con razza, sesso, colore, numero del microchip e vaccino contro la rabbia valido.",
+      "Poi l'assicurazione. Serve una prova che un contratto di responsabilità civile, con un assicuratore autorizzato in Lussemburgo, copre i danni causati dal cane. Molti contratti familiari lo includono, ma non tutti: chieda un certificato che nomini il cane.",
+      "Infine la dichiarazione al comune, con i due certificati. La legge dà quattro mesi dalla nascita. Il comune dà una ricevuta da conservare. Se arriva dall'estero con un cane, ha un mese per dichiararlo: il più semplice è farlo insieme alla Sua dichiarazione di arrivo.",
+      { h: "La tassa e i cambiamenti" },
+      "Tutti i comuni chiedono una tassa annuale. La legge fissa un minimo di dieci euro, e ogni comune decide l'importo reale. I cani di assistenza e di salvataggio sono esenti. Se il cane muore o si perde durante l'anno, non si rimborsa nulla.",
+      "Se cambia comune, ha un mese per dichiarare il cane nel nuovo, con la ricevuta del vecchio. La tassa si paga lì solo dal 1º gennaio seguente, se prova di averla pagata nel precedente. Lo stesso termine vale per chi prende un cane già dichiarato.",
+      { h: "Guinzaglio e cani con regole speciali" },
+      "Nei centri abitati il cane va al guinzaglio, e anche sui trasporti pubblici, nelle parti comuni degli edifici, nei parcheggi pubblici, nelle stazioni di servizio, sui campi sportivi e sulle piste ciclabili. Fuori deve restare sotto controllo.",
+      "Quattro razze sono considerate potenzialmente pericolose: Staffordshire bull terrier, Mastiff, American Staffordshire terrier e Tosa, e i cani simili. Serve un'autorizzazione del ministro dell'Agricoltura prima di prendere il cane, una formazione, un corso con esame il cui diploma vale tre anni, e una seconda dichiarazione entro diciotto mesi dalla nascita. Si informi prima di prendere o portare qui un cane così.",
+      { h: "Viaggiare con l'animale" },
+      "Per passare un confine nell'Unione con un cane, un gatto o un furetto servono un passaporto europeo per animali, un microchip e un vaccino contro la rabbia valido. Il microchip va messo prima del vaccino. Il primo vaccino è possibile solo dalle dodici settimane, e poi bisogna aspettare almeno ventuno giorni. Un richiamo in ritardo conta come primo vaccino, e l'attesa ricomincia. Per i Paesi fuori dall'Unione si informi diversi mesi prima."
+    ],
+    aRetenir: ["Microchip, certificato del veterinario, assicurazione, poi dichiarazione al comune.", "Tassa annuale fissata dal comune, almeno dieci euro, senza rimborso.", "Nei centri abitati il guinzaglio è la regola."],
+    faq: [["Comment déclarer son chien au Luxembourg ?", "Come dichiarare il cane in Lussemburgo?", "Faccia mettere un microchip e rilasciare un certificato dal veterinario, poi si procuri un certificato di responsabilità civile che copra il cane. Con questi due documenti lo dichiari al Suo comune, che Le dà una ricevuta. Ha quattro mesi dalla nascita, e un mese se arriva dall'estero con lui."],
+      ["Mon animal est malade la nuit ou le dimanche, où aller ?", "Il mio animale sta male di notte o di domenica: dove andare?", "Da un veterinario di guardia: il servizio dura dalle 8 alle 8 del giorno dopo. Il Portail Santé rimanda all'associazione dei veterinari, che dice chi è di guardia."],
+      ["Mon chien ou mon chat vient d'un pays hors de l'Union européenne, que faut-il ?", "Il mio cane o gatto viene da fuori dell'Unione: cosa serve?", "Un microchip, un vaccino contro la rabbia fatto almeno 21 giorni prima della partenza, e un certificato del veterinario ufficiale. Per certi Paesi serve anche un esame del sangue e poi 3 mesi di attesa: cominci presto. Un animale senza documenti in regola può essere sequestrato."]]
+  },
+  dechets: {
+    fichier: "rifiuti-e-parcheggio", titre: "Rifiuti, riciclo e parcheggio", seo: "Raccolta differenziata in Lussemburgo e parcheggio residenti", theme: "Casa",
+    resume: "Il comune fornisce i bidoni, pubblica il calendario e dà accesso al centro di riciclo.",
+    corps: [
+      "I rifiuti sono compito del comune: fornisce i bidoni, pubblica il calendario della raccolta e dà accesso al centro di riciclo. Si separa molto, con giorni diversi per i rifiuti domestici, carta e cartone, vetro, imballaggi, organico e verde.",
+      "Gli oggetti ingombranti e i rifiuti speciali si portano al centro di riciclo, spesso con una prova di indirizzo. Guardi dov'è e quando apre appena entra in casa.",
+      "Il comune si occupa anche di molti servizi quotidiani: certificati, permessi di parcheggio per residenti, iscrizioni a scuola e al doposcuola, chèque-service."
+    ],
+    aRetenir: ["Tutto passa dal comune.", "Trovare il centro di riciclo appena si entra in casa.", "Procurarsi il calendario della raccolta."],
+    faq: [["Où garer ma voiture près de chez moi ?", "Dove parcheggiare vicino a casa?", "Molti quartieri sono riservati ai residenti. Chieda un permesso (vignette) al comune, con il libretto dell'auto: vale anche per un'auto aziendale. Il prezzo cambia: nella capitale il primo è gratuito, il secondo costa 60 euro all'anno. Senza permesso calcoli da 0,50 a 2 euro l'ora, dalle 8 alle 18. Per andare in centro lasci l'auto in un parcheggio di interscambio (P+R) e prenda autobus o tram, gratuiti. A Bouillon e a Kockelscheuer le prime 24 ore sono gratuite, poi sono 10 euro al giorno."],
+      ["Où jeter un vieux canapé ou un meuble ?", "Dove buttare un vecchio divano o un mobile?", "Al centro di riciclo del comune, spesso con una prova di indirizzo. Certi comuni ritirano anche gli ingombranti a casa: chieda le date."]]
   }
 };

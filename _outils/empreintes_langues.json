@@ -304,6 +304,27 @@
    "J'ai perdu mon portefeuille ou mes papiers, que faire ?": "9c3809512059",
    "Comment obtenir un extrait de casier judiciaire ?": "8ddafdbd4ddc",
    "Où faire traduire un document officiel ?": "fba18e85a15a"
+  },
+  "administration": {
+   "corps": "2fcedf1de262"
+  },
+  "luxtrust": {
+   "corps": "7927bf2fdc89"
+  },
+  "emmenagement": {
+   "corps": "51beeab3b2ab",
+   "Faut-il un permis pour un abri de jardin ou de petits travaux ?": "48970064b523"
+  },
+  "animaux": {
+   "corps": "8c466a4d1e65",
+   "Comment déclarer son chien au Luxembourg ?": "fbfe0890dbb2",
+   "Mon animal est malade la nuit ou le dimanche, où aller ?": "b97476049067",
+   "Mon chien ou mon chat vient d'un pays hors de l'Union européenne, que faut-il ?": "dc10805ad315"
+  },
+  "dechets": {
+   "corps": "07744034348e",
+   "Où garer ma voiture près de chez moi ?": "856afe86bd0f",
+   "Où jeter un vieux canapé ou un meuble ?": "a64d3d35ad62"
   }
  },
  "de": {
@@ -605,6 +626,27 @@
    "J'ai perdu mon portefeuille ou mes papiers, que faire ?": "9c3809512059",
    "Comment obtenir un extrait de casier judiciaire ?": "8ddafdbd4ddc",
    "Où faire traduire un document officiel ?": "fba18e85a15a"
+  },
+  "administration": {
+   "corps": "2fcedf1de262"
+  },
+  "luxtrust": {
+   "corps": "7927bf2fdc89"
+  },
+  "emmenagement": {
+   "corps": "51beeab3b2ab",
+   "Faut-il un permis pour un abri de jardin ou de petits travaux ?": "48970064b523"
+  },
+  "animaux": {
+   "corps": "8c466a4d1e65",
+   "Comment déclarer son chien au Luxembourg ?": "fbfe0890dbb2",
+   "Mon animal est malade la nuit ou le dimanche, où aller ?": "b97476049067",
+   "Mon chien ou mon chat vient d'un pays hors de l'Union européenne, que faut-il ?": "dc10805ad315"
+  },
+  "dechets": {
+   "corps": "07744034348e",
+   "Où garer ma voiture près de chez moi ?": "856afe86bd0f",
+   "Où jeter un vieux canapé ou un meuble ?": "a64d3d35ad62"
   }
  },
  "it": {
@@ -900,6 +942,27 @@
    "J'ai perdu mon portefeuille ou mes papiers, que faire ?": "9c3809512059",
    "Comment obtenir un extrait de casier judiciaire ?": "8ddafdbd4ddc",
    "Où faire traduire un document officiel ?": "fba18e85a15a"
+  },
+  "administration": {
+   "corps": "2fcedf1de262"
+  },
+  "luxtrust": {
+   "corps": "7927bf2fdc89"
+  },
+  "emmenagement": {
+   "corps": "51beeab3b2ab",
+   "Faut-il un permis pour un abri de jardin ou de petits travaux ?": "48970064b523"
+  },
+  "animaux": {
+   "corps": "8c466a4d1e65",
+   "Comment déclarer son chien au Luxembourg ?": "fbfe0890dbb2",
+   "Mon animal est malade la nuit ou le dimanche, où aller ?": "b97476049067",
+   "Mon chien ou mon chat vient d'un pays hors de l'Union européenne, que faut-il ?": "dc10805ad315"
+  },
+  "dechets": {
+   "corps": "07744034348e",
+   "Où garer ma voiture près de chez moi ?": "856afe86bd0f",
+   "Où jeter un vieux canapé ou un meuble ?": "a64d3d35ad62"
   }
  }
 }

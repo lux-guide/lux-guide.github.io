@@ -1222,5 +1222,96 @@ module.exports = {
       ["How do I get a passport?", "A Luxembourg national applies at the population office of their commune. It costs 50 euros for an adult and arrives in 7 working days, or in 3 days for 150 euros. If you have another nationality, contact your consulate."]],
     sources: ["Guichet.lu, changing a surname or first name", "Ministry of Justice, sworn translators, French (PDF)", "Guichet.lu, criminal record extract", "Guichet.lu, applying for an identity card", "Guichet.lu, loss or theft of an identity card", "Guichet.lu, passport for a resident"],
     empreinte: "6e17c00baa3a"
+  },
+  administration: {
+    fichier: "dealing-with-public-offices", titre: "Dealing with public offices", seo: "Public offices in Luxembourg: what is quick, what needs a visit", theme: "Settling in",
+    resume: "A small country, short routes and people you can reach. But post and a visit in person are still the rule for some procedures.",
+    corps: [
+      "Luxembourg's public offices pleasantly surprise most newcomers, especially those from large countries. The country is small, the routes are short, and one visit often gets you what would take several weeks and three forms elsewhere.",
+      { h: "What is quick" },
+      "Many documents are issued on the spot at the counter: residence certificate, registration certificate, certified copies. The communes work largely by appointment, which avoids queues, and staff answer in French, in German, and often in English.",
+      "Heavier files are still dealt with in a reasonable time and, above all, the offices can be reached. A call or an email usually gets an answer from a person with a name, so if there is a difficulty you can almost always speak to someone who knows your file.",
+      { h: "What is still slow, or on paper" },
+      "Not everything is online, though. Some procedures are handled only by post or in person; registering a foreign driving licence is the most common example. Others need a certificate obtained elsewhere, which creates chains: without registering at the commune, no residence certificate, and so no childcare voucher (chèque-service) and no school enrolment.",
+      "It is these chains, more than slow services, that make settling in take longer. That is why it helps to know the order of the steps, rather than taking them as they come.",
+      { h: "Three useful habits" },
+      "Book online as soon as you can, especially around the start of the school year, when slots fill up several weeks ahead. Check the list of documents on your commune's website, because it varies between communes for the same procedure. And keep a written record of what you are told: a friendly welcome does not replace a dated document."
+    ],
+    aRetenir: ["Many documents are issued on the spot at the counter.", "It is the chain of procedures that takes time, not the processing.", "Book early, and check the list of documents with your commune."],
+    faq: [],
+    sources: ["Guichet.lu"],
+    empreinte: "8408140acf11"
+  },
+  luxtrust: {
+    fichier: "luxtrust-and-myguichet", titre: "LuxTrust and MyGuichet", seo: "LuxTrust and MyGuichet: how to get your online login in Luxembourg", theme: "Settling in",
+    resume: "The digital identity that opens online procedures. Much cheaper if you get it through your bank.",
+    corps: [
+      "LuxTrust is the most widely used digital identity in Luxembourg. It gives access to MyGuichet.lu, where most official procedures are handled, and also confirms online banking operations. It is not the only key: MyGuichet.lu also accepts the Luxembourg electronic identity card and the eIDAS identification of other European countries, and some procedures need no login.",
+      { h: "Getting it at the best price" },
+      "The cheapest way is through a Luxembourg bank, which often gives it to its customers free of charge. Without a local account you must order it directly, and then you pay. It is one more reason to open a bank account early: LuxTrust follows naturally. The Luxembourg identity card also lets you log in, provided you had its certificates activated when you applied for the card: it is no longer possible afterwards, and they expire after five years.",
+      { h: "What cannot be done online" },
+      "Do not assume that everything is online. Registering a foreign driving licence, for example, is done only by post or at the counter. On the other hand, the portal does more than receive files: it lets you follow the progress of a procedure, which a letter does not."
+    ],
+    aRetenir: ["Open the bank account first: LuxTrust follows and costs less.", "The portal lets you follow the status of a file.", "Some procedures are still on paper, including the driving licence."],
+    faq: [],
+    sources: ["MyGuichet.lu", "Guichet.lu, registering on MyGuichet.lu", "Guichet.lu, applying for an identity card"],
+    empreinte: "292dd56bccb9"
+  },
+  emmenagement: {
+    fichier: "moving-in-and-furnishing", titre: "Moving in and furnishing", seo: "Moving into a home in Luxembourg: no lights, furniture, small works", theme: "Housing",
+    resume: "Homes are often handed over without light fittings, and shops in four countries are within driving distance.",
+    corps: [
+      "Two things surprise people who move in here: what the home contains when you get the keys, and the fact that shops in four countries are within driving distance.",
+      { h: "Homes are often rented without light fittings" },
+      "Many homes are handed over with wires hanging from the ceiling and no light fitted. It is not a fault or something the landlord forgot, it is the usual practice here, whereas in several neighbouring countries a working socket stays in place. Plan for lights and for fitting them from the first day, or you will spend your first evenings with a work lamp. Check this at the inventory, not afterwards.",
+      { h: "Buying on both sides of the border" },
+      "Furniture and appliance chains have shops on both sides of the border, and their sales do not happen at the same time in each country. For a large purchase, comparing prices in nearby shops in Belgium, France or Germany is often worth the trip, as long as you count the cost of delivery across the border, which can put you off."
+    ],
+    aRetenir: ["Compare prices on both sides of the border before a large purchase.", "Plan for light fittings: they are rarely in place when you get the keys."],
+    faq: [["Do I need a permit for a garden shed or small works?", "Always ask your commune before you start: it sets the list of small works that need no permit. In January 2025, the Housing Ministry announced that sheds under 12 m² would no longer need anything, and those from 12 to 20 m² only a declaration. We could not check that this rule already applies everywhere."]],
+    sources: ["Guichet.lu, building permit", "Logement.lu, administrative simplification, January 2025", "Guichet.lu, residential lease"],
+    empreinte: "a0d4e73af9ed"
+  },
+  animaux: {
+    fichier: "dogs-and-pets", titre: "Dogs and other pets", seo: "Dogs in Luxembourg: registration, tax, leash, travel with a pet", theme: "Family",
+    resume: "You register a dog with the commune, with a microchip, a vet's certificate and insurance. A yearly tax follows, set by each commune.",
+    corps: [
+      "Arriving with a dog, or adopting one here, creates a duty that many discover through a letter from the commune: in Luxembourg, every dog must be identified, registered and insured, and there is a yearly tax. None of it is complicated, but the documents must be gathered in a precise order.",
+      { h: "Three steps, in this order" },
+      "The first is at the vet's. The dog must have a microchip, fitted by an approved vet at the latest four months after birth, and its details are entered in a database. The vet then writes a certificate giving the breed, the sex, the colour of the coat, the microchip number and the valid rabies vaccination.",
+      "The second is insurance. You must be able to show proof that a liability policy covers damage caused by the dog, with an insurer approved or authorised to operate in Luxembourg. Many family liability policies include it, but not all, and a foreign policy does not necessarily meet the condition: ask for a written certificate that mentions the dog.",
+      "The third is registering with the commune where you live, with the vet's certificate and the insurance certificate. The law sets the time limit at four months from the dog's birth. The commune gives you a receipt to keep safely: it proves the registration, and you will be asked for it the next time you move. If you arrive from abroad with a dog, you have one month to register it: the simplest is to do it at the same time as your own arrival declaration.",
+      { h: "The tax and changes in your situation" },
+      "Every commune charges a yearly dog tax. The law sets a minimum of ten euros, and each municipal council sets the actual amount, which therefore varies a lot between communes. Assistance dogs for blind or disabled people and rescue dogs are exempt. Nothing is refunded if the dog dies or is lost during the year.",
+      "If you move to another commune, you have one month to register the dog there, showing the receipt from the old one. The tax is due in the new commune only from the following 1 January, provided you prove it was paid in the previous one. The same one-month limit applies to anyone who takes over a dog that is already registered.",
+      { h: "Leash and dogs under special rules" },
+      "In built-up areas, the dog must be kept on a leash. The same goes for public transport, shared parts of buildings, public car parks, petrol stations, public events, sports grounds and cycle paths. Communes can mark out areas where dogs may run free, but these are signposted exceptions, not the rule. Outside built-up areas, the dog must stay under its keeper's control. Local rules often add their own provisions on parks, playgrounds and picking up after your dog.",
+      "Four breeds are classed as potentially dangerous: the Staffordshire bull terrier, the Mastiff, the American Staffordshire terrier and the Tosa, along with dogs that resemble them in build. Keeping one requires authorisation from the Minister of Agriculture, obtained before you get the dog, and further steps: a theory course for the keeper, taken before applying, a training course ending in an exam whose diploma is valid for three years, and a second registration with the commune within eighteen months of birth. These dogs must be on a leash everywhere, unless the diploma expressly says otherwise. Find out before you get or bring in such a dog, not after.",
+      { h: "Travelling with your pet" },
+      "To cross a border within the EU with a dog, a cat or a ferret, you need a European pet passport issued by an approved vet, a microchip and a valid rabies vaccination. The chip must have been fitted before the vaccine. The first vaccination is possible only from twelve weeks of age, and you must then wait at least twenty-one days before travelling. A late booster counts as a first vaccination, and the wait starts again: this is the oversight that cancels the most holidays. For a country outside the EU, the requirements are heavier and should be checked several months ahead."
+    ],
+    aRetenir: ["Microchip, vet's certificate, insurance, then registration with the commune.", "Yearly tax set by the commune, ten euros at least, no refund.", "In built-up areas, the leash is the rule."],
+    faq: [["My pet is ill at night or on a Sunday, where do I go?", "To a vet on duty: the service runs from 8 a.m. until 8 a.m. the next day. The Portail Santé links to the vets' association, which says who is on duty."],
+      ["My dog or cat comes from a country outside the EU, what do I need?", "A microchip, a rabies vaccine given at least 21 days before departure, and a certificate from the official vet. For some countries you also need a blood test, then 3 months' wait: so start early. An animal without proper papers can be seized."],
+      ["How do I register my dog in Luxembourg?", "First have a vet fit a microchip and write a certificate, then get a liability insurance certificate covering the dog. With these two documents, register the dog with your commune, which gives you a receipt. The law sets the time limit at four months from the dog's birth, and one month when you arrive from abroad with it."],
+      ["How much is the dog tax?", "It depends on the commune. The law requires at least ten euros a year, and each municipal council sets the actual amount, which can be clearly higher. It is not refunded if the dog dies or is lost during the year."],
+      ["Does my dog have to be on a leash in Luxembourg?", "Yes in built-up areas, except in the free-running areas that some communes mark out. Elsewhere it must stay under your control. Dogs classed as potentially dangerous must be on a leash everywhere, unless their training diploma says otherwise."]],
+    sources: ["Government.lu, bringing in dogs and cats", "Portail Santé, vets on duty", "Guichet.lu, identifying and registering a dog", "Legilux, law of 9 May 2008 on dogs", "Your Europe, travelling with pets in the EU"],
+    empreinte: "d79fa531c5b0"
+  },
+  dechets: {
+    fichier: "waste-and-parking", titre: "Waste, recycling and parking", seo: "Waste sorting, recycling centre and resident parking in Luxembourg", theme: "Housing",
+    resume: "The commune supplies the bins, publishes the calendar and gives access to the recycling centre.",
+    corps: [
+      "Waste is entirely the commune's business: it supplies the bins, publishes the collection calendar and gives access to the recycling centre. Sorting is thorough, with separate collection days for household waste, paper and cardboard, glass, packaging, organic waste and garden waste.",
+      "Bulky items and special waste go to the recycling centre, often on showing proof of address. Find out where it is and when it opens as soon as you move in: that is precisely when you produce the most cardboard and get rid of furniture.",
+      "More broadly, the commune is the counter for many everyday services: certificates, resident parking permits, enrolment for school and after-school care, childcare vouchers. Getting the collection calendar and knowing who to talk to at the commune saves a lot of trouble in the first weeks."
+    ],
+    aRetenir: ["Everything goes through the commune.", "Find the recycling centre as soon as you move in.", "Get the collection calendar."],
+    faq: [["Where can I park near my home?", "Many areas are reserved for residents. Ask your commune for a parking permit (vignette), with the car's registration certificate: it also works for a company car. The price varies between communes: in the capital, the first is free, the second costs 60 euros a year. Without a permit, allow 0.50 to 2 euros an hour, from 8 a.m. to 6 p.m. To go into town, leave the car in a park and ride, then take the bus or tram, which are free. At Bouillon and Kockelscheuer, the first 24 hours are free, then it is 10 euros a day."],
+      ["Where do I throw away an old sofa or a piece of furniture?", "At your commune's recycling centre, often with proof of address. Some communes also collect bulky items: ask yours for the dates."],
+      ["How does waste sorting work?", "Everything goes through the commune: it supplies the bins, publishes the collection calendar and gives access to the recycling centre. Get this calendar as soon as you move in."]],
+    sources: ["City of Luxembourg, paid parking zones", "City of Luxembourg, resident permit", "Guichet.lu, resident parking permit", "Environment portal"],
+    empreinte: "1a2ffa8c50eb"
   }
 };

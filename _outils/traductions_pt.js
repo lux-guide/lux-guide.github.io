@@ -939,5 +939,81 @@ module.exports = {
     faq: [["J'ai perdu mon portefeuille ou mes papiers, que faire ?", "Perdi a carteira ou os documentos: que fazer?", "Ligue primeiro ao banco para bloquear os cartões. Declare depois a perda ou o roubo à polícia, na esquadra ou no MyGuichet: o certificado serve para fazer novos documentos. Avise também a comuna. Para um novo cartão de cidadão ou passaporte, dirija-se ao seu consulado."],
       ["Comment obtenir un extrait de casier judiciaire ?", "Como obter um registo criminal?", "É gratuito: no MyGuichet, por email, por correio ou no local. O boletim n.º 3 é o mais comum. O n.º 5 é para trabalhar com crianças. Se não é luxemburguês, só mostra as condenações no Luxemburgo: podem pedir-lhe também o do seu país."],
       ["Où faire traduire un document officiel ?", "Onde mandar traduzir um documento oficial?", "A um tradutor ajuramentado: os serviços em geral só aceitam esses. O Ministério da Justiça publica os nomes, língua por língua. Peça o preço a vários. Antes de pagar, veja se é preciso: um documento em francês, alemão ou inglês é muitas vezes aceite como está."]]
+  },
+  administration: {
+    fichier: "servicos-publicos", titre: "Como funcionam os serviços públicos", seo: "Serviços públicos no Luxemburgo: o que é rápido e o que não é", theme: "Instalar-se",
+    resume: "Um país pequeno, com pessoas a quem se pode falar. Mas o correio e a presença continuam a ser a regra para alguns pedidos.",
+    corps: [
+      "Os serviços públicos do Luxemburgo surpreendem pela positiva a maior parte de quem chega. O país é pequeno, e numa visita consegue-se muitas vezes o que noutro lado levaria várias semanas e três formulários.",
+      { h: "O que é rápido" },
+      "Muitos documentos são dados logo ao balcão: certificado de residência, certificado de registo, cópias autenticadas. As comunas trabalham sobretudo por marcação, o que evita as filas, e respondem em francês, em alemão e muitas vezes em inglês. Um telefonema ou um email recebe em geral resposta de uma pessoa que conhece o processo.",
+      { h: "O que continua lento, ou em papel" },
+      "Nem tudo está online. Alguns pedidos só se fazem por correio ou em pessoa, como o registo de uma carta de condução estrangeira. Outros pedem um certificado obtido noutro lado: sem declaração na comuna, não há certificado de residência, e portanto nem chèque-service nem inscrição na escola. São estas cadeias, mais do que a lentidão, que alongam a instalação. Conhecer a ordem dos passos ajuda muito.",
+      { h: "Três hábitos úteis" },
+      "Marque online logo que possível, sobretudo no início do ano escolar. Verifique a lista de documentos no site da sua comuna, porque muda de uma para outra. E guarde por escrito o que lhe dizem: um bom atendimento não substitui um documento com data."
+    ],
+    aRetenir: ["Muitos documentos são dados logo ao balcão.", "É a cadeia dos pedidos que demora, e não os prazos.", "Marcar cedo, e verificar a lista de documentos na comuna."],
+    faq: []
+  },
+  luxtrust: {
+    fichier: "luxtrust-e-myguichet", titre: "LuxTrust e MyGuichet", seo: "LuxTrust e MyGuichet: como obter o acesso online no Luxemburgo", theme: "Instalar-se",
+    resume: "A identidade digital que abre os serviços online. Muito mais barata através do seu banco.",
+    corps: [
+      "A LuxTrust é a identidade digital mais usada no Luxemburgo. Dá acesso ao MyGuichet.lu, onde se faz a maior parte dos pedidos, e serve também para confirmar operações bancárias. Não é a única chave: o MyGuichet.lu aceita também o bilhete de identidade eletrónico luxemburguês e a identificação eIDAS de outros países europeus, e alguns pedidos não precisam de acesso.",
+      { h: "Obtê-la ao melhor preço" },
+      "O caminho mais barato é um banco luxemburguês, que muitas vezes a dá de graça aos clientes. Sem conta no país, encomenda-se diretamente e paga-se. É mais uma razão para abrir a conta cedo. O bilhete de identidade luxemburguês também serve, se os certificados foram ativados no momento do pedido: depois já não é possível, e expiram ao fim de cinco anos.",
+      { h: "O que não se faz online" },
+      "Não conte com tudo online. O registo de uma carta de condução estrangeira, por exemplo, faz-se só por correio ou ao balcão. Em contrapartida, o portal permite seguir o andamento de um pedido, o que uma carta não permite."
+    ],
+    aRetenir: ["Abrir primeiro a conta bancária: a LuxTrust vem a seguir e custa menos.", "O portal permite seguir o estado de um pedido.", "Alguns pedidos continuam em papel, como a carta de condução."],
+    faq: []
+  },
+  emmenagement: {
+    fichier: "instalar-a-casa", titre: "Entrar em casa e mobilar", seo: "Entrar numa casa no Luxemburgo: candeeiros, móveis, obras", theme: "Casa",
+    resume: "A casa é muitas vezes entregue sem candeeiros, e há lojas de quatro países ao alcance do carro.",
+    corps: [
+      "Duas coisas surpreendem quem entra numa casa aqui: o que ela contém na entrega das chaves, e as lojas de quatro países ao alcance do carro.",
+      { h: "Muitas casas arrendam-se sem candeeiros" },
+      "Muitas casas são entregues com fios no teto e nenhuma luz montada. Não é um defeito nem um esquecimento, é o costume aqui. Conte com os candeeiros e a sua montagem desde o primeiro dia, e verifique este ponto na vistoria de entrada, não depois.",
+      { h: "Comprar dos dois lados da fronteira" },
+      "As cadeias de móveis e eletrodomésticos têm lojas dos dois lados da fronteira, e as promoções não são ao mesmo tempo. Para uma compra grande, vale muitas vezes a pena comparar na Bélgica, em França ou na Alemanha, contando com o custo da entrega para cá da fronteira."
+    ],
+    aRetenir: ["Comparar os preços dos dois lados da fronteira antes de uma compra grande.", "Contar com os candeeiros: raramente estão montados na entrega das chaves."],
+    faq: [["Faut-il un permis pour un abri de jardin ou de petits travaux ?", "É preciso licença para um abrigo de jardim ou pequenas obras?", "Pergunte sempre à comuna antes de começar: é ela que fixa a lista das pequenas obras sem licença. Em janeiro de 2025, o Ministério da Habitação anunciou que os abrigos com menos de 12 m² deixariam de precisar de qualquer pedido, e os de 12 a 20 m² só de uma declaração. Não conseguimos confirmar que a regra já se aplica em todo o lado."]]
+  },
+  animaux: {
+    fichier: "caes-e-animais", titre: "Cães e outros animais", seo: "Ter um cão no Luxemburgo: registo, taxa, trela e viagens", theme: "Família",
+    resume: "Um cão declara-se na comuna, com chip, certificado do veterinário e seguro. Segue-se uma taxa anual, fixada por cada comuna.",
+    corps: [
+      "No Luxemburgo, todos os cães têm de ser identificados, declarados e segurados, e pagam uma taxa anual. Não é complicado, mas os papéis juntam-se por uma ordem precisa.",
+      { h: "Três passos, por esta ordem" },
+      "Primeiro, o veterinário. O cão tem de ter um chip, posto por um veterinário autorizado no máximo quatro meses depois do nascimento. O veterinário passa um certificado com a raça, o sexo, a cor, o número do chip e a vacina contra a raiva válida.",
+      "Depois, o seguro. Precisa de uma prova de que um contrato de responsabilidade civil cobre os danos causados pelo cão, com uma seguradora autorizada no Luxemburgo. Muitos contratos familiares incluem isto, mas não todos: peça um certificado que mencione o cão.",
+      "Por fim, a declaração na comuna, com os dois certificados. A lei dá quatro meses a contar do nascimento. A comuna dá um recibo, que deve guardar. Se chega do estrangeiro com um cão, tem um mês para o declarar: o mais simples é fazê-lo com a sua própria declaração de chegada.",
+      { h: "A taxa e as mudanças" },
+      "Todas as comunas cobram uma taxa anual. A lei fixa um mínimo de dez euros, e cada comuna decide o valor real. Os cães de assistência e de salvamento não pagam. Se o cão morrer ou se perder durante o ano, nada é devolvido.",
+      "Se mudar de comuna, tem um mês para declarar o cão na nova, com o recibo da antiga. A taxa só se paga lá a partir do 1 de janeiro seguinte, se provar que a pagou na anterior. O mesmo prazo de um mês vale para quem fica com um cão já declarado.",
+      { h: "Trela e cães com regras especiais" },
+      "Dentro das localidades, o cão anda de trela, e também nos transportes públicos, nas partes comuns dos prédios, nos parques de estacionamento, nas bombas de gasolina, nos campos de desporto e nas ciclovias. Fora delas, tem de ficar sob controlo.",
+      "Quatro raças são consideradas potencialmente perigosas: Staffordshire bull terrier, Mastiff, American Staffordshire terrier e Tosa, e os cães parecidos. É preciso uma autorização do ministro da Agricultura antes de ter o cão, uma formação, um curso com exame cujo diploma vale três anos, e uma segunda declaração nos dezoito meses a seguir ao nascimento. Informe-se antes de comprar ou trazer um cão destes.",
+      { h: "Viajar com o animal" },
+      "Para passar uma fronteira na União com um cão, um gato ou um furão, é preciso um passaporte europeu para animais, um chip e a vacina contra a raiva válida. O chip tem de ser posto antes da vacina. A primeira vacina só é possível a partir das doze semanas, e depois é preciso esperar pelo menos vinte e um dias. Um reforço atrasado conta como primeira vacina, e o prazo recomeça. Para fora da União, informe-se vários meses antes."
+    ],
+    aRetenir: ["Chip, certificado do veterinário, seguro, e depois declaração na comuna.", "Taxa anual fixada pela comuna, no mínimo dez euros, sem devolução.", "Dentro das localidades, a trela é a regra."],
+    faq: [["Comment déclarer son chien au Luxembourg ?", "Como declarar o meu cão no Luxemburgo?", "Peça ao veterinário um chip e um certificado, e depois um certificado de seguro de responsabilidade civil que cubra o cão. Com os dois, declare-o na sua comuna, que lhe dá um recibo. Tem quatro meses a contar do nascimento, e um mês se chega do estrangeiro com ele."],
+      ["Mon animal est malade la nuit ou le dimanche, où aller ?", "O meu animal está doente à noite ou ao domingo: onde ir?", "A um veterinário de serviço: o serviço dura das 8 horas até às 8 horas do dia seguinte. O Portail Santé remete para a associação dos veterinários, que diz quem está de serviço."],
+      ["Mon chien ou mon chat vient d'un pays hors de l'Union européenne, que faut-il ?", "O meu cão ou gato vem de fora da União: o que é preciso?", "Um chip, uma vacina contra a raiva feita pelo menos 21 dias antes da partida, e um certificado do veterinário oficial. Para alguns países é preciso também uma análise de sangue e depois 3 meses de espera: comece cedo. Um animal sem papéis em ordem pode ser apreendido."]]
+  },
+  dechets: {
+    fichier: "lixo-e-estacionamento", titre: "Lixo, reciclagem e estacionamento", seo: "Lixo e reciclagem no Luxemburgo, e estacionar perto de casa", theme: "Casa",
+    resume: "A comuna fornece os caixotes, publica o calendário e dá acesso ao centro de reciclagem.",
+    corps: [
+      "O lixo é assunto da comuna: ela fornece os caixotes, publica o calendário de recolha e dá acesso ao centro de reciclagem. Separa-se muito, com dias diferentes para o lixo doméstico, o papel e cartão, o vidro, as embalagens, os restos orgânicos e o lixo do jardim.",
+      "Os objetos grandes e os lixos especiais levam-se ao centro de reciclagem, muitas vezes com uma prova de morada. Veja onde fica e a que horas abre logo que entrar em casa.",
+      "A comuna trata também de muitos serviços do dia a dia: certificados, autorizações de estacionamento para residentes, inscrições na escola e nos tempos livres, chèque-service."
+    ],
+    aRetenir: ["Tudo passa pela comuna.", "Encontrar o centro de reciclagem logo que entrar em casa.", "Pedir o calendário de recolha."],
+    faq: [["Où garer ma voiture près de chez moi ?", "Onde estacionar o carro perto de casa?", "Muitos bairros são reservados aos residentes. Peça uma autorização (vignette) à comuna, com o documento do carro: serve também para um carro da empresa. O preço muda: na capital, a primeira é gratuita e a segunda custa 60 euros por ano. Sem ela, conte com 0,50 a 2 euros por hora, das 8 às 18 horas. Para ir ao centro, deixe o carro num parque à entrada da cidade (P+R) e apanhe o autocarro ou o elétrico, gratuitos. No Bouillon e em Kockelscheuer, as primeiras 24 horas são gratuitas, depois são 10 euros por dia."],
+      ["Où jeter un vieux canapé ou un meuble ?", "Onde deitar fora um sofá velho ou um móvel?", "No centro de reciclagem da comuna, muitas vezes com uma prova de morada. Algumas comunas também recolhem os objetos grandes em casa: pergunte as datas."]]
   }
 };
