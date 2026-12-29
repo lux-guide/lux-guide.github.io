@@ -5,6 +5,9 @@
 "use strict";
 module.exports = {
   en: {
+    "As an adult, can I go back to school or get my diploma?": ["I want to go back to school at 35"],
+    "I have diabetes, are the meter and sensors reimbursed?": ["Is diabetes equipment covered", "Freestyle Libre sensor"],
+    "Is speech therapy reimbursed?": ["My child needs a speech therapist"],
     "I work for an EU institution, which school can my child go to?": ["I work for the European Commission, which school for my kids"],
     "My employer wants to end my contract by mutual agreement, should I sign?": ["Sign a mutual termination agreement"],
     "My company announces mass redundancies (plan social), what are my rights?": ["My company is laying off many people", "collective dismissal layoffs"],
@@ -73,6 +76,7 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "Sou adulto, posso voltar a estudar ou tirar o diploma?": ["Aulas à noite para adultos, acabar o secundário"],
     "O patrão propõe acabar o contrato por mútuo acordo, devo assinar?": ["Assinar um acordo para sair do trabalho"],
     "A minha empresa anuncia um despedimento coletivo (plan social), que direitos tenho?": ["A empresa vai despedir muita gente"],
     "O senhorio aumenta a renda. Pode fazê-lo?": ["A minha renda duplicou"],
@@ -144,6 +148,9 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche"]
   },
   de: {
+    "Kann ich als Erwachsener wieder zur Schule gehen oder einen Abschluss machen?": ["Ich will das Abitur nachholen", "Abendschule für Erwachsene"],
+    "Ich habe eine Geldbörse oder ein Handy gefunden. Was tun?": ["Ich habe ein Portemonnaie gefunden", "Geldbeutel oder Schlüssel gefunden, Fundbüro"],
+    "Wird Logopädie erstattet?": ["Mein Kind braucht einen Logopäden"],
     "Meine neue Arbeit ist schlechter bezahlt als die alte. Gibt es Hilfe?": ["Neue Arbeit weniger Lohn als vorher"],
     "Meine Firma kündigt einen Sozialplan an. Welche Rechte habe ich?": ["Massenentlassung in meiner Firma", "Firma entlässt viele Leute"],
     "Wann bekomme ich meine Steuererstattung?": ["Geld vom Finanzamt zurück"],
@@ -225,6 +232,8 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Da adulto posso riprendere gli studi o prendere il diploma?": ["Corsi serali per adulti, scuola serale"],
+    "La logopedia è rimborsata?": ["Mio figlio ha bisogno del logopedista"],
     "Il datore vuole chiudere il contratto di comune accordo, devo firmare?": ["Firmare un accordo per lasciare il lavoro"],
     "La mia azienda annuncia un licenziamento collettivo (plan social), che diritti ho?": ["La mia azienda licenzia molte persone"],
     "Il proprietario aumenta l'affitto. Può farlo?": ["L'affitto è raddoppiato"],
@@ -296,6 +305,8 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido"]
   },
   es: {
+    "Soy adulto, ¿puedo volver a estudiar o sacar el título?": ["Clases por la noche para adultos, graduado escolar"],
+    "¿Se reembolsa el logopeda?": ["Mi hijo necesita un logopeda"],
     "Mi empresa me propone terminar el contrato de mutuo acuerdo, ¿debo firmar?": ["Firmar un acuerdo para dejar el trabajo"],
     "Mi empresa anuncia un despido colectivo (plan social), ¿qué derechos tengo?": ["Mi empresa va a despedir a mucha gente"],
     "¿Cuándo recibo la devolución de impuestos?": ["Cuándo me devuelven los impuestos"],

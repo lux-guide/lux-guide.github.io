@@ -8,6 +8,7 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "my child needs a speech therapist": "assurance_sante", "I found a wallet on the street": "papiers", "I want to go back to school at 35": "emploi",
     "my company is laying off many people": "chomage", "my boss wants me to sign a mutual termination agreement": "contrat_travail", "new job pays less than before": "chomage",
     "my bank is closing my account": "banque", "my car failed inspection": "vehicule", "when do I get my tax refund": "declaration_impot",
     "my driving licence was taken away": "permis", "my boss wants me to work on Sunday": "probleme_travail", "my son is 18 do I still get child benefit": "allocations", "my flatmate left without paying": "bail",
@@ -41,6 +42,7 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "o meu filho precisa de terapia da fala": "assurance_sante", "quero voltar a estudar": "emploi",
     "a empresa vai despedir muita gente": "chomage", "o novo trabalho paga menos": "chomage",
     "o banco fechou a minha conta": "banque", "quando recebo o dinheiro dos impostos": "declaration_impot", "a minha renda duplicou": "bail",
     "fiquei sem carta de condução": "permis", "o meu filho fez 18 anos, ainda recebo abono": "allocations", "a minha mulher chega do Brasil no próximo mês": "titre_sejour",
@@ -75,6 +77,7 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "mein Kind braucht einen Logopäden": "assurance_sante", "ich habe ein Portemonnaie gefunden": "papiers", "ich will das Abitur nachholen": "emploi",
     "mein Chef will mein Gehalt kürzen": "contrat_travail", "Meine Firma macht eine Massenentlassung": "chomage", "neue Arbeit weniger Lohn als vorher": "chomage",
     "die Bank kündigt mein Konto": "banque", "meine Miete wurde verdoppelt": "bail", "meine Mutter ist alt und braucht Hilfe": "handicap",
     "mein Führerschein wurde entzogen": "permis", "mein Sohn ist 18, bekomme ich noch Kindergeld": "allocations",
@@ -109,6 +112,7 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "ho trovato un portafoglio per strada": "papiers", "mio figlio ha bisogno del logopedista": "assurance_sante",
     "il capo vuole ridurre il mio stipendio": "contrat_travail", "la mia azienda licenzia molte persone": "chomage",
     "la banca chiude il mio conto": "banque", "l'affitto è raddoppiato": "bail", "l'auto non ha passato la revisione": "vehicule",
     "mi hanno ritirato la patente": "permis", "mio figlio ha 18 anni, prendo ancora gli assegni": "allocations", "il proprietario non mi ridà la cauzione": "bail",
@@ -143,6 +147,7 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "soy diabético, los sensores se pagan": "assurance_sante", "mi hijo necesita un logopeda": "assurance_sante", "quiero volver a estudiar": "emploi",
     "firmar un acuerdo para dejar el trabajo": "contrat_travail", "mi empresa va a despedir a mucha gente": "chomage",
     "el banco me cierra la cuenta": "banque", "me han doblado el alquiler": "bail", "cuándo me devuelven los impuestos": "declaration_impot",
     "me han retirado el carné": "permis", "mi marido ha muerto": "deces", "llevo dos meses de baja por enfermedad": "maladie",

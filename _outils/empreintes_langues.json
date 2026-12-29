@@ -209,7 +209,9 @@
    "Une séance chez le psy est-elle remboursée ?": "7b8d00ee7ff8",
    "Je suis sans papiers et sans assurance, puis-je me soigner ?": "6fa5ec0f740f",
    "Une complémentaire santé est-elle utile ?": "49758887f0ab",
-   "J'habite au Luxembourg mais je travaille dans un pays voisin, où suis-je assuré ?": "0616c154a969"
+   "J'habite au Luxembourg mais je travaille dans un pays voisin, où suis-je assuré ?": "0616c154a969",
+   "Les séances d'orthophonie sont-elles remboursées ?": "249f9aa9d482",
+   "J'ai du diabète, le lecteur et les capteurs sont-ils remboursés ?": "10d8e5e7d549"
   },
   "banque": {
    "corps": "018bb76126ed",
@@ -437,7 +439,8 @@
    "Faut-il être luxembourgeois pour travailler dans la fonction publique ?": "a47dec687ce0",
    "Comment travailler comme enseignant au Luxembourg ?": "e54ccfa1eb76",
    "Comment travailler pour les institutions européennes à Luxembourg ?": "5121800b0009",
-   "Comment se passe le recrutement dans la fonction publique ?": "2361812b747c"
+   "Comment se passe le recrutement dans la fonction publique ?": "2361812b747c",
+   "Adulte, puis-je reprendre des études ou passer mon diplôme ?": "d1339e20d6e0"
   },
   "separation": {
    "corps": "48a27db631b6",
@@ -526,7 +529,8 @@
    "Où faire une copie certifiée conforme ?": "62fc268ffa0c",
    "Comment faire un passeport ?": "bc82ab898134",
    "Comment obtenir ou renouveler une carte d'identité ?": "cd0f0bf72f1c",
-   "Peut-on changer de nom ou de prénom ?": "4f7b3f413572"
+   "Peut-on changer de nom ou de prénom ?": "4f7b3f413572",
+   "J'ai trouvé un portefeuille ou un téléphone, que faire ?": "793a7b899c28"
   },
   "administration": {
    "corps": "2fcedf1de262",
@@ -790,7 +794,9 @@
    "Une séance chez le psy est-elle remboursée ?": "7b8d00ee7ff8",
    "Je suis sans papiers et sans assurance, puis-je me soigner ?": "6fa5ec0f740f",
    "Une complémentaire santé est-elle utile ?": "49758887f0ab",
-   "Suis-je couvert si je tombe malade en vacances à l'étranger ?": "bd3f354c7dc2"
+   "Suis-je couvert si je tombe malade en vacances à l'étranger ?": "bd3f354c7dc2",
+   "Les séances d'orthophonie sont-elles remboursées ?": "249f9aa9d482",
+   "J'ai du diabète, le lecteur et les capteurs sont-ils remboursés ?": "10d8e5e7d549"
   },
   "banque": {
    "corps": "018bb76126ed",
@@ -1018,7 +1024,8 @@
    "Faut-il être luxembourgeois pour travailler dans la fonction publique ?": "a47dec687ce0",
    "Comment travailler comme enseignant au Luxembourg ?": "e54ccfa1eb76",
    "Comment travailler pour les institutions européennes à Luxembourg ?": "5121800b0009",
-   "Comment se passe le recrutement dans la fonction publique ?": "2361812b747c"
+   "Comment se passe le recrutement dans la fonction publique ?": "2361812b747c",
+   "Adulte, puis-je reprendre des études ou passer mon diplôme ?": "d1339e20d6e0"
   },
   "separation": {
    "corps": "48a27db631b6",
@@ -1107,7 +1114,8 @@
    "Où faire une copie certifiée conforme ?": "62fc268ffa0c",
    "Comment faire un passeport ?": "bc82ab898134",
    "Comment obtenir ou renouveler une carte d'identité ?": "cd0f0bf72f1c",
-   "Peut-on changer de nom ou de prénom ?": "4f7b3f413572"
+   "Peut-on changer de nom ou de prénom ?": "4f7b3f413572",
+   "J'ai trouvé un portefeuille ou un téléphone, que faire ?": "793a7b899c28"
   },
   "administration": {
    "corps": "2fcedf1de262",
@@ -1371,7 +1379,9 @@
    "Une séance chez le psy est-elle remboursée ?": "7b8d00ee7ff8",
    "Je suis sans papiers et sans assurance, puis-je me soigner ?": "6fa5ec0f740f",
    "Une complémentaire santé est-elle utile ?": "49758887f0ab",
-   "J'habite au Luxembourg mais je travaille dans un pays voisin, où suis-je assuré ?": "0616c154a969"
+   "J'habite au Luxembourg mais je travaille dans un pays voisin, où suis-je assuré ?": "0616c154a969",
+   "Les séances d'orthophonie sont-elles remboursées ?": "249f9aa9d482",
+   "J'ai du diabète, le lecteur et les capteurs sont-ils remboursés ?": "10d8e5e7d549"
   },
   "banque": {
    "corps": "018bb76126ed",
@@ -1599,7 +1609,8 @@
    "Faut-il être luxembourgeois pour travailler dans la fonction publique ?": "a47dec687ce0",
    "Comment travailler comme enseignant au Luxembourg ?": "e54ccfa1eb76",
    "Comment travailler pour les institutions européennes à Luxembourg ?": "5121800b0009",
-   "Comment se passe le recrutement dans la fonction publique ?": "2361812b747c"
+   "Comment se passe le recrutement dans la fonction publique ?": "2361812b747c",
+   "Adulte, puis-je reprendre des études ou passer mon diplôme ?": "d1339e20d6e0"
   },
   "separation": {
    "corps": "48a27db631b6",
@@ -1688,7 +1699,8 @@
    "Où faire une copie certifiée conforme ?": "62fc268ffa0c",
    "Comment faire un passeport ?": "bc82ab898134",
    "Comment obtenir ou renouveler une carte d'identité ?": "cd0f0bf72f1c",
-   "Peut-on changer de nom ou de prénom ?": "4f7b3f413572"
+   "Peut-on changer de nom ou de prénom ?": "4f7b3f413572",
+   "J'ai trouvé un portefeuille ou un téléphone, que faire ?": "793a7b899c28"
   },
   "administration": {
    "corps": "2fcedf1de262",
@@ -2115,7 +2127,8 @@
    "Faut-il être luxembourgeois pour travailler dans la fonction publique ?": "a47dec687ce0",
    "Comment travailler comme enseignant au Luxembourg ?": "e54ccfa1eb76",
    "Comment travailler pour les institutions européennes à Luxembourg ?": "5121800b0009",
-   "Comment se passe le recrutement dans la fonction publique ?": "2361812b747c"
+   "Comment se passe le recrutement dans la fonction publique ?": "2361812b747c",
+   "Adulte, puis-je reprendre des études ou passer mon diplôme ?": "d1339e20d6e0"
   },
   "demenager": {
    "corps": "abb2cdcfee58",
@@ -2139,7 +2152,9 @@
    "Une séance chez le psy est-elle remboursée ?": "7b8d00ee7ff8",
    "Je suis sans papiers et sans assurance, puis-je me soigner ?": "6fa5ec0f740f",
    "Une complémentaire santé est-elle utile ?": "49758887f0ab",
-   "J'habite au Luxembourg mais je travaille dans un pays voisin, où suis-je assuré ?": "0616c154a969"
+   "J'habite au Luxembourg mais je travaille dans un pays voisin, où suis-je assuré ?": "0616c154a969",
+   "Les séances d'orthophonie sont-elles remboursées ?": "249f9aa9d482",
+   "J'ai du diabète, le lecteur et les capteurs sont-ils remboursés ?": "10d8e5e7d549"
   },
   "achat": {
    "corps": "64be16e8e6a0",
@@ -2292,7 +2307,8 @@
    "Où faire une copie certifiée conforme ?": "62fc268ffa0c",
    "Comment faire un passeport ?": "bc82ab898134",
    "Comment obtenir ou renouveler une carte d'identité ?": "cd0f0bf72f1c",
-   "Peut-on changer de nom ou de prénom ?": "4f7b3f413572"
+   "Peut-on changer de nom ou de prénom ?": "4f7b3f413572",
+   "J'ai trouvé un portefeuille ou un téléphone, que faire ?": "793a7b899c28"
   },
   "administration": {
    "corps": "2fcedf1de262",
