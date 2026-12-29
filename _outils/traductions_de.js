@@ -475,5 +475,78 @@ module.exports = {
       ["Je pars bientôt à la retraite, quelles démarches faire ?", "Ich gehe bald in Rente. Was muss ich tun?", "Die Rente kommt nicht von allein: Sie müssen sie beantragen. In Luxemburg schreiben Sie der CNAP 2 bis 6 Monate vor dem gewünschten Termin, oder mindestens 6 Monate vorher, wenn Sie auch im Ausland gearbeitet haben. Grenzgänger wenden sich in der Regel an die Kasse ihres Wohnsitzlandes, die Luxemburg informiert."],
       ["Puis-je travailler en touchant ma pension ?", "Darf ich neben der Rente arbeiten?", "Ja. Mit der Altersrente ab 65 Jahren können Sie arbeiten, ohne dass sie sinkt. Bei einer vorzeitigen Rente vor 65 gelten andere Regeln: Fragen Sie die CNAP, bevor Sie einen Vertrag unterschreiben."],
       ["Combien vais-je toucher de pension ?", "Wie hoch wird meine Rente?", "Sie besteht aus zwei Teilen: Der eine hängt von den Versicherungsjahren ab, höchstens 40, der andere von den Löhnen, für die Sie eingezahlt haben. Nur die CNAP kennt Ihren Verlauf: Bitten Sie um eine Berechnung, (+352) 22 41 41 - 6500."]]
+  },
+  sante_pratique: {
+    fichier: "arzt-und-notfall", titre: "Arzt, Apotheke und Notfall", seo: "Arzt in Luxemburg: Notruf 112, Bereitschaftsdienst, Kinderarzt, Geburt", theme: "Gesundheit",
+    resume: "Freie Arztwahl, keine Überweisung nötig und eine einzige Notrufnummer.",
+    corps: [
+      "Die Notrufnummer ist 112, kostenlos im ganzen Land und von jedem Telefon. Für den Alltag gilt: Es gibt keinen Pflicht-Hausarzt und keinen vorgeschriebenen Weg. Sie wählen Ihren Arzt frei und können direkt zum Facharzt gehen.",
+      "Das hat auch eine Kehrseite: Einen Arzt zu finden, der neue Patienten annimmt, kann dauern. Suchen Sie, bevor Sie ihn brauchen, vor allem Kinderarzt oder Gynäkologin.",
+      "Abends und am Wochenende gibt es Apotheken und Arztpraxen im Bereitschaftsdienst (maisons médicales de garde). Die Listen stehen im Internet und werden täglich aktualisiert. Merken Sie sich gleich nach dem Einzug, welche für Ihre Gemeinde zuständig ist.",
+      { h: "Ältere Menschen zu Hause unterstützen" },
+      "Die Gemeinde organisiert oder vermittelt Essen auf Rädern und informiert über den Hausnotruf (téléalarme), einen Knopf, der Tag und Nacht mit einem Hilfsdienst verbindet. Beides kostet etwas. Pflegedienste kommen auch nach Hause. Braucht die Person täglich Hilfe, beantragen Sie die Pflegeversicherung (assurance dépendance).",
+      "Das Senioren-Telefon, 247 86000, berät ältere Menschen und ihre Angehörigen. Es ist ein Dienst des Familienministeriums."],
+    aRetenir: ["112 für Notfälle, kostenlos.", "Direkt zum Facharzt, ohne Überweisung.", "Gleich nach der Ankunft einen Arzt suchen, bevor Sie ihn brauchen."],
+    faq: [
+      ["Quel médecin voir le soir ou le dimanche ?", "Welcher Arzt hat abends oder sonntags Dienst?", "Eine maison médicale de garde, ohne Termin: in Luxemburg, Belvaux oder Ettelbruck, werktags von 20 Uhr bis Mitternacht, am Wochenende und an Feiertagen ab 8 Uhr. Nach Mitternacht rufen Sie 112. Für Kinder: die Kinderpraxis in der Kannerklinik in Luxemburg, werktags von 19 bis 22 Uhr, am Wochenende von 9 bis 21 Uhr. In unmittelbarer Gefahr 112."],
+      ["Quelle pharmacie est ouverte la nuit ?", "Welche Apotheke hat nachts geöffnet?", "Eine Apotheke im Bereitschaftsdienst, von 8 Uhr bis 8 Uhr am nächsten Tag. Die Tagesliste steht auf der Website des Apothekerverbands, auf die das Portail Santé verweist."],
+      ["Faut-il passer par un généraliste pour voir un spécialiste ?", "Brauche ich eine Überweisung zum Facharzt?", "Nein. Sie machen direkt einen Termin. In der Regel erstattet die CNS Erwachsenen 88 % und Kindern 100 %. Die CNS rät trotzdem, zuerst zum Haus- oder Kinderarzt zu gehen."],
+      ["Où accoucher au Luxembourg ?", "Wo kann ich in Luxemburg entbinden?", "Es gibt 4 Geburtskliniken, und Sie wählen frei. Zwei liegen in Luxemburg-Stadt, die Clinique Bohler und die Maternité des CHL. Die anderen sind das CHEM in Esch und das CHdN im Norden. Sie können auch sehr früh nach Hause gehen oder zu Hause entbinden."]]
+  },
+  declaration_impot: {
+    fichier: "steuererklaerung", titre: "Die Steuererklärung", seo: "Steuererklärung in Luxemburg: wer muss, Frist, Erstattung", theme: "Geld und Steuern",
+    resume: "Viele Beschäftigte müssen keine abgeben, haben aber etwas davon. Nur ein Datum zählt: der 31. Dezember des Folgejahres.",
+    corps: [
+      "In Luxemburg zieht der Arbeitgeber die Lohnsteuer jeden Monat ab, und für viele ist damit alles erledigt. Die jährliche Erklärung ist nur in bestimmten Fällen Pflicht. Sie kann sich trotzdem lohnen: Viele Erstattungen werden nie beantragt, einfach weil es niemand für Sie tut.",
+      { h: "Wer muss" },
+      "Eine Erklärung auf Vordruck 100 ist Pflicht, wenn Ihr steuerpflichtiges Einkommen über 100.000 Euro liegt. Ebenso ab 36.000 Euro, in Klasse 1a ab 30.000 Euro, wenn mehrere Einkünfte mit Steuerabzug zusammenkommen: zwei Arbeitgeber, Lohn und Rente, oder zwei gemeinsam besteuerte Ehepartner mit je einem Lohn. Paare mit zwei Einkommen sind deshalb oft betroffen, ohne es zu wissen.",
+      "Pflicht ist sie auch, unabhängig vom Lohn, bei mehr als 600 Euro netto im Jahr aus Einkünften ohne Steuerabzug: Mieten, selbstständige Arbeit, ausländische Einkünfte. Und immer, wenn das Steueramt Sie dazu auffordert.",
+      { h: "Für wen es sich lohnt" },
+      "Sind Sie nicht verpflichtet, können Sie freiwillig erklären und Ausgaben anrechnen lassen, die der monatliche Abzug nicht kennt: Zinsen für einen Immobilienkredit, Versicherungen und Altersvorsorge, Bausparen, Spenden, Kinderbetreuung oder außergewöhnliche Belastungen. Im Jahr der Ankunft oder des Wegzugs geht die Jahresrechnung fast immer zu Ihren Gunsten aus, weil die Steuer so berechnet wurde, als hätten Sie das ganze Jahr verdient.",
+      "Es gibt zwei Vordrucke. Der Jahresausgleich (décompte annuel), Vordruck 163, ist ein vereinfachter Antrag für Beschäftigte und Rentner ohne Erklärung. Die Erklärung, Vordruck 100, ist ausführlicher und nötig, sobald es mehr als Löhne gibt. Haben Sie zu viel gezahlt, erstattet das Amt in beiden Fällen die Differenz.",
+      { h: "Die Fristen" },
+      "Seit dem Steuerjahr 2022 gilt der 31. Dezember des Folgejahres. Der alte Termin am 31. März, der noch oft genannt wird, gilt nicht mehr. Für die Einkünfte von 2025 sind die Vordrucke seit April 2026 verfügbar, Frist ist der 31. Dezember 2026. Für 2026 ist es der 31. Dezember 2027.",
+      "Sind Sie verpflichtet, kann eine Verspätung einen Steuerzuschlag oder ein Zwangsgeld kosten. Bei freiwilligen Anträgen ist es strenger: Was nach dem 31. Dezember kommt, wird nicht berücksichtigt, eine Verlängerung gibt es nicht. Die Erstattung ist dann verloren. Warten Sie nicht bis zur letzten Woche des Jahres.",
+      { h: "Einreichen, dann den Bescheid prüfen" },
+      "Sie reichen online auf MyGuichet.lu ein, mit einem Assistenten, der Frage für Frage durchführt und Belege annimmt. Papier geht weiterhin, an Ihr Steuerbüro. Legen Sie vorher die Jahreslohnbescheinigungen, die Unterlagen von Bank und Versicherungen und die Nachweise für ausländische Einkünfte bereit.",
+      "Einige Monate später kommt der Steuerbescheid (bulletin d'impôt) mit einer Nachzahlung oder Erstattung. Prüfen Sie ihn Zeile für Zeile: Ein vergessener Abzug oder eine falsche Steuerklasse korrigiert sich nicht von selbst. Sie haben drei Monate Zeit für einen schriftlichen Einspruch beim Direktor der Steuerverwaltung. Kommt nach sechs Monaten keine Antwort, können Sie vor das Verwaltungsgericht gehen. Nach drei Monaten ist der Bescheid endgültig, auch mit einem offensichtlichen Fehler."],
+    aRetenir: ["Pflicht über 100.000 Euro, oder ab 36.000 Euro bei mehreren Löhnen.", "Frist: 31. Dezember des Folgejahres, bei freiwilligen Anträgen ohne zweite Chance.", "Drei Monate für einen schriftlichen Einspruch beim Direktor."],
+    faq: [
+      ["Comment récupérer un trop-payé d'impôt sur mon salaire ?", "Wie bekomme ich zu viel gezahlte Lohnsteuer zurück?", "Mit dem Jahresausgleich, Vordruck 163, oder einer Erklärung, Vordruck 100, auf MyGuichet.lu oder auf Papier. Das lohnt sich vor allem, wenn Sie nur einen Teil des Jahres gearbeitet haben oder absetzbare Ausgaben hatten. Der Antrag muss vor dem 31. Dezember des Folgejahres da sein."],
+      ["Suis-je obligé de faire une déclaration d'impôt au Luxembourg ?", "Muss ich in Luxemburg eine Steuererklärung abgeben?", "Ja, wenn das steuerpflichtige Einkommen über 100.000 Euro liegt, wenn es mit mehreren Löhnen oder Renten im Haushalt über 36.000 Euro liegt, oder bei mehr als 600 Euro Einkünften ohne Steuerabzug, etwa Mieten. Sonst ist sie freiwillig, aber oft von Vorteil."],
+      ["Je ne suis pas d'accord avec mon bulletin d'impôt, que faire ?", "Mein Steuerbescheid stimmt nicht. Was tun?", "Sie haben ab Erhalt drei Monate für einen Einspruch, auf MyGuichet, per Post oder persönlich. Bei einem einfachen Fehler bitten Sie zuerst Ihr Steuerbüro um eine Korrektur. Zahlen Sie trotzdem schon. Kommt nach sechs Monaten keine Antwort, können Sie vor das Verwaltungsgericht gehen, mit oder ohne Anwalt."]]
+  },
+  deductions: {
+    fichier: "steuern-sparen", titre: "Was Ihre Steuer senkt", seo: "Steuern absetzen in Luxemburg: Arbeitsweg, Vorsorge, Kinderbetreuung", theme: "Geld und Steuern",
+    resume: "Neben der Steuerklasse lassen sich mehrere Ausgaben absetzen: Arbeitsweg, Altersvorsorge, Bausparen, Kinderbetreuung.",
+    corps: [
+      "Der monatliche Nettolohn sagt nicht alles: Ein Teil der Steuer wird erst mit der Erklärung abgerechnet, und mehrere Ausgaben lassen sich absetzen. Für einen Haushalt kann das mehrere Tausend Euro ausmachen.",
+      { h: "Pauschalen, die automatisch gelten" },
+      "Eine Werbungskostenpauschale und eine Pauschale für Sonderausgaben zählen automatisch, ohne Belege. Sie sind eine Untergrenze: Liegen Ihre tatsächlichen Ausgaben darüber, lohnt es sich, sie anzugeben.",
+      { h: "Die wichtigsten Posten" },
+      "Der Weg zur Arbeit ist nach einer Pauschale absetzbar, die von der Entfernung abhängt. Das betrifft vor allem alle, die weit weg wohnen. Für die Zinsen eines Kredits für die eigene Wohnung gelten eigene Regeln.",
+      "Dazu kommen private Altersvorsorge, Lebens- und Haftpflichtversicherung, Bausparen und für Familien die Kinderbetreuung. Jeder Posten hat seine eigene Obergrenze, die manchmal von der Haushaltsgröße abhängt.",
+      { h: "Unterhalt, den Sie zahlen" },
+      "Unterhalt an einen früheren Ehepartner ist unter bestimmten Bedingungen absetzbar, auch wenn die Person im Ausland lebt. Neuankömmlinge vergessen das oft, dabei geht es um viel.",
+      "Beträge und Obergrenzen ändern sich regelmäßig. Der Rechner dieses Ratgebers behandelt nur den monatlichen Steuerabzug. Für die Erklärung nutzen Sie die amtlichen Seiten der Steuerverwaltung, oder lassen Sie sich im ersten Jahr helfen."],
+    aRetenir: ["Pauschalen sind eine Untergrenze, keine Obergrenze.", "Arbeitsweg, Vorsorge, Bausparen und Kinderbetreuung sind absetzbar.", "Bei der ersten Erklärung Hilfe holen."],
+    faq: [
+      ["Comment déclarer une femme de ménage ?", "Wie melde ich eine Haushaltshilfe an?", "Auf MyGuichet oder mit einem Papierformular, innerhalb von 8 Tagen nach dem ersten Arbeitstag. Sie geben den Nettolohn an: Das CCSS berechnet den Rest und schickt die Rechnung. Sie zahlen die Beiträge und 10 % Steuer. Die Person ist dann bei Krankheit und Arbeitsunfall abgesichert."]]
+  },
+  achat: {
+    fichier: "immobilie-kaufen", titre: "Eine Wohnung oder ein Haus kaufen", seo: "Immobilie kaufen in Luxemburg: Eigenkapital, Bëllegen Akt, 3 % MwSt.", theme: "Wohnen",
+    resume: "Wie viel die Bank finanzieren darf, und 3 % Mehrwertsteuer, die weder automatisch noch unbegrenzt gelten.",
+    corps: [
+      "Für Immobilienkredite gelten Obergrenzen der CSSF. Wer zum ersten Mal kauft und selbst einzieht, kann bis zu 100 % des Werts finanzieren. Wer schon eine eigene Wohnung besitzt, 90 %, die Bank kann unter Bedingungen auf 100 % gehen. Zum Vermieten sind es nur 80 %. Das bezieht sich auf den Wert der Immobilie: Die Nebenkosten der Urkunde zahlen Sie immer selbst.",
+      { h: "3 % Mehrwertsteuer: mit Bedingungen und Obergrenze" },
+      "Bei Neubauten sind 3 % statt 17 % ein großer Vorteil, der oft falsch verstanden wird. Sie müssen mindestens zwei Jahre selbst dort wohnen und vorher die Zustimmung der Administration de l'enregistrement haben. Daher steht in Anzeigen « sous réserve d'acceptation ».",
+      "Vor allem ist der Vorteil auf 50.000 Euro pro Wohnung begrenzt. Das reicht für etwa 357.000 Euro ohne Steuer. Auf alles darüber fallen wieder 17 % an. Bei teuren Neubauten sind das schnell mehrere Zehntausend Euro.",
+      "Fragen Sie den Bauträger deshalb genau: Enthält der Preis schon den Teil mit 17 %, oder rechnet er mit 3 % auf alles? Dazu gibt es für die selbst bewohnte Immobilie eine Steuergutschrift auf die Registrierungsgebühren, den Bëllegen Akt. Sie beträgt 45.000 Euro pro Person für Urkunden ab dem 16. Juli 2026, nach einem Gesetz vom 18. Dezember 2026, und 40.000 Euro für ältere. Wurde Ihre Urkunde nach dem 16. Juli unterschrieben und nur mit 40.000 Euro gerechnet, beantragen Sie die Differenz bei der Administration de l'enregistrement, mit dem Vordruck auf Guichet.lu."],
+    aRetenir: ["Erster Kauf: bis zu 100 % des Werts, ohne Nebenkosten.", "Zum Vermieten: höchstens 80 %, also 20 % Eigenkapital.", "3 % Mehrwertsteuer bis 50.000 Euro Vorteil, danach 17 %."],
+    faq: [
+      ["Quels frais s'ajoutent au prix d'achat d'un logement ?", "Welche Nebenkosten kommen zum Kaufpreis dazu?", "Die Kosten der Urkunde: Registrierungs- und Umschreibungsgebühren sowie der Notar. Der Bëllegen Akt deckt einen Teil, wenn Sie selbst einziehen. Banken finanzieren sie in der Regel nicht: Planen Sie Erspartes ein."],
+      ["J'ai signé un compromis de vente, puis-je changer d'avis ?", "Ich habe einen Vorvertrag unterschrieben. Kann ich zurücktreten?", "Grundsätzlich nicht: Ihre Unterschrift bindet Sie. Ein Rücktritt kostet meist 10 % des Preises. Lassen Sie deshalb vorher eine Klausel aufnehmen, die den Kauf aufhebt, wenn die Bank den Kredit ablehnt, mit mindestens 4 bis 6 Wochen Zeit dafür."],
+      ["Quel impôt quand je vends ma maison ou mon appartement ?", "Welche Steuer fällt beim Verkauf an?", "Keine, wenn es Ihr Hauptwohnsitz ist, angeben müssen Sie den Verkauf trotzdem. Bei einer anderen Immobilie wird der Gewinn innerhalb von fünf Jahren nach dem Kauf wie Einkommen besteuert, bis zu 42 %. Danach höchstens 21 %, und 50.000 Euro Gewinn sind frei, 100.000 bei einem gemeinsam besteuerten Paar."],
+      ["Puis-je rembourser mon prêt immobilier plus tôt ?", "Kann ich den Kredit früher zurückzahlen?", "Ja, jederzeit, teilweise oder ganz. Die Bank darf eine Entschädigung verlangen, aber keine Strafe. Haben Sie mindestens zwei Jahre dort gewohnt, beträgt sie höchstens sechs Monatszinsen auf die zurückgezahlte Summe. Diese Grenze gilt bis 450.000 Euro (Artikel L. 226-20 des Verbraucherschutzgesetzbuchs)."]]
   }
 };

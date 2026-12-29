@@ -470,5 +470,78 @@ module.exports = {
       ["Je pars bientôt à la retraite, quelles démarches faire ?", "Vado presto in pensione. Cosa devo fare?", "La pensione non arriva da sola: bisogna chiederla. In Lussemburgo scriva alla CNAP da 2 a 6 mesi prima della data voluta, o almeno 6 mesi prima se ha lavorato anche all'estero. Un frontaliero passa di regola dalla cassa del Paese in cui abita, che avvisa il Lussemburgo."],
       ["Puis-je travailler en touchant ma pension ?", "Posso lavorare e ricevere la pensione?", "Sì. Con la pensione di vecchiaia dai 65 anni può lavorare senza che diminuisca. Con una pensione anticipata, prima dei 65 anni, valgono altre regole: chieda alla CNAP prima di firmare un contratto."],
       ["Combien vais-je toucher de pension ?", "Quanto riceverò?", "La pensione somma due parti: una dipende dagli anni di assicurazione, 40 al massimo, l'altra dagli stipendi su cui ha versato. Solo la CNAP conosce la Sua carriera: chieda un calcolo, al (+352) 22 41 41 - 6500."]]
+  },
+  sante_pratique: {
+    fichier: "medico-e-emergenze", titre: "Medico, farmacia ed emergenze", seo: "Medico in Lussemburgo: 112, guardia medica, farmacia di turno, parto", theme: "Salute",
+    resume: "Libera scelta del medico, nessun medico di base obbligatorio e un numero unico per le emergenze.",
+    corps: [
+      "Il numero di emergenza è il 112, gratuito in tutto il Paese e da qualsiasi telefono. Per il resto il sistema è libero: non c'è un medico di base obbligatorio. Sceglie il Suo medico e può andare direttamente da uno specialista.",
+      "Questa libertà ha un lato difficile: trovare un medico che accetti nuovi pazienti può richiedere tempo. Cerchi prima di averne bisogno, soprattutto un pediatra o un ginecologo.",
+      "La sera e nel fine settimana ci sono farmacie di turno e centri di guardia medica (maisons médicales de garde), con elenchi pubblicati online e aggiornati ogni giorno. Veda subito quale serve il Suo comune.",
+      { h: "Aiutare una persona anziana a restare a casa" },
+      "Il comune organizza o coordina i pasti a domicilio e informa sul téléalarme, un pulsante collegato a un servizio di aiuto giorno e notte. Entrambi sono a pagamento. Ci sono anche reti di cure a domicilio. Se la persona ha bisogno di aiuto ogni giorno, chieda l'assicurazione dipendenza (assurance dépendance).",
+      "Il Senioren-Telefon, 247 86000, informa gli anziani e le famiglie. È un servizio del Ministero della Famiglia."],
+    aRetenir: ["112 per le emergenze, gratuito.", "Si va direttamente dallo specialista.", "Cercare un medico appena arrivati, prima di averne bisogno."],
+    faq: [
+      ["Quel médecin voir le soir ou le dimanche ?", "Quale medico la sera o la domenica?", "Una maison médicale de garde, senza appuntamento: a Lussemburgo, Belvaux o Ettelbruck, dalle 20 a mezzanotte nei giorni feriali, dalle 8 nel fine settimana e nei festivi. Dopo mezzanotte, chiami il 112. Per un bambino: quella pediatrica, alla Kannerklinik di Lussemburgo, dalle 19 alle 22 nei giorni feriali, dalle 9 alle 21 nel fine settimana. In pericolo immediato, il 112."],
+      ["Quelle pharmacie est ouverte la nuit ?", "Quale farmacia è aperta di notte?", "Una farmacia di turno, aperta dalle 8 alle 8 del giorno dopo. L'elenco del giorno è sul sito del sindacato dei farmacisti, indicato dal Portail Santé."],
+      ["Faut-il passer par un généraliste pour voir un spécialiste ?", "Serve l'impegnativa per lo specialista?", "No. Può prendere appuntamento direttamente. In genere la CNS rimborsa l'88% agli adulti e il 100% ai bambini. La CNS consiglia comunque di vedere prima un medico generico o un pediatra."],
+      ["Où accoucher au Luxembourg ?", "Dove partorire in Lussemburgo?", "Ci sono 4 maternità, e la scelta è libera. Due sono a Lussemburgo città, la clinica Bohler e la maternità del CHL. Le altre sono al CHEM di Esch e al CHdN, nel nord. Può anche tornare a casa molto presto dopo il parto, o partorire a casa."]]
+  },
+  declaration_impot: {
+    fichier: "dichiarazione-dei-redditi", titre: "La dichiarazione dei redditi", seo: "Dichiarazione dei redditi in Lussemburgo: chi deve farla, scadenza, rimborso", theme: "Soldi e tasse",
+    resume: "Molti dipendenti non sono obbligati, ma conviene. Conta una sola data: il 31 dicembre dell'anno dopo.",
+    corps: [
+      "In Lussemburgo il datore di lavoro trattiene l'imposta sullo stipendio ogni mese, e per molti finisce lì. La dichiarazione annuale è obbligatoria solo in certi casi. Ma può convenire: molti rimborsi non vengono mai chiesti, perché nessuno lo fa al posto Suo.",
+      { h: "Chi è obbligato" },
+      "Deve presentare la dichiarazione, modello 100, se il reddito imponibile supera 100.000 euro. Anche a partire da 36.000 euro, o da 30.000 euro in classe 1a, quando somma più redditi con ritenuta: due datori di lavoro, uno stipendio e una pensione, o due coniugi tassati insieme che ricevono ciascuno uno stipendio. Le coppie con due stipendi sono quindi spesso obbligate senza saperlo.",
+      "È obbligato anche, qualunque sia lo stipendio, se ha più di 600 euro netti all'anno di redditi senza ritenuta: affitti, lavoro autonomo, redditi esteri. E deve sempre rispondere se il fisco Le chiede una dichiarazione.",
+      { h: "A chi conviene" },
+      "Se non è obbligato, può dichiarare volontariamente per far contare spese che la ritenuta mensile ignora: interessi di un mutuo, assicurazioni e previdenza per la vecchiaia, risparmio casa, donazioni, custodia dei figli o spese straordinarie. Nell'anno in cui arriva o parte, il calcolo annuale è quasi sempre a Suo favore, perché l'imposta è stata trattenuta come se avesse guadagnato quello stipendio tutto l'anno.",
+      "Ci sono due moduli. Il conguaglio annuale (décompte annuel), modello 163, è una domanda semplice, per dipendenti e pensionati che non presentano la dichiarazione. La dichiarazione, modello 100, è più completa e serve appena c'è altro oltre agli stipendi. In entrambi i casi, se ha pagato troppo, il fisco Le rimborsa la differenza.",
+      { h: "Le scadenze" },
+      "Dall'anno fiscale 2022 la dichiarazione va consegnata al più tardi il 31 dicembre dell'anno successivo. La vecchia scadenza del 31 marzo, ancora citata un po' ovunque, non vale più. Per i redditi del 2025 i moduli sono stati aperti ad aprile 2026 e la scadenza è il 31 dicembre 2026. Per quelli del 2026 è il 31 dicembre 2027.",
+      "Se è obbligato, un ritardo può costare un supplemento d'imposta o una penale. Se dichiara volontariamente è più severo: una domanda arrivata dopo il 31 dicembre non conta, senza proroghe possibili. Il rimborso è perso. Non aspetti l'ultima settimana dell'anno.",
+      { h: "Presentare, poi verificare" },
+      "Si presenta online su MyGuichet.lu, con un assistente che guida domanda per domanda e permette di allegare i documenti. La carta è ancora accettata e si manda al Suo ufficio imposte. Prepari prima i certificati annuali di stipendio, i documenti della banca e delle assicurazioni e le prove dei redditi esteri.",
+      "Qualche mese dopo riceve l'avviso d'imposta (bulletin d'impôt), con una somma da pagare o da ricevere. Lo legga riga per riga: una deduzione dimenticata o una classe sbagliata non si correggono da sole. Ha tre mesi per un reclamo scritto al direttore delle imposte. Senza risposta dopo sei mesi, può rivolgersi al tribunale amministrativo. Passati i tre mesi, l'avviso è definitivo, anche con un errore evidente."],
+    aRetenir: ["Obbligatoria oltre 100.000 euro, o da 36.000 euro con più stipendi.", "Scadenza: il 31 dicembre dell'anno dopo, senza seconda possibilità per una domanda volontaria.", "Tre mesi per contestare l'avviso d'imposta, per iscritto, presso il direttore."],
+    faq: [
+      ["Comment récupérer un trop-payé d'impôt sur mon salaire ?", "Come recupero le imposte pagate in più?", "Chieda un conguaglio annuale, modello 163, o presenti una dichiarazione modello 100, su MyGuichet.lu o su carta. Serve soprattutto se ha lavorato solo una parte dell'anno o se ha spese deducibili. La domanda va fatta prima del 31 dicembre dell'anno dopo."],
+      ["Suis-je obligé de faire une déclaration d'impôt au Luxembourg ?", "Sono obbligato a fare la dichiarazione?", "Sì, se il reddito imponibile supera 100.000 euro, se supera 36.000 euro con più stipendi o pensioni in famiglia, o se ha più di 600 euro di redditi senza ritenuta, come gli affitti. Negli altri casi è facoltativa, ma spesso conviene."],
+      ["Je ne suis pas d'accord avec mon bulletin d'impôt, que faire ?", "Non sono d'accordo con l'avviso d'imposta. Cosa faccio?", "Ha tre mesi da quando lo riceve per un reclamo, su MyGuichet, per posta o a mano. Per un semplice errore, chieda prima una correzione al Suo ufficio imposte. Paghi comunque nell'attesa. Senza risposta dopo sei mesi, può andare al Tribunale amministrativo, con o senza avvocato."]]
+  },
+  deductions: {
+    fichier: "detrazioni-fiscali", titre: "Cosa riduce le Sue imposte", seo: "Deduzioni fiscali in Lussemburgo: tragitti, previdenza, custodia dei figli", theme: "Soldi e tasse",
+    resume: "Oltre alla classe, diverse spese si deducono: tragitti, previdenza, risparmio casa, custodia dei figli.",
+    corps: [
+      "Il netto di ogni mese non dice tutto: una parte dell'imposta si regola con la dichiarazione, e diverse spese si possono dedurre. Per una famiglia, conoscerle può cambiare il risultato di diverse migliaia di euro.",
+      { h: "Gli importi applicati da soli" },
+      "Un importo fisso per le spese di lavoro e uno per le spese speciali contano automaticamente, senza prove. Sono un minimo: se le Sue spese reali sono più alte, conviene dichiararle.",
+      { h: "Le spese principali" },
+      "I tragitti tra casa e lavoro si deducono secondo una tabella basata sulla distanza, il che conta soprattutto per chi abita lontano. Gli interessi del mutuo per la casa in cui abita hanno regole proprie.",
+      "Contano anche la previdenza individuale per la vecchiaia, le assicurazioni sulla vita e di responsabilità civile, il risparmio casa e, per chi ha figli, la custodia. Ogni voce ha il suo limite, che a volte dipende dalla famiglia.",
+      { h: "Gli assegni che versa" },
+      "Un assegno di mantenimento versato a un ex coniuge si può dedurre a certe condizioni, anche se la persona vive all'estero. Chi arriva spesso lo dimentica, e può essere una somma importante.",
+      "Importi e limiti cambiano regolarmente. Il simulatore di questa guida tratta solo la ritenuta mensile. Per la dichiarazione, usi le pagine ufficiali del fisco, o si faccia aiutare il primo anno."],
+    aRetenir: ["Gli importi fissi sono un minimo, non un massimo.", "Tragitti, previdenza, risparmio casa e custodia dei figli sono deducibili.", "Farsi aiutare per la prima dichiarazione."],
+    faq: [
+      ["Comment déclarer une femme de ménage ?", "Come dichiaro una collaboratrice domestica?", "Su MyGuichet, o con un modulo di carta, entro 8 giorni dal primo giorno. Indica lo stipendio netto: il CCSS calcola il resto e Le manda la fattura. Paga i contributi e un'imposta del 10%. La persona è così coperta in caso di malattia o infortunio sul lavoro."]]
+  },
+  achat: {
+    fichier: "comprare-casa", titre: "Comprare casa", seo: "Comprare casa in Lussemburgo: anticipo, Bëllegen Akt, IVA al 3%, mutuo", theme: "Casa",
+    resume: "Quanto può finanziare la banca, e un'IVA al 3% che non è né automatica né illimitata.",
+    corps: [
+      "I mutui hanno limiti fissati dalla CSSF. Chi compra per la prima volta e va ad abitarci può finanziare fino al 100% del valore. Chi ha già la propria casa, il 90%, che la banca può portare al 100% a certe condizioni. Per affittarla, solo l'80%. Queste percentuali riguardano il valore della casa: le spese dell'atto si pagano sempre di tasca propria.",
+      { h: "L'IVA al 3%: con condizioni e con un tetto" },
+      "Per una casa nuova, il 3% invece del 17% è un grande vantaggio, spesso capito male. Bisogna abitarci almeno due anni e avere prima l'accordo dell'Administration de l'enregistrement. Per questo gli annunci scrivono « sous réserve d'acceptation ».",
+      "Soprattutto, il vantaggio ha un tetto di 50.000 euro per casa. Copre circa 357.000 euro senza IVA. Oltre, il resto torna al 17%. Su una casa nuova cara sono facilmente decine di migliaia di euro.",
+      "Chieda quindi al costruttore: il prezzo comprende già la parte al 17%, o conta il 3% su tutto? Esiste inoltre un credito d'imposta sulle spese di registro, il Bëllegen Akt, per chi compra la casa in cui abiterà. È di 45.000 euro a persona per gli atti firmati dal 16 luglio 2026, con una legge del 18 dicembre 2026, e di 40.000 euro per quelli precedenti. Se il Suo atto è successivo al 16 luglio ed è stato contato a 40.000 euro, chieda la differenza all'Administration de l'enregistrement, con il modulo su Guichet.lu."],
+    aRetenir: ["Prima casa: fino al 100% del valore, senza le spese.", "Per affittare: massimo 80%, quindi 20% di anticipo.", "IVA al 3% fino a 50.000 euro di vantaggio, poi 17%."],
+    faq: [
+      ["Quels frais s'ajoutent au prix d'achat d'un logement ?", "Quali spese si aggiungono al prezzo?", "Quelle dell'atto: imposte di registro e di trascrizione, e il notaio. Il Bëllegen Akt ne copre una parte se va ad abitarci. In genere una banca non le finanzia: preveda dei risparmi."],
+      ["J'ai signé un compromis de vente, puis-je changer d'avis ?", "Ho firmato un compromesso. Posso cambiare idea?", "Di regola no: la firma La impegna. Ritirarsi costa quasi sempre il 10% del prezzo. Prima di firmare, faccia aggiungere una clausola che annulla la vendita se la banca rifiuta il mutuo, con almeno 4-6 settimane per ottenerlo."],
+      ["Existe-t-il une prime de l'État pour acheter son logement ?", "C'è un aiuto dello Stato per comprare casa?", "Sì, da 500 a 10.000 €, e di più per un appartamento o una casa a schiera. Il reddito annuo non deve superare 52.233,65 € per una persona sola, o 99.239,18 € con un figlio. Lo chieda entro un anno dall'atto."],
+      ["Quel impôt quand je vends ma maison ou mon appartement ?", "Quali imposte se vendo la casa?", "Nessuna se è la Sua abitazione principale, ma la vendita si dichiara lo stesso. Per un altro immobile venduto entro cinque anni dall'acquisto, il guadagno è tassato come un reddito, fino al 42%. Dopo cinque anni, al massimo il 21%, e 50.000 euro di guadagno sono esenti, 100.000 per una coppia tassata insieme."]]
   }
 };

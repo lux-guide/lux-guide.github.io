@@ -164,6 +164,30 @@
    "Je pars bientôt à la retraite, quelles démarches faire ?": "365963f3ca7a",
    "Puis-je travailler en touchant ma pension ?": "5247888c17a6",
    "Combien vais-je toucher de pension ?": "1a38a930a0cc"
+  },
+  "sante_pratique": {
+   "corps": "9c3e15276e63",
+   "Quel médecin voir le soir ou le dimanche ?": "861c64a2471f",
+   "Quelle pharmacie est ouverte la nuit ?": "37fad04268ab",
+   "Où accoucher au Luxembourg ?": "451ef6266b6e",
+   "Les vaccins sont-ils obligatoires ?": "39a877e8f724"
+  },
+  "declaration_impot": {
+   "corps": "129d527d6c44",
+   "Comment récupérer un trop-payé d'impôt sur mon salaire ?": "b6866f1cc48b",
+   "Suis-je obligé de faire une déclaration d'impôt au Luxembourg ?": "7e000bce8895",
+   "Je ne suis pas d'accord avec mon bulletin d'impôt, que faire ?": "8f7955b8b6b7"
+  },
+  "deductions": {
+   "corps": "9fb149ce3cf6",
+   "Comment déclarer une femme de ménage ?": "5f1e00394d1c"
+  },
+  "achat": {
+   "corps": "64be16e8e6a0",
+   "Quels frais s'ajoutent au prix d'achat d'un logement ?": "e824bd9d6d2b",
+   "J'ai signé un compromis de vente, puis-je changer d'avis ?": "4cfb2859c9ce",
+   "Existe-t-il une prime de l'État pour acheter son logement ?": "d21f5bd41dba",
+   "Acheter un logement à deux sans être mariés, à quoi faire attention ?": "eee0763d1109"
   }
  },
  "de": {
@@ -324,6 +348,30 @@
    "Je pars bientôt à la retraite, quelles démarches faire ?": "365963f3ca7a",
    "Puis-je travailler en touchant ma pension ?": "5247888c17a6",
    "Combien vais-je toucher de pension ?": "1a38a930a0cc"
+  },
+  "sante_pratique": {
+   "corps": "9c3e15276e63",
+   "Quel médecin voir le soir ou le dimanche ?": "861c64a2471f",
+   "Quelle pharmacie est ouverte la nuit ?": "37fad04268ab",
+   "Faut-il passer par un généraliste pour voir un spécialiste ?": "b2565f3e0f9e",
+   "Où accoucher au Luxembourg ?": "451ef6266b6e"
+  },
+  "declaration_impot": {
+   "corps": "129d527d6c44",
+   "Comment récupérer un trop-payé d'impôt sur mon salaire ?": "b6866f1cc48b",
+   "Suis-je obligé de faire une déclaration d'impôt au Luxembourg ?": "7e000bce8895",
+   "Je ne suis pas d'accord avec mon bulletin d'impôt, que faire ?": "8f7955b8b6b7"
+  },
+  "deductions": {
+   "corps": "9fb149ce3cf6",
+   "Comment déclarer une femme de ménage ?": "5f1e00394d1c"
+  },
+  "achat": {
+   "corps": "64be16e8e6a0",
+   "Quels frais s'ajoutent au prix d'achat d'un logement ?": "e824bd9d6d2b",
+   "J'ai signé un compromis de vente, puis-je changer d'avis ?": "4cfb2859c9ce",
+   "Quel impôt quand je vends ma maison ou mon appartement ?": "32d43c12ad7e",
+   "Puis-je rembourser mon prêt immobilier plus tôt ?": "6585c14fa075"
   }
  },
  "it": {
@@ -479,6 +527,30 @@
    "Je pars bientôt à la retraite, quelles démarches faire ?": "365963f3ca7a",
    "Puis-je travailler en touchant ma pension ?": "5247888c17a6",
    "Combien vais-je toucher de pension ?": "1a38a930a0cc"
+  },
+  "sante_pratique": {
+   "corps": "9c3e15276e63",
+   "Quel médecin voir le soir ou le dimanche ?": "861c64a2471f",
+   "Quelle pharmacie est ouverte la nuit ?": "37fad04268ab",
+   "Faut-il passer par un généraliste pour voir un spécialiste ?": "b2565f3e0f9e",
+   "Où accoucher au Luxembourg ?": "451ef6266b6e"
+  },
+  "declaration_impot": {
+   "corps": "129d527d6c44",
+   "Comment récupérer un trop-payé d'impôt sur mon salaire ?": "b6866f1cc48b",
+   "Suis-je obligé de faire une déclaration d'impôt au Luxembourg ?": "7e000bce8895",
+   "Je ne suis pas d'accord avec mon bulletin d'impôt, que faire ?": "8f7955b8b6b7"
+  },
+  "deductions": {
+   "corps": "9fb149ce3cf6",
+   "Comment déclarer une femme de ménage ?": "5f1e00394d1c"
+  },
+  "achat": {
+   "corps": "64be16e8e6a0",
+   "Quels frais s'ajoutent au prix d'achat d'un logement ?": "e824bd9d6d2b",
+   "J'ai signé un compromis de vente, puis-je changer d'avis ?": "4cfb2859c9ce",
+   "Existe-t-il une prime de l'État pour acheter son logement ?": "d21f5bd41dba",
+   "Quel impôt quand je vends ma maison ou mon appartement ?": "32d43c12ad7e"
   }
  }
 }

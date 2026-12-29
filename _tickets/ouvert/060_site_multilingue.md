@@ -8,12 +8,12 @@ Chaque page est un résumé dans la langue du lecteur ; elle renvoie aux sources
 Pourquoi cet ordre : 88 300 Portugais, 49 300 Français, 25 500 Italiens, 18 300 Belges et 12 100 Allemands
 vivent au Luxembourg au 1er janvier 2026 (STATEC).
 
-État le 28-12-2026 : 26 fiches sur 58 en anglais, 25 en portugais, 24 en allemand et en italien (congés, congé parental, pension, maladie, frontalier, complémentaire santé, banque, transports, permis, problème de logement, violences, nationalité, problème au travail, titre de séjour en portugais seulement, contrat de travail, école, classes d'impôt, allocations, garde, bail, chômage, arrivée,
+État le 28-12-2026 : 26 fiches sur 58 en anglais, 30 en portugais, 29 en allemand et en italien (santé au quotidien, déclaration d'impôt, déductions, achat, véhicule, congés, congé parental, pension, maladie, frontalier, complémentaire santé, banque, transports, permis, problème de logement, violences, nationalité, problème au travail, titre de séjour en portugais seulement, contrat de travail, école, classes d'impôt, allocations, garde, bail, chômage, arrivée,
 sécurité sociale, logement, argent qui manque). Menu des langues sur toutes les pages, liens hreflang entre
 toutes les versions. L'accueil, les outils, le guide qui répond et les questions sont en français seulement.
 
 1. Portugais d'abord, puis anglais, italien et allemand :
-   vehicule, sante_pratique, impôts, puis les autres
+   emploi, retraite des indépendants, télécom, puis les autres
 2. Faire répondre le guide dans la langue de la question.
 3. Traduire l'accueil et les outils les plus utiles (salaire net, trouver sa commune).
 4. Ensuite, l'espagnol et d'autres langues, d'après la population. Chiffre espagnol à lire chez STATEC.

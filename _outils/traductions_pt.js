@@ -501,5 +501,78 @@ module.exports = {
       ["Je pars bientôt à la retraite, quelles démarches faire ?", "Vou reformar-me em breve. O que tenho de fazer?", "A reforma não chega sozinha: tem de a pedir. No Luxemburgo, escreva à CNAP 2 a 6 meses antes da data que quer, ou pelo menos 6 meses antes se também trabalhou no estrangeiro. Se vive num país vizinho, passa em princípio pela caixa desse país, que avisa o Luxemburgo."],
       ["Puis-je travailler en touchant ma pension ?", "Posso trabalhar e receber a reforma?", "Sim. Com a reforma a partir dos 65 anos pode trabalhar sem que ela baixe. Com uma reforma antecipada, antes dos 65 anos, há outras regras: pergunte à CNAP antes de assinar um contrato."],
       ["Combien vais-je toucher de pension ?", "Quanto vou receber?", "A reforma soma duas partes: uma depende dos anos de seguro, 40 no máximo, a outra dos salários sobre os quais descontou. Só a CNAP conhece a sua carreira: peça-lhe um cálculo, pelo (+352) 22 41 41 - 6500."]]
+  },
+  sante_pratique: {
+    fichier: "medico-e-urgencias", titre: "Médico, farmácia e urgências", seo: "Médico no Luxemburgo: urgências, farmácia de serviço, pediatra, parto", theme: "Saúde",
+    resume: "Escolhe livremente o seu médico, não tem de passar por um médico de família, e há um número único para as urgências.",
+    corps: [
+      "O número de urgência é o 112, gratuito em todo o país e a partir de qualquer telefone. Para o resto, o sistema é livre: não há médico de família obrigatório. Escolhe o seu médico e pode ir diretamente a um especialista.",
+      "Esta liberdade tem um lado difícil: encontrar um médico que aceite novos doentes pode demorar. Procure antes de precisar, sobretudo um pediatra ou um ginecologista.",
+      "À noite e ao fim de semana há farmácias de serviço e centros médicos de serviço (maisons médicales de garde), com listas publicadas na internet e atualizadas todos os dias. Veja qual serve o seu município logo ao chegar.",
+      { h: "Ajudar uma pessoa idosa a ficar em casa" },
+      "O município organiza ou coordena as refeições em casa e informa sobre o téléalarme, um botão ligado a um serviço de ajuda dia e noite. Os dois são pagos. Há também redes de cuidados ao domicílio. Se a pessoa precisa de ajuda todos os dias, peça o seguro de dependência (assurance dépendance).",
+      "O Senioren-Telefon, 247 86000, informa os idosos e as famílias. É um serviço do Ministério da Família."],
+    aRetenir: ["112 para as urgências, gratuito.", "Pode ir diretamente a um especialista.", "Procurar um médico logo ao chegar, antes de precisar."],
+    faq: [
+      ["Quel médecin voir le soir ou le dimanche ?", "Que médico ver à noite ou ao domingo?", "Uma maison médicale de garde, sem marcação: em Luxemburgo, Belvaux ou Ettelbruck, das 20h à meia-noite durante a semana, a partir das 8h ao fim de semana e feriados. Depois da meia-noite, ligue 112. Para uma criança: a pediátrica, na Kannerklinik do Luxemburgo, das 19h às 22h durante a semana, das 9h às 21h ao fim de semana. Em perigo imediato, 112."],
+      ["Quelle pharmacie est ouverte la nuit ?", "Que farmácia está aberta à noite?", "Uma farmácia de serviço, aberta das 8h até às 8h do dia seguinte. A lista do dia está no site do sindicato dos farmacêuticos, indicado pelo Portail Santé."],
+      ["Où accoucher au Luxembourg ?", "Onde ter o bebé no Luxemburgo?", "Há 4 maternidades, e a escolha é livre. Duas são na cidade do Luxemburgo, a clínica Bohler e a maternidade do CHL. As outras são no CHEM, em Esch, e no CHdN, no norte. Pode também voltar para casa muito cedo depois do parto, ou ter o bebé em casa."],
+      ["Les vaccins sont-ils obligatoires ?", "As vacinas são obrigatórias?", "Não, mas são muito aconselhadas. As do calendário oficial são gratuitas: paga só a consulta. Não compre a vacina na farmácia: o médico tem-na, e não seria reembolsado, salvo casos raros como a gripe. As vacinas para viagens paga-as você."]]
+  },
+  declaration_impot: {
+    fichier: "declaracao-de-impostos", titre: "Fazer a declaração de impostos", seo: "Declaração de impostos no Luxemburgo: quem é obrigado, prazos, reembolso", theme: "Dinheiro e impostos",
+    resume: "Muitos trabalhadores não são obrigados, mas ganham em fazê-la. Uma só data conta: 31 de dezembro do ano seguinte.",
+    corps: [
+      "No Luxemburgo, o patrão retira o imposto do salário todos os meses, e para muita gente fica por aí. A declaração anual só é obrigatória em certos casos. Mas pode valer a pena fazê-la: muitos reembolsos nunca são pedidos, porque ninguém os pede por si.",
+      { h: "Quem é obrigado" },
+      "Tem de entregar a declaração, no modelo 100, se o seu rendimento tributável passar de 100 000 euros. Também a partir de 36 000 euros, ou de 30 000 euros na classe 1a, quando junta vários rendimentos com retenção: dois patrões, um salário e uma pensão, ou um casal tributado em conjunto em que os dois recebem salário. Muitos casais com dois salários são por isso obrigados sem o saberem.",
+      "É também obrigado, seja qual for o salário, se tiver mais de 600 euros líquidos por ano de rendimentos sem retenção: rendas, trabalho por conta própria, rendimentos do estrangeiro. E tem sempre de responder se os impostos lhe pedirem uma declaração.",
+      { h: "Quem ganha em fazê-la" },
+      "Se não é obrigado, pode declarar por vontade própria para contar despesas que a retenção mensal ignora: juros de um crédito à habitação, seguros e poupança para a reforma, poupança-habitação, donativos, guarda dos filhos ou despesas extraordinárias. No ano em que chega ou parte, o cálculo anual é quase sempre a seu favor, porque o imposto foi retirado como se ganhasse aquele salário o ano todo.",
+      "Há dois formulários. O décompte annuel, modelo 163, é um pedido simples, para trabalhadores e pensionistas que não entregam declaração. A declaração modelo 100 é mais completa e é precisa assim que há algo além de salários. Nos dois casos, se pagou a mais, os impostos devolvem a diferença.",
+      { h: "Os prazos" },
+      "Desde o ano fiscal de 2022, a declaração entrega-se o mais tardar a 31 de dezembro do ano seguinte. A antiga data de 31 de março, ainda citada em muitos sítios, já não vale. Para os rendimentos de 2025, os formulários abriram em abril de 2026 e o prazo é 31 de dezembro de 2026. Para os de 2026, é 31 de dezembro de 2027.",
+      "Se é obrigado, um atraso pode custar um suplemento de imposto ou uma multa. Se declara por vontade própria, é mais duro: um pedido entregue depois de 31 de dezembro não conta, sem prolongamento possível. O reembolso perde-se. Não espere pela última semana do ano.",
+      { h: "Entregar, e depois verificar" },
+      "Entrega-se na internet, em MyGuichet.lu, com um assistente que faz as perguntas uma a uma e permite juntar os documentos. O papel também é aceite e envia-se à sua repartição. Junte antes os certificados anuais de salário, os documentos do banco e dos seguros, e as provas dos rendimentos do estrangeiro.",
+      "Uns meses depois recebe a nota de liquidação (bulletin d'impôt), com um valor a pagar ou a receber. Leia-a linha a linha: uma dedução esquecida ou uma classe errada não se corrige sozinha. Tem três meses para reclamar por escrito ao diretor dos impostos. Sem resposta ao fim de seis meses, pode ir ao tribunal administrativo. Passados os três meses, a nota é definitiva, mesmo com um erro evidente."],
+    aRetenir: ["Obrigatória acima de 100 000 euros, ou a partir de 36 000 euros com vários salários.", "Prazo: 31 de dezembro do ano seguinte, sem segunda oportunidade para um pedido voluntário.", "Três meses para contestar a nota de liquidação, por escrito, junto do diretor."],
+    faq: [
+      ["Comment récupérer un trop-payé d'impôt sur mon salaire ?", "Como recupero imposto pago a mais?", "Peça um décompte annuel, modelo 163, ou entregue uma declaração modelo 100, em MyGuichet.lu ou em papel. É útil sobretudo se só trabalhou parte do ano ou se tem despesas a deduzir. O pedido faz-se antes de 31 de dezembro do ano seguinte."],
+      ["Suis-je obligé de faire une déclaration d'impôt au Luxembourg ?", "Sou obrigado a fazer a declaração?", "Sim, se o rendimento tributável passar de 100 000 euros, se passar de 36 000 euros com vários salários ou pensões em casa, ou se tiver mais de 600 euros de rendimentos sem retenção, como rendas. Nos outros casos é facultativa, mas muitas vezes compensa."],
+      ["Je ne suis pas d'accord avec mon bulletin d'impôt, que faire ?", "Não concordo com a nota de liquidação. O que faço?", "Tem três meses depois de a receber para reclamar, em MyGuichet, por correio ou em mão. Para um simples erro, peça primeiro uma correção à sua repartição. Pague na mesma enquanto espera. Sem resposta depois de seis meses, pode ir ao Tribunal administrativo, com ou sem advogado."]]
+  },
+  deductions: {
+    fichier: "deducoes-nos-impostos", titre: "O que baixa o seu imposto", seo: "Deduções nos impostos no Luxemburgo: trajetos, seguros, guarda dos filhos", theme: "Dinheiro e impostos",
+    resume: "Além da classe, várias despesas deduzem-se: trajetos, reforma, poupança-habitação, guarda dos filhos.",
+    corps: [
+      "O que recebe todos os meses não diz tudo: uma parte do imposto acerta-se na declaração, e várias despesas podem ser deduzidas. Para uma família, conhecê-las pode mudar o resultado em vários milhares de euros.",
+      { h: "Os valores aplicados sozinhos" },
+      "Um valor fixo para despesas de trabalho e outro para despesas especiais contam automaticamente, sem provas. São um mínimo: se as suas despesas reais forem maiores, vale a pena declará-las.",
+      { h: "As principais despesas a deduzir" },
+      "Os trajetos entre casa e trabalho deduzem-se segundo uma tabela baseada na distância, o que conta sobretudo para quem mora longe. Os juros do crédito da casa onde vive têm regras próprias.",
+      "Contam também a poupança para a reforma, os seguros de vida e de responsabilidade civil, a poupança-habitação e, para quem tem filhos, a guarda. Cada uma tem o seu limite, que às vezes depende do agregado.",
+      { h: "As pensões que paga" },
+      "Uma pensão de alimentos paga ao ex-cônjuge pode ser deduzida em certas condições, mesmo que a pessoa viva no estrangeiro. Muita gente que chega esquece-o, e pode ser bastante.",
+      "Os valores e os limites mudam com frequência. O simulador deste guia trata só do imposto retirado do salário. Para a declaração, use as páginas oficiais dos impostos, ou peça ajuda no primeiro ano."],
+    aRetenir: ["Os valores fixos são um mínimo, não um máximo.", "Trajetos, reforma, poupança-habitação e guarda dos filhos deduzem-se.", "Pedir ajuda para a primeira declaração."],
+    faq: [
+      ["Comment déclarer une femme de ménage ?", "Como declaro uma empregada de limpeza?", "Em MyGuichet, ou com um formulário em papel, nos 8 dias depois do primeiro dia. Indica o salário líquido: o CCSS calcula o resto e envia-lhe a fatura. Paga as contribuições e um imposto de 10 %. A pessoa fica protegida em caso de doença ou acidente de trabalho."]]
+  },
+  achat: {
+    fichier: "comprar-casa", titre: "Comprar casa", seo: "Comprar casa no Luxemburgo: entrada, Bëllegen Akt, IVA de 3 %, crédito", theme: "Casa",
+    resume: "Quanto o banco pode emprestar, e um IVA de 3 % que não é automático nem sem limite.",
+    corps: [
+      "O crédito à habitação tem limites fixados pela CSSF. Quem compra a primeira casa para lá viver pode financiar até 100 % do valor. Quem já tem a sua, 90 %, que o banco pode subir para 100 % em certas condições. Para arrendar, só 80 %. Estas percentagens são sobre o valor da casa: as despesas da escritura pagam-se sempre com o seu dinheiro.",
+      { h: "O IVA de 3 %: com condições e com limite" },
+      "Para uma casa nova, a taxa de 3 % em vez de 17 % é uma grande vantagem, muitas vezes mal compreendida. É preciso viver na casa pelo menos dois anos, e ter antes o acordo da Administration de l'enregistrement. Daí a menção « sous réserve d'acceptation » nos anúncios.",
+      "E a vantagem tem um limite de 50 000 euros por casa. Isso cobre cerca de 357 000 euros sem IVA. Acima disso, o resto paga 17 %. Numa casa nova cara, são facilmente dezenas de milhares de euros.",
+      "Pergunte por isso ao promotor: o preço do anúncio já inclui a parte a 17 %, ou conta 3 % sobre tudo? Existe ainda um crédito de imposto sobre as despesas de registo, o Bëllegen Akt, para quem compra a casa onde vai viver. É de 45 000 euros por pessoa para as escrituras assinadas desde 16 de julho de 2026, por uma lei de 18 de dezembro de 2026, e de 40 000 euros para as anteriores. Se a sua escritura é posterior a 16 de julho e contou só 40 000 euros, peça a diferença à Administration de l'enregistrement, com o formulário do Guichet.lu."],
+    aRetenir: ["Primeira casa: até 100 % do valor, sem as despesas.", "Para arrendar: 80 % no máximo, ou seja, 20 % de entrada.", "IVA de 3 % até 50 000 euros de vantagem, depois 17 %."],
+    faq: [
+      ["Quels frais s'ajoutent au prix d'achat d'un logement ?", "Que despesas se juntam ao preço?", "As da escritura: direitos de registo e de transcrição, e o notário. O Bëllegen Akt apaga uma parte se for viver na casa. Em geral, um banco não as empresta: conte com a sua poupança."],
+      ["J'ai signé un compromis de vente, puis-je changer d'avis ?", "Assinei um compromis. Posso desistir?", "Em princípio não: a assinatura compromete-o. Desistir custa quase sempre 10 % do preço. Antes de assinar, faça juntar uma cláusula que anula a venda se o banco recusar o crédito, com pelo menos 4 a 6 semanas para o obter."],
+      ["Existe-t-il une prime de l'État pour acheter son logement ?", "Há uma ajuda do Estado para comprar casa?", "Sim, de 500 a 10 000 €, e mais para um apartamento ou uma casa em banda. O rendimento anual não pode passar de 52 233,65 € para uma pessoa só, ou 99 239,18 € com um filho. Peça-a no ano a seguir à escritura."],
+      ["Acheter un logement à deux sans être mariés, à quoi faire attention ?", "Comprar a dois sem estar casados: a que ter atenção?", "Cada um pode pedir o Bëllegen Akt, até 45 000 euros por pessoa, ou seja, 90 000 euros a dois. Faça escrever no notário a parte de cada um. Se um morrer, o outro só está protegido por um testamento e pagaria pelo menos 15 % de imposto, salvo com uma parceria registada há três anos."]]
   }
 };
