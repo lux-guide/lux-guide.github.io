@@ -274,6 +274,36 @@
    "Je suis étranger, est-ce que je peux voter au Luxembourg ?": "83f37b17d63d",
    "Jusqu'à quand peut-on s'inscrire sur les listes électorales ?": "4ccbc6c2f33f",
    "Le vote est-il vraiment obligatoire pour un étranger inscrit ?": "09eacb509626"
+  },
+  "reclamation": {
+   "corps": "0589257af641",
+   "Je ne suis pas d'accord avec une décision de l'administration, que faire ?": "389fa808ae19",
+   "Vers qui se tourner en cas de litige avec un professionnel ?": "f06b5837f607"
+  },
+  "assurance_habitation": {
+   "corps": "911fb5251bc3",
+   "Faut-il une assurance pour louer un logement ?": "d2fdf10d7ac0",
+   "On m'a volé mon vélo ou mon téléphone, que faire ?": "f70047f4b893"
+  },
+  "assurance_auto": {
+   "corps": "74af756afb39",
+   "J'ai eu un accident de voiture, que faire ?": "7e35bcfe8ddb",
+   "Les pneus d'hiver sont-ils obligatoires ?": "b4119f26c6fa",
+   "Quelles sont les limites de vitesse ?": "29821a9f31f3",
+   "Combien d'alcool peut-on boire avant de conduire ?": "d6f3b412f55e",
+   "Comment résilier mon assurance auto ou habitation ?": "c603015fd008"
+  },
+  "quitter": {
+   "corps": "77c00c9ee5be",
+   "Je pars vivre dans un autre pays, que faire avant de quitter le Luxembourg ?": "46926d7e34f1",
+   "Est-ce que je récupère mes impôts si je pars du Luxembourg en cours d'année ?": "61df3261b840",
+   "Est-ce que je perds ma retraite luxembourgeoise si je quitte le pays ?": "b9d409dd2ca9"
+  },
+  "papiers": {
+   "corps": "9309b8511cf3",
+   "J'ai perdu mon portefeuille ou mes papiers, que faire ?": "9c3809512059",
+   "Comment obtenir un extrait de casier judiciaire ?": "8ddafdbd4ddc",
+   "Où faire traduire un document officiel ?": "fba18e85a15a"
   }
  },
  "de": {
@@ -545,6 +575,36 @@
    "Je suis étranger, est-ce que je peux voter au Luxembourg ?": "83f37b17d63d",
    "Jusqu'à quand peut-on s'inscrire sur les listes électorales ?": "4ccbc6c2f33f",
    "Le vote est-il vraiment obligatoire pour un étranger inscrit ?": "09eacb509626"
+  },
+  "reclamation": {
+   "corps": "0589257af641",
+   "Je ne suis pas d'accord avec une décision de l'administration, que faire ?": "389fa808ae19",
+   "Vers qui se tourner en cas de litige avec un professionnel ?": "f06b5837f607"
+  },
+  "assurance_habitation": {
+   "corps": "911fb5251bc3",
+   "Faut-il une assurance pour louer un logement ?": "d2fdf10d7ac0",
+   "On m'a volé mon vélo ou mon téléphone, que faire ?": "f70047f4b893"
+  },
+  "assurance_auto": {
+   "corps": "74af756afb39",
+   "J'ai eu un accident de voiture, que faire ?": "7e35bcfe8ddb",
+   "Les pneus d'hiver sont-ils obligatoires ?": "b4119f26c6fa",
+   "Quelles sont les limites de vitesse ?": "29821a9f31f3",
+   "Combien d'alcool peut-on boire avant de conduire ?": "d6f3b412f55e",
+   "Comment résilier mon assurance auto ou habitation ?": "c603015fd008"
+  },
+  "quitter": {
+   "corps": "77c00c9ee5be",
+   "Je pars vivre dans un autre pays, que faire avant de quitter le Luxembourg ?": "46926d7e34f1",
+   "Est-ce que je récupère mes impôts si je pars du Luxembourg en cours d'année ?": "61df3261b840",
+   "Est-ce que je perds ma retraite luxembourgeoise si je quitte le pays ?": "b9d409dd2ca9"
+  },
+  "papiers": {
+   "corps": "9309b8511cf3",
+   "J'ai perdu mon portefeuille ou mes papiers, que faire ?": "9c3809512059",
+   "Comment obtenir un extrait de casier judiciaire ?": "8ddafdbd4ddc",
+   "Où faire traduire un document officiel ?": "fba18e85a15a"
   }
  },
  "it": {
@@ -810,6 +870,36 @@
    "Je suis étranger, est-ce que je peux voter au Luxembourg ?": "83f37b17d63d",
    "Jusqu'à quand peut-on s'inscrire sur les listes électorales ?": "4ccbc6c2f33f",
    "Le vote est-il vraiment obligatoire pour un étranger inscrit ?": "09eacb509626"
+  },
+  "reclamation": {
+   "corps": "0589257af641",
+   "Je ne suis pas d'accord avec une décision de l'administration, que faire ?": "389fa808ae19",
+   "Vers qui se tourner en cas de litige avec un professionnel ?": "f06b5837f607"
+  },
+  "assurance_habitation": {
+   "corps": "911fb5251bc3",
+   "Faut-il une assurance pour louer un logement ?": "d2fdf10d7ac0",
+   "On m'a volé mon vélo ou mon téléphone, que faire ?": "f70047f4b893"
+  },
+  "assurance_auto": {
+   "corps": "74af756afb39",
+   "J'ai eu un accident de voiture, que faire ?": "7e35bcfe8ddb",
+   "Les pneus d'hiver sont-ils obligatoires ?": "b4119f26c6fa",
+   "Quelles sont les limites de vitesse ?": "29821a9f31f3",
+   "Combien d'alcool peut-on boire avant de conduire ?": "d6f3b412f55e",
+   "Comment résilier mon assurance auto ou habitation ?": "c603015fd008"
+  },
+  "quitter": {
+   "corps": "77c00c9ee5be",
+   "Je pars vivre dans un autre pays, que faire avant de quitter le Luxembourg ?": "46926d7e34f1",
+   "Est-ce que je récupère mes impôts si je pars du Luxembourg en cours d'année ?": "61df3261b840",
+   "Est-ce que je perds ma retraite luxembourgeoise si je quitte le pays ?": "b9d409dd2ca9"
+  },
+  "papiers": {
+   "corps": "9309b8511cf3",
+   "J'ai perdu mon portefeuille ou mes papiers, que faire ?": "9c3809512059",
+   "Comment obtenir un extrait de casier judiciaire ?": "8ddafdbd4ddc",
+   "Où faire traduire un document officiel ?": "fba18e85a15a"
   }
  }
 }

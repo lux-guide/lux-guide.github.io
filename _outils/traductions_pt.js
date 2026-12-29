@@ -841,5 +841,103 @@ module.exports = {
     faq: [["Je suis étranger, est-ce que je peux voter au Luxembourg ?", "Sou estrangeiro: posso votar no Luxemburgo?", "Nas comunais, sim, seja qual for a nacionalidade e sem tempo mínimo de residência. Nas europeias, sim, se é cidadão de outro país da União. As legislativas são só para os luxemburgueses."],
       ["Jusqu'à quand peut-on s'inscrire sur les listes électorales ?", "Até quando me posso inscrever para votar?", "O mais tardar 55 dias antes do voto, para as comunais e para as europeias. Pede-se na comuna ou online. A inscrição vale depois para as eleições seguintes."],
       ["Le vote est-il vraiment obligatoire pour un étranger inscrit ?", "O voto é mesmo obrigatório para um estrangeiro inscrito?", "Sim, seja qual for a nacionalidade. Faltar sem justificação pode custar de 100 a 250 euros, e de 500 a 1 000 euros se voltar a acontecer em cinco anos. Quem tem mais de 75 anos está dispensado."]]
+  },
+  reclamation: {
+    fichier: "reclamar", titre: "Contestar uma fatura ou um serviço", seo: "Reclamar no Luxemburgo: contestar uma fatura, mediação gratuita", theme: "Em caso de dificuldades",
+    resume: "Escreva primeiro à empresa. A mediação, gratuita, vem depois, e o organismo depende do setor.",
+    corps: [
+      "Quer se trate de uma fatura de telefone, de energia ou de um serviço financeiro, funciona sempre da mesma maneira, e começa por escrito.",
+      { h: "Escrever primeiro, sempre" },
+      "Todos os organismos de mediação pedem que contacte antes a empresa. O regulador (ILR) e a autoridade dos seguros (Commissariat aux assurances) exigem uma reclamação escrita, sem resposta ou com uma resposta que não satisfaz. Para o primeiro, um email conta como escrito. Um telefonema não deixa prova: escreva mesmo depois de uma chamada.",
+      { h: "A quem recorrer depois" },
+      "Para telecomunicações, eletricidade, gás e correio, a mediação é do ILR e é gratuita. Ele aconselha a dar cerca de duas semanas à empresa para responder.",
+      "Para um seguro, o Commissariat aux assurances tem um processo gratuito se a seguradora não deu uma resposta satisfatória em 90 dias. O pedido faz-se no ano a seguir à reclamação. Para um banco, o organismo é a CSSF.",
+      "Para os outros conflitos de consumo, é o serviço nacional do mediador do consumo (Médiateur de la consommation), também gratuito. Junte sempre a reclamação e a resposta da empresa, se houver."
+    ],
+    aRetenir: ["Um telefonema não vale como reclamação escrita.", "Telecomunicações, eletricidade, gás e correio: a mediação do ILR é gratuita.", "Seguros: o Commissariat aux assurances, depois de 90 dias sem resposta satisfatória.", "Para os outros conflitos, o Médiateur de la consommation."],
+    faq: [["Je ne suis pas d'accord avec une décision de l'administration, que faire ?", "Não concordo com uma decisão de um serviço público: que fazer?", "Escreva ao serviço que decidiu, com as suas razões e provas: é gratuito e sem advogado. Faça-o depressa, em três meses, para guardar o direito de ir ao tribunal administrativo. O Ombudsman também ajuda de graça, mas chamá-lo não para esse prazo. Para os impostos e algumas autorizações o prazo é outro: leia o fim da carta."],
+      ["Vers qui se tourner en cas de litige avec un professionnel ?", "A quem recorrer num conflito com uma empresa?", "Telecomunicações, eletricidade, gás e correio: o ILR. Um seguro: o Commissariat aux assurances. Outros conflitos de consumo: o Médiateur de la consommation. É gratuito. Escreva primeiro à empresa e guarde uma cópia."]]
+  },
+  assurance_habitation: {
+    fichier: "seguro-de-casa", titre: "Seguro de casa", seo: "Seguro de casa no Luxemburgo: quando fazer e o que comparar", theme: "Casa",
+    resume: "Pedido antes da entrega das chaves, e a comparar pelas garantias mais do que pelo preço.",
+    corps: [
+      "O certificado de seguro é pedido antes da entrega das chaves, tanto por um senhorio como por um banco quando se compra. Faz parte dos papéis da assinatura, tal como a caução.",
+      { h: "O que um contrato cobre" },
+      "A base habitual junta incêndio, danos de água, roubo, vidros partidos e responsabilidade civil, que cobre os danos causados a outros, também pelos filhos. As diferenças estão sobretudo nos limites pagos, nas franquias e nas exclusões.",
+      { h: "Os quatro pontos a comparar" },
+      "Veja primeiro a franquia, a parte que fica por sua conta em cada caso. Depois, se os bens são pagos ao valor de novo ou com desconto pelo uso. Verifique o limite para objetos de valor, muitas vezes bem mais baixo. Por fim, as exclusões quando a casa fica vazia muito tempo.",
+      { h: "Os documentos a pedir antes de assinar" },
+      "Três documentos descrevem o contrato, e o orçamento não é um deles. O primeiro é o documento de informação normalizado, duas páginas com o mesmo formato em toda a União. As condições gerais descrevem as garantias, as franquias e as exclusões para todos. As condições particulares dizem o que lhe diz respeito, e prevalecem em caso de diferença. Peça os três e leia primeiro as exclusões.",
+      { h: "Se compra" },
+      "O banco vai exigir também um seguro de vida ligado ao crédito (assurance solde restant dû), que paga o empréstimo em caso de morte. Não é obrigado a fazê-lo no banco que empresta: comparar várias seguradoras poupa muitas vezes vários milhares de euros.",
+      { h: "Acabar o contrato" },
+      "A lei permite acabar o contrato todos os anos, com trinta dias de aviso antes da data de pagamento. Envie uma carta registada, ou entregue-a contra recibo."
+    ],
+    aRetenir: ["O certificado é pedido antes da entrega das chaves.", "Comparar franquias, valor de novo, limites e exclusões.", "Pedir as condições gerais, e não só o orçamento."],
+    faq: [["Faut-il une assurance pour louer un logement ?", "É preciso seguro para arrendar uma casa?", "Na prática, sim: o proprietário pede o certificado antes de dar as chaves. Cobre incêndio, água, roubo e danos causados a outros. Compare o que fica por sua conta e o que está excluído, e não só o preço."],
+      ["On m'a volé mon vélo ou mon téléphone, que faire ?", "Roubaram-me a bicicleta ou o telemóvel: que fazer?", "Apresente queixa depressa, no MyGuichet ou numa esquadra. Online é possível se não conhece o ladrão e não houve violência nem feridos. Junte uma fotografia ou a fatura. Para o seguro, espere pela cópia do auto enviada pelo Parquet: é o único papel que ele aceita."]]
+  },
+  assurance_auto: {
+    fichier: "seguro-do-carro", titre: "Seguro do carro", seo: "Seguro do carro no Luxemburgo: bónus, acidente, velocidade", theme: "Deslocar-se",
+    resume: "Obrigatório antes de conduzir, e o historial da antiga seguradora vale dinheiro.",
+    corps: [
+      "O seguro de responsabilidade civil é obrigatório para qualquer veículo matriculado, e o certificado é pedido na matrícula. Faz-se portanto antes, e não depois.",
+      { h: "O historial de sinistros é um direito" },
+      "O que mais pesa no preço é o seu historial. O documento chama-se relevé d'information em França, attestation de sinistralité na Bélgica e certificat bonus-malus no Luxemburgo: é o mesmo. Desde a diretiva europeia de 2021, a sua seguradora tem de lho dar em quinze dias, e ele cobre pelo menos os últimos cinco anos. Uma seguradora de outro país da União tem de o aceitar como um documento nacional.",
+      "Peça-o antes de acabar o contrato. Um contrato luxemburguês acaba-se todos os anos, por carta registada ou contra recibo, trinta dias antes da data de pagamento.",
+      { h: "Se nunca teve um contrato em seu nome" },
+      "É o caso de quem conduzia o carro de um familiar sem estar inscrito no contrato. O historial é do titular e só nomeia os condutores inscritos: o do seu familiar não fala de si.",
+      "Começa então no grau neutro da escala luxemburguesa, que vai de -3 a 22 e em que o grau 11 é o preço de base. Não bloqueia nada: só conta para o preço. Pode pedir à seguradora do familiar uma declaração escrita de que conduzia sem sinistros, que uma seguradora luxemburguesa é livre de aceitar ou não, e fazer-se inscrever como condutor num contrato.",
+      { h: "O que distingue os contratos" },
+      "Além da responsabilidade civil obrigatória, o seguro contra todos os riscos (tous risques) cobre também os danos no seu próprio carro. Compare a franquia, a assistência desde casa ou só a partir de certa distância, o carro de substituição e os vidros. Isto está nas condições gerais, e não no orçamento."
+    ],
+    aRetenir: ["Seguro obrigatório antes da matrícula.", "O historial tem de ser dado em quinze dias: é um direito.", "Sem contrato em seu nome, começa no grau neutro, e nada fica bloqueado.", "Comparar a franquia e a assistência, e não só o preço."],
+    faq: [["J'ai eu un accident de voiture, que faire ?", "Tive um acidente de carro: que fazer?", "Vista um colete, ligue os quatro piscas e ponha o triângulo. Se há um ferido, ligue 112, sem o mexer. Se não, tire fotografias, liberte a estrada e preencha a declaração amigável (constat amiable) com o outro condutor; se ele recusar, chame a polícia no 113. Avise depressa a seguradora. Se danificou o carro ou os bens de alguém, tem de o declarar à polícia. Acidente no caminho do trabalho: avise também o patrão."],
+      ["Les pneus d'hiver sont-ils obligatoires ?", "Os pneus de inverno são obrigatórios?", "Sim, quando há neve ou gelo, sem data fixa, também para um carro estrangeiro. Os pneus para todas as estações com a marca M+S servem. São precisos quatro. Senão, a multa é de 74 euros."],
+      ["Quelles sont les limites de vitesse ?", "Quais são os limites de velocidade?", "130 km/h na autoestrada, 110 com chuva, 90 fora das localidades, 50 dentro, 30 nas zonas 30 e nas ruas para bicicletas, 20 nas zonas partilhadas. Um sinal pode dizer outra coisa."],
+      ["Combien d'alcool peut-on boire avant de conduire ?", "Quanto álcool se pode beber antes de conduzir?", "O limite é de 0,5 gramas por litro de sangue, e de 0,2 para um condutor novo em período de estágio. Acima disso: 145 euros e 2 pontos no mínimo. A partir de 1,2 gramas: tribunal, 6 pontos e até três anos de prisão. O mais seguro é não beber."],
+      ["Comment résilier mon assurance auto ou habitation ?", "Como acabar o meu seguro do carro ou da casa?", "Uma vez por ano, na data de aniversário do contrato, com uma carta registada enviada pelo menos trinta dias antes. Se o aviso de pagamento não indica a data limite, ainda pode fazê-lo até sessenta dias depois. Para o carro, faça o novo seguro antes de deixar o antigo."]]
+  },
+  quitter: {
+    fichier: "sair-do-luxemburgo", titre: "Sair do Luxemburgo", seo: "Sair do Luxemburgo: comuna, impostos, reforma e carro", theme: "Instalar-se",
+    resume: "A saída declara-se na comuna o mais tardar na véspera. O imposto, o carro e a reforma ainda o acompanham muito tempo.",
+    corps: [
+      "Sair do país fecha alguns processos com uma assinatura, mas deixa outros abertos durante um ano ou mais, sobretudo o imposto. A ordem conta tanto como à chegada.",
+      { h: "Primeiro a comuna, como à chegada" },
+      "Declare a saída na sua comuna, o mais tardar na véspera do dia em que parte, ao balcão ou no MyGuichet. Os papéis pedidos mudam de comuna para comuna. Guarde uma cópia: vai servir para acabar contratos e provar a data do fim da residência.",
+      "Um cidadão de fora da União que parte por mais de seis meses deve também devolver a autorização de residência, enviando-a à Direction générale de l'immigration.",
+      { h: "O imposto do ano da saída" },
+      "Se parte a meio do ano, só foi residente uma parte dele. O imposto retido no salário foi calculado como se ficasse doze meses: é muitas vezes alto demais, e a diferença só volta se a pedir, com uma declaração ou um acerto anual (décompte annuel). Também pode pedir para ser tributado como se tivesse sido residente todo o ano, provando o rendimento completo, o que ajuda em certos casos e noutros não.",
+      "O prazo é 31 de dezembro do ano seguinte. Depois dessa data, uma declaração que não era obrigatória já não conta, e o dinheiro perde-se. Antes de partir, dê a nova morada às finanças, guarde uma conta bancária que possa receber um reembolso, e guarde os certificados de salário. Se continua a receber rendimentos do Luxemburgo, uma renda ou um salário por exemplo, continua a pagar cá imposto sobre eles como não residente.",
+      { h: "Segurança social e reforma: nada se perde" },
+      "Os anos de descontos no Luxemburgo continuam a ser seus. Quando chegar a altura, pede a reforma ao organismo do país onde vive, que contacta a caixa luxemburguesa. É preciso ter trabalhado pelo menos um ano no Luxemburgo para receber uma pensão luxemburguesa. Abaixo disso, os meses contam para os outros países. Guarde o seu número de matrícula e os últimos extratos.",
+      "O abono de família depende de o filho viver no Luxemburgo ou de um dos pais trabalhar cá. Avise logo a Caisse pour l'avenir des enfants, senão terá de devolver o que recebeu a mais.",
+      { h: "Casa, contratos e carro" },
+      "Acabe o contrato de arrendamento com o pré-aviso previsto e faça a vistoria no dia em que sai mesmo. Leia os contadores de luz e gás nesse dia e envie os números: a conta final deve chegar em seis semanas. Internet, seguros e assinaturas acabam-se por escrito.",
+      "A exportação de um carro matriculado no Luxemburgo tem de ser declarada em cinco dias úteis, com as duas partes do certificado de matrícula. Sem isso, continua a dever o imposto do carro. O certificado de exportação é o que o outro país lhe vai pedir. Peça também o seu historial à seguradora antes de fechar o contrato."
+    ],
+    aRetenir: ["Declarar a saída na comuna o mais tardar na véspera, e guardar uma cópia.", "O imposto do ano da saída acerta-se a pedido, até 31 de dezembro do ano seguinte.", "Os direitos à reforma mantêm-se e pedem-se mais tarde a partir do país de residência."],
+    faq: [["Je pars vivre dans un autre pays, que faire avant de quitter le Luxembourg ?", "Volto para Portugal ou vou para outro país: que fazer antes de sair?", "Declare a saída na comuna, o mais tardar na véspera. Acabe o contrato da casa, a luz, a internet e os seguros. Dê a nova morada às finanças: uma parte do imposto volta muitas vezes, se a pedir. Declare a exportação do carro em cinco dias úteis."],
+      ["Est-ce que je récupère mes impôts si je pars du Luxembourg en cours d'année ?", "Recupero impostos se sair a meio do ano?", "Muitas vezes em parte, mas só se pedir. O imposto retido é calculado como se ficasse o ano inteiro. O acerto faz-se com uma declaração ou um décompte annuel, até 31 de dezembro do ano seguinte."],
+      ["Est-ce que je perds ma retraite luxembourgeoise si je quitte le pays ?", "Perco a reforma luxemburguesa se sair do país?", "Não, os períodos com descontos continuam a ser seus. Pede a pensão, na altura, ao organismo do país onde vive. É preciso pelo menos um ano de trabalho no Luxemburgo para uma pensão luxemburguesa; abaixo disso, os meses contam nos outros países."]]
+  },
+  papiers: {
+    fichier: "documentos-de-identidade", titre: "Bilhete de identidade, passaporte e papéis perdidos", seo: "Papéis perdidos no Luxemburgo: que fazer, preços e prazos", theme: "Instalar-se",
+    resume: "Onde pedir os documentos, quanto custam, e o que fazer logo em caso de perda ou roubo.",
+    corps: [
+      "O Luxemburgo dá um bilhete de identidade ou um passaporte aos seus nacionais. Se tem outra nacionalidade, é o consulado ou a embaixada do seu país que renova os seus documentos, mesmo vivendo aqui.",
+      { h: "O bilhete de identidade luxemburguês" },
+      "É obrigatório a partir dos 15 anos para um luxemburguês que vive no país. Pede-se em pessoa na comuna, no Guichet.lu, 33 avenue de la Gare, na cidade do Luxemburgo, ou no autocarro do Guichet. Conte com 10 dias úteis, ou 3 dias no processo rápido.",
+      { h: "O passaporte luxemburguês" },
+      "Pede-se na comuna, custa 50 euros para um adulto e vale 10 anos. Demora 7 dias úteis, ou 3 dias em urgência, por 150 euros. Cada criança tem o seu passaporte. Alguns países exigem ainda seis meses de validade.",
+      { h: "Papéis perdidos ou roubados" },
+      "Declare a perda ou o roubo à polícia, numa esquadra ou no MyGuichet. Recebe um certificado, necessário para fazer novos documentos. Avise também a sua comuna. Com um bilhete luxemburguês, avise o Guichet.lu, que o suspende: tem 7 dias úteis para o encontrar antes de ser anulado.",
+      "Se a carteira tinha também os cartões do banco, ligue primeiro ao banco para os bloquear."
+    ],
+    aRetenir: ["Papéis perdidos: polícia, depois comuna, depois novo pedido.", "Estrangeiro: renove os documentos no seu consulado.", "Uma criança tem o seu próprio passaporte."],
+    faq: [["J'ai perdu mon portefeuille ou mes papiers, que faire ?", "Perdi a carteira ou os documentos: que fazer?", "Ligue primeiro ao banco para bloquear os cartões. Declare depois a perda ou o roubo à polícia, na esquadra ou no MyGuichet: o certificado serve para fazer novos documentos. Avise também a comuna. Para um novo cartão de cidadão ou passaporte, dirija-se ao seu consulado."],
+      ["Comment obtenir un extrait de casier judiciaire ?", "Como obter um registo criminal?", "É gratuito: no MyGuichet, por email, por correio ou no local. O boletim n.º 3 é o mais comum. O n.º 5 é para trabalhar com crianças. Se não é luxemburguês, só mostra as condenações no Luxemburgo: podem pedir-lhe também o do seu país."],
+      ["Où faire traduire un document officiel ?", "Onde mandar traduzir um documento oficial?", "A um tradutor ajuramentado: os serviços em geral só aceitam esses. O Ministério da Justiça publica os nomes, língua por língua. Peça o preço a vários. Antes de pagar, veja se é preciso: um documento em francês, alemão ou inglês é muitas vezes aceite como está."]]
   }
 };

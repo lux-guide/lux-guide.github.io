@@ -816,5 +816,103 @@ module.exports = {
     faq: [["Je suis étranger, est-ce que je peux voter au Luxembourg ?", "Darf ich als Ausländer in Luxemburg wählen?", "Bei Gemeindewahlen ja, egal welcher Staatsangehörigkeit und ohne Mindestaufenthalt. Bei der Europawahl ja, wenn Sie Bürger eines anderen EU-Staates sind. Die Parlamentswahl ist Luxemburgern vorbehalten."],
       ["Jusqu'à quand peut-on s'inscrire sur les listes électorales ?", "Bis wann kann ich mich als Wähler eintragen?", "Spätestens am 55. Tag vor der Wahl, für Gemeindewahlen und Europawahl. Sie beantragen es bei der Gemeinde oder online. Die Eintragung gilt dann auch für die nächsten Wahlen."],
       ["Le vote est-il vraiment obligatoire pour un étranger inscrit ?", "Ist Wählen für eingetragene Ausländer wirklich Pflicht?", "Ja, egal welcher Staatsangehörigkeit. Wer ohne Grund nicht wählt, riskiert 100 bis 250 Euro, und 500 bis 1.000 Euro, wenn es innerhalb von fünf Jahren wieder passiert. Wähler über 75 sind entschuldigt."]]
+  },
+  reclamation: {
+    fichier: "beschwerde", titre: "Eine Rechnung oder Leistung anfechten", seo: "Beschwerde in Luxemburg: Rechnung anfechten, Schlichtung gratis", theme: "In schwierigen Lagen",
+    resume: "Schreiben Sie zuerst dem Unternehmen. Danach kommt die kostenlose Schlichtung, je nach Bereich bei einer anderen Stelle.",
+    corps: [
+      "Ob Telefonrechnung, Energie oder Finanzdienst: Es läuft immer gleich, und es beginnt schriftlich.",
+      { h: "Immer zuerst schreiben" },
+      "Alle Schlichtungsstellen verlangen, dass Sie zuerst das Unternehmen ansprechen. Die Regulierungsbehörde (ILR) und die Versicherungsaufsicht (Commissariat aux assurances) verlangen eine schriftliche Beschwerde ohne oder ohne zufriedenstellende Antwort. Bei der ersten zählt auch eine E-Mail. Ein Anruf hinterlässt keine Spur: Schreiben Sie auch nach einem Telefonat.",
+      { h: "An wen Sie sich dann wenden" },
+      "Für Telekommunikation, Strom, Gas und Post ist das ILR zuständig, kostenlos. Es rät, dem Unternehmen etwa zwei Wochen für die Antwort zu geben.",
+      "Bei Versicherungen bietet das Commissariat aux assurances ein kostenloses Verfahren an, wenn der Versicherer innerhalb von 90 Tagen nicht zufriedenstellend geantwortet hat. Der Antrag muss im Jahr nach der Beschwerde kommen. Für Banken ist die Finanzaufsicht CSSF zuständig.",
+      "Für andere Verbraucherfragen gibt es den nationalen Verbraucherschlichter (Médiateur de la consommation), ebenfalls kostenlos. Legen Sie immer Ihre Beschwerde und eine Antwort des Unternehmens bei."
+    ],
+    aRetenir: ["Ein Anruf ist keine schriftliche Beschwerde.", "Telekom, Strom, Gas und Post: Die Schlichtung des ILR ist kostenlos.", "Versicherung: das Commissariat aux assurances, nach 90 Tagen ohne zufriedenstellende Antwort.", "Für andere Streitfälle: der Médiateur de la consommation."],
+    faq: [["Je ne suis pas d'accord avec une décision de l'administration, que faire ?", "Ich bin mit einer Entscheidung einer Behörde nicht einverstanden: Was tun?", "Schreiben Sie der Stelle, die entschieden hat, mit Gründen und Belegen: kostenlos und ohne Anwalt. Tun Sie es schnell, innerhalb von drei Monaten, um das Recht auf das Verwaltungsgericht zu behalten. Auch der Ombudsman hilft kostenlos, hält diese Frist aber nicht an. Bei Steuern und manchen Genehmigungen gilt eine andere Frist: Lesen Sie das Ende des Briefes."],
+      ["Vers qui se tourner en cas de litige avec un professionnel ?", "An wen wende ich mich bei Streit mit einem Unternehmen?", "Telekom, Strom, Gas und Post: das ILR. Versicherung: das Commissariat aux assurances. Andere Verbraucherfragen: der Médiateur de la consommation. Das ist kostenlos. Schreiben Sie zuerst dem Unternehmen und bewahren Sie eine Kopie auf."]]
+  },
+  assurance_habitation: {
+    fichier: "wohnungsversicherung", titre: "Die Wohnung versichern", seo: "Wohnungsversicherung in Luxemburg: wann nötig, was vergleichen", theme: "Wohnen",
+    resume: "Vor der Schlüsselübergabe verlangt, und besser nach Leistungen als nach Preis zu vergleichen.",
+    corps: [
+      "Den Versicherungsnachweis verlangt man vor der Schlüsselübergabe, der Vermieter genauso wie die Bank beim Kauf. Er gehört zu den Unterlagen bei der Unterschrift, wie die Kaution.",
+      { h: "Was ein Vertrag wirklich deckt" },
+      "Üblich sind Feuer, Wasserschäden, Diebstahl, Glasbruch und Haftpflicht, die Schäden an anderen deckt, auch durch Ihre Kinder. Die Unterschiede liegen meist bei Höchstbeträgen, Selbstbeteiligung und Ausschlüssen.",
+      { h: "Die vier Punkte zum Vergleichen" },
+      "Zuerst die Selbstbeteiligung (franchise), also was Sie bei jedem Schaden selbst zahlen. Dann, ob Ihre Sachen zum Neuwert oder abzüglich Abnutzung ersetzt werden. Prüfen Sie die Grenze für Wertsachen, die oft viel niedriger ist. Und schließlich die Ausschlüsse, wenn die Wohnung lange leer steht.",
+      { h: "Welche Unterlagen Sie vor der Unterschrift verlangen" },
+      "Drei Dokumente beschreiben den Vertrag, das Angebot gehört nicht dazu. Das erste ist das Standard-Informationsblatt, zwei Seiten, in der ganzen EU gleich aufgebaut. Die allgemeinen Bedingungen beschreiben Leistungen, Selbstbeteiligung und Ausschlüsse für alle. Die besonderen Bedingungen gelten für Sie persönlich und gehen bei Widerspruch vor. Verlangen Sie alle drei und lesen Sie zuerst die Ausschlüsse.",
+      { h: "Beim Kauf" },
+      "Die Bank verlangt zusätzlich eine Restschuldversicherung (assurance solde restant dû), die im Todesfall den Kredit zurückzahlt. Sie müssen sie nicht bei der Bank abschließen, die Ihnen Geld leiht: Mehrere Versicherer zu vergleichen spart oft mehrere tausend Euro.",
+      { h: "Kündigen" },
+      "Das Gesetz erlaubt die Kündigung jedes Jahr, dreißig Tage vor Fälligkeit der Prämie. Schicken Sie ein Einschreiben oder geben Sie den Brief gegen Empfangsbestätigung ab."
+    ],
+    aRetenir: ["Der Nachweis wird vor der Schlüsselübergabe verlangt.", "Selbstbeteiligung, Neuwert, Höchstbeträge und Ausschlüsse vergleichen.", "Die allgemeinen Bedingungen verlangen, nicht nur das Angebot."],
+    faq: [["Faut-il une assurance pour louer un logement ?", "Brauche ich als Mieter eine Versicherung?", "In der Praxis ja: Der Eigentümer verlangt den Nachweis, bevor er die Schlüssel gibt. Sie deckt Feuer, Wasser, Diebstahl und Schäden an anderen. Vergleichen Sie, was Sie selbst zahlen und was ausgeschlossen ist, nicht nur den Preis."],
+      ["On m'a volé mon vélo ou mon téléphone, que faire ?", "Mein Fahrrad oder Handy wurde gestohlen: Was tun?", "Erstatten Sie schnell Anzeige, auf MyGuichet oder bei der Polizei. Online geht es, wenn Sie den Dieb nicht kennen und es weder Gewalt noch Verletzte gab. Fügen Sie ein Foto oder die Rechnung bei. Warten Sie für die Versicherung auf die Kopie des Protokolls vom Parquet: Nur dieses Papier akzeptiert sie."]]
+  },
+  assurance_auto: {
+    fichier: "autoversicherung", titre: "Das Auto versichern", seo: "Autoversicherung in Luxemburg: Schadenfreiheit, Unfall, Tempo", theme: "Unterwegs",
+    resume: "Pflicht vor der ersten Fahrt, und die Bescheinigung Ihres alten Versicherers ist Geld wert.",
+    corps: [
+      "Die Haftpflichtversicherung ist für jedes zugelassene Fahrzeug Pflicht, und der Nachweis wird bei der Zulassung verlangt. Schließen Sie sie also vorher ab, nicht danach.",
+      { h: "Die Schadensbescheinigung ist Ihr Recht" },
+      "Am meisten zählt für den Preis Ihre Schadensgeschichte. Das Dokument heißt in Frankreich relevé d'information, in Belgien attestation de sinistralité und in Luxemburg certificat bonus-malus: Es ist dasselbe. Seit der europäischen Richtlinie von 2021 muss Ihr Versicherer es innerhalb von fünfzehn Tagen geben, und es umfasst mindestens die letzten fünf Jahre. Ein Versicherer in einem anderen EU-Staat muss es wie ein eigenes Dokument berücksichtigen.",
+      "Verlangen Sie es vor der Kündigung. Ein luxemburgischer Vertrag ist jedes Jahr kündbar, per Einschreiben oder gegen Empfangsbestätigung, dreißig Tage vor Fälligkeit der Prämie.",
+      { h: "Wenn Sie nie einen eigenen Vertrag hatten" },
+      "Das gilt, wenn Sie das Auto von Angehörigen gefahren sind, ohne im Vertrag zu stehen. Die Bescheinigung gehört dem Versicherungsnehmer und nennt nur die eingetragenen Fahrer: Sie kommen darin nicht vor.",
+      "Sie beginnen dann auf der neutralen Stufe der luxemburgischen Skala, die von -3 bis 22 geht und bei der Stufe 11 dem Grundpreis entspricht. Das blockiert nichts, es zählt nur für den Preis. Zwei Dinge lohnen einen Versuch: eine schriftliche Bestätigung des anderen Versicherers, dass Sie ohne Schaden gefahren sind, die ein luxemburgischer Versicherer annehmen kann, aber nicht muss, und sich als Fahrer in einen Vertrag eintragen zu lassen.",
+      { h: "Worin sich Verträge unterscheiden" },
+      "Über die Pflicht hinaus deckt die Vollkasko (tous risques) auch Schäden am eigenen Auto. Vergleichen Sie Selbstbeteiligung, Pannenhilfe ab der Haustür oder erst ab einer bestimmten Entfernung, Ersatzwagen und Glasbruch. Das steht in den allgemeinen Bedingungen und nicht im Angebot."
+    ],
+    aRetenir: ["Versicherung ist vor der Zulassung Pflicht.", "Die Schadensbescheinigung kommt innerhalb von fünfzehn Tagen: Sie haben ein Recht darauf.", "Ohne eigenen Vertrag beginnen Sie auf der neutralen Stufe, nichts ist blockiert.", "Selbstbeteiligung und Pannenhilfe vergleichen, nicht nur den Preis."],
+    faq: [["J'ai eu un accident de voiture, que faire ?", "Ich hatte einen Autounfall: Was tun?", "Warnweste anziehen, Warnblinker an, Warndreieck aufstellen. Bei Verletzten 112 rufen und sie nicht bewegen. Sonst Fotos machen, die Straße räumen und mit dem anderen Fahrer den Unfallbericht (constat amiable) ausfüllen; weigert er sich, rufen Sie die Polizei unter 113. Informieren Sie schnell Ihren Versicherer. Haben Sie das Auto oder Eigentum anderer beschädigt, müssen Sie es der Polizei melden. Unfall auf dem Arbeitsweg: Informieren Sie auch den Arbeitgeber."],
+      ["Les pneus d'hiver sont-ils obligatoires ?", "Sind Winterreifen Pflicht?", "Ja, sobald Schnee oder Eis liegt, ohne festes Datum, auch für ausländische Autos. Ganzjahresreifen mit M+S reichen. Sie brauchen vier. Sonst kostet es 74 Euro."],
+      ["Quelles sont les limites de vitesse ?", "Welche Tempolimits gelten?", "130 km/h auf der Autobahn, 110 bei Regen, 90 außerorts, 50 innerorts, 30 in 30er-Zonen und Fahrradstraßen, 20 in Begegnungszonen. Ein Schild kann etwas anderes sagen."],
+      ["Combien d'alcool peut-on boire avant de conduire ?", "Wie viel Alkohol ist am Steuer erlaubt?", "Die Grenze liegt bei 0,5 Gramm pro Liter Blut, bei 0,2 für Fahranfänger in der Probezeit. Darüber: mindestens 145 Euro und 2 Punkte. Ab 1,2 Gramm: Gericht, 6 Punkte und bis zu drei Jahre Gefängnis. Am sichersten ist, nichts zu trinken."],
+      ["Comment résilier mon assurance auto ou habitation ?", "Wie kündige ich meine Auto- oder Wohnungsversicherung?", "Einmal im Jahr, zum Jahrestag des Vertrags, per Einschreiben mindestens dreißig Tage vorher. Steht die Frist nicht auf der Prämienrechnung, können Sie noch bis sechzig Tage nach der Fälligkeit kündigen. Beim Auto schließen Sie die neue Versicherung ab, bevor Sie die alte verlassen."]]
+  },
+  quitter: {
+    fichier: "luxemburg-verlassen", titre: "Luxemburg verlassen", seo: "Wegzug aus Luxemburg: Abmeldung, Steuern, Rente und Auto", theme: "Ankommen",
+    resume: "Den Wegzug melden Sie der Gemeinde spätestens am Vortag. Steuer, Auto und Rente begleiten Sie noch lange.",
+    corps: [
+      "Ein Wegzug schließt manche Akten mit einer Unterschrift, andere bleiben ein Jahr oder länger offen, vor allem die Steuer. Die Reihenfolge zählt genauso wie bei der Ankunft.",
+      { h: "Zuerst die Gemeinde, wie bei der Ankunft" },
+      "Melden Sie den Wegzug bei Ihrer Gemeinde, spätestens am Tag davor, am Schalter oder auf MyGuichet. Welche Unterlagen verlangt werden, hängt von der Gemeinde ab. Behalten Sie eine Kopie: Sie brauchen sie, um Verträge zu kündigen und das Ende des Wohnsitzes zu beweisen.",
+      "Bürger von Drittstaaten, die länger als sechs Monate weggehen, müssen auch ihren Aufenthaltstitel zurückgeben, per Post an die Direction générale de l'immigration.",
+      { h: "Die Steuer im Jahr des Wegzugs" },
+      "Gehen Sie während des Jahres, waren Sie nur einen Teil davon ansässig. Die Lohnsteuer wurde berechnet, als blieben Sie zwölf Monate: Sie ist oft zu hoch, und den Unterschied bekommen Sie nur auf Antrag zurück, mit einer Erklärung oder einem Jahresausgleich (décompte annuel). Sie können auch beantragen, besteuert zu werden, als wären Sie das ganze Jahr ansässig gewesen, wenn Sie Ihr volles Jahreseinkommen belegen. Das hilft in manchen Fällen, in anderen nicht.",
+      "Die Frist ist der 31. Dezember des folgenden Jahres. Danach zählt eine freiwillige Erklärung nicht mehr, und das Geld ist verloren. Geben Sie vor dem Wegzug dem Finanzamt Ihre neue Adresse, behalten Sie ein Konto für die Erstattung und bewahren Sie Ihre Lohnbescheinigungen auf. Bekommen Sie weiter Einkommen aus Luxemburg, etwa Miete oder Lohn, bleiben Sie dafür als Nichtansässiger hier steuerpflichtig.",
+      { h: "Sozialversicherung und Rente: nichts geht verloren" },
+      "Die Beitragsjahre in Luxemburg behalten Sie. Die Rente beantragen Sie später bei der Stelle Ihres Wohnlandes, die sich an die luxemburgische Kasse wendet. Für eine luxemburgische Rente müssen Sie mindestens ein Jahr hier gearbeitet haben. Darunter zählen die Monate in den anderen Ländern mit. Bewahren Sie Ihre Matrikelnummer und die letzten Auszüge auf.",
+      "Das Kindergeld hängt davon ab, dass das Kind in Luxemburg wohnt oder ein Elternteil hier arbeitet. Melden Sie den Wegzug sofort der Caisse pour l'avenir des enfants, sonst müssen Sie zu viel Gezahltes zurückgeben.",
+      { h: "Wohnung, Verträge und Auto" },
+      "Kündigen Sie den Mietvertrag mit der vereinbarten Frist, und machen Sie das Übergabeprotokoll am Tag des tatsächlichen Auszugs. Lesen Sie an diesem Tag Strom- und Gaszähler ab: Die Schlussrechnung muss innerhalb von sechs Wochen kommen. Internet, Versicherungen und Abos kündigen Sie schriftlich.",
+      "Die Ausfuhr eines in Luxemburg zugelassenen Autos melden Sie innerhalb von fünf Arbeitstagen, mit beiden Teilen der Zulassungsbescheinigung. Sonst schulden Sie weiter die Autosteuer. Die Ausfuhrbescheinigung verlangt das Land, in dem Sie das Auto anmelden. Verlangen Sie auch Ihre Schadensbescheinigung, bevor Sie die Versicherung beenden."
+    ],
+    aRetenir: ["Wegzug spätestens am Vortag bei der Gemeinde melden, Kopie behalten.", "Die Steuer des Wegzugsjahres wird auf Antrag ausgeglichen, bis 31. Dezember des folgenden Jahres.", "Rentenansprüche bleiben und werden später vom Wohnland aus beantragt."],
+    faq: [["Je pars vivre dans un autre pays, que faire avant de quitter le Luxembourg ?", "Ich ziehe in ein anderes Land: Was muss ich vorher erledigen?", "Melden Sie den Wegzug bei der Gemeinde, spätestens am Vortag. Kündigen Sie Mietvertrag, Strom, Internet und Versicherungen. Geben Sie dem Finanzamt Ihre neue Adresse: Oft bekommen Sie einen Teil der Steuer zurück, wenn Sie es beantragen. Melden Sie die Ausfuhr des Autos innerhalb von fünf Arbeitstagen."],
+      ["Est-ce que je récupère mes impôts si je pars du Luxembourg en cours d'année ?", "Bekomme ich Steuern zurück, wenn ich während des Jahres wegziehe?", "Oft einen Teil, aber nur auf Antrag. Die Lohnsteuer ist berechnet, als blieben Sie das ganze Jahr. Der Ausgleich läuft über eine Erklärung oder einen décompte annuel, bis 31. Dezember des folgenden Jahres."],
+      ["Est-ce que je perds ma retraite luxembourgeoise si je quitte le pays ?", "Verliere ich meine luxemburgische Rente, wenn ich wegziehe?", "Nein, die Beitragszeiten bleiben Ihnen. Sie beantragen die Rente später bei der Stelle Ihres Wohnlandes. Für eine luxemburgische Rente brauchen Sie mindestens ein Jahr Arbeit in Luxemburg; darunter zählen die Monate in den anderen Ländern."]]
+  },
+  papiers: {
+    fichier: "ausweis-und-pass", titre: "Personalausweis, Pass und verlorene Papiere", seo: "Papiere verloren in Luxemburg: was tun, Kosten und Fristen", theme: "Ankommen",
+    resume: "Wo Sie sie beantragen, was es kostet, und was bei Verlust oder Diebstahl sofort zu tun ist.",
+    corps: [
+      "Luxemburg stellt Ausweis und Pass für die eigenen Staatsangehörigen aus. Haben Sie eine andere Staatsangehörigkeit, erneuert das Konsulat oder die Botschaft Ihres Landes die Papiere, auch wenn Sie hier wohnen.",
+      { h: "Der luxemburgische Personalausweis" },
+      "Er ist ab 15 Jahren Pflicht für Luxemburger, die im Land wohnen. Sie beantragen ihn persönlich bei der Gemeinde, am Empfang von Guichet.lu, 33 avenue de la Gare in Luxemburg-Stadt, oder im Bus von Guichet. Rechnen Sie mit 10 Arbeitstagen, im Eilverfahren mit 3 Tagen.",
+      { h: "Der luxemburgische Pass" },
+      "Sie beantragen ihn bei der Gemeinde, er kostet 50 Euro für Erwachsene und gilt 10 Jahre. Es dauert 7 Arbeitstage, in dringenden Fällen 3 Tage für 150 Euro. Jedes Kind hat seinen eigenen Pass. Manche Länder verlangen noch sechs Monate Gültigkeit.",
+      { h: "Verlorene oder gestohlene Papiere" },
+      "Melden Sie Verlust oder Diebstahl der Polizei, auf der Wache oder auf MyGuichet. Sie bekommen eine Bescheinigung, die Sie für neue Papiere brauchen. Informieren Sie auch Ihre Gemeinde. Bei einem luxemburgischen Ausweis informieren Sie Guichet.lu, das ihn sperrt: Sie haben 7 Arbeitstage, um ihn zu finden, bevor er endgültig ungültig wird.",
+      "Waren auch Ihre Bankkarten im Portemonnaie, rufen Sie zuerst Ihre Bank an und lassen Sie sie sperren."
+    ],
+    aRetenir: ["Papiere verloren: Polizei, dann Gemeinde, dann neuer Antrag.", "Ausländer erneuern ihre Papiere beim Konsulat.", "Ein Kind hat seinen eigenen Pass."],
+    faq: [["J'ai perdu mon portefeuille ou mes papiers, que faire ?", "Ich habe mein Portemonnaie oder meine Papiere verloren: Was tun?", "Rufen Sie zuerst Ihre Bank an, um die Karten zu sperren. Melden Sie dann Verlust oder Diebstahl der Polizei, auf der Wache oder auf MyGuichet: Mit der Bescheinigung beantragen Sie neue Papiere. Informieren Sie auch die Gemeinde. Einen neuen Ausweis oder Pass bekommen Sie bei Ihrem Konsulat."],
+      ["Comment obtenir un extrait de casier judiciaire ?", "Wie bekomme ich ein Führungszeugnis?", "Kostenlos: auf MyGuichet, per E-Mail, per Post oder vor Ort. Üblich ist Bulletin Nr. 3. Nr. 5 ist für die Arbeit mit Kindern. Sind Sie nicht Luxemburger, zeigt der Auszug nur Verurteilungen in Luxemburg: Man kann auch den aus Ihrem Land verlangen."],
+      ["Où faire traduire un document officiel ?", "Wo lasse ich ein amtliches Dokument übersetzen?", "Bei einem vereidigten Übersetzer: Behörden akzeptieren meist nur solche. Das Justizministerium veröffentlicht ihre Namen nach Sprachen. Fragen Sie mehrere nach dem Preis. Prüfen Sie vorher, ob es nötig ist: Dokumente auf Französisch, Deutsch oder Englisch werden oft so angenommen."]]
   }
 };

@@ -810,5 +810,103 @@ module.exports = {
     faq: [["Je suis étranger, est-ce que je peux voter au Luxembourg ?", "Sono straniero: posso votare in Lussemburgo?", "Alle comunali sì, qualunque sia la nazionalità e senza durata minima di residenza. Alle europee sì, se è cittadino di un altro Stato dell'Unione. Le legislative sono riservate ai lussemburghesi."],
       ["Jusqu'à quand peut-on s'inscrire sur les listes électorales ?", "Fino a quando ci si può iscrivere per votare?", "Al più tardi 55 giorni prima del voto, per le comunali e per le europee. Si chiede al comune o online. L'iscrizione vale poi per le elezioni seguenti."],
       ["Le vote est-il vraiment obligatoire pour un étranger inscrit ?", "Il voto è davvero obbligatorio per uno straniero iscritto?", "Sì, qualunque sia la nazionalità. Non votare senza motivo può costare da 100 a 250 euro, e da 500 a 1.000 euro se succede di nuovo entro cinque anni. Chi ha più di 75 anni è scusato."]]
+  },
+  reclamation: {
+    fichier: "reclami", titre: "Contestare una fattura o un servizio", seo: "Reclami in Lussemburgo: contestare una fattura, mediazione gratis", theme: "In caso di difficoltà",
+    resume: "Scriva prima all'impresa. La mediazione, gratuita, viene dopo, e l'ente dipende dal settore.",
+    corps: [
+      "Che si tratti di una fattura del telefono, dell'energia o di un servizio finanziario, funziona sempre allo stesso modo, e comincia per iscritto.",
+      { h: "Prima scrivere, sempre" },
+      "Tutti gli enti di mediazione chiedono di contattare prima l'impresa. L'autorità di regolazione (ILR) e quella delle assicurazioni (Commissariat aux assurances) esigono un reclamo scritto, rimasto senza risposta o con una risposta insoddisfacente. Per la prima vale anche un'e-mail. Una telefonata non lascia traccia: scriva anche dopo una chiamata.",
+      { h: "A chi rivolgersi dopo" },
+      "Per telecomunicazioni, elettricità, gas e posta, la mediazione è dell'ILR ed è gratuita. Consiglia di lasciare circa due settimane all'impresa per rispondere.",
+      "Per un'assicurazione, il Commissariat aux assurances offre una procedura gratuita se l'assicuratore non ha dato una risposta soddisfacente entro 90 giorni. La domanda si fa entro un anno dal reclamo. Per una banca, l'ente è la CSSF.",
+      "Per le altre liti di consumo c'è il servizio nazionale del mediatore del consumo (Médiateur de la consommation), anch'esso gratuito. Alleghi sempre il reclamo e l'eventuale risposta."
+    ],
+    aRetenir: ["Una telefonata non vale come reclamo scritto.", "Telecomunicazioni, elettricità, gas e posta: la mediazione dell'ILR è gratuita.", "Assicurazioni: il Commissariat aux assurances, dopo 90 giorni senza risposta soddisfacente.", "Per le altre liti, il Médiateur de la consommation."],
+    faq: [["Je ne suis pas d'accord avec une décision de l'administration, que faire ?", "Non sono d'accordo con una decisione di un ufficio pubblico: cosa fare?", "Scriva all'ufficio che ha deciso, con le Sue ragioni e le prove: è gratuito e senza avvocato. Lo faccia presto, entro tre mesi, per conservare il diritto di andare al tribunale amministrativo. Anche l'Ombudsman aiuta gratis, ma chiamarlo non ferma questo termine. Per le tasse e certe autorizzazioni il termine è diverso: legga la fine della lettera."],
+      ["Vers qui se tourner en cas de litige avec un professionnel ?", "A chi rivolgersi in caso di lite con un'impresa?", "Telecomunicazioni, elettricità, gas e posta: l'ILR. Un'assicurazione: il Commissariat aux assurances. Altre liti di consumo: il Médiateur de la consommation. È gratuito. Scriva prima all'impresa e conservi una copia."]]
+  },
+  assurance_habitation: {
+    fichier: "assicurazione-casa", titre: "Assicurare la casa", seo: "Assicurazione casa in Lussemburgo: quando farla, cosa confrontare", theme: "Casa",
+    resume: "Richiesta prima della consegna delle chiavi, e da confrontare sulle garanzie più che sul prezzo.",
+    corps: [
+      "Il certificato di assicurazione è chiesto prima della consegna delle chiavi, da un proprietario come da una banca in caso di acquisto. Fa parte dei documenti della firma, come la cauzione.",
+      { h: "Cosa copre davvero un contratto" },
+      "La base abituale unisce incendio, danni d'acqua, furto, rottura di vetri e responsabilità civile, che copre i danni causati ad altri, anche dai figli. Le differenze sono soprattutto nei massimali, nelle franchigie e nelle esclusioni.",
+      { h: "I quattro punti da confrontare" },
+      "Guardi prima la franchigia, cioè la parte a Suo carico per ogni danno. Poi se i beni sono pagati al valore a nuovo o tolta l'usura. Verifichi il massimale per gli oggetti di valore, spesso molto più basso. Infine le esclusioni quando la casa resta vuota a lungo.",
+      { h: "I documenti da chiedere prima di firmare" },
+      "Tre documenti descrivono il contratto, e il preventivo non è tra questi. Il primo è il documento informativo standard, due pagine con lo stesso formato in tutta l'Unione. Le condizioni generali descrivono garanzie, franchigie ed esclusioni per tutti. Le condizioni particolari dicono ciò che riguarda Lei, e prevalgono in caso di differenza. Li chieda tutti e tre e legga prima le esclusioni.",
+      { h: "Se compra" },
+      "La banca chiederà anche un'assicurazione sul debito residuo (assurance solde restant dû), che rimborsa il prestito in caso di morte. Non è obbligato a farla presso la banca che presta: confrontare più assicuratori fa spesso risparmiare diverse migliaia di euro.",
+      { h: "Disdire" },
+      "La legge permette di disdire il contratto ogni anno, con trenta giorni di preavviso prima della scadenza del premio. Mandi una raccomandata, o consegni la lettera contro ricevuta."
+    ],
+    aRetenir: ["Il certificato è chiesto prima della consegna delle chiavi.", "Confrontare franchigie, valore a nuovo, massimali ed esclusioni.", "Chiedere le condizioni generali, non solo il preventivo."],
+    faq: [["Faut-il une assurance pour louer un logement ?", "Serve un'assicurazione per affittare una casa?", "In pratica sì: il proprietario chiede il certificato prima di dare le chiavi. Copre incendio, acqua, furto e danni causati ad altri. Confronti ciò che resta a Suo carico e ciò che è escluso, non solo il prezzo."],
+      ["On m'a volé mon vélo ou mon téléphone, que faire ?", "Mi hanno rubato la bicicletta o il telefono: cosa fare?", "Faccia presto denuncia, su MyGuichet o in un commissariato. Online è possibile se non conosce il ladro e se non ci sono stati violenza né feriti. Alleghi una foto o la fattura. Per l'assicurazione aspetti la copia del verbale mandata dal Parquet: è l'unico documento che accetta."]]
+  },
+  assurance_auto: {
+    fichier: "assicurazione-auto", titre: "Assicurare l'auto", seo: "Assicurazione auto in Lussemburgo: bonus, incidente, velocità", theme: "Spostarsi",
+    resume: "Obbligatoria prima di guidare, e lo storico del vecchio assicuratore vale denaro.",
+    corps: [
+      "L'assicurazione di responsabilità civile è obbligatoria per ogni veicolo immatricolato, e il certificato è chiesto all'immatricolazione. Si fa quindi prima, non dopo.",
+      { h: "Lo storico dei sinistri è un diritto" },
+      "Ciò che pesa di più sul prezzo è il Suo storico. Il documento si chiama relevé d'information in Francia, attestation de sinistralité in Belgio e certificat bonus-malus in Lussemburgo: è lo stesso. Dalla direttiva europea del 2021, il Suo assicuratore deve darglielo entro quindici giorni, e copre almeno gli ultimi cinque anni. Un assicuratore di un altro Stato dell'Unione deve tenerne conto come di un documento nazionale.",
+      "Lo chieda prima di disdire. Un contratto lussemburghese si disdice ogni anno, per raccomandata o contro ricevuta, trenta giorni prima della scadenza del premio.",
+      { h: "Se non ha mai avuto un contratto a Suo nome" },
+      "È il caso di chi guidava l'auto di un familiare senza essere iscritto nel contratto. Lo storico è del titolare e nomina solo i conducenti iscritti: quello del Suo familiare non parla di Lei.",
+      "Comincia allora dal grado neutro della scala lussemburghese, che va da -3 a 22 e dove il grado 11 è il prezzo di base. Non blocca nulla: conta solo per il prezzo. Può chiedere all'assicuratore del familiare una dichiarazione scritta che guidava senza sinistri, che un assicuratore lussemburghese è libero di accettare o no, e farsi iscrivere come conducente in un contratto.",
+      { h: "Cosa distingue i contratti" },
+      "Oltre alla responsabilità civile obbligatoria, la copertura completa (tous risques) paga anche i danni alla propria auto. Confronti la franchigia, l'assistenza da casa o solo da una certa distanza, l'auto sostitutiva e la rottura dei vetri. Tutto ciò è nelle condizioni generali, non nel preventivo."
+    ],
+    aRetenir: ["Assicurazione obbligatoria prima dell'immatricolazione.", "Lo storico va dato entro quindici giorni: è un diritto.", "Senza contratto a Suo nome si parte dal grado neutro, e nulla è bloccato.", "Confrontare franchigia e assistenza, non solo il prezzo."],
+    faq: [["J'ai eu un accident de voiture, que faire ?", "Ho avuto un incidente in auto: cosa fare?", "Indossi il giubbotto, accenda le quattro frecce e metta il triangolo. Se c'è un ferito chiami il 112, senza spostarlo. Altrimenti scatti foto, liberi la strada e compili la constatazione amichevole (constat amiable) con l'altro conducente; se rifiuta, chiami la polizia al 113. Avvisi presto l'assicuratore. Se ha danneggiato l'auto o i beni di qualcuno, deve dichiararlo alla polizia. Incidente nel tragitto di lavoro: avvisi anche il datore di lavoro."],
+      ["Les pneus d'hiver sont-ils obligatoires ?", "Le gomme invernali sono obbligatorie?", "Sì, appena c'è neve o ghiaccio, senza data fissa, anche per un'auto straniera. Vanno bene le quattro stagioni con la sigla M+S. Ne servono quattro. Altrimenti la multa è di 74 euro."],
+      ["Quelles sont les limites de vitesse ?", "Quali sono i limiti di velocità?", "130 km/h in autostrada, 110 con la pioggia, 90 fuori dai centri abitati, 50 dentro, 30 nelle zone 30 e nelle strade ciclabili, 20 nelle zone d'incontro. Un cartello può dire altro."],
+      ["Combien d'alcool peut-on boire avant de conduire ?", "Quanto alcol si può bere prima di guidare?", "Il limite è di 0,5 grammi per litro di sangue, e di 0,2 per un neopatentato nel periodo di prova. Oltre: almeno 145 euro e 2 punti. Da 1,2 grammi: tribunale, 6 punti e fino a tre anni di carcere. Il più sicuro è non bere."],
+      ["Comment résilier mon assurance auto ou habitation ?", "Come disdire l'assicurazione dell'auto o della casa?", "Una volta all'anno, all'anniversario del contratto, con una raccomandata spedita almeno trenta giorni prima. Se l'avviso del premio non indica la data limite, può ancora disdire fino a sessanta giorni dopo la scadenza. Per l'auto, faccia la nuova assicurazione prima di lasciare la vecchia."]]
+  },
+  quitter: {
+    fichier: "lasciare-il-lussemburgo", titre: "Lasciare il Lussemburgo", seo: "Lasciare il Lussemburgo: comune, tasse, pensione e auto", theme: "Ambientarsi",
+    resume: "La partenza si dichiara al comune al più tardi il giorno prima. Tasse, auto e pensione La seguono ancora a lungo.",
+    corps: [
+      "Lasciare il Paese chiude alcune pratiche con una firma, ma ne lascia altre aperte per un anno o più, soprattutto le tasse. L'ordine conta quanto all'arrivo.",
+      { h: "Prima il comune, come all'arrivo" },
+      "Dichiari la partenza al Suo comune, al più tardi il giorno prima, allo sportello o su MyGuichet. I documenti richiesti cambiano da un comune all'altro. Conservi una copia: servirà per disdire contratti e provare la data di fine residenza.",
+      "Un cittadino di un Paese fuori dall'Unione che parte per più di sei mesi deve anche restituire il permesso di soggiorno, spedendolo alla Direction générale de l'immigration.",
+      { h: "Le tasse dell'anno di partenza" },
+      "Se parte durante l'anno, è stato residente solo una parte. La trattenuta sullo stipendio è calcolata come se restasse dodici mesi: è spesso troppo alta, e la differenza torna solo se la chiede, con una dichiarazione o un conguaglio annuale (décompte annuel). Può anche chiedere di essere tassato come se fosse stato residente tutto l'anno, provando il reddito completo, il che conviene in certi casi e in altri no.",
+      "La scadenza è il 31 dicembre dell'anno seguente. Dopo, una dichiarazione che non era obbligatoria non conta più, e il denaro è perso. Prima di partire dia il nuovo indirizzo all'ufficio delle imposte, tenga un conto che possa ricevere un rimborso, e conservi i certificati di stipendio. Se continua a ricevere redditi dal Lussemburgo, un affitto o uno stipendio per esempio, resta contribuente qui come non residente per quei redditi.",
+      { h: "Sicurezza sociale e pensione: nulla è perso" },
+      "Gli anni di contributi in Lussemburgo restano Suoi. A suo tempo chiederà la pensione all'ente del Paese in cui vive, che contatta la cassa lussemburghese. Bisogna aver lavorato almeno un anno in Lussemburgo per avere una pensione lussemburghese. Sotto, i mesi contano negli altri Paesi. Conservi la matricola e gli ultimi estratti.",
+      "Gli assegni familiari dipendono dal fatto che il figlio viva in Lussemburgo o che un genitore ci lavori. Avvisi subito la Caisse pour l'avenir des enfants, altrimenti dovrà restituire quanto ricevuto in più.",
+      { h: "Casa, contratti e auto" },
+      "Disdica l'affitto con il preavviso previsto e faccia il verbale di uscita il giorno in cui lascia davvero la casa. Quel giorno legga i contatori di luce e gas: il conto finale deve arrivare entro sei settimane. Internet, assicurazioni e abbonamenti si disdicono per iscritto.",
+      "L'esportazione di un'auto immatricolata in Lussemburgo va dichiarata entro cinque giorni lavorativi, con le due parti del certificato di immatricolazione. Altrimenti continua a dovere la tassa sull'auto. Il certificato di esportazione è il documento che chiederà l'altro Paese. Chieda anche lo storico al Suo assicuratore prima di chiudere il contratto."
+    ],
+    aRetenir: ["Dichiarare la partenza al comune al più tardi il giorno prima, e conservare una copia.", "Le tasse dell'anno di partenza si regolano su domanda, entro il 31 dicembre dell'anno seguente.", "I diritti alla pensione restano e si chiedono più tardi dal Paese di residenza."],
+    faq: [["Je pars vivre dans un autre pays, que faire avant de quitter le Luxembourg ?", "Vado a vivere in un altro Paese: cosa fare prima di partire?", "Dichiari la partenza al comune, al più tardi il giorno prima. Disdica l'affitto, la luce, internet e le assicurazioni. Dia il nuovo indirizzo all'ufficio delle imposte: una parte delle tasse spesso torna, se la chiede. Dichiari l'esportazione dell'auto entro cinque giorni lavorativi."],
+      ["Est-ce que je récupère mes impôts si je pars du Luxembourg en cours d'année ?", "Recupero le tasse se parto durante l'anno?", "Spesso in parte, ma solo se lo chiede. La trattenuta è calcolata come se restasse tutto l'anno. Il conguaglio passa da una dichiarazione o da un décompte annuel, entro il 31 dicembre dell'anno seguente."],
+      ["Est-ce que je perds ma retraite luxembourgeoise si je quitte le pays ?", "Perdo la pensione lussemburghese se lascio il Paese?", "No, i periodi di contributi restano Suoi. La pensione si chiede a suo tempo all'ente del Paese in cui vive. Serve almeno un anno di lavoro in Lussemburgo per una pensione lussemburghese; sotto, i mesi contano negli altri Paesi."]]
+  },
+  papiers: {
+    fichier: "documenti-di-identita", titre: "Carta d'identità, passaporto e documenti persi", seo: "Documenti persi in Lussemburgo: cosa fare, costi e tempi", theme: "Ambientarsi",
+    resume: "Dove chiederli, quanto costano, e cosa fare subito in caso di perdita o furto.",
+    corps: [
+      "Il Lussemburgo rilascia carta d'identità e passaporto ai propri cittadini. Se ha un'altra nazionalità, è il consolato o l'ambasciata del Suo Paese a rinnovare i documenti, anche se vive qui.",
+      { h: "La carta d'identità lussemburghese" },
+      "È obbligatoria dai 15 anni per un lussemburghese che vive nel Paese. Si chiede di persona al comune, all'accoglienza di Guichet.lu, 33 avenue de la Gare a Lussemburgo, o sul suo autobus itinerante. Calcoli 10 giorni lavorativi, o 3 giorni con la procedura rapida.",
+      { h: "Il passaporto lussemburghese" },
+      "Si chiede al comune, costa 50 euro per un adulto e vale 10 anni. Ci vogliono 7 giorni lavorativi, o 3 giorni in urgenza, per 150 euro. Ogni bambino ha il suo passaporto. Certi Paesi esigono ancora sei mesi di validità.",
+      { h: "Documenti persi o rubati" },
+      "Dichiari la perdita o il furto alla polizia, in un commissariato o su MyGuichet. Riceve un certificato, necessario per rifare i documenti. Avvisi anche il comune. Con una carta lussemburghese, avvisi Guichet.lu, che la sospende: ha 7 giorni lavorativi per ritrovarla prima che sia annullata.",
+      "Se nel portafoglio c'erano anche le carte bancarie, chiami prima la banca per bloccarle."
+    ],
+    aRetenir: ["Documenti persi: polizia, poi comune, poi nuova domanda.", "Gli stranieri rinnovano i documenti al loro consolato.", "Un bambino ha il suo passaporto."],
+    faq: [["J'ai perdu mon portefeuille ou mes papiers, que faire ?", "Ho perso il portafoglio o i documenti: cosa fare?", "Chiami prima la banca per bloccare le carte. Poi dichiari la perdita o il furto alla polizia, in commissariato o su MyGuichet: il certificato serve per rifare i documenti. Avvisi anche il comune. Per una nuova carta o un passaporto, si rivolga al Suo consolato."],
+      ["Comment obtenir un extrait de casier judiciaire ?", "Come ottenere un certificato penale?", "È gratuito: su MyGuichet, per e-mail, per posta o sul posto. Il bollettino n. 3 è il più comune. Il n. 5 serve per lavorare con i bambini. Se non è lussemburghese, mostra solo le condanne in Lussemburgo: possono chiederLe anche quello del Suo Paese."],
+      ["Où faire traduire un document officiel ?", "Dove far tradurre un documento ufficiale?", "Da un traduttore giurato: gli uffici di solito accettano solo quelli. Il Ministero della Giustizia pubblica i nomi, lingua per lingua. Chieda il prezzo a più di uno. Prima di pagare, verifichi se serve: un documento in francese, tedesco o inglese è spesso accettato così com'è."]]
   }
 };
