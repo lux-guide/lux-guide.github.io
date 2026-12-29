@@ -25,7 +25,7 @@ function existant(f) { try { return lire(f); } catch (e) { return ""; } }
 var w = {}; w.window = w;
 var ctx = vm.createContext({ window: w, document: { getElementById: function () { return null; }, addEventListener: function () {} } });
 ["app/fiches/vehicule.js", "app/kb.js", "app/guide.js", "app/bareme.js", "app/simulateur.js", "app/avantages.js",
-  "app/lettres.js", "app/echeances.js", "app/loyer.js", "cartes/communes_kb.js", "cartes/trajets_kb.js", "app/trajets.js"].forEach(function (f) { vm.runInContext(lire(f), ctx, { filename: f }); });
+  "app/lettres.js", "app/echeances.js", "app/loyer.js", "prevoyance/app/prevoyance.js", "cartes/communes_kb.js", "cartes/trajets_kb.js", "app/trajets.js"].forEach(function (f) { vm.runInContext(lire(f), ctx, { filename: f }); });
 var KB = w.KB;
 
 // ---------- Les traductions ----------
@@ -78,8 +78,8 @@ function versions(id) {
   LANGUES.forEach(function (l) { if (TRAD[l][id]) o[l] = l + "/" + TRAD[l][id].fichier + ".html"; });
   return Object.keys(o).length > 1 ? o : null;
 }
-var OUTILS_LANGUES = require("./outils_langues.js"), LETTRES_LANGUES = require("./lettres_langues.js"), ECHEANCES_LANGUES = require("./echeances_langues.js"), LOYER_LANGUES = require("./loyer_langues.js"), FRONTALIERS_LANGUES = require("./frontaliers_langues.js"), FRONTALIERS = require("./frontaliers.js"), ACTE_LANGUES = require("./acte_langues.js");
-LANGUES.forEach(function (l) { OUTILS_LANGUES[l].lettres = LETTRES_LANGUES[l].ui; OUTILS_LANGUES[l].echeances = ECHEANCES_LANGUES[l].ui; OUTILS_LANGUES[l].loyer = LOYER_LANGUES[l].ui; OUTILS_LANGUES[l].frontaliers = FRONTALIERS_LANGUES[l].ui; OUTILS_LANGUES[l].acte = ACTE_LANGUES.ui[l]; });
+var OUTILS_LANGUES = require("./outils_langues.js"), LETTRES_LANGUES = require("./lettres_langues.js"), ECHEANCES_LANGUES = require("./echeances_langues.js"), LOYER_LANGUES = require("./loyer_langues.js"), FRONTALIERS_LANGUES = require("./frontaliers_langues.js"), FRONTALIERS = require("./frontaliers.js"), ACTE_LANGUES = require("./acte_langues.js"), EPARGNE_LANGUES = require("./epargne_langues.js");
+LANGUES.forEach(function (l) { OUTILS_LANGUES[l].lettres = LETTRES_LANGUES[l].ui; OUTILS_LANGUES[l].echeances = ECHEANCES_LANGUES[l].ui; OUTILS_LANGUES[l].loyer = LOYER_LANGUES[l].ui; OUTILS_LANGUES[l].frontaliers = FRONTALIERS_LANGUES[l].ui; OUTILS_LANGUES[l].acte = ACTE_LANGUES.ui[l]; OUTILS_LANGUES[l].epargne = EPARGNE_LANGUES[l].ui; });
 // Les lettres ont une empreinte à elles seules : ce qui se lit autour, et la lettre à trous.
 function empreinteLettres() { return court(w.LETTRES.liste.map(function (x) { return [x.titre, x.court, x.quand, x.a, x.regles, x.envoi, x.champs, w.LETTRES.papier(x, {}), String(x.delai)]; })); }
 function empreinteEcheances() { return court([w.ECHEANCES.evenements, w.ECHEANCES.regles.map(function (r) { return [r.id, r.e, r.si, String(r.t), r.quand, r.n, String(r.d || r.an)]; })]); }
@@ -98,7 +98,7 @@ if (process.argv.indexOf("--relu-lettres") !== -1) {
   console.log("Lettres relues dans les autres langues."); process.exit(0);
 }
 function versionsOutil(quoi) {
-  var o = { fr: { salaire: "salaire-net/", communes: "communes/loyers-et-trajets.html", questions: "questions/", lettres: "lettres/", echeances: "echeances/", loyer: "loyer-maximal/", frontaliers: "frontaliers/", acte: "immatriculation/" }[quoi] };
+  var o = { fr: { salaire: "salaire-net/", communes: "communes/loyers-et-trajets.html", questions: "questions/", lettres: "lettres/", echeances: "echeances/", loyer: "loyer-maximal/", frontaliers: "frontaliers/", acte: "immatriculation/", epargne: "prevoyance/" }[quoi] };
   LANGUES.forEach(function (l) { o[l] = l + "/" + OUTILS_LANGUES[l][quoi].fichier + ".html"; });
   return o;
 }
@@ -468,7 +468,7 @@ function outilsDe(l) {
     var n = LG[l].liens[i], o = [O.salaire, O.communes][i];
     return { u: o ? o.fichier + ".html" : u, la: o ? "" : ' hreflang="fr"', t: n[0] + (o ? "" : " (" + LG[l].source.fr + ")"), d: n[1] };
   });
-  return x.slice(0, 2).concat(["lettres", "echeances", "loyer", "frontaliers", "acte"].map(function (q) { return { u: O[q].fichier + ".html", la: "", t: O[q].h1, d: O[q].court }; }), x.slice(2));
+  return x.slice(0, 2).concat(["lettres", "echeances", "loyer", "frontaliers", "epargne", "acte"].map(function (q) { return { u: O[q].fichier + ".html", la: "", t: O[q].h1, d: O[q].court }; }), x.slice(2));
 }
 // À côté d'une fiche, les noms suffisent : les descriptions sont sur le sommaire.
 function outilsTrad(l) { return "<h2>" + LG[l].outils + "</h2>" + outilsDe(l).map(function (o) { return '<a href="' + o.u + '"' + o.la + ">" + o.t + "</a>"; }).join("\n"); }
@@ -621,7 +621,8 @@ function outilsGuide(l) {
     { f: O.echeances.fichier, t: O.echeances.h1, m: O.echeances.mots, r: O.echeances.chapo, k: ["commune", "voiture", "conge", "declarer", "chomage"].map(function (i) { var r = ECHEANCES_LANGUES[l].r[i]; return r[0] + ": " + r[1]; }), c: [], q: [[O.echeances.question, O.echeances.chapo]] },
     { f: O.loyer.fichier, t: O.loyer.h1, m: O.loyer.mots, r: O.loyer.chapo, k: LOYER_LANGUES[l].x.regles.slice(0, 1).concat(LOYER_LANGUES[l].x.exemple).map(function (t) { return t.replace(/<[^>]+>/g, ""); }), c: [], q: [[O.loyer.question, O.loyer.chapo]] },
     { f: O.frontaliers.fichier, t: O.frontaliers.h1, m: O.frontaliers.mots, r: FRONTALIERS_LANGUES[l].s.essentiel[1][1].replace(/<[^>]+>/g, ""), k: [FRONTALIERS_LANGUES[l].s.teletravail[1]], c: [], q: [[O.frontaliers.question, FRONTALIERS_LANGUES[l].s.essentiel[1][1].replace(/<[^>]+>/g, "")]] },
-    { f: O.acte.fichier, t: O.acte.h1, m: O.acte.mots, r: O.acte.chapo, k: O.acte.p.slice(0, 2), c: [], q: [[O.acte.question, O.acte.chapo]] }]);
+    { f: O.acte.fichier, t: O.acte.h1, m: O.acte.mots, r: O.acte.chapo, k: O.acte.p.slice(0, 2), c: [], q: [[O.acte.question, O.acte.chapo]] },
+    { f: O.epargne.fichier, t: O.epargne.h1, m: O.epargne.mots, r: O.epargne.chapo, k: [O.epargne.desc], c: [], q: [[O.epargne.question, O.epargne.desc]].concat(EPARGNE_LANGUES[l].qr) }]);
 }
 function guideTrad(l) {
   var T = TRAD[l];
@@ -807,7 +808,7 @@ function pageLoyer() {
     '<h2>Sources</h2><p>' + [[L + "fr/locataire/bail-loyer.html", "Ministère du Logement, bail à loyer et calculatrice officielle"], [L + "dam-assets/documents/legislation/lois/bl-loi-modifiee-du-21-09-2006.pdf", "Loi modifiée du 21 septembre 2006, article 3"], [L + "dam-assets/documents/publications/bail/Brochure-capital-investi-Calcul-du-plafond-legal-du-loyer.pdf", "Brochure, comment déterminer le capital investi"]].map(function (s) { return lien(s[0], s[1]); }).join("<br>") + '</p><p class="hint">Pages lues le 27 décembre 2026.</p>' +
     '<p><a href="../fiches/bail.html">Fiche : louer un logement</a></p></div>\n</main>\n<script src="../app/loyer.js?v=2"></script>\n';
   return { fichier: "loyer-maximal/index.html", corps: corps, rendre: function () {
-    return tete({ titre: "Loyer maximal au Luxembourg : calculer le plafond légal de 5 %", desc: desc, url: SITE + "loyer-maximal/", type: "website", css: "loyer.css?v=1", langues: versionsOutil("loyer"), ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Loyer maximal", "loyer-maximal/"]])] } }) + corps + PIED;
+    return tete({ titre: "Loyer maximal au Luxembourg : calculer le plafond légal de 5 %", desc: desc, url: SITE + "loyer-maximal/", type: "website", css: "loyer.css?v=2", langues: versionsOutil("loyer"), ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Loyer maximal", "loyer-maximal/"]])] } }) + corps + PIED;
   } };
 }
 
@@ -826,7 +827,7 @@ function loyerTrad(l) {
     '<p class="hint">' + U.garde + ' <button type="button" class="lm-vider">' + U.effacer + '</button></p></form><section class="lm-res" aria-label="' + esc(U.resultat) + '" aria-live="polite"></section></div>\n' + texteLoyer(U, x) +
     "<h2>" + U.sources + "</h2><p>" + [[G + "fr/locataire/bail-loyer.html", "Ministère du Logement, bail à loyer et calculatrice officielle"], [G + "dam-assets/documents/legislation/lois/bl-loi-modifiee-du-21-09-2006.pdf", "Loi modifiée du 21 septembre 2006, article 3"], [G + "dam-assets/documents/publications/bail/Brochure-capital-investi-Calcul-du-plafond-legal-du-loyer.pdf", "Brochure, comment déterminer le capital investi"]].map(function (s) { return lien(s[0], s[1] + " (" + fr + ")").replace("<a ", '<a hreflang="fr" '); }).join("<br>") +
     '</p><p><a href="' + f.fichier + '.html">' + U.guide + ": " + esc(f.titre) + '</a></p></div>\n</main>\n<script type="application/json" id="lm-l">' + JSON.stringify({ T: X.T, lettre: LETTRES_LANGUES[l].ui.fichier + ".html#contester-loyer" }).replace(/</g, "\\u003c") + '</script>\n<script src="../app/loyer.js?v=2"></script>\n';
-  return pageOutil(l, "loyer", U.titre, U.desc, corps, "../loyer-maximal/loyer.css?v=1");
+  return pageOutil(l, "loyer", U.titre, U.desc, corps, "../loyer-maximal/loyer.css?v=2");
 }
 
 // ---------- Les lois ----------
@@ -990,6 +991,32 @@ function acteTrad(l) {
   var corps = debutOutil(l, U.h1, "../immatriculation/").replace('class="fp"', 'class="fp doc"') + '<div class="doc-outils"><p class="chapo">' + U.chapo + '</p><div class="doc-actions"><button type="button" class="btn" id="imprimer">' + U.imprimer + '</button><button type="button" class="btn ghost" id="vider">' + U.vider + '</button></div><p class="doc-note">' + U.garde + "</p></div>\n" +
     feuille.replace('class="feuille"', 'class="feuille deux" lang="fr"') + '\n<div class="doc-aide"><h2>' + U.pourquoi + "</h2>" + U.p.map(function (x) { return "<p>" + x + "</p>"; }).join("") + '<p><a href="' + f.fichier + '.html">' + U.guide + ": " + esc(f.titre) + '</a></p></div>\n</main>\n<script src="../immatriculation/page.js?v=1"></script>\n';
   return pageOutil(l, "acte", U.titre, U.desc, corps, "../immatriculation/document.css?v=2");
+}
+
+// ---------- Épargne et retraite, dans les autres langues ----------
+// Une page à part : la française (prevoyance/) est une application, celle-ci tient en un
+// calcul et trois paragraphes. Les plafonds sont écrits dans le texte : si la table change,
+// on s'arrête ici pour relire les cinq langues, puis on corrige EPARGNE_TABLE.
+var EPARGNE_TABLE = "4500,3200,65,10,60,75|4500,672,672,1344,1200,6000";
+function epargneTrad(l) {
+  var X = EPARGNE_LANGUES[l], U = X.ui, R = EPARGNE_LANGUES.en, P = w.PREVOYANCE.table, p = P.prevoyance, fr = LG[l].source.fr, f = TRAD[l].conseil_fiscal;
+  var table = [p.plafond, p.plafondPrecedent, p.ageMaxSouscription, p.dureeMinimaleAns, p.sortieMin, p.sortieMax].join() + "|" + P.leviers.map(function (x) { return x.plafond; }).join();
+  if (table !== EPARGNE_TABLE) throw new Error("Les plafonds de prevoyance/app/prevoyance.js ont changé : relire _outils/epargne_langues.js, puis EPARGNE_TABLE = " + table);
+  if (lire("prevoyance/index.html").indexOf('hreflang="' + l + '" href="' + SITE + l + "/" + U.fichier + '.html"') === -1) throw new Error("prevoyance/index.html : lien hreflang vers " + l + "/" + U.fichier);
+  ["T", "ch", "ui"].forEach(function (k) { if (Object.keys(X[k]).join() !== Object.keys(R[k]).join()) throw new Error(l + "/epargne : " + k + " incomplet"); });
+  function plat(o) { return JSON.stringify([o.ui.desc, o.T, o.x, o.qr]).match(/"(?:[^"\\]|\\.)*"/g).map(function (t) { return JSON.parse(t); }); }
+  memesNombres(l + "/epargne", plat(R), plat(X));
+  function champ(k, dedans) { var c = X.ch[k]; return "<label>" + c[0] + (c[1] ? " <small>" + c[1] + "</small>" : "") + dedans + "</label>"; }
+  function choix(k, o) { return champ(k, '<select name="' + k + '">' + o.map(function (t, i) { return '<option value="' + i + '">' + t + "</option>"; }).join("") + "</select>"); }
+  var corps = debutOutil(l, U.h1, "../prevoyance/") + '<p class="chapo">' + U.chapo + '</p>\n<div id="lm" hidden><form aria-label="' + esc(U.votre) + '">' +
+    champ("age", '<input name="age" inputmode="numeric" autocomplete="off" maxlength="2" placeholder="' + U.ex + ' 34">') + champ("verse", '<input name="verse" inputmode="decimal" autocomplete="off" placeholder="' + eurL(l, p.plafond) + '">') +
+    choix("couple", [U.non, U.oui]) + choix("enfants", [0, 1, 2, 3, 4]) + choix("pret", [U.non, U.oui]) +
+    '<p class="hint">' + U.garde + ' <button type="button" class="lm-vider">' + U.effacer + '</button></p></form><section class="lm-res" aria-label="' + esc(U.resultat) + '" aria-live="polite"></section></div>\n<div class="lm-texte">' +
+    X.x.map(function (s) { return "<h2>" + s[0] + "</h2>" + s[1].map(function (t) { return "<p>" + t + "</p>"; }).join(""); }).join("\n") +
+    "\n<h2>" + U.questions + "</h2>" + X.qr.map(function (q) { return "<h3>" + q[0] + "</h3><p>" + q[1] + "</p>"; }).join("\n") +
+    "\n<h2>" + U.sources + "</h2><p>" + P.sources.map(function (s) { return lien(s.u, s.t + " (" + fr + ")").replace("<a ", '<a hreflang="fr" '); }).join("<br>") +
+    '</p><p><a href="' + f.fichier + '.html">' + U.guide + ": " + esc(f.titre) + '</a></p></div>\n</main>\n<script type="application/json" id="lm-l">' + JSON.stringify(X.T).replace(/</g, "\\u003c") + '</script>\n<script src="../prevoyance/app/prevoyance.js?v=8"></script>\n<script src="../app/epargne.js?v=1"></script>\n';
+  return pageOutil(l, "epargne", U.titre, U.desc, corps, "../loyer-maximal/loyer.css?v=2");
 }
 
 // ---------- Les questions que les gens posent ----------
@@ -1169,7 +1196,7 @@ function ecrire(f, s) {
   fs.writeFileSync(path.join(RACINE, f), s);
 }
 var plan = [["", null], ["prevoyance/", null], ["immatriculation/", null]];
-var pages = [sommaire()].concat(KB.fiches.map(fiche), [salaires(), sommaireCommunes(), tableauCommunes()], PORTRAITS.communes.map(commune), [pageLettres(), pageEcheances(), pageLoyer(), pageLois(), pageComparaison(), pageConventions(), pageActualites(), pageFrontaliers(), pageQuestions(), pageTravail(), pageRestaurants(), pageEcoles(), pageSources()], [].concat.apply([], LANGUES.map(function (l) { return [sommaireTrad(l), questionsTrad(l), salaireTrad(l), communesTrad(l), lettresTrad(l), echeancesTrad(l), loyerTrad(l), frontaliersTrad(l), acteTrad(l)].concat(Object.keys(TRAD[l]).map(function (id) { return ficheTrad(l, id); })); })));
+var pages = [sommaire()].concat(KB.fiches.map(fiche), [salaires(), sommaireCommunes(), tableauCommunes()], PORTRAITS.communes.map(commune), [pageLettres(), pageEcheances(), pageLoyer(), pageLois(), pageComparaison(), pageConventions(), pageActualites(), pageFrontaliers(), pageQuestions(), pageTravail(), pageRestaurants(), pageEcoles(), pageSources()], [].concat.apply([], LANGUES.map(function (l) { return [sommaireTrad(l), questionsTrad(l), salaireTrad(l), communesTrad(l), lettresTrad(l), echeancesTrad(l), loyerTrad(l), frontaliersTrad(l), acteTrad(l), epargneTrad(l)].concat(Object.keys(TRAD[l]).map(function (id) { return ficheTrad(l, id); })); })));
 pages.forEach(function (p) {
   var adr = p.fichier.replace(/index\.html$/, ""), meme = existant(p.fichier).indexOf(p.corps) !== -1;
   var date = (meme && dateDe(SITE + adr)) || jour;

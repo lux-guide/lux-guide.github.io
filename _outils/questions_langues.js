@@ -8,6 +8,7 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "Is a private pension worth it for tax?": "epargne", "What is 111bis?": "epargne|conseil_fiscal",
     "I am buying a used car, is there a contract template?": "acte",
     "I need a template to resign": "lettres|contrat_travail", "How do I write to my landlord?": "lettres", "My landlord asks too much rent, is there a legal maximum?": "loyer", "What is the legal limit for my rent?": "loyer", "Which deadlines should I not miss?": "echeances", "How many days can I work from home if I live in Germany?": "frontalier|frontaliers",
     "how do I get a doctor": "sante_pratique", "how much tax will I pay": "impots_classes", "I want to quit my job": "contrat_travail", "where do I register as a new resident": "arrivee", "my car broke down on the motorway": "assurance_auto", "what benefits do I get for a new baby": "allocations|conge_parental", "I got a parking fine": "permis", "my kid only speaks english which school": "ecole",
@@ -22,6 +23,7 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "Vale a pena um PPR no Luxemburgo?": "epargne", "O que é o 111bis?": "epargne|conseil_fiscal",
     "Vou comprar um carro usado, há um modelo de contrato?": "acte",
     "Preciso de um modelo de carta para o senhorio": "lettres", "Qual é o limite legal da renda?": "loyer", "Que prazos não posso falhar?": "echeances", "Quantos dias de teletrabalho pode fazer um fronteiriço?": "frontaliers",
     "quero despedir-me": "contrat_travail|chomage", "tive um bebé, que ajudas tenho": "allocations", "como ter internet em casa": "telecom", "preciso de um médico": "sante_pratique",
@@ -35,6 +37,7 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "Lohnt sich eine private Altersvorsorge steuerlich?": "epargne", "Was ist 111bis?": "epargne|conseil_fiscal",
     "Ich kaufe ein gebrauchtes Auto, gibt es einen Muster-Kaufvertrag?": "acte",
     "Ich brauche eine Vorlage für einen Brief an den Vermieter": "lettres", "Wie hoch darf meine Miete sein?": "loyer", "Welche Fristen darf ich nicht verpassen?": "echeances",
     "ich wohne in Trier und arbeite in Luxemburg, wo zahle ich Steuern": "frontalier", "wir bekommen ein Baby, was steht uns zu": "allocations|conge_parental", "wo lerne ich Luxemburgisch": "langues", "ich wurde gekündigt": "chomage",
@@ -48,6 +51,7 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "Conviene una pensione integrativa per le tasse?": "epargne", "Che cos'è il 111bis?": "epargne|conseil_fiscal",
     "Compro una macchina usata, c'è un modello di contratto?": "acte",
     "Mi serve un modello di lettera per il proprietario": "lettres", "Qual è il limite legale dell'affitto?": "loyer", "Quali scadenze non devo perdere?": "echeances", "Quanti giorni di smart working può fare un frontaliere?": "frontaliers",
     "quante tasse pagherò": "impots_classes", "aspettiamo un bambino, che aiuti ci sono": "allocations|conge_parental", "mi hanno licenziato": "chomage", "ho bisogno di un medico": "sante_pratique",
@@ -61,6 +65,7 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "¿Me conviene un plan de pensiones privado?": "epargne", "¿Qué es el 111bis?": "epargne|conseil_fiscal",
     "Compro un coche de segunda mano, ¿hay un modelo de contrato?": "acte",
     "Necesito un modelo de carta para el propietario": "lettres", "¿Cuál es el límite legal del alquiler?": "loyer", "¿Qué plazos no debo dejar pasar?": "echeances", "¿Cuántos días puede teletrabajar un transfronterizo?": "frontaliers",
     "¿cómo declaro mi perro?": "animaux", "¿dónde aparco cerca de casa?": "dechets|transport", "¿dónde tiro un sofá viejo?": "dechets", "¿mi dirección está en zona inundable?": "lire_adresse", "mi clase de impuesto está equivocada": "conseil_fiscal|impots_classes", "¿puedo deducir los intereses de la hipoteca?": "interets", "soy enfermera, ¿cómo trabajar en Luxemburgo?": "metiers_sante", "¿qué es el régimen de impatriados?": "impatries", "¿dónde puedo aprender luxemburgués gratis?": "langues", "¿puedo trabajar sin hablar francés?": "langues", "¿puedo votar si soy español?": "vote", "¿es obligatorio votar?": "vote", "quiero reclamar una factura de teléfono": "reclamation|telecom", "¿necesito un seguro de hogar?": "assurance_habitation", "me han robado la bicicleta": "assurance_habitation", "he tenido un accidente de coche": "assurance_auto", "¿son obligatorios los neumáticos de invierno?": "assurance_auto", "vuelvo a España, ¿qué tengo que hacer?": "quitter", "he perdido el pasaporte": "papiers", "¿cómo consigo LuxTrust?": "luxtrust", "¿cuánto tarda en llegar la fibra?": "telecom", "¿puedo conservar mi número de móvil?": "telecom", "quiero hacerme autónomo": "independant", "¿cómo montar una empresa en Luxemburgo?": "independant", "¿hay becas para la universidad?": "etudes", "¿me tienen que pagar las prácticas?": "etudes", "¿cómo casarse en Luxemburgo?": "couple", "quiero traer a mis padres": "couple", "quiero divorciarme": "separation", "ha muerto mi padre, ¿qué hago?": "deces", "¿quién ayuda a pagar el entierro?": "deces", "mi madre ya no puede vivir sola": "handicap", "tarjeta de aparcamiento para discapacitados": "handicap", "estoy embarazada, ¿me pueden despedir?": "probleme_travail", "mi jefe me acosa": "probleme_travail", "hay humedad y moho en mi piso": "probleme_logement", "mi vecino hace mucho ruido por la noche": "probleme_logement", "¿cómo encontrar trabajo en Luxemburgo?": "emploi", "¿reconocen mi título español?": "emploi", "quiero dejar mi piso, ¿cuánto preaviso?": "demenager", "el casero no me devuelve la fianza": "demenager|bail", "¿cuánto me devuelven del dentista?": "assurance_sante", "¿cuánto cuesta el hospital?": "assurance_sante", "quiero comprar una casa, ¿cuánta entrada necesito?": "achat", "¿hay ayudas para comprar vivienda?": "achat|logement_abordable", "¿El autobús es gratis?": "transport", "¿A qué edad me puedo jubilar?": "pension", "no puedo pagar el alquiler": "coup_dur", "¿cómo consigo la nacionalidad luxemburguesa?": "nationalite", "¿hasta cuándo puedo hacer la declaración de la renta?": "declaration_impot", "¿qué puedo desgravar?": "deductions", "trabajé 10 años en España, ¿cuentan para la jubilación?": "pension", "no tengo dinero para comer": "coup_dur", "¿cómo pago menos impuestos?": "deductions", "quiero ser luxemburgués": "nationalite", "¿Cuánto cuesta una guardería?": "garde", "¿Cuántos días de teletrabajo puedo hacer si vivo en Francia?": "frontalier", "estoy embarazada, ¿qué hago?": "conge_parental", "¿Me pueden despedir si estoy enfermo?": "maladie", "¿Dónde es mejor vivir con niños?": "choisir_commune", "quiero traer a mi madre": "titre_sejour", "soy colombiano, ¿necesito visado para trabajar?": "titre_sejour", "¿cómo renuevo mi permiso de residencia?": "titre_sejour", "¿cuánto dura el permiso de paternidad?": "conge_parental", "mi hija está enferma, ¿puedo faltar al trabajo?": "maladie", "¿Qué tengo que hacer al llegar a Luxemburgo?": "arrivee", "¿Cómo matriculo mi coche?": "vehicule", "como busco piso en luxemburgo": "recherche_logement", "el casero no me devuelve la fianza": "bail", "me suben el alquiler": "bail",
@@ -73,9 +78,9 @@ var ATTENDU = {
 };
 var total = 0, bons = 0;
 Object.keys(ATTENDU).forEach(function (l) {
-  // Les outils répondent aussi : « salaire », « communes », « lettres », « echeances », « loyer », « frontaliers », « acte ».
+  // Les outils répondent aussi : « salaire », « communes », « lettres », « echeances », « loyer », « frontaliers », « acte », « epargne ».
   var T = Object.assign({}, require("./traductions_" + l + ".js"), require("./outils_langues.js")[l],
-    { lettres: require("./lettres_langues.js")[l].ui, echeances: require("./echeances_langues.js")[l].ui, loyer: require("./loyer_langues.js")[l].ui, frontaliers: require("./frontaliers_langues.js")[l].ui, acte: require("./acte_langues.js").ui[l] }), I = L.indexer(l, JSON.parse(fs.readFileSync(path.join(R, l, "guide.json"), "utf8")));
+    { lettres: require("./lettres_langues.js")[l].ui, echeances: require("./echeances_langues.js")[l].ui, loyer: require("./loyer_langues.js")[l].ui, frontaliers: require("./frontaliers_langues.js")[l].ui, acte: require("./acte_langues.js").ui[l], epargne: require("./epargne_langues.js")[l].ui }), I = L.indexer(l, JSON.parse(fs.readFileSync(path.join(R, l, "guide.json"), "utf8")));
   Object.keys(ATTENDU[l]).forEach(function (q) {
     var veut = ATTENDU[l][q], dite = L.detecter(q), r = L.chercher(l, I, q), a = r.sure ? Object.keys(T).filter(function (id) { return T[id].fichier === r.fiche.f; })[0] : null;
     total++;
