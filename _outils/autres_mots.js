@@ -5,6 +5,7 @@
 "use strict";
 module.exports = {
   en: {
+    "My child has a disability, what financial help is there?": ["My son is disabled, is there any money help", "My daughter is autistic, allowance"],
     "Are my crypto or stock market gains taxed?": ["Tax on bitcoin and shares"],
     "How do I open a restaurant or a café?": ["I want to open a food truck"],
     "What contract do I get for the grape harvest or seasonal work?": ["I work in the vineyards, seasonal job"],

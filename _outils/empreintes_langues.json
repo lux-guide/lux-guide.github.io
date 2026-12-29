@@ -43,7 +43,7 @@
   },
   "allocations": {
    "corps": "866b6e725801",
-   "Combien touche-t-on à la naissance d'un enfant ?": "64bcb0a00aeb"
+   "Combien touche-t-on à la naissance d'un enfant ?": "142d4576f3f6"
   },
   "garde": {
    "corps": "f689bb139d06",
@@ -133,7 +133,8 @@
    "J'ai signé un crédit à la consommation, puis-je changer d'avis ?": "55c86d6c545e",
    "Peut-on prêter son argent à l'État luxembourgeois ?": "2599d4428a5f",
    "J'ai payé en plusieurs fois, puis-je annuler ?": "6d9ef23c3ef4",
-   "La banque me refuse un crédit, puis-je savoir pourquoi ?": "989ddd4ef681"
+   "La banque me refuse un crédit, puis-je savoir pourquoi ?": "989ddd4ef681",
+   "Ma carte a été débitée deux fois ou sans mon accord, que faire ?": "b62b70deb7b5"
   },
   "transport": {
    "corps": "ac618b6fa728",
@@ -297,7 +298,8 @@
    "Mon parent âgé ne peut plus vivre seul, quelles solutions ?": "2e74febdead0",
    "La maison de retraite est trop chère, existe-t-il une aide ?": "27d02ce0f35c",
    "Comment obtenir une carte d'invalidité ?": "c92a372707d7",
-   "Comment demander l'assurance dépendance ?": "59f9c651a17d"
+   "Comment demander l'assurance dépendance ?": "59f9c651a17d",
+   "Mon enfant a un handicap, quelle aide financière ?": "2e638d16d300"
   },
   "langues": {
    "corps": "6ca2027f382b",
@@ -456,7 +458,7 @@
   },
   "allocations": {
    "corps": "866b6e725801",
-   "Combien touche-t-on à la naissance d'un enfant ?": "64bcb0a00aeb"
+   "Combien touche-t-on à la naissance d'un enfant ?": "142d4576f3f6"
   },
   "garde": {
    "corps": "f689bb139d06",
@@ -537,7 +539,8 @@
    "J'ai signé un crédit à la consommation, puis-je changer d'avis ?": "55c86d6c545e",
    "Peut-on prêter son argent à l'État luxembourgeois ?": "2599d4428a5f",
    "J'ai payé en plusieurs fois, puis-je annuler ?": "6d9ef23c3ef4",
-   "La banque me refuse un crédit, puis-je savoir pourquoi ?": "989ddd4ef681"
+   "La banque me refuse un crédit, puis-je savoir pourquoi ?": "989ddd4ef681",
+   "Ma carte a été débitée deux fois ou sans mon accord, que faire ?": "b62b70deb7b5"
   },
   "transport": {
    "corps": "ac618b6fa728",
@@ -703,7 +706,8 @@
    "Mon parent âgé ne peut plus vivre seul, quelles solutions ?": "2e74febdead0",
    "La maison de retraite est trop chère, existe-t-il une aide ?": "27d02ce0f35c",
    "Comment obtenir une carte d'invalidité ?": "c92a372707d7",
-   "Comment demander l'assurance dépendance ?": "59f9c651a17d"
+   "Comment demander l'assurance dépendance ?": "59f9c651a17d",
+   "Mon enfant a un handicap, quelle aide financière ?": "2e638d16d300"
   },
   "langues": {
    "corps": "6ca2027f382b",
@@ -862,7 +866,7 @@
   },
   "allocations": {
    "corps": "866b6e725801",
-   "Combien touche-t-on à la naissance d'un enfant ?": "64bcb0a00aeb"
+   "Combien touche-t-on à la naissance d'un enfant ?": "142d4576f3f6"
   },
   "garde": {
    "corps": "f689bb139d06",
@@ -941,7 +945,8 @@
    "J'ai signé un crédit à la consommation, puis-je changer d'avis ?": "55c86d6c545e",
    "Peut-on prêter son argent à l'État luxembourgeois ?": "2599d4428a5f",
    "J'ai payé en plusieurs fois, puis-je annuler ?": "6d9ef23c3ef4",
-   "La banque me refuse un crédit, puis-je savoir pourquoi ?": "989ddd4ef681"
+   "La banque me refuse un crédit, puis-je savoir pourquoi ?": "989ddd4ef681",
+   "Ma carte a été débitée deux fois ou sans mon accord, que faire ?": "b62b70deb7b5"
   },
   "transport": {
    "corps": "ac618b6fa728",
@@ -1103,7 +1108,8 @@
    "Mon parent âgé ne peut plus vivre seul, quelles solutions ?": "2e74febdead0",
    "La maison de retraite est trop chère, existe-t-il une aide ?": "27d02ce0f35c",
    "Comment obtenir une carte d'invalidité ?": "c92a372707d7",
-   "Comment demander l'assurance dépendance ?": "59f9c651a17d"
+   "Comment demander l'assurance dépendance ?": "59f9c651a17d",
+   "Mon enfant a un handicap, quelle aide financière ?": "2e638d16d300"
   },
   "langues": {
    "corps": "6ca2027f382b",
@@ -1235,7 +1241,8 @@
    "J'ai signé un crédit à la consommation, puis-je changer d'avis ?": "55c86d6c545e",
    "Peut-on prêter son argent à l'État luxembourgeois ?": "2599d4428a5f",
    "J'ai payé en plusieurs fois, puis-je annuler ?": "6d9ef23c3ef4",
-   "La banque me refuse un crédit, puis-je savoir pourquoi ?": "989ddd4ef681"
+   "La banque me refuse un crédit, puis-je savoir pourquoi ?": "989ddd4ef681",
+   "Ma carte a été débitée deux fois ou sans mon accord, que faire ?": "b62b70deb7b5"
   },
   "recherche_logement": {
    "corps": "65df36f09ffb",
@@ -1316,7 +1323,7 @@
   },
   "allocations": {
    "corps": "866b6e725801",
-   "Combien touche-t-on à la naissance d'un enfant ?": "64bcb0a00aeb"
+   "Combien touche-t-on à la naissance d'un enfant ?": "142d4576f3f6"
   },
   "violences": {
    "corps": "c91e3299a1fd",
@@ -1520,7 +1527,8 @@
    "Mon parent âgé ne peut plus vivre seul, quelles solutions ?": "2e74febdead0",
    "La maison de retraite est trop chère, existe-t-il une aide ?": "27d02ce0f35c",
    "Comment obtenir une carte d'invalidité ?": "c92a372707d7",
-   "Comment demander l'assurance dépendance ?": "59f9c651a17d"
+   "Comment demander l'assurance dépendance ?": "59f9c651a17d",
+   "Mon enfant a un handicap, quelle aide financière ?": "2e638d16d300"
   },
   "langues": {
    "corps": "6ca2027f382b",

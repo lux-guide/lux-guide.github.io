@@ -8,6 +8,7 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "my card was charged twice": "banque", "my son is disabled, is there any money help": "handicap",
     "do I pay tax on my bitcoin": "declaration_impot", "where can I get a certified copy of my diploma": "papiers", "I want to open a restaurant": "independant", "my colleague earns more than me for the same job": "contrat_travail", "I am going to work in the grape harvest, what contract": "contrat_travail",
     "I want to kill myself": "sante_pratique", "I am thinking about suicide": "sante_pratique", "I am depressed, who can I talk to": "sante_pratique",
     "where do I throw away my Christmas tree": "dechets", "how do I get to the airport by tram": "transport", "is there a train to the airport": "transport", "can I use my phone at a red light": "permis", "my tyres are worn": "assurance_auto", "how long can I be on sick leave": "maladie", "I want to learn French": "langues", "I forgot my tax return": "declaration_impot", "I haven't received my salary": "contrat_travail",
@@ -34,6 +35,7 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "o meu cartão foi debitado duas vezes": "banque", "o meu filho tem uma deficiência": "handicap",
     "tenho de pagar imposto sobre bitcoin": "declaration_impot", "quero abrir um restaurante": "independant", "o meu colega ganha mais do que eu": "contrat_travail", "onde faço uma cópia autenticada": "papiers",
     "quero morrer, não aguento mais": "sante_pratique", "não estou bem, penso em suicídio": "sante_pratique", "estou deprimido e preciso de ajuda": "sante_pratique",
     "onde deito fora o meu pinheiro de Natal": "dechets", "como chegar ao aeroporto de elétrico": "transport", "posso telefonar ao volante": "permis", "os meus pneus estão gastos": "assurance_auto", "quanto tempo posso estar de baixa": "maladie", "quero aprender francês": "langues", "esqueci-me da declaração de impostos": "declaration_impot", "ainda não recebi o meu salário": "contrat_travail",
@@ -59,6 +61,7 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "meine Karte wurde doppelt belastet": "banque", "mein Kind hat eine Behinderung": "handicap",
     "muss ich Steuern auf Bitcoin zahlen": "declaration_impot", "ich möchte ein Restaurant eröffnen": "independant", "mein Kollege verdient mehr als ich": "contrat_travail", "wo bekomme ich eine beglaubigte Kopie": "papiers",
     "ich will nicht mehr leben": "sante_pratique", "ich denke an Selbstmord": "sante_pratique", "ich bin depressiv und brauche Hilfe": "sante_pratique",
     "wohin mit meinem Weihnachtsbaum": "dechets", "wie komme ich mit der Tram zum Flughafen": "transport", "darf ich am Steuer telefonieren": "permis", "meine Reifen sind abgefahren": "assurance_auto", "wie lange kann ich krank sein": "maladie", "ich möchte Französisch lernen": "langues", "ich habe meine Steuererklärung vergessen": "declaration_impot", "ich habe mein Gehalt nicht bekommen": "contrat_travail",
@@ -84,6 +87,7 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "la mia carta è stata addebitata due volte": "banque", "mio figlio ha una disabilità, quale aiuto c'è?": "handicap",
     "devo pagare le tasse sui bitcoin?": "declaration_impot", "vorrei aprire un ristorante, come faccio?": "independant", "il mio collega guadagna più di me": "contrat_travail", "dove faccio una copia autenticata del diploma?": "papiers",
     "voglio morire, non ce la faccio più": "sante_pratique", "non sto bene e penso al suicidio": "sante_pratique", "sono depresso e ho bisogno di aiuto": "sante_pratique",
     "dove butto il mio albero di Natale": "dechets", "come arrivo all'aeroporto con il tram": "transport", "posso telefonare mentre guido la macchina": "permis", "le mie gomme sono consumate, che cosa faccio?": "assurance_auto", "quanto tempo posso stare in malattia": "maladie", "vorrei imparare il francese, dove posso andare?": "langues", "ho dimenticato la dichiarazione dei redditi": "declaration_impot", "non ho ricevuto il mio stipendio, che cosa faccio?": "contrat_travail",
@@ -109,6 +113,7 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "me han cobrado dos veces en la tarjeta": "banque", "mi hijo tiene una discapacidad": "handicap",
     "¿tengo que pagar impuestos por mis bitcoins?": "declaration_impot", "quiero abrir un restaurante": "independant", "mi compañero gana más que yo": "contrat_travail", "¿dónde hago una copia compulsada?": "papiers",
     "quiero morir, no puedo más": "sante_pratique", "pienso en el suicidio": "sante_pratique", "estoy deprimido y necesito ayuda": "sante_pratique",
     "dónde tiro mi árbol de Navidad": "dechets", "cómo llego al aeropuerto en tranvía": "transport", "puedo llamar por teléfono al volante": "permis", "mis neumáticos están gastados, ¿qué hago para cambiarlos?": "assurance_auto", "cuánto tiempo puedo estar de baja": "maladie", "quiero aprender francés": "langues", "no he recibido mi sueldo": "contrat_travail",

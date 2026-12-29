@@ -25,3 +25,4 @@ conge_parental, animaux, vote, energie, et trois questions. Voir aussi app/avant
 - `banque`, « Peut-on prêter son argent à l'État luxembourgeois ? » : mettre le taux et la date dès le communiqué officiel (attendu mi-janvier), puis passer au passé quand l'emprunt est vendu. Six langues.
 
 - Carburants et tabac : les réponses « L'essence, le mazout et le gaz en bouteille… » (energie) et « Le tabac va-t-il augmenter… » (cout_vie) sont au futur. La taxe réduite sur les carburants finit le 28 février 2027 : relire Legilux à cette date.
+- Allocation de naissance (allocations) et allocation pour un enfant handicapé (handicap) : enlever les montants de 2026, en six langues.
