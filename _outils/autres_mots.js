@@ -5,6 +5,11 @@
 "use strict";
 module.exports = {
   en: {
+    "How can I go to concerts or the theatre on a low income?": ["Cheap theatre tickets, low income"],
+    "Which festivals take place every year in Luxembourg?": ["When is the Schueberfouer"],
+    "Where can I go walking or hiking in Luxembourg?": ["Best hikes"],
+    "Where can I go out with children?": ["Places to visit with kids"],
+    "What is there to see in Luxembourg?": ["What to do this weekend"],
     "My purchase is broken or faulty, what can I ask for?": ["I bought a washing machine and it broke"],
     "My ex wants to move away with the children, is that allowed?": ["My ex wants to leave with the kids"],
     "Can I travel alone with my child?": ["Fly alone with my child"],
@@ -85,6 +90,10 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "Que festas há todos os anos no Luxemburgo?": ["Quando é a Schueberfouer"],
+    "Onde sair com crianças?": ["Onde ir com as crianças"],
+    "O que visitar no Luxemburgo?": ["O que fazer no fim de semana"],
+    "Onde tomar banho no Luxemburgo no verão?": ["Onde nadar no verão"],
     "A minha compra está estragada ou tem defeito, o que posso pedir?": ["Comprei uma máquina e avariou"],
     "Álcool, droga, jogo: onde encontrar ajuda?": ["O meu filho droga-se", "Problema de álcool"],
     "Como recorrer à comissão das rendas (commission des loyers)?": ["Contestar a renda na comissão"],
@@ -165,6 +174,9 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche"]
   },
   de: {
+    "Welche Feste gibt es jedes Jahr in Luxemburg?": ["Wann ist die Schueberfouer"],
+    "Wohin mit Kindern?": ["Ausflug mit Kindern"],
+    "Was kann man in Luxemburg besichtigen?": ["Was kann man am Wochenende machen"],
     "Mein Einkauf ist kaputt oder fehlerhaft. Was kann ich verlangen?": ["Meine Waschmaschine ist kaputt gegangen, Garantie"],
     "Darf ich allein mit meinem Kind reisen?": ["Allein mit Kind fliegen"],
     "Welchen Familiennamen kann unser Baby bekommen?": ["Nachname für das Baby"],
@@ -257,6 +269,9 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Quali feste ci sono ogni anno in Lussemburgo?": ["Quando è la Schueberfouer"],
+    "Dove uscire con i bambini?": ["Dove andare con i bambini"],
+    "Che cosa visitare in Lussemburgo?": ["Cosa fare nel fine settimana"],
     "Il mio acquisto è rotto o difettoso, cosa posso chiedere?": ["Ho comprato una lavatrice e si è rotta"],
     "Il mio ex vuole trasferirsi con i figli, può farlo?": ["Il mio ex vuole portare via i bambini"],
     "Alcol, droga, gioco: dove trovare aiuto?": ["Mio figlio si droga", "Problema con l'alcol"],
@@ -335,6 +350,8 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido"]
   },
   es: {
+    "¿Qué fiestas hay cada año en Luxemburgo?": ["Cuándo es la Schueberfouer"],
+    "¿Qué visitar en Luxemburgo?": ["Qué hacer el fin de semana"],
     "Mi compra está rota o defectuosa, ¿qué puedo pedir?": ["Compré una lavadora y se rompió"],
     "Alcohol, drogas, juego: ¿dónde encontrar ayuda?": ["Mi hijo toma drogas", "Problema con el alcohol"],
     "¿Cómo acudir a la comisión de alquileres (commission des loyers)?": ["Reclamar el alquiler a la comisión"],

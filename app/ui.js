@@ -1511,7 +1511,7 @@
     ["Sante", ["matricule", "sante_pratique", "assurance_sante", "maladie", "handicap"]],
     ["Famille", ["couple", "conge_parental", "allocations", "garde", "ecole", "etudes", "separation", "violences", "deces"]],
     ["Mobilite", ["transport", "permis", "vehicule", "assurance_auto"]],
-    ["Quotidien", ["langues", "telecom", "dechets", "animaux", "reclamation"]]
+    ["Quotidien", ["langues", "sorties", "telecom", "dechets", "animaux", "reclamation"]]
   ];
   function rangTheme(c) {
     for (var i = 0; i < ORDRE_FICHES.length; i++) if (ORDRE_FICHES[i][0] === c) return i;

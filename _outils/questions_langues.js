@@ -8,6 +8,7 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "what to do this weekend": "sorties", "places to visit with kids": "sorties", "free museums": "sorties", "when is the Schueberfouer": "sorties",
     "my son takes drugs": "sante_pratique", "fly alone with my child": "papiers", "my ex wants to leave with the kids": "separation", "I bought a washing machine and it broke": "reclamation",
     "piano lessons for my daughter": "ecole", "I want to be a bus driver": "emploi", "rent commission how does it work": "bail",
     "buy a house with my boyfriend not married": "achat", "can my 16 year old son work": "etudes", "am I an organ donor": "sante_pratique",
@@ -45,6 +46,7 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "onde ir com as crianças": "sorties", "museus gratuitos": "sorties", "onde nadar no verão": "sorties",
     "problema de álcool com o meu marido": "sante_pratique", "viajar sozinha com o meu filho": "papiers", "o meu ex quer levar os filhos": "separation",
     "aulas de piano para a minha filha": "ecole", "contestar a renda na comissão": "bail",
     "comprar casa com o namorado sem casar": "achat", "estou grávida com contrato a prazo": "probleme_travail",
@@ -83,6 +85,7 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "Ausflug mit Kindern": "sorties", "wo kann man wandern": "sorties", "kostenlose Museen": "sorties",
     "mein Sohn nimmt Drogen": "sante_pratique", "Nachname für das Baby und mein Mann": "conge_parental", "meine Waschmaschine ist kaputt gegangen Garantie": "reclamation",
     "Klavierunterricht für meine Tochter": "ecole", "ich möchte Busfahrer werden": "emploi",
     "Haus kaufen mit Freund nicht verheiratet": "achat", "darf mein Sohn mit 16 arbeiten": "etudes",
@@ -121,6 +124,7 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "dove andare con i bambini": "sorties", "musei gratuiti": "sorties",
     "mio figlio si droga": "sante_pratique", "ho comprato una lavatrice e si è rotta": "reclamation",
     "lezioni di pianoforte per mia figlia": "ecole",
     "mio figlio ha 16 anni può lavorare": "etudes", "sono incinta e ho un contratto a termine": "probleme_travail",
@@ -159,6 +163,7 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "qué hacer el fin de semana": "sorties", "dónde hacer senderismo": "sorties",
     "mi hijo toma drogas": "sante_pratique", "compré una lavadora y se rompió": "reclamation", "mi ex quiere llevarse a los niños": "separation",
     "clases de piano para mi hija": "ecole", "reclamar el alquiler a la comisión": "bail",
     "comprar casa con mi novio sin casarnos": "achat", "mi hijo tiene 16 años puede trabajar": "etudes",

@@ -1111,6 +1111,32 @@ module.exports = {
     sources: ["CAE, child benefit reform on 1 January 2027", "Guichet.lu, allowance for a child with a disability", "Civil Code, articles 490 to 493, protection of adults", "Guichet.lu, supplement for older people", "Guichet.lu, disability or priority card", "Guichet.lu, parking card", "Guichet.lu, Adapto transport service", "Guichet.lu, car tax and disability", "CNS, long-term care insurance", "Guichet.lu, applying for long-term care insurance"],
     empreinte: "42889fae40b2"
   },
+  sorties: {
+    fichier: "visiting-luxembourg", titre: "Visiting and going out", seo: "Visiting Luxembourg: castles, walks, museums, lakes", theme: "Settling in",
+    resume: "Castles, casemates, trails, museums and lakes: where to go, alone or with family, and what is free.",
+    corps: [
+      "Whether you have just arrived or have lived here for years, the country is easy to visit: it is small, and public transport is free in second class. Check opening times and prices on the place's own website before you go: they change with the season.",
+      { h: "In the capital" },
+      "The old quarters and the fortifications have been on the Unesco World Heritage list since 1994. Start with the Corniche path (chemin de la Corniche), above the Alzette valley, then go down into the Grund. The casemates of the Bock and the Pétrusse are galleries cut into the rock, under the old fortress.",
+      "Two walking tours, Wenzel and Vauban, take about three hours each. A 9.5 km route can be done by bike. One walk has been tested for wheelchairs and pushchairs: its guide is on izi.travel.",
+      { h: "In the rest of the country" },
+      "In the north, Vianden castle stands above the valley. Clervaux castle houses The Family of Man, a major photography exhibition. In the east, the Mullerthal is known for its rocks, and Echternach is the oldest town in the country. In the south, the Minett tells the story of iron mining, and the national mining museum is in Rumelange.",
+      { h: "Museums and shows" },
+      "The country has more than 60 museums. Casino Luxembourg is free. Mudam is free on Wednesday evenings. On a low income, ask for the Kulturpass: partner museums are free, and shows cost €1.50.",
+      { h: "Events through the year" },
+      "In May, around the 18th, some forty museums open free of charge for a weekend. On Whit Tuesday, Echternach holds its dancing procession. Around 24 August comes the capital's big funfair, the Schueberfouer. The second weekend of October is Museum Night (Nuit des Musées)."
+    ],
+    aRetenir: ["Public transport is free in second class throughout the country.", "Casino Luxembourg is free, Mudam is free on Wednesday evenings.", "Kulturpass: free, valid for 2 years, for people on low incomes.", "Opening times and prices: check the place's own website before you go."],
+    faq: [["Where can I swim in Luxembourg in summer?", "At the Haute-Sûre lake, the Weiswampach lakes, the Remerschen pond and Echternach lake, inside the bathing area. The next season starts on 1 May 2027. The water is tested. If blue-green algae appear, bathing is banned: check the water management authority's website (Administration de la gestion de l'eau) before you go."],
+      ["What is there to see in Luxembourg?", "In the capital: the Corniche, the Bock or Pétrusse casemates and the Grund. Elsewhere: Vianden castle, the rocks of the Mullerthal, Echternach, and The Family of Man exhibition at Clervaux castle. The most visited places in 2026 include the Parc merveilleux, Vianden, the casemates and the Mullerthal Trail. Check opening times on the place's website before you go."],
+      ["Where can I go out with children?", "Outdoors: the Parc merveilleux in Bettembourg and its animals, the adventure parks in Dudelange and Steinfort, or the pirate ship playground in Luxembourg City's municipal park. If it rains: the Plomm children's museum in Wiltz, for ages 1 to 12, or the natural history museum. For a playground near you, search on Spillplaz.lu."],
+      ["Which museums are free in Luxembourg?", "Casino Luxembourg is free. Mudam is free on Wednesday evenings. Most of the capital's big museums have free permanent exhibitions, reduced prices or one free evening a week: check their website. In May, around the 18th, some forty museums across the country open free of charge for a weekend."],
+      ["How can I go to concerts or the theatre on a low income?", "With the Kulturpass. It is free and valid for 2 years. You enter partner museums free of charge and pay €1.50 for a concert, a play or a film, if there are seats left. You can get it if you qualify for the cost-of-living allowance (allocation de vie chère), if you are seeking asylum, or if a social partner fills in your request. Call Cultur'All on 26 37 89 23."],
+      ["Where can I go walking or hiking in Luxembourg?", "For half a day in the city: the Wenzel or the Vauban tour, about three hours each. For rocks and forest: the Mullerthal Trail, 112 km in three loops, which you can do in parts. In the north: the Escapardenne Éislek Trail, 106 km, of which about 50 are in Luxembourg. The paths are signposted. Take good shoes and water."],
+      ["Which festivals take place every year in Luxembourg?", "The main ones: the dancing procession in Echternach, on Whit Tuesday. National Day, on 23 June. The Schueberfouer, the capital's big funfair, around 24 August. Museum Night, on the second weekend of October. In May, a weekend of free museums. Exact dates change every year: check before you go."]],
+    sources: ["Luxembourg.lu, the capital", "Luxembourg.lu, sightseeing tours", "Luxembourg.lu, activities for children", "Luxembourg.lu, museums", "Luxembourg.lu, Unesco heritage", "Luxembourg.lu, long trails", "Guichet.lu, Kulturpass", "Ministry of Tourism, 2026 season", "City of Luxembourg, Schueberfouer", "Water management authority, bathing sites"],
+    empreinte: "330dc54def25"
+  },
   langues: {
     fichier: "learning-the-languages", titre: "Languages and settling in", seo: "Languages in Luxembourg: which ones you need, free and paid courses", theme: "Settling in",
     resume: "Three administrative languages, a lot of English at work, and public courses for adults.",
