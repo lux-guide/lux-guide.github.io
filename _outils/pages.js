@@ -132,6 +132,24 @@ function page(f) { return f.id.replace(/_/g, "-") + ".html"; }
 function titreSeo(f) { return /Luxembourg/i.test(f.titre) ? f.titre : f.titre + " au Luxembourg"; }
 
 // L'adresse d'une question sur sa page : « Qu'est-ce que le PACS ? » donne « qu-est-ce-que-le-pacs ».
+// Au-delà de cinq, les questions se replient : la fiche du contrat de travail en
+// compte plus de vingt, soit dix-huit écrans de téléphone tout ouvert. L'ancre est sur la réponse et
+// non sur le titre : le navigateur ouvre alors le repli tout seul, sans script.
+var REPLI = 5;
+function questionsPage(faq, id_) {
+  // La page d'aide en cas de violences ne cache jamais rien.
+  var plie = faq.length > REPLI && id_ !== "violences";
+  return faq.map(function (q) {
+    var id = ' id="' + ancre(q[0]) + '"', titre = esc(q[0]);
+    return plie ? '<details class="fp-q"><summary><h3>' + titre + "</h3></summary><p" + id + ">" + esc(q[1]) + "</p></details>\n"
+      : "<h3" + id + ">" + titre + "</h3>\n<p>" + esc(q[1]) + "</p>\n";
+  }).join("");
+}
+// Les premières sources restent visibles, les autres se replient : jusqu'à quarante liens sinon.
+function replierSources(liens, plus) {
+  var n = liens.length - REPLI;
+  return n < 3 ? liens.join("\n") : liens.slice(0, REPLI).join("\n") + '\n<details class="fp-plus"><summary>' + plus(n) + "</summary>" + liens.slice(REPLI).join("\n") + "</details>";
+}
 function ancre(q) { return q.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/œ/g, "oe").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""); }
 
 function tete(o) {
@@ -156,7 +174,7 @@ function tete(o) {
     '<link rel="preload" href="../assets/polices/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>\n' +
     '<link rel="preload" href="../assets/polices/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>\n' +
     '<link rel="stylesheet" href="../' + v("app/styles.css") + '">\n<link rel="stylesheet" href="../' + v("app/entete.css") + '">\n' +
-    '<link rel="stylesheet" href="../fiches/page.css?v=10">\n' + (o.css ? '<link rel="stylesheet" href="' + o.css + '">\n' : "") +
+    '<link rel="stylesheet" href="../fiches/page.css?v=11">\n' + (o.css ? '<link rel="stylesheet" href="' + o.css + '">\n' : "") +
     '<script type="application/ld+json">' + JSON.stringify(o.ld).replace(/</g, "\\u003c") + "</script>\n" +
     '<script src="../' + v("app/mesure.js") + '" defer></script>\n</head>\n<body>\n\n' +
     (o.la ? enteteTrad(o.la, o.langues) : '<header class="top" id="entete" data-racine="../"></header>\n<script src="../' + v("app/entete.js") + '"></script>\n\n');
@@ -188,13 +206,13 @@ function fiche(f) {
   var qs = KB.faq.filter(function (q) { return q.fiche === f.id; });
   if (qs.length) {
     h.push("<h2>" + (qs.length > 1 ? "Questions fréquentes" : "Question fréquente") + "</h2>\n");
-    qs.forEach(function (q) { h.push('<h3 id="' + ancre(q.q) + '">' + esc(q.q) + "</h3>\n<p>" + esc(q.a) + "</p>\n"); });
+    h.push(questionsPage(qs.map(function (q) { return [q.q, q.a]; }), f.id));
   }
   h.push('</article>\n<aside class="detail-cote">\n<div class="bloc cle"><h2>À retenir</h2><ul>' +
     f.aRetenir.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul></div>\n");
-  h.push('<div class="bloc"><h2>Sources officielles</h2>' + f.sources.map(function (s) {
+  h.push('<div class="bloc"><h2>Sources officielles</h2>' + replierSources(f.sources.map(function (s) {
     return /^https:\/\//.test(s.u || "") ? '<a href="' + esc(s.u) + '" target="_blank" rel="noopener">' + esc(s.t) + "</a>" : "<span>" + esc(s.t) + "</span>";
-  }).join("\n"));
+  }), function (n) { return "Voir les " + n + " autres sources"; }));
   if (f.verifie) { var d = f.verifie.split("-"); h.push('<p class="hint">Relevé sur ces pages en ' + MOIS[Number(d[1]) - 1] + " " + d[0] + ".</p>"); }
   h.push('</div>\n<div class="bloc"><h2>Pour aller plus loin</h2><a href="../' + outil[0] + '"><b>' + esc(outil[1]) + '</b></a><p class="hint">' + esc(outil[2]) + "</p>" +
     '<a href="../#fiche/' + f.id + '">' + (f.guide ? "La version interactive de cette fiche, étape par étape" : "Cette fiche dans le guide") + "</a></div>\n");
@@ -570,13 +588,13 @@ function ficheTrad(l, id) {
   h.push('<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="' + L.fil + '"><a href="./">' + L.toutes + '</a> <span aria-hidden="true">/</span> <span>' + esc(t.theme) + '</span><a class="fp-langue" lang="fr" hreflang="fr" href="../fiches/' + page(f) + '">' + drapeau("fr") + 'Lire en français</a></nav>\n');
   h.push("<h1>" + esc(t.titre) + '</h1>\n<div class="detail-corps">\n<article class="detail-texte">\n<p class="chapo">' + esc(t.resume) + "</p>\n");
   t.corps.forEach(function (p) { h.push(p.h ? "<h2>" + esc(p.h) + "</h2>\n" : p.l ? "<ul>" + p.l.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("\n") + "</ul>\n" : "<p>" + (id === "violences" ? appels(p) : esc(p)) + "</p>\n"); });
-  h.push("<h2>" + L.questions[faq.length > 1 ? 1 : 0] + "</h2>\n" + faq.map(function (q) { return "<h3>" + esc(q[0]) + "</h3>\n<p>" + esc(q[1]) + "</p>\n"; }).join(""));
+  h.push("<h2>" + L.questions[faq.length > 1 ? 1 : 0] + "</h2>\n" + questionsPage(faq, id));
   h.push('</article>\n<aside class="detail-cote">\n<div class="bloc cle"><h2>' + L.cle + "</h2><ul>" + t.aRetenir.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul></div>\n");
   // Le nom d'une source reste en français hors anglais : c'est celui de la page qu'on va lire.
-  h.push('<div class="bloc"><h2>' + L.sources + '</h2><p class="hint">' + L.resume + "</p>" + f.sources.map(function (s, i) {
+  h.push('<div class="bloc"><h2>' + L.sources + '</h2><p class="hint">' + L.resume + "</p>" + replierSources(f.sources.map(function (s, i) {
     var la = langueSource(s.u), dits = [la && L.source[la], lue(s.t, l)].filter(Boolean).join(", ");
     return lien(s.u, (t.sources ? t.sources[i] : s.t.replace(/ \((?:page|texte|document)?[^()]*lue? le [^)]*\)$/, "")) + (dits ? " (" + dits + ")" : "")).replace("<a ", "<a " + (la ? 'hreflang="' + la + '" ' : ""));
-  }).join("\n") + "</div>\n");
+  }), L.autresSources) + "</div>\n");
   var lt = w.LETTRES.liste.filter(function (x) { return x.fiche[0] === id; }), XL = LETTRES_LANGUES[l];
   if (lt.length) h.push('<div class="bloc"><h2>' + XL.ui.h1 + "</h2>" + lt.map(function (x) { return '<a href="' + XL.ui.fichier + ".html#" + x.id + '">' + esc(XL.l[x.id].t) + "</a>"; }).join("\n") + "</div>\n");
   h.push('<div class="bloc">' + outilsTrad(l) + '</div>\n<div class="bloc"><h2>' + L.suite + "</h2>");

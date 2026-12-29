@@ -7,6 +7,20 @@
 .fp-fil a { display: inline-block; padding: 8px 2px; }
 .detail-texte { min-width: 0; } /* sinon un tableau large élargit toute la page */
 .detail-texte h3 { font-size: 17.5px; margin: 26px 0 8px; }
+/* Questions repliées : le titre se touche du doigt, un signe dit si c'est ouvert. */
+.fp-q { border-top: 1px solid var(--border); }
+.fp-q:last-of-type { border-bottom: 1px solid var(--border); }
+.fp-q summary, .fp-plus summary { cursor: pointer; list-style: none; }
+.fp-q summary::-webkit-details-marker, .fp-plus summary::-webkit-details-marker { display: none; }
+.fp-q summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 48px; padding: 12px 0; }
+.fp-q summary h3 { margin: 0; line-height: 1.4; }
+.fp-q summary::after { content: "+"; flex: none; font-size: 22px; line-height: 1; color: var(--muted); }
+.fp-q[open] summary::after { content: "\2212"; }
+.fp-q summary:hover h3 { text-decoration: underline; text-underline-offset: 3px; }
+.fp-q p { margin: 0 0 18px; scroll-margin-top: 170px; }
+.fp-plus summary { padding: 10px 0; font-weight: 600; }
+.fp-plus summary::before { content: "+ "; }
+.fp-plus[open] summary::before { content: "\2212  "; }
 .detail-cote .bloc h2 { font-family: inherit; font-size: 15px; font-weight: 650; letter-spacing: 0; margin: 0 0 10px; }
 .detail-cote .bloc.cle h2 { color: var(--warn); }
 .detail-cote a { padding: 4px 0; overflow-wrap: anywhere; }
@@ -19,6 +33,8 @@
 .fp-pied a { display: inline-block; padding: 6px 14px 6px 0; }
 @media (max-width: 700px) { .fp-pied { padding-left: 16px; padding-right: 16px; } }
 @media print { .top, .fp-fil, .fp-pied { display: none; } .detail-corps { display: block; } }
+/* Sur papier, on ne peut rien déplier : tout s'imprime ouvert. */
+@media print { .fp-q::details-content, .fp-plus::details-content { content-visibility: visible; } .fp-q summary::after { content: none; } }
 /* Pages des communes */
 .fp-reperes { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); margin: 0 0 34px; }
 .fp-reperes div { display: flex; flex-direction: column-reverse; justify-content: flex-end; border: 1px solid var(--border); border-radius: var(--r-m); background: var(--surface); padding: 14px 16px; }
