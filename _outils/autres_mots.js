@@ -5,6 +5,8 @@
 "use strict";
 module.exports = {
   en: {
+    "How do I legally recognise my child if we are not married?": ["Recognise my child, unmarried"],
+    "I cannot pay my electricity bill, can they cut off my power?": ["They will cut off my electricity"],
     "Broken lock, window or fridge in my rented home: who pays?": ["My fridge broke, I am a tenant"],
     "Where do I take my car for inspection and how much does it cost?": ["Car inspection price"],
     "How many breaks am I entitled to at work?": ["Lunch break at work"],
@@ -93,6 +95,8 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "Quanto tempo dura o subsídio de desemprego?": ["Quantos meses de desemprego"],
+    "Não consigo pagar a eletricidade, podem cortar-me a luz?": ["Vão cortar-me a luz"],
     "Fechadura, vidro ou frigorífico avariado na casa arrendada: quem paga?": ["O frigorífico avariou, sou inquilino"],
     "Onde fazer a inspeção do carro e quanto custa?": ["Preço da inspeção do carro"],
     "A quantas pausas tenho direito no trabalho?": ["Pausa para almoço"],
@@ -180,6 +184,10 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche"]
   },
   de: {
+    "Ich wohne in Frankreich: Muss ich mein Luxemburger Gehalt dort angeben?": ["Gehalt in Frankreich angeben"],
+    "Wie lange bekommt man Arbeitslosengeld?": ["Wie viele Monate Arbeitslosengeld"],
+    "Wie erkenne ich mein Kind an, wenn wir nicht verheiratet sind?": ["Vaterschaft anerkennen, unverheiratet"],
+    "Ich kann meinen Strom nicht bezahlen. Darf man ihn mir abstellen?": ["Strom wird abgestellt"],
     "Schloss, Fenster oder Kühlschrank in der Mietwohnung kaputt: Wer zahlt?": ["Kühlschrank kaputt, Mieter"],
     "Wo macht man die technische Kontrolle und was kostet sie?": ["TÜV in Luxemburg, technische Kontrolle Preis"],
     "Wie viele Pausen stehen mir bei der Arbeit zu?": ["Mittagspause bei der Arbeit"],
@@ -278,6 +286,8 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Quanto dura la disoccupazione?": ["Quanti mesi di disoccupazione"],
+    "Non riesco a pagare l'elettricità, possono staccarmi la corrente?": ["Mi staccano la luce"],
     "Serratura, vetro o frigo rotto nella casa in affitto: chi paga?": ["Il frigo è rotto, sono in affitto"],
     "Dove fare la revisione dell'auto e quanto costa?": ["Prezzo della revisione"],
     "A quante pause ho diritto al lavoro?": ["Pausa pranzo al lavoro"],
@@ -362,6 +372,8 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido"]
   },
   es: {
+    "¿Cuánto dura el paro?": ["Cuántos meses de paro"],
+    "No puedo pagar la electricidad, ¿me pueden cortar la luz?": ["Me van a cortar la luz"],
     "Cerradura, cristal o nevera rota en el piso de alquiler: ¿quién paga?": ["Se rompió la nevera, soy inquilino"],
     "¿Dónde pasar la inspección del coche y cuánto cuesta?": ["ITV en Luxemburgo precio"],
     "¿A cuántas pausas tengo derecho en el trabajo?": ["Pausa para comer en el trabajo"],

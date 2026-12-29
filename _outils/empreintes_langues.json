@@ -31,7 +31,8 @@
    "J'ai reçu une ordonnance de paiement ou un huissier, que faire ?": "c4aa978dd894",
    "Je n'arrive plus à payer mes factures, qui peut m'aider ?": "647a17853090",
    "L'autre parent ne paie pas la pension alimentaire, que faire ?": "ec7bd94f72bc",
-   "Quelles aides pour un parent qui élève seul ses enfants ?": "69290306b1e4"
+   "Quelles aides pour un parent qui élève seul ses enfants ?": "69290306b1e4",
+   "Je ne peux pas payer mon électricité, peut-on me couper le courant ?": "ef57cf2b898b"
   },
   "bail": {
    "corps": "81b6da98f612",
@@ -58,7 +59,8 @@
    "Je suis frontalier et je viens d'être licencié au Luxembourg, qui me verse le chômage ?": "3504443305f0",
    "Au chômage, puis-je créer mon entreprise et garder mes indemnités ?": "02978affe614",
    "Mon nouveau travail est moins bien payé que l'ancien, existe-t-il une aide ?": "1a5cc6a74bff",
-   "Mon entreprise annonce un plan social, quels sont mes droits ?": "6a64995ac103"
+   "Mon entreprise annonce un plan social, quels sont mes droits ?": "6a64995ac103",
+   "Combien de temps dure le chômage ?": "e7ed27fb4f52"
   },
   "allocations": {
    "corps": "866b6e725801",
@@ -199,7 +201,8 @@
    "Combien de cigarettes et d'alcool puis-je rapporter du Luxembourg ?": "70b1a0635364",
    "Je travaille au Luxembourg, puis-je accoucher dans mon pays ?": "54730905ac64",
    "J'habite en France, en Belgique ou en Allemagne sans être européen : puis-je travailler au Luxembourg ?": "f33965a97f9f",
-   "Qu'est-ce qui coûte moins cher de l'autre côté de la frontière ?": "22d969eceac6"
+   "Qu'est-ce qui coûte moins cher de l'autre côté de la frontière ?": "22d969eceac6",
+   "Frontalier français : dois-je déclarer mon salaire luxembourgeois en France ?": "5715d9bf0526"
   },
   "assurance_sante": {
    "corps": "287bd67535c9",
@@ -300,7 +303,8 @@
    "Combien dure le congé de maternité ?": "3279dc924d90",
    "Quand faut-il demander le congé parental à son employeur ?": "57f565109846",
    "Comment adopter un enfant ?": "5b3ffc077e93",
-   "Quel nom de famille donner à notre bébé ?": "094c9ffe1946"
+   "Quel nom de famille donner à notre bébé ?": "094c9ffe1946",
+   "Comment reconnaître mon enfant si nous ne sommes pas mariés ?": "a31535507083"
   },
   "pension": {
    "corps": "49c619c98413",
@@ -662,7 +666,8 @@
    "J'ai reçu une ordonnance de paiement ou un huissier, que faire ?": "c4aa978dd894",
    "Je n'arrive plus à payer mes factures, qui peut m'aider ?": "647a17853090",
    "L'autre parent ne paie pas la pension alimentaire, que faire ?": "ec7bd94f72bc",
-   "Quelles aides pour un parent qui élève seul ses enfants ?": "69290306b1e4"
+   "Quelles aides pour un parent qui élève seul ses enfants ?": "69290306b1e4",
+   "Je ne peux pas payer mon électricité, peut-on me couper le courant ?": "ef57cf2b898b"
   },
   "bail": {
    "corps": "81b6da98f612",
@@ -689,7 +694,8 @@
    "Je suis frontalier et je viens d'être licencié au Luxembourg, qui me verse le chômage ?": "3504443305f0",
    "Au chômage, puis-je créer mon entreprise et garder mes indemnités ?": "02978affe614",
    "Mon nouveau travail est moins bien payé que l'ancien, existe-t-il une aide ?": "1a5cc6a74bff",
-   "Mon entreprise annonce un plan social, quels sont mes droits ?": "6a64995ac103"
+   "Mon entreprise annonce un plan social, quels sont mes droits ?": "6a64995ac103",
+   "Combien de temps dure le chômage ?": "e7ed27fb4f52"
   },
   "allocations": {
    "corps": "866b6e725801",
@@ -811,7 +817,8 @@
    "Je travaille au Luxembourg, puis-je accoucher dans mon pays ?": "54730905ac64",
    "J'habite en France, en Belgique ou en Allemagne sans être européen : puis-je travailler au Luxembourg ?": "f33965a97f9f",
    "J'habite en France : dois-je déclarer mon compte luxembourgeois ?": "923b0e9ca90a",
-   "Qu'est-ce qui coûte moins cher de l'autre côté de la frontière ?": "22d969eceac6"
+   "Qu'est-ce qui coûte moins cher de l'autre côté de la frontière ?": "22d969eceac6",
+   "Frontalier français : dois-je déclarer mon salaire luxembourgeois en France ?": "5715d9bf0526"
   },
   "assurance_sante": {
    "corps": "287bd67535c9",
@@ -912,7 +919,8 @@
    "Combien dure le congé de maternité ?": "3279dc924d90",
    "Quand faut-il demander le congé parental à son employeur ?": "57f565109846",
    "Comment adopter un enfant ?": "5b3ffc077e93",
-   "Quel nom de famille donner à notre bébé ?": "094c9ffe1946"
+   "Quel nom de famille donner à notre bébé ?": "094c9ffe1946",
+   "Comment reconnaître mon enfant si nous ne sommes pas mariés ?": "a31535507083"
   },
   "pension": {
    "corps": "49c619c98413",
@@ -1274,7 +1282,8 @@
    "J'ai reçu une ordonnance de paiement ou un huissier, que faire ?": "c4aa978dd894",
    "Je n'arrive plus à payer mes factures, qui peut m'aider ?": "647a17853090",
    "L'autre parent ne paie pas la pension alimentaire, que faire ?": "ec7bd94f72bc",
-   "Quelles aides pour un parent qui élève seul ses enfants ?": "69290306b1e4"
+   "Quelles aides pour un parent qui élève seul ses enfants ?": "69290306b1e4",
+   "Je ne peux pas payer mon électricité, peut-on me couper le courant ?": "ef57cf2b898b"
   },
   "bail": {
    "corps": "81b6da98f612",
@@ -1301,7 +1310,8 @@
    "Je suis frontalier et je viens d'être licencié au Luxembourg, qui me verse le chômage ?": "3504443305f0",
    "Au chômage, puis-je créer mon entreprise et garder mes indemnités ?": "02978affe614",
    "Mon nouveau travail est moins bien payé que l'ancien, existe-t-il une aide ?": "1a5cc6a74bff",
-   "Mon entreprise annonce un plan social, quels sont mes droits ?": "6a64995ac103"
+   "Mon entreprise annonce un plan social, quels sont mes droits ?": "6a64995ac103",
+   "Combien de temps dure le chômage ?": "e7ed27fb4f52"
   },
   "allocations": {
    "corps": "866b6e725801",
@@ -1423,7 +1433,8 @@
    "Je travaille au Luxembourg, puis-je accoucher dans mon pays ?": "54730905ac64",
    "J'habite en France, en Belgique ou en Allemagne sans être européen : puis-je travailler au Luxembourg ?": "f33965a97f9f",
    "J'ai un emploi au Luxembourg et un petit travail dans mon pays : quelle sécurité sociale ?": "f58f67853b00",
-   "Qu'est-ce qui coûte moins cher de l'autre côté de la frontière ?": "22d969eceac6"
+   "Qu'est-ce qui coûte moins cher de l'autre côté de la frontière ?": "22d969eceac6",
+   "Frontalier français : dois-je déclarer mon salaire luxembourgeois en France ?": "5715d9bf0526"
   },
   "assurance_sante": {
    "corps": "287bd67535c9",
@@ -1524,7 +1535,8 @@
    "Combien dure le congé de maternité ?": "3279dc924d90",
    "Quand faut-il demander le congé parental à son employeur ?": "57f565109846",
    "Comment adopter un enfant ?": "5b3ffc077e93",
-   "Quel nom de famille donner à notre bébé ?": "094c9ffe1946"
+   "Quel nom de famille donner à notre bébé ?": "094c9ffe1946",
+   "Comment reconnaître mon enfant si nous ne sommes pas mariés ?": "a31535507083"
   },
   "pension": {
    "corps": "49c619c98413",
@@ -1946,7 +1958,8 @@
    "Je suis frontalier et je viens d'être licencié au Luxembourg, qui me verse le chômage ?": "3504443305f0",
    "Au chômage, puis-je créer mon entreprise et garder mes indemnités ?": "02978affe614",
    "Mon nouveau travail est moins bien payé que l'ancien, existe-t-il une aide ?": "1a5cc6a74bff",
-   "Mon entreprise annonce un plan social, quels sont mes droits ?": "6a64995ac103"
+   "Mon entreprise annonce un plan social, quels sont mes droits ?": "6a64995ac103",
+   "Combien de temps dure le chômage ?": "e7ed27fb4f52"
   },
   "sante_pratique": {
    "corps": "9c3e15276e63",
@@ -2083,7 +2096,8 @@
    "Combien de cigarettes et d'alcool puis-je rapporter du Luxembourg ?": "70b1a0635364",
    "Je travaille au Luxembourg, puis-je accoucher dans mon pays ?": "54730905ac64",
    "J'habite en France, en Belgique ou en Allemagne sans être européen : puis-je travailler au Luxembourg ?": "f33965a97f9f",
-   "Qu'est-ce qui coûte moins cher de l'autre côté de la frontière ?": "22d969eceac6"
+   "Qu'est-ce qui coûte moins cher de l'autre côté de la frontière ?": "22d969eceac6",
+   "Frontalier français : dois-je déclarer mon salaire luxembourgeois en France ?": "5715d9bf0526"
   },
   "maladie": {
    "corps": "d1f9901755e6",
@@ -2116,7 +2130,8 @@
    "Combien dure le congé de maternité ?": "3279dc924d90",
    "Quand faut-il demander le congé parental à son employeur ?": "57f565109846",
    "Comment adopter un enfant ?": "5b3ffc077e93",
-   "Quel nom de famille donner à notre bébé ?": "094c9ffe1946"
+   "Quel nom de famille donner à notre bébé ?": "094c9ffe1946",
+   "Comment reconnaître mon enfant si nous ne sommes pas mariés ?": "a31535507083"
   },
   "choisir_commune": {
    "corps": "681b8f746416",
@@ -2179,7 +2194,8 @@
    "J'ai reçu une ordonnance de paiement ou un huissier, que faire ?": "c4aa978dd894",
    "Je n'arrive plus à payer mes factures, qui peut m'aider ?": "647a17853090",
    "L'autre parent ne paie pas la pension alimentaire, que faire ?": "ec7bd94f72bc",
-   "Quelles aides pour un parent qui élève seul ses enfants ?": "69290306b1e4"
+   "Quelles aides pour un parent qui élève seul ses enfants ?": "69290306b1e4",
+   "Je ne peux pas payer mon électricité, peut-on me couper le courant ?": "ef57cf2b898b"
   },
   "probleme_travail": {
    "corps": "022a06615a9c",

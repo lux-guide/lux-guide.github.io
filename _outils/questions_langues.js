@@ -8,6 +8,7 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "they will cut off my electricity": "coup_dur", "recognise my child, unmarried": "conge_parental",
     "lunch break at work": "contrat_travail", "car inspection price": "vehicule", "my fridge broke, i am a tenant": "probleme_logement",
     "what to do this weekend": "sorties", "places to visit with kids": "sorties", "free museums": "sorties", "when is the Schueberfouer": "sorties",
     "my son takes drugs": "sante_pratique", "fly alone with my child": "papiers", "my ex wants to leave with the kids": "separation", "I bought a washing machine and it broke": "reclamation",
@@ -47,6 +48,7 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "vão cortar-me a luz": "coup_dur", "quantos meses de desemprego": "chomage",
     "pausa para almoço": "contrat_travail", "preço da inspeção do carro": "vehicule", "o frigorífico avariou, sou inquilino": "probleme_logement",
     "onde ir com as crianças": "sorties", "museus gratuitos": "sorties", "onde nadar no verão": "sorties",
     "problema de álcool com o meu marido": "sante_pratique", "viajar sozinha com o meu filho": "papiers", "o meu ex quer levar os filhos": "separation",
@@ -87,6 +89,7 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "Strom wird abgestellt": "coup_dur", "Vaterschaft anerkennen, unverheiratet": "conge_parental", "Wie viele Monate Arbeitslosengeld": "chomage", "Gehalt in Frankreich angeben": "frontalier",
     "Mittagspause bei der Arbeit": "contrat_travail", "TÜV in Luxemburg, technische Kontrolle Preis": "vehicule", "Kühlschrank kaputt, Mieter": "probleme_logement",
     "Ausflug mit Kindern": "sorties", "wo kann man wandern": "sorties", "kostenlose Museen": "sorties",
     "mein Sohn nimmt Drogen": "sante_pratique", "Nachname für das Baby und mein Mann": "conge_parental", "meine Waschmaschine ist kaputt gegangen Garantie": "reclamation",
@@ -127,6 +130,7 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "mi staccano la luce": "coup_dur", "quanti mesi di disoccupazione": "chomage",
     "pausa pranzo al lavoro": "contrat_travail", "prezzo della revisione": "vehicule", "il frigo è rotto, sono in affitto": "probleme_logement",
     "dove andare con i bambini": "sorties", "musei gratuiti": "sorties",
     "mio figlio si droga": "sante_pratique", "ho comprato una lavatrice e si è rotta": "reclamation",
@@ -167,6 +171,7 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "me van a cortar la luz": "coup_dur", "cuántos meses de paro": "chomage",
     "pausa para comer en el trabajo": "contrat_travail", "itv en luxemburgo precio": "vehicule", "se rompió la nevera, soy inquilino": "probleme_logement",
     "qué hacer el fin de semana": "sorties", "dónde hacer senderismo": "sorties",
     "mi hijo toma drogas": "sante_pratique", "compré una lavadora y se rompió": "reclamation", "mi ex quiere llevarse a los niños": "separation",
