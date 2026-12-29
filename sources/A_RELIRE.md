@@ -1,6 +1,6 @@
 # Sources à relire
 
-Écrit par `node _outils/sources.js`, passage du 2026-12-28. Ne pas modifier à la main.
+Écrit par `node _outils/sources.js`, passage du 2026-12-29. Ne pas modifier à la main.
 
 Marche à suivre : ouvrir la page, comparer avec chaque fiche citée, corriger la fiche et sa mention « page lue le », relancer `node _outils/pages.js`, puis `node _outils/sources.js --lu <morceau de l'adresse>`.
 
@@ -12,7 +12,7 @@ Rien.
 
 Rien.
 
-## Impossibles à vérifier d'ici (22)
+## Impossibles à vérifier d'ici (19)
 
 Le réseau de la session refuse ces sites, ou le site refuse les robots : à ouvrir depuis un navigateur ordinaire.
 
@@ -28,15 +28,9 @@ Le réseau de la session refuse ces sites, ou le site refuse les robots : à ouv
 - [ ] Your Europe, voyager avec des animaux de compagnie dans l'Union
   https://europa.eu/youreurope/citizens/travel/carry/pets-and-other-animals/index_fr.htm
   Cité par : fiche/animaux
-- [ ] https://fns.public.lu/fr/avc/calculateur.html
-  https://fns.public.lu/fr/avc/calculateur.html
-  Cité par : app/ui.js
 - [ ] France, déclarer la cession d'un véhicule
   https://immatriculation.ants.gouv.fr/
   Cité par : fiche/vehicule
-- [ ] luxembourg.public.lu, vivre au Luxembourg
-  https://luxembourg.public.lu/fr/vivre.html
-  Cité par : fiche/banque
 - [ ] https://maison-orientation.public.lu/fr/etudes/portes-ouvertes-des-lycees-luxembourg/lycees-offre-internationale-luxembourg.html
   https://maison-orientation.public.lu/fr/etudes/portes-ouvertes-des-lycees-luxembourg/lycees-offre-internationale-luxembourg.html
   Cité par : app/donnees.js
@@ -49,9 +43,6 @@ Le réseau de la session refuse ces sites, ou le site refuse les robots : à ouv
 - [ ] Belgique, exporter un véhicule
   https://mobilit.belgium.be/fr/route/immatriculer-et-radier/exporter-un-vehicule-plaque-x
   Cité par : fiche/vehicule
-- [ ] https://pfi.public.lu/fr/citoyen/enregistrement/credit-impot.html
-  https://pfi.public.lu/fr/citoyen/enregistrement/credit-impot.html
-  Cité par : app/donnees.js, app/emprunt_aides.js
 - [ ] Portail Santé
   https://sante.public.lu/fr.html
   Cité par : fiche/sante_pratique

@@ -1,17 +1,216 @@
 [
- {"id": "vie-chere-2026", "date": "2026-12-28", "fin": "2026-12-31", "une": true, "theme": "Argent", "titre": "Allocation de vie chère 2026 : à demander avant le 31 décembre", "resume": "Elle va de 1 817 à 3 637 euros selon la taille du ménage, pour les revenus modestes, et la prime énergie se demande avec. La demande complète part au plus tard le jeudi 31 décembre 2026 au Fonds national de solidarité.", "change": "Le cachet de la poste fait foi. Après cette date, la demande est refusée. Il faut habiter le Luxembourg depuis au moins trois mois.", "source": ["Guichet.lu, allocation de vie chère et prime énergie", "https://guichet.public.lu/fr/citoyens/aides/famille-education/revenus-modestes/allocation-vie-chere.html"], "fiche": "changements_2027"},
- {"id": "geoportail", "date": "2026-12-23", "theme": "Services publics", "titre": "Le Géoportail est coupé après une cyberattaque", "resume": "Des serveurs du cadastre ont été piratés dans la nuit du 20 au 21 décembre. Au 23 décembre, le Géoportail national et la commande en ligne d'extraits cadastraux ne fonctionnent plus.", "change": "Un extrait du registre foncier s'obtient encore au guichet du cadastre, à la Cloche d'Or. Sur ce site, les couches officielles posées sur les cartes peuvent ne pas s'afficher.", "source": ["Gouvernement, communiqué du 23 décembre 2026", "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/23-cerc-act.html"]},
- {"id": "pensions-2027", "date": "2026-12-22", "theme": "Argent", "titre": "Les pensions augmentent de 2,3 % au 1er janvier 2027", "resume": "Elles suivent l'évolution des salaires, examinée chaque année par l'Inspection générale de la sécurité sociale.", "change": "Le communiqué ne mentionne aucune démarche : la hausse concerne les pensions en cours.", "source": ["Ministère de la Sécurité sociale, communiqué du 22 décembre 2026", "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/22-augmentation-pensions.html"], "fiche": "pension"},
- {"id": "urgences-fetes", "date": "2026-12-21", "fin": "2027-01-03", "theme": "Santé", "titre": "Urgences de la capitale : qui est de garde pendant les fêtes", "resume": "Le 31 décembre, le CHL et le Kirchberg reçoivent jusqu'à 15 h, puis le Kirchberg seul. Le 1er janvier, le Kirchberg jusqu'à 17 h, puis le CHL. Les 2 et 3 janvier, le CHL.", "change": "Vérifiez l'hôpital de garde avant de partir. En cas de danger, appelez le 112.", "source": ["Ministère de la Santé, communiqué du 21 décembre 2026", "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/21-urgences-fetes.html"]},
- {"id": "chomage-novembre", "date": "2026-12-21", "theme": "Travail", "titre": "Chômage à 6,3 %, mais plus d'offres d'emploi", "resume": "Fin novembre, 20 433 résidents cherchaient un emploi, 2,6 % de plus en un an. Les employeurs ont déclaré 3 083 nouveaux postes dans le mois, 31,4 % de plus qu'en novembre 2025.", "change": "La hausse touche surtout les jeunes et les diplômés. Les frontaliers inscrits à l'ADEM sont 17,6 % de plus en un an.", "source": ["ADEM, communiqué du 21 décembre 2026", "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/21-evolution-chomage.html"], "fiche": "emploi"},
- {"id": "vie-chere-2027", "date": "2026-12-18", "une": true, "theme": "Argent", "etat": "Publié", "titre": "Un seul complément de vie chère à partir de 2027", "resume": "Il remplace l'allocation de vie chère et la prime énergie : de 2 477 à 4 958 euros par an selon la taille du ménage, plus un supplément par enfant.", "change": "Il se demande une fois au Fonds national de solidarité. L'aide de 2026, elle, se demande au plus tard le 31 décembre 2026.", "source": ["Legilux, loi du 18 décembre 2026", "https://legilux.public.lu/eli/etat/leg/loi/2026/12/18/a666/jo"], "fiche": "changements_2027"},
- {"id": "bellegen-akt", "date": "2026-12-17", "theme": "Logement", "etat": "Voté", "titre": "Acheter son logement : le Bëllegen Akt passe à 45 000 €", "resume": "La Chambre a voté la hausse de ce crédit d'impôt, de 40 000 à 45 000 euros par personne, pour les actes signés depuis le 16 juillet 2026.", "change": "Si vous avez signé chez le notaire entre le 16 juillet et la publication de la loi, demandez à l'administration de l'enregistrement le remboursement du trop-payé.", "source": ["Ministère des Finances, communiqué du 17 décembre 2026", "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/17-roth-bellegen-akt.html"], "fiche": "achat"},
- {"id": "prix-logement", "date": "2026-12-17", "theme": "Logement", "titre": "Les loyers annoncés montent de 2,3 % en un an", "resume": "C'est un peu moins que l'inflation. Les chambres meublées augmentent plus vite, de 4,2 %. Les prix de vente gagnent 2,7 % en un an.", "change": "Pour un appartement ancien de 70 à 90 m², l'Observatoire estime 9 292 € le m² à Luxembourg-Ville et 5 485 € dans le Nord.", "source": ["Observatoire de l'Habitat, communiqué du 17 décembre 2026", "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/17-rapports-logement.html"], "fiche": "recherche_logement"},
- {"id": "energie-2027", "date": "2026-12-17", "une": true, "theme": "Argent", "etat": "Voté", "titre": "Électricité, gaz, mazout : les aides continuent en 2027", "resume": "Toute l'année 2027, l'État garde 4 centimes par kWh d'électricité sous 25 000 kWh par an, 15 centimes par mètre cube de gaz et 15 centimes par litre de mazout.", "change": "Ces montants réduisent le prix lui-même, et le communiqué ne mentionne aucune démarche. À la pompe, la réduction de 5 centimes par litre dure jusqu'à fin février 2027.", "source": ["Ministère des Finances, communiqué du 17 décembre 2026", "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/16-roth-resilienzpak.html"], "fiche": "energie"},
- {"id": "hollerich", "date": "2026-12-17", "theme": "Transports", "etat": "Voté", "titre": "Une grande gare à Hollerich d'ici 2034", "resume": "La Chambre a voté 280 millions d'euros pour un pôle qui réunira train, tram, bus et vélo, afin de soulager la gare centrale. Les travaux vont de 2027 à 2034.", "change": "À long terme, le quartier de Hollerich devient l'une des portes d'entrée de la capitale. À garder en tête si vous cherchez à vous y installer.", "source": ["Ministère de la Mobilité, communiqué du 17 décembre 2026", "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/18-feu-vert-projets.html"]},
- {"id": "budget-2027", "date": "2026-12-16", "theme": "Politique", "etat": "Voté", "titre": "Le budget 2027 de l'État est adopté", "resume": "35 députés de la majorité ont voté pour, 25 de l'opposition contre. La Chambre a aussi voté 150 millions d'euros pour contenir les frais de réseau électrique en 2027.", "change": "Les frais de réseau pèsent de 15 à 50 % d'une facture d'électricité : l'aide s'applique à tous les clients.", "source": ["Chambre des députés, séance du 16 décembre 2026", "https://www.chd.lu/fr/seance-publique-16-decembre-2026-debats-et-vote-budget-2027"]},
- {"id": "silence-vaut-accord", "date": "2026-12-16", "theme": "Politique", "etat": "En projet", "titre": "Permis de construire : le silence de la commune vaudrait accord", "resume": "Le gouvernement veut qu'une autorisation soit réputée accordée si la commune ne répond pas dans le délai légal. Les petits travaux auraient moins de formalités.", "change": "Rien pour l'instant : le projet de loi 8480 n'est pas voté, il vous faut toujours l'autorisation avant de commencer.", "source": ["Conseil de gouvernement du 16 décembre 2026", "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/16-conseil-gouvernement.html"]},
- {"id": "declaration-2025", "date": "2026-12-15", "fin": "2026-12-31", "une": true, "theme": "Impôts", "titre": "Déclaration d'impôt 2025 : dernier jour le 31 décembre", "resume": "La déclaration pour les revenus de 2025 doit être chez l'Administration des contributions directes au plus tard le jeudi 31 décembre 2026.", "change": "Elle se dépose en ligne sur MyGuichet. Le délai vaut aussi pour les frontaliers, et il ne se prolonge pas.", "source": ["Guichet.lu, 15 décembre 2026", "https://guichet.public.lu/fr/citoyens/actualites/2026/decembre/15-declaration-impots.html"], "fiche": "declaration_impot"},
- {"id": "pneus-hiver", "date": "2026-11-13", "theme": "Transports", "titre": "Pneus hiver obligatoires dès que la route gèle", "resume": "Avec du verglas, de la neige tassée ou fondante, ou des plaques de givre, il faut quatre pneus hiver ou toutes saisons du même type. L'avertissement taxé est de 74 euros.", "change": "Il n'y a pas de date de début ni de fin : c'est la météo du jour qui compte, pour toute voiture qui circule sur la voie publique.", "source": ["Guichet.lu, 13 novembre 2026", "https://guichet.public.lu/fr/citoyens/actualites/2026/novembre/13-pneus-hiver.html"]},
- {"id": "faux-messages", "date": "2026-11-12", "theme": "Services publics", "titre": "De faux messages au nom de Guichet.lu et de la police", "resume": "Des courriels et des SMS réclament une amende, une « synchronisation » bancaire ou promettent un remboursement, toujours dans l'urgence.", "change": "Un vrai message de MyGuichet ne contient jamais de lien direct pour payer. En cas de doute, tapez vous-même l'adresse du site.", "source": ["Guichet.lu, 12 novembre 2026", "https://guichet.public.lu/fr/citoyens/actualites/2026/novembre/12-phishing.html"]}
+ {
+  "id": "vie-chere-2026",
+  "date": "2026-12-28",
+  "fin": "2026-12-31",
+  "une": true,
+  "theme": "Argent",
+  "titre": "Allocation de vie chère 2026 : à demander avant le 31 décembre",
+  "resume": "Elle va de 1 817 à 3 637 euros selon la taille du ménage, pour les revenus modestes, et la prime énergie se demande avec. La demande complète part au plus tard le jeudi 31 décembre 2026 au Fonds national de solidarité.",
+  "change": "Le cachet de la poste fait foi. Après cette date, la demande est refusée. Il faut habiter le Luxembourg depuis au moins trois mois.",
+  "source": [
+   "Guichet.lu, allocation de vie chère et prime énergie",
+   "https://guichet.public.lu/fr/citoyens/aides/famille-education/revenus-modestes/allocation-vie-chere.html"
+  ],
+  "fiche": "changements_2027"
+ },
+ {
+  "id": "guichet-pommerloch-2026-12",
+  "date": "2026-12-28",
+  "fin": "2026-12-31",
+  "theme": "Services publics",
+  "titre": "Le bus de Guichet.lu est à Pommerloch jusqu'au 31 décembre",
+  "resume": "Pour faire une démarche avec quelqu'un à côté de soi, sans aller en ville. Le bus est sur le parking du centre commercial Knauf, du 28 au 31 décembre 2026, de 10 h à 17 h.",
+  "change": "Utile si MyGuichet vous résiste et que vous habitez le nord du pays. L'adresse : 19, route de Bastogne, à Pommerloch.",
+  "source": [
+   "Guichet.lu, Guichet.lu on tour à Pommerloch",
+   "https://guichet.public.lu/fr/citoyens/actualites/2026/decembre/28-guichet-on-tour.html"
+  ]
+ },
+ {
+  "id": "geoportail",
+  "date": "2026-12-23",
+  "theme": "Services publics",
+  "titre": "Le Géoportail est coupé après une cyberattaque",
+  "resume": "Des serveurs du cadastre ont été piratés dans la nuit du 20 au 21 décembre. Au 23 décembre, le Géoportail national et la commande en ligne d'extraits cadastraux ne fonctionnent plus.",
+  "change": "Un extrait du registre foncier s'obtient encore au guichet du cadastre, à la Cloche d'Or. Sur ce site, les couches officielles posées sur les cartes peuvent ne pas s'afficher.",
+  "source": [
+   "Gouvernement, communiqué du 23 décembre 2026",
+   "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/23-cerc-act.html"
+  ]
+ },
+ {
+  "id": "pensions-2027",
+  "date": "2026-12-22",
+  "theme": "Argent",
+  "titre": "Les pensions augmentent de 2,3 % au 1er janvier 2027",
+  "resume": "Elles suivent l'évolution des salaires, examinée chaque année par l'Inspection générale de la sécurité sociale.",
+  "change": "Le communiqué ne mentionne aucune démarche : la hausse concerne les pensions en cours.",
+  "source": [
+   "Ministère de la Sécurité sociale, communiqué du 22 décembre 2026",
+   "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/22-augmentation-pensions.html"
+  ],
+  "fiche": "pension"
+ },
+ {
+  "id": "urgences-fetes",
+  "date": "2026-12-21",
+  "fin": "2027-01-03",
+  "theme": "Santé",
+  "titre": "Urgences de la capitale : qui est de garde pendant les fêtes",
+  "resume": "Le 31 décembre, le CHL et le Kirchberg reçoivent jusqu'à 15 h, puis le Kirchberg seul. Le 1er janvier, le Kirchberg jusqu'à 17 h, puis le CHL. Les 2 et 3 janvier, le CHL.",
+  "change": "Vérifiez l'hôpital de garde avant de partir. En cas de danger, appelez le 112.",
+  "source": [
+   "Ministère de la Santé, communiqué du 21 décembre 2026",
+   "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/21-urgences-fetes.html"
+  ]
+ },
+ {
+  "id": "chomage-novembre",
+  "date": "2026-12-21",
+  "theme": "Travail",
+  "titre": "Chômage à 6,3 %, mais plus d'offres d'emploi",
+  "resume": "Fin novembre, 20 433 résidents cherchaient un emploi, 2,6 % de plus en un an. Les employeurs ont déclaré 3 083 nouveaux postes dans le mois, 31,4 % de plus qu'en novembre 2025.",
+  "change": "La hausse touche surtout les jeunes et les diplômés. Les frontaliers inscrits à l'ADEM sont 17,6 % de plus en un an.",
+  "source": [
+   "ADEM, communiqué du 21 décembre 2026",
+   "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/21-evolution-chomage.html"
+  ],
+  "fiche": "emploi"
+ },
+ {
+  "id": "vie-chere-2027",
+  "date": "2026-12-18",
+  "une": true,
+  "theme": "Argent",
+  "etat": "Publié",
+  "titre": "Un seul complément de vie chère à partir de 2027",
+  "resume": "Il remplace l'allocation de vie chère et la prime énergie : de 2 477 à 4 958 euros par an selon la taille du ménage, plus un supplément par enfant.",
+  "change": "Il se demande une fois au Fonds national de solidarité. L'aide de 2026, elle, se demande au plus tard le 31 décembre 2026.",
+  "source": [
+   "Legilux, loi du 18 décembre 2026",
+   "https://legilux.public.lu/eli/etat/leg/loi/2026/12/18/a666/jo"
+  ],
+  "fiche": "changements_2027"
+ },
+ {
+  "id": "bellegen-akt",
+  "date": "2026-12-17",
+  "theme": "Logement",
+  "etat": "Voté",
+  "titre": "Acheter son logement : le Bëllegen Akt passe à 45 000 €",
+  "resume": "La Chambre a voté la hausse de ce crédit d'impôt, de 40 000 à 45 000 euros par personne, pour les actes signés depuis le 16 juillet 2026.",
+  "change": "Si vous avez signé chez le notaire entre le 16 juillet et la publication de la loi, demandez à l'administration de l'enregistrement le remboursement du trop-payé.",
+  "source": [
+   "Ministère des Finances, communiqué du 17 décembre 2026",
+   "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/17-roth-bellegen-akt.html"
+  ],
+  "fiche": "achat"
+ },
+ {
+  "id": "prix-logement",
+  "date": "2026-12-17",
+  "theme": "Logement",
+  "titre": "Les loyers annoncés montent de 2,3 % en un an",
+  "resume": "C'est un peu moins que l'inflation. Les chambres meublées augmentent plus vite, de 4,2 %. Les prix de vente gagnent 2,7 % en un an.",
+  "change": "Pour un appartement ancien de 70 à 90 m², l'Observatoire estime 9 292 € le m² à Luxembourg-Ville et 5 485 € dans le Nord.",
+  "source": [
+   "Observatoire de l'Habitat, communiqué du 17 décembre 2026",
+   "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/17-rapports-logement.html"
+  ],
+  "fiche": "recherche_logement"
+ },
+ {
+  "id": "energie-2027",
+  "date": "2026-12-17",
+  "une": true,
+  "theme": "Argent",
+  "etat": "Voté",
+  "titre": "Électricité, gaz, mazout : les aides continuent en 2027",
+  "resume": "Toute l'année 2027, l'État garde 4 centimes par kWh d'électricité sous 25 000 kWh par an, 15 centimes par mètre cube de gaz et 15 centimes par litre de mazout.",
+  "change": "Ces montants réduisent le prix lui-même, et le communiqué ne mentionne aucune démarche. À la pompe, la réduction de 5 centimes par litre dure jusqu'à fin février 2027.",
+  "source": [
+   "Ministère des Finances, communiqué du 17 décembre 2026",
+   "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/16-roth-resilienzpak.html"
+  ],
+  "fiche": "energie"
+ },
+ {
+  "id": "hollerich",
+  "date": "2026-12-17",
+  "theme": "Transports",
+  "etat": "Voté",
+  "titre": "Une grande gare à Hollerich d'ici 2034",
+  "resume": "La Chambre a voté 280 millions d'euros pour un pôle qui réunira train, tram, bus et vélo, afin de soulager la gare centrale. Les travaux vont de 2027 à 2034.",
+  "change": "À long terme, le quartier de Hollerich devient l'une des portes d'entrée de la capitale. À garder en tête si vous cherchez à vous y installer.",
+  "source": [
+   "Ministère de la Mobilité, communiqué du 17 décembre 2026",
+   "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/18-feu-vert-projets.html"
+  ]
+ },
+ {
+  "id": "budget-2027",
+  "date": "2026-12-16",
+  "theme": "Politique",
+  "etat": "Voté",
+  "titre": "Le budget 2027 de l'État est adopté",
+  "resume": "35 députés de la majorité ont voté pour, 25 de l'opposition contre. La Chambre a aussi voté 150 millions d'euros pour contenir les frais de réseau électrique en 2027.",
+  "change": "Les frais de réseau pèsent de 15 à 50 % d'une facture d'électricité : l'aide s'applique à tous les clients.",
+  "source": [
+   "Chambre des députés, séance du 16 décembre 2026",
+   "https://www.chd.lu/fr/seance-publique-16-decembre-2026-debats-et-vote-budget-2027"
+  ]
+ },
+ {
+  "id": "silence-vaut-accord",
+  "date": "2026-12-16",
+  "theme": "Politique",
+  "etat": "En projet",
+  "titre": "Permis de construire : le silence de la commune vaudrait accord",
+  "resume": "Le gouvernement veut qu'une autorisation soit réputée accordée si la commune ne répond pas dans le délai légal. Les petits travaux auraient moins de formalités.",
+  "change": "Rien pour l'instant : le projet de loi 8480 n'est pas voté, il vous faut toujours l'autorisation avant de commencer.",
+  "source": [
+   "Conseil de gouvernement du 16 décembre 2026",
+   "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/16-conseil-gouvernement.html"
+  ]
+ },
+ {
+  "id": "declaration-2025",
+  "date": "2026-12-15",
+  "fin": "2026-12-31",
+  "une": true,
+  "theme": "Impôts",
+  "titre": "Déclaration d'impôt 2025 : dernier jour le 31 décembre",
+  "resume": "La déclaration pour les revenus de 2025 doit être chez l'Administration des contributions directes au plus tard le jeudi 31 décembre 2026.",
+  "change": "Elle se dépose en ligne sur MyGuichet. Le délai vaut aussi pour les frontaliers, et il ne se prolonge pas.",
+  "source": [
+   "Guichet.lu, 15 décembre 2026",
+   "https://guichet.public.lu/fr/citoyens/actualites/2026/decembre/15-declaration-impots.html"
+  ],
+  "fiche": "declaration_impot"
+ },
+ {
+  "id": "pneus-hiver",
+  "date": "2026-11-13",
+  "theme": "Transports",
+  "titre": "Pneus hiver obligatoires dès que la route gèle",
+  "resume": "Avec du verglas, de la neige tassée ou fondante, ou des plaques de givre, il faut quatre pneus hiver ou toutes saisons du même type. L'avertissement taxé est de 74 euros.",
+  "change": "Il n'y a pas de date de début ni de fin : c'est la météo du jour qui compte, pour toute voiture qui circule sur la voie publique.",
+  "source": [
+   "Guichet.lu, 13 novembre 2026",
+   "https://guichet.public.lu/fr/citoyens/actualites/2026/novembre/13-pneus-hiver.html"
+  ]
+ },
+ {
+  "id": "faux-messages",
+  "date": "2026-11-12",
+  "theme": "Services publics",
+  "titre": "De faux messages au nom de Guichet.lu et de la police",
+  "resume": "Des courriels et des SMS réclament une amende, une « synchronisation » bancaire ou promettent un remboursement, toujours dans l'urgence.",
+  "change": "Un vrai message de MyGuichet ne contient jamais de lien direct pour payer. En cas de doute, tapez vous-même l'adresse du site.",
+  "source": [
+   "Guichet.lu, 12 novembre 2026",
+   "https://guichet.public.lu/fr/citoyens/actualites/2026/novembre/12-phishing.html"
+  ]
+ }
 ]
