@@ -143,7 +143,9 @@
    "Le chauffage ou une fuite d'eau, qui paie la réparation ?": "e9e78ae25830",
    "Mon propriétaire peut-il entrer chez moi sans prévenir ?": "a3a1792b90f0",
    "On me refuse un logement à cause de mon origine, que faire ?": "ad342ed63ad0",
-   "Mon voisin fait du bruit la nuit, que faire ?": "05d20fe2e868"
+   "Mon voisin fait du bruit la nuit, que faire ?": "05d20fe2e868",
+   "Puis-je tondre ma pelouse le dimanche ?": "6edc820381fe",
+   "Qui doit enlever la neige du trottoir ?": "2588ecb983c1"
   },
   "violences": {
    "corps": "c91e3299a1fd",
@@ -160,7 +162,8 @@
    "corps": "840e32dcb4bc",
    "Je suis enceinte, que dois-je faire ?": "3b4e28b18784",
    "Mon enfant naît au Luxembourg : où et quand le déclarer ?": "b70f80694269",
-   "Bébé est né, quelles démarches faire en premier ?": "dfc592766f4b"
+   "Bébé est né, quelles démarches faire en premier ?": "dfc592766f4b",
+   "Comment devenir famille d'accueil pour un enfant ?": "5e201dc19a67"
   },
   "pension": {
    "corps": "49c619c98413",
@@ -196,7 +199,8 @@
   "vehicule": {
    "corps": "f6cb06fe922b",
    "Dans quel délai immatriculer un véhicule qu'on amène avec soi ?": "f08e4f5849fd",
-   "Comment vendre ma voiture au Luxembourg ?": "2225ed0233c1"
+   "Comment vendre ma voiture au Luxembourg ?": "2225ed0233c1",
+   "Où recharger ma voiture électrique en ville ?": "a17e8c960cc4"
   },
   "demenager": {
    "corps": "abb2cdcfee58",
@@ -210,7 +214,8 @@
    "corps": "ac4d81bd6a3a",
    "Puis-je garder mon numéro de téléphone si je change d'opérateur ?": "410d3ce13b8e",
    "Comment comparer les offres d'internet et de téléphone ?": "c68b01cad8ab",
-   "Combien de temps pour avoir internet ?": "fb3b5db316b8"
+   "Combien de temps pour avoir internet ?": "fb3b5db316b8",
+   "Comment résilier mon contrat internet ou de téléphone ?": "22dc95c3e424"
   },
   "independant": {
    "corps": "e7d1dbb4ec4e",
@@ -282,7 +287,8 @@
   "reclamation": {
    "corps": "0589257af641",
    "Je ne suis pas d'accord avec une décision de l'administration, que faire ?": "389fa808ae19",
-   "Vers qui se tourner en cas de litige avec un professionnel ?": "f06b5837f607"
+   "Vers qui se tourner en cas de litige avec un professionnel ?": "f06b5837f607",
+   "Mon vol est annulé ou en retard, à quoi ai-je droit ?": "41f8ff23dd30"
   },
   "assurance_habitation": {
    "corps": "911fb5251bc3",
@@ -307,10 +313,14 @@
    "corps": "9309b8511cf3",
    "J'ai perdu mon portefeuille ou mes papiers, que faire ?": "9c3809512059",
    "Comment obtenir un extrait de casier judiciaire ?": "8ddafdbd4ddc",
-   "Où faire traduire un document officiel ?": "fba18e85a15a"
+   "Où faire traduire un document officiel ?": "fba18e85a15a",
+   "Où faire légaliser une signature ?": "0267b0d4cdef",
+   "Un autre pays me demande une apostille, où l'obtenir ?": "7edd2c51e1da"
   },
   "administration": {
-   "corps": "2fcedf1de262"
+   "corps": "2fcedf1de262",
+   "À qui signaler un trou dans la route ou un lampadaire cassé ?": "bc71744cb243",
+   "J'entends une sirène ou mon téléphone sonne très fort, que faire ?": "a6d1eefb5c8e"
   },
   "luxtrust": {
    "corps": "7927bf2fdc89"
@@ -323,12 +333,14 @@
    "corps": "8c466a4d1e65",
    "Comment déclarer son chien au Luxembourg ?": "fbfe0890dbb2",
    "Mon animal est malade la nuit ou le dimanche, où aller ?": "b97476049067",
-   "Mon chien ou mon chat vient d'un pays hors de l'Union européenne, que faut-il ?": "dc10805ad315"
+   "Mon chien ou mon chat vient d'un pays hors de l'Union européenne, que faut-il ?": "dc10805ad315",
+   "J'ai trouvé ou perdu un chat ou un chien, que faire ?": "77b3e564a752"
   },
   "dechets": {
    "corps": "07744034348e",
    "Où garer ma voiture près de chez moi ?": "856afe86bd0f",
-   "Où jeter un vieux canapé ou un meuble ?": "a64d3d35ad62"
+   "Où jeter un vieux canapé ou un meuble ?": "a64d3d35ad62",
+   "Que faire des vieux médicaments ?": "685bb84d0609"
   },
   "choisir_commune": {
    "corps": "681b8f746416",
@@ -499,7 +511,9 @@
    "Le chauffage ou une fuite d'eau, qui paie la réparation ?": "e9e78ae25830",
    "Mon propriétaire peut-il entrer chez moi sans prévenir ?": "a3a1792b90f0",
    "Mon voisin fait du bruit la nuit, que faire ?": "05d20fe2e868",
-   "On me refuse un logement à cause de mon origine, que faire ?": "ad342ed63ad0"
+   "On me refuse un logement à cause de mon origine, que faire ?": "ad342ed63ad0",
+   "Puis-je tondre ma pelouse le dimanche ?": "6edc820381fe",
+   "Qui doit enlever la neige du trottoir ?": "2588ecb983c1"
   },
   "violences": {
    "corps": "c91e3299a1fd",
@@ -516,7 +530,8 @@
    "corps": "840e32dcb4bc",
    "Je suis enceinte, que dois-je faire ?": "3b4e28b18784",
    "Mon enfant naît au Luxembourg : où et quand le déclarer ?": "b70f80694269",
-   "Bébé est né, quelles démarches faire en premier ?": "dfc592766f4b"
+   "Bébé est né, quelles démarches faire en premier ?": "dfc592766f4b",
+   "Comment devenir famille d'accueil pour un enfant ?": "5e201dc19a67"
   },
   "pension": {
    "corps": "49c619c98413",
@@ -553,7 +568,8 @@
    "corps": "f6cb06fe922b",
    "Dans quel délai immatriculer un véhicule qu'on amène avec soi ?": "f08e4f5849fd",
    "Faut-il repasser le contrôle technique en arrivant au Luxembourg ?": "4ef71a3dd625",
-   "Comment vendre ma voiture au Luxembourg ?": "2225ed0233c1"
+   "Comment vendre ma voiture au Luxembourg ?": "2225ed0233c1",
+   "Où recharger ma voiture électrique en ville ?": "a17e8c960cc4"
   },
   "demenager": {
    "corps": "abb2cdcfee58",
@@ -567,7 +583,8 @@
    "corps": "ac4d81bd6a3a",
    "Puis-je garder mon numéro de téléphone si je change d'opérateur ?": "410d3ce13b8e",
    "Comment comparer les offres d'internet et de téléphone ?": "c68b01cad8ab",
-   "Combien de temps pour avoir internet ?": "fb3b5db316b8"
+   "Combien de temps pour avoir internet ?": "fb3b5db316b8",
+   "Comment résilier mon contrat internet ou de téléphone ?": "22dc95c3e424"
   },
   "independant": {
    "corps": "e7d1dbb4ec4e",
@@ -639,7 +656,8 @@
   "reclamation": {
    "corps": "0589257af641",
    "Je ne suis pas d'accord avec une décision de l'administration, que faire ?": "389fa808ae19",
-   "Vers qui se tourner en cas de litige avec un professionnel ?": "f06b5837f607"
+   "Vers qui se tourner en cas de litige avec un professionnel ?": "f06b5837f607",
+   "Mon vol est annulé ou en retard, à quoi ai-je droit ?": "41f8ff23dd30"
   },
   "assurance_habitation": {
    "corps": "911fb5251bc3",
@@ -664,10 +682,14 @@
    "corps": "9309b8511cf3",
    "J'ai perdu mon portefeuille ou mes papiers, que faire ?": "9c3809512059",
    "Comment obtenir un extrait de casier judiciaire ?": "8ddafdbd4ddc",
-   "Où faire traduire un document officiel ?": "fba18e85a15a"
+   "Où faire traduire un document officiel ?": "fba18e85a15a",
+   "Où faire légaliser une signature ?": "0267b0d4cdef",
+   "Un autre pays me demande une apostille, où l'obtenir ?": "7edd2c51e1da"
   },
   "administration": {
-   "corps": "2fcedf1de262"
+   "corps": "2fcedf1de262",
+   "À qui signaler un trou dans la route ou un lampadaire cassé ?": "bc71744cb243",
+   "J'entends une sirène ou mon téléphone sonne très fort, que faire ?": "a6d1eefb5c8e"
   },
   "luxtrust": {
    "corps": "7927bf2fdc89"
@@ -680,12 +702,14 @@
    "corps": "8c466a4d1e65",
    "Comment déclarer son chien au Luxembourg ?": "fbfe0890dbb2",
    "Mon animal est malade la nuit ou le dimanche, où aller ?": "b97476049067",
-   "Mon chien ou mon chat vient d'un pays hors de l'Union européenne, que faut-il ?": "dc10805ad315"
+   "Mon chien ou mon chat vient d'un pays hors de l'Union européenne, que faut-il ?": "dc10805ad315",
+   "J'ai trouvé ou perdu un chat ou un chien, que faire ?": "77b3e564a752"
   },
   "dechets": {
    "corps": "07744034348e",
    "Où garer ma voiture près de chez moi ?": "856afe86bd0f",
-   "Où jeter un vieux canapé ou un meuble ?": "a64d3d35ad62"
+   "Où jeter un vieux canapé ou un meuble ?": "a64d3d35ad62",
+   "Que faire des vieux médicaments ?": "685bb84d0609"
   },
   "choisir_commune": {
    "corps": "681b8f746416",
@@ -851,7 +875,9 @@
    "Mon logement est vendu, dois-je partir ?": "376343b4bfed",
    "Le chauffage ou une fuite d'eau, qui paie la réparation ?": "e9e78ae25830",
    "Mon propriétaire peut-il entrer chez moi sans prévenir ?": "a3a1792b90f0",
-   "Mon voisin fait du bruit la nuit, que faire ?": "05d20fe2e868"
+   "Mon voisin fait du bruit la nuit, que faire ?": "05d20fe2e868",
+   "Puis-je tondre ma pelouse le dimanche ?": "6edc820381fe",
+   "Qui doit enlever la neige du trottoir ?": "2588ecb983c1"
   },
   "violences": {
    "corps": "c91e3299a1fd",
@@ -868,7 +894,8 @@
    "corps": "840e32dcb4bc",
    "Je suis enceinte, que dois-je faire ?": "3b4e28b18784",
    "Mon enfant naît au Luxembourg : où et quand le déclarer ?": "b70f80694269",
-   "Bébé est né, quelles démarches faire en premier ?": "dfc592766f4b"
+   "Bébé est né, quelles démarches faire en premier ?": "dfc592766f4b",
+   "Comment devenir famille d'accueil pour un enfant ?": "5e201dc19a67"
   },
   "pension": {
    "corps": "49c619c98413",
@@ -904,7 +931,8 @@
   "vehicule": {
    "corps": "f6cb06fe922b",
    "Dans quel délai immatriculer un véhicule qu'on amène avec soi ?": "f08e4f5849fd",
-   "Comment vendre ma voiture au Luxembourg ?": "2225ed0233c1"
+   "Comment vendre ma voiture au Luxembourg ?": "2225ed0233c1",
+   "Où recharger ma voiture électrique en ville ?": "a17e8c960cc4"
   },
   "demenager": {
    "corps": "abb2cdcfee58",
@@ -918,7 +946,8 @@
    "corps": "ac4d81bd6a3a",
    "Puis-je garder mon numéro de téléphone si je change d'opérateur ?": "410d3ce13b8e",
    "Comment comparer les offres d'internet et de téléphone ?": "c68b01cad8ab",
-   "Combien de temps pour avoir internet ?": "fb3b5db316b8"
+   "Combien de temps pour avoir internet ?": "fb3b5db316b8",
+   "Comment résilier mon contrat internet ou de téléphone ?": "22dc95c3e424"
   },
   "independant": {
    "corps": "e7d1dbb4ec4e",
@@ -990,7 +1019,8 @@
   "reclamation": {
    "corps": "0589257af641",
    "Je ne suis pas d'accord avec une décision de l'administration, que faire ?": "389fa808ae19",
-   "Vers qui se tourner en cas de litige avec un professionnel ?": "f06b5837f607"
+   "Vers qui se tourner en cas de litige avec un professionnel ?": "f06b5837f607",
+   "Mon vol est annulé ou en retard, à quoi ai-je droit ?": "41f8ff23dd30"
   },
   "assurance_habitation": {
    "corps": "911fb5251bc3",
@@ -1015,10 +1045,14 @@
    "corps": "9309b8511cf3",
    "J'ai perdu mon portefeuille ou mes papiers, que faire ?": "9c3809512059",
    "Comment obtenir un extrait de casier judiciaire ?": "8ddafdbd4ddc",
-   "Où faire traduire un document officiel ?": "fba18e85a15a"
+   "Où faire traduire un document officiel ?": "fba18e85a15a",
+   "Où faire légaliser une signature ?": "0267b0d4cdef",
+   "Un autre pays me demande une apostille, où l'obtenir ?": "7edd2c51e1da"
   },
   "administration": {
-   "corps": "2fcedf1de262"
+   "corps": "2fcedf1de262",
+   "À qui signaler un trou dans la route ou un lampadaire cassé ?": "bc71744cb243",
+   "J'entends une sirène ou mon téléphone sonne très fort, que faire ?": "a6d1eefb5c8e"
   },
   "luxtrust": {
    "corps": "7927bf2fdc89"
@@ -1031,12 +1065,14 @@
    "corps": "8c466a4d1e65",
    "Comment déclarer son chien au Luxembourg ?": "fbfe0890dbb2",
    "Mon animal est malade la nuit ou le dimanche, où aller ?": "b97476049067",
-   "Mon chien ou mon chat vient d'un pays hors de l'Union européenne, que faut-il ?": "dc10805ad315"
+   "Mon chien ou mon chat vient d'un pays hors de l'Union européenne, que faut-il ?": "dc10805ad315",
+   "J'ai trouvé ou perdu un chat ou un chien, que faire ?": "77b3e564a752"
   },
   "dechets": {
    "corps": "07744034348e",
    "Où garer ma voiture près de chez moi ?": "856afe86bd0f",
-   "Où jeter un vieux canapé ou un meuble ?": "a64d3d35ad62"
+   "Où jeter un vieux canapé ou un meuble ?": "a64d3d35ad62",
+   "Que faire des vieux médicaments ?": "685bb84d0609"
   },
   "choisir_commune": {
    "corps": "681b8f746416",
@@ -1143,7 +1179,8 @@
   "vehicule": {
    "corps": "f6cb06fe922b",
    "Dans quel délai immatriculer un véhicule qu'on amène avec soi ?": "f08e4f5849fd",
-   "Comment vendre ma voiture au Luxembourg ?": "2225ed0233c1"
+   "Comment vendre ma voiture au Luxembourg ?": "2225ed0233c1",
+   "Où recharger ma voiture électrique en ville ?": "a17e8c960cc4"
   },
   "permis": {
    "corps": "3964c9b3c54c",
@@ -1201,7 +1238,8 @@
    "corps": "840e32dcb4bc",
    "Je suis enceinte, que dois-je faire ?": "3b4e28b18784",
    "Mon enfant naît au Luxembourg : où et quand le déclarer ?": "b70f80694269",
-   "Bébé est né, quelles démarches faire en premier ?": "dfc592766f4b"
+   "Bébé est né, quelles démarches faire en premier ?": "dfc592766f4b",
+   "Comment devenir famille d'accueil pour un enfant ?": "5e201dc19a67"
   },
   "choisir_commune": {
    "corps": "681b8f746416",
@@ -1256,7 +1294,9 @@
    "Le chauffage ou une fuite d'eau, qui paie la réparation ?": "e9e78ae25830",
    "Mon propriétaire peut-il entrer chez moi sans prévenir ?": "a3a1792b90f0",
    "On me refuse un logement à cause de mon origine, que faire ?": "ad342ed63ad0",
-   "Mon voisin fait du bruit la nuit, que faire ?": "05d20fe2e868"
+   "Mon voisin fait du bruit la nuit, que faire ?": "05d20fe2e868",
+   "Puis-je tondre ma pelouse le dimanche ?": "6edc820381fe",
+   "Qui doit enlever la neige du trottoir ?": "2588ecb983c1"
   },
   "emploi": {
    "corps": "8a7fa8a01ee4",
@@ -1295,7 +1335,8 @@
    "corps": "ac4d81bd6a3a",
    "Puis-je garder mon numéro de téléphone si je change d'opérateur ?": "410d3ce13b8e",
    "Comment comparer les offres d'internet et de téléphone ?": "c68b01cad8ab",
-   "Combien de temps pour avoir internet ?": "fb3b5db316b8"
+   "Combien de temps pour avoir internet ?": "fb3b5db316b8",
+   "Comment résilier mon contrat internet ou de téléphone ?": "22dc95c3e424"
   },
   "independant": {
    "corps": "e7d1dbb4ec4e",
@@ -1358,7 +1399,8 @@
   "reclamation": {
    "corps": "0589257af641",
    "Je ne suis pas d'accord avec une décision de l'administration, que faire ?": "389fa808ae19",
-   "Vers qui se tourner en cas de litige avec un professionnel ?": "f06b5837f607"
+   "Vers qui se tourner en cas de litige avec un professionnel ?": "f06b5837f607",
+   "Mon vol est annulé ou en retard, à quoi ai-je droit ?": "41f8ff23dd30"
   },
   "assurance_habitation": {
    "corps": "911fb5251bc3",
@@ -1383,10 +1425,14 @@
    "corps": "9309b8511cf3",
    "J'ai perdu mon portefeuille ou mes papiers, que faire ?": "9c3809512059",
    "Comment obtenir un extrait de casier judiciaire ?": "8ddafdbd4ddc",
-   "Où faire traduire un document officiel ?": "fba18e85a15a"
+   "Où faire traduire un document officiel ?": "fba18e85a15a",
+   "Où faire légaliser une signature ?": "0267b0d4cdef",
+   "Un autre pays me demande une apostille, où l'obtenir ?": "7edd2c51e1da"
   },
   "administration": {
-   "corps": "2fcedf1de262"
+   "corps": "2fcedf1de262",
+   "À qui signaler un trou dans la route ou un lampadaire cassé ?": "bc71744cb243",
+   "J'entends une sirène ou mon téléphone sonne très fort, que faire ?": "a6d1eefb5c8e"
   },
   "luxtrust": {
    "corps": "7927bf2fdc89"
@@ -1399,12 +1445,14 @@
    "corps": "8c466a4d1e65",
    "Comment déclarer son chien au Luxembourg ?": "fbfe0890dbb2",
    "Mon animal est malade la nuit ou le dimanche, où aller ?": "b97476049067",
-   "Mon chien ou mon chat vient d'un pays hors de l'Union européenne, que faut-il ?": "dc10805ad315"
+   "Mon chien ou mon chat vient d'un pays hors de l'Union européenne, que faut-il ?": "dc10805ad315",
+   "J'ai trouvé ou perdu un chat ou un chien, que faire ?": "77b3e564a752"
   },
   "dechets": {
    "corps": "07744034348e",
    "Où garer ma voiture près de chez moi ?": "856afe86bd0f",
-   "Où jeter un vieux canapé ou un meuble ?": "a64d3d35ad62"
+   "Où jeter un vieux canapé ou un meuble ?": "a64d3d35ad62",
+   "Que faire des vieux médicaments ?": "685bb84d0609"
   },
   "lire_adresse": {
    "corps": "932a0c40dbf2",

@@ -189,7 +189,7 @@ window.FICHES.vehicule = {
     "Six mois après la déclaration d'arrivée."
   ],
 
-  sources: [{ t: "Ministère allemand de l'environnement, pastille des zones à faibles émissions (page lue le 28 décembre 2026)", u: "https://www.bundesumweltministerium.de/themen/luft-laerm-mobilitaet/luft/umweltplakette-umweltzone" }, 
+  sources: [{ t: "Portail des transports, bornes de charge électriques (page lue le 29 décembre 2026)", u: "https://transports.public.lu/fr/conduire/bornes-charge-electriques.html" }, { t: "Chambre des députés, réponse sur le prix des recharges, août 2026 (page lue le 29 décembre 2026)", u: "https://wdocs-pub.chd.lu/docs/exped/2026/08/QP_64760_1786959534412.pdf" }, { t: "Ministère allemand de l'environnement, pastille des zones à faibles émissions (page lue le 28 décembre 2026)", u: "https://www.bundesumweltministerium.de/themen/luft-laerm-mobilitaet/luft/umweltplakette-umweltzone" }, 
     { t: "Guichet.lu, mise hors circulation définitive (page lue le 28 décembre 2026)", u: "https://guichet.public.lu/fr/citoyens/transport/transports-individuels/vehicule-motorise/vendre-retirer-vehicule/mise-hors-circulation-definitive.html" },
     { t: "SNCA, retirer un véhicule de la circulation (page lue le 28 décembre 2026)", u: "https://snca.public.lu/fr/vehicules/vendre-hors-circulation/vehicule-accidente.html" },
     { t: "Guichet.lu, vendre un véhicule immatriculé au Luxembourg (page lue le 28 décembre 2026)", u: "https://guichet.public.lu/fr/citoyens/transport/transports-individuels/vehicule-motorise/vendre-retirer-vehicule/vendre-vehicule-luxembourg.html" },

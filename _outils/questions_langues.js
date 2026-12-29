@@ -8,6 +8,7 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "where can i charge my tesla": "vehicule", "there is a pothole in my street": "administration", "I want to cancel my mobile contract": "telecom", "my flight was delayed 5 hours": "reclamation", "I lost my cat": "animaux", "how can I foster a child": "conge_parental", "can I drill on Sunday": "probleme_logement", "who clears the snow": "probleme_logement", "what to do with expired medicine": "dechets", "why is there a siren": "administration", "I need an apostille": "papiers", "certify my signature at the commune": "papiers",
     "I have been fired while pregnant": "probleme_travail", "do I need to change my driving licence from India": "permis", "how long can I stay without registering": "arrivee", "my wife is joining me from Brazil": "titre_sejour", "is there a baby bonus": "allocations", "my landlord wants to sell the flat, do I have to leave": "probleme_logement", "is public transport really free": "transport", "how do I register my newborn": "conge_parental",
     "Is a private pension worth it for tax?": "epargne", "What is 111bis?": "epargne|conseil_fiscal",
     "I am buying a used car, is there a contract template?": "acte",
@@ -24,6 +25,7 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "onde carregar o carro elétrico": "vehicule", "há um buraco na minha rua": "administration", "quero cancelar o contrato de telemóvel": "telecom", "o meu voo foi cancelado": "reclamation", "perdi o meu gato": "animaux", "quero ser família de acolhimento": "conge_parental", "posso fazer barulho ao domingo": "probleme_logement", "quem tem de limpar a neve": "probleme_logement", "o que faço com medicamentos fora de prazo": "dechets", "preciso de uma apostila": "papiers", "onde posso reconhecer a minha assinatura": "papiers",
     "o meu patrão não me pagou o salário": "contrat_travail", "como recebo a caução de volta": "bail", "quero trazer a minha mãe para viver comigo": "couple", "quanto custa a creche": "garde", "posso ter dois empregos": "contrat_travail", "como me inscrevo no centro de emprego": "chomage", "o senhorio quer vender a casa, tenho de sair": "probleme_logement", "o autocarro é mesmo grátis": "transport", "como registo o meu bebé": "conge_parental", "fui multado por excesso de velocidade": "permis",
     "Vale a pena um PPR no Luxemburgo?": "epargne", "O que é o 111bis?": "epargne|conseil_fiscal",
     "Vou comprar um carro usado, há um modelo de contrato?": "acte",
@@ -39,6 +41,7 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "wo kann ich mein auto laden": "vehicule", "wer repariert das Schlagloch in der Straße": "administration", "ich will meinen Handyvertrag kündigen": "telecom", "mein flug wurde gestrichen": "reclamation", "meine katze ist weg": "animaux", "wir wollen Pflegefamilie werden": "conge_parental", "darf man am Sonntag Rasen mähen": "probleme_logement", "muss ich den Schnee räumen": "probleme_logement", "wohin mit abgelaufenen Medikamenten": "dechets", "ich brauche eine Apostille für meine Geburtsurkunde": "papiers", "wo kann ich meine Unterschrift beglaubigen": "papiers", "warum heult die sirene": "administration",
     "wie bekomme ich meine Kaution zurück": "bail", "wo melde ich mich arbeitslos": "chomage", "kann ich zwei Jobs haben": "contrat_travail", "was kostet eine Kinderkrippe": "garde", "wird mein Diplom anerkannt": "emploi", "wie wechsle ich die Steuerklasse": "conseil_fiscal", "der Vermieter will die Wohnung verkaufen, muss ich raus": "probleme_logement", "wie melde ich mein Baby an": "conge_parental", "ich habe einen Strafzettel bekommen": "permis",
     "Lohnt sich eine private Altersvorsorge steuerlich?": "epargne", "Was ist 111bis?": "epargne|conseil_fiscal",
     "Ich kaufe ein gebrauchtes Auto, gibt es einen Muster-Kaufvertrag?": "acte",
@@ -54,6 +57,7 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "dove caricare la macchina elettrica": "vehicule", "c'è una buca nella strada": "administration", "voglio disdire il contratto del telefono": "telecom", "il mio volo è in ritardo": "reclamation", "ho perso il mio cane": "animaux", "vorrei diventare una famiglia affidataria per un bambino": "conge_parental", "posso tagliare l'erba la domenica": "probleme_logement", "chi spala la neve": "probleme_logement", "dove butto le medicine scadute": "dechets", "mi serve un'apostille": "papiers", "dove posso autenticare la mia firma": "papiers",
     "come riavere la cauzione": "bail", "posso avere due lavori": "contrat_travail", "quanto costa l'asilo nido": "garde", "voglio portare qui i miei genitori": "couple", "il padrone di casa vuole vendere, devo andarmene": "probleme_logement", "voglio mettermi in proprio": "independant", "l'autobus è davvero gratis": "transport", "come registro il mio neonato": "conge_parental", "ho preso una multa": "permis",
     "Conviene una pensione integrativa per le tasse?": "epargne", "Che cos'è il 111bis?": "epargne|conseil_fiscal",
     "Compro una macchina usata, c'è un modello di contratto?": "acte",
@@ -69,6 +73,7 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "dónde cargar el coche eléctrico": "vehicule", "hay un bache en mi calle": "administration", "quiero cancelar mi contrato de móvil": "telecom", "mi vuelo se ha cancelado": "reclamation", "he perdido a mi gato": "animaux", "quiero ser familia de acogida": "conge_parental", "puedo hacer ruido el domingo": "probleme_logement", "quién quita la nieve": "probleme_logement", "qué hago con las medicinas caducadas": "dechets", "necesito una apostilla": "papiers", "dónde puedo legalizar mi firma": "papiers",
     "mi jefe no me ha pagado el sueldo": "contrat_travail", "cómo recupero la fianza": "bail", "puedo tener dos trabajos": "contrat_travail", "cómo me apunto al paro": "chomage", "cuánto cuesta la guardería": "garde", "estoy enfermo, quién paga mi sueldo": "maladie", "el dueño quiere vender el piso, tengo que irme": "probleme_logement", "el autobús es gratis de verdad": "transport", "cómo registro a mi bebé": "conge_parental", "me han puesto una multa": "permis",
     "¿Me conviene un plan de pensiones privado?": "epargne", "¿Qué es el 111bis?": "epargne|conseil_fiscal",
     "Compro un coche de segunda mano, ¿hay un modelo de contrato?": "acte",
