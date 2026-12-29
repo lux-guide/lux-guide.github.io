@@ -5,6 +5,12 @@
 "use strict";
 module.exports = {
   en: {
+    "Is contraception free?": ["is the pill free", "free birth control"],
+    "At what age can you buy alcohol or cigarettes?": ["what is the drinking age", "legal age for alcohol"],
+    "What help is there to buy a bike?": ["grant for electric bikes", "subsidy for an electric bike"],
+    "I cannot log in to MyGuichet. Who do I call?": ["my luxtrust does not work", "luxtrust is blocked"],
+    "Aircraft noise bothers me. What can I do?": ["the planes are too loud at night", "plane noise"],
+    "What is REVIS and who can get it?": ["I have no income at all", "minimum income"],
     "Where can I charge my electric car in town?": ["where can I charge my tesla", "public charging station price"],
     "Who do I tell about a hole in the road or a broken street light?": ["there is a pothole in my street", "report a pothole"],
     "My flight is cancelled or late. What am I entitled to?": ["my flight was delayed 5 hours", "flight compensation"],
@@ -24,6 +30,10 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "A contraceção é gratuita?": ["a pílula é gratuita", "pílula de graça"],
+    "Com que idade se pode comprar álcool ou cigarros?": ["com que idade se pode beber álcool", "idade para beber álcool"],
+    "Não consigo entrar no MyGuichet. A quem ligo?": ["a minha luxtrust não funciona"],
+    "O barulho dos aviões incomoda-me. O que faço?": ["os aviões fazem muito barulho à noite"],
     "A quem comunico um buraco na estrada ou um candeeiro partido?": ["buraco na rua"],
     "Quem tem de tirar a neve do passeio?": ["quem limpa a neve"],
     "O que faço aos medicamentos velhos?": ["medicamentos fora de prazo", "deitar fora remédios"],
@@ -40,6 +50,14 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche"]
   },
   de: {
+    "Ist Verhütung kostenlos?": ["ist die pille kostenlos", "Antibabypille"],
+    "Wie bekomme ich in Luxemburg einen Schwangerschaftsabbruch?": ["wo kann ich abtreiben", "Abtreibung"],
+    "Welche Regeln gelten für E-Scooter?": ["brauche ich einen helm auf dem e-scooter", "E-Scooter Regeln Helm"],
+    "Ab welchem Alter darf man Roller oder Motorrad fahren?": ["ab wann darf mein sohn roller fahren", "Mofa fahren Alter"],
+    "Welche Hilfe gibt es beim Kauf eines Fahrrads?": ["prämie für ein elektrofahrrad", "Zuschuss für ein E-Bike"],
+    "Ich kann mich bei MyGuichet nicht anmelden. Wen rufe ich an?": ["mein luxtrust funktioniert nicht"],
+    "Der Fluglärm stört mich. Was kann ich tun?": ["die flugzeuge sind nachts zu laut", "Lärm der Flugzeuge"],
+    "Was ist das REVIS und wer hat Anspruch darauf?": ["wer bekommt das revis", "Grundeinkommen Sozialhilfe"],
     "Darf ich als Ausländer in Luxemburg wählen?": ["Darf ich als Deutscher hier wählen"],
     "Wo kann ich mein Elektroauto in der Stadt laden?": ["wo kann ich mein auto laden", "Ladestation Elektroauto"],
     "Wem melde ich ein Loch in der Straße oder eine kaputte Straßenlampe?": ["Schlagloch in der Straße"],
@@ -59,6 +77,12 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "La contraccezione è gratuita?": ["la pillola è gratuita"],
+    "Come si fa un'interruzione di gravidanza in Lussemburgo?": ["dove posso abortire", "aborto"],
+    "Dove è vietato fumare?": ["posso fumare ai tavolini all'aperto", "fumare fuori al bar"],
+    "A che età si possono comprare alcol o sigarette?": ["a che età si può bere alcol", "età per bere alcolici"],
+    "Non riesco a entrare in MyGuichet. Chi chiamo?": ["il mio luxtrust non funziona"],
+    "Il rumore degli aerei mi dà fastidio. Cosa faccio?": ["gli aerei fanno troppo rumore di notte"],
     "Dove ricarico l'auto elettrica in città?": ["dove caricare la macchina elettrica"],
     "Chi deve togliere la neve dal marciapiede?": ["chi spala la neve"],
     "Cosa faccio dei vecchi medicinali?": ["medicine scadute", "buttare via le medicine"],
@@ -74,6 +98,11 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido"]
   },
   es: {
+    "¿Son gratis los anticonceptivos?": ["la píldora es gratis"],
+    "¿Dónde está prohibido fumar?": ["puedo fumar en la terraza de un café"],
+    "¿A qué edad se puede comprar alcohol o tabaco?": ["a qué edad se puede beber alcohol", "edad para beber alcohol"],
+    "No consigo entrar en MyGuichet. ¿A quién llamo?": ["mi luxtrust no funciona"],
+    "El ruido de los aviones me molesta. ¿Qué hago?": ["los aviones hacen mucho ruido por la noche"],
     "¿A quién aviso de un bache o de una farola rota?": ["hay un bache en mi calle"],
     "¿Qué hago con los medicamentos viejos?": ["medicinas caducadas", "tirar medicamentos"],
     "Otro país me pide una apostilla. ¿Dónde la consigo?": ["necesito una apostilla"],
