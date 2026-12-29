@@ -1230,6 +1230,195 @@
    "Je n'arrive plus à payer mon loyer, qui peut m'aider ?": "b82eb5235822",
    "Comment avoir un avocat gratuit ?": "02a4573756e5",
    "J'ai trop de dettes, existe-t-il une procédure ?": "86e6d238110c"
+  },
+  "probleme_travail": {
+   "corps": "022a06615a9c",
+   "Je subis un harcèlement au travail, que faire ?": "d7095f2643ca",
+   "Suis-je protégée contre le licenciement si je suis enceinte ?": "b10ed34d7a0f",
+   "Que faire après un accident du travail ou de trajet ?": "e65ceec8c048"
+  },
+  "probleme_logement": {
+   "corps": "9cabe761e72c",
+   "Le chauffage ou une fuite d'eau, qui paie la réparation ?": "e9e78ae25830",
+   "Mon propriétaire peut-il entrer chez moi sans prévenir ?": "a3a1792b90f0",
+   "On me refuse un logement à cause de mon origine, que faire ?": "ad342ed63ad0",
+   "Mon voisin fait du bruit la nuit, que faire ?": "05d20fe2e868"
+  },
+  "emploi": {
+   "corps": "8a7fa8a01ee4",
+   "Comment trouver un travail au Luxembourg ?": "70d799f2103d",
+   "Quel travail trouver sans diplôme au Luxembourg ?": "7b254f3d9fa7",
+   "Quel CV faire pour le Luxembourg ?": "a9fadbdba173",
+   "Quels métiers recrutent le plus au Luxembourg ?": "99efb93abff7",
+   "Mon diplôme étranger est-il reconnu au Luxembourg ?": "427ffaadc50d",
+   "Faut-il être luxembourgeois pour travailler dans la fonction publique ?": "a47dec687ce0"
+  },
+  "demenager": {
+   "corps": "abb2cdcfee58",
+   "Je déménage, faut-il changer l'adresse de la carte grise ?": "a90c4a6e1990",
+   "Puis-je partir avant la fin de mon bail ?": "c8bba6dbbe17",
+   "Quel préavis pour quitter mon appartement ?": "507387a25f64",
+   "Sous quel délai le propriétaire doit-il rendre la garantie locative ?": "e691da411c05",
+   "Le propriétaire peut-il me demander de partir ?": "288dc3433846"
+  },
+  "assurance_sante": {
+   "corps": "287bd67535c9",
+   "Combien est remboursé un rendez-vous chez le médecin ?": "d769b842192e",
+   "Les soins chez le dentiste sont-ils remboursés ?": "77d8b5987fe5",
+   "Mon conjoint ne travaille pas, a-t-il l'assurance maladie avec moi ?": "c219b5d09c0b",
+   "Je n'ai pas de travail, comment avoir une assurance maladie ?": "2c5423bed025",
+   "Combien coûte un séjour à l'hôpital ?": "b0b52002f99f",
+   "Suis-je couvert si je tombe malade en vacances à l'étranger ?": "bd3f354c7dc2"
+  },
+  "achat": {
+   "corps": "64be16e8e6a0",
+   "Quels frais s'ajoutent au prix d'achat d'un logement ?": "e824bd9d6d2b",
+   "J'ai signé un compromis de vente, puis-je changer d'avis ?": "4cfb2859c9ce",
+   "Existe-t-il une prime de l'État pour acheter son logement ?": "d21f5bd41dba",
+   "Acheter un logement à deux sans être mariés, à quoi faire attention ?": "eee0763d1109"
+  },
+  "telecom": {
+   "corps": "ac4d81bd6a3a",
+   "Puis-je garder mon numéro de téléphone si je change d'opérateur ?": "410d3ce13b8e",
+   "Comment comparer les offres d'internet et de téléphone ?": "c68b01cad8ab",
+   "Combien de temps pour avoir internet ?": "fb3b5db316b8"
+  },
+  "independant": {
+   "corps": "e7d1dbb4ec4e",
+   "Comment créer ma société au Luxembourg ?": "b9c9e97cd9bf",
+   "Existe-t-il un statut de micro-entrepreneur au Luxembourg ?": "768e75b7d06f",
+   "Combien coûtent les cotisations sociales quand on est indépendant ?": "4f0adb52caca",
+   "Comment un indépendant paie-t-il ses impôts ?": "192807a5a4de"
+  },
+  "etudes": {
+   "corps": "0653a7f266e7",
+   "Un étudiant étranger peut-il travailler pendant ses études ?": "0a531daf89d3",
+   "Mon stage doit-il être payé ?": "067ec3c2c65e",
+   "Mon bac étranger est-il valable au Luxembourg ?": "68b3a9a0a50f",
+   "Comment faire un apprentissage au Luxembourg ?": "13b1ecf09434",
+   "Quel est le salaire d'un job d'été ?": "775e45530a32",
+   "Combien touche un étudiant avec l'aide de l'État luxembourgeois ?": "0924f4382cfe"
+  },
+  "couple": {
+   "corps": "0999c69841b4",
+   "Comment se marier au Luxembourg ?": "865634883306",
+   "Comment faire un PACS au Luxembourg ?": "14c4ef79df04",
+   "Je me suis marié à l'étranger, comment le faire reconnaître ici ?": "d7c3f15bd30b",
+   "Comment faire venir mes parents au Luxembourg ?": "a016633c5134",
+   "Change-t-on de nom après le mariage ?": "d001f1821342"
+  },
+  "separation": {
+   "corps": "48a27db631b6",
+   "Qui garde le logement en cas de divorce ?": "2e63e51a2dbe",
+   "Comment divorcer au Luxembourg ?": "d84c752498ea"
+  },
+  "deces": {
+   "corps": "6e55d8ac6096",
+   "Un proche est décédé, que faut-il faire ?": "1efef6d797d0",
+   "Combien de jours de congé pour un décès ?": "03fe29dfe8b6",
+   "Qui aide à payer un enterrement ?": "f02728cfd78c",
+   "Mes enfants paieront-ils un impôt sur mon héritage ?": "e74f48212ffe",
+   "Comment faire un testament ?": "ac059e4bb53c"
+  },
+  "handicap": {
+   "corps": "b4e74b802751",
+   "Mon parent âgé ne peut plus vivre seul, quelles solutions ?": "2e74febdead0",
+   "La maison de retraite est trop chère, existe-t-il une aide ?": "27d02ce0f35c",
+   "Comment obtenir une carte d'invalidité ?": "c92a372707d7",
+   "Comment demander l'assurance dépendance ?": "59f9c651a17d"
+  },
+  "langues": {
+   "corps": "6ca2027f382b",
+   "Peut-on trouver un travail sans parler français ?": "610431bb621d",
+   "Comment apprendre le luxembourgeois gratuitement en ligne ?": "88e438e5df38",
+   "Un adulte qui lit ou écrit mal peut-il prendre des cours gratuits ?": "fea658787df7",
+   "Puis-je apprendre le luxembourgeois pendant mes heures de travail ?": "410d54ee1b3f",
+   "Comment rencontrer du monde au Luxembourg ?": "530ebbf162f1"
+  },
+  "vote": {
+   "corps": "b0d23785a33a",
+   "Je suis étranger, est-ce que je peux voter au Luxembourg ?": "83f37b17d63d",
+   "Jusqu'à quand peut-on s'inscrire sur les listes électorales ?": "4ccbc6c2f33f",
+   "Le vote est-il vraiment obligatoire pour un étranger inscrit ?": "09eacb509626"
+  },
+  "reclamation": {
+   "corps": "0589257af641",
+   "Je ne suis pas d'accord avec une décision de l'administration, que faire ?": "389fa808ae19",
+   "Vers qui se tourner en cas de litige avec un professionnel ?": "f06b5837f607"
+  },
+  "assurance_habitation": {
+   "corps": "911fb5251bc3",
+   "Faut-il une assurance pour louer un logement ?": "d2fdf10d7ac0",
+   "On m'a volé mon vélo ou mon téléphone, que faire ?": "f70047f4b893"
+  },
+  "assurance_auto": {
+   "corps": "74af756afb39",
+   "J'ai eu un accident de voiture, que faire ?": "7e35bcfe8ddb",
+   "Les pneus d'hiver sont-ils obligatoires ?": "b4119f26c6fa",
+   "Quelles sont les limites de vitesse ?": "29821a9f31f3",
+   "Combien d'alcool peut-on boire avant de conduire ?": "d6f3b412f55e",
+   "Comment résilier mon assurance auto ou habitation ?": "c603015fd008"
+  },
+  "quitter": {
+   "corps": "77c00c9ee5be",
+   "Je pars vivre dans un autre pays, que faire avant de quitter le Luxembourg ?": "46926d7e34f1",
+   "Est-ce que je récupère mes impôts si je pars du Luxembourg en cours d'année ?": "61df3261b840",
+   "Est-ce que je perds ma retraite luxembourgeoise si je quitte le pays ?": "b9d409dd2ca9"
+  },
+  "papiers": {
+   "corps": "9309b8511cf3",
+   "J'ai perdu mon portefeuille ou mes papiers, que faire ?": "9c3809512059",
+   "Comment obtenir un extrait de casier judiciaire ?": "8ddafdbd4ddc",
+   "Où faire traduire un document officiel ?": "fba18e85a15a"
+  },
+  "administration": {
+   "corps": "2fcedf1de262"
+  },
+  "luxtrust": {
+   "corps": "7927bf2fdc89"
+  },
+  "emmenagement": {
+   "corps": "51beeab3b2ab",
+   "Faut-il un permis pour un abri de jardin ou de petits travaux ?": "48970064b523"
+  },
+  "animaux": {
+   "corps": "8c466a4d1e65",
+   "Comment déclarer son chien au Luxembourg ?": "fbfe0890dbb2",
+   "Mon animal est malade la nuit ou le dimanche, où aller ?": "b97476049067",
+   "Mon chien ou mon chat vient d'un pays hors de l'Union européenne, que faut-il ?": "dc10805ad315"
+  },
+  "dechets": {
+   "corps": "07744034348e",
+   "Où garer ma voiture près de chez moi ?": "856afe86bd0f",
+   "Où jeter un vieux canapé ou un meuble ?": "a64d3d35ad62"
+  },
+  "lire_adresse": {
+   "corps": "932a0c40dbf2",
+   "Comment savoir si une adresse est en zone inondable au Luxembourg ?": "7579cf4bff17",
+   "Que vérifier autour d'un logement avant de louer ou d'acheter ?": "d422ccd37869"
+  },
+  "logement_abordable": {
+   "corps": "c7141f6ebbd6",
+   "Qui peut prétendre à un logement à coût modéré ?": "0bbd5e1837a4"
+  },
+  "conseil_fiscal": {
+   "corps": "7d332d4e699c",
+   "Comment faire corriger une classe d'impôt inexacte ?": "a3af1736dfaa",
+   "Comment obtient-on sa fiche de retenue d'impôt ?": "537f29d74487"
+  },
+  "impatries": {
+   "corps": "6985f477f3a0",
+   "Qu'est-ce que le régime des impatriés ?": "0e41678cc748"
+  },
+  "interets": {
+   "corps": "a55731f8cd1d",
+   "Les intérêts d'un prêt immobilier sont-ils déductibles ?": "7d1f21799da7"
+  },
+  "metiers_sante": {
+   "corps": "cd8bf849ca1d",
+   "Mon diplôme d'aide-soignant est-il reconnu au Luxembourg ?": "3f5a9bed472a",
+   "Je suis infirmier ou infirmière, comment travailler au Luxembourg ?": "3956620c0ff5",
+   "Comment exercer comme médecin au Luxembourg ?": "f9a6140bfd59"
   }
  }
 }

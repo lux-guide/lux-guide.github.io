@@ -550,5 +550,597 @@ module.exports = {
       ["Je n'arrive plus à payer mon loyer, qui peut m'aider ?", "Ya no puedo pagar el alquiler. ¿Quién me puede ayudar?", "El office social de su municipio: ve a qué tiene derecho, ayuda con las solicitudes y puede adelantar una ayuda. Avise también al propietario y proponga un plan de pago por escrito. Mire además si tiene derecho a la ayuda al alquiler."],
       ["Comment avoir un avocat gratuit ?", "¿Cómo consigo un abogado gratis?", "Pida la asistencia jurídica (assistance judiciaire) al decano del Colegio de Abogados, en Luxemburgo o en Diekirch. La solicitud es gratuita. Los ingresos deben estar al nivel del REVIS, con excepciones según su situación. Un menor puede obtenerla sean cuales sean los ingresos de los padres."],
       ["J'ai trop de dettes, existe-t-il une procédure ?", "Tengo demasiadas deudas. ¿Hay algún procedimiento?", "Sí, el de sobreendeudamiento, para particulares que viven en Luxemburgo. Empieza con un intento de acuerdo en la comisión de mediación y, sin acuerdo, pasa al juez de paz. Evite cualquier crédito nuevo durante ese tiempo."]]
+  },
+  probleme_travail: {
+    fichier: "problema-en-el-trabajo", titre: "Un problema en el trabajo", seo: "Problemas en el trabajo en Luxemburgo: acoso, embarazo, accidente, domingo", theme: "En caso de dificultades",
+    resume: "Acoso, embarazo, accidente, trabajo en domingo, nómina que no llega: sus derechos y con quién hablar.",
+    corps: [
+      "Guárdelo todo por escrito, con las fechas. Hable primero con la delegación del personal, después con la Inspección de Trabajo, la ITM.",
+      { h: "Acoso moral" },
+      "Es un comportamiento que se repite y que daña su dignidad o su salud. Avise a la empresa por escrito: tiene que ponerle fin enseguida, sin que las medidas le perjudiquen a usted. Si no hace nada, usted o la delegación del personal pueden acudir a la ITM.",
+      "Un despido por represalia es nulo. Tiene 15 días para pedir al presidente del tribunal de trabajo que lo declare.",
+      { h: "Embarazada" },
+      "La empresa no puede despedirla desde que un médico confirma el embarazo y hasta doce semanas después del parto. Si la carta llega antes de esa confirmación, tiene ocho días para enviar un certificado por carta certificada. Después, 15 días para pedir al tribunal de trabajo que anule el despido.",
+      { h: "Accidente en el trabajo o de camino" },
+      "Avise enseguida a la empresa. Es ella quien declara el accidente al seguro de accidentes, la Association d'assurance accident. Si no lo hace, puede reclamar usted directamente, en el plazo de un año. El camino normal entre casa y trabajo está cubierto, también el desvío para dejar a un hijo o para compartir coche de forma regular. Vale igualmente para quien vive en un país vecino y está asegurado en Luxemburgo.",
+      { h: "Trabajar en domingo" },
+      "Cada hora en domingo se paga con un 70 % más. También tiene derecho a descanso: un día entero si trabajó más de cuatro horas, medio día si trabajó menos. Excepción: en hoteles, restaurantes y cafés, y en la agricultura, la ley da en su lugar dos días más de vacaciones, a partir de veinte domingos trabajados en el año. Su convenio colectivo puede ser mejor.",
+      { h: "Sin nómina" },
+      "La empresa tiene que darle cada mes una nómina exacta y detallada: horas, tarifas e importes. Al final del contrato, tiene cinco días para darle la última y pagar lo que falta."],
+    aRetenir: ["Embarazada y despedida: 8 días para enviar el certificado, 15 días para ir al tribunal.", "Accidente, incluso de camino: avisar enseguida a la empresa.", "Domingo: un 70 % más y un descanso, salvo en hoteles, restaurantes y agricultura."],
+    faq: [
+      ["Je subis un harcèlement au travail, que faire ?", "Sufro acoso en el trabajo. ¿Qué hago?", "Anote los hechos y las fechas, y avise a la empresa por escrito: tiene que poner fin al acoso de inmediato. Hable con la delegación del personal. Si nada cambia, acuda a la Inspección de Trabajo (ITM)."],
+      ["Suis-je protégée contre le licenciement si je suis enceinte ?", "Estoy embarazada. ¿Pueden despedirme?", "No, desde que un médico confirma el embarazo y hasta doce semanas después del parto. Si la carta llegó antes, envíe un certificado por carta certificada en ocho días. Después tiene 15 días para pedir al tribunal de trabajo que anule el despido."],
+      ["Que faire après un accident du travail ou de trajet ?", "He tenido un accidente en el trabajo o de camino. ¿Qué hago?", "Avise enseguida a la empresa: es ella quien lo declara al seguro de accidentes. Si no lo hace, puede reclamar usted mismo en el plazo de un año. El camino normal entre casa y trabajo está cubierto, también para quien vive en un país vecino."]]
+  },
+  probleme_logement: {
+    fichier: "problema-en-la-vivienda", titre: "Un problema con mi vivienda", seo: "Problemas con el casero en Luxemburgo: obras, humedad, venta, fin del contrato", theme: "En caso de dificultades",
+    resume: "Obras que se niegan a hacer, moho, vivienda en venta, fin del contrato, subarrendar: lo que dice la ley al inquilino.",
+    corps: [
+      "Alquila una vivienda y algo va mal. La ley protege bastante bien al inquilino, siempre que escriba y siga pagando el alquiler: no cumplir sus obligaciones puede acabar con el contrato.",
+      { h: "Obras, humedad, calefacción" },
+      "El propietario tiene que entregar la vivienda en buen estado y hacer todas las obras necesarias durante el contrato. Solo el pequeño mantenimiento es cosa suya. También responde de los defectos que impiden usar la vivienda, aunque no los conociera.",
+      "Haga fotos y envíe una carta certificada con un plazo preciso. Si nada cambia, puede decidir el juez de paz del lugar de la vivienda. Si unas obras urgentes duran más de cuarenta días, el alquiler baja en la misma proporción.",
+      { h: "La vivienda se vende" },
+      "La venta no acaba con su contrato. El nuevo dueño solo puede pedirle que se vaya si quiere vivir allí él o un familiar. Tiene que escribirlo por carta certificada en los tres meses después de la compra, con un plazo de seis meses. Usted puede pedir al juez de paz que lo prolongue, con salida como muy tarde doce meses después de la carta.",
+      { h: "El contrato llega a su fin" },
+      "No tiene que irse. El contrato sigue solo, sin límite de tiempo. El propietario solo puede ponerle fin para vivir allí él mismo o un familiar cercano, si usted no cumple sus obligaciones, o por otro motivo grave que tiene que demostrar.",
+      { h: "Subarrendar, compartir" },
+      "Subarrendar está permitido, salvo si el contrato lo prohíbe, lo que es frecuente: vuelva a leerlo. Para compartir de verdad la vivienda hacen falta el acuerdo del propietario y un acuerdo escrito entre todos. Todos responden juntos del alquiler. Quien se va avisa con tres meses y busca un sustituto."],
+    aRetenir: ["Escribir por carta certificada, guardar las pruebas, seguir pagando el alquiler.", "Venta o fin del contrato: no tiene que irse enseguida.", "Si nada se mueve: el juez de paz del lugar de la vivienda."],
+    faq: [
+      ["Le chauffage ou une fuite d'eau, qui paie la réparation ?", "Calefacción o fuga de agua: ¿quién paga la reparación?", "El propietario, para el tejado, la calefacción, el baño, las tuberías y todo lo que el tiempo ha gastado. El inquilino paga las pequeñas reparaciones y el mantenimiento. Avise enseguida al propietario por escrito, con fotos. Si hay daños, avise también a su seguro."],
+      ["Mon propriétaire peut-il entrer chez moi sans prévenir ?", "¿El propietario puede entrar en mi casa sin avisar?", "No. Puede tener una copia de las llaves, pero solo para una urgencia, como un incendio o una gran fuga. Para una visita o unas obras, tiene que acordarlo con usted. Tampoco puede cortarle el agua, la luz o la calefacción."],
+      ["On me refuse un logement à cause de mon origine, que faire ?", "Me niegan una vivienda por mi origen. ¿Qué hago?", "Está prohibido: la ley de 28 de noviembre de 2006 vale también para la vivienda. Guarde los anuncios y los mensajes. El Centre pour l'égalité de traitement informa y aconseja a las víctimas."],
+      ["Mon voisin fait du bruit la nuit, que faire ?", "Mi vecino hace ruido por la noche. ¿Qué hago?", "Hable primero con él, después avise al propietario o al administrador del edificio. Si sigue, llame a la policía durante el ruido: el ruido nocturno se multa. Anote los días y las horas."]]
+  },
+  emploi: {
+    fichier: "buscar-trabajo", titre: "Buscar trabajo", seo: "Trabajar en Luxemburgo: ADEM, currículum, idiomas y títulos", theme: "Trabajo",
+    resume: "Un mercado muy internacional, donde las empresas tienen que declarar sus vacantes al servicio público de empleo.",
+    corps: [
+      "La ADEM (Agence pour le développement de l'emploi) es el servicio público de empleo. Inscribirse da acceso a un acompañamiento, a formaciones y, con condiciones, al subsidio de desempleo. Solo por un detalle ya vale la pena: las empresas están obligadas por ley a declararle sus vacantes, y por eso tiene ofertas que no siempre salen en otro sitio.",
+      "El mercado es muy internacional. Una gran parte de los trabajadores viene cada día de Francia, Bélgica y Alemania. Hay por eso más competencia para cada puesto, y hablar varios idiomas cuenta mucho. Los sectores más activos son las finanzas, la tecnología, la logística, la salud y las instituciones europeas.",
+      "La candidatura es sobria, en francés o en inglés según la empresa. Escriba su nivel en cada idioma, y no una lista sin detalle: es lo primero que busca quien selecciona.",
+      { h: "Las instituciones europeas y el Estado" },
+      "Más de 14.000 personas trabajan en Luxemburgo para las instituciones europeas. Se entra por oposición, por una inscripción permanente para un contrato, o respondiendo a una oferta. Hay que ser ciudadano de la Unión y conocer dos de sus idiomas oficiales.",
+      "El Estado luxemburgués abre la mayor parte de sus puestos a los ciudadanos de la Unión, pero pide luxemburgués, francés y alemán. La policía, el ejército, la magistratura y, en principio, los ministerios quedan reservados a los luxemburgueses.",
+      { h: "Un título obtenido en el extranjero" },
+      "Hay dos trámites que no deben confundirse. El reconocimiento académico inscribe su título de enseñanza superior en el registro de títulos: permite usarlo e indica el nivel. El reconocimiento profesional sirve para las profesiones reguladas, antes de la autorización del ministerio competente. Cada uno cuesta 75 euros. Los títulos de la Universidad de Luxemburgo y los BTS luxemburgueses se reconocen automáticamente."],
+    aRetenir: ["Inscribirse en la ADEM da acceso a ofertas que no salen en otro sitio.", "Indicar el nivel en cada idioma.", "Más competencia por las regiones vecinas."],
+    faq: [
+      ["Comment trouver un travail au Luxembourg ?", "¿Cómo encontrar trabajo en Luxemburgo?", "Inscríbase en la ADEM, el servicio público de empleo: las empresas tienen que declararle sus vacantes. Escriba el currículum en francés o en inglés según la empresa, con su nivel en cada idioma. La salud, las finanzas, la logística y la informática contratan mucho."],
+      ["Quel travail trouver sans diplôme au Luxembourg ?", "¿Qué trabajo hay sin título en Luxemburgo?", "La limpieza, la cocina, fregar platos, reponer en las tiendas y la jardinería tienen cientos de ofertas al año. El Estado también contrata a personas sin pedir formación. En la limpieza la competencia es fuerte: inscríbase en la ADEM e indique los idiomas que habla."],
+      ["Quel CV faire pour le Luxembourg ?", "¿Qué currículum hacer para Luxemburgo?", "Un currículum sobrio, en francés o en inglés según la empresa. Escriba su nivel en cada idioma: es lo primero que busca quien selecciona."],
+      ["Quels métiers recrutent le plus au Luxembourg ?", "¿Qué profesiones contratan más en Luxemburgo?", "En un año, hasta finales de noviembre de 2026, las empresas buscaron sobre todo informáticos, contables, personal de limpieza, personal de cocina y secretarios. Los enfermeros, los educadores y los juristas están entre las veinte profesiones en las que falta personal."],
+      ["Mon diplôme étranger est-il reconnu au Luxembourg ?", "¿Se reconoce mi título extranjero en Luxemburgo?", "No siempre automáticamente. Para usar el título, inscriba un diploma de enseñanza superior en el registro de títulos: 75 euros por diploma. Para una profesión regulada hace falta un reconocimiento profesional y después una autorización. Son dos trámites distintos."],
+      ["Faut-il être luxembourgeois pour travailler dans la fonction publique ?", "¿Hay que ser luxemburgués para trabajar en la función pública?", "No siempre. La mayor parte de los puestos está abierta a los ciudadanos de la Unión, salvo la policía, el ejército, la magistratura y, en principio, los ministerios. Sobre todo hay que saber luxemburgués, francés y alemán: B2 en un idioma, B1 en los otros dos."]]
+  },
+  demenager: {
+    fichier: "mudarse-dentro-del-pais", titre: "Cambiar de vivienda", seo: "Mudarse en Luxemburgo: preaviso, fianza y nueva dirección", theme: "Vivienda",
+    resume: "Dejar el contrato sin pagar dos alquileres, recuperar la fianza y declarar la nueva dirección en ocho días.",
+    corps: [
+      "Ya vive aquí y busca algo más grande, más barato o mejor situado. La dificultad no es la misma que al llegar: hay que hacer coincidir el fin de un contrato con el inicio de otro. Vuelva a leer su contrato antes de la primera visita: es él quien marca el calendario.",
+      { h: "Cuándo y cómo avisar de que se va" },
+      "Durante el primer periodo del contrato, uno, dos o tres años por ejemplo, solo se va en la fecha de fin escrita en el contrato, con tres meses de preaviso. Pasado ese periodo, el contrato sigue sin fecha de fin: puede irse cuando quiera, siempre con tres meses de preaviso. Si el contrato prevé una renovación cada año, avise tres meses antes de la fecha de aniversario cuando sea posible: el Ministerio de Vivienda todavía describe esta cláusula, y así evita una discusión. La carta va certificada con acuse de recibo.",
+      "Para irse antes del final de ese primer periodo, lo más sencillo es un acuerdo con el propietario. En la práctica, le presenta a una persona que le sustituya y que firma con él un nuevo contrato. Pongan por escrito la fecha de salida, la inspección y la entrega de las llaves, con la firma de los dos. En una vivienda compartida, quien se va solo avisa al propietario y a los demás tres meses antes, y debe buscar un sustituto.",
+      { h: "Si es el propietario quien quiere recuperar la vivienda" },
+      "Solo puede hacerlo por un motivo grave y legítimo: una necesidad personal, alquileres u obligaciones sin cumplir, o grandes obras. Para una necesidad personal, el plazo es de seis meses, y usted tiene tres meses después de recibir la carta para pedir una prórroga al juez de paz. La venta de la vivienda, por sí sola, no acaba con el contrato.",
+      { h: "Recuperar la fianza" },
+      "La ley no obliga a hacer la inspección de salida (état des lieux de sortie), pero se compara con la de entrada: pídala y haga fotos con fecha. El desgaste normal no corre de su cuenta. Mientras tenga las llaves, el alquiler sigue contando.",
+      "La fianza se devuelve en dos veces. Si la inspección de salida está en orden y no se deben alquileres, la mitad vuelve como máximo un mes después de entregar las llaves, en mano o por carta certificada con acuse de recibo. Para el resto, el propietario tiene un mes después del fin del contrato para pedir las cuentas de los gastos, y después un mes tras recibirlas. En un edificio en copropiedad, el plazo puede llegar hasta la aprobación de las cuentas anuales. Todo lo que se quede tiene que justificarlo con documentos. Si se retrasa, envíe un requerimiento (mise en demeure) certificado con acuse de recibo: a partir de ahí, la deuda aumenta un 10 % del alquiler mensual por cada mes de retraso empezado.",
+      { h: "La nueva dirección" },
+      "Declárese en el municipio de la nueva vivienda en ocho días, aunque se quede en el mismo municipio. Él se ocupa de darle de baja en el antiguo. Se hace en ventanilla o en MyGuichet, con un documento de identidad y, en general, un extracto del contrato o el acuerdo del propietario. Una sola declaración puede servir para la pareja y los hijos menores.",
+      "El día de la salida, lea los contadores y envíe las cifras al proveedor. Avise después al seguro de la vivienda, al banco, a la empresa y al operador de internet."],
+    aRetenir: ["Primer periodo: irse en la fecha de fin. Después: cuando quiera, con tres meses de preaviso.", "Aviso por carta certificada con acuse de recibo, en general tres meses antes.", "La mitad de la fianza vuelve un mes después de las llaves, si todo está en orden.", "Nueva dirección declarada en el municipio en ocho días."],
+    faq: [
+      ["Je déménage, faut-il changer l'adresse de la carte grise ?", "Me mudo: ¿tengo que cambiar la dirección en los papeles del coche?", "Sí, en el plazo de un mes. Lo más sencillo: lleve el documento (carte grise) al municipio cuando declare la nueva dirección. También puede ir a la SNCA o enviarlo por correo. Recibe un certificado nuevo."],
+      ["Puis-je partir avant la fin de mon bail ?", "¿Puedo irme antes del fin de mi contrato de alquiler?", "Durante el primer periodo, solo con el acuerdo del propietario o si una cláusula lo permite, por ejemplo por un traslado al extranjero. Proponga un sustituto: muchas veces es lo que lo resuelve. Pasado ese periodo, se va cuando quiera, con tres meses de preaviso."],
+      ["Quel préavis pour quitter mon appartement ?", "¿Qué preaviso hay que dar para dejar mi piso?", "Tres meses, por carta certificada con acuse de recibo. Durante el primer periodo, se va solo en la fecha de fin escrita, salvo acuerdo del propietario o cláusula prevista. Después el contrato ya no tiene fecha de fin: se va cuando quiera, con esos tres meses."],
+      ["Sous quel délai le propriétaire doit-il rendre la garantie locative ?", "¿Cuánto tarda el propietario en devolver la fianza?", "La mitad en el mes siguiente a la entrega de las llaves, si la inspección de salida está en orden y no se deben alquileres. Para el resto, un mes para pedir las cuentas de los gastos y un mes después de recibirlas. Tras un requerimiento certificado, cada mes de retraso empezado añade un 10 % del alquiler mensual."],
+      ["Le propriétaire peut-il me demander de partir ?", "¿El propietario puede pedirme que me vaya?", "Solo por un motivo grave y legítimo: una necesidad personal, obligaciones sin cumplir o grandes obras. Para una necesidad personal, el plazo es de seis meses, y puede pedir una prórroga al juez de paz en los tres meses después de recibir la carta. Vender la vivienda no basta."]]
+  },
+  assurance_sante: {
+    fichier: "seguro-de-salud", titre: "Lo que cuesta la salud, y el seguro complementario", seo: "Salud en Luxemburgo: reembolsos, dentista, gafas y seguro complementario", theme: "Salud",
+    resume: "El seguro complementario es facultativo, pero cubre lo que la caja no paga: habitación individual, dentista y gafas.",
+    corps: [
+      "El seguro de salud obligatorio cubre lo esencial, pero deja una parte sin pagar en tres puntos: la habitación individual en el hospital, los tratamientos dentales caros y las gafas. Eso es lo que cubre un seguro complementario privado, que venden las aseguradoras y las mutualidades.",
+      "No es obligatorio, y depende de su situación. Una persona joven sin problemas de dientes puede pasar años sin él. Una familia con hijos que necesitan aparato, o quien quiere de verdad una habitación para él solo, recupera pronto el dinero.",
+      { h: "El periodo de carencia, lo primero que hay que mirar" },
+      "La mayoría de los contratos tiene un periodo de carencia (délai de carence) en el que ciertas garantías todavía no funcionan: a menudo varios meses para el dentista, a veces más para los aparatos. Contrátelo al llegar, antes de necesitarlo. Algunos piden también un cuestionario médico o excluyen enfermedades que ya tenía: lea esa parte antes de firmar.",
+      { h: "Comparar los límites, no el precio al mes" },
+      "Dos contratos con el mismo precio pueden pagar uno el doble que el otro. Mire el límite anual por tipo de tratamiento, sobre todo dentista y gafas, cuánto paga de la habitación individual y durante cuánto tiempo, y si hay un límite total.",
+      "Mire también si cubre tratamientos en el extranjero. Es importante para una familia recién llegada que todavía va al médico en su país los primeros años.",
+      { h: "Una particularidad" },
+      "A diferencia de los seguros de hogar o de coche, el seguro de salud complementario no tiene la ficha europea normalizada de dos páginas que ayuda a comparar. Hay que leer las condiciones generales y la tabla de garantías."],
+    aRetenir: ["Contratarlo al llegar, por el periodo de carencia.", "Comparar los límites por tratamiento, no el precio.", "Comprobar si cubre tratamientos en el extranjero."],
+    faq: [
+      ["Combien est remboursé un rendez-vous chez le médecin ?", "¿Cuánto me devuelven de una consulta médica?", "El 88 % de la tarifa oficial para un adulto, el 100 % antes de los 18 años, el 80 % si el médico va a su casa. En general lo paga todo y la CNS se lo devuelve después. Si el médico tiene el pago inmediato directo, solo paga su parte."],
+      ["Les soins chez le dentiste sont-ils remboursés ?", "¿Se reembolsa el dentista?", "Sí: el 88 % de la tarifa oficial para un adulto, el 100 % antes de los 18 años. La limpieza se paga dos veces al año. Las prótesis y los aparatos siguen otras reglas, con presupuesto: pregunte antes de empezar."],
+      ["Mon conjoint ne travaille pas, a-t-il l'assurance maladie avec moi ?", "Mi pareja no trabaja. ¿Está asegurada conmigo?", "Sí, sin pagar más, si están casados o son pareja registrada y si no tiene seguro propio. Pero no es automático: pídalo a la CNS, en el (+352) 2757-1 o con el formulario de contacto. Si vive en un país vecino, deciden las reglas de ese país."],
+      ["Je n'ai pas de travail, comment avoir une assurance maladie ?", "No tengo trabajo. ¿Cómo consigo un seguro de salud?", "Mire primero si su cónyuge puede asegurarle gratis. Si no, pida el seguro voluntario al CCSS: cuesta 155,19 € al mes. Si acaba de perder el seguro, haga la solicitud en 3 meses. Si nunca ha estado asegurado aquí, los tratamientos de los 3 primeros meses no se pagan."],
+      ["Combien coûte un séjour à l'hôpital ?", "¿Cuánto cuesta estar ingresado en el hospital?", "En una habitación normal paga 26,79 € al día, durante 30 días al año como máximo. Es gratis antes de los 18 años, y los 12 primeros días de un parto. En una habitación individual paga el suplemento, y los médicos pueden pedir un 66 % más."],
+      ["Suis-je couvert si je tombe malade en vacances à l'étranger ?", "¿Estoy cubierto si me pongo enfermo de vacaciones en mi país?", "Sí en la Unión Europea, Noruega, Islandia, Liechtenstein y Suiza, y también en Macedonia, Montenegro, Serbia y el Reino Unido, con la tarjeta sanitaria europea. Compruebe la fecha antes de salir y pídala al menos tres semanas antes. Para otros países, mire antes lo que paga la CNS."]]
+  },
+  achat: {
+    fichier: "comprar-vivienda", titre: "Comprar una vivienda", seo: "Comprar casa en Luxemburgo: entrada, Bëllegen Akt, IVA del 3 %, hipoteca", theme: "Vivienda",
+    resume: "Cuánto puede prestar el banco, y un IVA del 3 % que no es automático ni sin límite.",
+    corps: [
+      "La hipoteca tiene límites fijados por la CSSF. Quien compra su primera vivienda para vivir en ella puede financiar hasta el 100 % del valor. Quien ya tiene la suya, el 90 %, que el banco puede subir al 100 % con ciertas condiciones. Para alquilar, solo el 80 %. Estos porcentajes son sobre el valor de la vivienda: los gastos de escritura se pagan siempre con su dinero.",
+      { h: "El IVA del 3 %: con condiciones y con límite" },
+      "Para una vivienda nueva, el tipo del 3 % en vez del 17 % es una gran ventaja, muchas veces mal entendida. Hay que vivir en ella al menos dos años, y tener antes el acuerdo de la Administration de l'enregistrement. De ahí la mención « sous réserve d'acceptation » de los anuncios.",
+      "Y la ventaja tiene un límite de 50.000 euros por vivienda. Eso cubre unos 357.000 euros sin IVA. Por encima, el resto paga el 17 %. En una vivienda nueva cara, son fácilmente decenas de miles de euros.",
+      "Pregunte por eso al promotor: ¿el precio del anuncio ya incluye la parte al 17 %, o cuenta el 3 % sobre todo? Existe además un crédito fiscal sobre los gastos de registro, el Bëllegen Akt, para quien compra la vivienda en la que va a vivir. Es de 45.000 euros por persona para las escrituras firmadas desde el 16 de julio de 2026, por una ley de 18 de diciembre de 2026, y de 40.000 euros para las anteriores. Si su escritura es posterior al 16 de julio y contó solo 40.000 euros, pida la diferencia a la Administration de l'enregistrement, con el formulario de Guichet.lu."],
+    aRetenir: ["Primera vivienda: hasta el 100 % del valor, sin los gastos.", "Para alquilar: 80 % como máximo, es decir, un 20 % de entrada.", "IVA del 3 % hasta 50.000 euros de ventaja, después el 17 %."],
+    faq: [
+      ["Quels frais s'ajoutent au prix d'achat d'un logement ?", "¿Qué gastos se suman al precio de compra?", "Los de la escritura: derechos de registro y de transcripción, y el notario. El Bëllegen Akt borra una parte si va a vivir en la vivienda. En general, un banco no los presta: cuente con sus ahorros."],
+      ["J'ai signé un compromis de vente, puis-je changer d'avis ?", "He firmado un compromiso de compra. ¿Puedo echarme atrás?", "En principio no: la firma le compromete. Echarse atrás cuesta casi siempre el 10 % del precio. Antes de firmar, haga añadir una cláusula que anula la venta si el banco niega la hipoteca, con al menos 4 a 6 semanas para conseguirla."],
+      ["Existe-t-il une prime de l'État pour acheter son logement ?", "¿Hay una ayuda del Estado para comprar vivienda?", "Sí, de 500 a 10.000 €, y más para un piso o una casa adosada. Los ingresos anuales no pueden pasar de 52.233,65 € para una persona sola, o de 99.239,18 € con un hijo. Pídala en el año siguiente a la escritura."],
+      ["Acheter un logement à deux sans être mariés, à quoi faire attention ?", "Comprar entre dos sin estar casados: ¿a qué prestar atención?", "Cada uno puede pedir el Bëllegen Akt, hasta 45.000 euros por persona, es decir, 90.000 euros entre dos. Haga escribir ante notario la parte de cada uno. Si uno muere, el otro solo está protegido por un testamento y pagaría al menos el 15 % de impuesto, salvo con una pareja registrada desde hace tres años."]]
+  },
+  telecom: {
+    fichier: "internet-y-telefono", titre: "Internet y teléfono", seo: "Internet y teléfono en Luxemburgo: plazos, comparar, reclamar", theme: "Vivienda",
+    resume: "Plazos que cambian mucho con la época, una solución provisional que hay que pedir y una mediación gratuita.",
+    corps: [
+      "Los principales operadores fijos son POST, el operador histórico, Orange, Tango, Eltrona y Luxembourg Online. La fibra cubre las localidades principales, pero se comprueba en la dirección exacta y no en el municipio: en edificios antiguos, la conexión puede pararse en la entrada.",
+      { h: "Plazos que dependen de la época" },
+      "Cuente con dos a tres semanas entre el pedido y la instalación en un periodo normal. Esta media engaña: los meses en que mucha gente se muda, en general de junio a septiembre, alargan bastante los plazos, a veces más de un mes. El final del año y las vacaciones tienen el mismo efecto, porque hay menos técnicos.",
+      "Si la vivienda todavía no está conectada, pueden hacer falta dos visitas, una para llevar la fibra y otra para instalar el equipo. Tiene que estar presente en cada una, y una cita fallida puede cobrarse. Pida la fecha y la hora por escrito, y avise enseguida si el número de la calle o el nombre del timbre es distinto al del contrato.",
+      { h: "No quedarse sin conexión" },
+      "Pida siempre una solución 4G provisional: varios operadores prestan una durante la espera, pero pocas veces sin que se pida.",
+      { h: "Elegir la oferta" },
+      "Las ofertas juntan a menudo internet, teléfono fijo y televisión, con un compromiso de doce a veinticuatro meses. Una regla sencilla: puede subir de oferta en cualquier momento, pero pocas veces bajar. Empiece por poco y ajuste después. Prepare un documento de identidad, el contrato de alquiler o la escritura, y los datos bancarios.",
+      { h: "En caso de conflicto" },
+      "El servicio de mediación del regulador (Institut luxembourgeois de régulation, ILR) se ocupa de los conflictos con un operador, y es gratuito. Hay una condición: haber enviado una reclamación escrita al operador y no haber recibido respuesta, o haber recibido una que no satisface. Una llamada no cuenta. Escriba y guarde una copia."],
+    aRetenir: ["Dos a tres semanas, pero más de junio a septiembre.", "Pedir el 4G provisional: el operador no lo propone por su cuenta.", "Conflicto: primero una reclamación escrita, después la mediación gratuita."],
+    faq: [
+      ["Puis-je garder mon numéro de téléphone si je change d'opérateur ?", "¿Puedo conservar mi número si cambio de operador?", "Sí, fijo o móvil, entre operadores de Luxemburgo. Pídalo al nuevo operador. Este derecho vale para los números luxemburgueses, no para un número extranjero."],
+      ["Comment comparer les offres d'internet et de téléphone ?", "¿Cómo comparar las ofertas de internet y teléfono?", "Vaya a SmartCompare.lu, un comparador gratuito y neutral de la autoridad pública del sector. Para medir la velocidad de la línea, use Checkmynet.lu. Antes de firmar, el operador tiene que darle un resumen del contrato: mire la duración y las condiciones para salir."],
+      ["Combien de temps pour avoir internet ?", "¿Cuánto se tarda en tener internet?", "Dos a tres semanas en un periodo normal, pero bastante más de junio a septiembre. Pida una solución 4G provisional: varios operadores prestan una, pocas veces sin que se pida."]]
+  },
+  independant: {
+    fichier: "trabajar-por-cuenta-propia", titre: "Trabajar por cuenta propia", seo: "Autónomo en Luxemburgo: autorización, CCSS, IVA y cotizaciones", theme: "Trabajo",
+    resume: "Declararse al CCSS en ocho días, pedir la dispensa si gana poco, y comprobar la autorización antes de facturar.",
+    corps: [
+      "El inicio de una actividad por cuenta propia se declara al CCSS, el organismo de las cotizaciones, en ocho días, con la declaración de entrada para autónomos. Si la ejerce al lado de un empleo, la actividad es secundaria: las cotizaciones se calculan sobre los ingresos reales, pero con un mínimo de un tercio del salario mínimo.",
+      { h: "La dispensa para unos ingresos muy bajos" },
+      "Si los ingresos de la actividad no pasan de ese tercio en el año, puede pedir no estar afiliado. Dos puntos merecen atención. Primero, nunca es automático: se pide en un formulario distinto de la declaración de entrada. Después, tiene un precio: quien está dispensado no está cubierto por esta actividad en caso de enfermedad, jubilación, accidente y dependencia. No cambia nada si además tiene un empleo, pero piénselo bien si no lo tiene.",
+      "La dispensa tampoco da un número de afiliación. Si un cliente exige ese número para pagar, no es la buena opción. Y si Hacienda constata después unos ingresos por encima del límite, la afiliación pasa a ser obligatoria, con efecto retroactivo.",
+      { h: "La autorización de establecimiento, el olvido clásico" },
+      "Muchas actividades, como la consultoría y la formación a terceros, exigen antes una autorización (autorisation d'établissement). Facturar sin ella puede llevar a sanciones. Compruebe este punto antes de la primera factura, y no después: es el problema más frecuente y el que más tarda en resolverse."],
+    aRetenir: ["Ocho días después del inicio de la actividad.", "La dispensa se pide en un segundo formulario.", "Comprobar la autorización antes de facturar."],
+    faq: [
+      ["Comment créer ma société au Luxembourg ?", "¿Cómo crear mi empresa en Luxemburgo?", "Pida primero la autorización de establecimiento, en MyGuichet.lu. Después, dos formas corrientes: la SARL, ante notario, con al menos 12.000 euros de capital, o la SARL-S, desde 1 euro y sin notario. La House of Entrepreneurship aconseja antes de empezar. Si viene de fuera de la Unión, necesita también una autorización de residencia para trabajar por cuenta propia."],
+      ["Existe-t-il un statut de micro-entrepreneur au Luxembourg ?", "¿Hay un régimen de microempresa en Luxemburgo?", "No hemos encontrado ningún régimen con ese nombre. Lo más parecido es la empresa individual (entreprise individuelle): sin capital mínimo, pero responde de las deudas con sus bienes. En general hace falta una autorización, de 50 euros. Por debajo de 50.000 euros de ventas al año, puede no facturar el IVA."],
+      ["Combien coûtent les cotisations sociales quand on est indépendant ?", "¿Cuánto cotiza un autónomo en Luxemburgo?", "Cuente con cerca del 25 % de los ingresos profesionales, de ellos el 17 % para la jubilación. Al principio se calculan sobre el salario mínimo, 2.771,33 euros al mes. Se recalculan después de la liquidación del impuesto: si gana más, paga un complemento. Aparte dinero, o avise al CCSS en cuanto cambien los ingresos."],
+      ["Comment un indépendant paie-t-il ses impôts ?", "Soy autónomo: ¿cómo tributo?", "Nada se retiene antes: presenta una declaración cada año. Hacienda puede después pedir anticipos cuatro veces al año, el 10 de marzo, el 10 de junio, el 10 de septiembre y el 10 de diciembre. Si los ingresos bajan, puede pedir que los reduzcan. Un retraso cuesta un 0,6 % al mes: si tiene dificultades, pida más tiempo antes de la fecha."]]
+  },
+  etudes: {
+    fichier: "estudios-superiores-y-becas", titre: "Estudios superiores y becas", seo: "Estudiar en Luxemburgo: beca AideFi, plazos, visado y prácticas", theme: "Familia",
+    resume: "La ayuda del Estado se pide cada semestre en MyGuichet, con un plazo firme. Una solicitud tardía se rechaza.",
+    corps: [
+      "Luxemburgo apoya los estudios superiores con una ayuda llamada AideFi, que muchas familias conocen todavía como beca Cedies. No depende del país donde se estudia: un estudiante inscrito en Luxemburgo, en Bruselas, en París o en Viena puede pedirla, siempre que la formación esté reconocida y que cumpla las condiciones de vínculo con el país. Desde el curso 2026/2027 vale una nueva ley, de 6 de julio de 2026, que cambió varias reglas.",
+      { h: "Una ayuda en varias partes" },
+      "Hay becas, que no se devuelven, y un préstamo. Para 2026/2027, la beca de base es de 1.289 euros por semestre, para todos los estudiantes con derecho. La beca de movilidad, de 1.686 euros por semestre, es para quien estudia fuera del país donde reside y paga allí un alquiler. La beca por criterios sociales va de cero a 2.500 euros por semestre, según la renta imponible de la familia. La beca familiar añade 307 euros por semestre cuando varios hijos de la misma casa estudian al mismo tiempo, pagados de una vez en el semestre de verano.",
+      "Se añaden las tasas de matrícula, hasta 3.800 euros por curso, mitad en beca y mitad en préstamo, y un préstamo de 3.250 euros por semestre a tiempo completo, con garantía del Estado y un interés máximo del 1,8 %. El préstamo no es obligatorio: puede aceptar solo las becas. Una novedad: un premio de 250 euros para quien termina una formación por la que recibió la ayuda durante al menos un semestre a partir de 2026/2027. Hay que pedirlo.",
+      { h: "Dos solicitudes al año, con fechas firmes" },
+      "Aquí es donde se pierde más dinero. La ayuda no se renueva sola: hace falta una solicitud por semestre, presentada en MyGuichet por el propio estudiante, con o sin LuxTrust. Uno de los padres puede hacerlo con un mandato digital del estudiante. Para 2026/2027, el semestre de invierno se pedía del 3 de agosto al 30 de noviembre de 2026, y el de verano se pide del 1 de febrero al 31 de mayo de 2027. Del 1 de junio al 31 de julio de 2027 se pueden añadir tasas de matrícula. Una solicitud fuera de plazo se rechaza, sin otra oportunidad.",
+      "La solución es sencilla: preséntela a tiempo, aunque falte un documento. El expediente puede completarse en los tres meses siguientes a la notificación recibida en MyGuichet. Cuidado con las costumbres: el calendario cambió, y el plazo del semestre de verano ya no es el de los años anteriores.",
+      { h: "Residentes e hijos de trabajadores fronterizos" },
+      "El estudiante que vive en Luxemburgo con su familia es el caso sencillo. Quien solo está aquí para estudiar es tratado como no residente. Para el hijo de un trabajador fronterizo, la regla más común es esta: el padre o la madre debe trabajar en Luxemburgo, seguir manteniendo al estudiante, y haber trabajado aquí al menos cinco años en total en los diez años anteriores a la solicitud. Hay otros caminos, basados en un trabajo más largo o en la escuela y la estancia del estudiante en el país.",
+      "Los no residentes deben también pedir la ayuda del país donde viven y añadir la respuesta oficial, positiva o negativa. Una negativa por retraso o por expediente incompleto en ese país no basta. Son, pues, dos calendarios.",
+      "Dos límites, para acabar. Si los ingresos del propio estudiante pasan de media del 80 % del salario mínimo no cualificado durante el semestre, la ayuda solo se da como préstamo. Y desde 2026/2027, los doctorados y las especialidades médicas de tercer ciclo ya no dan derecho. En la Universidad de Luxemburgo, las tasas son iguales para los estudiantes extranjeros y varían según la formación."],
+    aRetenir: ["Una solicitud por semestre, en MyGuichet, hecha por el propio estudiante.", "Fuera de plazo se rechaza: presentar a tiempo y completar después.", "Hijo de trabajador fronterizo: cinco años de trabajo del padre o la madre en los últimos diez, y una solicitud en el país de residencia."],
+    faq: [
+      ["Un étudiant étranger peut-il travailler pendant ses études ?", "¿Un estudiante extranjero puede trabajar mientras estudia?", "Con un permiso de residencia de estudiante, sí: 15 horas por semana de media en un mes. En las vacaciones escolares este límite no se aplica. Si es ciudadano de la Unión, no necesita ese permiso."],
+      ["Mon stage doit-il être payé ?", "¿Tienen que pagarme las prácticas?", "Unas prácticas pedidas por la escuela se pagan a partir de cuatro semanas: al menos el 30 % del salario mínimo, unos 831 euros brutos al mes. Unas prácticas voluntarias se pagan el 40 % de cuatro a doce semanas, y después el 75 %: unos 1.108 y 2.078 euros. Siempre hace falta un acuerdo escrito."],
+      ["Mon bac étranger est-il valable au Luxembourg ?", "¿Vale mi bachillerato en Luxemburgo?", "Pide una equivalencia al Ministerio de Educación. Cuesta 75 o 125 euros según el título y no es automática. En general hacen falta doce años de escuela aprobados. Las condiciones cambian con el país: mire la lista en Guichet antes de pagar."],
+      ["Comment faire un apprentissage au Luxembourg ?", "¿Cómo hacer una formación de aprendiz en Luxemburgo?", "Inscríbase primero en la orientación profesional de la ADEM, aunque ya tenga empresa. Hay que tener 15 años, y el contrato se firma entre el 16 de julio y el 1 de noviembre. Un adulto también puede: la solicitud se presenta entre el 2 de mayo y el 15 de septiembre."],
+      ["Quel est le salaire d'un job d'été ?", "¿Cuánto se gana en un trabajo de verano?", "Al menos el 80 % del salario mínimo previsto para la edad. El contrato es para personas de 15 a 27 años, en las vacaciones escolares, como máximo 2 meses o 346 horas al año. Tiene que ser escrito y firmado como muy tarde el primer día."],
+      ["Combien touche un étudiant avec l'aide de l'État luxembourgeois ?", "¿Cuánto recibe un estudiante del Estado luxemburgués?", "Para 2026/2027, la beca de base es de 1.289 euros por semestre. Según la situación se añaden una beca de movilidad de 1.686 euros, una beca social de hasta 2.500 euros y una beca familiar de 307 euros, siempre por semestre. Hay además un préstamo de 3.250 euros por semestre, que no está obligado a aceptar."]]
+  },
+  couple: {
+    fichier: "matrimonio-y-pareja-registrada", titre: "Matrimonio y pareja registrada (PACS)", seo: "Casarse o registrarse como pareja en Luxemburgo: documentos e impuestos", theme: "Familia",
+    resume: "Dos estatutos, dos calendarios: el matrimonio da la clase 2 desde el primer año, la pareja registrada solo después de un año civil completo.",
+    corps: [
+      "En Luxemburgo, una pareja puede oficializar su situación de dos formas: el matrimonio civil o la declaración de pareja (partenariat), que todo el mundo llama PACS. Las dos se hacen en el municipio y están abiertas sea cual sea el sexo y la nacionalidad. La diferencia que más sorprende es el calendario del impuesto, muy favorable a los casados y más lento para las parejas registradas.",
+      { h: "Casarse: presentar el expediente pronto" },
+      "El matrimonio se prepara en el registro civil del municipio donde vive uno de los dos. El expediente se presenta como muy tarde un mes antes de la fecha deseada, y se aconseja ir dos a tres meses antes. Después, el municipio publica un aviso durante diez días, y la boda debe celebrarse en los doce meses siguientes.",
+      "Lo que tarda son los documentos del extranjero. Hace falta un certificado de nacimiento completo de menos de seis meses y una prueba de que está soltero, que para un extranjero es un certificado de capacidad matrimonial. Cualquier documento que no esté en francés, alemán o inglés tiene que traducirlo un traductor jurado. La lista exacta cambia con la nacionalidad y el municipio: pídala antes de encargar nada.",
+      { h: "La pareja registrada: sencilla, si viven juntos" },
+      "La declaración se hace entre los dos, en persona, en el municipio de su domicilio común. Cada uno debe residir legalmente en Luxemburgo y no estar ya casado ni en otra pareja registrada. El funcionario da un certificado a cada uno y envía la declaración al registro civil central en tres días. Esa inscripción es la que hace válida la pareja ante los demás. Un acuerdo sobre los bienes puede hacerse entonces o más tarde, y no es obligatorio. La declaración da derecho a un día de permiso especial.",
+      "Una unión hecha en el extranjero no hay que volver a hacerla. Si viven juntos legalmente en Luxemburgo, pueden pedir la inscripción en el registro civil (répertoire civil), que lleva el Parquet général. No es obligatorio, pero sin ella no pueden usar los efectos sociales y del derecho del trabajo. Para el impuesto no se exige: basta un documento de la autoridad extranjera que pruebe que la unión existió todo el año. Los documentos de otro país de la Unión se aceptan sin apostilla; los de otros países necesitan apostilla o legalización. Un matrimonio celebrado en el extranjero se prueba con el certificado de matrimonio, que el municipio pide ya en la declaración de llegada.",
+      { h: "El impuesto: inmediato para los casados, más tarde para las parejas" },
+      "Los casados residentes tributan juntos en la clase 2 desde el año de la boda: quien se casa en diciembre está en la clase 2 todo el año. También pueden elegir juntos una tributación individual, lo que solo interesa en casos particulares y merece un cálculo antes.",
+      "Para las parejas registradas nada es automático. La tributación conjunta solo se da si la piden los dos, con dos condiciones: la pareja existió del 1 de enero al 31 de diciembre del año en cuestión, y vivieron en la misma casa todo ese año. El año de la declaración queda por eso siempre fuera, igual que el año en que termina. Quien se registra en febrero de 2026 solo puede pedir la clase 2 para 2027, en la declaración presentada en 2028, firmada por los dos.",
+      "Otros dos efectos. La pareja que queda puede pedir una pensión de viudedad como un cónyuge. En las herencias, en cambio, las parejas registradas solo se tratan como casadas si la declaración está inscrita desde hace al menos tres años el día del fallecimiento. Una conversación con el notario sigue siendo útil."],
+    aRetenir: ["Casados: clase 2 desde el año de la boda, sea cual sea la fecha.", "Parejas registradas: tributación conjunta si se pide, después de un año civil completo de pareja y de casa común.", "Una unión extranjera se inscribe en el registro civil para tener efectos sociales; para el impuesto basta un certificado extranjero."],
+    faq: [
+      ["Comment se marier au Luxembourg ?", "¿Cómo casarse en Luxemburgo?", "En el municipio donde vive uno de los dos. Presente el expediente al menos un mes antes, y vaya dos a tres meses antes: los papeles del extranjero tardan. Hacen falta un certificado de nacimiento de menos de seis meses y una prueba de que todavía no está casado."],
+      ["Comment faire un PACS au Luxembourg ?", "¿Cómo registrarse como pareja de hecho en Luxemburgo?", "Vayan los dos, en persona, al municipio donde viven juntos. Hay que residir legalmente en Luxemburgo y no estar casado ni en otra pareja registrada. Cada uno recibe un certificado. La tributación conjunta solo llega después de un año civil completo."],
+      ["Je me suis marié à l'étranger, comment le faire reconnaître ici ?", "Me casé en el extranjero: ¿cómo hago que se reconozca aquí?", "Vayan juntos al municipio con el certificado de matrimonio, autenticado según las reglas del país donde se casaron. Si no está en francés, alemán o inglés, hágalo traducir. Avise después a la empresa, a la CNS y a Hacienda si su situación cambia."],
+      ["Comment faire venir mes parents au Luxembourg ?", "¿Cómo traer a mis padres a Luxemburgo?", "Ciudadano de la Unión: sus padres tienen derecho de residencia si están a su cargo. Ciudadano de otro país: el ministro puede autorizarlo si están a su cargo y sin apoyo familiar en su país. El expediente tiene que probar esa dependencia."],
+      ["Change-t-on de nom après le mariage ?", "¿Se cambia de apellido después de la boda?", "Oficialmente no: cada uno conserva el suyo. Puede usar el del cónyuge en el día a día y pedir en el municipio que se añada « époux de » o « épouse de » a sus papeles. Para cambiar de verdad de apellido, un luxemburgués se dirige al Ministerio de Justicia; los demás, a su país de origen."]]
+  },
+  separation: {
+    fichier: "separacion-y-divorcio", titre: "Separación y divorcio", seo: "Divorcio en Luxemburgo: las dos formas, abogado, vivienda e hijos", theme: "En caso de dificultades",
+    resume: "Dos formas de divorcio, un abogado casi siempre necesario, y medidas provisionales posibles desde el principio.",
+    corps: [
+      "Luxemburgo tiene dos formas de divorcio. La elección depende de una sola pregunta: ¿están de acuerdo en todo?",
+      { h: "De acuerdo en todo: el mutuo consentimiento" },
+      "No hay condición de edad ni de duración del matrimonio. Un notario hace el inventario y el reparto de los bienes, si los hay. Después, un abogado (avocat à la Cour) o un notario escribe un acuerdo: la vivienda de cada uno, la patria potestad, dónde viven los hijos, las contribuciones y las pensiones.",
+      { h: "Sin acuerdo: la ruptura irremediable" },
+      "Uno de los cónyuges, o los dos, se dirige al juez de familia a través de un abogado (avocat à la Cour). Les convocan en los 15 días siguientes a la entrega de los documentos, para una audiencia fijada como muy tarde un mes y ocho días después. Los certificados extranjeros deben ser recientes y estar traducidos por un traductor jurado, y legalizados si vienen de una autoridad extranjera.",
+      { h: "Mientras se espera la decisión" },
+      "El tribunal puede, en cualquier momento, fijar medidas provisionales: quién se queda en la vivienda, dónde viven los hijos, qué pensión se paga. Es posible una mediación familiar, y el juez puede dar hasta un mes para que se informen.",
+      "La separación de cuerpos (séparation de corps) acaba con la obligación de vivir juntos, pero no con el matrimonio. Piense también en el impuesto: un divorcio cambia la clase, pero no enseguida."],
+    aRetenir: ["Acuerdo total: un acuerdo escrito por abogado o notario.", "Desacuerdo: abogado y juez de familia.", "Las medidas provisionales pueden proteger desde el principio."],
+    faq: [
+      ["Qui garde le logement en cas de divorce ?", "¿Quién se queda con la vivienda en caso de divorcio?", "Si está casado y tiene un hijo de menos de 12 años que vive con usted, puede pedir al juez quedarse en la vivienda. Es posible aunque pertenezca al otro, dos años como máximo, y le paga una indemnización. Durante el proceso, el juez también puede decidir quién vive dónde."],
+      ["Comment divorcer au Luxembourg ?", "¿Cómo divorciarse en Luxemburgo?", "Si están de acuerdo en todo, un abogado o un notario escribe un acuerdo de divorcio por mutuo consentimiento. Si no, un abogado se dirige al juez de familia. El tribunal puede fijar medidas provisionales para la vivienda, los hijos y las pensiones."]]
+  },
+  deces: {
+    fichier: "tras-un-fallecimiento", titre: "Después del fallecimiento de un familiar", seo: "Fallecimiento de un familiar en Luxemburgo: qué hacer, ayudas y herencia", theme: "En caso de dificultades",
+    resume: "Lo que se hace los primeros días, a quién avisar después, y las ayudas que hay que pedir.",
+    corps: [
+      "No tiene que hacerlo todo solo: la funeraria puede declarar el fallecimiento por usted.",
+      { h: "Los primeros días" },
+      "El médico extiende un certificado. El fallecimiento se declara en el municipio donde ocurrió, con ese certificado y los documentos de la persona. El municipio da el certificado de defunción y las autorizaciones para el transporte y el entierro. Pida varios ejemplares: casi todos los organismos quieren uno.",
+      "Un trabajador tiene derecho a días especiales: 3 días por un cónyuge, una pareja registrada, un padre, una madre, un suegro o un hijo, 5 días por un hijo menor, 1 día por un abuelo, un nieto, un hermano o una hermana.",
+      { h: "A quién avisar" },
+      "La caja de enfermedad, la caja de pensiones, la empresa, el banco, los seguros, la escuela de los hijos, y el consulado si la persona era extranjera. Para el banco y para un coche a su nombre, un notario tiene que hacer un documento que prueba quiénes son los herederos (acte de notoriété).",
+      { h: "Lo que hay que pedir" },
+      "La ayuda para el entierro (indemnité funéraire) es de 1.289,91 euros al índice actual, hasta el importe de los gastos pagados. Envíe las facturas pagadas a la caja de enfermedad de la persona, con un extracto del certificado de defunción. La pensión de viudedad del cónyuge o de la pareja registrada no es automática: se pide a la caja nacional de pensiones, con condiciones.",
+      { h: "La herencia" },
+      "La declaración de sucesión se presenta en la Administration de l'enregistrement en los 6 meses siguientes a un fallecimiento en Luxemburgo. Son 8 meses si ocurrió en otro país de Europa, y más si fue más lejos. En el impuesto, un viudo o una viuda conserva la clase 2 durante tres años, y pasa después a la clase 1a."],
+    aRetenir: ["Declararlo en el municipio donde ocurrió, con el certificado del médico.", "Pensión de viudedad y ayuda para el entierro: hay que pedirlas.", "Declaración de sucesión: 6 meses para un fallecimiento en Luxemburgo."],
+    faq: [
+      ["Un proche est décédé, que faut-il faire ?", "Ha fallecido un familiar: ¿qué hay que hacer?", "Declárelo en el municipio donde ocurrió, con el certificado del médico. La funeraria puede hacerlo por usted. Pida varios ejemplares del certificado de defunción, y avise después a la caja de enfermedad, a la caja de pensiones, a la empresa y al banco."],
+      ["Combien de jours de congé pour un décès ?", "¿Cuántos días de permiso hay por un fallecimiento?", "Tres días por un cónyuge, una pareja registrada, un padre, una madre, un suegro o un hijo. Cinco días por un hijo menor. Un día por un abuelo, un nieto, un hermano o una hermana. Estos días no se quitan de sus vacaciones."],
+      ["Qui aide à payer un enterrement ?", "¿Quién ayuda a pagar un entierro?", "La caja de enfermedad de la persona paga hasta 1.289,91 euros a quien pagó. Envíele las facturas pagadas y un extracto del certificado de defunción. El importe cubre el ataúd, el transporte, la tumba, la incineración y las tasas del municipio. Pida dos presupuestos y los precios de su municipio."],
+      ["Mes enfants paieront-ils un impôt sur mon héritage ?", "¿Mis hijos pagarán impuestos por mi herencia?", "No, por la parte que la ley les da: el tipo es del 0 %. Si un testamento da a uno más que su parte, paga el 2,5 o el 5 % sobre lo que recibe de más. Aunque no haya impuesto, hay que presentar una declaración, en 6 meses si el fallecimiento es en Luxemburgo."],
+      ["Comment faire un testament ?", "¿Cómo hacer un testamento?", "Lo más sencillo: escríbalo entero a mano, con fecha y firma. Hecho en el ordenador no vale nada. Para que se encuentre, inscríbalo en el registro de últimas voluntades: 10 € en línea, 20 € en papel. También puede hacerlo ante un notario."]]
+  },
+  handicap: {
+    fichier: "discapacidad-y-dependencia", titre: "Discapacidad y dependencia", seo: "Discapacidad en Luxemburgo: tarjetas, aparcamiento, dependencia", theme: "Salud",
+    resume: "Tarjetas de invalidez, aparcamiento, transporte a petición, seguro de dependencia: qué existe y dónde pedirlo.",
+    corps: [
+      "Cada ayuda tiene su solicitud, y ninguna llega sola. Dos están abiertas a los trabajadores fronterizos.",
+      { h: "La tarjeta de invalidez o de prioridad" },
+      "Es gratuita, para quien tiene una incapacidad de al menos el 30 % y vive o trabaja de forma regular en Luxemburgo. La tarjeta A va del 30 al 49 % de invalidez física, la tarjeta B empieza en el 50 %. La tarjeta C es para quien no puede desplazarse sin otra persona, y da los mismos derechos a esa persona. La tarjeta de prioridad garantiza un asiento y prioridad en las colas.",
+      "El formulario se envía en dos ejemplares al ministère des Affaires intérieures, con dos fotografías y un documento de identidad. Un trabajador fronterizo añade un certificado de trabajo. No hace falta certificado médico: el control médico le contacta después. Con una tarjeta B o C, no paga el impuesto del coche, si lo pide.",
+      { h: "Aparcar y desplazarse" },
+      "La tarjeta azul de aparcamiento da acceso a las plazas reservadas, en Luxemburgo y en toda la Unión. Se pide al Ministerio de Movilidad, con un certificado médico de menos de tres meses. Hay que vivir en el país, y la discapacidad debe en principio durar más de seis meses.",
+      "Adapto es un transporte gratuito con reserva, a partir de los 12 años, para quien vive en el país y no puede, de forma definitiva, usar el transporte público. Una incapacidad pasajera, como una pierna rota, no da derecho.",
+      { h: "El seguro de dependencia" },
+      "El seguro de dependencia (assurance dépendance) paga la ayuda de otra persona para lavarse, ir al baño, comer, vestirse o moverse. Hay que necesitar al menos tres horas y media de ayuda por semana, durante más de seis meses. La edad y los ingresos no cuentan. La ayuda viene de un profesional, pagado directamente por la CNS, o de un familiar, y en ese caso se paga una cantidad al mes.",
+      "También puede pagar material y la adaptación de la vivienda, hasta 35.000 euros. No compre nada antes del acuerdo: después no hay reembolso.",
+      "Envíe el formulario a la CNS, con el informe de su médico, gratuito para usted. Un evaluador fija después una visita. Si se la niegan, tiene 40 días para oponerse, por carta certificada.",
+      "Un trabajador fronterizo asegurado en Luxemburgo puede recibir la cantidad mensual. Los cuidados y el material se piden a la caja de enfermedad del país donde vive."],
+    aRetenir: ["Tarjeta de invalidez: gratuita, también para trabajadores fronterizos.", "Seguro de dependencia: a partir de tres horas y media de ayuda por semana, sin condición de edad ni de ingresos.", "Espere el acuerdo antes de comprar material o hacer obras."],
+    faq: [
+      ["Mon parent âgé ne peut plus vivre seul, quelles solutions ?", "Mi padre o mi madre ya no puede vivir solo: ¿qué soluciones hay?", "Primero, ayuda en casa: el seguro de dependencia puede pagar cuidados y horas de ayuda. Si hace falta un centro, hay residencias y viviendas con servicios, donde se conserva la propia casa. Pida varios precios e inscríbase en varias listas. Si la pensión no alcanza, el Estado puede pagar una parte."],
+      ["La maison de retraite est trop chère, existe-t-il une aide ?", "La residencia de mayores es demasiado cara: ¿hay alguna ayuda?", "Sí, el complemento para personas mayores, que paga el fondo nacional de solidaridad (FNS). Ayuda a pagar una residencia o una vivienda con servicios, si están autorizadas, cuando los ingresos no alcanzan. El importe depende del precio de la habitación y de los recursos de la persona y del cónyuge. Pídalo en cuanto tenga plaza."],
+      ["Comment obtenir une carte d'invalidité ?", "¿Cómo conseguir una tarjeta de invalidez?", "Es gratuita, a partir del 30 % de incapacidad, para quien vive o trabaja en Luxemburgo. Envíe el formulario en dos ejemplares al ministère des Affaires intérieures, con dos fotografías y un documento de identidad. No hace falta certificado médico."],
+      ["Comment demander l'assurance dépendance ?", "¿Cómo pedir el seguro de dependencia?", "Envíe el formulario a la CNS, con el informe de su médico, gratuito para usted. Hay que necesitar al menos tres horas y media de ayuda por semana, durante más de seis meses. Un evaluador fija después una visita."]]
+  },
+  langues: {
+    fichier: "aprender-los-idiomas", titre: "Los idiomas y la integración", seo: "Idiomas en Luxemburgo: cuáles hacen falta y dónde dar clases", theme: "Instalarse",
+    resume: "Tres idiomas administrativos, mucho inglés en el trabajo, y cursos públicos para adultos.",
+    corps: [
+      "El país funciona con tres idiomas administrativos. El francés domina en los servicios públicos y en las tiendas, el alemán en la prensa y en la escuela primaria, el luxemburgués en la vida social y en las asociaciones. El inglés se ha impuesto en las finanzas y en las instituciones europeas, hasta el punto de poder trabajar allí mucho tiempo sin hablar los otros tres.",
+      "Hay sin embargo un límite claro: el luxemburgués es imprescindible para la nacionalidad y para muchos empleos públicos o de cara al público. Si está en sus planes, empiece pronto: alcanzar el nivel lleva tiempo.",
+      "El instituto nacional de idiomas, INLL, da cursos para adultos en diez idiomas, entre ellos luxemburgués, francés, alemán e inglés. Organiza también el examen de luxemburgués que se pide para la nacionalidad: nivel B1 en comprensión oral, A2 en expresión oral. Los municipios y el servicio de formación de adultos también dan cursos, a veces más cerca de casa."],
+    aRetenir: ["Tres idiomas administrativos, y el inglés en el trabajo.", "La nacionalidad depende del luxemburgués.", "Cursos para adultos en el INLL y en los municipios."],
+    faq: [
+      ["Peut-on trouver un travail sans parler français ?", "¿Puedo encontrar trabajo sin hablar francés?", "Sí, en ciertas profesiones. El inglés está muy presente en las empresas internacionales. Aun así, muchos puestos piden francés o alemán, y la función pública a menudo los tres idiomas del país."],
+      ["Comment apprendre le luxembourgeois gratuitement en ligne ?", "¿Cómo aprender luxemburgués gratis por internet?", "Use LLO.LU, el sitio del Estado, en el ordenador o en el móvil. Es gratuito y funciona en francés, alemán, inglés o luxemburgués. Una prueba facultativa le dice en qué nivel empezar."],
+      ["Un adulte qui lit ou écrit mal peut-il prendre des cours gratuits ?", "¿Un adulto que lee o escribe mal puede tener clases gratuitas?", "Sí, el Estado da clases gratuitas para leer, escribir, calcular y usar un ordenador. Las hay en francés, alemán, portugués o luxemburgués, de 2 a 6 horas por semana. Puede empezar a mitad de curso. Llame al 80 02 99 99: es gratuito y anónimo."],
+      ["Puis-je apprendre le luxembourgeois pendant mes heures de travail ?", "¿Puedo aprender luxemburgués en horario de trabajo?", "Sí, con el permiso lingüístico (congé linguistique): hasta 200 horas pagadas, en dos partes de 80 a 120 horas, después de 6 meses en la misma empresa. Envíe la solicitud al Ministerio de Trabajo antes de que empiece el curso."],
+      ["Comment rencontrer du monde au Luxembourg ?", "¿Cómo conocer gente en Luxemburgo?", "Los cursos de idiomas de su municipio son un buen comienzo: conoce a gente del barrio. Una asociación, un club deportivo o el voluntariado tienen el mismo efecto. Algunas frases en luxemburgués ayudan: es el idioma de las asociaciones."]]
+  },
+  vote: {
+    fichier: "votar", titre: "Votar y participar", seo: "Votar en Luxemburgo siendo extranjero: inscripción y plazos", theme: "Instalarse",
+    resume: "Cualquier residente extranjero puede votar en las elecciones municipales, sin tiempo mínimo de residencia. Una vez inscrito, el voto es obligatorio.",
+    corps: [
+      "Casi la mitad de los habitantes del país no tiene la nacionalidad luxemburguesa, y muchos no saben que pueden votar. El derecho existe, y es amplio en las elecciones municipales. Pero hay que inscribirse, y la inscripción es un compromiso.",
+      { h: "Municipales: abiertas a todos los residentes" },
+      "Las elecciones municipales (communales) eligen el consejo de su municipio, que decide sobre las escuelas, las guarderías, el urbanismo y las tasas locales. Desde una reforma de 2022, cualquier residente extranjero puede votar, de la Unión o de fuera de ella, sin tiempo mínimo de residencia. La antigua condición de cinco años desapareció. Basta con tener dieciocho años el día del voto, vivir en Luxemburgo y, si viene de fuera de la Unión, tener un permiso de residencia válido.",
+      "La inscripción no es automática para un extranjero: se pide en el municipio o en MyGuichet, como muy tarde el día 55 antes del voto, casi dos meses antes. Aquí es donde más gente pierde el derecho: el interés nace durante la campaña, cuando las listas ya están cerradas.",
+      { h: "Una vez inscrito, votar es una obligación" },
+      "El voto es obligatorio para todos los inscritos, sea cual sea la nacionalidad. La inscripción vale para las elecciones siguientes, mientras no pida salir. Están dispensados los electores de más de 75 años y quien, en el momento de la elección, vive en otro municipio.",
+      "No ir a votar sin justificación puede costar una multa, de 100 a 250 euros la primera vez, y de 500 a 1.000 euros si se repite en cinco años. Si no puede votar, avise por escrito al fiscal del Estado, con pruebas. Si sabe que va a estar fuera, pida en el municipio el voto por correo, como mucho doce semanas y como mínimo 25 días antes, o 40 días si los papeles tienen que ir al extranjero: no se puede votar por poder.",
+      { h: "Europeas y legislativas" },
+      "En las elecciones europeas, los ciudadanos de otro país de la Unión que viven en Luxemburgo pueden votar a los seis diputados elegidos aquí. También hay que inscribirse, con el mismo plazo, y solo la primera vez. Quien elige votar aquí no puede votar también en su país de origen en la misma elección. Los ciudadanos de países de fuera de la Unión no tienen este derecho.",
+      "Las elecciones legislativas, para la Cámara de Diputados, son solo para quien tiene la nacionalidad luxemburguesa y dieciocho años. Es una de las razones prácticas para pedir la nacionalidad, que del lado luxemburgués se puede acumular con la de origen.",
+      { h: "Las próximas fechas" },
+      "Las próximas legislativas se esperan en 2028, cinco años después de las de octubre de 2023. Las próximas municipales son en 2029, seis años después de las de junio de 2023, y las europeas también en 2029, cinco años después de las de junio de 2024. Las fechas exactas están en el sitio oficial de las elecciones."],
+    aRetenir: ["Municipales: cualquier residente extranjero puede votar, sin tiempo mínimo de residencia.", "Inscribirse como muy tarde 55 días antes del voto.", "Una vez inscrito, el voto es obligatorio, bajo pena de multa."],
+    faq: [
+      ["Je suis étranger, est-ce que je peux voter au Luxembourg ?", "Soy extranjero: ¿puedo votar en Luxemburgo?", "En las municipales, sí, sea cual sea la nacionalidad y sin tiempo mínimo de residencia. En las europeas, sí, si es ciudadano de otro país de la Unión. Las legislativas son solo para los luxemburgueses."],
+      ["Jusqu'à quand peut-on s'inscrire sur les listes électorales ?", "¿Hasta cuándo puedo inscribirme para votar?", "Como muy tarde 55 días antes del voto, para las municipales y para las europeas. Se pide en el municipio o en línea. La inscripción vale después para las elecciones siguientes."],
+      ["Le vote est-il vraiment obligatoire pour un étranger inscrit ?", "¿El voto es de verdad obligatorio para un extranjero inscrito?", "Sí, sea cual sea la nacionalidad. No ir sin justificación puede costar de 100 a 250 euros, y de 500 a 1.000 euros si se repite en cinco años. Quien tiene más de 75 años está dispensado."]]
+  },
+  reclamation: {
+    fichier: "reclamar", titre: "Reclamar una factura o un servicio", seo: "Reclamar en Luxemburgo: discutir una factura, mediación gratuita", theme: "En caso de dificultades",
+    resume: "Escriba primero a la empresa. La mediación, gratuita, viene después, y el organismo depende del sector.",
+    corps: [
+      "Se trate de una factura de teléfono, de energía o de un servicio financiero, funciona siempre de la misma manera, y empieza por escrito.",
+      { h: "Escribir primero, siempre" },
+      "Todos los organismos de mediación piden que contacte antes con la empresa. El regulador (ILR) y la autoridad de los seguros (Commissariat aux assurances) exigen una reclamación escrita, sin respuesta o con una respuesta que no satisface. Para el primero, un correo electrónico cuenta como escrito. Una llamada no deja prueba: escriba incluso después de una llamada.",
+      { h: "A quién acudir después" },
+      "Para telecomunicaciones, electricidad, gas y correo, la mediación es del ILR y es gratuita. Aconseja dar unas dos semanas a la empresa para responder.",
+      "Para un seguro, el Commissariat aux assurances tiene un procedimiento gratuito si la aseguradora no ha dado una respuesta satisfactoria en 90 días. La solicitud se hace en el año siguiente a la reclamación. Para un banco, el organismo es la CSSF.",
+      "Para los demás conflictos de consumo, es el servicio nacional del mediador del consumo (Médiateur de la consommation), también gratuito. Adjunte siempre la reclamación y la respuesta de la empresa, si la hay."],
+    aRetenir: ["Una llamada no vale como reclamación escrita.", "Telecomunicaciones, electricidad, gas y correo: la mediación del ILR es gratuita.", "Seguros: el Commissariat aux assurances, después de 90 días sin respuesta satisfactoria.", "Para los demás conflictos, el Médiateur de la consommation."],
+    faq: [
+      ["Je ne suis pas d'accord avec une décision de l'administration, que faire ?", "No estoy de acuerdo con una decisión de la administración: ¿qué hago?", "Escriba al servicio que decidió, con sus razones y pruebas: es gratuito y sin abogado. Hágalo pronto, en tres meses, para conservar el derecho de ir al tribunal administrativo. El Ombudsman también ayuda gratis, pero acudir a él no detiene ese plazo. Para los impuestos y algunas autorizaciones el plazo es otro: lea el final de la carta."],
+      ["Vers qui se tourner en cas de litige avec un professionnel ?", "¿A quién acudir en un conflicto con una empresa?", "Telecomunicaciones, electricidad, gas y correo: el ILR. Un seguro: el Commissariat aux assurances. Otros conflictos de consumo: el Médiateur de la consommation. Es gratuito. Escriba primero a la empresa y guarde una copia."]]
+  },
+  assurance_habitation: {
+    fichier: "seguro-de-hogar", titre: "Seguro de hogar", seo: "Seguro de hogar en Luxemburgo: cuándo contratarlo y qué comparar", theme: "Vivienda",
+    resume: "Se pide antes de entregar las llaves, y se compara por las garantías más que por el precio.",
+    corps: [
+      "El certificado de seguro se pide antes de entregar las llaves, tanto por un propietario como por un banco cuando se compra. Forma parte de los papeles de la firma, igual que la fianza.",
+      { h: "Lo que cubre un contrato" },
+      "La base habitual junta incendio, daños por agua, robo, cristales rotos y responsabilidad civil, que cubre los daños causados a otros, también por los hijos. Las diferencias están sobre todo en los límites pagados, las franquicias y las exclusiones.",
+      { h: "Los cuatro puntos que comparar" },
+      "Mire primero la franquicia, la parte que queda por su cuenta en cada caso. Después, si los bienes se pagan a valor de nuevo o con descuento por el uso. Compruebe el límite para los objetos de valor, a menudo bastante más bajo. Por último, las exclusiones cuando la vivienda queda vacía mucho tiempo.",
+      { h: "Los documentos que pedir antes de firmar" },
+      "Tres documentos describen el contrato, y el presupuesto no es uno de ellos. El primero es el documento de información normalizado, dos páginas con el mismo formato en toda la Unión. Las condiciones generales describen las garantías, las franquicias y las exclusiones para todos. Las condiciones particulares dicen lo que le toca a usted, y mandan en caso de diferencia. Pida los tres y lea primero las exclusiones.",
+      { h: "Si compra" },
+      "El banco va a exigir también un seguro de vida ligado a la hipoteca (assurance solde restant dû), que paga el préstamo en caso de fallecimiento. No está obligado a contratarlo en el banco que presta: comparar varias aseguradoras ahorra a menudo varios miles de euros.",
+      { h: "Terminar el contrato" },
+      "La ley permite terminar el contrato cada año, con treinta días de aviso antes de la fecha de pago. Envíe una carta certificada, o entréguela contra recibo."],
+    aRetenir: ["El certificado se pide antes de entregar las llaves.", "Comparar franquicias, valor de nuevo, límites y exclusiones.", "Pedir las condiciones generales, y no solo el presupuesto."],
+    faq: [
+      ["Faut-il une assurance pour louer un logement ?", "¿Hace falta un seguro para alquilar una vivienda?", "En la práctica, sí: el propietario pide el certificado antes de dar las llaves. Cubre incendio, agua, robo y daños causados a otros. Compare lo que queda por su cuenta y lo que está excluido, y no solo el precio."],
+      ["On m'a volé mon vélo ou mon téléphone, que faire ?", "Me han robado la bicicleta o el móvil: ¿qué hago?", "Presente una denuncia pronto, en MyGuichet o en una comisaría. En línea es posible si no conoce al ladrón y no hubo violencia ni heridos. Adjunte una foto o la factura. Para el seguro, espere la copia del atestado que envía el Parquet: es el único papel que acepta."]]
+  },
+  assurance_auto: {
+    fichier: "seguro-del-coche", titre: "Seguro del coche", seo: "Seguro del coche en Luxemburgo: bonus, accidente, velocidad", theme: "Transporte",
+    resume: "Obligatorio antes de conducir, y el historial de su antigua aseguradora vale dinero.",
+    corps: [
+      "El seguro de responsabilidad civil es obligatorio para cualquier vehículo matriculado, y el certificado se pide al matricular. Se contrata por tanto antes, y no después.",
+      { h: "El historial de siniestros es un derecho" },
+      "Lo que más pesa en el precio es su historial. El documento se llama relevé d'information en Francia, attestation de sinistralité en Bélgica y certificat bonus-malus en Luxemburgo: es lo mismo. Desde la directiva europea de 2021, su aseguradora tiene que dárselo en quince días, y cubre al menos los últimos cinco años. Una aseguradora de otro país de la Unión tiene que aceptarlo como un documento nacional.",
+      "Pídalo antes de terminar el contrato. Un contrato luxemburgués se termina cada año, por carta certificada o contra recibo, treinta días antes de la fecha de pago.",
+      { h: "Si nunca ha tenido un contrato a su nombre" },
+      "Es el caso de quien conducía el coche de un familiar sin estar inscrito en el contrato. El historial es del titular y solo nombra a los conductores inscritos: el de su familiar no habla de usted.",
+      "Empieza entonces en el grado neutro de la escala luxemburguesa, que va de -3 a 22 y en la que el grado 11 es el precio de base. No bloquea nada: solo cuenta para el precio. Puede pedir a la aseguradora del familiar una declaración escrita de que conducía sin siniestros, que una aseguradora luxemburguesa es libre de aceptar o no, y hacerse inscribir como conductor en un contrato.",
+      { h: "Lo que distingue los contratos" },
+      "Además de la responsabilidad civil obligatoria, el seguro a todo riesgo (tous risques) cubre también los daños de su propio coche. Compare la franquicia, la asistencia desde casa o solo a partir de cierta distancia, el coche de sustitución y los cristales. Esto está en las condiciones generales, y no en el presupuesto."],
+    aRetenir: ["Seguro obligatorio antes de matricular.", "El historial tienen que dárselo en quince días: es un derecho.", "Sin contrato a su nombre, empieza en el grado neutro, y nada queda bloqueado.", "Comparar la franquicia y la asistencia, y no solo el precio."],
+    faq: [
+      ["J'ai eu un accident de voiture, que faire ?", "He tenido un accidente de coche: ¿qué hago?", "Póngase un chaleco, encienda los cuatro intermitentes y coloque el triángulo. Si hay un herido, llame al 112, sin moverlo. Si no, haga fotos, despeje la carretera y rellene el parte amistoso (constat amiable) con el otro conductor; si se niega, llame a la policía al 113. Avise pronto a la aseguradora. Si dañó el coche o los bienes de alguien, tiene que declararlo a la policía. Accidente de camino al trabajo: avise también a la empresa."],
+      ["Les pneus d'hiver sont-ils obligatoires ?", "¿Son obligatorios los neumáticos de invierno?", "Sí, cuando hay nieve o hielo, sin fecha fija, también para un coche extranjero. Los neumáticos para todas las estaciones con la marca M+S sirven. Hacen falta cuatro. Si no, la multa es de 74 euros."],
+      ["Quelles sont les limites de vitesse ?", "¿Cuáles son los límites de velocidad?", "130 km/h en la autopista, 110 con lluvia, 90 fuera de las poblaciones, 50 dentro, 30 en las zonas 30 y en las calles para bicicletas, 20 en las zonas compartidas. Una señal puede decir otra cosa."],
+      ["Combien d'alcool peut-on boire avant de conduire ?", "¿Cuánto alcohol se puede beber antes de conducir?", "El límite es de 0,5 gramos por litro de sangre, y de 0,2 para un conductor nuevo en periodo de prácticas. Por encima: 145 euros y 2 puntos como mínimo. A partir de 1,2 gramos: tribunal, 6 puntos y hasta tres años de cárcel. Lo más seguro es no beber."],
+      ["Comment résilier mon assurance auto ou habitation ?", "¿Cómo cancelar mi seguro del coche o de la casa?", "Una vez al año, en la fecha de aniversario del contrato, con una carta certificada enviada al menos treinta días antes. Si el aviso de pago no indica la fecha límite, todavía puede hacerlo hasta sesenta días después. Para el coche, contrate el nuevo seguro antes de dejar el antiguo."]]
+  },
+  quitter: {
+    fichier: "irse-de-luxemburgo", titre: "Irse de Luxemburgo", seo: "Irse de Luxemburgo: municipio, impuestos, jubilación y coche", theme: "Instalarse",
+    resume: "La salida se declara en el municipio como muy tarde la víspera. El impuesto, el coche y la jubilación le acompañan todavía mucho tiempo.",
+    corps: [
+      "Irse del país cierra algunos asuntos con una firma, pero deja otros abiertos durante un año o más, sobre todo el impuesto. El orden cuenta tanto como al llegar.",
+      { h: "Primero el municipio, como al llegar" },
+      "Declare la salida en su municipio, como muy tarde la víspera del día en que se va, en ventanilla o en MyGuichet. Los papeles que se piden cambian de un municipio a otro. Guarde una copia: le servirá para terminar contratos y probar la fecha del fin de la residencia.",
+      "Un ciudadano de fuera de la Unión que se va por más de seis meses debe también devolver el permiso de residencia, enviándolo a la Direction générale de l'immigration.",
+      { h: "El impuesto del año de la salida" },
+      "Si se va a mitad de año, solo ha sido residente una parte de él. El impuesto retenido en el salario se calculó como si se quedara doce meses: muchas veces es demasiado alto, y la diferencia solo vuelve si la pide, con una declaración o un ajuste anual (décompte annuel). También puede pedir que le traten como si hubiera sido residente todo el año, probando sus ingresos completos, lo que ayuda en ciertos casos y en otros no.",
+      "El plazo es el 31 de diciembre del año siguiente. Después de esa fecha, una declaración que no era obligatoria ya no cuenta, y el dinero se pierde. Antes de irse, dé la nueva dirección a Hacienda, conserve una cuenta bancaria que pueda recibir una devolución, y guarde los certificados de salario. Si sigue recibiendo ingresos de Luxemburgo, un alquiler o un salario por ejemplo, sigue pagando aquí impuestos por ellos como no residente.",
+      { h: "Seguridad social y jubilación: nada se pierde" },
+      "Los años cotizados en Luxemburgo siguen siendo suyos. Llegado el momento, pide la jubilación al organismo del país donde vive, que contacta con la caja luxemburguesa. Hay que haber trabajado al menos un año en Luxemburgo para recibir una pensión luxemburguesa. Por debajo, los meses cuentan para los otros países. Guarde su número de matrícula y los últimos extractos.",
+      "Las prestaciones familiares dependen de que el hijo viva en Luxemburgo o de que uno de los padres trabaje aquí. Avise enseguida a la Caisse pour l'avenir des enfants; si no, tendrá que devolver lo que cobró de más.",
+      { h: "Vivienda, contratos y coche" },
+      "Termine el contrato de alquiler con el preaviso previsto y haga la inspección el día en que sale de verdad. Lea los contadores de luz y gas ese día y envíe las cifras: la factura final debe llegar en seis semanas. Internet, seguros y suscripciones se terminan por escrito.",
+      "La exportación de un coche matriculado en Luxemburgo tiene que declararse en cinco días laborables, con las dos partes del certificado de matriculación. Sin eso, sigue debiendo el impuesto del coche. El certificado de exportación es lo que le va a pedir el otro país. Pida también su historial a la aseguradora antes de cerrar el contrato."],
+    aRetenir: ["Declarar la salida en el municipio como muy tarde la víspera, y guardar una copia.", "El impuesto del año de la salida se ajusta si se pide, hasta el 31 de diciembre del año siguiente.", "Los derechos a la jubilación se conservan y se piden más tarde desde el país de residencia."],
+    faq: [
+      ["Je pars vivre dans un autre pays, que faire avant de quitter le Luxembourg ?", "Vuelvo a España o me voy a otro país: ¿qué hacer antes de irme?", "Declare la salida en el municipio, como muy tarde la víspera. Termine el contrato de la vivienda, la luz, internet y los seguros. Dé la nueva dirección a Hacienda: una parte del impuesto vuelve muchas veces, si la pide. Declare la exportación del coche en cinco días laborables."],
+      ["Est-ce que je récupère mes impôts si je pars du Luxembourg en cours d'année ?", "¿Recupero impuestos si me voy a mitad de año?", "Muchas veces en parte, pero solo si lo pide. El impuesto retenido se calcula como si se quedara el año entero. El ajuste se hace con una declaración o un décompte annuel, hasta el 31 de diciembre del año siguiente."],
+      ["Est-ce que je perds ma retraite luxembourgeoise si je quitte le pays ?", "¿Pierdo la jubilación luxemburguesa si me voy del país?", "No, los periodos cotizados siguen siendo suyos. Pide la pensión, en su momento, al organismo del país donde vive. Hace falta al menos un año de trabajo en Luxemburgo para una pensión luxemburguesa; por debajo, los meses cuentan en los otros países."]]
+  },
+  papiers: {
+    fichier: "documentos-de-identidad", titre: "Documento de identidad, pasaporte y papeles perdidos", seo: "Papeles perdidos en Luxemburgo: qué hacer, precios y plazos", theme: "Instalarse",
+    resume: "Dónde pedir los documentos, cuánto cuestan, y qué hacer enseguida en caso de pérdida o robo.",
+    corps: [
+      "Luxemburgo da un documento de identidad o un pasaporte a sus nacionales. Si tiene otra nacionalidad, es el consulado o la embajada de su país quien renueva sus documentos, aunque viva aquí.",
+      { h: "El documento de identidad luxemburgués" },
+      "Es obligatorio a partir de los 15 años para un luxemburgués que vive en el país. Se pide en persona en el municipio, en Guichet.lu, 33 avenue de la Gare, en la ciudad de Luxemburgo, o en el autobús de Guichet. Cuente con 10 días laborables, o 3 días por el procedimiento rápido.",
+      { h: "El pasaporte luxemburgués" },
+      "Se pide en el municipio, cuesta 50 euros para un adulto y vale 10 años. Tarda 7 días laborables, o 3 días con urgencia, por 150 euros. Cada niño tiene su pasaporte. Algunos países exigen que queden seis meses de validez.",
+      { h: "Papeles perdidos o robados" },
+      "Declare la pérdida o el robo a la policía, en una comisaría o en MyGuichet. Recibe un certificado, necesario para hacer documentos nuevos. Avise también a su municipio. Con un documento luxemburgués, avise a Guichet.lu, que lo suspende: tiene 7 días laborables para encontrarlo antes de que se anule.",
+      "Si la cartera tenía también las tarjetas del banco, llame primero al banco para bloquearlas."],
+    aRetenir: ["Papeles perdidos: policía, después municipio, después nueva solicitud.", "Extranjero: renueve los documentos en su consulado.", "Un niño tiene su propio pasaporte."],
+    faq: [
+      ["J'ai perdu mon portefeuille ou mes papiers, que faire ?", "He perdido la cartera o los papeles: ¿qué hago?", "Llame primero al banco para bloquear las tarjetas. Declare después la pérdida o el robo a la policía, en la comisaría o en MyGuichet: el certificado sirve para hacer documentos nuevos. Avise también al municipio. Para un nuevo documento de identidad o pasaporte de su país, diríjase a su consulado."],
+      ["Comment obtenir un extrait de casier judiciaire ?", "¿Cómo conseguir un certificado de antecedentes penales?", "Es gratuito: en MyGuichet, por correo electrónico, por correo postal o en el lugar. El boletín n.º 3 es el más común. El n.º 5 es para trabajar con niños. Si no es luxemburgués, solo muestra las condenas en Luxemburgo: pueden pedirle también el de su país."],
+      ["Où faire traduire un document officiel ?", "¿Dónde traducir un documento oficial?", "A un traductor jurado: los servicios en general solo aceptan esos. El Ministerio de Justicia publica los nombres, idioma por idioma. Pida precio a varios. Antes de pagar, mire si hace falta: un documento en francés, alemán o inglés se acepta muchas veces tal cual."]]
+  },
+  administration: {
+    fichier: "servicios-publicos", titre: "Cómo funciona la administración", seo: "La administración en Luxemburgo: lo que es rápido y lo que no", theme: "Instalarse",
+    resume: "Un país pequeño, con personas a las que se puede hablar. Pero el correo y la presencia siguen siendo la regla para algunos trámites.",
+    corps: [
+      "La administración de Luxemburgo sorprende para bien a la mayor parte de quienes llegan. El país es pequeño, y en una visita se consigue muchas veces lo que en otro sitio llevaría varias semanas y tres formularios.",
+      { h: "Lo que es rápido" },
+      "Muchos documentos se dan en el momento en ventanilla: certificado de residencia, certificado de registro, copias compulsadas. Los municipios trabajan sobre todo con cita, lo que evita las colas, y responden en francés, en alemán y muchas veces en inglés. Una llamada o un correo electrónico recibe en general respuesta de una persona que conoce el expediente.",
+      { h: "Lo que sigue siendo lento, o en papel" },
+      "No todo está en línea. Algunos trámites solo se hacen por correo o en persona, como el registro de un permiso de conducir extranjero. Otros piden un certificado obtenido en otro sitio: sin declaración en el municipio, no hay certificado de residencia, y por tanto ni chèque-service ni inscripción en la escuela. Son estas cadenas, más que la lentitud, las que alargan la instalación. Conocer el orden de los pasos ayuda mucho.",
+      { h: "Tres costumbres útiles" },
+      "Pida cita en línea en cuanto sea posible, sobre todo al inicio del curso escolar. Compruebe la lista de documentos en el sitio de su municipio, porque cambia de uno a otro. Y guarde por escrito lo que le digan: una buena atención no sustituye a un documento con fecha."],
+    aRetenir: ["Muchos documentos se dan en el momento en ventanilla.", "Lo que tarda es la cadena de los trámites, y no los plazos.", "Pedir cita pronto, y comprobar la lista de documentos en el municipio."],
+    faq: []
+  },
+  luxtrust: {
+    fichier: "luxtrust-y-myguichet", titre: "LuxTrust y MyGuichet", seo: "LuxTrust y MyGuichet: cómo conseguir el acceso en línea en Luxemburgo", theme: "Instalarse",
+    resume: "La identidad digital que abre los servicios en línea. Mucho más barata a través de su banco.",
+    corps: [
+      "LuxTrust es la identidad digital más usada en Luxemburgo. Da acceso a MyGuichet.lu, donde se hace la mayor parte de los trámites, y sirve también para confirmar operaciones bancarias. No es la única llave: MyGuichet.lu acepta también el documento de identidad electrónico luxemburgués y la identificación eIDAS de otros países europeos, y algunos trámites no necesitan acceso.",
+      { h: "Conseguirla al mejor precio" },
+      "El camino más barato es un banco luxemburgués, que muchas veces la da gratis a sus clientes. Sin cuenta en el país, se encarga directamente y se paga. Es una razón más para abrir la cuenta pronto. El documento de identidad luxemburgués también sirve, si los certificados se activaron en el momento de pedirlo: después ya no es posible, y caducan al cabo de cinco años.",
+      { h: "Lo que no se hace en línea" },
+      "No cuente con hacerlo todo en línea. El registro de un permiso de conducir extranjero, por ejemplo, se hace solo por correo o en ventanilla. A cambio, el portal permite seguir el estado de una solicitud, lo que una carta no permite."],
+    aRetenir: ["Abrir primero la cuenta bancaria: LuxTrust viene después y cuesta menos.", "El portal permite seguir el estado de una solicitud.", "Algunos trámites siguen en papel, como el permiso de conducir."],
+    faq: []
+  },
+  emmenagement: {
+    fichier: "instalarse-en-casa", titre: "Entrar en la vivienda y amueblarla", seo: "Entrar en una vivienda en Luxemburgo: lámparas, muebles, obras", theme: "Vivienda",
+    resume: "La vivienda se entrega muchas veces sin lámparas, y hay tiendas de cuatro países al alcance del coche.",
+    corps: [
+      "Dos cosas sorprenden a quien entra en una vivienda aquí: lo que contiene al entregar las llaves, y las tiendas de cuatro países al alcance del coche.",
+      { h: "Muchas viviendas se alquilan sin lámparas" },
+      "Muchas viviendas se entregan con cables en el techo y ninguna luz montada. No es un defecto ni un olvido, es la costumbre aquí. Cuente con las lámparas y su montaje desde el primer día, y compruebe este punto en la inspección de entrada, no después.",
+      { h: "Comprar a los dos lados de la frontera" },
+      "Las cadenas de muebles y electrodomésticos tienen tiendas a los dos lados de la frontera, y las promociones no son al mismo tiempo. Para una compra grande, vale muchas veces la pena comparar en Bélgica, en Francia o en Alemania, contando con el coste de la entrega a este lado de la frontera."],
+    aRetenir: ["Comparar los precios de los dos lados de la frontera antes de una compra grande.", "Contar con las lámparas: pocas veces están montadas al entregar las llaves."],
+    faq: [
+      ["Faut-il un permis pour un abri de jardin ou de petits travaux ?", "¿Hace falta un permiso para una caseta de jardín o pequeñas obras?", "Pregunte siempre al municipio antes de empezar: es él quien fija la lista de las pequeñas obras sin permiso. En enero de 2025, el Ministerio de Vivienda anunció que las casetas de menos de 12 m² dejarían de necesitar cualquier trámite, y las de 12 a 20 m² solo una declaración. No hemos podido confirmar que la regla se aplique ya en todas partes."]]
+  },
+  animaux: {
+    fichier: "perros-y-otros-animales", titre: "Perros y otros animales", seo: "Tener perro en Luxemburgo: registro, tasa, correa y viajes", theme: "Familia",
+    resume: "Un perro se declara en el municipio, con chip, certificado del veterinario y seguro. Después viene una tasa anual, que fija cada municipio.",
+    corps: [
+      "En Luxemburgo, todos los perros tienen que estar identificados, declarados y asegurados, y pagan una tasa anual. No es complicado, pero los papeles se juntan en un orden preciso.",
+      { h: "Tres pasos, en este orden" },
+      "Primero, el veterinario. El perro tiene que llevar un chip, puesto por un veterinario autorizado como máximo cuatro meses después del nacimiento. El veterinario da un certificado con la raza, el sexo, el color, el número del chip y la vacuna contra la rabia en vigor.",
+      "Después, el seguro. Necesita una prueba de que un contrato de responsabilidad civil cubre los daños causados por el perro, con una aseguradora autorizada en Luxemburgo. Muchos contratos familiares lo incluyen, pero no todos: pida un certificado que mencione el perro.",
+      "Por último, la declaración en el municipio, con los dos certificados. La ley da cuatro meses desde el nacimiento. El municipio da un recibo, que debe guardar. Si llega del extranjero con un perro, tiene un mes para declararlo: lo más sencillo es hacerlo con su propia declaración de llegada.",
+      { h: "La tasa y los cambios" },
+      "Todos los municipios cobran una tasa anual. La ley fija un mínimo de diez euros, y cada municipio decide el importe real. Los perros de asistencia y de salvamento no pagan. Si el perro muere o se pierde durante el año, no se devuelve nada.",
+      "Si cambia de municipio, tiene un mes para declarar el perro en el nuevo, con el recibo del antiguo. La tasa solo se paga allí a partir del 1 de enero siguiente, si prueba que la pagó en el anterior. El mismo plazo de un mes vale para quien se queda con un perro ya declarado.",
+      { h: "Correa y perros con reglas especiales" },
+      "Dentro de las poblaciones, el perro va con correa, y también en el transporte público, en las zonas comunes de los edificios, en los aparcamientos, en las gasolineras, en los campos de deporte y en los carriles bici. Fuera de ellas, tiene que estar bajo control.",
+      "Cuatro razas se consideran potencialmente peligrosas: Staffordshire bull terrier, Mastiff, American Staffordshire terrier y Tosa, y los perros parecidos. Hace falta una autorización del ministro de Agricultura antes de tener el perro, una formación, un curso con examen cuyo diploma vale tres años, y una segunda declaración en los dieciocho meses siguientes al nacimiento. Infórmese antes de comprar o traer un perro de estos.",
+      { h: "Viajar con el animal" },
+      "Para pasar una frontera de la Unión con un perro, un gato o un hurón, hacen falta un pasaporte europeo para animales, un chip y la vacuna contra la rabia en vigor. El chip tiene que ponerse antes de la vacuna. La primera vacuna solo es posible a partir de las doce semanas, y después hay que esperar al menos veintiún días. Un refuerzo con retraso cuenta como primera vacuna, y el plazo vuelve a empezar. Para fuera de la Unión, infórmese varios meses antes."],
+    aRetenir: ["Chip, certificado del veterinario, seguro, y después declaración en el municipio.", "Tasa anual que fija el municipio, como mínimo diez euros, sin devolución.", "Dentro de las poblaciones, la correa es la regla."],
+    faq: [
+      ["Comment déclarer son chien au Luxembourg ?", "¿Cómo declarar mi perro en Luxemburgo?", "Pida al veterinario un chip y un certificado, y después un certificado de seguro de responsabilidad civil que cubra el perro. Con los dos, declárelo en su municipio, que le da un recibo. Tiene cuatro meses desde el nacimiento, y un mes si llega del extranjero con él."],
+      ["Mon animal est malade la nuit ou le dimanche, où aller ?", "Mi animal está enfermo de noche o en domingo: ¿adónde voy?", "A un veterinario de guardia: la guardia dura de las 8 horas a las 8 horas del día siguiente. El Portail Santé remite a la asociación de veterinarios, que dice quién está de guardia."],
+      ["Mon chien ou mon chat vient d'un pays hors de l'Union européenne, que faut-il ?", "Mi perro o mi gato viene de fuera de la Unión: ¿qué hace falta?", "Un chip, una vacuna contra la rabia puesta al menos 21 días antes de la salida, y un certificado del veterinario oficial. Para algunos países hace falta también un análisis de sangre y después 3 meses de espera: empiece pronto. Un animal sin los papeles en orden puede ser retenido."]]
+  },
+  dechets: {
+    fichier: "basura-y-aparcamiento", titre: "Basura, reciclaje y aparcamiento", seo: "Basura y reciclaje en Luxemburgo, y aparcar cerca de casa", theme: "Vivienda",
+    resume: "El municipio da los cubos, publica el calendario y da acceso al punto limpio.",
+    corps: [
+      "La basura es asunto del municipio: da los cubos, publica el calendario de recogida y da acceso al punto limpio (centre de recyclage). Se separa mucho, con días distintos para la basura doméstica, el papel y cartón, el vidrio, los envases, los restos orgánicos y los residuos del jardín.",
+      "Los objetos grandes y los residuos especiales se llevan al punto limpio, muchas veces con una prueba de domicilio. Mire dónde está y a qué horas abre en cuanto entre en la vivienda.",
+      "El municipio se ocupa también de muchos servicios del día a día: certificados, permisos de aparcamiento para residentes, inscripciones en la escuela y en las actividades, chèque-service."],
+    aRetenir: ["Todo pasa por el municipio.", "Encontrar el punto limpio en cuanto entre en la vivienda.", "Pedir el calendario de recogida."],
+    faq: [
+      ["Où garer ma voiture près de chez moi ?", "¿Dónde aparcar el coche cerca de casa?", "Muchos barrios están reservados a los residentes. Pida un permiso (vignette) al municipio, con los papeles del coche: sirve también para un coche de empresa. El precio cambia: en la capital, el primero es gratuito y el segundo cuesta 60 euros al año. Sin él, cuente con 0,50 a 2 euros por hora, de 8 a 18 horas. Para ir al centro, deje el coche en un aparcamiento a la entrada de la ciudad (P+R) y tome el autobús o el tranvía, gratuitos. En Bouillon y en Kockelscheuer, las primeras 24 horas son gratuitas, después son 10 euros al día."],
+      ["Où jeter un vieux canapé ou un meuble ?", "¿Dónde tirar un sofá viejo o un mueble?", "En el punto limpio del municipio, muchas veces con una prueba de domicilio. Algunos municipios también recogen los objetos grandes en casa: pregunte las fechas."]]
+  },
+  lire_adresse: {
+    fichier: "comprobar-una-direccion", titre: "Comprobar una dirección antes de firmar", seo: "Zonas inundables, ruido y obras en Luxemburgo, dirección a dirección", theme: "Vivienda",
+    resume: "Inundaciones, lluvias fuertes, ruido, proyectos de construcción, patrimonio, terreno: el Estado publica estos mapas, y se leen en pocos minutos.",
+    corps: [
+      "Una visita dura veinte minutos, un contrato o una hipoteca mucho más. Lo que sufre la dirección no siempre se ve ese día. El Estado publica mapas que lo dicen.",
+      { h: "El agua: tres inundaciones, y las lluvias fuertes" },
+      "La administración del agua (Administration de la gestion de l'eau) dibuja tres escenarios. La crecida decenal tiene una posibilidad entre diez de ocurrir cada año. La centenal tiene una entre cien, es decir, cerca de una entre cuatro durante una hipoteca de treinta años. La crecida extrema es el escenario más amplio. Una dirección puede estar fuera de la primera zona y dentro de la tercera: lea las tres.",
+      "Un cuarto mapa muestra las lluvias fuertes, el agua que corre por el suelo en una tormenta, lejos de cualquier río, como en el valle del Ernz en 2016 y en el Mullerthal en 2018.",
+      { h: "El ruido: lo que mide el mapa" },
+      "Los mapas de ruido los hace la Administration de l'environnement, según la directiva europea 2002/49/CE. Muestran las grandes carreteras, todas las calles de la zona urbana cartografiada, las grandes líneas de tren y el aeropuerto. Son de 2021. El indicador se llama Lden: una media del año, en la que la tarde y la noche cuentan más que el día. Los mapas empiezan en los 55 decibelios.",
+      { h: "La vida de la calle" },
+      "No hemos encontrado ningún mapa oficial que diga si una calle es animada o tranquila. Vuelva una noche entre semana y un sábado, a la hora a la que duerme y a la hora a la que sale a trabajar.",
+      { h: "Lo que se va a construir, lo que está protegido, el terreno" },
+      "Los planes aprobados (plans d'aménagement particulier, PAP) muestran dónde se va a construir un barrio: obras, y después vecinos. El mapa de los lugares y monumentos protegidos cuenta para quien compra, porque un edificio protegido no se transforma libremente. El plano catastral muestra los límites de cada terreno: compárelos con lo que vio en la visita.",
+      { h: "Dónde leer estos mapas" },
+      "En este sitio, la herramienta Comparer des logements (en francés) pone estos mapas sobre sus direcciones. La respuesta es una de tres: en la zona, fuera de la zona, o no leído. Un servicio que no respondió no quiere decir fuera de la zona. Los mismos mapas están en map.geoportail.lu. Antes de comprometerse, lo que vale es la página oficial.",
+      { h: "Lo que los mapas no dicen" },
+      "Un mapa no examina el edificio: no dice si el sótano ya tuvo agua. Pregunte al vendedor o al propietario. Por debajo de 55 decibelios el mapa del ruido está vacío, y vacío no quiere decir silencioso: una carretera secundaria o una calle de bares no aparecen."],
+    aRetenir: ["Leer los tres mapas de inundaciones y el de las lluvias fuertes: una dirección puede estar fuera de uno y dentro de otro.", "El mapa del ruido empieza en los 55 decibelios: vacío no quiere decir silencioso.", "Un mapa sitúa el terreno, no examina el edificio. La calle se comprueba en el sitio, a varias horas."],
+    faq: [
+      ["Comment savoir si une adresse est en zone inondable au Luxembourg ?", "¿Cómo saber si una dirección está en zona inundable?", "La administración del agua publica tres mapas de crecidas, decenal, centenal y extrema, y uno de las lluvias fuertes. Están en el geoportal nacional y en la herramienta Comparer des logements de este sitio, que responde para cada dirección: en la zona, fuera de la zona, o no leído."],
+      ["Que vérifier autour d'un logement avant de louer ou d'acheter ?", "¿Qué comprobar alrededor de una vivienda antes de alquilar o comprar?", "Primero el agua y el ruido, después los planes de construcción aprobados, los monumentos protegidos y el terreno en el plano catastral. Un mapa sitúa el terreno, no examina el edificio."]]
+  },
+  logement_abordable: {
+    fichier: "vivienda-asequible", titre: "Comprar una vivienda a precio asequible", seo: "Vivienda asequible en Luxemburgo: límites de ingresos", theme: "Vivienda",
+    resume: "Un precio por debajo del mercado, a cambio de límites de ingresos y de una reventa controlada.",
+    corps: [
+      "Promotores públicos venden viviendas por debajo del precio del mercado. Hace falta un certificado de la ventanilla de las ayudas a la vivienda (Guichet unique des aides au logement), válido el año en que se da y al menos seis meses. Hay dos condiciones, al mismo tiempo, y la primera elimina a más gente que la segunda.",
+      { h: "No tener otra vivienda" },
+      "Ni usted, ni nadie que viva con usted, puede tener más de un tercio de otra vivienda, en Luxemburgo o en el extranjero, como muy tarde nueve meses después de la entrega de las llaves. Es lo que dice la ley; el sitio del ministerio cuenta desde la escritura. En la duda, cuente desde la escritura. Un piso conservado en España, incluso alquilado, basta para excluir a toda la familia.",
+      { h: "Quedar por debajo del límite de ingresos" },
+      "Cuentan los ingresos de todas las personas que viven en la casa, menos los de los hijos a cargo. Junte todos los ingresos, también los del extranjero: es el Guichet unique quien hace las cuentas.",
+      "Límites de ingresos netos anuales, para la venta asequible (vente abordable) y después para la venta a coste moderado (vente à coût modéré):",
+      { l: ["1 adulto sin hijos a cargo: 61.422,07 €, después 72.339,21 €", "Pareja u hogar sin hijos a cargo: 92.137,91 €, después 108.518,41 €", "Con 1 hijo a cargo: 116.708,66 €, después 137.448,34 €", "Con 2 hijos a cargo: 141.279,41 €, después 166.387,86 €", "Con 3 hijos a cargo: 165.850,16 €, después 195.327,38 €", "Por cada hijo más: 18.425,66 € más, después 21.699,84 € más"] },
+      "Son los límites de 2026. El 24 de diciembre de 2026 no habíamos encontrado límites propios para 2027: confírmelo antes de pedir.",
+      "Acoger a un padre o una madre mayores no aumenta el límite, que solo sube con los hijos a cargo, pero suma sus ingresos a las cuentas, y también la vivienda que puedan tener.",
+      { h: "Una reventa a precio controlado" },
+      "Estas viviendas se venden con un derecho sobre el terreno (bail emphytéotique) de 99 años, durante el cual el promotor público puede recomprar. El precio de recompra parte de lo que pagó, menos las ayudas recibidas, sube con el índice del coste de la construcción y baja con el desgaste. No cuente con un beneficio de mercado: es una vivienda para vivir, no una inversión."],
+    aRetenir: ["Una vivienda en el extranjero excluye a toda la familia.", "El límite solo sube con los hijos a cargo.", "Reventa a precio controlado: para vivir, no para invertir."],
+    faq: [
+      ["Qui peut prétendre à un logement à coût modéré ?", "¿Quién puede comprar una vivienda a coste moderado?", "Hay que quedar por debajo de un límite de ingresos netos y no tener otra vivienda, en Luxemburgo o en el extranjero, como muy tarde nueve meses después de la entrega de las llaves. Esto vale también para todas las personas que viven con usted."]]
+  },
+  conseil_fiscal: {
+    fichier: "impuestos-el-primer-ano", titre: "Impuestos el primer año: qué hacer", seo: "Primer año en Luxemburgo: clase de impuesto y ahorro", theme: "Dinero e impuestos",
+    resume: "Comprobar la clase de impuesto y corregirla, después usar las deducciones que compensan: 111bis a 4.500 € en 2026 y el ahorro vivienda.",
+    corps: [
+      "El primer año, algunas decisiones sencillas pesan más en el impuesto que todo lo demás.",
+      { h: "Primero, comprobar la clase de impuesto" },
+      "El impuesto de cada mes depende de la ficha de impuesto (fiche de retenue d'impôt). Para un trabajador que empieza, Hacienda la emite sola después de la afiliación a la seguridad social que hace la empresa, en unos treinta días laborables: no hay que pedirla. Lo que hay que hacer es comprobarla, porque la situación familiar a veces está mal registrada. Ni el trabajador ni la empresa pueden corregirla.",
+      "Pida enseguida la corrección a la oficina de Hacienda RTS de su municipio, de preferencia con el formulario 164 R. La diferencia se ajusta más tarde, pero es mejor no adelantar ese dinero durante meses.",
+      { h: "El contrato de ahorro para la jubilación, llamado 111bis" },
+      "Lo que paga por un contrato de ahorro para la jubilación (prévoyance-vieillesse) se deduce hasta 4.500 euros al año y por contribuyente desde el 1 de enero de 2026, en lugar de 3.200 euros antes. El límite es igual a cualquier edad, y cada cónyuge con contrato propio tiene el suyo. A cambio, el dinero queda bloqueado: contrato de diez años como mínimo, pagado entre los 60 y los 75 años, de una vez, como renta o de los dos modos. No se puede retirar antes, salvo enfermedad grave o invalidez.",
+      { h: "El ahorro vivienda" },
+      "Lo que pone en un ahorro vivienda (épargne-logement) se deduce hasta 1.344 euros al año y por persona de la familia si el titular tiene entre 18 y 40 años al inicio del año, y 672 euros por encima de esa edad. El límite aumenta con el cónyuge que tributa en conjunto y con cada hijo. El dinero tiene que servir para su vivienda: usado para otra cosa antes de diez años, la deducción se retira.",
+      "Esta condición de edad vale hasta el 31 de diciembre de 2026. A partir del año 2027, una ley de 18 de noviembre de 2026 acaba con ella: el límite es de 1.344 euros a cualquier edad.",
+      { h: "Lo demás" },
+      "Gastos reales, seguros, cuidado de los hijos e intereses de la hipoteca tienen cada uno su guía. Para una pareja en la que uno trabaja fuera de Luxemburgo, la elección de la clase 2 merece un cálculo: vea la guía de las clases de impuesto. Los límites cambian: antes de firmar un contrato por razones fiscales, vale la página oficial."],
+    aRetenir: ["Clase equivocada: pedir enseguida la corrección a la oficina RTS, formulario 164 R.", "111bis: hasta 4.500 € al año y por contribuyente desde 2026, dinero bloqueado al menos hasta los 60 años.", "Ahorro vivienda: 1.344 € por persona hasta los 40 años, 672 € después. A partir de 2027, 1.344 € a cualquier edad."],
+    faq: [
+      ["Comment faire corriger une classe d'impôt inexacte ?", "¿Cómo corregir una clase de impuesto equivocada?", "Ocurre, sobre todo el primer año. Ni el trabajador ni la empresa pueden corregirla: pida el cambio a la oficina RTS de su municipio, de preferencia con el formulario 164 R, sin esperar."],
+      ["Comment obtient-on sa fiche de retenue d'impôt ?", "¿Cómo recibo la ficha de impuesto?", "Sin hacer nada: Hacienda la emite después de la afiliación a la seguridad social que hace la empresa, en unos treinta días laborables. Lo que debe hacer es comprobar la clase en cuanto la reciba."]]
+  },
+  impatries: {
+    fichier: "regimen-de-impatriados", titre: "El régimen fiscal de los impatriados", seo: "Régimen de impatriados en Luxemburgo: la mitad sin impuesto", theme: "Dinero e impuestos",
+    resume: "Solo para perfiles precisos: la mitad del salario bruto sin impuesto, durante nueve años como máximo.",
+    corps: [
+      "Este régimen solo afecta a una minoría, pero el efecto es grande. Desde el 1 de enero de 2025, el 50 % del salario bruto anual queda sin impuesto, hasta 400.000 euros de salario. Ya no es una prima aparte: vale para todo el salario.",
+      { h: "Quién puede tener derecho" },
+      "Es para quien vino de verdad del extranjero para el puesto. En los cinco años anteriores, no puede haber sido residente fiscal en Luxemburgo, ni haber trabajado aquí, ni haber vivido a menos de ciento cincuenta kilómetros de la frontera. Hace falta también un salario fijo bruto de unos 75.000 euros al año, sin ventajas en especie. En la empresa, los impatriados no pueden pasar del 30 % del personal, con reglas más ligeras para empresas recientes.",
+      { h: "Dos efectos que se olvidan" },
+      "Los ingresos netos suben, y pueden pasar límites que se usan en otro sitio, por ejemplo para la vivienda asequible o ciertas ayudas.",
+      "Y el régimen se acaba. Vale para el año en que empieza a trabajar aquí más los ocho siguientes, es decir, nueve años como máximo. Una hipoteca de veinticinco o treinta años debe calcularse con el salario de después del régimen, no con el de hoy.",
+      "No es automático: se pide a través de la empresa, que tiene declaraciones que hacer. Compruébelo en las primeras nóminas."],
+    aRetenir: ["Condiciones estrictas, entre ellas haber vivido lejos de la frontera en los cinco años anteriores.", "Nueve años como máximo, después se acaba.", "Calcular una hipoteca larga con el salario de después del régimen."],
+    faq: [
+      ["Qu'est-ce que le régime des impatriés ?", "¿Qué es el régimen de impatriados?", "La mitad del salario bruto sin impuesto, durante nueve años como máximo. Las condiciones son estrictas: por ejemplo, no haber vivido a menos de 150 km de la frontera en los cinco años anteriores."]]
+  },
+  interets: {
+    fichier: "deducir-intereses-de-la-hipoteca", titre: "Deducir los intereses de la hipoteca", seo: "Intereses de la hipoteca en Luxemburgo: cuánto se deduce", theme: "Dinero e impuestos",
+    resume: "El límite se multiplica por el número de personas de la familia, lo que lo cambia todo.",
+    corps: [
+      "Los intereses del préstamo de la vivienda en la que vive se deducen del impuesto. Desde el año fiscal 2024, el límite depende de cuánto tiempo lleva viviendo en ella: deducción completa el año en que se fija el valor locativo y el siguiente, después 4.000 euros al año durante cuatro años, 3.000 euros durante los cinco siguientes, y 2.000 euros a partir de ahí.",
+      { h: "Lo que decide: quién vive en casa" },
+      "El límite se suma otra vez para el cónyuge o la pareja que tributa en conjunto y para cada hijo que da derecho a una reducción de impuesto. Para una pareja con dos hijos es por tanto cuatro veces mayor: 16.000 euros al año, después 12.000, después 8.000.",
+      { l: ["Años 1 y 2: sin límite", "Años 3 a 6: 4.000 € para una persona, 8.000 € para una pareja, 16.000 € para una pareja con 2 hijos", "Años 7 a 11: 3.000 €, 6.000 € y 12.000 €", "Después: 2.000 €, 4.000 € y 8.000 €"] },
+      "En una hipoteca de 800.000 euros al 4,3 %, los intereses del primer año rondan los 34.000 euros. Los dos primeros años pasan enteros, pero a partir del tercero el límite corta casi la mitad de los intereses. Haga las cuentas antes de comprometerse.",
+      "Las ayudas del Estado a los intereses se descuentan del gasto, y los intereses de una segunda vivienda no se deducen."],
+    aRetenir: ["El límite se multiplica por el número de personas de la familia.", "Los dos primeros años no tienen límite.", "Solo para la vivienda principal."],
+    faq: [
+      ["Les intérêts d'un prêt immobilier sont-ils déductibles ?", "¿Se pueden deducir los intereses de la hipoteca?", "Sí, para la vivienda principal. La deducción es completa los dos primeros años, después tiene un límite, y ese límite se multiplica por el número de personas de la familia, con cónyuge e hijos."]]
+  },
+  metiers_sante: {
+    fichier: "trabajar-en-la-sanidad", titre: "Trabajar en la sanidad", seo: "Auxiliar, enfermero o médico en Luxemburgo: título y autorización", theme: "Trabajo",
+    resume: "Auxiliar de enfermería, enfermero, médico: primero el reconocimiento del título extranjero, después la autorización para ejercer. Cuente 2 a 6 semanas para una equivalencia, 3 meses como máximo.",
+    corps: [
+      "Una profesión sanitaria no se ejerce en Luxemburgo sin autorización del Ministerio de Sanidad, ni siquiera con título y contrato firmado. Vale para auxiliares, enfermeros, matronas, fisioterapeutas, trabajadores sociales, técnicos de laboratorio y otras profesiones. Hay dos pasos: el título, después la autorización.",
+      { h: "Primer paso: reconocer el título" },
+      "Un título luxemburgués no necesita nada más. Un título extranjero tiene que ser reconocido. Hasta el nivel de la enseñanza secundaria, como muchas veces el de auxiliar, la solicitud va al Ministerio de Educación. Por encima, al Ministerio de Enseñanza Superior. Cuesta 75 euros en los dos casos.",
+      "En Educación, la respuesta llega en principio en 2 a 6 semanas con el expediente completo, y en 3 meses como máximo. No es automático: comparan la duración y el contenido de la formación. Pueden pedir unas prácticas de adaptación o una prueba, por 300 euros más. Una negativa no se reembolsa.",
+      "Los enfermeros de cuidados generales y las matronas formados en la Unión se saltan este paso si el título está en la lista de la directiva europea. Es lo que hay que comprobar para un título español: piden directamente la autorización.",
+      { h: "Un título de fuera de la Unión" },
+      "Es bastante más difícil. El título ya tiene que estar reconocido en un país de la Unión, con tres años de experiencia en ese país. También para un médico, el reconocimiento en otro país de la Unión, con el derecho a ejercer allí, va primero. Hace falta además un permiso de residencia válido o protección internacional.",
+      { h: "Segundo paso: la autorización para ejercer" },
+      "Se pide en MyGuichet, incluso sin LuxTrust. Cuesta 75 euros, y 450 euros para un médico. Adjunte el documento de identidad, un certificado de antecedentes penales y un certificado de buena salud de menos de tres meses, el título y la decisión de reconocimiento.",
+      "El idioma cuenta. Si su lengua materna no es el francés, el alemán ni el luxemburgués, pruebe el nivel B2 en francés o en alemán: un título en ese idioma, experiencia en un país donde se habla, o un examen en el Institut national des langues."],
+    aRetenir: ["Primero el reconocimiento del título, después la autorización para ejercer.", "Enfermero o matrona formados en la Unión: muchas veces directamente la autorización.", "Título de fuera de la Unión: ya tiene que estar reconocido en un país de la Unión."],
+    faq: [
+      ["Mon diplôme d'aide-soignant est-il reconnu au Luxembourg ?", "¿Se reconoce mi título de auxiliar de enfermería?", "No automáticamente. Pida la equivalencia al Ministerio de Educación: 75 euros, respuesta en 2 a 6 semanas en principio, 3 meses como máximo. Pueden exigir unas prácticas o una prueba, por 300 euros más. Después pida la autorización para ejercer al Ministerio de Sanidad, también 75 euros."],
+      ["Je suis infirmier ou infirmière, comment travailler au Luxembourg ?", "Soy enfermero o enfermera: ¿cómo trabajar en Luxemburgo?", "Pida la autorización para ejercer en MyGuichet, por 75 euros. Si el título es de la Unión y está en la lista europea, no tiene que reconocerlo antes. Si no, el reconocimiento va primero. Hay que hablar también francés, alemán o luxemburgués."],
+      ["Comment exercer comme médecin au Luxembourg ?", "¿Cómo ejercer de médico en Luxemburgo?", "Pida la autorización al Ministerio de Sanidad, en MyGuichet, por 450 euros. Un título de fuera de la Unión tiene primero que ser reconocido en otro país de la Unión, con el derecho a ejercer allí. Pruebe el nivel B2 en francés o en alemán si ninguna lengua del país es su lengua materna."]]
   }
 };

@@ -20,7 +20,7 @@ sont en français seulement.
 2. Fait le 29-12-2026 : le guide répond dans la langue de la question.
 3. Traduire l'accueil et les outils les plus utiles. Fait le 29-12-2026 : du brut au net, avec un calcul, et les loyers
    et trajets des cent communes (`_outils/outils_langues.js`), avec un filtre par loyer et par trajet. Fait aussi : la page des questions fréquentes.
-4. L'espagnol, commencé le 29-12-2026 : 27 fiches, les deux tableaux, les questions et le guide. 951 Espagnols sont arrivés en 2024,
+4. L'espagnol, commencé le 29-12-2026 : 58 fiches sur 61, comme l'anglais et le portugais, les deux tableaux, les questions et le guide. 951 Espagnols sont arrivés en 2024,
    cinquième nationalité des arrivées (STATEC). Restent les autres fiches (comparer avec traductions_pt.js).
 5. Faire relire chaque langue par une personne qui la parle.
 
