@@ -123,6 +123,8 @@ window.CHAT = (function () {
   // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
+    // Quelqu'un qui va mal doit toujours recevoir les numéros d'écoute, quels que soient ses mots.
+    [/\b(je )?(ne )?vais (vraiment |pas du tout |tres )*(pas )?(bien|mal)\b|\bca (ne )?va pas( du tout| bien)?\b|\b(pense|penser|pensees) (au |a me |de )?(suicide|suicider|suicidaires?)\b|\b(veux|envie de|voudrais) (me suicider|mourir|me tuer)\b|\benvie d en finir\b|\ben finir avec la vie\b|\bmettre fin a mes jours\b|\bplus envie de vivre\b|\bsuis (tres |vraiment )?(en depression|depressi(f|ve)|deprimee?|suicidaire)\b/g, "suicide"],
     // « arrivé » ne dit rien ailleurs, mais un salaire qui n'est pas arrivé est un salaire impayé.
     [/\b(salaire|paie|paye) (n est |n a )?(toujours |encore )?(pas |jamais )(encore |ete )?(arrivee?|versee?|recue?|tombee?|payee?|viree?)\b/g, "salaire payer"],
     [/\b(mere|pere|maman|papa) (celibataire|seule?|solo)\b|\bparents? seuls?\b|\bfamille monoparentale\b/g, "monoparental"],

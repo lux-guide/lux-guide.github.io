@@ -8,6 +8,7 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "I want to kill myself": "sante_pratique", "I am thinking about suicide": "sante_pratique", "I am depressed, who can I talk to": "sante_pratique",
     "where do I throw away my Christmas tree": "dechets", "how do I get to the airport by tram": "transport", "is there a train to the airport": "transport", "can I use my phone at a red light": "permis", "my tyres are worn": "assurance_auto", "how long can I be on sick leave": "maladie", "I want to learn French": "langues", "I forgot my tax return": "declaration_impot", "I haven't received my salary": "contrat_travail",
     "my driving licence is expired, how can I renew it": "permis", "I ordered something online and it never came": "reclamation", "I paid with Klarna can I cancel": "banque", "why did the bank refuse my loan": "banque", "my boss wants to move me to another office": "contrat_travail",
     "can my bank force me to take their mortgage insurance": "achat", "I had cancer can I get a mortgage": "achat", "my insurance won't pay for the damage": "reclamation", "my insurer rejected my claim": "reclamation",
@@ -32,6 +33,7 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "quero morrer, não aguento mais": "sante_pratique", "não estou bem, penso em suicídio": "sante_pratique", "estou deprimido e preciso de ajuda": "sante_pratique",
     "onde deito fora o meu pinheiro de Natal": "dechets", "como chegar ao aeroporto de elétrico": "transport", "posso telefonar ao volante": "permis", "os meus pneus estão gastos": "assurance_auto", "quanto tempo posso estar de baixa": "maladie", "quero aprender francês": "langues", "esqueci-me da declaração de impostos": "declaration_impot", "ainda não recebi o meu salário": "contrat_travail",
     "a minha carta de condução está caducada": "permis", "comprei na internet e não recebi nada": "reclamation", "paguei em 3 vezes e quero anular a compra": "banque", "porque é que o banco recusou o meu crédito": "banque", "o meu patrão quer baixar o meu salário": "contrat_travail",
     "o banco obriga-me a fazer o seguro dele": "achat", "tive cancro posso pedir um crédito à habitação": "achat", "o meu seguro não quer pagar os estragos": "reclamation",
@@ -55,6 +57,7 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "ich will nicht mehr leben": "sante_pratique", "ich denke an Selbstmord": "sante_pratique", "ich bin depressiv und brauche Hilfe": "sante_pratique",
     "wohin mit meinem Weihnachtsbaum": "dechets", "wie komme ich mit der Tram zum Flughafen": "transport", "darf ich am Steuer telefonieren": "permis", "meine Reifen sind abgefahren": "assurance_auto", "wie lange kann ich krank sein": "maladie", "ich möchte Französisch lernen": "langues", "ich habe meine Steuererklärung vergessen": "declaration_impot", "ich habe mein Gehalt nicht bekommen": "contrat_travail",
     "mein Führerschein ist abgelaufen": "permis", "ich habe im Internet bestellt und nichts bekommen": "reclamation", "ich habe in drei Raten bezahlt und bereue es": "banque", "warum lehnt die Bank meinen Kredit ab": "banque", "mein Chef will meinen Lohn kürzen": "contrat_travail",
     "muss ich die Versicherung der Bank nehmen": "achat", "ich hatte Krebs, bekomme ich einen Kredit für ein Haus": "achat", "meine Versicherung zahlt den Schaden nicht": "reclamation",
@@ -78,6 +81,7 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "voglio morire, non ce la faccio più": "sante_pratique", "non sto bene e penso al suicidio": "sante_pratique", "sono depresso e ho bisogno di aiuto": "sante_pratique",
     "dove butto il mio albero di Natale": "dechets", "come arrivo all'aeroporto con il tram": "transport", "posso telefonare mentre guido la macchina": "permis", "le mie gomme sono consumate, che cosa faccio?": "assurance_auto", "quanto tempo posso stare in malattia": "maladie", "vorrei imparare il francese, dove posso andare?": "langues", "ho dimenticato la dichiarazione dei redditi": "declaration_impot", "non ho ricevuto il mio stipendio, che cosa faccio?": "contrat_travail",
     "la mia patente è scaduta, che cosa devo fare?": "permis", "ho comprato online e non ho ricevuto niente, che cosa faccio?": "reclamation", "ho pagato in tre rate e voglio annullare, posso farlo?": "banque", "perché la banca mi ha rifiutato il prestito?": "banque", "il mio capo vuole abbassarmi lo stipendio, può farlo?": "contrat_travail",
     "la banca mi obbliga a prendere la sua assicurazione per il mutuo, può farlo?": "achat", "ho avuto un tumore, posso chiedere un mutuo?": "achat", "la mia assicurazione non vuole pagare i danni": "reclamation",
@@ -101,6 +105,7 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "quiero morir, no puedo más": "sante_pratique", "pienso en el suicidio": "sante_pratique", "estoy deprimido y necesito ayuda": "sante_pratique",
     "dónde tiro mi árbol de Navidad": "dechets", "cómo llego al aeropuerto en tranvía": "transport", "puedo llamar por teléfono al volante": "permis", "mis neumáticos están gastados, ¿qué hago para cambiarlos?": "assurance_auto", "cuánto tiempo puedo estar de baja": "maladie", "quiero aprender francés": "langues", "no he recibido mi sueldo": "contrat_travail",
     "mi permiso de conducir está caducado": "permis", "compré por internet y no he recibido nada": "reclamation", "pagué en tres plazos y quiero anular la compra": "banque", "por qué el banco me ha negado el préstamo": "banque", "mi jefe quiere bajarme el sueldo": "contrat_travail",
     "el banco me obliga a contratar su seguro": "achat", "he tenido cáncer, ¿puedo pedir una hipoteca?": "achat", "el seguro no quiere pagar los daños de mi casa": "reclamation",

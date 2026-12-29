@@ -5,6 +5,7 @@
 "use strict";
 module.exports = {
   en: {
+    "I am not doing well, who can I talk to right now?": ["I want to kill myself", "I think about suicide", "I am depressed and need someone to talk to", "helpline SOS Détresse"],
     "My employer is not paying my salary. What can I do?": ["I haven't received my salary", "My wages are late"],
     "Where can I take French or German classes?": ["I want to learn French", "Learn German English course"],
     "What do I do with my Christmas tree after the holidays?": ["Where do I throw away my Christmas tree"],
@@ -41,6 +42,7 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "Não estou bem, com quem posso falar agora?": ["Quero morrer, não aguento mais", "Estou deprimido e preciso de ajuda", "Quero morrer", "Penso em suicídio", "Estou deprimido e preciso de falar com alguém"],
     "Onde posso ter aulas de francês ou de alemão?": ["Quero aprender francês"],
     "Quando devo mudar os pneus?": ["Os meus pneus estão gastos"],
     "Posso usar o telemóvel ao volante?": ["Posso telefonar ao volante", "Falar ao telefone a conduzir"],
@@ -70,6 +72,7 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche"]
   },
   de: {
+    "Mir geht es nicht gut. Mit wem kann ich jetzt reden?": ["Ich bin depressiv und brauche Hilfe", "Ich will nicht mehr leben", "Ich denke an Selbstmord Suizid", "Ich bin depressiv und brauche jemanden zum Reden"],
     "Wann muss ich meine Reifen wechseln?": ["Meine Reifen sind abgefahren"],
     "Darf ich am Steuer mein Handy benutzen?": ["Darf ich am Steuer telefonieren", "Telefon beim Fahren"],
     "Mein Führerschein ist abgelaufen, wie verlängere ich ihn?": ["Mein Führerschein ist abgelaufen", "Führerschein verlängern"], "Ich habe online bestellt und nichts ist angekommen, was tun?": ["Ich habe im Internet bestellt und nichts bekommen", "Meine Bestellung wurde nicht geliefert"], "Ich habe in Raten bezahlt, kann ich das widerrufen?": ["Ich habe in drei Raten bezahlt und bereue es", "Ratenzahlung widerrufen, Klarna"], "Die Bank lehnt meinen Kredit ab, darf ich wissen, warum?": ["Warum lehnt die Bank meinen Kredit ab", "Kreditantrag abgelehnt"], "Darf mein Arbeitgeber meinen Arbeitsort ändern oder meinen Lohn kürzen?": ["Mein Chef will meinen Lohn kürzen", "Mein Chef will mich versetzen"],
@@ -106,6 +109,7 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Non sto bene, con chi posso parlare subito?": ["Voglio morire, non ce la faccio più", "Sono depresso e ho bisogno di aiuto", "Voglio morire", "Penso al suicidio", "Sono depresso e ho bisogno di parlare con qualcuno"],
     "Dove posso seguire corsi di francese o di tedesco?": ["Vorrei imparare il francese"],
     "Quanto tempo posso restare in malattia?": ["Quanto tempo posso stare in malattia"],
     "Quando bisogna cambiare le gomme?": ["Le mie gomme sono consumate", "Pneumatici usurati"],
@@ -137,6 +141,8 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido"]
   },
   es: {
+    "¿Puede un familiar hacer mis trámites por mí?": ["Mi hijo puede hacer mis trámites"],
+    "No estoy bien, ¿con quién puedo hablar ahora?": ["Quiero morir, no puedo más", "Estoy deprimido y necesito ayuda", "Quiero morir, quiero morirme", "Pienso en el suicidio", "Estoy deprimido y necesito hablar con alguien"],
     "¿Dónde puedo tomar clases de francés o de alemán?": ["Quiero aprender francés"],
     "¿Cuándo hay que cambiar los neumáticos?": ["Mis neumáticos están gastados"],
     "¿Puedo usar el móvil mientras conduzco?": ["Puedo llamar por teléfono al volante"],
