@@ -1,5 +1,5 @@
-// Les deux tableaux du site dans les autres langues : du brut au net, et les loyers et
-// trajets des cent communes. Les chiffres viennent du simulateur et des données, comme sur
+// Ce que le site a hors des fiches dans les autres langues : les questions, le calcul du brut au
+// net, et les loyers et trajets des cent communes. Les chiffres viennent du simulateur et des données, comme sur
 // les pages françaises : ici, il n'y a que des mots.
 // nonPublie : la réserve du simulateur sur l'année la plus récente. Quand sa phrase française
 // change, _outils/pages.js s'arrête : la relire ici, puis mettre à jour RESERVE.
@@ -8,6 +8,11 @@ var RESERVE = "La part de la cotisation de santé prélevée sur le salaire n'é
 module.exports = {
   RESERVE: RESERVE,
   en: {
+    questions: { fichier: "questions", h1: "Your questions about Luxembourg", court: "Frequent questions",
+      titre: function (n) { return "Living in Luxembourg: " + n + " questions answered in English"; },
+      desc: function (n) { return "Work, visas, housing, tax, school, healthcare: " + n + " questions people ask about life in Luxembourg, each with a short answer in English and its official sources."; },
+      chapo: function (n) { return n + " questions, by topic. Each answer takes a few lines and leads to the guide, with its official sources."; },
+      top: "Asked most often", topChapo: "One question for each topic people write about most on expat forums.", guide: "Read the guide" },
     salaire: { fichier: "gross-to-net-salary", mots: "net salary earn gross calculator take home pay after tax how much euros", question: "What will my net salary be?",
       h1: "Gross to net salary",
       titre: function (an) { return "Luxembourg net salary calculator and table " + an; },
@@ -33,6 +38,11 @@ module.exports = {
       source: function (f, d) { return "Sources: Observatoire de l'Habitat, adverts 2025-26; this site's calculation from the national public transport timetables (data.public.lu, " + f + "), for " + d + "."; } }
   },
   pt: {
+    questions: { fichier: "perguntas", h1: "As suas perguntas sobre o Luxemburgo", court: "Perguntas frequentes",
+      titre: function (n) { return "Viver no Luxemburgo: " + n + " perguntas e respostas em português"; },
+      desc: function (n) { return "Trabalho, casa, impostos, escola, saúde, reforma: " + n + " perguntas sobre a vida no Luxemburgo, com uma resposta curta em português e as fontes oficiais."; },
+      chapo: function (n) { return n + " perguntas, por tema. Cada resposta tem poucas linhas e leva ao guia, com as fontes oficiais."; },
+      top: "As mais frequentes", topChapo: "Uma pergunta para cada tema de que mais se fala nos fóruns de expatriados.", guide: "Ler o guia" },
     salaire: { fichier: "salario-liquido", mots: "salário líquido bruto calculadora quanto recebo descontos euros", question: "Quanto recebo líquido por mês?",
       h1: "Do salário bruto ao líquido",
       titre: function (an) { return "Salário líquido no Luxemburgo: calculadora e tabela " + an; },
@@ -58,6 +68,11 @@ module.exports = {
       source: function (f, d) { return "Fontes: Observatoire de l'Habitat, anúncios 2025-26; cálculo deste site com os horários nacionais dos transportes públicos (data.public.lu, " + f + "), para " + d + "."; } }
   },
   de: {
+    questions: { fichier: "fragen", h1: "Ihre Fragen zu Luxemburg", court: "Häufige Fragen",
+      titre: function (n) { return "Leben in Luxemburg: " + n + " Fragen und Antworten auf Deutsch"; },
+      desc: function (n) { return "Arbeit, Wohnung, Steuern, Schule, Gesundheit, Rente: " + n + " Fragen zum Leben in Luxemburg, mit kurzer Antwort auf Deutsch und offiziellen Quellen."; },
+      chapo: function (n) { return n + " Fragen nach Themen. Jede Antwort ist kurz und führt zum Ratgeber mit den offiziellen Quellen."; },
+      top: "Am häufigsten gefragt", topChapo: "Je eine Frage zu den Themen, über die in Expat-Foren am meisten geschrieben wird.", guide: "Zum Ratgeber" },
     salaire: { fichier: "brutto-netto-rechner", mots: "Nettogehalt Bruttogehalt Netto Brutto Rechner Gehalt Lohn netto bleibt wie viel Euro", question: "Wie viel Netto bleibt von meinem Brutto?",
       h1: "Vom Brutto zum Netto",
       titre: function (an) { return "Brutto-Netto-Rechner Luxemburg " + an + ", mit Tabelle"; },
@@ -83,6 +98,11 @@ module.exports = {
       source: function (f, d) { return "Quellen: Observatoire de l'Habitat, Anzeigen 2025-26; Berechnung dieser Website nach dem nationalen Fahrplan (data.public.lu, " + f + "), für den " + d + "."; } }
   },
   it: {
+    questions: { fichier: "domande", h1: "Le Sue domande sul Lussemburgo", court: "Domande frequenti",
+      titre: function (n) { return "Vivere in Lussemburgo: " + n + " domande e risposte in italiano"; },
+      desc: function (n) { return "Lavoro, casa, tasse, scuola, salute, pensione: " + n + " domande sulla vita in Lussemburgo, con una risposta breve in italiano e le fonti ufficiali."; },
+      chapo: function (n) { return n + " domande, per tema. Ogni risposta è di poche righe e porta alla guida, con le fonti ufficiali."; },
+      top: "Le più frequenti", topChapo: "Una domanda per ogni tema di cui si scrive di più nei forum di espatriati.", guide: "Leggere la guida" },
     salaire: { fichier: "stipendio-netto", mots: "stipendio netto lordo calcolo calcolatrice quanto prendo trattenute euro", question: "Quanto prendo netto al mese?",
       h1: "Dallo stipendio lordo al netto",
       titre: function (an) { return "Stipendio netto in Lussemburgo: calcolo e tabella " + an; },

@@ -89,3 +89,4 @@
 .fp-net input, .fp-net select { height: 50px; margin: 0; width: 100%; box-sizing: border-box; padding: 0 12px; border: 1px solid var(--border-fort); border-radius: 10px; background: var(--surface); color: var(--text); font: inherit; font-size: 16px; font-weight: 400; }
 .fp-net input:focus-visible, .fp-net select:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 #net-detail .total td { font-weight: 700; }
+.fp > .qu-page .qu-plus p { max-width: 72ch; }
