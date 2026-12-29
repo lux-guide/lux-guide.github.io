@@ -26,7 +26,7 @@ module.exports = {
         ["Lalux", "easyLIFE Pension", LAL + "/easylife-pension", ["Au choix : formule Sécurité ou formule Performance (fonds)", "Sécurité : vos versements, si le contrat dure 10 ans. Rendement 2025 : 2,15 %. Performance : aucune", "Sécurité : déjà comptés dans le capital garanti. Performance : 2 % à l'entrée, puis 0,1 % par mois", "25 € par mois"]]
       ],
       apres: ["Le 2,87 % d'AXA et le 2,15 % de Lalux ne se comparent pas directement : le premier est donné avant les frais. Les rendements passés ne disent rien des suivants.",
-        '<a href="../prevoyance/#simulateur">Calculer ce que la déduction vous rapporte</a>'] },
+        '<a href="{calc}">Calculer ce que la déduction vous rapporte</a>'] },
     { id: "epargne", titre: "Épargner sans bloquer son argent",
       avant: ["Ici, le capital que vous reprenez n'est pas imposé au Luxembourg. Les versements se déduisent aussi, dans la limite de <b>672 €</b> par an et par personne du ménage, si le contrat dure 10 ans et couvre assez le décès. Si vous arrêtez avant, l'impôt économisé est à rendre."],
       cols: ["Où va l'argent", "Garanti", "Reprendre son argent", "Pour commencer"],
@@ -58,8 +58,10 @@ module.exports = {
       ],
       apres: ["Cela vaut pour votre résidence principale. Si vous payez chaque année, la limite est de 672 € par personne du ménage, avec vos autres assurances.",
         "Demandez à votre banque si elle accepte un autre assureur que le sien, puis comparez les prix. Après un cancer, demandez aussi le « droit à l'oubli » : une convention facilite l'accès à cette assurance.",
-        'Les pages : ' + [["AXA", "https://axa.lu/fr/blog-prevoyance-solde-restant-du"], ["Baloise", BAL + "solde-restant-du.html"], ["Foyer", FOY + "habitation-quotidien/assurance-solde-restant-du/"], ["Lalux", LAL + "/easylife-solde-restant-du"]].map(function (x) { return '<a href="' + x[1] + '" target="_blank" rel="noopener">' + x[0] + "</a>"; }).join(", ") + "."] }
+        "Les pages : {pages}."] }
   ],
+  // Les pages des quatre assureurs sur le solde restant dû, posées à la place de {pages}.
+  pages: [["AXA", "https://axa.lu/fr/blog-prevoyance-solde-restant-du"], ["Baloise", BAL + "solde-restant-du.html"], ["Foyer", FOY + "habitation-quotidien/assurance-solde-restant-du/"], ["Lalux", LAL + "/easylife-solde-restant-du"]],
   demander: ["Combien de frais à l'entrée, puis chaque année ? Demandez le total en euros sur 10 ans.", "Quel taux est garanti, et pendant combien de temps ?", "Que se passe-t-il si j'arrête de payer ?", "Que se passe-t-il si je quitte le Luxembourg ?", "Combien êtes-vous payé si je signe ?"],
   frontaliers: "Vous habitez en France, en Belgique ou en Allemagne ? Vous pouvez déduire si vous demandez à être imposé comme un résident. À la sortie, c'est en principe votre pays qui impose.",
   sources: [

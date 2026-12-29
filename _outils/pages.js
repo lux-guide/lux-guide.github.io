@@ -78,8 +78,8 @@ function versions(id) {
   LANGUES.forEach(function (l) { if (TRAD[l][id]) o[l] = l + "/" + TRAD[l][id].fichier + ".html"; });
   return Object.keys(o).length > 1 ? o : null;
 }
-var OUTILS_LANGUES = require("./outils_langues.js"), LETTRES_LANGUES = require("./lettres_langues.js"), ECHEANCES_LANGUES = require("./echeances_langues.js"), LOYER_LANGUES = require("./loyer_langues.js"), FRONTALIERS_LANGUES = require("./frontaliers_langues.js"), FRONTALIERS = require("./frontaliers.js"), ACTE_LANGUES = require("./acte_langues.js"), EPARGNE_LANGUES = require("./epargne_langues.js");
-LANGUES.forEach(function (l) { OUTILS_LANGUES[l].lettres = LETTRES_LANGUES[l].ui; OUTILS_LANGUES[l].echeances = ECHEANCES_LANGUES[l].ui; OUTILS_LANGUES[l].loyer = LOYER_LANGUES[l].ui; OUTILS_LANGUES[l].frontaliers = FRONTALIERS_LANGUES[l].ui; OUTILS_LANGUES[l].acte = ACTE_LANGUES.ui[l]; OUTILS_LANGUES[l].epargne = EPARGNE_LANGUES[l].ui; });
+var OUTILS_LANGUES = require("./outils_langues.js"), LETTRES_LANGUES = require("./lettres_langues.js"), ECHEANCES_LANGUES = require("./echeances_langues.js"), LOYER_LANGUES = require("./loyer_langues.js"), FRONTALIERS_LANGUES = require("./frontaliers_langues.js"), FRONTALIERS = require("./frontaliers.js"), ACTE_LANGUES = require("./acte_langues.js"), EPARGNE_LANGUES = require("./epargne_langues.js"), ASSURANCE_VIE = require("./assurance_vie.js"), VIE_LANGUES = require("./assurance_vie_langues.js");
+LANGUES.forEach(function (l) { OUTILS_LANGUES[l].lettres = LETTRES_LANGUES[l].ui; OUTILS_LANGUES[l].echeances = ECHEANCES_LANGUES[l].ui; OUTILS_LANGUES[l].loyer = LOYER_LANGUES[l].ui; OUTILS_LANGUES[l].frontaliers = FRONTALIERS_LANGUES[l].ui; OUTILS_LANGUES[l].acte = ACTE_LANGUES.ui[l]; OUTILS_LANGUES[l].epargne = EPARGNE_LANGUES[l].ui; OUTILS_LANGUES[l].vie = VIE_LANGUES[l].ui; });
 // Les lettres ont une empreinte à elles seules : ce qui se lit autour, et la lettre à trous.
 function empreinteLettres() { return court(w.LETTRES.liste.map(function (x) { return [x.titre, x.court, x.quand, x.a, x.regles, x.envoi, x.champs, w.LETTRES.papier(x, {}), String(x.delai)]; })); }
 function empreinteEcheances() { return court([w.ECHEANCES.evenements, w.ECHEANCES.regles.map(function (r) { return [r.id, r.e, r.si, String(r.t), r.quand, r.n, String(r.d || r.an)]; })]); }
@@ -98,7 +98,7 @@ if (process.argv.indexOf("--relu-lettres") !== -1) {
   console.log("Lettres relues dans les autres langues."); process.exit(0);
 }
 function versionsOutil(quoi) {
-  var o = { fr: { salaire: "salaire-net/", communes: "communes/loyers-et-trajets.html", questions: "questions/", lettres: "lettres/", echeances: "echeances/", loyer: "loyer-maximal/", frontaliers: "frontaliers/", acte: "immatriculation/", epargne: "prevoyance/" }[quoi] };
+  var o = { fr: { salaire: "salaire-net/", communes: "communes/loyers-et-trajets.html", questions: "questions/", lettres: "lettres/", echeances: "echeances/", loyer: "loyer-maximal/", frontaliers: "frontaliers/", acte: "immatriculation/", epargne: "prevoyance/", vie: "assurance-vie/" }[quoi] };
   LANGUES.forEach(function (l) { o[l] = l + "/" + OUTILS_LANGUES[l][quoi].fichier + ".html"; });
   return o;
 }
@@ -468,7 +468,7 @@ function outilsDe(l) {
     var n = LG[l].liens[i], o = [O.salaire, O.communes][i];
     return { u: o ? o.fichier + ".html" : u, la: o ? "" : ' hreflang="fr"', t: n[0] + (o ? "" : " (" + LG[l].source.fr + ")"), d: n[1] };
   });
-  return x.slice(0, 2).concat(["lettres", "echeances", "loyer", "frontaliers", "epargne", "acte"].map(function (q) { return { u: O[q].fichier + ".html", la: "", t: O[q].h1, d: O[q].court }; }), x.slice(2));
+  return x.slice(0, 2).concat(["lettres", "echeances", "loyer", "frontaliers", "epargne", "vie", "acte"].map(function (q) { return { u: O[q].fichier + ".html", la: "", t: O[q].h1, d: O[q].court }; }), x.slice(2));
 }
 // À côté d'une fiche, les noms suffisent : les descriptions sont sur le sommaire.
 function outilsTrad(l) { return "<h2>" + LG[l].outils + "</h2>" + outilsDe(l).map(function (o) { return '<a href="' + o.u + '"' + o.la + ">" + o.t + "</a>"; }).join("\n"); }
@@ -622,7 +622,8 @@ function outilsGuide(l) {
     { f: O.loyer.fichier, t: O.loyer.h1, m: O.loyer.mots, r: O.loyer.chapo, k: LOYER_LANGUES[l].x.regles.slice(0, 1).concat(LOYER_LANGUES[l].x.exemple).map(function (t) { return t.replace(/<[^>]+>/g, ""); }), c: [], q: [[O.loyer.question, O.loyer.chapo]] },
     { f: O.frontaliers.fichier, t: O.frontaliers.h1, m: O.frontaliers.mots, r: FRONTALIERS_LANGUES[l].s.essentiel[1][1].replace(/<[^>]+>/g, ""), k: [FRONTALIERS_LANGUES[l].s.teletravail[1]], c: [], q: [[O.frontaliers.question, FRONTALIERS_LANGUES[l].s.essentiel[1][1].replace(/<[^>]+>/g, "")]] },
     { f: O.acte.fichier, t: O.acte.h1, m: O.acte.mots, r: O.acte.chapo, k: O.acte.p.slice(0, 2), c: [], q: [[O.acte.question, O.acte.chapo]] },
-    { f: O.epargne.fichier, t: O.epargne.h1, m: O.epargne.mots, r: O.epargne.chapo, k: [O.epargne.desc], c: [], q: [[O.epargne.question, O.epargne.desc]].concat(EPARGNE_LANGUES[l].qr) }]);
+    { f: O.epargne.fichier, t: O.epargne.h1, m: O.epargne.mots, r: O.epargne.chapo, k: [O.epargne.desc], c: [], q: [[O.epargne.question, O.epargne.desc]].concat(EPARGNE_LANGUES[l].qr) },
+    { f: O.vie.fichier, t: O.vie.h1, m: O.vie.mots, r: O.vie.chapo, k: VIE_LANGUES[l].d.slice(0, 2), c: [], q: [[O.vie.question, O.vie.chapo]] }]);
 }
 function guideTrad(l) {
   var T = TRAD[l], A = require("./autres_mots.js")[l], servies = 0;
@@ -914,28 +915,53 @@ function pageConventions() {
 }
 
 // ---------- L'assurance vie ----------
-// Le texte et les chiffres sont dans _outils/assurance_vie.js.
-function pageAssuranceVie() {
-  var A = require("./assurance_vie.js"), titre = "Assurance vie : quel contrat pour quel besoin ?";
-  var desc = "Comparer les assurances vie pour résidents au Luxembourg : retraite, épargne, décès, prêt. AXA, Baloise, Foyer et Lalux : garanties, frais publiés, impôt.";
-  // Les montants ne se coupent pas en fin de ligne.
-  function n(x) { return x.replace(/(\d) (?=\d{3}\b)/g, "$1\u00a0").replace(/ ([€%?:])/g, "\u00a0$1"); }
-  function p(x) { return "<p>" + n(x) + "</p>"; }
-  var corps = '<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> Assurance vie</nav>\n<h1>' + n(titre) + '</h1>\n<p class="chapo">Le même mot désigne quatre contrats très différents. Partez de votre besoin, puis comparez les quatre assureurs dont nous avons lu les pages.</p>\n<div class="detail-corps">\n<div class="detail-texte av">\n<ul class="av-besoins">' +
-    A.besoins.map(function (b) { return '<li><a href="' + b[2] + '"><b>' + b[0] + "</b><span>" + b[1] + "</span></a></li>"; }).join("") + "</ul>\n" +
+// Le texte et les chiffres sont dans _outils/assurance_vie.js, les autres langues dans
+// _outils/assurance_vie_langues.js. Les montants ne se coupent pas en fin de ligne.
+function insecable(x) { return x.replace(/(\d) (?=\d{3}\b)/g, "$1\u00a0").replace(/ ([€%?:])/g, "\u00a0$1"); }
+// Les besoins, les quatre tableaux et les questions à poser. note : ce qui suit le nom d'un lien vers une page en français.
+function texteVie(A, mots, calc, note) {
+  var n = insecable, pages = A.pages.map(function (x) { return lien(x[1], x[0]); }).join(", ") + note;
+  function p(x) { return "<p>" + n(x).replace("{calc}", calc).replace("{pages}", pages) + "</p>"; }
+  return '<ul class="av-besoins">' + A.besoins.map(function (b) { return '<li><a href="' + b[2] + '"><b>' + b[0] + "</b><span>" + b[1] + "</span></a></li>"; }).join("") + "</ul>\n" +
     A.sections.map(function (s) {
-      return '<section id="' + s.id + '"><h2>' + s.titre + "</h2>" + s.avant.map(p).join("") + '<table><thead><tr><th scope="col">' + (s.premier || "Assureur") + "</th>" + s.cols.map(function (c) { return '<th scope="col">' + n(c) + "</th>"; }).join("") + "</tr></thead><tbody>" +
+      return '<section id="' + s.id + '"><h2>' + s.titre + "</h2>" + s.avant.map(p).join("") + '<table><thead><tr><th scope="col">' + (s.premier || mots.assureur) + "</th>" + s.cols.map(function (c) { return '<th scope="col">' + n(c) + "</th>"; }).join("") + "</tr></thead><tbody>" +
         s.lignes.map(function (l) {
           if (l[3].length !== s.cols.length) throw new Error("assurance-vie, " + s.id + " : une case manque pour " + l[0]);
           return '<tr><th scope="row"><b>' + l[0] + "</b>" + (l[2] ? lien(l[2], l[1]) : "") + "</th>" + l[3].map(function (c, i) { return '<td data-col="' + esc(n(s.cols[i])) + '">' + n(c) + "</td>"; }).join("") + "</tr>";
         }).join("") + "</tbody></table>" + (s.apres || []).map(p).join("") + "</section>";
     }).join("\n") +
-    '\n<section id="demander"><h2>Avant de signer, demandez</h2><ul>' + A.demander.map(function (q) { return "<li>" + n(q) + "</li>"; }).join("") + "</ul><p>Demandez un devis à deux assureurs au moins. Un courtier peut aussi le faire pour vous.</p></section>\n" +
-    '<section id="frontaliers"><h2>Si vous êtes frontalier</h2>' + p(A.frontaliers) + '<p><a href="../frontaliers/">Le guide des frontaliers</a></p></section>\n</div>\n<aside class="detail-cote">\n<div class="bloc cle"><h2>Pour aller plus loin</h2><a href="../prevoyance/">Épargne et retraite : le calcul</a><a href="../fiches/deductions.html">Ce qui réduit votre impôt</a><a href="../fiches/achat.html">Acheter un logement</a></div>\n<div class="bloc"><h2>Sources</h2>' +
+    '\n<section id="demander"><h2>' + mots.demander + "</h2><ul>" + A.demander.map(function (q) { return "<li>" + n(q) + "</li>"; }).join("") + "</ul><p>" + mots.devis + "</p></section>\n" +
+    '<section id="frontaliers"><h2>' + mots.frontalier + "</h2>" + p(A.frontaliers);
+}
+function pageAssuranceVie() {
+  var A = ASSURANCE_VIE, titre = "Assurance vie : quel contrat pour quel besoin ?";
+  var desc = "Comparer les assurances vie pour résidents au Luxembourg : retraite, épargne, décès, prêt. AXA, Baloise, Foyer et Lalux : garanties, frais publiés, impôt.";
+  var corps = '<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> Assurance vie</nav>\n<h1>' + insecable(titre) + '</h1>\n<p class="chapo">Le même mot désigne quatre contrats très différents. Partez de votre besoin, puis comparez les quatre assureurs dont nous avons lu les pages.</p>\n<div class="detail-corps">\n<div class="detail-texte av">\n' +
+    texteVie(A, { assureur: "Assureur", demander: "Avant de signer, demandez", devis: "Demandez un devis à deux assureurs au moins. Un courtier peut aussi le faire pour vous.", frontalier: "Si vous êtes frontalier" }, "../prevoyance/#simulateur", "") +
+    '<p><a href="../frontaliers/">Le guide des frontaliers</a></p></section>\n</div>\n<aside class="detail-cote">\n<div class="bloc cle"><h2>Pour aller plus loin</h2><a href="../prevoyance/">Épargne et retraite : le calcul</a><a href="../fiches/deductions.html">Ce qui réduit votre impôt</a><a href="../fiches/achat.html">Acheter un logement</a></div>\n<div class="bloc"><h2>Sources</h2>' +
     A.sources.map(function (s) { return lien(s[1], s[0]); }).join("\n") + '<p class="hint">Pages lues le ' + A.lu + ". Les assureurs sont classés par ordre alphabétique. D'autres vendent aussi au Luxembourg : nous ne les avons pas tous lus. Ce n'est pas un conseil personnel.</p></div>\n</aside>\n</div>\n</main>\n";
   return { fichier: "assurance-vie/index.html", corps: corps, rendre: function (date) {
-    return tete({ titre: "Assurance vie au Luxembourg : comparer les contrats", desc: desc, url: SITE + "assurance-vie/", type: "article", css: "assurance-vie.css?v=1", ld: graphe(titre, desc, SITE + "assurance-vie/", date, [["Accueil", ""], ["Assurance vie", "assurance-vie/"]]) }) + corps + PIED;
+    return tete({ titre: "Assurance vie au Luxembourg : comparer les contrats", desc: desc, url: SITE + "assurance-vie/", type: "article", css: "assurance-vie.css?v=1", langues: versionsOutil("vie"), ld: graphe(titre, desc, SITE + "assurance-vie/", date, [["Accueil", ""], ["Assurance vie", "assurance-vie/"]]) }) + corps + PIED;
   } };
+}
+function vieTrad(l) {
+  var F = ASSURANCE_VIE, X = VIE_LANGUES[l], O = OUTILS_LANGUES[l], fr = " (" + LG[l].source.fr + ")", e = court([F.besoins, F.sections, F.demander, F.frontaliers]);
+  if (process.argv.indexOf("--relu-vie") !== -1) { RELUES.vie = e; fs.writeFileSync(path.join(RACINE, EMPREINTES), JSON.stringify(RELUES, null, 1) + "\n"); }
+  if (RELUES.vie !== e) perimees.push(l + "/assurance vie (puis --relu-vie)");
+  var A = { pages: F.pages, demander: X.d, frontaliers: X.f, besoins: F.besoins.map(function (b, i) { return X.b[i].concat(b[2]); }), sections: F.sections.map(function (s) {
+    var x = X.s[s.id], ou = l + "/assurance-vie/" + s.id;
+    if (x.l.length !== s.lignes.length || x.avant.length !== s.avant.length || (x.apres || []).length !== (s.apres || []).length) throw new Error(ou + " : une ligne ou un paragraphe manque");
+    memesNombres(ou, s.avant.concat(s.apres || []), x.avant.concat(x.apres || []));
+    return { id: s.id, titre: x.titre, avant: x.avant, apres: x.apres, cols: x.cols, premier: x.premier, lignes: s.lignes.map(function (f, i) {
+      memesNombres(ou + "/" + f[0], f[3], x.l[i]);
+      return [x.rang ? x.rang[i] : f[0], f[1], f[2], x.l[i]];
+    }) };
+  }) };
+  memesNombres(l + "/assurance-vie/demander", F.demander, X.d);
+  var corps = debutOutil(l, X.ui.h1, "../assurance-vie/") + '<p class="chapo">' + X.ui.chapo + '</p>\n<div class="detail-corps">\n<div class="detail-texte av">\n' + texteVie(A, X.t, O.epargne.fichier + ".html", fr) +
+    '<p><a href="' + O.frontaliers.fichier + '.html">' + X.t.guide + '</a></p></section>\n</div>\n<aside class="detail-cote">\n<div class="bloc cle"><h2>' + X.t.plus + '</h2><a href="' + O.epargne.fichier + '.html">' + esc(O.epargne.h1) + "</a>" + ["deductions", "achat"].map(function (i) { return '<a href="' + TRAD[l][i].fichier + '.html">' + esc(TRAD[l][i].titre) + "</a>"; }).join("") + '</div>\n<div class="bloc"><h2>' + X.t.sources + "</h2>" +
+    F.sources.map(function (s) { return lien(s[1], s[0] + fr).replace("<a ", '<a hreflang="fr" '); }).join("\n") + '<p class="hint">' + X.t.hint + "</p></div>\n</aside>\n</div>\n</main>\n";
+  return pageOutil(l, "vie", X.ui.titre, X.ui.desc, corps, "../assurance-vie/assurance-vie.css?v=1");
 }
 
 // ---------- Les frontaliers ----------
@@ -1225,7 +1251,7 @@ function ecrire(f, s) {
   fs.writeFileSync(path.join(RACINE, f), s);
 }
 var plan = [["", null], ["prevoyance/", null], ["immatriculation/", null]];
-var pages = [sommaire()].concat(KB.fiches.map(fiche), [salaires(), sommaireCommunes(), tableauCommunes()], PORTRAITS.communes.map(commune), [pageLettres(), pageEcheances(), pageLoyer(), pageLois(), pageComparaison(), pageConventions(), pageActualites(), pageFrontaliers(), pageAssuranceVie(), pageQuestions(), pageTravail(), pageRestaurants(), pageEcoles(), pageSources()], [].concat.apply([], LANGUES.map(function (l) { return [sommaireTrad(l), questionsTrad(l), salaireTrad(l), communesTrad(l), lettresTrad(l), echeancesTrad(l), loyerTrad(l), frontaliersTrad(l), acteTrad(l), epargneTrad(l)].concat(Object.keys(TRAD[l]).map(function (id) { return ficheTrad(l, id); })); })));
+var pages = [sommaire()].concat(KB.fiches.map(fiche), [salaires(), sommaireCommunes(), tableauCommunes()], PORTRAITS.communes.map(commune), [pageLettres(), pageEcheances(), pageLoyer(), pageLois(), pageComparaison(), pageConventions(), pageActualites(), pageFrontaliers(), pageAssuranceVie(), pageQuestions(), pageTravail(), pageRestaurants(), pageEcoles(), pageSources()], [].concat.apply([], LANGUES.map(function (l) { return [sommaireTrad(l), questionsTrad(l), salaireTrad(l), communesTrad(l), lettresTrad(l), echeancesTrad(l), loyerTrad(l), frontaliersTrad(l), acteTrad(l), epargneTrad(l), vieTrad(l)].concat(Object.keys(TRAD[l]).map(function (id) { return ficheTrad(l, id); })); })));
 pages.forEach(function (p) {
   var adr = p.fichier.replace(/index\.html$/, ""), meme = existant(p.fichier).indexOf(p.corps) !== -1;
   var date = (meme && dateDe(SITE + adr)) || jour;
