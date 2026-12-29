@@ -8,6 +8,7 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "I am a single mum, what help can I get": "coup_dur", "my boss changes my shifts at the last minute": "contrat_travail", "how do I fight a speeding ticket": "permis", "I am burnt out from my job": "maladie", "is weed legal in this country": "sante_pratique",
     "how much is minimum wage": "contrat_travail", "I need a doctor who speaks English": "sante_pratique", "my neighbour is too loud": "probleme_logement", "I want to buy a house": "achat", "I want to change flat to another commune": "demenager",
     "my card was charged twice": "banque", "my son is disabled, is there any money help": "handicap",
     "do I pay tax on my bitcoin": "declaration_impot", "where can I get a certified copy of my diploma": "papiers", "I want to open a restaurant": "independant", "my colleague earns more than me for the same job": "contrat_travail", "I am going to work in the grape harvest, what contract": "contrat_travail",
@@ -36,6 +37,7 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "sou mãe solteira, que ajudas há": "coup_dur", "o meu inquilino não paga": "bail", "quero deixar de fumar": "sante_pratique", "penhoraram o meu salário": "contrat_travail",
     "o pai do meu filho não paga a pensão": "coup_dur", "posso ter um cão no apartamento": "bail", "o patrão mudou o meu horário": "contrat_travail", "um feriado calha num sábado, tenho direito a outro dia?": "conges",
     "quanto é o salário mínimo no Luxemburgo": "contrat_travail", "preciso de um médico que fale português": "sante_pratique", "quero comprar uma casa": "achat", "fui despedido sem razão, o que faço": "contrat_travail", "moro em França e trabalho no Luxemburgo": "frontalier", "tenho dor de dentes": "sante_pratique", "quero mudar de apartamento": "demenager",
     "o meu cartão foi debitado duas vezes": "banque", "o meu filho tem uma deficiência": "handicap",
@@ -64,6 +66,7 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "mein Mieter zahlt nicht": "bail", "ich will mit dem Rauchen aufhören": "sante_pratique", "mein Dienstplan ändert sich ständig": "contrat_travail", "ich bin alleinerziehend": "coup_dur",
     "der Vater zahlt keinen Unterhalt": "coup_dur", "darf ich einen Hund in der Wohnung halten": "bail", "mein Chef ändert meine Arbeitszeiten": "contrat_travail", "kann ich mein deutsches Konto behalten": "banque",
     "wie hoch ist der Mindestlohn": "contrat_travail", "mein Nachbar ist zu laut": "probleme_logement", "ich will ein Haus kaufen": "achat", "ich habe Zahnschmerzen": "sante_pratique", "wo melde ich mich in der Gemeinde an": "arrivee", "ich brauche eine Brille": "assurance_sante", "kann ich beide Pässe behalten": "nationalite",
     "meine Karte wurde doppelt belastet": "banque", "mein Kind hat eine Behinderung": "handicap",
@@ -92,6 +95,7 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "ho preso una multa, posso contestarla?": "permis", "mi hanno pignorato lo stipendio": "contrat_travail", "posso affittare casa su Airbnb?": "achat",
     "il padre di mio figlio non paga il mantenimento": "coup_dur", "posso tenere un cane in appartamento?": "bail", "che cosa posso scaricare dalle tasse?": "deductions",
     "quanto è il salario minimo?": "contrat_travail", "vorrei comprare una casa in Lussemburgo": "achat", "mi hanno licenziato senza motivo": "contrat_travail", "ho mal di denti, chi chiamo?": "sante_pratique", "come iscrivo mio figlio a scuola?": "ecole", "ho bisogno di un medico": "sante_pratique",
     "la mia carta è stata addebitata due volte": "banque", "mio figlio ha una disabilità, quale aiuto c'è?": "handicap",
@@ -120,6 +124,7 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "soy madre soltera, qué ayudas hay": "coup_dur", "mi inquilino no paga": "bail", "puedo poner mi piso en Airbnb": "achat",
     "el padre de mi hijo no paga la pensión": "coup_dur", "puedo tener un perro en el piso": "bail", "qué gastos puedo desgravar": "deductions",
     "cuánto es el salario mínimo": "contrat_travail", "quiero comprar una casa": "achat", "me han despedido sin motivo": "contrat_travail", "quiero casarme en Luxemburgo": "couple", "cómo inscribo a mi hijo en la escuela": "ecole", "mi empresa ha quebrado, ¿qué pasa ahora?": "contrat_travail", "quiero trabajar media jornada": "contrat_travail",
     "me han cobrado dos veces en la tarjeta": "banque", "mi hijo tiene una discapacidad": "handicap",

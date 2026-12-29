@@ -5,6 +5,11 @@
 "use strict";
 module.exports = {
   en: {
+    "Work has worn me out, I think it is burnout: what should I do?": ["I am burnt out", "Burned out, exhausted by my job"],
+    "What help is there for a parent raising children alone?": ["I am a single mum, what help can I get", "Single mother, single parent, single dad"],
+    "My schedule changes at the last minute. Is that allowed?": ["My boss changes my shifts at the last minute"],
+    "Is cannabis allowed in Luxembourg?": ["Is weed legal here"],
+    "How do I contest a road fine?": ["How do I fight a speeding ticket", "Appeal a parking ticket"],
     "What is the minimum wage in Luxembourg?": ["How much is minimum wage"],
     "I am moving within Luxembourg, what do I declare?": ["I want to change flat", "I am moving to another commune"],
     "My landlord is raising the rent. Is that allowed?": ["My rent went up"],
@@ -52,6 +57,9 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "O meu salário foi penhorado, quanto me têm de deixar?": ["Penhoraram o meu salário"],
+    "Como contesto uma multa de trânsito?": ["Levei uma multa de radar, posso reclamar"],
+    "Onde é proibido fumar?": ["Posso fumar na esplanada de um café"],
     "Crio os meus filhos sozinho, que ajudas tenho?": ["Sou mãe solteira"],
     "A minha carta não é europeia. É válida?": ["Como trocar a carta de condução brasileira"],
     "Uma consulta no psicólogo é reembolsada?": ["Quanto paga a CNS por um psicólogo"],
@@ -108,6 +116,11 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche"]
   },
   de: {
+    "Mein Dienstplan ändert sich kurzfristig. Ist das erlaubt?": ["Mein Dienstplan ändert sich ständig"],
+    "Dürfen meine Eltern mein Kind betreuen und dafür Geld bekommen?": ["Kann meine Oma auf mein Kind aufpassen"],
+    "Ist Cannabis in Luxemburg erlaubt?": ["Ist Kiffen erlaubt"],
+    "Welche Hilfe gibt es, um mit dem Rauchen aufzuhören?": ["Ich will mit dem Rauchen aufhören", "Nichtraucher werden"],
+    "Mein Mieter zahlt nicht mehr. Was tun?": ["Mein Mieter zahlt nicht, zahlt die Miete nicht"],
     "Ich bin alleinerziehend. Welche Hilfen gibt es?": ["Ich bin alleinerziehende Mutter"],
     "Kann mein Gehalt auf ein ausländisches Konto gehen?": ["Kann ich mein deutsches Konto behalten"],
     "Darf der Arbeitgeber meine Arbeitszeiten ohne meine Zustimmung ändern?": ["Mein Chef ändert meine Arbeitszeiten"],
@@ -168,6 +181,7 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Come contesto una multa stradale?": ["Ho preso una multa, posso contestarla"],
     "Cresco i figli da solo, quali aiuti ho?": ["Sono una mamma sola, ragazza madre"],
     "Il mio affitto è troppo caro secondo la legge?": ["Il mio affitto è troppo alto"],
     "Che cosa posso detrarre dalle tasse?": ["Che cosa posso scaricare dalle tasse"],
@@ -225,6 +239,7 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido"]
   },
   es: {
+    "¿Puedo alquilar mi vivienda en Airbnb?": ["Puedo poner mi piso en Airbnb"],
     "Crío solo a mis hijos, ¿qué ayudas tengo?": ["Soy madre soltera"],
     "¿Qué puedo deducir de los impuestos?": ["Qué gastos puedo desgravar"],
     "¿Puede el propietario prohibir animales?": ["Puedo tener un perro o un gato en el piso"],

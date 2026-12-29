@@ -43,7 +43,9 @@
    "Le propriétaire peut-il demander plusieurs mois de loyer d'avance ?": "007686aee0f4",
    "Mon propriétaire peut-il interdire un animal ?": "5a288412f67b",
    "Le loyer en espèces, est-ce permis ?": "6be76c68144c",
-   "Mon loyer est-il trop cher selon la loi ?": "e30cb5d7573a"
+   "Mon loyer est-il trop cher selon la loi ?": "e30cb5d7573a",
+   "Mon locataire ne paie plus, que faire ?": "71165ddd26cb",
+   "Un logement meublé peut-il coûter beaucoup plus cher ?": "3dbe76919ec5"
   },
   "chomage": {
    "corps": "4db5e95c91fe",
@@ -65,7 +67,8 @@
    "Je suis frontalier, ai-je droit au chèque-service pour la crèche ?": "819e36eb293f",
    "Comment employer une nounou ou une baby-sitter à la maison ?": "2f35d00658bc",
    "Existe-t-il une aide pour la crèche ?": "2f5ccae02d44",
-   "Qui peut garder mon enfant avant et après l'école ?": "16ac0f08879e"
+   "Qui peut garder mon enfant avant et après l'école ?": "16ac0f08879e",
+   "Mes parents peuvent-ils garder mon enfant et être payés ?": "37ea8537c631"
   },
   "contrat_travail": {
    "corps": "da455144cbe4",
@@ -102,7 +105,8 @@
    "Mon ado arrive au Luxembourg, dans quelle classe ira-t-il ?": "2d9e9c35e399",
    "Mon enfant est harcelé à l'école, que faire ?": "6885b609161c",
    "Comment se fait l'inscription à l'école ?": "9119da2bfc55",
-   "Quand sont les vacances scolaires ?": "1cf13e247b14"
+   "Quand sont les vacances scolaires ?": "1cf13e247b14",
+   "Quelle école choisir : publique, européenne ou privée ?": "03149b07aca2"
   },
   "impots_classes": {
    "corps": "b7128ff7443e",
@@ -165,7 +169,8 @@
    "Où un frontalier paie-t-il ses impôts ?": "ed048d117cd3",
    "Puis-je travailler au Luxembourg et habiter en France, en Belgique ou en Allemagne ?": "04fa971f2dcc",
    "Combien de jours de télétravail un frontalier peut-il faire ?": "b3e189da5769",
-   "Je suis marié et j'habite hors du Luxembourg, quelle est ma classe d'impôt ?": "1c06b820d9e2"
+   "Je suis marié et j'habite hors du Luxembourg, quelle est ma classe d'impôt ?": "1c06b820d9e2",
+   "Je travaille au Luxembourg et mon conjoint dans notre pays : comment sommes-nous imposés ?": "3223201fc4d1"
   },
   "assurance_sante": {
    "corps": "287bd67535c9",
@@ -200,7 +205,9 @@
    "Quelles règles pour rouler en trottinette électrique ?": "780d0919c790",
    "Quelle aide pour acheter un vélo ?": "fb45ca01c018",
    "Comment aller à l'aéroport ?": "b1a13ec7a0cf",
-   "Mon train est en retard, puis-je être remboursé ?": "a83e35601526"
+   "Mon train est en retard, puis-je être remboursé ?": "a83e35601526",
+   "Le train est-il gratuit depuis Thionville, Arlon ou Trèves ?": "7f14023f1799",
+   "Mon vélo électrique doit-il avoir une plaque ou une assurance ?": "f3ff6fc1e0ba"
   },
   "permis": {
    "corps": "3964c9b3c54c",
@@ -211,7 +218,8 @@
    "Mon permis est périmé, comment le renouveler ?": "f74ac4a6a46c",
    "Puis-je utiliser mon téléphone en conduisant ?": "9a03dc6c211d",
    "Comment passer le permis de conduire, et à quel prix ?": "1a8c31c9addc",
-   "Un permis de conduire européen reste-t-il valable ?": "9289e7838520"
+   "Un permis de conduire européen reste-t-il valable ?": "9289e7838520",
+   "Comment contester une amende de la route ?": "5dfefe0d2d28"
   },
   "probleme_logement": {
    "corps": "9cabe761e72c",
@@ -225,7 +233,8 @@
    "Le bruit des avions me gêne, que faire ?": "460a097f9716",
    "Puis-je sous-louer mon logement ou une chambre ?": "392b14c1e516",
    "Le propriétaire refuse de faire des réparations, que faire ?": "e9b3ab9ff4c0",
-   "Mon bail arrive à sa fin, dois-je partir ?": "0f0ec96f67ba"
+   "Mon bail arrive à sa fin, dois-je partir ?": "0f0ec96f67ba",
+   "La fumée ou les odeurs de mon voisin me gênent, que faire ?": "55dd83e0ded8"
   },
   "violences": {
    "corps": "c91e3299a1fd",
@@ -306,14 +315,20 @@
    "La banque peut-elle m'imposer son assurance de prêt ?": "4e8df635f6fb",
    "J'ai eu un cancer, puis-je assurer mon prêt immobilier ?": "91c8b08eee5f",
    "Combien d'apport faut-il pour acheter un logement ?": "0748f431284d",
-   "C'est quoi le Bëllegen Akt ?": "d887c3816a15"
+   "C'est quoi le Bëllegen Akt ?": "d887c3816a15",
+   "Quel impôt quand je vends ma maison ou mon appartement ?": "32d43c12ad7e",
+   "Qui paie l'impôt foncier, le locataire ou le propriétaire ?": "c9f3a236335f",
+   "Prêt à taux fixe ou à taux variable ?": "c54f1356a651",
+   "Puis-je rembourser mon prêt immobilier plus tôt ?": "6585c14fa075",
+   "Puis-je louer mon logement sur Airbnb ?": "519da7b270b6"
   },
   "vehicule": {
    "corps": "f6cb06fe922b",
    "Dans quel délai immatriculer un véhicule qu'on amène avec soi ?": "f08e4f5849fd",
    "Comment vendre ma voiture au Luxembourg ?": "2225ed0233c1",
    "Où recharger ma voiture électrique en ville ?": "a17e8c960cc4",
-   "L'État aide-t-il à louer une voiture électrique ?": "6ab65d0be433"
+   "L'État aide-t-il à louer une voiture électrique ?": "6ab65d0be433",
+   "Faut-il repasser le contrôle technique en arrivant au Luxembourg ?": "4ef71a3dd625"
   },
   "demenager": {
    "corps": "abb2cdcfee58",
@@ -346,7 +361,9 @@
    "Mon bac étranger est-il valable au Luxembourg ?": "68b3a9a0a50f",
    "Comment faire un apprentissage au Luxembourg ?": "13b1ecf09434",
    "Quel est le salaire d'un job d'été ?": "775e45530a32",
-   "Combien touche un étudiant avec l'aide de l'État luxembourgeois ?": "0924f4382cfe"
+   "Combien touche un étudiant avec l'aide de l'État luxembourgeois ?": "0924f4382cfe",
+   "Mon enfant a-t-il droit à la bourse luxembourgeoise si je suis frontalier ?": "b90d8e8a9fd4",
+   "Quelle est la date limite pour demander la bourse d'études (AideFi) ?": "0f3b89754d3a"
   },
   "couple": {
    "corps": "0999c69841b4",
@@ -355,7 +372,8 @@
    "Je me suis marié à l'étranger, comment le faire reconnaître ici ?": "d7c3f15bd30b",
    "Comment faire venir mes parents au Luxembourg ?": "a016633c5134",
    "Change-t-on de nom après le mariage ?": "d001f1821342",
-   "Peut-on se marier seulement à l'église ?": "9940f2063e44"
+   "Peut-on se marier seulement à l'église ?": "9940f2063e44",
+   "Combien de temps à l'avance faut-il déposer un dossier de mariage à la commune ?": "580338fb678c"
   },
   "emploi": {
    "corps": "8a7fa8a01ee4",
@@ -463,7 +481,8 @@
    "Comment déclarer son chien au Luxembourg ?": "fbfe0890dbb2",
    "Mon animal est malade la nuit ou le dimanche, où aller ?": "b97476049067",
    "Mon chien ou mon chat vient d'un pays hors de l'Union européenne, que faut-il ?": "dc10805ad315",
-   "J'ai trouvé ou perdu un chat ou un chien, que faire ?": "77b3e564a752"
+   "J'ai trouvé ou perdu un chat ou un chien, que faire ?": "77b3e564a752",
+   "Mon chien doit-il être tenu en laisse au Luxembourg ?": "8093ab45174f"
   },
   "dechets": {
    "corps": "07744034348e",
@@ -550,7 +569,9 @@
    "Le propriétaire peut-il demander plusieurs mois de loyer d'avance ?": "007686aee0f4",
    "Mon propriétaire peut-il interdire un animal ?": "5a288412f67b",
    "Le loyer en espèces, est-ce permis ?": "6be76c68144c",
-   "Mon loyer est-il trop cher selon la loi ?": "e30cb5d7573a"
+   "Mon loyer est-il trop cher selon la loi ?": "e30cb5d7573a",
+   "Mon locataire ne paie plus, que faire ?": "71165ddd26cb",
+   "Un logement meublé peut-il coûter beaucoup plus cher ?": "3dbe76919ec5"
   },
   "chomage": {
    "corps": "4db5e95c91fe",
@@ -572,7 +593,8 @@
    "Je suis frontalier, ai-je droit au chèque-service pour la crèche ?": "819e36eb293f",
    "Comment employer une nounou ou une baby-sitter à la maison ?": "2f35d00658bc",
    "Existe-t-il une aide pour la crèche ?": "2f5ccae02d44",
-   "Qui peut garder mon enfant avant et après l'école ?": "16ac0f08879e"
+   "Qui peut garder mon enfant avant et après l'école ?": "16ac0f08879e",
+   "Mes parents peuvent-ils garder mon enfant et être payés ?": "37ea8537c631"
   },
   "contrat_travail": {
    "corps": "da455144cbe4",
@@ -656,7 +678,8 @@
    "Combien de cigarettes et d'alcool puis-je rapporter du Luxembourg ?": "70b1a0635364",
    "Où un frontalier paie-t-il ses impôts ?": "ed048d117cd3",
    "Puis-je travailler au Luxembourg et habiter en France, en Belgique ou en Allemagne ?": "04fa971f2dcc",
-   "Je suis marié et j'habite hors du Luxembourg, quelle est ma classe d'impôt ?": "1c06b820d9e2"
+   "Je suis marié et j'habite hors du Luxembourg, quelle est ma classe d'impôt ?": "1c06b820d9e2",
+   "Je travaille au Luxembourg et mon conjoint dans notre pays : comment sommes-nous imposés ?": "3223201fc4d1"
   },
   "assurance_sante": {
    "corps": "287bd67535c9",
@@ -692,7 +715,8 @@
    "Quelles règles pour rouler en trottinette électrique ?": "780d0919c790",
    "Quelle aide pour acheter un vélo ?": "fb45ca01c018",
    "Comment aller à l'aéroport ?": "b1a13ec7a0cf",
-   "Mon train est en retard, puis-je être remboursé ?": "a83e35601526"
+   "Mon train est en retard, puis-je être remboursé ?": "a83e35601526",
+   "Mon vélo électrique doit-il avoir une plaque ou une assurance ?": "f3ff6fc1e0ba"
   },
   "permis": {
    "corps": "3964c9b3c54c",
@@ -701,7 +725,8 @@
    "Comment passer le permis de conduire, et à quel prix ?": "1a8c31c9addc",
    "À quel âge peut-on conduire un scooter ou une moto ?": "ebe8d31ab2f0",
    "Mon permis est périmé, comment le renouveler ?": "f74ac4a6a46c",
-   "Puis-je utiliser mon téléphone en conduisant ?": "9a03dc6c211d"
+   "Puis-je utiliser mon téléphone en conduisant ?": "9a03dc6c211d",
+   "Comment contester une amende de la route ?": "5dfefe0d2d28"
   },
   "probleme_logement": {
    "corps": "9cabe761e72c",
@@ -715,7 +740,8 @@
    "Le bruit des avions me gêne, que faire ?": "460a097f9716",
    "Puis-je sous-louer mon logement ou une chambre ?": "392b14c1e516",
    "Le propriétaire refuse de faire des réparations, que faire ?": "e9b3ab9ff4c0",
-   "Mon bail arrive à sa fin, dois-je partir ?": "0f0ec96f67ba"
+   "Mon bail arrive à sa fin, dois-je partir ?": "0f0ec96f67ba",
+   "La fumée ou les odeurs de mon voisin me gênent, que faire ?": "55dd83e0ded8"
   },
   "violences": {
    "corps": "c91e3299a1fd",
@@ -796,7 +822,10 @@
    "La banque peut-elle m'imposer son assurance de prêt ?": "4e8df635f6fb",
    "J'ai eu un cancer, puis-je assurer mon prêt immobilier ?": "91c8b08eee5f",
    "Combien d'apport faut-il pour acheter un logement ?": "0748f431284d",
-   "C'est quoi le Bëllegen Akt ?": "d887c3816a15"
+   "C'est quoi le Bëllegen Akt ?": "d887c3816a15",
+   "Qui paie l'impôt foncier, le locataire ou le propriétaire ?": "c9f3a236335f",
+   "Prêt à taux fixe ou à taux variable ?": "c54f1356a651",
+   "Puis-je louer mon logement sur Airbnb ?": "519da7b270b6"
   },
   "vehicule": {
    "corps": "f6cb06fe922b",
@@ -837,7 +866,9 @@
    "Mon bac étranger est-il valable au Luxembourg ?": "68b3a9a0a50f",
    "Comment faire un apprentissage au Luxembourg ?": "13b1ecf09434",
    "Quel est le salaire d'un job d'été ?": "775e45530a32",
-   "Combien touche un étudiant avec l'aide de l'État luxembourgeois ?": "0924f4382cfe"
+   "Combien touche un étudiant avec l'aide de l'État luxembourgeois ?": "0924f4382cfe",
+   "Mon enfant a-t-il droit à la bourse luxembourgeoise si je suis frontalier ?": "b90d8e8a9fd4",
+   "Quelle est la date limite pour demander la bourse d'études (AideFi) ?": "0f3b89754d3a"
   },
   "couple": {
    "corps": "0999c69841b4",
@@ -846,7 +877,8 @@
    "Je me suis marié à l'étranger, comment le faire reconnaître ici ?": "d7c3f15bd30b",
    "Comment faire venir mes parents au Luxembourg ?": "a016633c5134",
    "Change-t-on de nom après le mariage ?": "d001f1821342",
-   "Peut-on se marier seulement à l'église ?": "9940f2063e44"
+   "Peut-on se marier seulement à l'église ?": "9940f2063e44",
+   "Combien de temps à l'avance faut-il déposer un dossier de mariage à la commune ?": "580338fb678c"
   },
   "emploi": {
    "corps": "8a7fa8a01ee4",
@@ -954,7 +986,8 @@
    "Comment déclarer son chien au Luxembourg ?": "fbfe0890dbb2",
    "Mon animal est malade la nuit ou le dimanche, où aller ?": "b97476049067",
    "Mon chien ou mon chat vient d'un pays hors de l'Union européenne, que faut-il ?": "dc10805ad315",
-   "J'ai trouvé ou perdu un chat ou un chien, que faire ?": "77b3e564a752"
+   "J'ai trouvé ou perdu un chat ou un chien, que faire ?": "77b3e564a752",
+   "Mon chien doit-il être tenu en laisse au Luxembourg ?": "8093ab45174f"
   },
   "dechets": {
    "corps": "07744034348e",
@@ -1041,7 +1074,9 @@
    "Le propriétaire peut-il demander plusieurs mois de loyer d'avance ?": "007686aee0f4",
    "Mon propriétaire peut-il interdire un animal ?": "5a288412f67b",
    "Le loyer en espèces, est-ce permis ?": "6be76c68144c",
-   "Mon loyer est-il trop cher selon la loi ?": "e30cb5d7573a"
+   "Mon loyer est-il trop cher selon la loi ?": "e30cb5d7573a",
+   "Mon locataire ne paie plus, que faire ?": "71165ddd26cb",
+   "Un logement meublé peut-il coûter beaucoup plus cher ?": "3dbe76919ec5"
   },
   "chomage": {
    "corps": "4db5e95c91fe",
@@ -1063,7 +1098,8 @@
    "Je suis frontalier, ai-je droit au chèque-service pour la crèche ?": "819e36eb293f",
    "Comment employer une nounou ou une baby-sitter à la maison ?": "2f35d00658bc",
    "Existe-t-il une aide pour la crèche ?": "2f5ccae02d44",
-   "Qui peut garder mon enfant avant et après l'école ?": "16ac0f08879e"
+   "Qui peut garder mon enfant avant et après l'école ?": "16ac0f08879e",
+   "Mes parents peuvent-ils garder mon enfant et être payés ?": "37ea8537c631"
   },
   "contrat_travail": {
    "corps": "da455144cbe4",
@@ -1147,7 +1183,8 @@
    "Où un frontalier paie-t-il ses impôts ?": "ed048d117cd3",
    "Puis-je travailler au Luxembourg et habiter en France, en Belgique ou en Allemagne ?": "04fa971f2dcc",
    "Combien de jours de télétravail un frontalier peut-il faire ?": "b3e189da5769",
-   "Je suis marié et j'habite hors du Luxembourg, quelle est ma classe d'impôt ?": "1c06b820d9e2"
+   "Je suis marié et j'habite hors du Luxembourg, quelle est ma classe d'impôt ?": "1c06b820d9e2",
+   "Je travaille au Luxembourg et mon conjoint dans notre pays : comment sommes-nous imposés ?": "3223201fc4d1"
   },
   "assurance_sante": {
    "corps": "287bd67535c9",
@@ -1182,7 +1219,9 @@
    "Quelles règles pour rouler en trottinette électrique ?": "780d0919c790",
    "Quelle aide pour acheter un vélo ?": "fb45ca01c018",
    "Comment aller à l'aéroport ?": "b1a13ec7a0cf",
-   "Mon train est en retard, puis-je être remboursé ?": "a83e35601526"
+   "Mon train est en retard, puis-je être remboursé ?": "a83e35601526",
+   "Le train est-il gratuit depuis Thionville, Arlon ou Trèves ?": "7f14023f1799",
+   "Mon vélo électrique doit-il avoir une plaque ou une assurance ?": "f3ff6fc1e0ba"
   },
   "permis": {
    "corps": "3964c9b3c54c",
@@ -1192,7 +1231,8 @@
    "Mon permis est périmé, comment le renouveler ?": "f74ac4a6a46c",
    "Puis-je utiliser mon téléphone en conduisant ?": "9a03dc6c211d",
    "Comment passer le permis de conduire, et à quel prix ?": "1a8c31c9addc",
-   "Un permis de conduire européen reste-t-il valable ?": "9289e7838520"
+   "Un permis de conduire européen reste-t-il valable ?": "9289e7838520",
+   "Comment contester une amende de la route ?": "5dfefe0d2d28"
   },
   "probleme_logement": {
    "corps": "9cabe761e72c",
@@ -1205,7 +1245,8 @@
    "Le bruit des avions me gêne, que faire ?": "460a097f9716",
    "Puis-je sous-louer mon logement ou une chambre ?": "392b14c1e516",
    "Le propriétaire refuse de faire des réparations, que faire ?": "e9b3ab9ff4c0",
-   "Mon bail arrive à sa fin, dois-je partir ?": "0f0ec96f67ba"
+   "Mon bail arrive à sa fin, dois-je partir ?": "0f0ec96f67ba",
+   "La fumée ou les odeurs de mon voisin me gênent, que faire ?": "55dd83e0ded8"
   },
   "violences": {
    "corps": "c91e3299a1fd",
@@ -1286,14 +1327,19 @@
    "La banque peut-elle m'imposer son assurance de prêt ?": "4e8df635f6fb",
    "J'ai eu un cancer, puis-je assurer mon prêt immobilier ?": "91c8b08eee5f",
    "Combien d'apport faut-il pour acheter un logement ?": "0748f431284d",
-   "C'est quoi le Bëllegen Akt ?": "d887c3816a15"
+   "C'est quoi le Bëllegen Akt ?": "d887c3816a15",
+   "Qui paie l'impôt foncier, le locataire ou le propriétaire ?": "c9f3a236335f",
+   "Prêt à taux fixe ou à taux variable ?": "c54f1356a651",
+   "Puis-je rembourser mon prêt immobilier plus tôt ?": "6585c14fa075",
+   "Puis-je louer mon logement sur Airbnb ?": "519da7b270b6"
   },
   "vehicule": {
    "corps": "f6cb06fe922b",
    "Dans quel délai immatriculer un véhicule qu'on amène avec soi ?": "f08e4f5849fd",
    "Comment vendre ma voiture au Luxembourg ?": "2225ed0233c1",
    "Où recharger ma voiture électrique en ville ?": "a17e8c960cc4",
-   "L'État aide-t-il à louer une voiture électrique ?": "6ab65d0be433"
+   "L'État aide-t-il à louer une voiture électrique ?": "6ab65d0be433",
+   "Faut-il repasser le contrôle technique en arrivant au Luxembourg ?": "4ef71a3dd625"
   },
   "demenager": {
    "corps": "abb2cdcfee58",
@@ -1326,7 +1372,9 @@
    "Mon bac étranger est-il valable au Luxembourg ?": "68b3a9a0a50f",
    "Comment faire un apprentissage au Luxembourg ?": "13b1ecf09434",
    "Quel est le salaire d'un job d'été ?": "775e45530a32",
-   "Combien touche un étudiant avec l'aide de l'État luxembourgeois ?": "0924f4382cfe"
+   "Combien touche un étudiant avec l'aide de l'État luxembourgeois ?": "0924f4382cfe",
+   "Mon enfant a-t-il droit à la bourse luxembourgeoise si je suis frontalier ?": "b90d8e8a9fd4",
+   "Quelle est la date limite pour demander la bourse d'études (AideFi) ?": "0f3b89754d3a"
   },
   "couple": {
    "corps": "0999c69841b4",
@@ -1335,7 +1383,8 @@
    "Je me suis marié à l'étranger, comment le faire reconnaître ici ?": "d7c3f15bd30b",
    "Comment faire venir mes parents au Luxembourg ?": "a016633c5134",
    "Change-t-on de nom après le mariage ?": "d001f1821342",
-   "Peut-on se marier seulement à l'église ?": "9940f2063e44"
+   "Peut-on se marier seulement à l'église ?": "9940f2063e44",
+   "Combien de temps à l'avance faut-il déposer un dossier de mariage à la commune ?": "580338fb678c"
   },
   "emploi": {
    "corps": "8a7fa8a01ee4",
@@ -1443,7 +1492,8 @@
    "Comment déclarer son chien au Luxembourg ?": "fbfe0890dbb2",
    "Mon animal est malade la nuit ou le dimanche, où aller ?": "b97476049067",
    "Mon chien ou mon chat vient d'un pays hors de l'Union européenne, que faut-il ?": "dc10805ad315",
-   "J'ai trouvé ou perdu un chat ou un chien, que faire ?": "77b3e564a752"
+   "J'ai trouvé ou perdu un chat ou un chien, que faire ?": "77b3e564a752",
+   "Mon chien doit-il être tenu en laisse au Luxembourg ?": "8093ab45174f"
   },
   "dechets": {
    "corps": "07744034348e",
@@ -1528,7 +1578,9 @@
    "Le propriétaire peut-il demander plusieurs mois de loyer d'avance ?": "007686aee0f4",
    "Mon propriétaire peut-il interdire un animal ?": "5a288412f67b",
    "Le loyer en espèces, est-ce permis ?": "6be76c68144c",
-   "Mon loyer est-il trop cher selon la loi ?": "e30cb5d7573a"
+   "Mon loyer est-il trop cher selon la loi ?": "e30cb5d7573a",
+   "Mon locataire ne paie plus, que faire ?": "71165ddd26cb",
+   "Un logement meublé peut-il coûter beaucoup plus cher ?": "3dbe76919ec5"
   },
   "contrat_travail": {
    "corps": "da455144cbe4",
@@ -1594,7 +1646,8 @@
    "Mon ado arrive au Luxembourg, dans quelle classe ira-t-il ?": "2d9e9c35e399",
    "Mon enfant est harcelé à l'école, que faire ?": "6885b609161c",
    "Comment se fait l'inscription à l'école ?": "9119da2bfc55",
-   "Quand sont les vacances scolaires ?": "1cf13e247b14"
+   "Quand sont les vacances scolaires ?": "1cf13e247b14",
+   "Quelle école choisir : publique, européenne ou privée ?": "03149b07aca2"
   },
   "impots_classes": {
    "corps": "b7128ff7443e",
@@ -1611,7 +1664,8 @@
    "Dans quel délai immatriculer un véhicule qu'on amène avec soi ?": "f08e4f5849fd",
    "Comment vendre ma voiture au Luxembourg ?": "2225ed0233c1",
    "Où recharger ma voiture électrique en ville ?": "a17e8c960cc4",
-   "L'État aide-t-il à louer une voiture électrique ?": "6ab65d0be433"
+   "L'État aide-t-il à louer une voiture électrique ?": "6ab65d0be433",
+   "Faut-il repasser le contrôle technique en arrivant au Luxembourg ?": "4ef71a3dd625"
   },
   "permis": {
    "corps": "3964c9b3c54c",
@@ -1622,7 +1676,8 @@
    "Mon permis est périmé, comment le renouveler ?": "f74ac4a6a46c",
    "Puis-je utiliser mon téléphone en conduisant ?": "9a03dc6c211d",
    "Comment passer le permis de conduire, et à quel prix ?": "1a8c31c9addc",
-   "Un permis de conduire européen reste-t-il valable ?": "9289e7838520"
+   "Un permis de conduire européen reste-t-il valable ?": "9289e7838520",
+   "Comment contester une amende de la route ?": "5dfefe0d2d28"
   },
   "allocations": {
    "corps": "866b6e725801",
@@ -1668,7 +1723,8 @@
    "Où un frontalier paie-t-il ses impôts ?": "ed048d117cd3",
    "Puis-je travailler au Luxembourg et habiter en France, en Belgique ou en Allemagne ?": "04fa971f2dcc",
    "Combien de jours de télétravail un frontalier peut-il faire ?": "b3e189da5769",
-   "Je suis marié et j'habite hors du Luxembourg, quelle est ma classe d'impôt ?": "1c06b820d9e2"
+   "Je suis marié et j'habite hors du Luxembourg, quelle est ma classe d'impôt ?": "1c06b820d9e2",
+   "Je travaille au Luxembourg et mon conjoint dans notre pays : comment sommes-nous imposés ?": "3223201fc4d1"
   },
   "maladie": {
    "corps": "d1f9901755e6",
@@ -1687,7 +1743,8 @@
    "Je suis frontalier, ai-je droit au chèque-service pour la crèche ?": "819e36eb293f",
    "Comment employer une nounou ou une baby-sitter à la maison ?": "2f35d00658bc",
    "Existe-t-il une aide pour la crèche ?": "2f5ccae02d44",
-   "Qui peut garder mon enfant avant et après l'école ?": "16ac0f08879e"
+   "Qui peut garder mon enfant avant et après l'école ?": "16ac0f08879e",
+   "Mes parents peuvent-ils garder mon enfant et être payés ?": "37ea8537c631"
   },
   "conge_parental": {
    "corps": "840e32dcb4bc",
@@ -1728,7 +1785,9 @@
    "Quelles règles pour rouler en trottinette électrique ?": "780d0919c790",
    "Quelle aide pour acheter un vélo ?": "fb45ca01c018",
    "Comment aller à l'aéroport ?": "b1a13ec7a0cf",
-   "Mon train est en retard, puis-je être remboursé ?": "a83e35601526"
+   "Mon train est en retard, puis-je être remboursé ?": "a83e35601526",
+   "Le train est-il gratuit depuis Thionville, Arlon ou Trèves ?": "7f14023f1799",
+   "Mon vélo électrique doit-il avoir une plaque ou une assurance ?": "f3ff6fc1e0ba"
   },
   "pension": {
    "corps": "49c619c98413",
@@ -1779,7 +1838,8 @@
    "Le bruit des avions me gêne, que faire ?": "460a097f9716",
    "Puis-je sous-louer mon logement ou une chambre ?": "392b14c1e516",
    "Le propriétaire refuse de faire des réparations, que faire ?": "e9b3ab9ff4c0",
-   "Mon bail arrive à sa fin, dois-je partir ?": "0f0ec96f67ba"
+   "Mon bail arrive à sa fin, dois-je partir ?": "0f0ec96f67ba",
+   "La fumée ou les odeurs de mon voisin me gênent, que faire ?": "55dd83e0ded8"
   },
   "emploi": {
    "corps": "8a7fa8a01ee4",
@@ -1822,7 +1882,12 @@
    "La banque peut-elle m'imposer son assurance de prêt ?": "4e8df635f6fb",
    "J'ai eu un cancer, puis-je assurer mon prêt immobilier ?": "91c8b08eee5f",
    "Combien d'apport faut-il pour acheter un logement ?": "0748f431284d",
-   "C'est quoi le Bëllegen Akt ?": "d887c3816a15"
+   "C'est quoi le Bëllegen Akt ?": "d887c3816a15",
+   "Quel impôt quand je vends ma maison ou mon appartement ?": "32d43c12ad7e",
+   "Qui paie l'impôt foncier, le locataire ou le propriétaire ?": "c9f3a236335f",
+   "Prêt à taux fixe ou à taux variable ?": "c54f1356a651",
+   "Puis-je rembourser mon prêt immobilier plus tôt ?": "6585c14fa075",
+   "Puis-je louer mon logement sur Airbnb ?": "519da7b270b6"
   },
   "telecom": {
    "corps": "ac4d81bd6a3a",
@@ -1846,7 +1911,9 @@
    "Mon bac étranger est-il valable au Luxembourg ?": "68b3a9a0a50f",
    "Comment faire un apprentissage au Luxembourg ?": "13b1ecf09434",
    "Quel est le salaire d'un job d'été ?": "775e45530a32",
-   "Combien touche un étudiant avec l'aide de l'État luxembourgeois ?": "0924f4382cfe"
+   "Combien touche un étudiant avec l'aide de l'État luxembourgeois ?": "0924f4382cfe",
+   "Mon enfant a-t-il droit à la bourse luxembourgeoise si je suis frontalier ?": "b90d8e8a9fd4",
+   "Quelle est la date limite pour demander la bourse d'études (AideFi) ?": "0f3b89754d3a"
   },
   "couple": {
    "corps": "0999c69841b4",
@@ -1855,7 +1922,8 @@
    "Je me suis marié à l'étranger, comment le faire reconnaître ici ?": "d7c3f15bd30b",
    "Comment faire venir mes parents au Luxembourg ?": "a016633c5134",
    "Change-t-on de nom après le mariage ?": "d001f1821342",
-   "Peut-on se marier seulement à l'église ?": "9940f2063e44"
+   "Peut-on se marier seulement à l'église ?": "9940f2063e44",
+   "Combien de temps à l'avance faut-il déposer un dossier de mariage à la commune ?": "580338fb678c"
   },
   "separation": {
    "corps": "48a27db631b6",
@@ -1954,7 +2022,8 @@
    "Comment déclarer son chien au Luxembourg ?": "fbfe0890dbb2",
    "Mon animal est malade la nuit ou le dimanche, où aller ?": "b97476049067",
    "Mon chien ou mon chat vient d'un pays hors de l'Union européenne, que faut-il ?": "dc10805ad315",
-   "J'ai trouvé ou perdu un chat ou un chien, que faire ?": "77b3e564a752"
+   "J'ai trouvé ou perdu un chat ou un chien, que faire ?": "77b3e564a752",
+   "Mon chien doit-il être tenu en laisse au Luxembourg ?": "8093ab45174f"
   },
   "dechets": {
    "corps": "07744034348e",
