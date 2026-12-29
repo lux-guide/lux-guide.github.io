@@ -8,15 +8,20 @@ Chaque page est un résumé dans la langue du lecteur ; elle renvoie aux sources
 Pourquoi cet ordre : 88 300 Portugais, 49 300 Français, 25 500 Italiens, 18 300 Belges et 12 100 Allemands
 vivent au Luxembourg au 1er janvier 2026 (STATEC).
 
-État le 28-12-2026 : 21 fiches sur 58 en anglais, 11 en portugais, en allemand et en italien (contrat de travail, école, classes d'impôt, allocations, garde, bail, chômage, arrivée,
-sécurité sociale, logement, argent qui manque). Menu des langues sur toutes les pages, liens hreflang entre
-toutes les versions. L'accueil, les outils, le guide qui répond et les questions sont en français seulement.
+État le 29-12-2026 : 58 fiches sur 61 en anglais et en portugais, 57 en allemand et en italien (le titre de séjour, réservé aux
+ressortissants hors Union, n'y est pas). Restent energie, cout_vie et changements_2027 : à traduire après la réécriture de janvier
+(ticket 037), pas avant, sinon le travail est à refaire. Menu des langues sur toutes les pages, liens hreflang entre
+toutes les versions. Le guide répond dans la langue de la question
+(app/langues.js), sur l'accueil et en haut du sommaire de chaque langue. L'accueil et les autres outils
+sont en français seulement.
 
 1. Portugais d'abord, puis anglais, italien et allemand :
-   nationalite, titre_sejour, probleme_travail, maladie, frontalier, puis les autres.
-2. Faire répondre le guide dans la langue de la question.
-3. Traduire l'accueil et les outils les plus utiles (salaire net, trouver sa commune).
-4. Ensuite, l'espagnol et d'autres langues, d'après la population. Chiffre espagnol à lire chez STATEC.
+   handicap, langues, vote, énergie, coût de la vie, puis les autres
+2. Fait le 29-12-2026 : le guide répond dans la langue de la question.
+3. Traduire l'accueil et les outils les plus utiles. Fait le 29-12-2026 : du brut au net, avec un calcul, et les loyers
+   et trajets des cent communes (`_outils/outils_langues.js`), avec un filtre par loyer et par trajet. Fait aussi : la page des questions fréquentes.
+4. L'espagnol, commencé le 29-12-2026 : 27 fiches, les deux tableaux, les questions et le guide. 951 Espagnols sont arrivés en 2024,
+   cinquième nationalité des arrivées (STATEC). Restent les autres fiches (comparer avec traductions_pt.js).
 5. Faire relire chaque langue par une personne qui la parle.
 
 Garde-fous dans `_outils/pages.js` : il échoue si le français d'un texte traduit a changé, ou si un chiffre du

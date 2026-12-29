@@ -3,6 +3,24 @@
 Ce dossier commence par un tiret bas : GitHub Pages ne le publie pas. Il contient les scripts
 qui fabriquent des données du site, à relancer à la main quand leur source change.
 
+## Mettre en ligne : une fois par jour
+
+Un travail fini et testé va dans la branche `pre-prod`, qui ne met rien en ligne. Une fois par jour, le
+matin, tout ce qui attend part ensemble dans `main`, ce qui publie le site.
+
+- `bash _outils/publier.sh garder` : après chaque travail.
+- `bash _outils/publier.sh prod "Titre" corps.md` : une fois par jour, après les essais sur l'ensemble.
+- `bash _outils/publier.sh urgence "Titre" corps.md` : site cassé, chiffre faux qui peut tromper, ou demande
+  de l'utilisateur.
+
+Personne n'envoie directement dans `main`.
+
+## Les deux tableaux dans les autres langues
+
+`_outils/outils_langues.js` ne contient que des mots : les chiffres viennent du simulateur et des données, comme sur les pages
+françaises. Quand la réserve du simulateur change (`nonPublie` dans `app/simulateur.js`), `pages.js` s'arrête : relire la phrase
+dans chaque langue, puis recopier la nouvelle valeur de `RESERVE`. Si elle devient vide, la phrase disparaît d'elle-même.
+
 ## Après toute modification d'une fiche ou d'une version
 
     node _outils/pages.js
@@ -17,6 +35,11 @@ traduction. Après avoir relu : `node _outils/pages.js --relu pt arrivee`.
 Les fiches en anglais (`en/`) viennent de `_outils/traductions_en.js`. Si le français d'une fiche traduite
 change, le script échoue et la nomme : relire le français, corriger l'anglais, reporter l'empreinte donnée par
 `node _outils/pages.js --empreintes`.
+
+Le guide répond aussi en anglais, portugais, allemand, italien et espagnol : `app/langues.js` reconnaît la langue de la
+question et cherche dans `<langue>/guide.json`, fabriqué par `pages.js`. Une fiche traduite a besoin de ses mots
+courants dans `_outils/mots_langues.js`, sinon `pages.js` s'arrête. `node _outils/questions_langues.js` pose de
+vraies questions dans chaque langue ; en ajouter une par fiche traduite.
 
 Refait les pages `fiches/*.html` et `communes/*.html`, `sitemap.xml` et `robots.txt` depuis `app/kb.js`. À relancer
 quand une fiche ou une question change, et quand le `?v=` de `styles.css`, `entete.css`,

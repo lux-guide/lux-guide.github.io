@@ -1882,6 +1882,18 @@
       g.innerHTML = "";
       if (q.length < 2) { direResultats(""); poserLieux({ liste: [] }); return; }
 
+      // Une question dans une autre langue : la réponse viendra dans cette langue, et une
+      // liste de fiches françaises au hasard des mots communs n'aiderait personne.
+      var autre = window.LANGUES && window.LANGUES.detecter(q);
+      if (autre) {
+        poserLieux({ liste: [] });
+        var dit = boutonAssistant(q, window.LANGUES.DIT[autre].entree);
+        dit.lang = autre;
+        g.appendChild(dit);
+        direResultats("");
+        return;
+      }
+
       var hits = window.CHAT.rechercher(q, 6);
       var qfaq = chercherFaqListe(q, 3);
       var lieux = window.PALETTE ? window.PALETTE.lieux(q, 3, function () {
@@ -3498,11 +3510,12 @@
       }).filter(Boolean);
       // Une reponse qui a sa page (le loyer d'une commune) y mene d'abord.
       if (r.page) chips.unshift({ label: r.page.t, action: function () { location.href = r.page.u; } });
+      (r.liens || []).forEach(function (x) { chips.push({ label: x.t, action: function () { location.href = x.u; } }); });
       // Question d'assurance : la main passe au comparateur, qui sait faire ce
       // que l'assistant general ne fait pas, construire le tableau. On lui
       // transmet la question telle quelle plutot que d'y repondre deux fois.
       // Le guide résume, la loi fait foi : la même question, posée aux textes.
-      if (r.sources && r.sources.length && !r.page) {
+      if (r.sources && r.sources.length && !r.page && !r.langue) {
         chips.push({ label: "Voir ce que dit la loi", action: function () { location.href = "lois/#q=" + encodeURIComponent(q); } });
       }
       if (r.comparateur) {
