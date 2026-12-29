@@ -339,5 +339,68 @@ module.exports = {
     faq: [
       ["Je me suis fait arnaquer sur internet, que faire ?", "Mi hanno truffato su internet. Cosa faccio?", "Presto, blocchi la carta: 49 10 10, poi chiami la banca. Cambi le password. Se qualcuno ha avuto accesso al Suo computer, stacchi internet ed elimini il programma che Le ha fatto installare. Conservi i messaggi, i numeri e l'indirizzo del sito, e sporga denuncia alla polizia, anche per una piccola somma."],
       ["J'ai signé un crédit à la consommation, puis-je changer d'avis ?", "Ho firmato un credito al consumo. Posso ripensarci?", "Sì, per 14 giorni, senza dare motivi. Scriva per raccomandata per avere una prova, e restituisca i soldi ricevuti. Dopo questo termine può sempre rimborsare prima, in tutto o in parte. Prima di firmare, confronti il tasso annuo tutto compreso di più banche."]]
+  },
+  transport: {
+    fichier: "trasporti-gratuiti", titre: "Trasporti pubblici gratuiti", seo: "Trasporti gratuiti in Lussemburgo: cosa si paga e cosa no", theme: "Spostarsi",
+    resume: "Gratuiti in tutto il Paese da marzo 2020, ma non tutti i comuni sono ben collegati.",
+    corps: [
+      "Dal 1º marzo 2020 autobus, tram e treni in seconda classe sono gratuiti per tutti, in tutto il Paese, senza biglietto. Vale anche per i frontalieri, ma solo sulla parte lussemburghese del tragitto. Due cose restano a pagamento: la prima classe dei treni e il tragitto oltre confine.",
+      "La prima classe costa 3 euro per due ore, 6 euro al giorno, 60 euro al mese o 500 euro all'anno. Sugli autobus transfrontalieri RegioZone, conti 3 euro per due ore, 5 euro al giorno, 40 euro al mese o 360 euro all'anno. Il biglietto si compra prima di salire, nell'app CFL go o alle macchinette delle CFL. In treno, la seconda classe resta gratuita fino ad Athus, Audun-le-Tiche e Volmerange-les-Mines.",
+      "Per una famiglia il risparmio è notevole, e può far rinunciare a una seconda auto. Ma servono i collegamenti: la rete è fitta intorno alla capitale e lungo le linee ferroviarie, molto meno in campagna, dove l'auto è spesso indispensabile.",
+      "Prima di scegliere un comune, guardi gli orari della fermata più vicina alle ore che Le servono, e non solo se c'è una linea. I parcheggi all'ingresso della città (P+R), gratuiti nelle prime 24 ore al Bouillon e a Kockelscheuer, permettono di combinare auto e mezzi pubblici."],
+    aRetenir: ["Gratuito in tutto il Paese in seconda classe, senza biglietto.", "A pagamento: la prima classe e il tragitto oltre confine.", "Verificare i collegamenti reali prima di scegliere un comune.", "Può evitare l'acquisto di una seconda auto."],
+    faq: [
+      ["Peut-on vivre au Luxembourg sans voiture ?", "Si può vivere in Lussemburgo senza auto?", "Sì, nella capitale, nei dintorni e lungo le linee ferroviarie. In campagna è più difficile. Prima di scegliere casa, guardi gli orari della fermata più vicina alle ore che Le servono."],
+      ["Où garer ma voiture sans payer cher à Luxembourg-Ville ?", "Dove parcheggiare a poco prezzo a Lussemburgo città?", "Lasci l'auto in un P+R all'ingresso della città e prosegua in autobus o tram, che sono gratuiti. Al P+R Bouillon le prime 24 ore sono gratis, poi 10 € al giorno. In centro una giornata può costare fino a 28 €."]]
+  },
+  permis: {
+    fichier: "patente", titre: "Patente di guida", seo: "Patente in Lussemburgo: riconoscimento, conversione, punti e multe", theme: "Spostarsi",
+    resume: "Una patente europea vale finché è valida. Una patente di un altro Paese va convertita entro dodici mesi.",
+    corps: [
+      "Una patente rilasciata nello Spazio economico europeo, come quella italiana, è riconosciuta in Lussemburgo finché è valida. Registrarla è facoltativo, e anche cambiarla, salvo in tre casi: aggiunta di una categoria, restrizione scritta sulla patente, o restituzione dopo un divieto di guida o un ritiro. Le due cose sono possibili dopo 185 giorni di residenza.",
+      "Una patente rilasciata fuori dallo Spazio economico europeo va invece convertita in patente lussemburghese (transcription). La domanda si fa dopo 185 giorni di residenza ed entro dodici mesi dall'arrivo. Passato questo termine, la patente straniera non vale più in Lussemburgo e bisogna superare un esame, teorico e pratico.",
+      "Registrare la patente europea alla SNCA, il servizio della circolazione, ha un vantaggio: se la perde o gliela rubano, riceve presto un duplicato. Senza registrazione deve rivolgersi all'autorità che l'ha rilasciata, e possono volerci settimane.",
+      "La domanda si fa per posta al servizio patenti, o di persona allo sportello di Guichet.lu, non per e-mail né su MyGuichet. Alleghi il modulo, una copia leggibile fronte e retro della patente e una copia di un documento valido: basta per la registrazione. Per il cambio e la conversione servono anche una foto e un casellario giudiziale lussemburghese (bulletin n° 4) di meno di tre mesi. Per la conversione aggiunga un certificato medico e il casellario del Paese d'origine, entrambi di meno di tre mesi, e la patente deve essere ancora valida. La registrazione è gratuita; cambio e conversione costano 30 euro."],
+    aRetenir: ["Patente europea riconosciuta finché è valida, senza obbligo di registrazione.", "Registrazione gratuita, per posta o allo sportello.", "Patente di un Paese fuori dallo Spazio economico europeo: conversione obbligatoria entro dodici mesi."],
+    faq: [
+      ["Combien de points sur mon permis, et comment en récupérer ?", "Quanti punti ha la patente, e come si recuperano?", "Ha 12 punti. Senza nuove infrazioni per 3 anni li riavrà tutti. Può anche seguire un corso di un giorno a Colmar-Berg: restituisce 3 punti, una volta ogni 3 anni. Il saldo è su MyGuichet. A zero, non può guidare per 12 mesi."],
+      ["Comment payer une amende de radar ?", "Come si paga una multa dell'autovelox?", "Online, con Payconiq, con bonifico o in un commissariato, entro 45 giorni. L'importo va da 49 a 145 euro. Entro questo termine può anche contestare, per esempio se guidava un altro. Senza risposta, una raccomandata Le dà altri 45 giorni."]]
+  },
+  probleme_logement: {
+    fichier: "problema-con-la-casa", titre: "Un problema con la casa in affitto", seo: "Problemi con l'affitto in Lussemburgo: riparazioni, muffa, vendita, fine contratto", theme: "In caso di difficoltà",
+    resume: "Riparazioni rifiutate, muffa, casa in vendita, fine del contratto, subaffitto: cosa dice la legge all'inquilino.",
+    corps: [
+      "È in affitto, e qualcosa non va più. La legge protegge abbastanza bene l'inquilino, a condizione di scrivere e di continuare a pagare l'affitto: non rispettare i propri obblighi può far finire il contratto.",
+      { h: "Riparazioni, umidità, riscaldamento" },
+      "Il proprietario deve consegnare la casa in buono stato e fare tutte le riparazioni necessarie durante il contratto. Solo la piccola manutenzione spetta a Lei. Risponde anche dei difetti che impediscono di usare la casa, pure se non li conosceva.",
+      "Faccia delle foto, poi mandi una raccomandata con un termine preciso. Se non si muove niente, può decidere il giudice di pace del luogo della casa. Se dei lavori urgenti durano più di quaranta giorni, l'affitto si riduce in proporzione.",
+      { h: "La casa viene venduta" },
+      "La vendita non mette fine al contratto. Il nuovo proprietario può chiederLe di andare via solo se vuole abitarci, lui o un familiare. Deve scriverlo per raccomandata entro tre mesi dall'acquisto, con un termine di sei mesi. Può chiedere al giudice di pace di prolungarlo, con partenza al più tardi dodici mesi dopo la lettera.",
+      { h: "Il contratto arriva alla fine" },
+      "Non deve andare via. Il contratto continua da solo, senza limite di durata. Il proprietario può mettervi fine solo per abitarci lui o un parente stretto, se Lei non rispetta i Suoi obblighi, o per un altro motivo grave che deve provare.",
+      { h: "Subaffittare, condividere" },
+      "Subaffittare è permesso, a meno che il contratto lo vieti, cosa frequente: lo rilegga. Per una vera coabitazione servono l'accordo del proprietario e un patto scritto tra coinquilini. Tutti rispondono insieme dell'affitto. Chi se ne va dà tre mesi di preavviso e cerca un sostituto."],
+    aRetenir: ["Scrivere per raccomandata, conservare le prove, continuare a pagare l'affitto.", "Vendita o fine del contratto: non deve andare via subito.", "Se tutto è bloccato: il giudice di pace del luogo della casa."],
+    faq: [
+      ["Le chauffage ou une fuite d'eau, qui paie la réparation ?", "Riscaldamento o perdita d'acqua: chi paga?", "Il proprietario, per il tetto, il riscaldamento, i sanitari, i tubi e tutto ciò che è consumato dal tempo. L'inquilino paga le piccole riparazioni e la manutenzione. Avvisi subito il proprietario per iscritto, con delle foto. Se ci sono danni, avvisi anche la Sua assicurazione."],
+      ["Mon propriétaire peut-il entrer chez moi sans prévenir ?", "Il proprietario può entrare senza avvisare?", "No. Può tenere una copia delle chiavi, ma solo per un'urgenza, come un incendio o una grossa perdita. Per una visita o dei lavori prende appuntamento con Lei. Non può nemmeno tagliarLe l'acqua, la luce o il riscaldamento."],
+      ["Mon voisin fait du bruit la nuit, que faire ?", "Il vicino fa rumore di notte. Cosa faccio?", "Prima gli parli, poi avvisi il proprietario o l'amministratore. Se continua, chiami la polizia durante il rumore: il disturbo notturno è punito con una multa. Annoti giorni e ore."]]
+  },
+  violences: {
+    fichier: "violenza", titre: "Violenza: trovare aiuto", seo: "Violenza domestica in Lussemburgo: numeri di aiuto, giorno e notte", theme: "In caso di difficoltà",
+    resume: "Un numero di ascolto giorno e notte, un centro di accoglienza, e cosa può fare la polizia.",
+    corps: [
+      "In pericolo immediato, chiami la polizia: 113.",
+      "Se qualcuno guarda il Suo telefono o il Suo computer, apra questa pagina in navigazione privata, o la cancelli poi dalla cronologia.",
+      { h: "Parlare con qualcuno, giorno e notte" },
+      "Il 20 60 10 60 è la linea nazionale per le vittime di ogni violenza. Risponde 24 ore su 24, 7 giorni su 7, alle vittime e a chi sta loro vicino.",
+      { h: "Farsi accogliere" },
+      "Il Centre national pour victimes de violences è aperto giorno e notte da maggio 2026, al 3A, Val Sainte-Croix a Lussemburgo. Accoglie tutti, qualunque siano l'età e il genere. Offre aiuto medico, psicologico e giuridico, e la polizia se la chiede. Ogni settimana ci sono consulenze legali gratuite.",
+      { h: "Lasciare o tenere la casa" },
+      "Con l'accordo del procuratore, la polizia può allontanare da casa chi è violento. In caso di divorzio, il tribunale può anche decidere in qualsiasi momento chi tiene la casa e dove vivono i figli.",
+      "Se non può pagare un avvocato, può pagarlo l'assistenza giudiziaria. Quando la causa è contro il coniuge, i suoi redditi non contano."],
+    aRetenir: ["Pericolo immediato: 113.", "Ascolto giorno e notte: 20 60 10 60.", "Accoglienza giorno e notte: Centre national pour victimes de violences, a Lussemburgo."],
+    faq: [
+      ["Je subis des violences à la maison, qui appeler ?", "Subisco violenza in casa. Chi chiamo?", "In pericolo, la polizia: 113. Per parlare ed essere orientati, il 20 60 10 60 risponde giorno e notte alle vittime e a chi sta loro vicino. Anche il Centre national pour victimes de violences, a Lussemburgo, accoglie giorno e notte."]]
   }
 };

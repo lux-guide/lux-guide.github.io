@@ -368,5 +368,70 @@ module.exports = {
     faq: [
       ["Je me suis fait arnaquer sur internet, que faire ?", "Fui burlado na internet. O que faço?", "Depressa, bloqueie o cartão: 49 10 10, e depois ligue ao banco. Mude as palavras-passe. Se alguém teve acesso ao seu computador, desligue a internet e apague o programa que o fez instalar. Guarde as mensagens, os números e a morada do site, e apresente queixa à polícia, mesmo por uma quantia pequena."],
       ["J'ai signé un crédit à la consommation, puis-je changer d'avis ?", "Assinei um crédito. Posso voltar atrás?", "Sim, durante 14 dias, sem dar razões. Escreva por carta registada para ter uma prova, e devolva o dinheiro recebido. Depois desse prazo pode sempre pagar mais cedo, tudo ou uma parte. Antes de assinar, compare a taxa anual com tudo incluído de vários bancos."]]
+  },
+  transport: {
+    fichier: "transportes-gratuitos", titre: "Transportes públicos gratuitos", seo: "Transportes gratuitos no Luxemburgo: o que se paga e o que não se paga", theme: "Deslocar-se",
+    resume: "Gratuitos em todo o país desde março de 2020, mas nem todos os municípios são bem servidos.",
+    corps: [
+      "Desde 1 de março de 2020, os autocarros, elétricos e comboios em segunda classe são gratuitos para todos, em todo o país, sem bilhete. Quem vive do outro lado da fronteira também aproveita, mas só na parte luxemburguesa do trajeto. Duas coisas continuam a ser pagas: a primeira classe dos comboios e o trajeto para lá da fronteira.",
+      "A primeira classe custa 3 euros por duas horas, 6 euros por dia, 60 euros por mês ou 500 euros por ano. Nos autocarros RegioZone que passam a fronteira, conte 3 euros por duas horas, 5 euros por dia, 40 euros por mês ou 360 euros por ano. O bilhete compra-se antes de entrar, na aplicação CFL go ou nas máquinas dos CFL. No comboio, a segunda classe é gratuita até Athus, Audun-le-Tiche e Volmerange-les-Mines.",
+      "Para uma família, a poupança é grande, e pode evitar comprar um segundo carro. Mas é preciso haver ligações: a rede é boa à volta da capital e ao longo das linhas de comboio, e bem mais fraca no campo, onde o carro é muitas vezes indispensável.",
+      "Antes de escolher um município, veja os horários da paragem mais próxima às horas de que precisa, e não só se há uma linha. Há também parques à entrada da cidade (P+R), gratuitos nas primeiras 24 horas no Bouillon e em Kockelscheuer, para deixar o carro e seguir de transportes."],
+    aRetenir: ["Gratuito em todo o país em segunda classe, sem bilhete.", "Pagos: a primeira classe e o trajeto para lá da fronteira.", "Ver as ligações reais antes de escolher um município.", "Pode evitar a compra de um segundo carro."],
+    faq: [
+      ["Peut-on vivre au Luxembourg sans voiture ?", "Pode-se viver no Luxemburgo sem carro?", "Sim, na capital, à volta dela e ao longo das linhas de comboio. No campo é mais difícil. Antes de escolher casa, veja os horários da paragem mais próxima às horas de que precisa."],
+      ["Où garer ma voiture sans payer cher à Luxembourg-Ville ?", "Onde estacionar barato na cidade do Luxemburgo?", "Deixe o carro num parque P+R à entrada da cidade e siga de autocarro ou elétrico, que são gratuitos. No P+R Bouillon as primeiras 24 horas são grátis, depois são 10 € por dia. No centro, um dia pode custar até 28 €."]]
+  },
+  permis: {
+    fichier: "carta-de-conducao", titre: "Carta de condução", seo: "Carta de condução no Luxemburgo: carta portuguesa, brasileira ou de outro país", theme: "Deslocar-se",
+    resume: "Uma carta europeia vale enquanto estiver válida. Uma carta de outro país tem de ser trocada nos doze meses.",
+    corps: [
+      "Uma carta de um país do Espaço Económico Europeu, como a portuguesa, é reconhecida no Luxemburgo enquanto for válida. Registá-la é facultativo, e trocá-la também, salvo em três casos: juntar uma categoria, uma restrição escrita na carta, ou recuperá-la depois de uma proibição de conduzir. As duas coisas são possíveis depois de 185 dias de residência.",
+      "Uma carta de fora do Espaço Económico Europeu, como a brasileira ou a cabo-verdiana, tem de ser trocada por uma luxemburguesa (transcription). O pedido faz-se depois de 185 dias de residência e nos doze meses a seguir à instalação. Passado esse prazo, a carta deixa de valer no Luxemburgo e é preciso passar um exame, teórico e prático.",
+      "Registar a carta europeia na SNCA, o serviço da circulação, tem uma vantagem: se a perder ou lha roubarem, recebe depressa uma segunda via. Sem registo, tem de pedir ao país que a passou, o que pode demorar semanas.",
+      "O pedido faz-se por correio ao serviço das cartas de condução, ou em pessoa no balcão do Guichet.lu, não por e-mail nem no MyGuichet. Junte o formulário, uma cópia legível da carta, frente e verso, e uma cópia de um documento de identidade válido: chega para o registo. Para a troca é preciso também uma fotografia e um registo criminal luxemburguês (bulletin n° 4) com menos de três meses. Para uma carta de fora da Europa, junte ainda um certificado médico e um registo criminal do país de origem, os dois com menos de três meses, e a carta tem de estar válida. O registo é gratuito; a troca custa 30 euros."],
+    aRetenir: ["Carta europeia reconhecida enquanto válida, sem obrigação de registo.", "Registo gratuito, por correio ou ao balcão.", "Carta de fora do Espaço Económico Europeu: troca obrigatória nos doze meses."],
+    faq: [
+      ["Mon permis vient d'un pays hors d'Europe, est-il valable ?", "A minha carta não é europeia. É válida?", "Sim, nos primeiros doze meses. Nesse prazo, e depois de 185 dias de residência, troque-a por uma luxemburguesa: 30 euros, sem exame para carro ou mota. Depois de doze meses já não vale aqui e é preciso passar um exame."],
+      ["Combien de points sur mon permis, et comment en récupérer ?", "Quantos pontos tem a carta, e como os recupero?", "Tem 12 pontos. Sem nova infração durante 3 anos, volta a tê-los todos. Pode também fazer um curso de um dia em Colmar-Berg: devolve 3 pontos, uma vez de 3 em 3 anos. O saldo está no MyGuichet. A zero, não pode conduzir durante 12 meses."],
+      ["Comment payer une amende de radar ?", "Como pago uma multa de radar?", "Pela internet, por Payconiq, por transferência ou numa esquadra, no prazo de 45 dias. O valor vai de 49 a 145 euros. Também pode contestar nesse prazo, por exemplo se era outra pessoa a conduzir. Sem resposta, uma carta registada dá-lhe mais 45 dias."]]
+  },
+  probleme_logement: {
+    fichier: "problema-na-casa", titre: "Um problema com a minha casa", seo: "Problemas com o senhorio no Luxemburgo: obras, humidade, venda, fim do contrato", theme: "Em caso de dificuldades",
+    resume: "Obras recusadas, bolor, casa à venda, fim do contrato, subarrendar: o que a lei diz ao inquilino.",
+    corps: [
+      "Arrenda uma casa e algo corre mal. A lei protege bastante bem o inquilino, desde que escreva e continue a pagar a renda: não cumprir as suas obrigações pode acabar com o contrato.",
+      { h: "Obras, humidade, aquecimento" },
+      "O senhorio tem de entregar a casa em bom estado e fazer todas as obras necessárias durante o contrato. Só a pequena manutenção é consigo. Ele responde também pelos defeitos que impedem de usar a casa, mesmo que não os conhecesse.",
+      "Tire fotografias e envie uma carta registada com um prazo preciso. Se nada mudar, o juiz de paz do lugar da casa pode decidir. Se obras urgentes durarem mais de quarenta dias, a renda baixa na mesma proporção.",
+      { h: "A casa é vendida" },
+      "A venda não acaba com o seu contrato. O novo dono só lhe pode pedir para sair se quiser morar lá, ele ou um familiar. Tem de o escrever por carta registada nos três meses depois da compra, com um prazo de seis meses. Pode pedir ao juiz de paz que o prolongue, com saída o mais tardar doze meses depois da carta.",
+      { h: "O contrato chega ao fim" },
+      "Não tem de sair. O contrato continua sozinho, sem limite de tempo. O senhorio só lhe pode pôr fim para morar lá ele próprio ou um familiar próximo, se você não cumprir as suas obrigações, ou por outro motivo grave que tem de provar.",
+      { h: "Subarrendar, partilhar" },
+      "Subarrendar é permitido, salvo se o contrato o proibir, o que é frequente: leia-o outra vez. Para partilhar mesmo a casa, é preciso o acordo do senhorio e um acordo escrito entre todos. Todos respondem juntos pela renda. Quem sai avisa com três meses e procura um substituto."],
+    aRetenir: ["Escrever por carta registada, guardar as provas, continuar a pagar a renda.", "Venda ou fim do contrato: não tem de sair logo.", "Se nada mexe: o juiz de paz do lugar da casa."],
+    faq: [
+      ["Le chauffage ou une fuite d'eau, qui paie la réparation ?", "Aquecimento ou fuga de água: quem paga?", "O senhorio, para o telhado, o aquecimento, a casa de banho, os canos e tudo o que está gasto pelo tempo. O inquilino paga as pequenas reparações e a manutenção. Avise logo o senhorio por escrito, com fotografias. Se houver estragos, avise também o seu seguro."],
+      ["Mon propriétaire peut-il entrer chez moi sans prévenir ?", "O senhorio pode entrar em minha casa sem avisar?", "Não. Pode ter uma cópia das chaves, mas só para uma urgência, como um incêndio ou uma grande fuga. Para uma visita ou obras, tem de combinar consigo. Também não lhe pode cortar a água, a luz ou o aquecimento."],
+      ["On me refuse un logement à cause de mon origine, que faire ?", "Recusam-me uma casa por causa da minha origem. O que faço?", "É proibido: a lei de 28 de novembro de 2006 vale também para a habitação. Guarde os anúncios e as mensagens. O Centre pour l'égalité de traitement informa e aconselha as vítimas."],
+      ["Mon voisin fait du bruit la nuit, que faire ?", "O vizinho faz barulho à noite. O que faço?", "Fale primeiro com ele, depois avise o senhorio ou o administrador do prédio. Se continuar, chame a polícia durante o barulho: o barulho noturno dá multa. Anote os dias e as horas."]]
+  },
+  violences: {
+    fichier: "violencia", titre: "Violência: encontrar ajuda", seo: "Violência doméstica no Luxemburgo: números de ajuda, dia e noite", theme: "Em caso de dificuldades",
+    resume: "Um número para falar dia e noite, um centro que acolhe, e o que a polícia pode fazer.",
+    corps: [
+      "Em perigo agora, ligue para a polícia: 113.",
+      "Se alguém vê o seu telemóvel ou o seu computador, abra esta página em navegação privada, ou apague-a depois do histórico.",
+      { h: "Falar com alguém, dia e noite" },
+      "O 20 60 10 60 é a linha nacional para as vítimas de todas as violências. Responde 24 horas por dia, 7 dias por semana, às vítimas e a quem está perto delas.",
+      { h: "Ser acolhido" },
+      "O Centre national pour victimes de violences está aberto dia e noite desde maio de 2026, no 3A, Val Sainte-Croix, no Luxemburgo. Recebe toda a gente, seja qual for a idade ou o género. Há ajuda médica, psicológica e jurídica, e a polícia se a pedir. Todas as semanas há consultas jurídicas gratuitas.",
+      { h: "Sair de casa ou ficar nela" },
+      "Com o acordo do procurador, a polícia pode afastar de casa quem é violento. Num divórcio, o tribunal pode também decidir a qualquer momento quem fica com a casa e onde vivem os filhos.",
+      "Se não pode pagar um advogado, a assistência judiciária pode pagá-lo. Quando o processo é contra o seu cônjuge, os rendimentos dele não contam."],
+    aRetenir: ["Perigo imediato: 113.", "Falar dia e noite: 20 60 10 60.", "Acolhimento dia e noite: Centre national pour victimes de violences, no Luxemburgo."],
+    faq: [
+      ["Je subis des violences à la maison, qui appeler ?", "Sofro violência em casa. Para quem ligo?", "Em perigo, para a polícia: 113. Para falar e ser orientado, o 20 60 10 60 responde dia e noite às vítimas e a quem está perto delas. O Centre national pour victimes de violences, no Luxemburgo, também acolhe dia e noite."]]
   }
 };

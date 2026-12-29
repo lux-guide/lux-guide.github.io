@@ -341,5 +341,71 @@ module.exports = {
     faq: [
       ["Je me suis fait arnaquer sur internet, que faire ?", "Ich wurde im Internet betrogen. Was tun?", "Sperren Sie sofort Ihre Karte: 49 10 10, und rufen Sie dann Ihre Bank an. Ändern Sie Ihre Passwörter. Hatte jemand Zugriff auf Ihren Computer, trennen Sie das Internet und löschen Sie das Programm, das Sie installieren sollten. Heben Sie Nachrichten, Nummern und die Adresse der Website auf und erstatten Sie Anzeige, auch bei kleinen Beträgen."],
       ["J'ai signé un crédit à la consommation, puis-je changer d'avis ?", "Ich habe einen Kredit unterschrieben. Kann ich zurücktreten?", "Ja, innerhalb von 14 Tagen, ohne Begründung. Schreiben Sie per Einschreiben, damit Sie einen Beweis haben, und zahlen Sie das Geld zurück. Danach können Sie jederzeit früher tilgen, ganz oder teilweise. Vergleichen Sie vor der Unterschrift den effektiven Jahreszins mehrerer Banken."]]
+  },
+  transport: {
+    fichier: "kostenloser-nahverkehr", titre: "Kostenloser öffentlicher Verkehr", seo: "Kostenloser Nahverkehr in Luxemburg: was gratis ist und was nicht", theme: "Unterwegs",
+    resume: "Seit März 2020 im ganzen Land kostenlos, aber nicht jede Gemeinde ist gleich gut angebunden.",
+    corps: [
+      "Seit dem 1. März 2020 sind Busse, Tram und Züge in der zweiten Klasse im ganzen Land für alle kostenlos, ohne Fahrkarte. Das gilt auch für Grenzgänger, aber nur auf dem luxemburgischen Teil der Strecke. Zwei Dinge kosten weiterhin Geld: die erste Klasse in Zügen und die Fahrt über die Grenze hinaus.",
+      "Die erste Klasse kostet 3 Euro für zwei Stunden, 6 Euro am Tag, 60 Euro im Monat oder 500 Euro im Jahr. Die grenzüberschreitenden Busse RegioZone kosten 3 Euro für zwei Stunden, 5 Euro am Tag, 40 Euro im Monat oder 360 Euro im Jahr. Die Fahrkarte kaufen Sie vor dem Einsteigen in der App CFL go oder am Automaten der CFL. Im Zug bleibt die zweite Klasse bis Athus, Audun-le-Tiche und Volmerange-les-Mines kostenlos.",
+      "Für eine Familie macht das viel aus und kann ein zweites Auto überflüssig machen. Dafür muss aber die Verbindung stimmen: Rund um die Hauptstadt und entlang der Bahnlinien ist das Netz dicht, auf dem Land deutlich dünner. Dort geht es oft nicht ohne Auto.",
+      "Prüfen Sie deshalb vor der Wahl einer Gemeinde den Fahrplan der nächsten Haltestelle zu Ihren Zeiten, und nicht nur, ob es eine Linie gibt. Mit den Parkplätzen am Stadtrand (P+R), am Bouillon und in Kockelscheuer in den ersten 24 Stunden kostenlos, lassen sich Auto und Bahn verbinden."],
+    aRetenir: ["Im ganzen Land in der zweiten Klasse kostenlos, ohne Fahrkarte.", "Kostenpflichtig: die erste Klasse und die Fahrt über die Grenze hinaus.", "Die echten Verbindungen prüfen, bevor Sie eine Gemeinde wählen.", "Kann ein zweites Auto überflüssig machen."],
+    faq: [
+      ["Le train est-il gratuit depuis Thionville, Arlon ou Trèves ?", "Ist der Zug ab Trier, Thionville oder Arlon kostenlos?", "Nur auf dem luxemburgischen Teil der Strecke, in der zweiten Klasse. Den Teil außerhalb des Landes bezahlen Sie. Bis Athus, Audun-le-Tiche und Volmerange-les-Mines bleibt die zweite Klasse kostenlos."],
+      ["Peut-on vivre au Luxembourg sans voiture ?", "Kann man in Luxemburg ohne Auto leben?", "Ja, in der Hauptstadt, in ihrer Umgebung und entlang der Bahnlinien. Auf dem Land ist es schwieriger. Prüfen Sie vor der Wohnungswahl den Fahrplan der nächsten Haltestelle zu den Zeiten, die Sie brauchen."],
+      ["Où garer ma voiture sans payer cher à Luxembourg-Ville ?", "Wo parke ich in Luxemburg-Stadt günstig?", "Auf einem P+R am Stadtrand, dann weiter mit Bus oder Tram, die kostenlos sind. Am P+R Bouillon sind die ersten 24 Stunden kostenlos, danach 10 € pro Tag. Im Zentrum kann ein Tag bis zu 28 € kosten."]]
+  },
+  permis: {
+    fichier: "fuehrerschein", titre: "Führerschein", seo: "Führerschein in Luxemburg: Anerkennung, Umtausch, Punkte und Bußgelder", theme: "Unterwegs",
+    resume: "Ein europäischer Führerschein gilt, solange er gültig ist. Ein Führerschein aus einem anderen Land muss innerhalb von zwölf Monaten umgeschrieben werden.",
+    corps: [
+      "Ein Führerschein aus dem Europäischen Wirtschaftsraum wird in Luxemburg anerkannt, solange er gültig ist. Die Registrierung ist freiwillig, der Umtausch auch, außer in drei Fällen: neue Fahrzeugklasse, Einschränkung auf dem Führerschein oder Rückgabe nach einem Fahrverbot oder Entzug. Beides ist nach 185 Tagen Wohnsitz möglich.",
+      "Ein Führerschein von außerhalb des Europäischen Wirtschaftsraums muss dagegen in einen luxemburgischen umgeschrieben werden (transcription). Den Antrag stellen Sie nach 185 Tagen Wohnsitz und innerhalb von zwölf Monaten nach dem Einzug. Danach gilt der ausländische Führerschein in Luxemburg nicht mehr, und Sie müssen eine theoretische und praktische Prüfung bestehen.",
+      "Die Registrierung bei der SNCA, der Zulassungsstelle, hat einen praktischen Vorteil: Bei Verlust oder Diebstahl bekommen Sie schnell Ersatz. Ohne sie müssen Sie sich an die Behörde wenden, die den Führerschein ausgestellt hat, was Wochen dauern kann.",
+      "Den Antrag stellen Sie per Post bei der Führerscheinstelle oder persönlich am Schalter von Guichet.lu, nicht per E-Mail und nicht über MyGuichet. Nötig sind das Formular, eine lesbare Kopie von Vorder- und Rückseite und eine Kopie eines gültigen Ausweises: Das reicht für die Registrierung. Für Umtausch und Umschreibung brauchen Sie außerdem ein Passfoto und einen luxemburgischen Strafregisterauszug (Bulletin n° 4), der jünger als drei Monate ist. Für die Umschreibung kommen ein ärztliches Attest und ein Strafregisterauszug des Herkunftslands dazu, beide jünger als drei Monate, und der Führerschein muss noch gültig sein. Die Registrierung ist kostenlos, Umtausch und Umschreibung kosten 30 Euro."],
+    aRetenir: ["Europäischer Führerschein anerkannt, solange er gültig ist, ohne Registrierungspflicht.", "Registrierung kostenlos, per Post oder am Schalter.", "Führerschein von außerhalb des Europäischen Wirtschaftsraums: Umschreibung innerhalb von zwölf Monaten Pflicht."],
+    faq: [
+      ["Combien de points sur mon permis, et comment en récupérer ?", "Wie viele Punkte habe ich, und wie bekomme ich sie zurück?", "Sie haben 12 Punkte und verlieren sie bei Verstößen. Nach 3 Jahren ohne neuen Verstoß haben Sie wieder alle. Ein eintägiger Kurs in Colmar-Berg bringt 3 Punkte zurück, einmal alle 3 Jahre. Ihren Stand sehen Sie auf MyGuichet. Bei null dürfen Sie 12 Monate lang nicht fahren."],
+      ["Comment payer une amende de radar ?", "Wie bezahle ich einen Blitzer?", "Online, mit Payconiq, per Überweisung oder auf einer Polizeiwache, innerhalb von 45 Tagen. Es kostet 49 bis 145 Euro. In dieser Frist können Sie auch widersprechen, zum Beispiel wenn jemand anderes gefahren ist. Ohne Reaktion kommt ein Einschreiben mit weiteren 45 Tagen Frist."],
+      ["Combien coûte le permis de conduire ?", "Was kostet der Führerschein?", "Eine Gebührenmarke von 30 Euro und die Fahrschule, die ihre Preise selbst festlegt: Holen Sie mehrere Angebote ein. Für ein Auto sind mindestens 12 Theoriestunden und 16 Fahrstunden Pflicht, je eine Stunde. Nach einer nicht bestandenen praktischen Prüfung sind 8 weitere nötig."]]
+  },
+  probleme_logement: {
+    fichier: "probleme-mit-der-wohnung", titre: "Ein Problem mit meiner Wohnung", seo: "Mietprobleme in Luxemburg: Reparaturen, Schimmel, Verkauf, Vertragsende", theme: "In schwierigen Lagen",
+    resume: "Verweigerte Reparaturen, Schimmel, Verkauf der Wohnung, Vertragsende, Untervermietung: was das Gesetz für Mieter sagt.",
+    corps: [
+      "Sie wohnen zur Miete, und etwas stimmt nicht mehr. Das Gesetz schützt Mieter recht gut, wenn sie schriftlich vorgehen und die Miete weiter zahlen: Wer seine Pflichten nicht erfüllt, kann den Vertrag verlieren.",
+      { h: "Reparaturen, Feuchtigkeit, Heizung" },
+      "Der Vermieter muss die Wohnung in gutem Zustand übergeben und während der Mietzeit alle nötigen Reparaturen machen. Nur die kleine laufende Instandhaltung ist Ihre Sache. Er haftet auch für Mängel, durch die sich die Wohnung nicht nutzen lässt, selbst wenn er sie nicht kannte.",
+      "Machen Sie Fotos und schicken Sie dann ein Einschreiben mit einer genauen Frist. Passiert nichts, kann der Friedensrichter am Ort der Wohnung entscheiden. Dauern dringende Arbeiten länger als vierzig Tage, sinkt die Miete entsprechend.",
+      { h: "Die Wohnung wird verkauft" },
+      "Der Verkauf beendet Ihren Mietvertrag nicht. Der neue Eigentümer kann Sie nur zum Auszug auffordern, wenn er selbst oder ein Angehöriger einziehen will. Das muss er innerhalb von drei Monaten nach dem Kauf per Einschreiben tun, mit einer Frist von sechs Monaten. Sie können den Friedensrichter um eine Verlängerung bitten, mit Auszug spätestens zwölf Monate nach dem Schreiben.",
+      { h: "Der Mietvertrag läuft aus" },
+      "Sie müssen nicht ausziehen. Der Vertrag läuft von selbst weiter, ohne Zeitgrenze. Der Vermieter kann ihn nur beenden, um selbst einzuziehen oder einen nahen Verwandten unterzubringen, wenn Sie Ihre Pflichten nicht erfüllen, oder aus einem anderen schwerwiegenden Grund, den er beweisen muss.",
+      { h: "Untervermieten, teilen" },
+      "Untervermieten ist erlaubt, außer der Vertrag verbietet es, was häufig ist: Lesen Sie nach. Für eine echte Wohngemeinschaft braucht es die Zustimmung des Vermieters und eine schriftliche Vereinbarung untereinander. Alle haften gemeinsam für die Miete. Wer auszieht, kündigt drei Monate vorher und sucht einen Nachfolger."],
+    aRetenir: ["Per Einschreiben schreiben, Beweise aufheben, die Miete weiter zahlen.", "Verkauf oder Vertragsende: Sie müssen nicht sofort ausziehen.", "Wenn nichts vorangeht: der Friedensrichter am Ort der Wohnung."],
+    faq: [
+      ["Le chauffage ou une fuite d'eau, qui paie la réparation ?", "Heizung oder Wasserschaden: Wer zahlt die Reparatur?", "Der Vermieter, für Dach, Heizung, Sanitäranlagen, Rohre und alles, was durch Alter verschlissen ist. Der Mieter zahlt kleine Reparaturen und die laufende Pflege. Informieren Sie den Vermieter sofort schriftlich, mit Fotos. Gibt es Schäden, melden Sie sie auch Ihrer Versicherung."],
+      ["Mon propriétaire peut-il entrer chez moi sans prévenir ?", "Darf der Vermieter ohne Ankündigung in meine Wohnung?", "Nein. Er darf einen Zweitschlüssel behalten, aber nur für Notfälle wie ein Feuer oder einen großen Wasserschaden. Für Besichtigungen oder Arbeiten vereinbart er einen Termin. Er darf Ihnen auch nicht Wasser, Strom oder Heizung abstellen."],
+      ["Mon voisin fait du bruit la nuit, que faire ?", "Mein Nachbar macht nachts Lärm. Was tun?", "Sprechen Sie zuerst mit ihm, dann informieren Sie den Vermieter oder die Hausverwaltung. Hört es nicht auf, rufen Sie die Polizei, solange der Lärm andauert: Nächtliche Ruhestörung wird mit einer Geldstrafe geahndet. Notieren Sie Tage und Uhrzeiten."],
+      ["On me refuse un logement à cause de mon origine, que faire ?", "Ich bekomme eine Wohnung wegen meiner Herkunft nicht. Was tun?", "Das ist verboten: Das Gesetz vom 28. November 2006 gilt auch für Wohnungen. Heben Sie Anzeigen und Nachrichten auf. Das Centre pour l'égalité de traitement informiert und berät Betroffene."]]
+  },
+  violences: {
+    fichier: "gewalt-hilfe", titre: "Gewalt: Hilfe finden", seo: "Häusliche Gewalt in Luxemburg: Hilfe und Notrufnummern, Tag und Nacht", theme: "In schwierigen Lagen",
+    resume: "Eine Nummer, die Tag und Nacht erreichbar ist, eine Anlaufstelle, und was die Polizei tun kann.",
+    corps: [
+      "In unmittelbarer Gefahr rufen Sie die Polizei: 113.",
+      "Wenn jemand Ihr Handy oder Ihren Computer kontrolliert, öffnen Sie diese Seite im privaten Modus oder löschen Sie sie danach aus dem Verlauf.",
+      { h: "Mit jemandem reden, Tag und Nacht" },
+      "20 60 10 60 ist die nationale Nummer für Opfer jeder Form von Gewalt. Sie ist 24 Stunden am Tag, 7 Tage die Woche erreichbar, für Betroffene und ihr Umfeld.",
+      { h: "Eine Anlaufstelle" },
+      "Das Centre national pour victimes de violences ist seit Mai 2026 Tag und Nacht geöffnet: 3A, Val Sainte-Croix in Luxemburg. Es nimmt alle auf, unabhängig von Alter und Geschlecht. Dort gibt es medizinische, psychologische und rechtliche Hilfe, und auf Wunsch die Polizei. Jede Woche finden kostenlose Rechtsberatungen statt.",
+      { h: "Die Wohnung verlassen oder behalten" },
+      "Mit Zustimmung des Staatsanwalts kann die Polizei die gewalttätige Person aus der Wohnung verweisen. Bei einer Scheidung kann das Gericht außerdem jederzeit festlegen, wer die Wohnung behält und wo die Kinder leben.",
+      "Können Sie sich keinen Anwalt leisten, kann die Prozesskostenhilfe (assistance judiciaire) ihn bezahlen. Richtet sich das Verfahren gegen Ihren Ehepartner, zählt dessen Einkommen nicht mit."],
+    aRetenir: ["Unmittelbare Gefahr: 113.", "Reden, Tag und Nacht: 20 60 10 60.", "Anlaufstelle, Tag und Nacht: Centre national pour victimes de violences in Luxemburg."],
+    faq: [
+      ["Je subis des violences à la maison, qui appeler ?", "Ich erlebe Gewalt zu Hause. Wen rufe ich an?", "In Gefahr die Polizei: 113. Zum Reden und für Rat ist die 20 60 10 60 Tag und Nacht erreichbar, für Betroffene und ihr Umfeld. Auch das Centre national pour victimes de violences in Luxemburg ist Tag und Nacht für Sie da."]]
   }
 };

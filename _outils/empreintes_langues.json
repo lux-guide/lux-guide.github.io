@@ -122,6 +122,28 @@
    "corps": "018bb76126ed",
    "Je me suis fait arnaquer sur internet, que faire ?": "f0e83cd51e3d",
    "J'ai signé un crédit à la consommation, puis-je changer d'avis ?": "55c86d6c545e"
+  },
+  "transport": {
+   "corps": "ac618b6fa728",
+   "Peut-on vivre au Luxembourg sans voiture ?": "62bfe6500bb8",
+   "Où garer ma voiture sans payer cher à Luxembourg-Ville ?": "26d76bc09116"
+  },
+  "permis": {
+   "corps": "3964c9b3c54c",
+   "Mon permis vient d'un pays hors d'Europe, est-il valable ?": "6d962b7a0af6",
+   "Combien de points sur mon permis, et comment en récupérer ?": "e3d8262ee92e",
+   "Comment payer une amende de radar ?": "73d4da7a2c80"
+  },
+  "probleme_logement": {
+   "corps": "9cabe761e72c",
+   "Le chauffage ou une fuite d'eau, qui paie la réparation ?": "e9e78ae25830",
+   "Mon propriétaire peut-il entrer chez moi sans prévenir ?": "a3a1792b90f0",
+   "On me refuse un logement à cause de mon origine, que faire ?": "ad342ed63ad0",
+   "Mon voisin fait du bruit la nuit, que faire ?": "05d20fe2e868"
+  },
+  "violences": {
+   "corps": "c91e3299a1fd",
+   "Je subis des violences à la maison, qui appeler ?": "d69db71ab058"
   }
  },
  "de": {
@@ -239,6 +261,29 @@
    "corps": "018bb76126ed",
    "Je me suis fait arnaquer sur internet, que faire ?": "f0e83cd51e3d",
    "J'ai signé un crédit à la consommation, puis-je changer d'avis ?": "55c86d6c545e"
+  },
+  "transport": {
+   "corps": "ac618b6fa728",
+   "Le train est-il gratuit depuis Thionville, Arlon ou Trèves ?": "7f14023f1799",
+   "Peut-on vivre au Luxembourg sans voiture ?": "62bfe6500bb8",
+   "Où garer ma voiture sans payer cher à Luxembourg-Ville ?": "26d76bc09116"
+  },
+  "permis": {
+   "corps": "3964c9b3c54c",
+   "Combien de points sur mon permis, et comment en récupérer ?": "e3d8262ee92e",
+   "Comment payer une amende de radar ?": "73d4da7a2c80",
+   "Combien coûte le permis de conduire ?": "1a8c31c9addc"
+  },
+  "probleme_logement": {
+   "corps": "9cabe761e72c",
+   "Le chauffage ou une fuite d'eau, qui paie la réparation ?": "e9e78ae25830",
+   "Mon propriétaire peut-il entrer chez moi sans prévenir ?": "a3a1792b90f0",
+   "Mon voisin fait du bruit la nuit, que faire ?": "05d20fe2e868",
+   "On me refuse un logement à cause de mon origine, que faire ?": "ad342ed63ad0"
+  },
+  "violences": {
+   "corps": "c91e3299a1fd",
+   "Je subis des violences à la maison, qui appeler ?": "d69db71ab058"
   }
  },
  "it": {
@@ -354,6 +399,26 @@
    "corps": "018bb76126ed",
    "Je me suis fait arnaquer sur internet, que faire ?": "f0e83cd51e3d",
    "J'ai signé un crédit à la consommation, puis-je changer d'avis ?": "55c86d6c545e"
+  },
+  "transport": {
+   "corps": "ac618b6fa728",
+   "Peut-on vivre au Luxembourg sans voiture ?": "62bfe6500bb8",
+   "Où garer ma voiture sans payer cher à Luxembourg-Ville ?": "26d76bc09116"
+  },
+  "permis": {
+   "corps": "3964c9b3c54c",
+   "Combien de points sur mon permis, et comment en récupérer ?": "e3d8262ee92e",
+   "Comment payer une amende de radar ?": "73d4da7a2c80"
+  },
+  "probleme_logement": {
+   "corps": "9cabe761e72c",
+   "Le chauffage ou une fuite d'eau, qui paie la réparation ?": "e9e78ae25830",
+   "Mon propriétaire peut-il entrer chez moi sans prévenir ?": "a3a1792b90f0",
+   "Mon voisin fait du bruit la nuit, que faire ?": "05d20fe2e868"
+  },
+  "violences": {
+   "corps": "c91e3299a1fd",
+   "Je subis des violences à la maison, qui appeler ?": "d69db71ab058"
   }
  }
 }
