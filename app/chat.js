@@ -128,7 +128,9 @@ window.CHAT = (function () {
     // « arrivé » ne dit rien ailleurs, mais un salaire qui n'est pas arrivé est un salaire impayé.
     [/\b(salaire|paie|paye) (n est |n a )?(toujours |encore )?(pas |jamais )(encore |ete )?(arrivee?|versee?|recue?|tombee?|payee?|viree?)\b/g, "salaire payer"],
     [/\b(mere|pere|maman|papa) (celibataire|seule?|solo)\b|\bparents? seuls?\b|\bfamille monoparentale\b/g, "monoparental"],
-    [/\bfaire venir\b/g, "regroupement familial"], [/\bcarte grise\b/g, "immatriculation"], [/\bcaution\b|\bgarantie bancaire\b|\bdepot de garantie\b/g, "garantie locative"],
+    [/\bfaire venir\b/g, "regroupement familial"], [/\b(femme|mari|epoux|epouse|conjointe?|famille) (arrive|vient|viendra|va venir|va me rejoindre|me rejoint|veut (me rejoindre|venir))\b/g, "regroupement familial visa"],
+    // Un crédit qu'on ne peut plus payer est une dette, pas un achat à crédit.
+    [/\b(n arrive|arrive|peux|peut|pouvons) (plus |pas )(a )?(payer|rembourser) (mon|mes|le|notre|nos) (credit|pret|emprunt)s?\b/g, "payer factures dettes"], [/\bcarte grise\b/g, "immatriculation"], [/\bcaution\b|\bgarantie bancaire\b|\bdepot de garantie\b/g, "garantie locative"],
     [/\b(job|boulot|taf|poste|metier)\b/g, "emploi"], [/\b(patron|boss|chef|entreprise)\b/g, "employeur"], [/\b(proprio|proprietaire|loueur)s?\b/g, "bailleur"],
     [/\b(vire|viree|renvoye|renvoyee|licencie|licenciee)\b/g, "licenciement"], [/\bdemissionn\w+/g, "demission"],
     [/\b(femme|mari|epoux|epouse|compagne|compagnon)\b/g, "conjoint"], [/\b(fils|fille|gosses?|bebes?|gamins?)\b/g, "enfant"],
@@ -338,16 +340,21 @@ window.CHAT = (function () {
 
     // Intentions chiffrees renvoyees vers le simulateur.
     if (/(salaire|net|brut|combien.*gagne|paie)/.test(q) && /\d/.test(question)) {
-      var m = question.replace(/\s/g, "").match(/(\d{4,7})/);
+      var nu = question.replace(/\s/g, "").replace(/(\d)[.'’](\d{3})(?!\d)/g, "$1$2"), m = nu.match(/(\d{4,7})/);
       if (m) {
         var brut = parseInt(m[1], 10);
+        // On parle le plus souvent de son salaire par mois. « brut » est exigé : « 3 000 net » demande
+        // le calcul inverse. Et 2027 est une année, sauf suivi de « brut » ou d'euros.
+        var annee = brut >= 2020 && brut <= 2039 && (!/^(brut|euro|€)/i.test(nu.slice(m.index + 4)) || /en$/i.test(nu.slice(0, m.index)));
+        var parMois = /\bbrut/.test(q) && !annee && (brut < 10000 || /\b(par mois|mensuel)/.test(q)) && !/\b(par an|annuel|loyer|bien|bon|correct|suffi\w*|assez|vivre)\b/.test(q);
+        if (parMois) brut *= 12;
         if (brut >= 10000 && brut <= 2000000) {
           var comp = window.SIM.comparatif(brut, 12);
           var lignes = comp.map(function (c) {
             return c.label + " : " + Math.round(c.res.netMensuel).toLocaleString("fr-FR") + " € net par mois";
           });
           return {
-            texte: "Pour " + brut.toLocaleString("fr-FR") + " € brut par an, sur 12 mois, avec les règles de " + window.SIM.annee() + " :\n\n" +
+            texte: "Pour " + (parMois ? (brut / 12).toLocaleString("fr-FR") + " € brut par mois" : brut.toLocaleString("fr-FR") + " € brut par an, sur 12 mois") + ", avec les règles de " + window.SIM.annee() + " :\n\n" +
               lignes.join("\n") + "\n\nCes montants correspondent à la retenue sur le seul salaire. " +
               "L'onglet Simulateur permet d'ajuster le nombre de mois, le régime des impatriés et les forfaits.",
             sources: [{ t: "Barème officiel ACD", u: "https://impotsdirects.public.lu/fr/baremes.html" }],

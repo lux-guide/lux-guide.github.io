@@ -60,7 +60,8 @@
   "allocations": {
    "corps": "866b6e725801",
    "Combien touche-t-on à la naissance d'un enfant ?": "142d4576f3f6",
-   "Quel est le montant des allocations familiales ?": "a2c6881215fc"
+   "Quel est le montant des allocations familiales ?": "a2c6881215fc",
+   "Mon enfant a 18 ans, les allocations continuent-elles ?": "46516eb2f0ae"
   },
   "garde": {
    "corps": "f689bb139d06",
@@ -239,7 +240,8 @@
    "Puis-je utiliser mon téléphone en conduisant ?": "9a03dc6c211d",
    "Comment passer le permis de conduire, et à quel prix ?": "1a8c31c9addc",
    "Un permis de conduire européen reste-t-il valable ?": "9289e7838520",
-   "Comment contester une amende de la route ?": "5dfefe0d2d28"
+   "Comment contester une amende de la route ?": "5dfefe0d2d28",
+   "La police m'a retiré mon permis, que faire ?": "533761e651ad"
   },
   "probleme_logement": {
    "corps": "9cabe761e72c",
@@ -651,7 +653,8 @@
   "allocations": {
    "corps": "866b6e725801",
    "Combien touche-t-on à la naissance d'un enfant ?": "142d4576f3f6",
-   "Quel est le montant des allocations familiales ?": "a2c6881215fc"
+   "Quel est le montant des allocations familiales ?": "a2c6881215fc",
+   "Mon enfant a 18 ans, les allocations continuent-elles ?": "46516eb2f0ae"
   },
   "garde": {
    "corps": "f689bb139d06",
@@ -811,7 +814,8 @@
    "Puis-je utiliser mon téléphone en conduisant ?": "9a03dc6c211d",
    "Comment contester une amende de la route ?": "5dfefe0d2d28",
    "Mon permis vient d'un pays hors d'Europe, est-il valable ?": "6d962b7a0af6",
-   "Un permis de conduire européen reste-t-il valable ?": "9289e7838520"
+   "Un permis de conduire européen reste-t-il valable ?": "9289e7838520",
+   "La police m'a retiré mon permis, que faire ?": "533761e651ad"
   },
   "probleme_logement": {
    "corps": "9cabe761e72c",
@@ -1223,7 +1227,8 @@
   "allocations": {
    "corps": "866b6e725801",
    "Combien touche-t-on à la naissance d'un enfant ?": "142d4576f3f6",
-   "Quel est le montant des allocations familiales ?": "a2c6881215fc"
+   "Quel est le montant des allocations familiales ?": "a2c6881215fc",
+   "Mon enfant a 18 ans, les allocations continuent-elles ?": "46516eb2f0ae"
   },
   "garde": {
    "corps": "f689bb139d06",
@@ -1383,7 +1388,8 @@
    "Comment passer le permis de conduire, et à quel prix ?": "1a8c31c9addc",
    "Un permis de conduire européen reste-t-il valable ?": "9289e7838520",
    "Comment contester une amende de la route ?": "5dfefe0d2d28",
-   "Mon permis vient d'un pays hors d'Europe, est-il valable ?": "6d962b7a0af6"
+   "Mon permis vient d'un pays hors d'Europe, est-il valable ?": "6d962b7a0af6",
+   "La police m'a retiré mon permis, que faire ?": "533761e651ad"
   },
   "probleme_logement": {
    "corps": "9cabe761e72c",
@@ -1891,12 +1897,14 @@
    "Puis-je utiliser mon téléphone en conduisant ?": "9a03dc6c211d",
    "Comment passer le permis de conduire, et à quel prix ?": "1a8c31c9addc",
    "Un permis de conduire européen reste-t-il valable ?": "9289e7838520",
-   "Comment contester une amende de la route ?": "5dfefe0d2d28"
+   "Comment contester une amende de la route ?": "5dfefe0d2d28",
+   "La police m'a retiré mon permis, que faire ?": "533761e651ad"
   },
   "allocations": {
    "corps": "866b6e725801",
    "Combien touche-t-on à la naissance d'un enfant ?": "142d4576f3f6",
-   "Quel est le montant des allocations familiales ?": "a2c6881215fc"
+   "Quel est le montant des allocations familiales ?": "a2c6881215fc",
+   "Mon enfant a 18 ans, les allocations continuent-elles ?": "46516eb2f0ae"
   },
   "violences": {
    "corps": "c91e3299a1fd",

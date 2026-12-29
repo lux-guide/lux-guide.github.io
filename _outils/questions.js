@@ -595,6 +595,23 @@ var ATTENDU = {
   "mon fils peut-il aller à l'école ailleurs": "ecole",
   "salaire minimum 2027": "contrat_travail",
   "quel est un bon salaire": "cout_vie",
+  "Mon enfant a 18 ans, les allocations continuent-elles ?": "allocations",
+  "La police m'a retiré mon permis, que faire ?": "permis",
+  "mon fils a 18 ans, je touche encore les allocations": "allocations",
+  "mon permis a été retiré": "permis",
+  "je touche 4 200 brut": "impots_classes",
+  "12000 brut par mois": "impots_classes",
+  "salaire brut minimum 2027": "contrat_travail",
+  "mon mari me rejoint en mars": "titre_sejour",
+  "je peux plus rembourser mon prêt": "coup_dur",
+  "mon enfant a 18 ans, est-il encore assuré": "assurance_sante",
+  "combien de points sur mon permis": "permis",
+  "mon dentiste me demande 800 euros": "assurance_sante",
+  "je suis en arrêt depuis 2 mois que va-t-il se passer": "maladie",
+  "ma femme arrive du brésil le mois prochain": "titre_sejour",
+  "je gagne 3500 brut ça fait combien net": "impots_classes",
+  "je n'arrive plus à payer mon crédit": "coup_dur",
+  "j'ai reçu un bulletin d'impôt que je ne comprends pas": "declaration_impot",
   "Comment se faire des amis au Luxembourg ?": "langues",
   "Quelle banque choisir ?": "banque",
   "Accoucher au Luxembourg": "sante_pratique",
@@ -632,7 +649,7 @@ var ATTENDU = {
 };
 var w = { location: { hostname: "x" } }; w.window = w;
 var c = vm.createContext({ window: w, document: {}, localStorage: { getItem: function () { return null; } }, Promise: Promise, setTimeout: setTimeout, console: console });
-["app/carte_accueil.js", "app/fiches/vehicule.js", "app/kb.js", "app/chat.js"].forEach(function (f) {
+["app/bareme.js", "app/simulateur.js", "app/carte_accueil.js", "app/fiches/vehicule.js", "app/kb.js", "app/chat.js"].forEach(function (f) {
   vm.runInContext(fs.readFileSync(path.join(R, f), "utf8").replace(/^\ufeff/, ""), c);
 });
 var ratees = 0, qs = Object.keys(ATTENDU);

@@ -5,6 +5,13 @@
 "use strict";
 module.exports = {
   en: {
+    "Is dental care reimbursed?": ["The dentist wants 800 euros"],
+    "How much am I paid if I work on a Sunday?": ["My boss wants me to work on Sunday"],
+    "In a shared flat, do I have to pay if a flatmate stops paying?": ["My flatmate left without paying"],
+    "I can no longer pay my bills. Who can help me?": ["I can't pay my loan any more"],
+    "My child is turning 18, does child benefit continue?": ["My son is 18, do I still get child benefit"],
+    "How long can I stay on sick leave?": ["I have been sick for two months, what happens now"],
+    "The police took my driving licence, what can I do?": ["My driving licence was taken away, suspended"],
     "How do I register an imported car?": ["We bought a car in Germany, how do I register it"],
     "Are vaccines compulsory?": ["Are vaccines mandatory for school"],
     "Where can I train as a nurse in Luxembourg?": ["I want to become a nurse here"],
@@ -63,6 +70,10 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "O meu filho faz 18 anos, continuo a receber o abono?": ["O meu filho fez 18 anos, ainda recebo abono"],
+    "Como trazer a minha família para o Luxemburgo?": ["A minha mulher chega do Brasil no próximo mês"],
+    "O dentista é reembolsado?": ["O dentista pede 800 euros"],
+    "A polícia tirou-me a carta de condução, o que faço?": ["Fiquei sem carta de condução"],
     "Trouxe o carro do meu país, como o matriculo?": ["Comprei um carro na Alemanha, como faço"],
     "Como ponho um familiar sob tutela?": ["O meu pai tem Alzheimer ou demência, quem decide por ele"],
     "Os ramos da árvore do vizinho entram no meu terreno, o que faço?": ["A árvore do vizinho está no meu jardim"],
@@ -127,6 +138,9 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche"]
   },
   de: {
+    "Mein Kind wird 18. Bekomme ich weiter Kindergeld?": ["Mein Sohn ist 18, bekomme ich noch Kindergeld"],
+    "Wird der Zahnarzt erstattet?": ["Der Zahnarzt will 800 Euro von mir"],
+    "Die Polizei hat mir den Führerschein abgenommen. Was tun?": ["Mein Führerschein wurde entzogen, Fahrverbot"],
     "Was kostet es, mein Haus den Kindern zu schenken?": ["Ich will mein Haus den Kindern überschreiben"],
     "Wie bekomme ich eine Betreuung oder Vormundschaft für einen Angehörigen?": ["Mein Vater hat Demenz, wer entscheidet für ihn"],
     "Äste vom Baum des Nachbarn ragen zu mir. Was tun?": ["Der Baum vom Nachbarn hängt in meinen Garten"],
@@ -151,7 +165,7 @@ module.exports = {
     "Wie viel bekomme ich für Sonntagsarbeit?": ["Wie viel verdiene ich sonntags"],
     "Kann ich zwei Staatsangehörigkeiten haben?": ["Kann ich beide Pässe behalten", "Doppelte Staatsbürgerschaft, doppelter Pass"],
     "Ich habe nachts oder am Wochenende Zahnschmerzen. Wen rufe ich an?": ["Ich habe Zahnschmerzen"],
-    "Zahlt die Krankenkasse meine Brille?": ["Ich brauche eine Brille"],
+    "Zahlt die Krankenkasse meine Brille?": ["Werden Brillen bezahlt", "Ich brauche eine Brille"],
     "Ich wurde ohne Begründung entlassen. Ist das erlaubt?": ["Ich wurde ohne Grund entlassen"],
     "Mein Nachbar macht nachts Lärm. Was tun?": ["Mein Nachbar ist zu laut"],
     "Kann ich in Luxemburg arbeiten und in Frankreich, Belgien oder Deutschland wohnen?": ["Ich wohne in Deutschland und arbeite in Luxemburg"],
@@ -200,6 +214,9 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Mio figlio compie 18 anni, gli assegni continuano?": ["Mio figlio ha 18 anni, prendo ancora gli assegni"],
+    "Il dentista è rimborsato?": ["Il dentista chiede 800 euro"],
+    "La polizia mi ha ritirato la patente, che cosa faccio?": ["Mi hanno ritirato la patente"],
     "Come creo un'associazione?": ["Vogliamo fondare un'associazione"],
     "Come metto un familiare sotto tutela?": ["Mio padre ha la demenza, chi decide per lui"],
     "I rami dell'albero del vicino arrivano da me, che cosa faccio?": ["L'albero del vicino invade il mio giardino"],
@@ -219,7 +236,7 @@ module.exports = {
     "Posso avere la doppia cittadinanza?": ["Posso avere due passaporti"],
     "Posso subaffittare la casa o una stanza?": ["Posso subaffittare una stanza"],
     "Che cosa succede se la mia azienda fallisce?": ["La mia azienda è fallita"],
-    "Quanto mi pagano se lavoro la domenica?": ["Lavoro la domenica, quanto guadagno"],
+    "Quanto mi pagano se lavoro la domenica?": ["Il capo vuole che lavori la domenica", "Lavoro la domenica, quanto guadagno"],
     "Sono stato licenziato senza motivo scritto, è legale?": ["Mi hanno licenziato senza motivo"],
     "Posso lavorare in Lussemburgo e abitare in Francia, Belgio o Germania?": ["Abito in Francia e lavoro in Lussemburgo"],
     "Come trovo un medico o un pediatra?": ["Ho bisogno di un medico"],
@@ -259,12 +276,18 @@ module.exports = {
     "Il bambino è nato. Cosa faccio per prima cosa?": ["come registro il mio neonato", "registrare la nascita"],
     "Come si paga una multa dell'autovelox?": ["ho preso una multa"],
     "Il datore di lavoro non mi paga lo stipendio. Cosa faccio?": ["il capo non mi ha pagato lo stipendio", "non ho ricevuto lo stipendio"],
-    "Il proprietario non mi restituisce la cauzione. Cosa faccio?": ["come riavere la cauzione", "riprendere la cauzione"],
+    "Il proprietario non mi restituisce la cauzione. Cosa faccio?": ["Il proprietario non mi ridà la cauzione", "come riavere la cauzione", "riprendere la cauzione"],
     "Come far venire i miei genitori in Lussemburgo?": ["portare qui i miei genitori", "portare mia madre a vivere con me"],
     "Sono stato licenziato. Cosa faccio per prima cosa?": ["Mi hanno licenziato", "come mi iscrivo alla disoccupazione", "ho perso il lavoro"],
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido"]
   },
   es: {
+    "Ha fallecido un familiar: ¿qué hay que hacer?": ["Mi marido ha muerto"],
+    "¿Cómo traer a mi familia a Luxemburgo?": ["Mi mujer llega de Brasil el mes que viene"],
+    "¿Cuánto tiempo puedo estar de baja por enfermedad?": ["Llevo dos meses de baja"],
+    "El propietario no quiere hacer las reparaciones, ¿qué hago?": ["La calefacción no funciona"],
+    "¿Se reembolsa el dentista?": ["El dentista pide 800 euros"],
+    "La policía me ha retirado el carné de conducir, ¿qué hago?": ["Me han retirado el carné"],
     "¿Cómo creo una asociación?": ["Queremos montar una asociación"],
     "¿Cómo pongo a un familiar bajo tutela?": ["Mi padre tiene demencia, quién decide por él"],
     "¿Cómo trabajo en las instituciones europeas en Luxemburgo?": ["Quiero trabajar para la Unión Europea"],
@@ -280,7 +303,7 @@ module.exports = {
     "¿Cuánto es el salario mínimo en Luxemburgo?": ["Cuánto es el salario mínimo"],
     "¿Puedo pedir pasar a tiempo parcial?": ["Quiero trabajar media jornada"],
     "¿Qué pasa si mi empresa quiebra?": ["Mi empresa ha quebrado"],
-    "¿Cuánto me pagan si trabajo el domingo?": ["Trabajo el domingo, cuánto gano"],
+    "¿Cuánto me pagan si trabajo el domingo?": ["Mi jefe quiere que trabaje el domingo", "Trabajo el domingo, cuánto gano"],
     "¿Puedo tener doble nacionalidad?": ["Puedo tener dos nacionalidades"],
     "Me duelen las muelas de noche o el fin de semana, ¿a quién llamo?": ["Me duele una muela"],
     "¿Me reembolsan las gafas?": ["Necesito gafas"],
