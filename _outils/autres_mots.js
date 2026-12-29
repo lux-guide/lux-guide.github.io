@@ -5,6 +5,7 @@
 "use strict";
 module.exports = {
   en: {
+    "My insurer refuses to pay, what can I do?": ["My insurance won't pay for the damage", "My insurer rejected my claim", "Insurance claim denied"], "I have had cancer, can I insure my home loan?": ["I had cancer, can I get a mortgage? Right to be forgotten"],
     "Which life insurance should I choose in Luxembourg?": ["which life insurance is best here"],
     "Can I lend money to the Luxembourg State?": ["buy the housing bond", "invest in government bonds", "where to invest my savings"],
     "I am treated badly at work because of my origin. What can I do?": ["there is racism at my job", "my boss is racist"],
@@ -35,6 +36,7 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "O meu seguro recusa pagar, o que posso fazer?": ["O seguro não quer pagar os estragos", "A seguradora recusou a minha participação"],
     "Que seguro de vida escolher no Luxemburgo?": ["qual é o melhor seguro de vida aqui"],
     "Posso emprestar dinheiro ao Estado luxemburguês?": ["comprar obrigações do estado", "onde investir as minhas poupanças"],
     "Tratam-me mal no trabalho por causa da minha origem. O que faço?": ["sofro racismo no trabalho", "o meu chefe é racista"],
@@ -59,6 +61,7 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche"]
   },
   de: {
+    "Meine Versicherung will nicht zahlen, was kann ich tun?": ["Meine Versicherung zahlt den Schaden nicht", "Der Versicherer lehnt ab"], "Darf die Bank mir ihre Kreditversicherung vorschreiben?": ["Muss ich die Versicherung der Bank nehmen?"],
     "Welche Lebensversicherung soll ich in Luxemburg wählen?": ["welche Lebensversicherung ist die beste"],
     "Kann ich dem luxemburgischen Staat Geld leihen?": ["Staatsanleihen kaufen", "Housing Bond kaufen", "wo lege ich mein Erspartes an"],
     "Ich werde bei der Arbeit wegen meiner Herkunft schlecht behandelt. Was kann ich tun?": ["ich erlebe Rassismus bei der Arbeit", "mein Chef ist rassistisch"],
@@ -91,6 +94,7 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "La mia assicurazione si rifiuta di pagare, che cosa posso fare?": ["L'assicurazione non vuole pagare i danni"], "La banca può impormi la sua assicurazione sul mutuo?": ["La banca mi obbliga a prendere la sua assicurazione"],
     "Quale assicurazione sulla vita scegliere in Lussemburgo?": ["quale assicurazione sulla vita mi conviene"],
     "Posso prestare soldi allo Stato lussemburghese?": ["comprare obbligazioni di stato", "come investire i miei risparmi"],
     "Al lavoro mi trattano male per la mia origine. Cosa faccio?": ["subisco razzismo al lavoro", "il mio capo è razzista"],
@@ -117,6 +121,7 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido"]
   },
   es: {
+    "Mi seguro se niega a pagar, ¿qué puedo hacer?": ["El seguro no quiere pagar los daños", "La aseguradora rechaza mi reclamación"],
     "¿Qué seguro de vida elegir en Luxemburgo?": ["cuál es el mejor seguro de vida aquí"],
     "¿Puedo prestar dinero al Estado luxemburgués?": ["comprar bonos del estado", "dónde invertir mis ahorros"],
     "Me tratan mal en el trabajo por mi origen. ¿Qué hago?": ["sufro racismo en el trabajo", "mi jefe es racista"],

@@ -218,6 +218,19 @@
   "fiche": "declaration_impot"
  },
  {
+  "id": "droit-oubli-2026",
+  "date": "2026-11-20",
+  "theme": "Logement",
+  "titre": "Prêt immobilier après un cancer : 5 ans au lieu de 10",
+  "resume": "Depuis le 20 novembre 2026, un cancer soigné depuis plus de 5 ans, sans rechute, n'a plus à être déclaré à l'assurance de votre prêt. Avant, un accord entre l'État et les assureurs prévoyait 10 ans.",
+  "change": "Le prêt doit être pour la résidence principale, avec une garantie décès de 1 000 000 euros au plus. L'assurance doit finir avant vos 70 ans.",
+  "source": [
+   "Loi du 18 novembre 2026",
+   "https://legilux.public.lu/eli/etat/leg/loi/2026/11/18/a556/jo"
+  ],
+  "fiche": "achat"
+ },
+ {
   "id": "pneus-hiver",
   "date": "2026-11-13",
   "theme": "Transports",

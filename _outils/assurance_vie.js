@@ -57,7 +57,7 @@ module.exports = {
         ["50 ans et plus", "", "", ["15 600 €", "3 120 €"]]
       ],
       apres: ["Cela vaut pour votre résidence principale. Si vous payez chaque année, la limite est de 672 € par personne du ménage, avec vos autres assurances.",
-        "Demandez à votre banque si elle accepte un autre assureur que le sien, puis comparez les prix. Après un cancer, demandez aussi le « droit à l'oubli » : une convention facilite l'accès à cette assurance.",
+        "Votre banque doit accepter un autre assureur que le sien si les garanties sont équivalentes : comparez les prix. Après un cancer, vous n'avez plus à le déclarer si le traitement est fini depuis plus de 5 ans, sans rechute. C'est le « droit à l'oubli », dans la loi depuis novembre 2026, pour une résidence principale et sous conditions.",
         "Les pages : {pages}."] }
   ],
   // Les pages des quatre assureurs sur le solde restant dû, posées à la place de {pages}.
@@ -65,6 +65,7 @@ module.exports = {
   demander: ["Combien de frais à l'entrée, puis chaque année ? Demandez le total en euros sur 10 ans.", "Quel taux est garanti, et pendant combien de temps ?", "Que se passe-t-il si j'arrête de payer ?", "Que se passe-t-il si je quitte le Luxembourg ?", "Combien êtes-vous payé si je signe ?"],
   frontaliers: "Vous habitez en France, en Belgique ou en Allemagne ? Vous pouvez déduire si vous demandez à être imposé comme un résident. À la sortie, c'est en principe votre pays qui impose.",
   sources: [
+    ["Loi du 18 novembre 2026, assurance de prêt et droit à l'oubli", "https://legilux.public.lu/eli/etat/leg/loi/2026/11/18/a556/jo"],
     ["Impôts, prévoyance-vieillesse", "https://impotsdirects.public.lu/fr/az/p/prevoyance_vieillesse.html"],
     ["Impôts, primes d'assurance déductibles", "https://impotsdirects.public.lu/fr/az/c/cotis_prim.html"],
     ["Loi de l'impôt sur le revenu, articles 111 et 115", "https://impotsdirects.public.lu/dam-assets/fr/legislation/LIR/texte-coordonn-en-vigueur-au-1er-janvier-2025.pdf"],

@@ -207,7 +207,9 @@
    "Quels frais s'ajoutent au prix d'achat d'un logement ?": "e824bd9d6d2b",
    "J'ai signé un compromis de vente, puis-je changer d'avis ?": "4cfb2859c9ce",
    "Existe-t-il une prime de l'État pour acheter son logement ?": "d21f5bd41dba",
-   "Acheter un logement à deux sans être mariés, à quoi faire attention ?": "eee0763d1109"
+   "Acheter un logement à deux sans être mariés, à quoi faire attention ?": "eee0763d1109",
+   "La banque peut-elle m'imposer son assurance de prêt ?": "4e8df635f6fb",
+   "J'ai eu un cancer, puis-je assurer mon prêt immobilier ?": "91c8b08eee5f"
   },
   "vehicule": {
    "corps": "f6cb06fe922b",
@@ -303,7 +305,8 @@
    "corps": "0589257af641",
    "Je ne suis pas d'accord avec une décision de l'administration, que faire ?": "389fa808ae19",
    "Vers qui se tourner en cas de litige avec un professionnel ?": "f06b5837f607",
-   "Mon vol est annulé ou en retard, à quoi ai-je droit ?": "41f8ff23dd30"
+   "Mon vol est annulé ou en retard, à quoi ai-je droit ?": "41f8ff23dd30",
+   "Mon assurance refuse de me payer, que faire ?": "735a765ee6f8"
   },
   "assurance_habitation": {
    "corps": "911fb5251bc3",
@@ -592,7 +595,9 @@
    "Quels frais s'ajoutent au prix d'achat d'un logement ?": "e824bd9d6d2b",
    "J'ai signé un compromis de vente, puis-je changer d'avis ?": "4cfb2859c9ce",
    "Quel impôt quand je vends ma maison ou mon appartement ?": "32d43c12ad7e",
-   "Puis-je rembourser mon prêt immobilier plus tôt ?": "6585c14fa075"
+   "Puis-je rembourser mon prêt immobilier plus tôt ?": "6585c14fa075",
+   "La banque peut-elle m'imposer son assurance de prêt ?": "4e8df635f6fb",
+   "J'ai eu un cancer, puis-je assurer mon prêt immobilier ?": "91c8b08eee5f"
   },
   "vehicule": {
    "corps": "f6cb06fe922b",
@@ -689,7 +694,8 @@
    "corps": "0589257af641",
    "Je ne suis pas d'accord avec une décision de l'administration, que faire ?": "389fa808ae19",
    "Vers qui se tourner en cas de litige avec un professionnel ?": "f06b5837f607",
-   "Mon vol est annulé ou en retard, à quoi ai-je droit ?": "41f8ff23dd30"
+   "Mon vol est annulé ou en retard, à quoi ai-je droit ?": "41f8ff23dd30",
+   "Mon assurance refuse de me payer, que faire ?": "735a765ee6f8"
   },
   "assurance_habitation": {
    "corps": "911fb5251bc3",
@@ -973,7 +979,9 @@
    "Quels frais s'ajoutent au prix d'achat d'un logement ?": "e824bd9d6d2b",
    "J'ai signé un compromis de vente, puis-je changer d'avis ?": "4cfb2859c9ce",
    "Existe-t-il une prime de l'État pour acheter son logement ?": "d21f5bd41dba",
-   "Quel impôt quand je vends ma maison ou mon appartement ?": "32d43c12ad7e"
+   "Quel impôt quand je vends ma maison ou mon appartement ?": "32d43c12ad7e",
+   "La banque peut-elle m'imposer son assurance de prêt ?": "4e8df635f6fb",
+   "J'ai eu un cancer, puis-je assurer mon prêt immobilier ?": "91c8b08eee5f"
   },
   "vehicule": {
    "corps": "f6cb06fe922b",
@@ -1069,7 +1077,8 @@
    "corps": "0589257af641",
    "Je ne suis pas d'accord avec une décision de l'administration, que faire ?": "389fa808ae19",
    "Vers qui se tourner en cas de litige avec un professionnel ?": "f06b5837f607",
-   "Mon vol est annulé ou en retard, à quoi ai-je droit ?": "41f8ff23dd30"
+   "Mon vol est annulé ou en retard, à quoi ai-je droit ?": "41f8ff23dd30",
+   "Mon assurance refuse de me payer, que faire ?": "735a765ee6f8"
   },
   "assurance_habitation": {
    "corps": "911fb5251bc3",
@@ -1394,7 +1403,9 @@
    "Quels frais s'ajoutent au prix d'achat d'un logement ?": "e824bd9d6d2b",
    "J'ai signé un compromis de vente, puis-je changer d'avis ?": "4cfb2859c9ce",
    "Existe-t-il une prime de l'État pour acheter son logement ?": "d21f5bd41dba",
-   "Acheter un logement à deux sans être mariés, à quoi faire attention ?": "eee0763d1109"
+   "Acheter un logement à deux sans être mariés, à quoi faire attention ?": "eee0763d1109",
+   "La banque peut-elle m'imposer son assurance de prêt ?": "4e8df635f6fb",
+   "J'ai eu un cancer, puis-je assurer mon prêt immobilier ?": "91c8b08eee5f"
   },
   "telecom": {
    "corps": "ac4d81bd6a3a",
@@ -1466,7 +1477,8 @@
    "corps": "0589257af641",
    "Je ne suis pas d'accord avec une décision de l'administration, que faire ?": "389fa808ae19",
    "Vers qui se tourner en cas de litige avec un professionnel ?": "f06b5837f607",
-   "Mon vol est annulé ou en retard, à quoi ai-je droit ?": "41f8ff23dd30"
+   "Mon vol est annulé ou en retard, à quoi ai-je droit ?": "41f8ff23dd30",
+   "Mon assurance refuse de me payer, que faire ?": "735a765ee6f8"
   },
   "assurance_habitation": {
    "corps": "911fb5251bc3",
@@ -1555,5 +1567,5 @@
  "echeances": "5cf3c2fd49ba",
  "loyer": "f63cbe5d7a0f",
  "frontaliers": "0dd919137f23",
- "vie": "dd7848f58d29"
+ "vie": "8e2ba839c2e4"
 }

@@ -8,6 +8,7 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "can my bank force me to take their mortgage insurance": "achat", "I had cancer can I get a mortgage": "achat", "my insurance won't pay for the damage": "reclamation", "my insurer rejected my claim": "reclamation",
     "which life insurance is best here": "deductions|vie", "I want to compare life insurance before I sign": "vie|deductions",
     "how can I buy the housing bond": "banque", "how to invest in government bonds here": "banque",
     "there is racism at my job": "probleme_travail", "a bailiff came to my door": "coup_dur", "I got a letter from the court about a debt": "coup_dur", "can my son do my paperwork online for me": "luxtrust",
@@ -29,6 +30,7 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "o banco obriga-me a fazer o seguro dele": "achat", "tive cancro posso pedir um crédito à habitação": "achat", "o meu seguro não quer pagar os estragos": "reclamation",
     "qual é o melhor seguro de vida aqui": "deductions|vie", "quero comparar os seguros de vida": "vie|deductions",
     "quero comprar obrigações do estado": "banque", "onde investir as minhas poupanças": "banque",
     "sofro racismo no trabalho": "probleme_travail", "veio um oficial de justiça a minha casa": "coup_dur", "recebi uma carta do tribunal por uma dívida": "coup_dur", "o meu filho pode tratar dos meus papéis": "luxtrust",
@@ -49,6 +51,7 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "muss ich die Versicherung der Bank nehmen": "achat", "ich hatte Krebs, bekomme ich einen Kredit für ein Haus": "achat", "meine Versicherung zahlt den Schaden nicht": "reclamation",
     "welche Lebensversicherung ist die beste": "deductions|vie", "ich möchte Lebensversicherungen vergleichen": "vie|deductions",
     "ich möchte Staatsanleihen kaufen": "banque", "wie kaufe ich den Housing Bond": "banque",
     "ich erlebe Rassismus bei der Arbeit": "probleme_travail", "der Gerichtsvollzieher war da": "coup_dur", "ich habe einen Zahlungsbefehl bekommen": "coup_dur", "kann mein Sohn meine Anträge für mich machen": "luxtrust",
@@ -69,6 +72,7 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "la banca mi obbliga a prendere la sua assicurazione per il mutuo, può farlo?": "achat", "ho avuto un tumore, posso chiedere un mutuo?": "achat", "la mia assicurazione non vuole pagare i danni": "reclamation",
     "quale assicurazione sulla vita mi conviene di più": "deductions|vie", "mi può aiutare a confrontare le assicurazioni sulla vita?": "vie|deductions",
     "voglio comprare obbligazioni di stato": "banque", "come investire i miei risparmi": "banque",
     "subisco razzismo al lavoro": "probleme_travail", "è venuto un ufficiale giudiziario a casa mia": "coup_dur", "ho ricevuto una lettera del tribunale per un debito": "coup_dur", "mio figlio può fare le pratiche per me": "luxtrust",
@@ -89,6 +93,7 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "el banco me obliga a contratar su seguro": "achat", "he tenido cáncer, ¿puedo pedir una hipoteca?": "achat", "el seguro no quiere pagar los daños de mi casa": "reclamation",
     "cuál es el mejor seguro de vida aquí": "deductions|vie", "quiero comparar los seguros de vida": "vie|deductions",
     "quiero comprar bonos del estado": "banque", "dónde invertir mis ahorros": "banque",
     "sufro racismo en el trabajo": "probleme_travail", "ha venido un agente judicial a mi casa": "coup_dur", "he recibido una carta del juzgado por una deuda": "coup_dur", "mi hijo puede hacer mis trámites": "luxtrust",
