@@ -909,8 +909,8 @@
        ["Vous récupérez entre " + T.prevoyance.sortieMin + " et " + T.prevoyance.sortieMax + " ans",
         "À condition que le contrat ait duré au moins " + T.prevoyance.dureeMinimaleAns + " ans : " +
         "souscrire à 55 ans, c'est donc sortir à 65 et non à " + T.prevoyance.sortieMin + ". " +
-        "En capital, en rente viagère, ou les deux. Le capital est imposé à la moitié du taux " +
-        "global, la rente sur la moitié de son montant."]].forEach(function (e) {
+        "En capital, en retraits annuels, en rente viagère, ou en combinant. Le capital et les " +
+        "retraits sont imposés à la moitié du taux global, la rente sur la moitié de son montant."]].forEach(function (e) {
         var li = el("li");
         var b = el("span", "etape-ic");
         b.appendChild(icone(ICO_ETAPE[ol.children.length]));
@@ -932,8 +932,8 @@
         "La souscription n'est plus possible ensuite, et le contrat doit durer au moins " +
         T.prevoyance.dureeMinimaleAns + " ans."],
        ["Imposé au Luxembourg",
-        "C'est le lieu d'imposition qui décide, pas le lieu d'habitation. Un frontalier imposé " +
-        "au Luxembourg y a droit, un résident imposé ailleurs n'y a pas droit."],
+        "C'est le lieu d'imposition qui décide, pas le lieu d'habitation. Un frontalier y a droit " +
+        "s'il demande à être imposé comme un résident."],
        ["Une épargne de long terme",
         "Récupérable entre " + T.prevoyance.sortieMin + " et " + T.prevoyance.sortieMax + " ans. " +
         "Sortir avant reste possible, mais la somme est alors imposée au tarif normal et " +

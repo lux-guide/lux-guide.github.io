@@ -135,11 +135,11 @@ window.QUESTIONS = (function () {
       question: "Un frontalier y a-t-il droit ?",
       variantes: ["frontalier", "frontaliere", "france", "belgique", "allemagne", "j'habite",
                   "je vis a l'etranger", "resident", "residence", "non resident", "j'habite pas au luxembourg"],
-      reponse: "Oui, si vous êtes imposé au Luxembourg. C'est le lieu d'imposition qui décide, pas " +
-        "le lieu d'habitation. Un frontalier imposé au Luxembourg y a droit ; un résident imposé " +
-        "ailleurs n'y a pas droit.",
-      reserve: "Un frontalier non résident doit remplir les conditions d'assimilation au résident " +
-        "pour faire valoir cette dépense spéciale. Le point se vérifie auprès de l'administration.",
+      reponse: "Oui, à une condition : demander à être imposé comme un résident, ce que " +
+        "l'administration appelle l'assimilation. Travailler au Luxembourg et y payer l'impôt " +
+        "sur son salaire ne suffit pas.",
+      reserve: "L'assimilation a ses propres conditions et tient compte de tous vos revenus, y " +
+        "compris à l'étranger. Vérifiez qu'elle vous est favorable avant de signer un contrat.",
       sources: [ACD, GUI],
       voisines: ["qui-a-droit", "declarer"]
     },
@@ -201,8 +201,9 @@ window.QUESTIONS = (function () {
       question: "Sous quelle forme l'épargne est-elle versée ?",
       variantes: ["forme", "capital", "rente", "viagere", "comment je recupere", "mensualite",
                   "en une fois"],
-      reponse: "En capital, en rente viagère, ou en combinant les deux. Le capital est imposé à la " +
-        "moitié du taux global, la rente viagère sur la moitié de son montant.",
+      reponse: "En capital, en retraits une fois par an, en rente viagère, ou en combinant les trois. " +
+        "Le capital et les retraits annuels sont imposés à la moitié du taux global, la rente " +
+        "viagère sur la moitié de son montant.",
       reserve: "L'imposition dépend de votre situation à la sortie, pas de celle d'aujourd'hui.",
       sources: [ACD],
       voisines: ["quand-recuperer", "impot-sortie"]
@@ -366,7 +367,8 @@ window.QUESTIONS = (function () {
         "taux moyen dépend de l'ensemble de vos revenus de l'année. Récupérer une grosse somme " +
         "d'un coup fait monter ce taux ; la récupérer par morceaux, sur des années où les autres " +
         "revenus sont plus faibles, le fait moins monter.",
-      reserve: "Cela suppose d'avoir plusieurs contrats, puisqu'un contrat se dénoue en une fois. " +
+      reserve: "Depuis 2022, la loi permet les retraits annuels dans un même contrat ; plusieurs " +
+        "contrats le permettent aussi. Vérifiez ce que prévoit le vôtre. " +
         "Le calcul exact dépend de vos revenus de chaque année.",
       sources: [ACD],
       voisines: ["un-seul-contrat", "impot-sortie"]
