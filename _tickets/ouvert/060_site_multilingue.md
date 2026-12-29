@@ -12,13 +12,14 @@ vivent au Luxembourg au 1er janvier 2026 (STATEC).
 ressortissants hors Union, n'y est pas). Restent energie, cout_vie et changements_2027 : à traduire après la réécriture de janvier
 (ticket 037), pas avant, sinon le travail est à refaire. Menu des langues sur toutes les pages, liens hreflang entre
 toutes les versions. Le guide répond dans la langue de la question
-(app/langues.js), sur l'accueil et en haut du sommaire de chaque langue. L'accueil, les outils et la page
+(app/langues.js), sur l'accueil et en haut du sommaire de chaque langue. L'accueil, les autres outils et la page
 des questions sont en français seulement.
 
 1. Portugais d'abord, puis anglais, italien et allemand :
    handicap, langues, vote, énergie, coût de la vie, puis les autres
 2. Fait le 29-12-2026 : le guide répond dans la langue de la question.
-3. Traduire l'accueil et les outils les plus utiles (salaire net, trouver sa commune).
+3. Traduire l'accueil et les outils les plus utiles. Fait le 29-12-2026 : du brut au net, avec un calcul, et les loyers
+   et trajets des cent communes (`_outils/outils_langues.js`). Restent « trouver ma commune » et les questions fréquentes.
 4. Ensuite, l'espagnol et d'autres langues, d'après la population. Chiffre espagnol à lire chez STATEC.
 5. Faire relire chaque langue par une personne qui la parle.
 

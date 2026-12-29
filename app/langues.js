@@ -17,7 +17,7 @@
   };
   // Des mots courants, qui disent la langue mais comptent aussi pour le sujet.
   var SIGNES = {
-    en: "was stolen lost bike phone bill wrong work job home house flat rent landlord pay tax school child children husband wife money car doctor help find open register holiday salary boss neighbour",
+    en: "salary salaries calculator earn was stolen lost bike phone bill wrong work job home house flat rent landlord pay tax school child children husband wife money car doctor help find open register holiday salary boss neighbour",
     pt: "pagar divorcio divorciar morreu mae pai bolsa estudo estudar casar consigo perdi emprego trabalho casa renda senhorio carro filho filha filhos marido mulher dinheiro escola imposto impostos medico autocarro comboio custa carta creche ajuda ferias receber vizinho patrao noite demito demitir faz",
     de: "wurde gestohlen verloren fahrrad braucht pflege vater mutter arbeit wohnung miete vermieter zahlen geld kind kinder schule steuer steuern auto arzt hilfe krank urlaub mann frau kostet kostenlos schwanger nachbar chef lohn rente",
     it: "pagare divorzio divorziare morto morta padre madre borsa studio studiare sposarsi riesco lavoro casa affitto proprietario soldi figlio figlia figli scuola tasse auto medico aiuto marito moglie costa andare diritto assegni ferie gratuito patente pensione vicino notte capo stipendio"
@@ -64,7 +64,8 @@
     de: [/\b(nicht|kein geld)\b.*\b(be)?zahlen\b/, " schulden "], it: [/\bnon (riesco|posso) (piu )?(a )?pagare\b/, " debiti "] };
   function racines(l, t) {
     var brut = mots(t).join(" "); if (PHRASES[l][0].test(brut)) t += PHRASES[l][1];
-    return mots(t).filter(function (m) { return m.length > 1 && !LISTES[l][m]; }).map(function (m) {
+    // Un montant (« 5000 brut ») ne dit pas le sujet, et aucun texte ne porte le même.
+    return mots(t).filter(function (m) { return m.length > 1 && !LISTES[l][m] && !/^\d{4,}$/.test(m); }).map(function (m) {
       if (m.length < 4) return m;
       var r = m.replace(FINS[l], "");
       return r.length > 2 ? r : m;

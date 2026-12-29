@@ -12,7 +12,7 @@ module.exports = {
     locale: "en_GB", marque: ["Living", "in Luxembourg"], toutes: "All guides", accueilAria: "Living in Luxembourg, all guides in English", menu: "Main", choix: "Language", fil: "Breadcrumb",
     mois: ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"], date: function (j, m, a) { return j + " " + m + " " + a; }, lue: "read on",
     demande: ["Ask your question", "For example: how do I register my car?", "Ask"],
-    questions: ["Common question", "Common questions"], cle: "Key points", sources: "Official sources", suite: "Read next", outils: "Useful tools, in French",
+    questions: ["Common question", "Common questions"], cle: "Key points", sources: "Official sources", suite: "Read next", outils: "Useful tools",
     resume: "This page is our summary in English. The official pages are in another language, shown after each link: they alone are authoritative.",
     source: { fr: "in French", de: "in German", en: "in English" },
     pied: "Independent guide, not linked to the Luxembourg State. Only the official pages cited as sources are authoritative.", piedToutes: "All guides in English",
@@ -20,14 +20,14 @@ module.exports = {
       titre: function (n) { return "Moving to Luxembourg: " + n + " practical guides in English"; },
       desc: function (n) { return "Registering with your commune, renting a home, tax classes, schools, driving licence, car, healthcare: " + n + " practical guides to Luxembourg, each with its official sources."; },
       chapo: function (n) { return n + " practical guides: what to do, in what order, by when. Each one cites its official sources."; },
-      outils: "Useful tools", outilsChapo: "The rest of the site is in French, but these tools are mostly figures and maps." },
+      outils: "Useful tools", outilsChapo: "The first two are in English. The others open the French site, but they are mostly figures and maps." },
     liens: [["Gross to net salary", "Monthly take-home pay from €3,000 to €12,000 gross, by tax class"], ["Rents and travel times", "All one hundred communes in one table you can sort"], ["Find my commune", "Your budget, your workplace, what matters to you: the communes ranked"], ["Maps", "Rents, prices, schools and population, commune by commune"]]
   },
   pt: {
     locale: "pt_PT", marque: ["Viver", "no Luxemburgo"], toutes: "Todos os guias", accueilAria: "Viver no Luxemburgo, todos os guias em português", menu: "Principal", choix: "Idioma", fil: "Localização",
     mois: ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"], date: function (j, m, a) { return j + " de " + m + " de " + a; }, lue: "lida em",
     demande: ["Faça a sua pergunta", "Por exemplo: como matriculo o meu carro?", "Perguntar"],
-    questions: ["Pergunta frequente", "Perguntas frequentes"], cle: "O essencial", sources: "Fontes oficiais", suite: "Ler a seguir", outils: "Ferramentas úteis, em francês",
+    questions: ["Pergunta frequente", "Perguntas frequentes"], cle: "O essencial", sources: "Fontes oficiais", suite: "Ler a seguir", outils: "Ferramentas úteis",
     resume: "Esta página é o nosso resumo em português. As páginas oficiais estão noutra língua, indicada depois de cada ligação: só elas fazem fé.",
     source: { fr: "em francês", de: "em alemão", en: "em inglês" },
     pied: "Guia independente, sem ligação ao Estado luxemburguês. Só as páginas oficiais citadas como fontes fazem fé.", piedToutes: "Todos os guias em português",
@@ -35,14 +35,14 @@ module.exports = {
       titre: function (n) { return "Viver no Luxemburgo: " + n + " guias práticos em português"; },
       desc: function (n) { return "Declarar a chegada, segurança social, procurar casa, ajuda em caso de dificuldades: " + n + " guias práticos em português, com as fontes oficiais do Luxemburgo."; },
       chapo: function (n) { return n + " guias práticos: o que fazer, por que ordem e até quando. Cada um resume em português páginas oficiais escritas noutra língua e indica a ligação."; },
-      outils: "Ferramentas úteis", outilsChapo: "O resto do site está em francês, mas estas ferramentas são sobretudo números e mapas." },
-    liens: [["Do salário bruto ao líquido", "O que recebe por mês, de 3 000 a 12 000 € brutos, por classe de imposto"], ["Rendas e tempos de viagem", "Os cem municípios num quadro que pode ordenar"], ["Encontrar o meu município", "O seu orçamento, o seu trabalho, o que conta para si: os municípios classificados"], ["Mapas", "Rendas, preços, escolas e população, município a município"]]
+      outils: "Ferramentas úteis", outilsChapo: "As duas primeiras estão em português. As outras abrem o site em francês, mas são sobretudo números e mapas." },
+    liens: [["Do salário bruto ao líquido", "O que recebe por mês, de 3 000 a 12 000 € brutos, por classe de imposto"], ["Rendas e tempos de viagem", "As cem comunas num quadro que pode ordenar"], ["Encontrar a minha comuna", "O seu orçamento, o seu trabalho, o que conta para si: as comunas classificadas"], ["Mapas", "Rendas, preços, escolas e população, comuna a comuna"]]
   },
   de: {
     locale: "de_DE", marque: ["Leben", "in Luxemburg"], toutes: "Alle Ratgeber", accueilAria: "Leben in Luxemburg, alle Ratgeber auf Deutsch", menu: "Hauptmenü", choix: "Sprache", fil: "Brotkrümelnavigation",
     mois: ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"], date: function (j, m, a) { return j + ". " + m + " " + a; }, lue: "gelesen am",
     demande: ["Stellen Sie Ihre Frage", "Zum Beispiel: Wie melde ich mein Auto an?", "Fragen"],
-    questions: ["Häufige Frage", "Häufige Fragen"], cle: "Das Wichtigste", sources: "Offizielle Quellen", suite: "Weiterlesen", outils: "Nützliche Werkzeuge, auf Französisch",
+    questions: ["Häufige Frage", "Häufige Fragen"], cle: "Das Wichtigste", sources: "Offizielle Quellen", suite: "Weiterlesen", outils: "Nützliche Werkzeuge",
     resume: "Diese Seite ist unsere Zusammenfassung auf Deutsch. Die Sprache der offiziellen Seiten steht hinter jedem Link. Verbindlich sind nur die offiziellen Seiten.",
     source: { fr: "auf Französisch", de: "auf Deutsch", en: "auf Englisch" },
     pied: "Unabhängiger Ratgeber, ohne Verbindung zum luxemburgischen Staat. Verbindlich sind nur die als Quellen genannten offiziellen Seiten.", piedToutes: "Alle Ratgeber auf Deutsch",
@@ -50,14 +50,14 @@ module.exports = {
       titre: function (n) { return "Leben in Luxemburg: " + n + " praktische Ratgeber auf Deutsch"; },
       desc: function (n) { return "Anmeldung bei der Gemeinde, Sozialversicherung, Wohnungssuche, Hilfe in schwierigen Lagen: " + n + " praktische Ratgeber auf Deutsch, mit offiziellen Quellen aus Luxemburg."; },
       chapo: function (n) { return n + " praktische Ratgeber: was zu tun ist, in welcher Reihenfolge und bis wann. Jeder fasst offizielle Seiten auf Deutsch zusammen und verlinkt sie."; },
-      outils: "Nützliche Werkzeuge", outilsChapo: "Der Rest der Website ist auf Französisch, aber diese Werkzeuge bestehen vor allem aus Zahlen und Karten." },
+      outils: "Nützliche Werkzeuge", outilsChapo: "Die ersten zwei sind auf Deutsch. Die anderen öffnen die französische Website, bestehen aber vor allem aus Zahlen und Karten." },
     liens: [["Vom Brutto zum Netto", "Was monatlich bleibt, von 3.000 bis 12.000 € brutto, nach Steuerklasse"], ["Mieten und Fahrzeiten", "Alle hundert Gemeinden in einer sortierbaren Tabelle"], ["Meine Gemeinde finden", "Ihr Budget, Ihr Arbeitsort, was Ihnen wichtig ist: die Gemeinden als Rangliste"], ["Karten", "Mieten, Preise, Schulen und Bevölkerung, Gemeinde für Gemeinde"]]
   },
   it: {
     locale: "it_IT", marque: ["Vivere", "in Lussemburgo"], toutes: "Tutte le guide", accueilAria: "Vivere in Lussemburgo, tutte le guide in italiano", menu: "Principale", choix: "Lingua", fil: "Percorso",
     mois: ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre"], date: function (j, m, a) { return j + " " + m + " " + a; }, lue: "letta il",
     demande: ["Faccia la Sua domanda", "Per esempio: come immatricolo la mia auto?", "Chiedere"],
-    questions: ["Domanda frequente", "Domande frequenti"], cle: "In breve", sources: "Fonti ufficiali", suite: "Da leggere dopo", outils: "Strumenti utili, in francese",
+    questions: ["Domanda frequente", "Domande frequenti"], cle: "In breve", sources: "Fonti ufficiali", suite: "Da leggere dopo", outils: "Strumenti utili",
     resume: "Questa pagina è il nostro riassunto in italiano. Le pagine ufficiali sono in un'altra lingua, indicata dopo ogni link: solo quelle fanno fede.",
     source: { fr: "in francese", de: "in tedesco", en: "in inglese" },
     pied: "Guida indipendente, senza legami con lo Stato lussemburghese. Fanno fede solo le pagine ufficiali citate come fonti.", piedToutes: "Tutte le guide in italiano",
@@ -65,7 +65,7 @@ module.exports = {
       titre: function (n) { return "Vivere in Lussemburgo: " + n + " guide pratiche in italiano"; },
       desc: function (n) { return "Dichiarare l'arrivo, previdenza sociale, cercare casa, aiuti in caso di difficoltà: " + n + " guide pratiche in italiano, con le fonti ufficiali del Lussemburgo."; },
       chapo: function (n) { return n + " guide pratiche: cosa fare, in che ordine ed entro quando. Ognuna riassume in italiano pagine ufficiali scritte in un'altra lingua e ne indica il link."; },
-      outils: "Strumenti utili", outilsChapo: "Il resto del sito è in francese, ma questi strumenti sono soprattutto numeri e mappe." },
+      outils: "Strumenti utili", outilsChapo: "I primi due sono in italiano. Gli altri aprono il sito in francese, ma sono soprattutto numeri e mappe." },
     liens: [["Dal lordo al netto", "Quanto resta al mese, da 3.000 a 12.000 € lordi, per classe d'imposta"], ["Affitti e tempi di viaggio", "I cento comuni in una tabella ordinabile"], ["Trovare il mio comune", "Il budget, il lavoro, ciò che conta per Lei: i comuni in classifica"], ["Mappe", "Affitti, prezzi, scuole e popolazione, comune per comune"]]
   }
 };

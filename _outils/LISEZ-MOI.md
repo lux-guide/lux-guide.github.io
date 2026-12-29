@@ -15,6 +15,12 @@ matin, tout ce qui attend part ensemble dans `main`, ce qui publie le site.
 
 Personne n'envoie directement dans `main`.
 
+## Les deux tableaux dans les autres langues
+
+`_outils/outils_langues.js` ne contient que des mots : les chiffres viennent du simulateur et des données, comme sur les pages
+françaises. Quand la réserve du simulateur change (`nonPublie` dans `app/simulateur.js`), `pages.js` s'arrête : relire la phrase
+dans chaque langue, puis recopier la nouvelle valeur de `RESERVE`. Si elle devient vide, la phrase disparaît d'elle-même.
+
 ## Après toute modification d'une fiche ou d'une version
 
     node _outils/pages.js
