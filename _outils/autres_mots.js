@@ -5,6 +5,8 @@
 "use strict";
 module.exports = {
   en: {
+    "How much does a summer job pay?": ["Can my 16 year old son or daughter work"],
+    "Can we buy a home together without being married?": ["Buy a house with my boyfriend, not married"],
     "As an adult, can I go back to school or get my diploma?": ["I want to go back to school at 35"],
     "I have diabetes, are the meter and sensors reimbursed?": ["Is diabetes equipment covered", "Freestyle Libre sensor"],
     "Is speech therapy reimbursed?": ["My child needs a speech therapist"],
@@ -76,6 +78,9 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "Quanto se ganha num trabalho de verão?": ["O meu filho tem 16 anos, pode trabalhar"],
+    "Sou dador de órgãos no Luxemburgo?": ["Doação de órgãos"],
+    "Podemos comprar casa os dois sem sermos casados?": ["Comprar casa com o namorado sem casar"],
     "Sou adulto, posso voltar a estudar ou tirar o diploma?": ["Aulas à noite para adultos, acabar o secundário"],
     "O patrão propõe acabar o contrato por mútuo acordo, devo assinar?": ["Assinar um acordo para sair do trabalho"],
     "A minha empresa anuncia um despedimento coletivo (plan social), que direitos tenho?": ["A empresa vai despedir muita gente"],
@@ -148,6 +153,8 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche"]
   },
   de: {
+    "Was verdient man mit einem Ferienjob?": ["Darf mein Sohn mit 16 arbeiten"],
+    "Können wir zusammen kaufen, ohne verheiratet zu sein?": ["Haus kaufen mit Freund, nicht verheiratet"],
     "Kann ich als Erwachsener wieder zur Schule gehen oder einen Abschluss machen?": ["Ich will das Abitur nachholen", "Abendschule für Erwachsene"],
     "Ich habe eine Geldbörse oder ein Handy gefunden. Was tun?": ["Ich habe ein Portemonnaie gefunden", "Geldbeutel oder Schlüssel gefunden, Fundbüro"],
     "Wird Logopädie erstattet?": ["Mein Kind braucht einen Logopäden"],
@@ -232,6 +239,7 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Quanto si guadagna con un lavoro estivo?": ["Mio figlio ha 16 anni, può lavorare"],
     "Da adulto posso riprendere gli studi o prendere il diploma?": ["Corsi serali per adulti, scuola serale"],
     "La logopedia è rimborsata?": ["Mio figlio ha bisogno del logopedista"],
     "Il datore vuole chiudere il contratto di comune accordo, devo firmare?": ["Firmare un accordo per lasciare il lavoro"],
@@ -305,6 +313,8 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido"]
   },
   es: {
+    "¿Cuánto se gana en un trabajo de verano?": ["Mi hijo tiene 16 años, puede trabajar"],
+    "¿Podemos comprar una vivienda entre dos sin estar casados?": ["Comprar casa con mi novio sin casarnos"],
     "Soy adulto, ¿puedo volver a estudiar o sacar el título?": ["Clases por la noche para adultos, graduado escolar"],
     "¿Se reembolsa el logopeda?": ["Mi hijo necesita un logopeda"],
     "Mi empresa me propone terminar el contrato de mutuo acuerdo, ¿debo firmar?": ["Firmar un acuerdo para dejar el trabajo"],
