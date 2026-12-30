@@ -1306,11 +1306,11 @@
     var nbCats = {};
     window.KB.fiches.forEach(function (f) { nbCats[f.cat] = 1; });
 
-    // Les memes trois familles que le menu du haut.
+    // Trois familles, avec les mots du menu du haut.
     var FAMILLES = [
-      ["Guide d'installation", "Pour qui vient d'arriver", ["parcours", "fiches", "faq"]],
-      ["Budget", "Pour tout le monde", ["budget", "simulateur", "avantages", "comparateur", "epargne"]],
-      ["Où vivre", "Pour tout le monde", ["trouver", "portrait", "cartes", "carte", "lignes", "jeux"]]
+      ["Démarches", "Pour qui arrive ou déménage", ["parcours", "fiches", "faq"]],
+      ["Argent", "Pour tout le monde", ["budget", "simulateur", "avantages", "comparateur", "epargne"]],
+      ["Logement et vie ici", "Pour tout le monde", ["trouver", "portrait", "cartes", "carte", "lignes", "jeux"]]
     ];
     // Titre, texte, compte.
     var OUTILS = {

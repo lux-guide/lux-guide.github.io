@@ -19,54 +19,61 @@
   "use strict";
 
   // ---------- Les entrees ----------
-  // Dix sections alignees, c'etait une liste a lire en entier avant de choisir.
-  // Elles sont rangees en trois familles : ce qu'il faut savoir, ce que ca
-  // coute, ou habiter. L'accueil et l'assistant restent directs, ce sont les
-  // deux entrees qu'on prend sans reflechir. Le menu a la place d'ecrire ce que
-  // contient chaque section, ce que l'onglet nu ne pouvait pas faire.
-  // « Où vivre » et non « Où habiter » : la famille tenait déjà les cartes du
-  // pays, elle tient aussi ce qu'on y fait une fois installé. Une famille de
-  // plus pour une seule entrée aurait allongé la barre sans rien ranger.
+  // Rangees par besoin, et non par nature d'outil : on arrive avec un papier a
+  // faire, un travail a trouver, un loyer a payer. « Guide d'installation »
+  // tenait onze entrees sans lien, du concours europeen au jeu de donnees, et
+  // les frontaliers etaient ranges sous « Où vivre », eux qui n'habitent pas
+  // ici. Six familles de trois a six entrees se lisent d'un coup d'oeil, et
+  // aucun nom ne suppose que l'on vient d'arriver.
   var FAMILLES = [
-    { id: "guide", libelle: "Guide d'installation", court: "Guide", items: [
-      { panneau: "fiches", nom: "Fiches pratiques", aide: "Chaque fiche est autonome, avec ses sources officielles" },
-      { panneau: "parcours", nom: "Parcours d'installation", aide: "Les démarches dans l'ordre, celles qui conditionnent les autres d'abord" },
-      { panneau: "faq", nom: "Questions et réponses", aide: "Toutes les questions recensées, chaque réponse adossée à une fiche" },
-      { rubrique: "travail", page: "travail/", nom: "Trouver du travail", aide: "Les métiers qui recrutent, les concours européens, les emplois de l'État" },
-      { rubrique: "lettres", page: "lettres/", nom: "Lettres prêtes à envoyer", aide: "Congé du bail, garantie, démission, facture : la lettre et son délai" },
-      { rubrique: "echeances", page: "echeances/", nom: "Mes échéances", aide: "Vos dates, les délais à ne pas manquer, dans votre agenda" },
-      { rubrique: "loyer", page: "loyer-maximal/", nom: "Loyer maximal", aide: "Le plafond légal de votre loyer, et comment le contester" },
-      { rubrique: "lois", page: "lois/", nom: "Ce que dit la loi", aide: "Cherchez dans les textes officiels, article par article" },
-      { rubrique: "actualites", page: "actualites/", nom: "Ce qui change", aide: "Lois votées, aides, impôts : les nouvelles utiles, résumées, avec la source" },
-      // Ce que l'on a saisi dans tout le site, sur une page : rangé avec le
-      // parcours, parce que c'est là que l'on revient voir où l'on en est.
-      { panneau: "dossier", nom: "Mon dossier", aide: "Tout ce que vous avez saisi, sur une page, à télécharger et à reprendre" },
-      // En dernier, et discret : on y vient pour vérifier d'où sort un chiffre,
-      // pas pour s'installer.
-      { panneau: "donnees", nom: "Données publiques", aide: "Tous les jeux de données derrière le site, avec leur source et leur licence" }
+    { id: "demarches", libelle: "Démarches", items: [
+      { panneau: "parcours", nom: "Parcours d'installation", aide: "Par quoi commencer, et dans quel ordre" },
+      { panneau: "fiches", nom: "Fiches pratiques", aide: "Une fiche par sujet, avec ses sources officielles" },
+      { rubrique: "lettres", page: "lettres/", nom: "Lettres prêtes à envoyer", aide: "Bail, garantie, démission, facture : la lettre et son délai" },
+      { rubrique: "echeances", page: "echeances/", nom: "Mes échéances", aide: "Les délais à ne pas manquer, dans votre agenda" },
+      { rubrique: "immatriculation", page: "immatriculation/", nom: "Immatriculer ma voiture", aide: "Le dossier à remplir et à imprimer" },
+      // Ce que l'on a saisi dans tout le site, sur une page : c'est la que l'on
+      // revient voir ou l'on en est.
+      { panneau: "dossier", nom: "Mon dossier", aide: "Tout ce que vous avez saisi, à garder et à reprendre" }
     ] },
-    { id: "budget", libelle: "Budget", items: [
-      { panneau: "budget", nom: "Mon budget", aide: "Du salaire brut au reste à vivre, dans la commune de votre choix" },
+    { id: "travail", libelle: "Travail", items: [
+      { rubrique: "travail", page: "travail/", nom: "Trouver du travail", aide: "Les métiers qui recrutent, les concours, les emplois de l'État" },
+      { rubrique: "salaire-net", page: "salaire-net/", nom: "Salaire net", aide: "Ce qu'il reste d'un salaire brut, montant par montant" },
+      { rubrique: "frontaliers", page: "frontaliers/", nom: "Frontaliers", aide: "France, Belgique, Allemagne : impôt, télétravail, soins" }
+    ] },
+    { id: "argent", libelle: "Argent", items: [
+      { panneau: "budget", nom: "Mon budget", aide: "Du salaire brut au reste à vivre, dans votre commune" },
       { panneau: "simulateur", nom: "Simulateur", aide: "Salaire net, capacité d'emprunt, classe d'impôt" },
-      { panneau: "comparateur", nom: "Comparateur", aide: "Habitation, auto, mobile et électricité, critère par critère" },
-      { panneau: "avantages", nom: "Économies et avantages fiscaux", aide: "Ce que l'État rend ou ne prélève pas, et s'il faut le demander" },
+      { panneau: "avantages", nom: "Économies et avantages fiscaux", aide: "Ce que l'État vous rend, et comment le demander" },
+      { panneau: "comparateur", nom: "Comparateur", aide: "Assurances, mobile et électricité, critère par critère" },
       // Une rubrique dans sa propre page, et non un panneau : son code ne se
       // charge que si on l'ouvre.
-      { rubrique: "epargne", page: "prevoyance/", nom: "Épargne et retraite", aide: "La déduction 111bis et les autres postes, chiffrée sur votre situation" },
+      { rubrique: "epargne", page: "prevoyance/", nom: "Épargne et retraite", aide: "Ce que la déduction vous fait gagner" },
       { rubrique: "assurance-vie", page: "assurance-vie/", nom: "Assurance vie", aide: "Retraite, épargne, décès, prêt : quatre assureurs comparés" }
     ] },
-    { id: "lieu", libelle: "Où vivre", items: [
-      { panneau: "trouver", nom: "Trouver ma commune", aide: "Votre budget, votre travail, vos critères : les cent communes classées" },
-      { panneau: "portrait", nom: "Comprendre une commune", aide: "Le portrait de chaque commune en phrases, et la recherche par critères" },
+    { id: "logement", libelle: "Logement", items: [
+      { panneau: "trouver", nom: "Trouver ma commune", aide: "Les cent communes classées selon votre budget et vos critères" },
+      { panneau: "portrait", nom: "Comprendre une commune", aide: "Le portrait de chaque commune, en phrases" },
+      { panneau: "cartes", nom: "Les communes, chiffre par chiffre", aide: "Loyers, salaires, écoles : la carte du pays et des voisins" },
       { panneau: "carte", nom: "Comparer des logements", aide: "Écoles, crèches et transports autour de chaque adresse" },
+      { rubrique: "loyer", page: "loyer-maximal/", nom: "Loyer maximal", aide: "Le plafond légal de votre loyer, et comment le contester" }
+    ] },
+    { id: "vivre", libelle: "Vivre ici", items: [
       { panneau: "lignes", nom: "Bus, tram et train", aide: "Les arrêts d'où l'on rejoint le travail sans changement" },
-      { panneau: "cartes", nom: "Les communes, chiffre par chiffre", aide: "Loyers, salaires, écoles et nationalités, au Luxembourg et chez les trois voisins" },
-      { panneau: "jeux", nom: "Où jouer avec les enfants", aide: "Aires de jeux couvertes et parcs, filtrés par l'âge de l'enfant" },
-      { rubrique: "ecoles", page: "ecoles/", nom: "Choisir un lycée", aide: "Langue des cours, classe d'accueil, internat, dates d'inscription" },
-      { rubrique: "restaurants", page: "restaurants/", nom: "Trouver un restaurant", aide: "Par plat, avec les enfants, pour un anniversaire, le dimanche" },
-      { rubrique: "frontaliers", page: "frontaliers/", nom: "Frontaliers", aide: "France, Belgique, Allemagne : impôt, télétravail, soins, allocations" }
+      { rubrique: "ecoles", page: "ecoles/", nom: "Choisir un lycée", aide: "Langue des cours, classe d'accueil, dates d'inscription" },
+      { panneau: "jeux", nom: "Où jouer avec les enfants", aide: "Aires de jeux couvertes et parcs, selon l'âge" },
+      { rubrique: "restaurants", page: "restaurants/", nom: "Trouver un restaurant", aide: "Par plat, avec les enfants, pour un anniversaire" }
+    ] },
+    { id: "informer", libelle: "S'informer", items: [
+      { panneau: "faq", nom: "Questions et réponses", aide: "Les questions que tout le monde se pose" },
+      { rubrique: "actualites", page: "actualites/", nom: "Ce qui change", aide: "Lois votées, aides, impôts : les nouvelles utiles" },
+      { rubrique: "lois", page: "lois/", nom: "Ce que dit la loi", aide: "Cherchez dans les textes officiels, article par article" },
+      { panneau: "donnees", nom: "Données publiques", aide: "D'où sortent les chiffres du site" }
     ] }
   ];
+  // Les pages qui n'ont pas leur entree a elles : la famille a marquer quand on
+  // les lit.
+  var PARENTS = { fiches: "fiches", communes: "portrait", questions: "faq" };
 
   // Une boussole : s'orienter, etre guide. La maison disait « s'installer », et
   // le site parle de toute la vie ici. Le blason de l'Etat a ete ecarte :
@@ -98,9 +105,14 @@
   }
   var DESSINS = {
     accueil: dessin('<path d="M4 11 12 4.5 20 11v8.5h-5.5V14h-5v5.5H4z"/>'),
-    guide: dessin('<path d="M5 4.5h11l3 3v12H5z"/><path d="M8.5 11h7M8.5 14.5h7M8.5 7.8h3.5"/>'),
-    budget: dessin('<path d="M17.5 6.5A7 7 0 1 0 17.5 17.5"/><path d="M4 10.5h9M4 13.5h8"/>'),
-    lieu: dessin('<path d="M12 20.5s6.5-5.9 6.5-11a6.5 6.5 0 0 0-13 0c0 5.1 6.5 11 6.5 11z"/><circle cx="12" cy="9.5" r="2.3"/>'),
+    demarches: dessin('<path d="M6 4h8.5L18 7.5V20H6z"/><path d="m9 13.6 2 2 4-4.4M9 8h3.5"/>'),
+    travail: dessin('<path d="M4 8.5h16V19H4zM9 8.5V5.5h6v3M4 13h16"/>'),
+    argent: dessin('<path d="M17.5 6.5A7 7 0 1 0 17.5 17.5"/><path d="M4 10.5h9M4 13.5h8"/>'),
+    logement: dessin('<path d="M12 20.5s6.5-5.9 6.5-11a6.5 6.5 0 0 0-13 0c0 5.1 6.5 11 6.5 11z"/><circle cx="12" cy="9.5" r="2.3"/>'),
+    vivre: dessin('<path d="M12 20.5v-7M12 13.5a5 5 0 0 1-5-5 5 5 0 0 1 10 0 5 5 0 0 1-5 5zM7.5 20.5h9"/>'),
+    informer: dessin('<path d="M4 5.5h12.5V19H6a2 2 0 0 1-2-2zM16.5 9H20v8a2 2 0 0 1-2 2h-1.5M7 9h6.5M7 12.2h6.5M7 15.4h4"/>'),
+    menu: dessin('<path d="M4.5 7h15M4.5 12h15M4.5 17h15"/>'),
+    chercher: dessin('<circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/>'),
     question: dessin('<path d="M4.5 5h15v11h-8l-4 3.5V16h-3z"/><path d="M9 10.5h6"/>')
   };
   function mot(long, court) { return '<span class="lg">' + esc(long) + '</span><span class="ct" aria-hidden="true">' + esc(court) + "</span>"; }
@@ -110,6 +122,9 @@
   var racine = entete.getAttribute("data-racine") || "";
   var guide = racine === "";
   var courant = entete.getAttribute("data-courant") || "";
+  // La rubrique ou l'on est se lit dans l'adresse : les pages n'ont pas a la
+  // dire, et une page oubliee ne laisse plus le menu muet.
+  if (!guide && !courant) courant = (location.pathname.match(/([^\/]+)\/[^\/]*$/) || [])[1] || "";
   var volet = entete.getAttribute("data-assistant") || "";
 
   // ---------- Le theme ----------
@@ -141,13 +156,13 @@
       return '<button role="menuitem" id="tab-' + it.panneau + '" data-panel="' + it.panneau +
         '" aria-controls="panel-' + it.panneau + '">' + corps(it) + "</button>";
     }
-    return '<a role="menuitem" data-lien href="' + esc(racine) + "#" + it.panneau + '">' + corps(it) + "</a>";
+    return '<a role="menuitem" data-lien href="' + esc(racine) + "#" + it.panneau + '"' + (!guide && PARENTS[courant] === it.panneau ? ' aria-current="true"' : "") + ">" + corps(it) + "</a>";
   }
 
   function famille(f) {
-    var actif = f.items.some(function (it) { return it.rubrique && it.rubrique === courant; });
+    var actif = f.items.some(function (it) { return it.rubrique ? it.rubrique === courant : !guide && it.panneau === PARENTS[courant]; });
     return '<div class="grp"><button class="grp-btn' + (actif ? " actif" : "") + '" id="grp-' + f.id +
-      '" aria-haspopup="true" aria-expanded="false" aria-controls="menu-' + f.id + '" aria-label="' + esc(f.libelle) + '">' + DESSINS[f.id] + mot(f.libelle, f.court || f.libelle) +
+      '" aria-haspopup="true" aria-expanded="false" aria-controls="menu-' + f.id + '" aria-label="' + esc(f.libelle) + '">' + DESSINS[f.id] + "<span>" + esc(f.libelle) + "</span>" +
       '<span class="chev" aria-hidden="true"></span></button>' +
       '<div class="menu" id="menu-' + f.id + '" role="menu" aria-labelledby="grp-' + f.id + '" hidden>' +
       f.items.map(item).join("") + "</div></div>";
@@ -165,7 +180,12 @@
   h += guide
     ? '<button id="tab-accueil" data-panel="accueil" aria-controls="panel-accueil">' + DESSINS.accueil + "Accueil</button>"
     : '<a class="entree" href="' + esc(racine) + '">' + DESSINS.accueil + "Accueil</a>";
-  h += FAMILLES.map(famille).join("");
+  // Sur telephone, six familles ne tiennent pas dans la barre du bas : le
+  // bouton « Menu » les ouvre toutes, d'un coup, sur une seule page. Sur grand
+  // ecran, l'enveloppe s'efface et les familles sont dans la barre.
+  h += '<button type="button" class="tab-menu" id="menu-btn" aria-expanded="false" aria-controls="entete-menu">' + DESSINS.menu + "<span>Menu</span></button>";
+  h += '<div class="familles" id="entete-menu">' + FAMILLES.map(famille).join("") + "</div>";
+  h += '<button type="button" class="tab-chercher" id="chercher-btn" aria-haspopup="dialog">' + DESSINS.chercher + "<span>Chercher</span></button>";
   var QUESTION = DESSINS.question + '<span class="tab-pt" aria-hidden="true"></span>' + mot("Une question ?", "Question");
   // L'assistant : celui du guide, ou celui de la rubrique quand elle a le sien.
   // Il est au meme endroit sur toutes les pages, et repond sur ce qu'on lit.
@@ -252,11 +272,39 @@
     nav.setAttribute("data-defile", g && d ? "deux" : (g ? "gauche" : "droite"));
   }
 
-  function enBas() { return !!(window.matchMedia && window.matchMedia("(max-width: 879px)").matches); }
-
   function menuDe(b) { return document.getElementById(b.getAttribute("aria-controls")); }
 
+  // La page de toutes les familles, sur telephone.
+  var toutes = document.getElementById("entete-menu"), boutonMenu = document.getElementById("menu-btn");
+  function ouvrirTout() {
+    toutes.classList.add("ouvert");
+    boutonMenu.setAttribute("aria-expanded", "true");
+    // Les noms de famille y sont des titres : rien a ouvrir, tout est la.
+    $$(".grp-btn").forEach(function (b) {
+      b.setAttribute("aria-expanded", "true");
+      b.disabled = true;
+      var m = menuDe(b);
+      m.hidden = false; m.style.top = m.style.left = "";
+    });
+    toutes.scrollTop = 0;
+  }
+  function fermerTout() {
+    if (!toutes.classList.contains("ouvert")) return;
+    toutes.classList.remove("ouvert");
+    boutonMenu.setAttribute("aria-expanded", "false");
+    $$(".grp-btn").forEach(function (b) { b.disabled = false; });
+  }
+  boutonMenu.addEventListener("click", function () {
+    if (toutes.classList.contains("ouvert")) fermerMenus(); else ouvrirTout();
+  });
+  // La recherche est celle de l'en-tete, au pouce.
+  document.getElementById("chercher-btn").addEventListener("click", function (e) {
+    e.stopPropagation();
+    document.getElementById("palette-btn").click();
+  });
+
   function fermerMenus(sauf) {
+    if (!sauf) fermerTout();
     $$(".grp-btn").forEach(function (b) {
       if (b === sauf) return;
       b.setAttribute("aria-expanded", "false");
@@ -269,8 +317,6 @@
   // un menu pose dedans y serait coupe. On le colle sous son bouton, sans le
   // laisser sortir de l'ecran par la droite.
   function placerMenu(b, m) {
-    // En bas de l'ecran, c'est la feuille de style qui pose le menu.
-    if (enBas()) { m.style.top = m.style.left = ""; return; }
     var r = b.getBoundingClientRect();
     m.style.top = Math.round(r.bottom + 7) + "px";
     m.style.left = "0px";
@@ -305,9 +351,10 @@
   $$(".menu").forEach(function (m) {
     m.addEventListener("keydown", function (e) {
       var b = m.parentNode.querySelector(".grp-btn");
-      if (e.key === "Escape" || e.key === "Tab") {
+      var tout = toutes.classList.contains("ouvert");
+      if (e.key === "Escape" || (e.key === "Tab" && !tout)) {
         fermerMenus();
-        if (e.key === "Escape" && b) { b.focus(); e.preventDefault(); }
+        if (e.key === "Escape" && b) { (tout ? boutonMenu : b).focus(); e.preventDefault(); }
         return;
       }
       var items = $$("[data-panel], [data-lien]", m);
@@ -328,7 +375,7 @@
   // place a la main, il ne suivrait pas la page.
   document.addEventListener("click", function (e) {
     var t = e.target;
-    if (t && t.closest && t.closest("#entete .grp")) return;
+    if (t && t.closest && t.closest("#entete .familles, #entete .tab-menu")) return;
     fermerMenus();
   });
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") fermerMenus(); });

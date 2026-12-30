@@ -4,7 +4,7 @@ Le site s'est d'abord appelé « S'installer au Luxembourg ». Le nom a changé 
 parce que le contenu a dépassé l'arrivée : le simulateur de salaire net, le comparateur, les
 cartes des communes et les transports servent autant à quelqu'un qui vit ici depuis vingt ans.
 Un nom qui désigne les nouveaux arrivants écartait tous les autres dès l'onglet du navigateur.
-Ce qui concerne vraiment l'arrivée est regroupé dans le menu « Guide d'installation ».
+Ce qui concerne vraiment l'arrivée est regroupé dans le menu « Démarches ».
 
 « Vivre au Luxembourg » ne désigne aucun public, et suit le même modèle que le site voisin,
 « Épargne-retraite au Luxembourg ». La deuxième ligne du cartouche ne change pas.
