@@ -161,7 +161,9 @@
 "Burden",
 "Ingeldorf"
 ],
-"Esch-sur-Alzette": [],
+"Esch-sur-Alzette": [
+"Belval"
+],
 "Esch-sur-Sûre": [
 "Bonnal",
 "Dirbach",
@@ -355,6 +357,7 @@
 "Cents",
 "Cessange",
 "Clausen",
+"Cloche d'Or",
 "Dommeldange",
 "Eich",
 "Gare",
@@ -527,6 +530,7 @@
 "Findel"
 ],
 "Sanem": [
+"Belval",
 "Belvaux",
 "Ehlerange",
 "Soleuvre"
@@ -696,14 +700,10 @@
 "Getzen",
 "Kaerch",
 "Wandhaff",
-"Windhof",
-"Windhof (Windhof)"
+"Windhof"
 ],
 "Mamer": [
 "Cap"
-],
-"Habscht": [
-"Roodt (Septfontaines)"
 ],
 "Bettembourg": [
 "Obeler",
@@ -712,14 +712,8 @@
 "Hunchereng",
 "Naertzeng"
 ],
-"Esch-sur-Alzette": [
-"Esch/Alzette"
-],
 "Leudelange": [
 "Leideleng"
-],
-"Roeser": [
-"Kockelscheuer (Roeser)"
 ],
 "Sanem": [
 "Bieles",
@@ -730,16 +724,10 @@
 "Bertrange": [
 "Bartreng"
 ],
-"Niederanven": [
-"Hostert (Niederanven)",
-"Waldhof (Niederanven)"
-],
 "Strassen": [
 "Stroossen"
 ],
 "Helperknapp": [
-"Boevange/Attert",
-"Brouch (Mersch)",
 "Aansebuerg",
 "Ansemburg",
 "Bur",
@@ -748,40 +736,20 @@
 "Téinten",
 "Tüntingen"
 ],
-"Fischbach": [
-"Fischbach (Mersch)",
-"Weyer (Junglinster)"
-],
-"Mersch": [
-"Moesdorf (Mersch)",
-"Reckange (Mersch)"
-],
 "Wincrange": [
 "Hinter-Hassel"
 ],
 "Clervaux": [
-"Mecher (Clervaux)",
 "Fëschbich",
-"Fischbach (Clervaux)",
 "Granzen",
 "Hengischt",
 "Héinescht",
 "Hëpperdang",
 "Kisfurt",
-"Kaesfurt (Heinerscheid)",
 "Kaalber",
 "Lausdouaren",
-"Lausdorn (Heinerscheid)",
 "Léiler",
 "Moulin De Kalborn"
-],
-"Weiswampach": [
-"Kaesfurt (Beiler)",
-"Lausdorn (Weiswampach)",
-"Maulusmühle (Weiswamp.)"
-],
-"Bettendorf": [
-"Moestroff (Diekirch)"
 ],
 "Erpeldange-sur-Sûre": [
 "Biirden",
@@ -803,12 +771,8 @@
 "Proz",
 "Remmereg"
 ],
-"Ell": [
-"Roodt (Redange)"
-],
 "Rambrouch": [
 "Martelange-Haut",
-"Hostert (Rambrouch)",
 "Riesenhaff"
 ],
 "Redange/Attert": [
@@ -825,33 +789,18 @@
 "Méchelbuch",
 "Viichten"
 ],
-"Groussbus-Wal": [
-"Grevels (Wahl)",
-"Heispelt (Wahl)"
-],
 "Boulaide": [
 "Baschelt",
 "Bauschelt",
 "Sir"
 ],
+"Esch-sur-Sûre": [
+"Mëtscheed"
+],
 "Wiltz": [
-"Erpeldange (Eschweiler)",
-"Eschweiler (Wiltz)",
 "Ruljen",
 "Wegdichen",
 "Wooltz"
-],
-"Goesdorf": [
-"Goebelsmühle (Goesdorf)"
-],
-"Lac de la Haute-Sûre": [
-"Mecher (Haute-Sûre)"
-],
-"Esch-sur-Sûre": [
-"Dirbach (Heiderscheid)",
-"Fond De Heiderscheid (H.)",
-"Merscheid (Heiderscheid)",
-"Mëtscheed"
 ],
 "Kiischpelt": [
 "Äischer",
@@ -866,37 +815,13 @@
 "Selz",
 "Houschterhaff"
 ],
-"Putscheid": [
-"Merscheid (Pütscheid)",
-"Merscheid (Putscheid)",
-"Weiler (Pütscheid)",
-"Weiler (Putscheid)"
-],
 "Beaufort": [
-"Befort",
-"Grundhof (Beaufort)"
-],
-"Bech": [
-"Blumenthal (Bech)",
-"Geyershof (Bech)",
-"Graulinster (Bech)"
-],
-"Berdorf": [
-"Kalkesbach (Berdorf)"
+"Befort"
 ],
 "Betzdorf": [
-"Berg (Betzdorf)",
 "Betzder",
 "Menster",
 "Ruedt"
-],
-"Biwer": [
-"Brouch (Wecker)"
-],
-"Junglinster": [
-"Graulinster (Junglinster)",
-"Eschweiler (Junglinster)",
-"Blumenthal (Junglinster)"
 ],
 "Wormeldange": [
 "Ohn",
@@ -906,15 +831,6 @@
 "Wormer",
 "Wormerberreg",
 "Kapenaker"
-],
-"Bous-Waldbredimus": [
-"Erpeldange (Bous)"
-],
-"Schengen": [
-"Elvange (Schengen)"
-],
-"Bourscheid": [
-"Dirbach (Bourscheid)"
 ]
 }
 }

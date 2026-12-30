@@ -146,7 +146,7 @@ window.CHAT = (function () {
     [/\b(mot de passe|compte|mail|ordinateur|telephone)( \w+)? (a ete |est |s est fait )?(pirate|hacke)e?\b/g, "me suis fait arnaquer sur internet"],
     [/\b(mange|avale) (un |des )?champignons?\b.*/g, "avale produit toxique antipoison"],
     [/\b(enfant|fils|fille|ado) (ne rentre pas|n est pas rentree?|n est toujours pas rentree?)\b/g, "proche disparu disparition police"],
-    [/\b(le |un |mon |les )?chiens? (du voisin |de la voisine |des voisins )?(qui )?(aboie|aboient|aboyer)\b/g, "mon voisin fait du bruit la nuit"], [/\b13 ?(eme|ieme) mois\b/g, "13e mois prime de noel"], [/\b(enfant|bebe|fils|fille)( \w+)? (a|fait) (de la |une )?(\w+ )?fievre\b/g, "medecin voir le soir ou le dimanche enfant"], [/\b(cave|garage|sous sol|appartement|maison)( est| a ete)? inondee?s?\b|\binondation dans (ma |mon |la |le )?(cave|garage|sous sol|maison|appartement)\b/g, "il y a un degat des eaux chez moi"], [/\b(mere|pere|maman|papa|grand mere|parents?) (est|sont) tombe\w*(?! (enceinte|malade|amoureu))( et| elle| il)?( vit seule?)?\b/g, "quelles aides pour une personne agee a la maison"], [/\burgences? dentaires?\b/g, "mal dents nuit week-end"], [/\bse pacser\b(?! deja)/g, "faire pacs"], [/\bconge (pour (le )?)?(deces|enterrement)( de)?( mon| ma| mes)?( pere| mere| parents?| mari| femme| frere| soeur)?\b/g, "combien jours conge deces"], [/\baides? pour les etudes\b/g, "bourse etudes aidefi"], [/\b(wifi|internet) (pas cher|moins cher)\b/g, "comparer offres internet"], [/\behpad\b/g, "maison de retraite parent age"], [/\bproprietaire veut (recuperer|reprendre)\b/g, "proprietaire demander partir besoin personnel"], [/\bcombien de pauses? (au|en) (travail|journee)\b/g, "pauses droit travail"], [/\bcours de luxembourgeois gratuits?\b/g, "apprendre luxembourgeois gratuitement ligne"], [/\b(test (de langue )?)?sproochentest\b/g, "examen luxembourgeois nationalite niveau prix"], [/\b(monter|creer|lancer|ouvrir) (mon|ma|une|sa) (entreprise|boite|societe|commerce|affaire)\b/g, "independant autorisation etablissement creer entreprise"], [/\bdevenir luxembourgeoise?s?\b/g, "nationalite luxembourgeoise"], [/\b(c est quoi|qu est ce que|comment marche) (l )?index\b/g, "indexation salaires"], [/\bvivre (au|en|a l) \w+ (pour|a) (ma |la )?retraite\b/g, "pension luxembourgeoise a l etranger"],
+    [/\b(le |un |mon |les )?chiens? (du voisin |de la voisine |des voisins )?(qui )?(aboie|aboient|aboyer)\b/g, "mon voisin fait du bruit la nuit"], [/\b13 ?(eme|ieme) mois\b/g, "13e mois prime de noel"], [/\b(enfant|bebe|fils|fille)( \w+)? (a|fait) (de la |une )?(\w+ )?fievre\b/g, "medecin voir le soir ou le dimanche enfant"], [/\b(cave|garage|sous sol|appartement|maison)( est| a ete)? inondee?s?\b|\binondation dans (ma |mon |la |le )?(cave|garage|sous sol|maison|appartement)\b/g, "il y a un degat des eaux chez moi"], [/\b(mere|pere|maman|papa|grand mere|parents?) (est|sont) tombe\w*(?! (enceinte|malade|amoureu))( et| elle| il)?( vit seule?)?\b/g, "quelles aides pour une personne agee a la maison"], [/^je demenage( de)?( a)?$/g, "je veux changer de commune que faire"], [/^(ou|quelle commune|dans quelle commune|quel quartier)\b.*\b(travaille|bureau|mon travail)\b.*/g, "sur quels criteres choisir sa commune"], [/\burgences? dentaires?\b/g, "mal dents nuit week-end"], [/\bse pacser\b(?! deja)/g, "faire pacs"], [/\bconge (pour (le )?)?(deces|enterrement)( de)?( mon| ma| mes)?( pere| mere| parents?| mari| femme| frere| soeur)?\b/g, "combien jours conge deces"], [/\baides? pour les etudes\b/g, "bourse etudes aidefi"], [/\b(wifi|internet) (pas cher|moins cher)\b/g, "comparer offres internet"], [/\behpad\b/g, "maison de retraite parent age"], [/\bproprietaire veut (recuperer|reprendre)\b/g, "proprietaire demander partir besoin personnel"], [/\bcombien de pauses? (au|en) (travail|journee)\b/g, "pauses droit travail"], [/\bcours de luxembourgeois gratuits?\b/g, "apprendre luxembourgeois gratuitement ligne"], [/\b(test (de langue )?)?sproochentest\b/g, "examen luxembourgeois nationalite niveau prix"], [/\b(monter|creer|lancer|ouvrir) (mon|ma|une|sa) (entreprise|boite|societe|commerce|affaire)\b/g, "independant autorisation etablissement creer entreprise"], [/\bdevenir luxembourgeoise?s?\b/g, "nationalite luxembourgeoise"], [/\b(c est quoi|qu est ce que|comment marche) (l )?index\b/g, "indexation salaires"], [/\bvivre (au|en|a l) \w+ (pour|a) (ma |la )?retraite\b/g, "pension luxembourgeoise a l etranger"],
     [/\bfaire venir\b/g, "regroupement familial"], [/\b(femme|mari|epoux|epouse|conjointe?|famille) (arrive|vient|viendra|va venir|va me rejoindre|me rejoint|veut (me rejoindre|venir))\b/g, "regroupement familial visa"],
     [/\bpayer moins d impots?\b|\b(reduire|baisser|diminuer) (mes|ses|les|mon|l) ?impots?\b/g, "deduire impots"],
     // Un crédit qu'on ne peut plus payer est une dette, pas un achat à crédit.
@@ -295,6 +295,89 @@ window.CHAT = (function () {
     });
     return mieux;
   }
+
+  // ---------- Un village, un quartier ----------
+  // « C'est ou, Bereldange ? », « habiter a Howald » : on connait le nom du lieu, pas
+  // toujours sa commune. La carte de l'accueil porte les lieux de chacune.
+  var LIEUX = null;
+  function lieux() {
+    var C = window.CARTE_ACCUEIL;
+    if (LIEUX || !C || !C.lieux) return LIEUX || [];
+    LIEUX = [];
+    var vus = {};
+    function noter(nom, mot, c) {
+      if (mot.length < 3) return;
+      if (!vus[mot]) LIEUX.push(vus[mot] = { mot: mot, nom: nom, c: [] });
+      if (vus[mot].c.indexOf(c) < 0) vus[mot].c.push(c);
+    }
+    C.communes.forEach(function (c) {
+      var n = normaliser(c[0]);
+      if (n !== "luxembourg") noter(c[0], n, c); // le nom du pays : seule « Luxembourg-Ville » est un lieu
+      else { noter("Luxembourg-Ville", "luxembourg ville", c); noter("Luxembourg-Ville", "la capitale", c); }
+      // Le nom court, comme on le dit : « Mondorf », « Esch ».
+      var court = n.match(/^(mondorf|esch|redange|reckange|rosport|colmar|bous) /);
+      if (court && n !== "esch sur sure") noter(c[0], court[1], c);
+      (C.lieux[c[0]] || "").split("|").filter(Boolean).forEach(function (l) {
+        l.split(" / ").forEach(function (x) {
+          noter(x, normaliser(x), c);
+          // « Bonnevoie » tout court, quand le registre n'a que Bonnevoie-Nord et Bonnevoie-Sud.
+          if (/-(Nord|Sud)$/.test(x)) noter(x.replace(/-(Nord|Sud)$/, ""), normaliser(x.replace(/-(Nord|Sud)$/, "")), c);
+        });
+      });
+    });
+    LIEUX.sort(function (a, b) { return b.mot.length - a.mot.length; });
+    return LIEUX;
+  }
+  // Ces lieux portent aussi un nom de tous les jours, ou celui de l'aeroport : ils ne
+  // comptent que si la question parle clairement d'y habiter.
+  var LIEUX_COMMUNS = /^(gare|cents|grund|berg|findel|moulin|born|bill|cap|sell|ville haute|muhlenbach)$/;
+  var AUTOUR_LIEU = /\b(est ce que|est ce|c est|cest|qu est ce que|je|j|on|veux|voudrais|aimerais|pense|vais|cherche|a|au|aux|en|de|du|des|d|la|le|les|l|un|une|pour|dans|vers|sur|et|ou|entre|se|situe|situee|trouve|quel|quelle|quelles|commune|communes|canton|village|ville|quartier|quartiers|habiter|vivre|loger|installer|m installer|s installer|demenager|emmenager|m|s|avis|bien|bon|bonne|sympa|calme|agreable|joli|comment|connaitre|vie|famille|enfant|enfants|avec|est|il|y|fait|partie|appartient|choisir|mieux|loin|info|infos|informations|dangereux|dangereuse|dangereuses|securite|sur|sure|surs|luxembourg|logement|bus|proche|capitale)\b/g;
+  function lieuxCites(q) {
+    var reste = " " + q + " ", cites = [];
+    lieux().forEach(function (l) {
+      var i = reste.indexOf(" " + l.mot + " ");
+      if (i < 0) return;
+      cites.push({ l: l, i: i });
+      reste = reste.replace(" " + l.mot + " ", " | ");
+    });
+    return { cites: cites.sort(function (a, b) { return a.i - b.i; }).map(function (x) { return x.l; }), reste: reste.replace(/\|/g, " ") };
+  }
+  function de(nom) { return (/^[AEIOUÉ]/.test(nom) ? "d'" : "de ") + nom; }
+  function partie(c) { return c[0] === "Luxembourg" ? " est un quartier de Luxembourg-Ville." : " fait partie de la commune " + de(c[0]) + "."; }
+  function duree(m) { return m < 60 ? m + " minutes" : Math.floor(m / 60) + " h" + (m % 60 ? " " + ("0" + m % 60).slice(-2) : ""); }
+  function nomVille(c) { return c[0] === "Luxembourg" ? "Luxembourg-Ville" : c[0]; }
+  function reponseLieu(q) {
+    var t = lieuxCites(q), C = window.CARTE_ACCUEIL;
+    if (!t.cites.length || t.cites.length > 4 || /\d/.test(q)) return null;
+    if (t.reste.replace(AUTOUR_LIEU, " ").trim()) return null;
+    if (t.cites.length === 1 && LIEUX_COMMUNS.test(t.cites[0].mot) && !/\b(quartier|habiter|vivre|loger|installer)\b/.test(t.reste)) return null;
+    var montrees = [], lignes = [];
+    t.cites.forEach(function (l) {
+      var autre = l.c.some(function (c) { return nomVille(c) !== l.nom; });
+      if (autre) lignes.push(l.c.length === 1 ? l.nom + partie(l.c[0])
+        : l.nom + " : on trouve ce nom dans la commune " + l.c.map(function (c) { return de(nomVille(c)); }).join(" et dans celle ") + ".");
+      l.c.forEach(function (c) { if (montrees.indexOf(c) < 0) montrees.push(c); });
+    });
+    var chiffres = montrees.map(function (c) {
+      var x = [];
+      if (c[3] !== null) x.push("un appartement se loue " + c[3].toLocaleString("fr-FR") + " € par mois en moyenne dans les annonces");
+      if (c[2]) x.push("la capitale est à environ " + duree(c[2]) + " en transport public le matin");
+      return x.length ? (montrees.length > 1 ? "- " + nomVille(c) + " : " : lignes.length ? "Dans toute la commune, " : "À " + nomVille(c) + ", ") + x.join(", et ") + "." : "";
+    }).filter(Boolean);
+    var parties = [];
+    if (lignes.length) parties.push(lignes.join("\n"));
+    if (chiffres.length) parties.push((montrees.length > 1 ? "Les chiffres par commune :\n" : "") + chiffres.join("\n"));
+    if (/\b(dangereu\w*|securite|sure?s?)\b/.test(t.reste.replace(/\bsur\b/g, " "))) parties.push("Le guide n'a pas de chiffre officiel sur la sécurité, commune par commune.");
+    parties.push(montrees.length > 1 ? "Écoles, prix, revenus et transports : chaque commune a sa page." : "Écoles, prix, revenus et transports sont sur sa page.");
+    return {
+      texte: parties.join("\n\n"),
+      sources: [{ t: "Registre national des localités et des rues", u: "https://data.public.lu/fr/datasets/registre-national-des-localites-et-des-rues/" }]
+        .concat(chiffres.length ? [{ t: "Observatoire de l'Habitat, loyers annoncés par commune", u: "https://data.public.lu/fr/datasets/loyers-annonces-des-logements-par-commune/" }] : []),
+      fiches: ["choisir_commune", "recherche_logement"],
+      page: montrees.length === 1 ? { t: "Ouvrir la page de " + nomVille(montrees[0]), u: "communes/" + montrees[0][1] + ".html" }
+        : { t: "Comparer les loyers et les trajets", u: "communes/loyers-et-trajets.html" }
+    };
+  }
   function loyerCommune(q, citee) {
     var C = window.CARTE_ACCUEIL;
     if (!C || /\d/.test(q)) return null;
@@ -352,11 +435,22 @@ window.CHAT = (function () {
     var pp = petitePhrase(question, profil);
     if (pp) return pp;
 
-    var citee = communeCitee(q), loyer = loyerCommune(q, citee);
+    var ici = reponseLieu(q);
+    if (ici) return ici;
+    // « Loyer a Bonnevoie » : le chiffre publie est celui de la commune, on le dit.
+    var citee = communeCitee(q), dedans = lieuxCites(q).cites.filter(function (l) { return !LIEUX_COMMUNS.test(l.mot); })[0];
+    var lieu = dedans && dedans.c.length === 1 && nomVille(dedans.c[0]) !== dedans.nom && dedans.nom;
+    if (dedans && dedans.c.length === 1 && (!citee || lieu && citee.mot === "luxembourg" || dedans.mot.length > citee.mot.length)) citee = { c: dedans.c[0], mot: dedans.mot, lieu: lieu };
+    var loyer = loyerCommune(q, citee);
+    if (loyer && citee && citee.lieu) loyer.texte = citee.lieu + partie(citee.c) + " Le chiffre est celui de toute la commune.\n\n" + loyer.texte;
     if (loyer) return loyer;
     // Le nom de la commune ne dit rien du sujet : « mon loyer a Esch est trop
     // cher » se cherche comme « mon loyer est trop cher ».
     if (citee) question = (" " + q + " ").replace(" " + citee.mot + " ", " ").trim() || question;
+    // Un deuxieme lieu ne dit rien du sujet non plus : « je demenage de Belair a Esch ».
+    if (citee && citee.lieu) lieuxCites(normaliser(question)).cites.forEach(function (l) {
+      if (!LIEUX_COMMUNS.test(l.mot)) question = (" " + normaliser(question) + " ").replace(" " + l.mot + " ", " ").trim() || question;
+    });
 
     // Intentions chiffrees renvoyees vers le simulateur.
     if (/(salaire|net|brut|combien.*gagne|paie)/.test(q) && /\d/.test(question)) {

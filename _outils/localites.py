@@ -44,10 +44,19 @@ for x in lignes("QUARTIER"):
     nom, commune = x[5:45].strip(), numeros[x.rstrip()[-5:]]
     if nom not in lieux[commune]:
         lieux[commune].append(nom)
+# Deux quartiers dont tout le monde parle et que la liste des localités n'a pas : la Cloche d'Or n'y est
+# qu'un lieu-dit de la capitale (fichier RUE), et Belval se partage entre deux communes, comme ses gares.
+for nom, ou in (("Cloche d'Or", ["Luxembourg"]), ("Belval", ["Esch-sur-Alzette", "Sanem"])):
+    for commune in ou:
+        if nom not in lieux[commune]:
+            lieux[commune].append(nom)
 # L'autre nom d'un lieu, souvent luxembourgeois (« Kaerch » pour Koerich) : pour la recherche seulement.
 autres = {}
 for x in lignes("ALIAS.LOCALITE"):
     commune = numeros.get(x.rstrip()[-5:])
+    # « Eschweiler (Wiltz) », « Esch/Alzette » : le même lieu, écrit avec sa commune. Rien de neuf à chercher.
+    if "(" in x[3:43] or "/" in x[3:43]:
+        continue
     nom = x[3:43].strip().title()
     if commune and cle(nom) != cle(commune) and cle(nom) not in [cle(n) for n in lieux[commune]]:
         autres.setdefault(commune, [])

@@ -29,6 +29,7 @@ var TOLERANCE = 1.7;  // écart admis entre la frontière et son dessin, soit un
 function lire(f) { return fs.readFileSync(path.join(RACINE, f), "utf8").replace(/^\ufeff/, ""); }
 var w = {}; vm.runInNewContext(lire("cartes/communes_kb.js"), { window: w });
 var ZONES = w.COMMUNES.communes, PORTRAITS = JSON.parse(lire("_outils/portraits.json"));
+var LOCALITES = require("./localites.json");
 
 // ---------- Les contours ----------
 // Même décodage que decoder() dans app/portrait.js.
@@ -186,7 +187,11 @@ var croix = projeter(50, 6), txt = "// Fabriqué par _outils/carte_accueil.js de
   // de quoi tracer le quadrillage géographique derrière le pays.
   ",\n\"degres\":" + JSON.stringify({ x: Math.round(croix[0]), y: Math.round(croix[1]), dy: Math.round(ECH / 2) }) +
   ",\n\"sources\":" + JSON.stringify(sources) + ",\n\"pays\":" + JSON.stringify(trace(bords[0])) +
-  ",\n\"communes\":[\n" + communes.map(function (c) { return JSON.stringify(c); }).join(",\n") + "\n]};\n";
+  ",\n\"communes\":[\n" + communes.map(function (c) { return JSON.stringify(c); }).join(",\n") + "\n],\n" +
+  // Villages, quartiers et autres noms de chaque commune, pour les questions du guide (_outils/localites.py).
+  "\"lieux\":" + JSON.stringify(communes.reduce(function (o, c) {
+    var l = LOCALITES.lieux[c[0]].concat(LOCALITES.autres[c[0]] || []); if (l.length) o[c[0]] = l.join("|"); return o;
+  }, {})) + "\n};\n";
 
 if (process.argv.indexOf("--verifier") !== -1) {
   if (!fs.existsSync(SORTIE) || fs.readFileSync(SORTIE, "utf8") !== txt) { console.error("app/carte_accueil.js est en retard : node _outils/carte_accueil.js"); process.exit(1); }
