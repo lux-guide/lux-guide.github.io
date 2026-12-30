@@ -16,8 +16,10 @@
 .qu-stats .num b { margin-right: 6px; }
 /* Les questions en plus sont repliées : la page reste courte, tout reste lisible par un moteur de recherche. */
 .qu-page .qu-plus { margin: 0; border-bottom: 1px solid var(--border); }
-.detail-texte.qu-page .qu-titre { margin: 30px 0 6px; font-size: 18px; }
-.detail-texte.qu-page .qu-titre + .qu-plus { border-top: 1px solid var(--border); }
+.detail-texte.qu-page h2 + .qu-plus { border-top: 1px solid var(--border); }
+.detail-texte.qu-page .qu-plus h3 { margin: 0; font: inherit; letter-spacing: normal; }
+.qu-page .qu-plus p { scroll-margin-top: 150px; }
+@media print { .qu-plus::details-content { content-visibility: visible; } }
 .qu-plus summary { padding: 8px 0; color: var(--text); }
 .qu-plus summary::before { content: "+"; flex: none; width: 24px; color: var(--accent); font-weight: 600; }
 .qu-plus[open] summary::before { content: "\2212"; }

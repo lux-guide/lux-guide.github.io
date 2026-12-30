@@ -145,6 +145,11 @@ function questionsPage(faq, id_) {
       : "<h3" + id + ">" + titre + "</h3>\n<p>" + esc(q[1]) + "</p>\n";
   }).join("");
 }
+// En haut d'une fiche qui a beaucoup de questions, dire qu'elles existent : sur téléphone, elles
+// commencent après cinq à dix écrans de texte. « L'essentiel » et les sources sont à côté sur ordinateur.
+function raccourcis(n, questions, cle, sources) {
+  return n <= REPLI ? "" : '<p class="fp-aller"><a href="#questions">' + n + " " + questions.charAt(0).toLowerCase() + questions.slice(1) + '</a> <a class="fp-tel" href="#essentiel">' + cle + '</a> <a class="fp-tel" href="#sources">' + sources + "</a></p>\n";
+}
 // Les premières sources restent visibles, les autres se replient : jusqu'à quarante liens sinon.
 function replierSources(liens, plus) {
   var n = liens.length - REPLI;
@@ -199,18 +204,19 @@ function fiche(f) {
   var url = SITE + "fiches/" + page(f), outil = OUTILS[f.cat] || DEFAUT, h = [];
   h.push('<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> <a href="./">Fiches</a> <span aria-hidden="true">/</span> <a href="./#' + f.cat.toLowerCase() + '">' + esc(cat(f.cat)) + "</a>" + (versions(f.id) ? '<span class="fp-langue">' + LANGUES.filter(function (l) { return TRAD[l][f.id]; }).map(function (l) { return '<a lang="' + l + '" hreflang="' + l + '" href="../' + versions(f.id)[l] + '">' + drapeau(l) + LG.NOMS[l] + "</a>"; }).join(" ") + "</span>" : "") + "</nav>\n");
   h.push("<h1>" + esc(f.titre) + "</h1>\n" + '<div class="detail-corps">\n<article class="detail-texte">\n<p class="chapo">' + esc(f.resume) + "</p>\n");
+  var qs = KB.faq.filter(function (q) { return q.fiche === f.id; });
+  h.push(raccourcis(qs.length, "Questions fréquentes", "À retenir", "Sources officielles"));
   // Sur la fiche des violences, un numéro d'urgence s'appelle d'un doigt (même règle dans app/ui.js).
   function para(p) { return f.id === "violences" ? appels(p) : esc(p); }
   (f.corps || []).forEach(function (p) { h.push(p && p.h ? "<h2>" + esc(p.h) + "</h2>\n" : "<p>" + para(p) + "</p>\n"); });
   (f.tableaux || []).forEach(function (t) { h.push(table(t)); });
-  var qs = KB.faq.filter(function (q) { return q.fiche === f.id; });
   if (qs.length) {
-    h.push("<h2>" + (qs.length > 1 ? "Questions fréquentes" : "Question fréquente") + "</h2>\n");
+    h.push('<h2 id="questions">' + (qs.length > 1 ? "Questions fréquentes" : "Question fréquente") + "</h2>\n");
     h.push(questionsPage(qs.map(function (q) { return [q.q, q.a]; }), f.id));
   }
-  h.push('</article>\n<aside class="detail-cote">\n<div class="bloc cle"><h2>À retenir</h2><ul>' +
+  h.push('</article>\n<aside class="detail-cote">\n<div class="bloc cle" id="essentiel"><h2>À retenir</h2><ul>' +
     f.aRetenir.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul></div>\n");
-  h.push('<div class="bloc"><h2>Sources officielles</h2>' + replierSources(f.sources.map(function (s) {
+  h.push('<div class="bloc" id="sources"><h2>Sources officielles</h2>' + replierSources(f.sources.map(function (s) {
     return /^https:\/\//.test(s.u || "") ? '<a href="' + esc(s.u) + '" target="_blank" rel="noopener">' + esc(s.t) + "</a>" : "<span>" + esc(s.t) + "</span>";
   }), function (n) { return "Voir les " + n + " autres sources"; }));
   if (f.verifie) { var d = f.verifie.split("-"); h.push('<p class="hint">Relevé sur ces pages en ' + MOIS[Number(d[1]) - 1] + " " + d[0] + ".</p>"); }
@@ -585,7 +591,7 @@ function questionsTrad(l) {
     h.push('<section id="t' + (i + 1) + '"><h2>' + esc(th) + "</h2>\n" + ks.map(une).join("\n") + "</section>\n");
   });
   h.push("</div>\n</main>\n" + '<script src="../' + v("app/langues.js") + '" defer></script>\n');
-  return pageOutil(l, "questions", X.titre(n), X.desc(n), h.join(""), "../questions/questions.css?v=2");
+  return pageOutil(l, "questions", X.titre(n), X.desc(n), h.join(""), "../questions/questions.css?v=3");
 }
 var perimees = [];
 function ficheTrad(l, id) {
@@ -605,12 +611,12 @@ function ficheTrad(l, id) {
   }
   var fich = l + "/" + t.fichier + ".html", url = SITE + fich, h = [];
   h.push('<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="' + L.fil + '"><a href="./">' + L.toutes + '</a> <span aria-hidden="true">/</span> <span>' + esc(t.theme) + '</span><a class="fp-langue" lang="fr" hreflang="fr" href="../fiches/' + page(f) + '">' + drapeau("fr") + 'Lire en français</a></nav>\n');
-  h.push("<h1>" + esc(t.titre) + '</h1>\n<div class="detail-corps">\n<article class="detail-texte">\n<p class="chapo">' + esc(t.resume) + "</p>\n");
+  h.push("<h1>" + esc(t.titre) + '</h1>\n<div class="detail-corps">\n<article class="detail-texte">\n<p class="chapo">' + esc(t.resume) + "</p>\n" + raccourcis(faq.length, L.questions[1], L.cle, L.sources));
   t.corps.forEach(function (p) { h.push(p.h ? "<h2>" + esc(p.h) + "</h2>\n" : p.l ? "<ul>" + p.l.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("\n") + "</ul>\n" : "<p>" + (id === "violences" ? appels(p) : esc(p)) + "</p>\n"); });
-  h.push("<h2>" + L.questions[faq.length > 1 ? 1 : 0] + "</h2>\n" + questionsPage(faq, id));
-  h.push('</article>\n<aside class="detail-cote">\n<div class="bloc cle"><h2>' + L.cle + "</h2><ul>" + t.aRetenir.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul></div>\n");
+  h.push('<h2 id="questions">' + L.questions[faq.length > 1 ? 1 : 0] + "</h2>\n" + questionsPage(faq, id));
+  h.push('</article>\n<aside class="detail-cote">\n<div class="bloc cle" id="essentiel"><h2>' + L.cle + "</h2><ul>" + t.aRetenir.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul></div>\n");
   // Le nom d'une source reste en français hors anglais : c'est celui de la page qu'on va lire.
-  h.push('<div class="bloc"><h2>' + L.sources + '</h2><p class="hint">' + L.resume + "</p>" + replierSources(f.sources.map(function (s, i) {
+  h.push('<div class="bloc" id="sources"><h2>' + L.sources + '</h2><p class="hint">' + L.resume + "</p>" + replierSources(f.sources.map(function (s, i) {
     var la = langueSource(s.u), dits = [la && L.source[la], lue(s.t, l)].filter(Boolean).join(", ");
     return lien(s.u, (t.sources ? t.sources[i] : s.t.replace(/ \((?:page|texte|document)?[^()]*lue? le [^)]*\)$/, "")) + (dits ? " (" + dits + ")" : "")).replace("<a ", "<a " + (la ? 'hreflang="' + la + '" ' : ""));
   }), L.autresSources) + "</div>\n");
@@ -1177,13 +1183,14 @@ function pageQuestions() {
       var x = KB.faq.filter(function (y) { return y.q === q; })[0];
       if (!x) throw new Error("Question absente de app/kb.js : " + q);
       var f = KB.fiches.filter(function (y) { return y.id === x.fiche; })[0], s = f.sources.filter(function (y) { return y.u; }).length;
-      h.push('<h3 id="' + ancre(q) + '">' + esc(q) + "</h3>\n<p>" + esc(x.a) + '</p>\n<p class="qu-suite"><a href="../fiches/' + page(f) + '">' + esc(f.titre) + "</a>, avec " + (s > 1 ? "ses " + s + " sources officielles" : "sa source officielle") + "</p>\n");
+      // La première de chaque thème reste ouverte : elle montre à quoi ressemble une réponse.
+      h.push('<details class="qu-plus"' + (q === t.questions[0] ? " open" : "") + "><summary><h3>" + esc(q) + '</h3></summary><p id="' + ancre(q) + '">' + esc(x.a) + '</p><p class="qu-suite"><a href="../fiches/' + page(f) + '">' + esc(f.titre) + "</a>, avec " + (s > 1 ? "ses " + s + " sources officielles" : "sa source officielle") + "</p></details>\n");
     });
-    if (t.plus) h.push('<h3 class="qu-titre">D\'autres questions du même thème</h3>\n' + t.plus.map(function (q) {
+    if (t.plus) h.push(t.plus.map(function (q) {
       var x = KB.faq.filter(function (y) { return y.q === q; })[0];
       if (!x) throw new Error("Question absente de app/kb.js : " + q);
       var f = KB.fiches.filter(function (y) { return y.id === x.fiche; })[0];
-      return '<details class="qu-plus" id="' + ancre(q) + '"><summary>' + esc(q) + "</summary><p>" + esc(x.a) + '</p><p class="qu-suite"><a href="../fiches/' + page(f) + '">' + esc(f.titre) + "</a>, avec ses sources officielles</p></details>\n";
+      return '<details class="qu-plus"><summary><h3>' + esc(q) + '</h3></summary><p id="' + ancre(q) + '">' + esc(x.a) + '</p><p class="qu-suite"><a href="../fiches/' + page(f) + '">' + esc(f.titre) + "</a>, avec ses sources officielles</p></details>\n";
     }).join(""));
     if (t.documents) h.push('<div class="qu-docs"><h3>Documents et outils utiles</h3>\n<ul>' + t.documents.map(function (d) { return '<li><a href="' + esc(d[1]) + '" rel="noopener">' + esc(d[0]) + "</a><span>" + esc(d[2]) + "</span></li>"; }).join("\n") + "</ul></div>\n");
     h.push('<p class="hint">Sur le forum : ' + t.exemples.map(function (e) { return '<a href="' + esc(e[1]) + '" rel="noopener">' + esc(e[0]) + "</a>"; }).join(", ") + ".</p></section>\n");
@@ -1191,7 +1198,7 @@ function pageQuestions() {
   h.push('</div>\n<aside class="detail-cote">\n<div class="bloc cle"><h2>Par thème</h2>' + Q.THEMES.map(function (t) { return '<a href="#' + t.id + '">' + esc(t.nom) + "</a>"; }).join("\n") + '</div>\n<div class="bloc"><h2>Pour aller plus loin</h2><a href="../fiches/">Toutes les fiches</a><a href="../salaire-net/">Du brut au net</a><a href="../communes/">Toutes les communes</a><a href="../frontaliers/">Le guide des frontaliers</a><a href="../sources/">Nos sources officielles</a></div>\n</aside>\n</div>\n</main>\n');
   var corps = h.join("");
   return { fichier: "questions/index.html", corps: corps, rendre: function (date) {
-    return tete({ titre: "Vivre et travailler au Luxembourg : " + n + " questions, réponses sourcées", desc: desc, url: url, type: "article", css: "questions.css?v=2", langues: versionsOutil("questions"), ld: graphe(titre, desc, url, date, [["Accueil", ""], ["Questions", "questions/"]]) }) + corps + PIED;
+    return tete({ titre: "Vivre et travailler au Luxembourg : " + n + " questions, réponses sourcées", desc: desc, url: url, type: "article", css: "questions.css?v=3", langues: versionsOutil("questions"), ld: graphe(titre, desc, url, date, [["Accueil", ""], ["Questions", "questions/"]]) }) + corps + PIED;
   } };
 }
 
