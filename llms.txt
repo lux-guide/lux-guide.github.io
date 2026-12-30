@@ -11,6 +11,7 @@
 - [Du brut au net](https://lux-guide.github.io/salaire-net/): salaires nets par classe d'impôt
 - [Loyers et trajets par commune](https://lux-guide.github.io/communes/loyers-et-trajets.html)
 - [Frontaliers](https://lux-guide.github.io/frontaliers/): impôt, télétravail, soins et allocations pour la France, la Belgique et l'Allemagne
+- [Assurance vie](https://lux-guide.github.io/assurance-vie/): quatre assureurs comparés par besoin : retraite, épargne, décès, prêt
 - [Lois comparées](https://lux-guide.github.io/lois/comparer.html): Luxembourg, France, Belgique
 - [Conventions collectives](https://lux-guide.github.io/lois/conventions.html)
 - [Ce qui change](https://lux-guide.github.io/actualites/)
@@ -69,6 +70,7 @@
 
 - [Contester une facture ou un service au Luxembourg](https://lux-guide.github.io/fiches/reclamation.html): Écrivez d'abord au professionnel. La médiation, gratuite, vient ensuite, et l'organisme compétent dépend du secteur.
 - [Internet et téléphonie au Luxembourg](https://lux-guide.github.io/fiches/telecom.html): Des délais très variables selon la saison, une solution provisoire à réclamer, et une médiation gratuite.
+- [Visiter et sortir au Luxembourg](https://lux-guide.github.io/fiches/sorties.html): Châteaux, casemates, sentiers, musées et lacs : où aller, seul ou en famille, et ce qui est gratuit.
 - [Langues et intégration au Luxembourg](https://lux-guide.github.io/fiches/langues.html): Trois langues administratives, l'anglais très présent au travail, et des cours publics pour adultes.
 - [Déchets et vie communale au Luxembourg](https://lux-guide.github.io/fiches/dechets.html): La commune fournit les bacs, publie le calendrier et donne accès au centre de recyclage.
 - [Chiens et animaux de compagnie au Luxembourg](https://lux-guide.github.io/fiches/animaux.html): Un chien se déclare à la commune, avec puce, certificat vétérinaire et assurance. Une taxe annuelle suit, fixée par chaque commune.

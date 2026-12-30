@@ -31,6 +31,9 @@ Le même script fabrique `salaire-net/` (à relancer après un changement de bar
 Portugais, allemand, italien (`pt/`, `de/`, `it/`) : des résumés, dans `_outils/traductions_<langue>.js` ; l'habillage
 est dans `_outils/langues.js`. Le script échoue si le français d'un texte traduit change, ou si un chiffre manque à la
 traduction. Après avoir relu : `node _outils/pages.js --relu pt arrivee`.
+Les lettres, les échéances, le loyer maximal et la page des frontaliers ont leurs mots à part (`lettres_langues.js`,
+`echeances_langues.js`, `loyer_langues.js`, `frontaliers_langues.js`), et leur propre relecture : `--relu-lettres`,
+`--relu-echeances`, `--relu-loyer`, `--relu-frontaliers`.
 
 Les fiches en anglais (`en/`) viennent de `_outils/traductions_en.js`. Si le français d'une fiche traduite
 change, le script échoue et la nomme : relire le français, corriger l'anglais, reporter l'empreinte donnée par
@@ -38,7 +41,8 @@ change, le script échoue et la nomme : relire le français, corriger l'anglais,
 
 Le guide répond aussi en anglais, portugais, allemand, italien et espagnol : `app/langues.js` reconnaît la langue de la
 question et cherche dans `<langue>/guide.json`, fabriqué par `pages.js`. Une fiche traduite a besoin de ses mots
-courants dans `_outils/mots_langues.js`, sinon `pages.js` s'arrête. `node _outils/questions_langues.js` pose de
+courants dans `_outils/mots_langues.js`, sinon `pages.js` s'arrête.
+Une question que les gens disent autrement : ajouter leur phrase dans `_outils/autres_mots.js`, sous la question qui y répond. `node _outils/questions_langues.js` pose de
 vraies questions dans chaque langue ; en ajouter une par fiche traduite.
 
 Refait les pages `fiches/*.html` et `communes/*.html`, `sitemap.xml` et `robots.txt` depuis `app/kb.js`. À relancer
@@ -158,6 +162,10 @@ La page publique `sources/index.html` est refaite par `node _outils/pages.js`.
 change pour le lecteur), `source` (titre et adresse du texte officiel lu), `fiche` si l'une en parle, `etat` pour une loi
 (En projet, Voté, Publié), `fin` pour le dernier jour utile, `une` pour l'accueil (trois lignes). `node _outils/pages.js`
 écrit ensuite la page, le flux RSS et le bloc de l'accueil.
+Une nouvelle marquée `une` se traduit aussi dans `_outils/accueil_langues.js` (titre et résumé, cinq langues) : `pages.js`
+signale celles qui manquent et refuse un chiffre oublié.
+
+Le menu a six familles, rangées par besoin. En français, elles sont dans `app/entete.js` (`FAMILLES`) : une page nouvelle y prend une entrée, et la rubrique ouverte se marque seule d'après l'adresse. Dans les autres langues, elles sont dans `_outils/langues.js` (`MENU`, puis `familles` pour les noms) et `app/menu.js` les anime.
 
 Des journaux, on ne donne que le lien : leur texte leur appartient.
 

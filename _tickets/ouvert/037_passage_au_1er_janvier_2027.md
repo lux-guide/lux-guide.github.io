@@ -13,7 +13,17 @@ conge_parental, animaux, vote, energie, et trois questions. Voir aussi app/avant
 - Puis `node _outils/pages.js`.
 
 - Le tableau des coefficients de `app/loyer.js` (ANNEE, COEF) : prendre celui de 2027 dès que logement.public.lu publie sa calculatrice à jour.
+- Réponse « Quel est le salaire minimum au Luxembourg ? » (six langues) : retirer le montant de 2026, garder 2 876,60 et 3 451,92 euros.
 - `_outils/comparaison.js` : salaire minimum du Luxembourg (2 876,60 en premier) et de la France (le Smic change au 1er janvier).
 - `node _outils/lois.js` : le 1er janvier, il prendra seul les versions 2027 du Code du travail, du Revis et des aides au logement (vérifié le 28-12 : les textes sont déjà publiés).
 - `_outils/conventions.js` : relire l'indice sur la page des paramètres sociaux du CCSS et corriger `salaires.indice` s'il a changé.
 - Les traductions (`_outils/traductions_*.js`) disent les mêmes phrases au futur : allocations et impots_classes à remettre au présent dans chaque langue, puis `--relu`.
+
+## Ajouté le 29 décembre 2026
+
+- `coup_dur`, « Qu'est-ce que le REVIS » : retirer le montant de 2026 une fois l'année passée, et vérifier les 2 018 euros de 2027 sur les paramètres sociaux de janvier (2 × 101,70 à l'indice 992,24). Même chose dans les cinq langues.
+- `transport`, « Quelle aide pour acheter un vélo ? », et `vehicule`, « L'État aide-t-il à louer une voiture électrique ? » : passer au présent, et relire Guichet.lu, dont la page vélo parlait encore de juin 2026.
+- `banque`, « Peut-on prêter son argent à l'État luxembourgeois ? » : mettre le taux et la date dès le communiqué officiel (attendu mi-janvier), puis passer au passé quand l'emprunt est vendu. Six langues.
+
+- Carburants et tabac : les réponses « L'essence, le mazout et le gaz en bouteille… » (energie) et « Le tabac va-t-il augmenter… » (cout_vie) sont au futur. La taxe réduite sur les carburants finit le 28 février 2027 : relire Legilux à cette date.
+- Allocation de naissance (allocations) et allocation pour un enfant handicapé (handicap) : enlever les montants de 2026, en six langues.

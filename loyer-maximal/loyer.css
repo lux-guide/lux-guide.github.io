@@ -6,7 +6,7 @@
 #lm .duo { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 14px; align-items: end; }
 #lm label { display: block; margin: 0 0 16px; font-size: 15px; font-weight: 550; line-height: 1.35; color: var(--text); }
 #lm label small { display: block; font-size: 13.5px; font-weight: 400; color: var(--text-2); }
-#lm input { display: block; width: 100%; min-height: 48px; margin: 6px 0 0; padding: 8px 12px; border: 1px solid var(--border-fort); border-radius: 10px; background: var(--surface); color: var(--text); font: inherit; font-size: 16px; font-weight: 450; }
+#lm input, #lm select { display: block; width: 100%; min-height: 48px; margin: 6px 0 0; padding: 8px 12px; border: 1px solid var(--border-fort); border-radius: 10px; background: var(--surface); color: var(--text); font: inherit; font-size: 16px; font-weight: 450; }
 #lm summary { display: flex; align-items: center; min-height: 44px; margin-bottom: 8px; color: var(--accent); font-weight: 600; cursor: pointer; }
 #lm summary::before { content: "+"; width: 22px; font-size: 20px; }
 #lm details[open] summary::before { content: "−"; }

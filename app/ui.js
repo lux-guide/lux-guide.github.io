@@ -629,6 +629,7 @@
     ["luxguide.droits.v1", "Votre situation dans « À quoi ai-je droit »"],
     ["luxguide.echeances.v1", "Vos dates, sur la page Mes échéances"],
     ["luxguide.loyer.v1", "Votre loyer, sur la page Loyer maximal"],
+    ["luxguide.epargne.v1", "Votre âge et votre foyer, sur la page Épargne et retraite dans une autre langue"],
     ["luxguide.pays.v1", "Votre pays, sur la page Frontaliers"],
     ["luxguide.chemin.v1", "La situation choisie sur l'accueil et les étapes déjà ouvertes"],
     ["luxguide.lignes.dst", "Le dernier lieu cherché dans l'onglet Bus, tram et train"],
@@ -1305,11 +1306,11 @@
     var nbCats = {};
     window.KB.fiches.forEach(function (f) { nbCats[f.cat] = 1; });
 
-    // Les memes trois familles que le menu du haut.
+    // Trois familles, avec les mots du menu du haut.
     var FAMILLES = [
-      ["Guide d'installation", "Pour qui vient d'arriver", ["parcours", "fiches", "faq"]],
-      ["Budget", "Pour tout le monde", ["budget", "simulateur", "avantages", "comparateur", "epargne"]],
-      ["Où vivre", "Pour tout le monde", ["trouver", "portrait", "cartes", "carte", "lignes", "jeux"]]
+      ["Démarches", "Pour qui arrive ou déménage", ["parcours", "fiches", "faq"]],
+      ["Argent", "Pour tout le monde", ["budget", "simulateur", "avantages", "comparateur", "epargne"]],
+      ["Logement et vie ici", "Pour tout le monde", ["trouver", "portrait", "cartes", "carte", "lignes", "jeux"]]
     ];
     // Titre, texte, compte.
     var OUTILS = {
@@ -1510,7 +1511,7 @@
     ["Sante", ["matricule", "sante_pratique", "assurance_sante", "maladie", "handicap"]],
     ["Famille", ["couple", "conge_parental", "allocations", "garde", "ecole", "etudes", "separation", "violences", "deces"]],
     ["Mobilite", ["transport", "permis", "vehicule", "assurance_auto"]],
-    ["Quotidien", ["langues", "telecom", "dechets", "animaux", "reclamation"]]
+    ["Quotidien", ["langues", "sorties", "telecom", "dechets", "animaux", "reclamation"]]
   ];
   function rangTheme(c) {
     for (var i = 0; i < ORDRE_FICHES.length; i++) if (ORDRE_FICHES[i][0] === c) return i;

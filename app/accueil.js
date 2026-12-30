@@ -13,6 +13,10 @@
 
   var C = window.CARTE_ACCUEIL, zone = document.getElementById("carte-accueil");
   if (!C || !zone) return;
+  // Les accueils des autres langues posent leurs mots dans la page
+  // (_outils/accueil_langues.js) ; sans eux, la carte parle français.
+  var M = window.CARTE_MOTS || {};
+  function dire(k, fr) { return M[k] || fr; }
 
   // Le cadre du dessin, dans les unités du fichier (le pays fait 1000 de haut).
   // De la marge à gauche et à droite : les noms s'y écrivent, hors du pays.
@@ -37,14 +41,14 @@
     if (m < 60) return m + "\u00a0min";
     return Math.floor(m / 60) + "\u00a0h" + (m % 60 ? "\u00a0" + (m % 60 < 10 ? "0" : "") + (m % 60) : "");
   }
-  function euros(n) { return String(n).replace(/\B(?=(\d{3})+$)/g, "\u00a0") + "\u00a0€"; }
+  function euros(n) { if (M.sep) { var s = String(n).replace(/\B(?=(\d{3})+$)/g, M.sep); return M.avant ? "€" + s : s + "\u00a0€"; } return String(n).replace(/\B(?=(\d{3})+$)/g, "\u00a0") + "\u00a0€"; }
   function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;"); }
   function px(x) { return ((x - X0) / L * 100).toFixed(2) + "%"; }
   function py(y) { return ((y - Y0) / H * 100).toFixed(2) + "%"; }
   function sansAccent(s) { return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, " ").trim(); }
 
   var communes = C.communes.map(function (c) {
-    return { nom: c[0], page: "communes/" + c[1] + ".html", min: c[2], loyer: c[3], x: c[4], y: c[5], d: c[6], cle: sansAccent(c[0]) };
+    return { nom: c[0], page: (M.base || "") + "communes/" + c[1] + ".html", min: c[2], loyer: c[3], x: c[4], y: c[5], d: c[6], cle: sansAccent(c[0]) };
   });
   function trouver(nom) { return communes.filter(function (c) { return c.nom === nom; })[0]; }
   function classe(c) {
@@ -79,7 +83,7 @@
     REPERES.forEach(function (r) {
       var c = trouver(r.nom); if (!c) return;
       h += '<span class="pays-nom ' + r.cote + (r.large ? " pays-large" : "") + '" aria-hidden="true" style="left:' + px(r.x) + ";top:" + py(r.y) + '"><b>' + esc(c.nom) + "</b>" +
-        (r.nom === "Luxembourg" ? "la capitale" : c.min === null ? "" : duree(c.min)) + "</span>";
+        (r.nom === "Luxembourg" ? dire("capitale", "la capitale") : c.min === null ? "" : duree(c.min)) + "</span>";
     });
     h += '<span class="pays-degre" aria-hidden="true" style="left:' + px(g.x + demi) + ';top:0">6°\u00a030\u2032 E</span><span class="pays-degre n" aria-hidden="true" style="right:0;top:' + py(g.y) + '">50° N</span>';
     return '<div class="pays-scene">' + h + '<div class="pays-etiquette" hidden></div></div>';
@@ -87,10 +91,10 @@
 
   function legende() {
     var s = C.sources || {}, j = String(s.trajet || "").match(/(\d\d)\/(\d\d)\/(\d{4})/);
-    var h = '<figcaption class="pays-legende"><p class="pays-titre">Temps de trajet vers la capitale, en transport public</p><div class="pays-rampe" aria-hidden="true">';
-    for (var i = 0; i <= BORNES.length; i++) h += '<span><i class="k' + i + '"></i>' + (i < BORNES.length ? "<em>" + duree(BORNES[i]) + "</em>" : "<em>et plus</em>") + "</span>";
-    h += '</div><p class="pays-source">Calcul du site d\'après les horaires officiels (data.public.lu)' +
-      (j ? ", " + (+j[1]) + " " + MOIS[j[2] - 1] + " " + j[3] : "") + ", arrivée avant 8\u00a0h\u00a030.</p></figcaption>";
+    var h = '<figcaption class="pays-legende"><p class="pays-titre">' + dire("titre", "Temps de trajet vers la capitale, en transport public") + '</p><div class="pays-rampe" aria-hidden="true">';
+    for (var i = 0; i <= BORNES.length; i++) h += '<span><i class="k' + i + '"></i>' + (i < BORNES.length ? "<em>" + duree(BORNES[i]) + "</em>" : "<em>" + dire("plus", "et plus") + "</em>") + "</span>";
+    h += '</div><p class="pays-source">' + (M.source || 'Calcul du site d\'après les horaires officiels (data.public.lu)' +
+      (j ? ", " + (+j[1]) + " " + MOIS[j[2] - 1] + " " + j[3] : "") + ", arrivée avant 8\u00a0h\u00a030.") + "</p></figcaption>";
     return h;
   }
 
@@ -109,12 +113,12 @@
     etiq.hidden = !c;
     if (!c) return;
     etiq.classList.toggle("lien", !!lien);
-    etiq.innerHTML = "<b>" + esc(c.nom) + "</b><dl><div><dt>Vers la capitale</dt><dd>" +
-      (c.nom === "Luxembourg" ? "vous y êtes" : c.min === null ? "non trouvé" : duree(c.min)) + "</dd></div><div><dt>Loyer annoncé</dt><dd>" +
-      (c.loyer === null ? "non publié" : euros(c.loyer) + " par mois") + "</dd></div></dl>" +
+    etiq.innerHTML = "<b>" + esc(c.nom) + "</b><dl><div><dt>" + dire("vers", "Vers la capitale") + "</dt><dd>" +
+      (c.nom === "Luxembourg" ? dire("ici", "vous y êtes") : c.min === null ? dire("absent", "non trouvé") : duree(c.min)) + "</dd></div><div><dt>" + dire("loyer", "Loyer annoncé") + "</dt><dd>" +
+      (c.loyer === null ? dire("nonPublie", "non publié") : euros(c.loyer) + dire("mois", " par mois")) + "</dd></div></dl>" +
       // Le loyer ne se voit qu'ici : sa source s'écrit ici aussi.
-      (c.loyer === null ? "" : '<p>Un appartement, annonces ' + annees + ", Observatoire de l'Habitat</p>") +
-      (lien ? '<a href="' + c.page + '">Ouvrir la page de la commune</a>' : "");
+      (c.loyer === null ? "" : "<p>" + (M.note || "Un appartement, annonces " + annees + ", Observatoire de l'Habitat") + "</p>") +
+      (lien ? '<a href="' + c.page + '">' + dire("ouvrir", "Ouvrir la page de la commune") + "</a>" : "");
     // Au-dessus de la commune, ou dessous quand elle est en haut de la carte,
     // et toujours dans le cadre : au bord, l'étiquette sortait de l'écran.
     var l = scene.clientWidth, ech = l / L, x = (c.x - X0) * ech, y = (c.y - Y0) * ech, b = etiq.offsetWidth, t = etiq.offsetHeight;

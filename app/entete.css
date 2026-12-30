@@ -28,11 +28,11 @@ nav.tabs > a.entree { display: inline-flex; align-items: center; gap: 7px; }
    jamais a la ligne : une barre sur deux ou trois lignes deplace le contenu de
    la page a chaque redimensionnement.
 
-   Les sections sont dix, et dix noms alignes ne se lisent plus : on les
-   parcourt tous avant d'en choisir un. Elles sont donc rangees en trois
-   familles derriere un menu, ce qui laisse cinq entrees dans la barre. Le menu
-   a la place d'ecrire ce que contient chaque section, ce que l'onglet nu ne
-   pouvait pas faire.
+   Vingt-huit entrees alignees ne se liraient pas. Elles sont rangees en six
+   familles, une par besoin, de trois a six entrees chacune. Le menu a la place
+   d'ecrire ce que contient chaque section, ce que l'onglet nu ne pouvait pas
+   faire. Le nom du site, a gauche, ramene a l'accueil : l'entree « Accueil »
+   ne sert que la ou elle a sa place, dans la barre du telephone.
 
    Le nom du guide tient sur deux lignes dans son cartouche et ne disparait a
    aucune largeur. En dessous de 560 px environ, la bande de sections defile,
@@ -162,6 +162,9 @@ nav.tabs button.grp-btn.actif {
 /* Familles de sections. Le chevron dit qu'il y a un menu dessous, et il
    pivote quand il est ouvert : sans ce signe, un bouton qui n'ouvre pas la
    page qu'on attend se lit comme une panne. */
+.familles { display: contents; }
+nav.tabs > .tab-menu, nav.tabs > .tab-chercher,
+nav.tabs > #tab-accueil, nav.tabs > a.entree:first-child { display: none; }
 .grp { position: relative; flex: none; display: flex; align-items: center; }
 nav.tabs button.grp-btn { display: inline-flex; align-items: center; gap: 7px; }
 .chev {
@@ -194,8 +197,8 @@ nav.tabs .menu button i, nav.tabs .menu a i {
 }
 nav.tabs .menu button:hover, nav.tabs .menu a:hover,
 nav.tabs .menu a:focus-visible { background: var(--surface-2); }
-nav.tabs .menu button[aria-current="page"] { background: var(--accent-soft); }
-nav.tabs .menu button[aria-current="page"] b { color: var(--accent); }
+nav.tabs .menu [aria-current] { background: var(--accent-soft); }
+nav.tabs .menu [aria-current] b { color: var(--accent); }
 
 /* L'assistant n'est pas une page de plus, c'est quelqu'un qui attend. Un point
    qui respire le signale, discretement : pas de couleur criarde, pas de
@@ -325,6 +328,19 @@ main[tabindex="-1"]:focus, h1[tabindex="-1"]:focus, section.panel[tabindex="-1"]
    tout ce qui est fixe dedans, et la barre se collerait sous lui. */
 .onglet-ico, nav.tabs .ct { display: none; }
 
+/* Entre le telephone et le grand ecran, six familles et l'assistant tiennent
+   encore sur la ligne, a condition de serrer. */
+@media (min-width: 880px) and (max-width: 1079px) {
+  .top-in { gap: 8px; padding-left: 16px; padding-right: 16px; }
+  nav.tabs button, nav.tabs > a.entree { padding: 8px 7px; font-size: 13px; }
+  nav.tabs button.grp-btn { gap: 5px; }
+  .tab-pt { display: none; }
+}
+@media (min-width: 880px) and (max-width: 939px) {
+  nav.tabs button, nav.tabs > a.entree { padding: 8px 5px; font-size: 12.5px; }
+  .top-outils { gap: 4px; }
+}
+
 @media (max-width: 879px) {
   :root { --h-bas: 60px; }
   header.top { background: var(--surface); backdrop-filter: none; -webkit-backdrop-filter: none; }
@@ -333,14 +349,14 @@ main[tabindex="-1"]:focus, h1[tabindex="-1"]:focus, section.panel[tabindex="-1"]
 
   nav.tabs, nav.tabs[data-defile] {
     position: fixed; left: 0; right: 0; bottom: 0; z-index: 61; margin: 0;
-    display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0; align-items: stretch;
+    display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; align-items: stretch;
     height: calc(var(--h-bas) + env(safe-area-inset-bottom));
     padding: 0 max(4px, env(safe-area-inset-right)) env(safe-area-inset-bottom) max(4px, env(safe-area-inset-left));
     background: var(--surface); border-top: 1px solid var(--border);
     overflow: visible; -webkit-mask-image: none; mask-image: none;
   }
-  .grp { align-items: stretch; min-width: 0; position: static; }
-  nav.tabs > button, nav.tabs > a.entree, nav.tabs button.grp-btn, nav.tabs button.tab-assistant {
+  nav.tabs > button, nav.tabs > .tab-menu, nav.tabs > .tab-chercher, nav.tabs > #tab-accueil,
+  nav.tabs > a.entree, nav.tabs > a.entree:first-child, nav.tabs button.tab-assistant {
     display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px;
     width: 100%; min-width: 0; padding: 6px 2px; border-radius: 0; background: none;
     font-size: 11.5px; line-height: 1.1; font-weight: 550; text-align: center;
@@ -348,18 +364,41 @@ main[tabindex="-1"]:focus, h1[tabindex="-1"]:focus, section.panel[tabindex="-1"]
   nav.tabs .onglet-ico { display: block; width: 23px; height: 23px; }
   nav.tabs .lg, nav.tabs .chev, nav.tabs .tab-pt { display: none; }
   nav.tabs .ct { display: inline; }
-  nav.tabs button[aria-current="page"], nav.tabs button.grp-btn.actif,
-  nav.tabs button.tab-assistant[aria-expanded="true"] { background: none; }
-  nav.tabs button.grp-btn[aria-expanded="true"] { color: var(--accent); }
+  nav.tabs > button[aria-current="page"], nav.tabs button.tab-assistant[aria-expanded="true"] { background: none; }
+  nav.tabs > .tab-menu[aria-expanded="true"] { color: var(--accent); }
   /* L'entree ouverte porte un trait au bord : la couleur seule ne suffit pas. */
-  nav.tabs > button[aria-current="page"], nav.tabs button.grp-btn.actif { box-shadow: inset 0 2px 0 var(--accent); }
+  nav.tabs > button[aria-current="page"], nav.tabs > .tab-menu[aria-expanded="true"] { box-shadow: inset 0 2px 0 var(--accent); }
 
-  .menu {
-    left: 8px; right: 8px; bottom: calc(var(--h-bas) + 8px + env(safe-area-inset-bottom));
-    min-width: 0; max-width: none; max-height: calc(100dvh - var(--h-top) - var(--h-bas) - 24px); overflow-y: auto;
-    box-shadow: 0 -10px 44px rgba(11, 15, 22, .24);
+  /* « Menu » ouvre toutes les familles sur une page, entre les deux barres :
+     chaque entree est a un doigt, sans ouvrir les familles une a une. Les
+     textes d'aide n'y sont pas, les noms suffisent et tout se voit d'un coup. */
+  nav.tabs > .familles { display: none; }
+  nav.tabs > .familles.ouvert {
+    display: block; position: fixed; z-index: 60; left: 0; right: 0; top: var(--h-top);
+    bottom: calc(var(--h-bas) + env(safe-area-inset-bottom));
+    overflow-y: auto; overscroll-behavior: contain; background: var(--bg);
+    padding: 4px max(12px, env(safe-area-inset-right)) 20px max(12px, env(safe-area-inset-left));
   }
-  nav.tabs .menu button, nav.tabs .menu a { padding: 11px 13px; min-height: 44px; font-size: 14.5px; }
+  .familles .grp { display: block; position: static; padding-top: 12px; }
+  nav.tabs .familles button.grp-btn, nav.tabs .familles button.grp-btn.actif {
+    display: flex; min-height: 0; width: auto; padding: 0 4px 7px; gap: 8px; background: none; cursor: default;
+    font-size: 14px; font-weight: 650; color: var(--accent);
+  }
+  .familles .grp-btn .onglet-ico { width: 19px; height: 19px; }
+  .familles .menu {
+    position: static; display: grid; grid-template-columns: 1fr 1fr; gap: 6px;
+    min-width: 0; max-width: none; padding: 0; border: 0; box-shadow: none; background: none; border-radius: 0;
+  }
+  @media (min-width: 560px) { .familles .menu { grid-template-columns: repeat(3, 1fr); } }
+  nav.tabs .menu button, nav.tabs .menu a {
+    display: flex; align-items: center; min-height: 46px; padding: 7px 12px;
+    background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+  }
+  nav.tabs .menu button b, nav.tabs .menu a b { font-size: 14px; line-height: 1.25; font-weight: 560; }
+  nav.tabs .menu button i, nav.tabs .menu a i { display: none; }
+  nav.tabs .menu [aria-current] { border-color: var(--accent); }
+  /* La recherche est dans la barre, sous le pouce : pas deux loupes. */
+  .outil.outil-chercher { display: none; }
 
   /* « Question » est dans la barre : le bouton rond, qui recouvrait le texte,
      n'a plus de raison d'etre ici. */

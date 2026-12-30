@@ -114,13 +114,14 @@
     Array.from(t).forEach(function (x) { var p = unescape(encodeURIComponent(x)).length; if (n + p > 74) { o.push(c); c = " "; n = 1; } c += x; n += p; });
     return o.concat(c).join("\r\n");
   }
-  function agenda(l, maintenant) {
+  // `X` : les mots d'une autre langue, sinon le français.
+  function agenda(l, maintenant, X) {
     function net(t) { return t.replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,"); }
     function plat(d) { return iso(d).replace(/-/g, ""); }
     var t = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Vivre au Luxembourg//Echeances//FR", "CALSCALE:GREGORIAN"];
     l.forEach(function (x) {
       t.push("BEGIN:VEVENT", "UID:" + x.r.id + "-" + plat(x.j) + "@lux-guide.github.io", "DTSTAMP:" + maintenant.toISOString().replace(/[-:]|\.\d+/g, ""), "DTSTART;VALUE=DATE:" + plat(x.j), "DTEND;VALUE=DATE:" + plat(jours(x.j, 1)),
-        "SUMMARY:" + net((x.r.debut ? "Dès aujourd'hui : " : "Dernier jour : ") + x.titre), "DESCRIPTION:" + net(x.r.quand + ". " + x.r.n + " Source : " + x.r.s[1]), "TRANSP:TRANSPARENT");
+        "SUMMARY:" + net((x.r.debut ? X ? X.ui.des : "Dès aujourd'hui : " : X ? X.ui.der : "Dernier jour : ") + x.titre), "DESCRIPTION:" + net((X ? X.r[x.r.id].slice(1).join(". ") + " " + X.ui.source + ": " : x.r.quand + ". " + x.r.n + " Source : ") + x.r.s[1]), "TRANSP:TRANSPARENT");
       if (!x.r.debut) t.push("BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:" + net(x.titre), "TRIGGER:-P7D", "END:VALARM");
       t.push("END:VEVENT");
     });
@@ -133,38 +134,50 @@
   // ---------- La page ----------
   var zone = document.getElementById("ec"), form = zone.querySelector("form"), res = zone.querySelector(".ec-res"), barre = zone.querySelector(".ec-barre");
   var auj = new Date(); auj = new Date(auj.getFullYear(), auj.getMonth(), auj.getDate());
+  // Dans une autre langue, la page porte ses mots. Les dates données sont gardées sous la
+  // même clé : elles suivent la personne d'une langue à l'autre.
+  var autre = document.getElementById("ec-l"), X = autre && JSON.parse(autre.textContent), LA = document.documentElement.lang;
+  function ui(k, fr) { return X ? X.ui[k] : fr; }
+  function nommer(l) {
+    if (X) l.forEach(function (x) { var t = X.r[x.r.id][0]; x.titre = typeof t === "string" ? t : x.r.id === "impot" ? t[1].replace("{0}", x.j.getFullYear() - 1) : t[V.tiers ? 1 : 2]; });
+    return l;
+  }
+  function jour(d) { return X ? d.toLocaleDateString({ en: "en-GB", pt: "pt-PT" }[LA] || LA, { day: "numeric", month: "long", year: "numeric" }) : dit(d); }
   var V = {}; try { V = JSON.parse(localStorage.getItem(CLE)) || {}; } catch (e) {}
 
   function formulaire() {
     form.innerHTML = EVENEMENTS.map(function (e) {
-      if (!e[2]) return '<label class="ec-case seul"><input type="checkbox" data-k="' + e[0] + '"' + (V[e[0]] ? " checked" : "") + "> Un étudiant dans la famille</label>";
+      if (X) e = [e[0], X.ev[e[0]][0], e[2] && e[2].map(function (o, i) { var m = X.ev[e[0]][i + 1]; return o[2] ? [o[0], m[0], o[2].map(function (c, j) { return [c[0], m[j + 1]]; })] : [o[0], m]; })];
+      if (!e[2]) return '<label class="ec-case seul"><input type="checkbox" data-k="' + e[0] + '"' + (V[e[0]] ? " checked" : "") + "> " + ui("etudiant", "Un étudiant dans la famille") + "</label>";
       return '<div class="ec-ev"><label for="ec-' + e[0] + '">' + esc(e[1]) + '</label><input type="date" id="ec-' + e[0] + '" data-k="' + e[0] + '" min="2000-01-01" max="2099-12-31" value="' + esc(V[e[0]] || "") + '">' +
         (e[2].length ? '<div class="ec-opt" data-pour="' + e[0] + '"' + (lire(V[e[0]]) ? "" : " hidden") + ">" + e[2].map(function (o) {
           if (o[2]) return "<label>" + esc(o[1]) + '<select data-k="' + o[0] + '">' + o[2].map(function (c) { return '<option value="' + c[0] + '"' + ((V[o[0]] || "") === c[0] ? " selected" : "") + ">" + esc(c[1]) + "</option>"; }).join("") + "</select></label>";
           return '<label class="ec-case"><input type="checkbox" data-k="' + o[0] + '"' + (V[o[0]] ? " checked" : "") + "> " + esc(o[1]) + "</label>";
         }).join("") + "</div>" : "") + "</div>";
-    }).join("") + '<p class="hint">Vos dates restent dans ce navigateur. <button type="button" class="ec-vider">Tout effacer</button></p>';
+    }).join("") + '<p class="hint">' + ui("garde", "Vos dates restent dans ce navigateur.") + ' <button type="button" class="ec-vider">' + ui("effacer", "Tout effacer") + "</button></p>";
   }
   function reste(j) {
     var n = Math.round((j - auj) / 864e5);
+    if (X) return n === 0 ? X.ui.auj : n === 1 ? X.ui.demain : n < 0 ? X.ui.passe : n < 60 ? X.ui.jours.replace("{0}", n) : X.ui.mois.replace("{0}", Math.round(n / 30.44));
     return n === 0 ? "aujourd'hui" : n === 1 ? "demain" : n < 0 ? "passé" : n < 60 ? "dans " + n + " jours" : "dans " + Math.round(n / 30.44) + " mois";
   }
   function ligne(x) {
-    var r = x.r, n = Math.round((x.j - auj) / 864e5);
-    return '<li class="' + (!x.passe && !r.debut && n <= 14 ? "proche" : "") + '"><p class="ec-date"><b>' + dit(x.j) + "</b><span>" + (x.passe && r.debut ? "possible depuis" : reste(x.j)) + "</span></p><div><h3>" + esc(x.titre) + "</h3><p>" + esc(r.quand) + ". " + esc(r.n) + '</p><p class="ec-liens">' +
-      (r.l ? '<a href="../lettres/#' + r.l[0] + '">' + esc(r.l[1]) + "</a>" : "") + '<a href="../fiches/' + r.f[0].replace(/_/g, "-") + '.html">Fiche : ' + esc(r.f[1]) + '</a><a href="' + r.s[1] + '" target="_blank" rel="noopener">Source</a></p></div></li>';
+    var r = x.r, n = Math.round((x.j - auj) / 864e5), m = X && X.r[r.id];
+    return '<li class="' + (!x.passe && !r.debut && n <= 14 ? "proche" : "") + '"><p class="ec-date"><b>' + jour(x.j) + "</b><span>" + (x.passe && r.debut ? ui("depuis", "possible depuis") : reste(x.j)) + "</span></p><div><h3>" + esc(x.titre) + "</h3><p>" + esc(m ? m[1] : r.quand) + ". " + esc(m ? m[2] : r.n) + '</p><p class="ec-liens">' +
+      (m ? (r.l ? '<a href="' + X.lettres[r.l[0]][0] + '">' + ui("lettre") + ": " + esc(X.lettres[r.l[0]][1]) + "</a>" : "") + '<a href="' + X.fiches[r.f[0]][0] + '">' + ui("guide") + ": " + esc(X.fiches[r.f[0]][1]) + '</a><a href="' + r.s[1] + '" target="_blank" rel="noopener" hreflang="fr">' + ui("source") + "</a></p></div></li>" :
+      (r.l ? '<a href="../lettres/#' + r.l[0] + '">' + esc(r.l[1]) + "</a>" : "") + '<a href="../fiches/' + r.f[0].replace(/_/g, "-") + '.html">Fiche : ' + esc(r.f[1]) + '</a><a href="' + r.s[1] + '" target="_blank" rel="noopener">Source</a></p></div></li>');
   }
   function peindre() {
-    var l = calculer(V, auj), suite = l.filter(function (x) { return !x.passe; }), vieux = l.filter(function (x) { return x.passe; });
+    var l = nommer(calculer(V, auj)), suite = l.filter(function (x) { return !x.passe; }), vieux = l.filter(function (x) { return x.passe; });
     var perso = l.some(function (x) { return x.r.e; });
     // Une démarche en retard passe devant : c'est la plus pressée.
-    res.innerHTML = (vieux.length ? '<div class="ec-retard"><h2 tabindex="-1">Date passée, est-ce fait\u00a0?</h2><p class="hint">Si la démarche reste à faire, faites-la maintenant, ou demandez à l\'administration ce qui est encore possible.</p><ol>' + vieux.map(ligne).join("") + "</ol></div>" : "") +
-      '<h2 tabindex="-1">' + (perso ? "Votre calendrier" : "La prochaine date, pour tous") + "</h2>" +
-      (perso && suite.length ? '<p class="ec-actions"><button type="button" class="btn ec-ics">Ajouter à mon agenda</button><span class="hint">Un fichier pour Google Agenda, Apple ou Outlook, avec un rappel une semaine avant chaque date limite.</span></p>' : "") +
+    res.innerHTML = (vieux.length ? '<div class="ec-retard"><h2 tabindex="-1">' + ui("retard", "Date passée, est-ce fait\u00a0?") + '</h2><p class="hint">' + ui("retardAide", "Si la démarche reste à faire, faites-la maintenant, ou demandez à l'administration ce qui est encore possible.") + "</p><ol>" + vieux.map(ligne).join("") + "</ol></div>" : "") +
+      '<h2 tabindex="-1">' + (perso ? ui("calendrier", "Votre calendrier") : ui("prochaine", "La prochaine date, pour tous")) + "</h2>" +
+      (perso && suite.length ? '<p class="ec-actions"><button type="button" class="btn ec-ics">' + ui("ajouter", "Ajouter à mon agenda") + '</button><span class="hint">' + ui("ics", "Un fichier pour Google Agenda, Apple ou Outlook, avec un rappel une semaine avant chaque date limite.") + "</span></p>" : "") +
       (suite.length ? "<ol>" + suite.map(ligne).join("") + "</ol>" : "");
     var s = suite[0];
     barre.hidden = !perso;
-    barre.querySelector("b").textContent = s ? suite.length + (suite.length > 1 ? " dates à venir" : " date à venir") : vieux.length + (vieux.length > 1 ? " dates passées" : " date passée");
+    barre.querySelector("b").textContent = s ? suite.length + " " + (suite.length > 1 ? ui("avn", "dates à venir") : ui("av1", "date à venir")) : vieux.length + " " + (vieux.length > 1 ? ui("pan", "dates passées") : ui("pa1", "date passée"));
   }
   form.addEventListener("submit", function (e) { e.preventDefault(); });
   // « change » pour une date : à la frappe, l'année passe par 0002 puis 0020.
@@ -182,8 +195,8 @@
       formulaire(); peindre(); form.querySelector("input").focus();
     } else if (e.target.closest(".ec-ics")) {
       var a = document.createElement("a");
-      a.href = URL.createObjectURL(new Blob([agenda(calculer(V, auj).filter(function (x) { return !x.passe; }), new Date())], { type: "text/calendar;charset=utf-8" }));
-      a.download = "mes-echeances-luxembourg.ics";
+      a.href = URL.createObjectURL(new Blob([agenda(nommer(calculer(V, auj)).filter(function (x) { return !x.passe; }), new Date(), X)], { type: "text/calendar;charset=utf-8" }));
+      a.download = ui("nom", "mes-echeances-luxembourg") + ".ics";
       document.body.appendChild(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(a.href); }, 2000);
     } else if (e.target.closest(".ec-barre button")) {
       res.scrollIntoView({ block: "start" }); res.querySelector("h2").focus({ preventScroll: true });

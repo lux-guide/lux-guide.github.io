@@ -178,8 +178,8 @@ window.PREVOYANCE = (function () {
     // motive, et l'ecran ne dessine alors aucun graphique.
     if (!impose) {
       out.refus.push("La déduction suppose d'être imposé au Luxembourg. C'est le lieu " +
-        "d'imposition qui décide, pas le lieu d'habitation : un frontalier imposé au " +
-        "Luxembourg y a droit, un résident imposé ailleurs n'y a pas droit.");
+        "d'imposition qui décide, pas le lieu d'habitation. Un frontalier y a droit s'il " +
+        "demande à être imposé comme un résident ; un résident imposé ailleurs n'y a pas droit.");
       return out;
     }
 

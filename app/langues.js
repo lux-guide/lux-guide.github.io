@@ -11,18 +11,18 @@
   var PETITS = {
     fr: "le la les l un une des de du d au aux et ou a en pour dans sur par avec est sont il elle je j tu nous vous ils que qu qui quoi comment quand combien dois doit puis peux peut mon ma mes mais ce cette ces son sa ses y n ne pas plus s se si faut quel quelle quels quelles c ai suis etre avoir faire fait me moi mon votre notre leur chez sans sous apres avant pourquoi on t m cela ca trop au",
     en: "the i my how much many do does did can could is are am be a an to where when what which who why in on of for and or it its me we you your our they need have has had must should would will want get if with without from at not no this that there any some by about after before as luxembourg won don didn doesn t s give gives back today he she me us so just tonight tomorrow",
-    pt: "o a os as um uma de do da dos das no na nos nas em e ou que como quanto quanta quantos quantas onde quando qual quais quem posso pode devo tenho tem ter meu minha meus minhas eu me nao se para por com sem ao aos sou estou esta e ser fazer faco foi ha isso este esta mais preciso quero porque depois antes luxemburgo peco pedir hoje vou ja ate minha me te lhe queremos quer precisamos temos podemos",
+    pt: "o a os as um uma de do da dos das no na nos nas em e ou que como quanto quanta quantos quantas onde quando qual quais quem posso pode devo tenho tem ter meu minha meus minhas eu me nao se para por com sem ao aos sou estou esta e ser fazer faco foi ha isso este esta mais preciso quero porque depois antes luxemburgo peco pedir hoje vou ja ate minha me te lhe queremos quer precisamos temos podemos vale pena",
     de: "der die das den dem des ein eine einen einem einer ich du er sie es wir ihr mein meine meinen meinem meiner wie viel viele wo wann was wer warum welche welcher welches ist sind bin war hat habe haben kann muss darf soll will mochte und oder zu zum zur im in an am auf fur von vom mit ohne nicht kein keine bei nach aus um wenn man mir mich sich noch vor bekomme brauche mache machen tun luxemburg heute gibt jetzt schon wollen brauchen konnen mussen duerfen durfen sollen uns unser unsere",
     it: "il l d c lo la i gli le un uno una di del della dei delle dello al alla ai alle da dal dalla in nel nella nei e ed o che come quanto quanta quanti quante dove quando quale quali chi posso puo devo ho ha avere mio mia miei mie io mi non si per con senza su sul sono sei essere fare faccio cosa questo questa piu voglio serve perche dopo prima lussemburgo oggi adesso entro ci mi ti gia vogliamo dobbiamo possiamo abbiamo servono",
-    es: "el la los las lo un una unos unas de del al a en y e o u que como cuanto cuanta cuantos cuantas donde cuando cual cuales quien puedo puede debo tengo tiene tener hay mi mis su sus yo me no si se por para con sin sobre es son soy estoy esta este esto eso ser estar hacer hago fue ha he mas quiero necesito porque despues antes luxemburgo hoy ya hasta muy le nos les han hemos he queremos podemos tenemos necesitamos pasa vamos voy va vais"
+    es: "el la los las lo un una unos unas de del al a en y e o u que como cuanto cuanta cuantos cuantas donde cuando cual cuales quien puedo puede debo tengo llevo llevamos tiene tener hay mi mis su sus yo me no si se por para con sin sobre es son soy estoy esta este esto eso ser estar hacer hago fue ha he mas quiero necesito porque despues antes luxemburgo hoy ya hasta muy le nos les han hemos he queremos podemos tenemos necesitamos pasa vamos voy va vais"
   };
   // Des mots courants, qui disent la langue mais comptent aussi pour le sujet.
   var SIGNES = {
-    en: "got fine ticket salary salaries calculator earn was stolen lost bike phone bill wrong work job home house flat rent landlord pay tax school child children husband wife money car doctor help find open register holiday salary boss neighbour",
-    pt: "abrir empresa trabalhar votar apartamento bicicleta quero despedir preciso aprender pagar divorcio divorciar morreu mae pai bolsa estudo estudar casar consigo perdi emprego trabalho casa renda senhorio carro filho filha filhos marido mulher dinheiro escola imposto impostos medico autocarro comboio custa carta creche ajuda ferias receber vizinho patrao noite demito demitir faz",
-    de: "wurde gestohlen verloren fahrrad braucht pflege vater mutter arbeit wohnung miete vermieter zahlen geld kind kinder schule steuer steuern auto arzt hilfe krank urlaub mann frau kostet kostenlos schwanger nachbar chef lohn rente",
-    it: "appartamento bicicletta aprire internet dichiaro trovo licenziato licenziata lavorare pagare divorzio divorziare morto morta padre madre borsa studio studiare sposarsi riesco lavoro casa affitto proprietario soldi figlio figlia figli scuola tasse auto medico aiuto marito moglie costa andare diritto assegni ferie gratuito patente pensione vicino notte capo stipendio",
-    es: "salario sueldo cobro cobrar bruto pagar paga divorcio divorciarme murio madre padre beca estudios estudiar casarme perdi perdido empleo trabajo trabajar trabajando casa piso vivienda alquiler alquilar dueno propietario coche hijo hija hijos hijas marido mujer dinero escuela colegio impuesto impuestos medico autobus tren cuesta permiso carnet guarderia ayuda ayudas vacaciones vecino jefe empresa noche despedido despedida despedir dimitir paro jubilarme fianza abrir cuenta buscar encontrar encuentro aprender embarazada enfermo enferma bebe multa ciudadano espanol espanola hablo habla vivo vivir"
+    en: "fireworks shops doubled contract written become driver leave share non-compete compete medical travel widow homeless address yells shouts inspection price museums drugs takes really free transport bus got fine ticket salary salaries calculator earn was stolen lost bike phone bill wrong work job home house flat rent landlord pay tax school child children husband wife money car doctor help find open register holiday salary boss neighbour",
+    pt: "lojas ferias domingo artificio preco condominio condomínio teste preço fatura admissao viuva pensao abrigo morada autocarro noturno cortar luz vao almoco avariou inquilino inspecao museus gratuitos ganho brutos liquido recebo abrir empresa salario trabalhar votar apartamento bicicleta quero despedir preciso aprender pagar divorcio divorciar morreu mae pai bolsa estudo estudar casar consigo perdi emprego trabalho casa renda senhorio carro filho filha filhos marido mulher dinheiro escola imposto impostos medico autocarro comboio custa carta creche ajuda ferias receber vizinho patrao noite demito demitir faz",
+    de: "supermarkt sonntag silvester feuerwerk offen umsonst probearbeiten arbeite vertrag taxifahrer werden arbeiten samstags wasserrechnung hoch pflicht wettbewerbsverbot arbeitsvertrag einstellungsuntersuchung witwenrente beantragen obdachlos adresse strom abgestellt vaterschaft anerkennen unverheiratet gehalt frankreich technische kontrolle preis kuhlschrank kaputt mieter museen kostenlose ausflug drogen nimmt wird diplom anerkannt wurde gestohlen verloren fahrrad braucht pflege vater mutter arbeit wohnung miete vermieter zahlen geld kind kinder schule steuer steuern auto arzt hilfe krank urlaub mann frau kostet kostenlos schwanger nachbar chef lohn rente",
+    it: "negozi domenica capodanno fuochi spese troppo condominiali diventare tassista tasse sugli cambiare bolletta acqua sulla assunzione comprare pagato meno senza casa indirizzo staccano prezzo revisione pausa pranzo musei gratuiti davvero guadagno lordi netto stipendio salario lordo mettermi proprio malato neonato appartamento bicicletta aprire internet dichiaro trovo licenziato licenziata lavorare pagare divorzio divorziare morto morta padre madre borsa studio studiare sposarsi riesco lavoro casa affitto proprietario soldi figlio figlia figli scuola tasse auto medico aiuto marito moglie costa andare diritto assegni ferie gratuito patente pensione vicino notte capo stipendio",
+    es: "tiendas abiertas nochevieja petardos enfermo competencia viudedad pension hogar direccion cortar luz van museos gano brutos neto salario baja enfermedad enfermo llevo sueldo cobro cobrar bruto pagar paga divorcio divorciarme murio madre padre beca estudios estudiar casarme perdi perdido empleo trabajo trabajar trabajando casa piso vivienda alquiler alquilar dueno propietario coche hijo hija hijos hijas marido mujer dinero escuela colegio impuesto impuestos medico autobus tren cuesta permiso carnet guarderia ayuda ayudas vacaciones vecino jefe empresa noche despedido despedida despedir dimitir paro jubilarme fianza abrir cuenta buscar encontrar encuentro aprender embarazada enfermo enferma multa ciudadano espanol espanola hablo habla vivo vivir autonomo autonoma tarjeta aparcamiento discapacitado discapacitados hacerme montar becas padres boda idioma idiomas votar reclamar reclamacion seguro mudarme mudo basura perro robado robaron ordenador hipoteca nevera"
   };
   var FINS = {
     en: /(ations?|ments?|ings?|ed|ies|es|s|ly|e|y)$/, pt: /(coes|cao|mentos?|ados?|adas?|idos?|idas?|ar|er|ir|os|as|es|o|a|e|s)$/,
@@ -95,6 +95,9 @@
     guide.forEach(function (f) {
       I.fiches.push({ f: f, p: doc([[f.t + " " + f.m, 1], [f.r + " " + f.q.map(function (x) { return x[0]; }).join(" "), .7], [f.c.join(" ") + " " + f.k.join(" "), .45]]) });
       f.q.forEach(function (x) { I.faq.push({ f: f, q: x, titre: racines(l, x[0]), p: doc([[x[0], 1], [f.t + " " + f.m, .6], [x[1], .4]]) }); });
+      // La même question dite autrement (_outils/autres_mots.js) : on compare à cette
+      // phrase-là, on affiche la question d'origine.
+      Object.keys(f.a || {}).forEach(function (i) { var x = f.q[i]; f.a[i].forEach(function (t) { I.faq.push({ f: f, q: x, titre: racines(l, t), p: doc([[t, 1], [x[0], .8], [f.t + " " + f.m, .6], [x[1], .4]]) }); }); });
     });
     I.poids = function (r) { return Math.log(1 + n / ((df[r] || 0) + .5)); };
     return I;
@@ -134,6 +137,51 @@
     return { sure: false, aussi: aussi(null) };
   }
 
+  // ---------- « 3500 brut, combien net ? » ----------
+  // Les classes 1, 1a et 2, et les phrases autour. Le calcul est celui du simulateur français.
+  var NET = {
+    en: { brut: /\bgross\b|\bbefore tax\b/, an: /\b(year|yearly|annual|annually|annum)\b/, mois: /\b(month|monthly)\b/, avis: /\b(good|enough|decent|ok|live|living|rent|minimum)\b/, sep: ",",
+      page: "gross-to-net-salary", classe: "Class", mot: "net a month", titre: function (m, an) { return "€" + m + " gross a month" + ", " + an + " rules"; }, note: "This is the tax and contributions on that salary alone, for 12 salaries a year. The calculator shows each line." },
+    pt: { brut: /\bbrut[oa]s?\b/, an: /\b(ano|anual|anuais)\b/, mois: /\b(mes|mensal|mensais)\b/, avis: /\b(bom|boa|chega|suficiente|viver|renda|minimo)\b/, sep: "\u00a0",
+      page: "salario-liquido", classe: "Classe", mot: "líquidos por mês", titre: function (m, an) { return m + "\u00a0€ brutos por mês, regras de " + an; }, note: "São o imposto e os descontos só sobre esse salário, com 12 salários por ano. A calculadora mostra cada linha." },
+    de: { brut: /\bbrutto\w*/, an: /\b(jahr|jahrlich|jahresgehalt|jahresbrutto|im jahr)\b/, mois: /\b(monat|monatlich)\b/, avis: /\b(gut|gutes|genug|reicht|reichen|leben|miete|mindestlohn)\b/, sep: ".",
+      page: "brutto-netto-rechner", classe: "Klasse", mot: "netto im Monat", titre: function (m, an) { return m + "\u00a0€ brutto im Monat, Regeln von " + an; }, note: "Gerechnet sind Steuer und Beiträge nur auf dieses Gehalt, bei 12 Gehältern im Jahr. Der Rechner zeigt jede Zeile." },
+    it: { brut: /\blord[oiae]\b/, an: /\b(anno|annuo|annui|annuale|annuali)\b/, mois: /\b(mese|mensile|mensili)\b/, avis: /\b(buono|buon|basta|bastano|sufficiente|vivere|affitto|minimo)\b/, sep: ".",
+      page: "stipendio-netto", classe: "Classe", mot: "netti al mese", titre: function (m, an) { return m + "\u00a0€ lordi al mese, regole del " + an; }, note: "Sono imposta e contributi solo su questo stipendio, con 12 stipendi all'anno. Il calcolatore mostra ogni riga." },
+    es: { brut: /\bbrut[oa]s?\b/, an: /\b(ano|anual|anuales)\b/, mois: /\b(mes|mensual|mensuales)\b/, avis: /\b(bueno|buen|basta|suficiente|vivir|alquiler|minimo)\b/, sep: ".",
+      page: "salario-neto", classe: "Clase", mot: "netos al mes", titre: function (m, an) { return m + "\u00a0€ brutos al mes, reglas de " + an; }, note: "Son el impuesto y las cotizaciones solo de ese sueldo, con 12 pagas al año. La calculadora muestra cada línea." }
+  };
+  // Le brut par mois demandé, ou 0. Sans précision, au-dessus de 10 000 on parle d'une année.
+  function brutDemande(l, q) {
+    var N = NET[l], t = mots(q).join(" "), m = String(q).replace(/(\d)[\s.,'’](\d{3})(?!\d)/g, "$1$2").match(/\d{4,7}/);
+    if (!m || !N.brut.test(t) || N.avis.test(t)) return 0;
+    var n = parseInt(m[0], 10);
+    // « gross salary in 2027 » : une année, sauf si une somme en euros la suit.
+    if (n >= 2020 && n <= 2039 && !/(€|euros?|gross|brut|lord)/i.test(String(q).slice(m.index + 4, m.index + 14))) return 0;
+    if (N.an.test(t) || (n >= 10000 && !N.mois.test(t))) n = n / 12;
+    return n >= 500 && n <= 100000 ? n : 0;
+  }
+  function script(u) {
+    return new Promise(function (oui, non) { var s = document.createElement("script"); s.src = u; s.onload = oui; s.onerror = non; document.head.appendChild(s); });
+  }
+  // Les règles de l'impôt pèsent 33 ko : elles ne se chargent que pour cette question.
+  // _outils/pages.js vérifie que ces deux versions sont celles de l'accueil.
+  function calcul(racine) {
+    return w.SIM ? Promise.resolve() : script(racine + "app/bareme.js?v=40").then(function () { return script(racine + "app/simulateur.js?v=42"); });
+  }
+  // La même forme que chercher(), ou null.
+  function salaire(l, I, q, racine) {
+    var n = brutDemande(l, q), N = NET[l], f = I.fiches.filter(function (d) { return d.f.f === N.page; })[0];
+    if (!n || !f) return Promise.resolve(null);
+    return calcul(racine).then(function () {
+      function eu(x) { var s = String(Math.round(x)).replace(/\B(?=(\d{3})+$)/g, N.sep); return l === "en" ? "€" + s : s + "\u00a0€"; }
+      var m = eu(n).replace(/€|\u00a0€/g, "").trim();
+      return { sure: true, calcul: true, question: N.titre(m, w.SIM.annee()), texte: N.note, fiche: f.f, aussi: [],
+        points: w.SIM.comparatif(n * 12, 12).map(function (c) { return N.classe + " " + c.label.replace(/\D*(\w+)$/, "$1") + ": " + eu(c.res.netMensuel) + " " + N.mot; }) };
+    }).catch(function () { return null; }); // sans réseau, la fiche répond
+  }
+  function repondre(l, I, q, racine) { return salaire(l, I, q, racine).then(function (r) { return r || chercher(l, I, q); }); }
+
   var GUIDES = {};
   function charger(l, racine) {
     if (!GUIDES[l]) GUIDES[l] = fetch(racine + l + "/guide.json").then(function (r) {
@@ -144,15 +192,17 @@
   }
 
   w.LANGUES = {
-    detecter: detecter, indexer: indexer, chercher: chercher, DIT: DIT,
+    detecter: detecter, indexer: indexer, chercher: chercher, brutDemande: brutDemande, DIT: DIT,
     // Pour le guide de l'accueil : une réponse de la même forme que celles de CHAT.
     repondre: function (q, l, racine) {
       return charger(l, racine).then(function (I) {
-        var r = chercher(l, I, q), D = DIT[l], de = function (f) { return { t: f.t, u: racine + l + "/" + f.f + ".html" }; };
+       return repondre(l, I, q, racine).then(function (r) {
+        var D = DIT[l], de = function (f) { return { t: f.t, u: racine + l + "/" + f.f + ".html" }; };
         // liens : des boutons, qui portent le nom du guide dans la langue.
         if (!r.sure) return { texte: D.rien, langue: l, fiches: [], sources: [{ t: D.officiel[0], u: D.officiel[1] }], liens: r.aussi.map(de).concat([{ t: D.toutes, u: racine + l + "/" }]) };
-        return { texte: (r.question ? D.proche + ": « " + r.question + " »\n" : D.fiche + " « " + r.fiche.t + " »: ") + r.texte + (r.points ? "\n\n" + r.points.map(function (x) { return "- " + x; }).join("\n") : ""),
+        return { texte: (r.calcul ? r.question + "\n" : r.question ? D.proche + ": « " + r.question + " »\n" : D.fiche + " « " + r.fiche.t + " »: ") + r.texte + (r.points ? "\n\n" + r.points.map(function (x) { return "- " + x; }).join("\n") : ""),
           langue: l, fiches: [], sources: [], liens: [r.fiche].concat(r.aussi).map(de) };
+       });
       });
     }
   };
@@ -169,14 +219,14 @@
     var q = champ.value.trim();
     if (!q) return champ.focus();
     sortie.textContent = D.attente;
-    charger(l, "../").then(function (I) {
-      var r = chercher(l, I, q), p;
+    charger(l, "../").then(function (I) { return repondre(l, I, q, "../"); }).then(function (r) {
+      var p;
       sortie.textContent = "";
       if (!r.sure) {
         sortie.appendChild(el("p", D.rien));
         p = el("p"); p.appendChild(lien(D.officiel[0], D.officiel[1])); sortie.appendChild(p);
       } else {
-        sortie.appendChild(el("p", r.question ? D.proche : D.fiche, "hint"));
+        sortie.appendChild(el("p", r.question && !r.calcul ? D.proche : D.fiche, "hint"));
         sortie.appendChild(el("h3", r.question || r.fiche.t));
         sortie.appendChild(el("p", r.texte));
         if (r.points) { var ul = el("ul"); r.points.forEach(function (x) { ul.appendChild(el("li", x)); }); sortie.appendChild(ul); }

@@ -105,6 +105,13 @@
 .f-signe-qui { margin: 0; font-weight: 600; }
 .f-signe-quoi { margin: 2px 0 0; font-size: 12.5px; color: var(--muted); }
 
+/* L'acte en deux langues : le français d'abord, la traduction à la suite, plus claire. */
+.deux .dl { color: var(--muted); font-weight: 400; font-style: italic; hyphens: auto; overflow-wrap: anywhere; }
+.deux h2 .dl { display: block; font-size: .62em; line-height: 1.3; }
+.deux .f-champ label { line-height: 1.35; }
+.deux .f-champ { align-content: end; }
+.doc-aide { max-width: 72ch; margin-top: 36px; }
+
 /* En « screen and » et non en largeur seule : la page imprimée fait 184 mm de
    large, soit 695 px, donc une règle en max-width 760px s'appliquait aussi à
    l'impression et empilait toutes les colonnes. L'acte tenait alors sur deux
@@ -119,7 +126,7 @@
 @media print {
   @page { size: A4 portrait; margin: 12mm 13mm; }
   html, body { background: #fff; color: #000; padding-top: 0; font-size: 9.3pt; line-height: 1.35; }
-  #entete, .doc-outils { display: none !important; }
+  #entete, .doc-outils, .doc-aide, .fp-fil, .fp-pied, .fp > h1 { display: none !important; }
   .doc { max-width: none; margin: 0; padding: 0; }
   .feuille {
     margin: 0; padding: 0; background: #fff;
@@ -158,12 +165,26 @@
     flex: 0 0 auto; width: 10px; height: 10px; min-width: 0; padding: 0;
     margin: 3px 0 0; border: .8pt solid #000; border-radius: 0;
   }
-  .f-cases input:checked { background: #000; }
+  /* Sans « exact », le navigateur ôte les fonds : la case cochée sortait vide. */
+  .f-cases input:checked { background: #000; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   /* Le lieu, la date et les deux signatures sur une rangée : display contents
      fait des deux cadres de signature les colonnes 2 et 3 de cette rangée. */
   .f-fin { display: grid; grid-template-columns: .8fr 1fr 1fr; gap: 0 16px; align-items: start; }
   .f-fin .f-lieu { grid-template-columns: 1fr; max-width: none; }
   .f-fin .f-signatures { display: contents; }
   .f-signe { min-height: 15mm; border-color: #000; border-radius: 0; }
+  /* Deux textes au lieu d'un : la feuille se resserre pour tenir encore sur une page. */
+  .deux .dl { color: #000; }
+  .deux .f-lead { font-size: 8.4pt; margin-bottom: 3px; }
+  .deux h3 { font-size: 9.4pt; margin: 6px 0 3px; }
+  .deux .f-bloc { margin-bottom: 3px; }
+  .deux .f-champ label { font-size: 7.2pt; line-height: 1.15; }
+  .deux .f-duo > .f-bloc { display: grid; grid-template-columns: 1.7fr 1fr; gap: 0 12px; align-content: start; }
+  .deux .f-duo > .f-bloc > :nth-child(-n + 3), .deux .f-duo > .f-bloc > :last-child { grid-column: 1 / -1; }
+  .deux .f-cases, .deux .f-decl { font-size: 7.9pt; line-height: 1.25; }
+  .deux .f-signe-quoi { font-size: 7.6pt; line-height: 1.2; }
+  .deux .f-signe { min-height: 27mm; }
+  .deux .f-source { margin-top: 6px; padding-top: 4px; font-size: 7.2pt; line-height: 1.25; }
+  .deux.feuille { break-before: auto; page-break-before: auto; }
   .f-source { margin-top: 10px; padding-top: 6px; border-top: .6pt solid #000; font-size: 7.8pt; }
 }
