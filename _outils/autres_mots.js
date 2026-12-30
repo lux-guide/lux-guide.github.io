@@ -5,6 +5,9 @@
 "use strict";
 module.exports = {
   en: {
+    "Can I work while receiving my pension?": ["how much can I earn on top of my pension"],
+    "How do I become a childminder?": ["I want to work as a childminder"],
+    "The CNS refuses to reimburse me, how do I contest it?": ["CNS won't reimburse me", "health insurance refused my claim"],
     "How do I set up a company in Luxembourg?": ["I want to start a business"],
     "How many days of leave does the law give?": ["how many holidays do I have"],
     "Which communes have cheaper housing?": ["cheap place to live near luxembourg city", "where is rent cheaper"],
@@ -143,6 +146,9 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "Posso trabalhar e receber a reforma?": ["quanto posso ganhar além da reforma"],
+    "Como ser ama de crianças em minha casa?": ["quero trabalhar como ama"],
+    "A CNS recusa reembolsar-me, como contestar?": ["a CNS não me reembolsa"],
     "Como criar a minha empresa no Luxemburgo?": ["abrir uma empresa"],
     "Onde estacionar o carro perto de casa?": ["cartão de estacionamento para residentes"],
     "Aquecimento ou fuga de água: quem paga?": ["o aquecimento está avariado", "fuga de água em casa"],
@@ -269,6 +275,9 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche", "quanto custa a creche"]
   },
   de: {
+    "Darf ich neben der Rente arbeiten?": ["wie viel darf ich neben der Rente verdienen"],
+    "Wie werde ich Tagesmutter oder Tagesvater?": ["ich möchte als Tagesmutter arbeiten"],
+    "Die CNS will nicht erstatten, wie kann ich widersprechen?": ["Krankenkasse zahlt nicht"],
     "Wie hoch ist das Kindergeld?": ["Kindergeld Höhe", "wie hoch ist das Kindergeld"],
     "Wo parke ich in der Nähe meiner Wohnung?": ["Parkausweis", "Anwohnerparken"],
     "Mein Flug ist gestrichen oder verspätet. Was steht mir zu?": ["Flug annulliert", "Flug verspätet"],
@@ -413,6 +422,9 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["Kita Kosten", "was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Posso lavorare e ricevere la pensione?": ["quanto posso guadagnare oltre alla pensione"],
+    "Come diventare assistente per l'infanzia a casa propria?": ["voglio lavorare come babysitter a casa mia"],
+    "La CNS rifiuta di rimborsarmi, come contestare?": ["la CNS non mi rimborsa"],
     "Come aprire una società in Lussemburgo?": ["aprire un'azienda", "aprire un'attività"],
     "Dove parcheggiare vicino a casa?": ["parcheggio residenti"],
     "Riscaldamento o perdita d'acqua: chi paga?": ["il riscaldamento non funziona", "caldaia rotta"],
@@ -541,6 +553,9 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido", "quanto costa l'asilo nido"]
   },
   es: {
+    "¿Puedo trabajar y cobrar la pensión?": ["cuánto puedo ganar además de la pensión"],
+    "¿Cómo ser cuidadora de niños en mi casa?": ["quiero trabajar cuidando niños en casa"],
+    "La CNS se niega a reembolsarme, ¿cómo reclamar?": ["la CNS no me reembolsa"],
     "¿Cómo crear mi empresa en Luxemburgo?": ["abrir una empresa", "montar un negocio"],
     "¿Dónde aparcar el coche cerca de casa?": ["aparcamiento para residentes"],
     "Calefacción o fuga de agua: ¿quién paga la reparación?": ["la calefacción no funciona", "caldera averiada"],
