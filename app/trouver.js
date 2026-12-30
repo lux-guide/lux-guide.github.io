@@ -601,7 +601,7 @@
       '<span class="tr-chiffres">' + chiffres + "</span>" +
       (l.manques.length ? '<i class="tr-manque">' + l.manques.length + " critère" + (l.manques.length > 1 ? "s" : "") + " sans chiffre, compté au milieu</i>" : "") +
       (l.hors ? '<i class="tr-manque">Au-dessus du budget : ' + esc(nf(l.budget, "eur")) + "</i>" : "") + "</span>" +
-      '<span class="tr-score"><b>' + Math.round(l.note) + '</b><span class="tr-jauge"><i style="width:' + Math.round(l.note) + '%"></i></span></span>' +
+      '<span class="tr-score"><b>' + Math.round(l.note) + '</b></span>' +
       '<span class="tr-chevron" aria-hidden="true"></span>' +
       "</button>" + boutonGarder(l.c.nom, true) + "</div>" + (ouvert ? detail(l, res) : "") + "</li>";
     return h;
@@ -1012,7 +1012,6 @@
       ".tr-nom .tr-manque{display:block;font-style:normal;font-size:12.5px;color:var(--warn);margin-top:5px}",
       ".tr-score{flex:none;width:62px;text-align:right}.tr-score b{font-family:var(--serif);font-size:30px;line-height:1;font-weight:400;font-variant-numeric:tabular-nums}",
       ".tr-jauge{display:block;height:5px;border-radius:3px;background:var(--surface-2);overflow:hidden;margin-top:6px}",
-      ".tr-ligne.on .tr-score .tr-jauge{background:var(--surface)}",
       ".tr-jauge i{display:block;height:100%;background:var(--accent);border-radius:3px}",
       ".tr-chevron{flex:none;width:9px;height:9px;margin:-5px 3px 0 0;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg);transition:transform .2s}",
       ".tr-ligne.on .tr-chevron{transform:rotate(-135deg);margin-top:5px;border-color:var(--accent)}",

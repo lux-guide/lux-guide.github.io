@@ -1,5 +1,5 @@
-@import url("../questions/questions.css?v=1");
-.tr-page small { font-weight: 550; color: var(--warn); white-space: nowrap; }
+@import url("../questions/questions.css?v=3");
+#tr-res small { font-size: 13px; font-weight: 550; color: var(--warn); white-space: nowrap; }
 .tr-page form { margin: 14px 0 34px; padding: 18px; border: 1px solid var(--border); border-radius: var(--r-m); background: var(--surface); }
 .tr-page form label { display: block; margin-bottom: 8px; font-weight: 600; }
 .tr-page form input { width: 100%; min-height: 48px; font-size: 17px; }
@@ -15,11 +15,5 @@
 .tr-offres a { display: inline-block; padding: 3px 0; font-weight: 600; }
 .tr-offres span { display: block; font-size: 15px; color: var(--muted); }
 .tr-page .fp-liste a { overflow-wrap: anywhere; }
-.tr-page .qu-stats th[scope="row"] { overflow-wrap: anywhere; hyphens: auto; }
-.tr-page .qu-stats td:not(.num) { padding-left: 14px; }
-.tr-page .qu-stats td .nb, .tr-page small { white-space: nowrap; }
-@media (max-width: 560px) { .tr-page .qu-stats .num { padding-left: 10px; font-size: 15px; } .tr-page .qu-stats thead .num { white-space: normal; font-size: 13px; } .tr-page .qu-stats td:not(.num) { font-size: 14px; } }
-/* La dernière ligne : un trait entier ou rien. */
-.tr-page .qu-stats tbody tr:last-child > * { border-bottom: 0; }
 /* « Sur cette page » est à côté du texte sur un grand écran, tout en bas sur un téléphone. */
 @media (min-width: 981px) { .tr-aller { display: none; } }

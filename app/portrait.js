@@ -1476,7 +1476,7 @@
       h += '<li><label class="pt-coche" title="Cocher ' + esc(nom) + ' pour le comparer"><input type="checkbox" data-coche-q="' + esc(nom) + '"' +
         (coche ? " checked" : (cochesQ.length >= 3 ? " disabled" : "")) + ' aria-label="Comparer ' + esc(nom) + '"></label>' +
         '<button type="button" class="pt-q-l' + (x.j === qi ? " on" : "") + '" data-quartier="' + esc(nom) + '" aria-pressed="' + (x.j === qi) + '">' +
-        '<span class="pt-q-r">' + rang(Q, id, x.v) + '</span><span class="pt-q-n">' + esc(nom) + '</span><span class="pt-q-v">' + nombre(x.v, d.fmt, id) + u + "</span>" +
+        '<span class="pt-q-r">' + rang(Q, id, x.v) + '</span><span class="pt-q-n">' + esc(nom) + '</span><span class="pt-q-v">' + nombre(x.v, d.fmt, id) + u.replace(" par mois", "") + "</span>" +
         '<span class="pt-q-barre"><i style="width:' + Math.max(2, 100 * x.v / s.max).toFixed(1) + '%"></i></span></button></li>';
     });
     h += "</ol>";
@@ -2365,12 +2365,12 @@
       ".pt-q-grille{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:28px;align-items:start;margin-top:24px}",
       ".pt-q-choix{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}.pt-q-choix .chip{min-height:40px}",
       ".pt-q-liste{list-style:none;margin:0;padding:0}",
-      ".pt-q-l{display:grid;grid-template-columns:26px minmax(0,1fr) auto;grid-template-areas:\"r n v\" \"r b b\";gap:2px 10px;align-items:baseline;width:100%;min-height:44px;padding:7px 8px;border:0;border-top:1px solid var(--border);background:none;color:inherit;font:inherit;font-size:14px;text-align:left;cursor:pointer}",
-      ".pt-q-l:hover{background:var(--surface-2)}.pt-q-l.on{background:var(--accent-soft);box-shadow:inset 3px 0 0 var(--accent)}",
-      ".pt-q-r{grid-area:r;font-size:12.5px;color:var(--muted);font-variant-numeric:tabular-nums}.pt-q-n{grid-area:n;font-weight:550}",
-      ".pt-q-v{grid-area:v;font-variant-numeric:tabular-nums;color:var(--text)}",
-      ".pt-q-barre{grid-area:b;display:block;height:4px;border-radius:2px;background:var(--surface-2)}.pt-q-barre i{display:block;height:100%;border-radius:2px;background:var(--accent)}",
-      ".pt-q-l.on .pt-q-barre{background:var(--surface)}",
+      ".pt-q-l{display:grid;grid-template-columns:24px minmax(0,1fr) 56px auto;gap:2px 10px;align-items:baseline;width:100%;min-height:44px;padding:10px 6px;border:0;border-top:1px solid var(--border);background:none;color:inherit;font:inherit;font-size:14px;text-align:left;cursor:pointer}",
+      ".pt-q-l:hover,.pt-q-l.on{background:var(--surface-2)}.pt-q-l.on .pt-q-n,.pt-q-l.on .pt-q-v{font-weight:680}",
+      ".pt-q-r{font-size:12.5px;text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}.pt-q-n{font-weight:500}",
+      ".pt-q-v{order:1;min-width:4.6em;text-align:right;font-variant-numeric:tabular-nums;color:var(--text)}",
+      // La barre a sa colonne, à côté du nombre : sous le nom, elle ressemblait à un soulignement.
+      ".pt-q-barre{display:block;height:8px;align-self:center}.pt-q-barre i{display:block;height:100%;border-radius:0 2px 2px 0;background:color-mix(in srgb,var(--accent) 58%,var(--surface))}",
       // Le classement des quartiers : une case par ligne pour comparer, à gauche du bouton qui ouvre le portrait.
       ".pt-q-liste li{display:flex;align-items:stretch;min-width:0}.pt-q-liste .pt-q-l{flex:1 1 0;width:auto;min-width:0}",
       ".pt-q-liste .pt-coche{border:0;border-top:1px solid var(--border);border-radius:0;background:none}",
