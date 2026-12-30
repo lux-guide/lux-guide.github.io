@@ -68,13 +68,15 @@
    "Combien de temps dure le chômage ?": "e7ed27fb4f52",
    "J'ai perdu mon emploi, vais-je perdre mon titre de séjour ?": "f86fcde14c5a",
    "Au chômage, puis-je partir en vacances ?": "94215472161a",
-   "Je tombe malade pendant mon chômage, que faire ?": "31c96c3ea75e"
+   "Je tombe malade pendant mon chômage, que faire ?": "31c96c3ea75e",
+   "Mon entreprise met tout le monde au chômage partiel, combien vais-je toucher ?": "52dce9c122de"
   },
   "allocations": {
    "corps": "866b6e725801",
    "Combien touche-t-on à la naissance d'un enfant ?": "142d4576f3f6",
    "Quel est le montant des allocations familiales ?": "a2c6881215fc",
-   "Mon enfant a 18 ans, les allocations continuent-elles ?": "46516eb2f0ae"
+   "Mon enfant a 18 ans, les allocations continuent-elles ?": "46516eb2f0ae",
+   "Je suis frontalier, quel pays paie les allocations familiales ?": "5a631be9143a"
   },
   "garde": {
    "corps": "f689bb139d06",
@@ -130,7 +132,8 @@
    "Un patron me demande un essai gratuit avant de m'embaucher, est-ce légal ?": "1c529fc55238",
    "On me renvoie pendant ma période d'essai, quels sont mes droits ?": "20c0a9da714c",
    "La prime de Noël ou le 13e mois est-il obligatoire ?": "eb773e4c6b12",
-   "Puis-je refuser les heures supplémentaires ?": "43c852be41fa"
+   "Puis-je refuser les heures supplémentaires ?": "43c852be41fa",
+   "Combien touche-t-on quand on est licencié, selon l'ancienneté ?": "984694bda758"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -179,7 +182,8 @@
    "Mon employeur ne me donne pas de fiche de salaire": "e10372f3738b",
    "Je suis enceinte et en CDD, que se passe-t-il ?": "bed042b05eb4",
    "Mon chef me crie dessus ou m'humilie, est-ce du harcèlement ?": "1e65e0dd593d",
-   "J'ai reçu un avertissement au travail, que faire ?": "21886ec140d8"
+   "J'ai reçu un avertissement au travail, que faire ?": "21886ec140d8",
+   "Mon patron peut-il me filmer ou me surveiller au travail ?": "9262e12cbc13"
   },
   "titre_sejour": {
    "corps": "a9d4ecab39a8",
@@ -334,7 +338,8 @@
    "Puis-je prendre un congé sans solde ?": "58b5971b894a",
    "Puis-je avoir un congé pour suivre une formation ?": "99e5fe1d2241",
    "Je tombe malade pendant mes congés, est-ce que je perds mes jours ?": "407b142cfc13",
-   "Mon patron peut-il me faire travailler un jour férié ?": "b623ac92dffe"
+   "Mon patron peut-il me faire travailler un jour férié ?": "b623ac92dffe",
+   "Je viens de commencer, quand puis-je prendre des congés ?": "0f554c564141"
   },
   "conge_parental": {
    "corps": "840e32dcb4bc",
@@ -431,7 +436,8 @@
    "Comment sont partagées les charges de copropriété ?": "f8a2ec963cd6",
    "La TVA sur un logement neuf est-elle toujours de 3 % ?": "9d4da8b3db72",
    "Pouvons-nous acheter un logement à deux sans être mariés ?": "028e5fac6f37",
-   "Acheter sur plan (VEFA) : quand dois-je payer ?": "f10b83ef6990"
+   "Acheter sur plan (VEFA) : quand dois-je payer ?": "f10b83ef6990",
+   "Je loue mon garage, mon parking ou mon logement : dois-je le déclarer ?": "2e21134e7a48"
   },
   "vehicule": {
    "corps": "f6cb06fe922b",
@@ -597,7 +603,8 @@
    "Quand faut-il changer ses pneus ?": "f7f8f907373c",
    "Faut-il un relevé d'information pour assurer sa voiture au Luxembourg ?": "498d4814c276",
    "J'ai conduit la voiture d'un proche sans être inscrit au contrat, est-ce que ça compte ?": "f0a2fee88d04",
-   "Ma voiture tombe en panne sur l'autoroute, que faire ?": "7bbb258a4e11"
+   "Ma voiture tombe en panne sur l'autoroute, que faire ?": "7bbb258a4e11",
+   "Jusqu'à quel âge faut-il un siège auto pour un enfant ?": "7507d4ab3d4b"
   },
   "quitter": {
    "corps": "77c00c9ee5be",
@@ -777,13 +784,15 @@
    "Combien de temps dure le chômage ?": "e7ed27fb4f52",
    "J'ai perdu mon emploi, vais-je perdre mon titre de séjour ?": "f86fcde14c5a",
    "Au chômage, puis-je partir en vacances ?": "94215472161a",
-   "Je tombe malade pendant mon chômage, que faire ?": "31c96c3ea75e"
+   "Je tombe malade pendant mon chômage, que faire ?": "31c96c3ea75e",
+   "Mon entreprise met tout le monde au chômage partiel, combien vais-je toucher ?": "52dce9c122de"
   },
   "allocations": {
    "corps": "866b6e725801",
    "Combien touche-t-on à la naissance d'un enfant ?": "142d4576f3f6",
    "Quel est le montant des allocations familiales ?": "a2c6881215fc",
-   "Mon enfant a 18 ans, les allocations continuent-elles ?": "46516eb2f0ae"
+   "Mon enfant a 18 ans, les allocations continuent-elles ?": "46516eb2f0ae",
+   "Je suis frontalier, quel pays paie les allocations familiales ?": "5a631be9143a"
   },
   "garde": {
    "corps": "f689bb139d06",
@@ -839,7 +848,8 @@
    "Un patron me demande un essai gratuit avant de m'embaucher, est-ce légal ?": "1c529fc55238",
    "On me renvoie pendant ma période d'essai, quels sont mes droits ?": "20c0a9da714c",
    "La prime de Noël ou le 13e mois est-il obligatoire ?": "eb773e4c6b12",
-   "Puis-je refuser les heures supplémentaires ?": "43c852be41fa"
+   "Puis-je refuser les heures supplémentaires ?": "43c852be41fa",
+   "Combien touche-t-on quand on est licencié, selon l'ancienneté ?": "984694bda758"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -888,7 +898,8 @@
    "Mon employeur ne me donne pas de fiche de salaire": "e10372f3738b",
    "Je suis enceinte et en CDD, que se passe-t-il ?": "bed042b05eb4",
    "Mon chef me crie dessus ou m'humilie, est-ce du harcèlement ?": "1e65e0dd593d",
-   "J'ai reçu un avertissement au travail, que faire ?": "21886ec140d8"
+   "J'ai reçu un avertissement au travail, que faire ?": "21886ec140d8",
+   "Mon patron peut-il me filmer ou me surveiller au travail ?": "9262e12cbc13"
   },
   "maladie": {
    "corps": "d1f9901755e6",
@@ -1024,7 +1035,8 @@
    "Puis-je prendre un congé sans solde ?": "58b5971b894a",
    "Puis-je avoir un congé pour suivre une formation ?": "99e5fe1d2241",
    "Je tombe malade pendant mes congés, est-ce que je perds mes jours ?": "407b142cfc13",
-   "Mon patron peut-il me faire travailler un jour férié ?": "b623ac92dffe"
+   "Mon patron peut-il me faire travailler un jour férié ?": "b623ac92dffe",
+   "Je viens de commencer, quand puis-je prendre des congés ?": "0f554c564141"
   },
   "conge_parental": {
    "corps": "840e32dcb4bc",
@@ -1121,7 +1133,8 @@
    "Existe-t-il une prime de l'État pour acheter son logement ?": "d21f5bd41dba",
    "Acheter un logement à deux sans être mariés, à quoi faire attention ?": "eee0763d1109",
    "Pouvons-nous acheter un logement à deux sans être mariés ?": "028e5fac6f37",
-   "Acheter sur plan (VEFA) : quand dois-je payer ?": "f10b83ef6990"
+   "Acheter sur plan (VEFA) : quand dois-je payer ?": "f10b83ef6990",
+   "Je loue mon garage, mon parking ou mon logement : dois-je le déclarer ?": "2e21134e7a48"
   },
   "vehicule": {
    "corps": "f6cb06fe922b",
@@ -1287,7 +1300,8 @@
    "Quand faut-il changer ses pneus ?": "f7f8f907373c",
    "Faut-il un relevé d'information pour assurer sa voiture au Luxembourg ?": "498d4814c276",
    "J'ai conduit la voiture d'un proche sans être inscrit au contrat, est-ce que ça compte ?": "f0a2fee88d04",
-   "Ma voiture tombe en panne sur l'autoroute, que faire ?": "7bbb258a4e11"
+   "Ma voiture tombe en panne sur l'autoroute, que faire ?": "7bbb258a4e11",
+   "Jusqu'à quel âge faut-il un siège auto pour un enfant ?": "7507d4ab3d4b"
   },
   "quitter": {
    "corps": "77c00c9ee5be",
@@ -1467,13 +1481,15 @@
    "Combien de temps dure le chômage ?": "e7ed27fb4f52",
    "J'ai perdu mon emploi, vais-je perdre mon titre de séjour ?": "f86fcde14c5a",
    "Au chômage, puis-je partir en vacances ?": "94215472161a",
-   "Je tombe malade pendant mon chômage, que faire ?": "31c96c3ea75e"
+   "Je tombe malade pendant mon chômage, que faire ?": "31c96c3ea75e",
+   "Mon entreprise met tout le monde au chômage partiel, combien vais-je toucher ?": "52dce9c122de"
   },
   "allocations": {
    "corps": "866b6e725801",
    "Combien touche-t-on à la naissance d'un enfant ?": "142d4576f3f6",
    "Quel est le montant des allocations familiales ?": "a2c6881215fc",
-   "Mon enfant a 18 ans, les allocations continuent-elles ?": "46516eb2f0ae"
+   "Mon enfant a 18 ans, les allocations continuent-elles ?": "46516eb2f0ae",
+   "Je suis frontalier, quel pays paie les allocations familiales ?": "5a631be9143a"
   },
   "garde": {
    "corps": "f689bb139d06",
@@ -1529,7 +1545,8 @@
    "Un patron me demande un essai gratuit avant de m'embaucher, est-ce légal ?": "1c529fc55238",
    "On me renvoie pendant ma période d'essai, quels sont mes droits ?": "20c0a9da714c",
    "La prime de Noël ou le 13e mois est-il obligatoire ?": "eb773e4c6b12",
-   "Puis-je refuser les heures supplémentaires ?": "43c852be41fa"
+   "Puis-je refuser les heures supplémentaires ?": "43c852be41fa",
+   "Combien touche-t-on quand on est licencié, selon l'ancienneté ?": "984694bda758"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -1578,7 +1595,8 @@
    "Mon employeur ne me donne pas de fiche de salaire": "e10372f3738b",
    "Je suis enceinte et en CDD, que se passe-t-il ?": "bed042b05eb4",
    "Mon chef me crie dessus ou m'humilie, est-ce du harcèlement ?": "1e65e0dd593d",
-   "J'ai reçu un avertissement au travail, que faire ?": "21886ec140d8"
+   "J'ai reçu un avertissement au travail, que faire ?": "21886ec140d8",
+   "Mon patron peut-il me filmer ou me surveiller au travail ?": "9262e12cbc13"
   },
   "maladie": {
    "corps": "d1f9901755e6",
@@ -1714,7 +1732,8 @@
    "Puis-je prendre un congé sans solde ?": "58b5971b894a",
    "Puis-je avoir un congé pour suivre une formation ?": "99e5fe1d2241",
    "Je tombe malade pendant mes congés, est-ce que je perds mes jours ?": "407b142cfc13",
-   "Mon patron peut-il me faire travailler un jour férié ?": "b623ac92dffe"
+   "Mon patron peut-il me faire travailler un jour férié ?": "b623ac92dffe",
+   "Je viens de commencer, quand puis-je prendre des congés ?": "0f554c564141"
   },
   "conge_parental": {
    "corps": "840e32dcb4bc",
@@ -1811,7 +1830,8 @@
    "La TVA sur un logement neuf est-elle toujours de 3 % ?": "9d4da8b3db72",
    "Acheter un logement à deux sans être mariés, à quoi faire attention ?": "eee0763d1109",
    "Pouvons-nous acheter un logement à deux sans être mariés ?": "028e5fac6f37",
-   "Acheter sur plan (VEFA) : quand dois-je payer ?": "f10b83ef6990"
+   "Acheter sur plan (VEFA) : quand dois-je payer ?": "f10b83ef6990",
+   "Je loue mon garage, mon parking ou mon logement : dois-je le déclarer ?": "2e21134e7a48"
   },
   "vehicule": {
    "corps": "f6cb06fe922b",
@@ -1977,7 +1997,8 @@
    "Quand faut-il changer ses pneus ?": "f7f8f907373c",
    "Faut-il un relevé d'information pour assurer sa voiture au Luxembourg ?": "498d4814c276",
    "J'ai conduit la voiture d'un proche sans être inscrit au contrat, est-ce que ça compte ?": "f0a2fee88d04",
-   "Ma voiture tombe en panne sur l'autoroute, que faire ?": "7bbb258a4e11"
+   "Ma voiture tombe en panne sur l'autoroute, que faire ?": "7bbb258a4e11",
+   "Jusqu'à quel âge faut-il un siège auto pour un enfant ?": "7507d4ab3d4b"
   },
   "quitter": {
    "corps": "77c00c9ee5be",
@@ -2188,7 +2209,8 @@
    "Un patron me demande un essai gratuit avant de m'embaucher, est-ce légal ?": "1c529fc55238",
    "On me renvoie pendant ma période d'essai, quels sont mes droits ?": "20c0a9da714c",
    "La prime de Noël ou le 13e mois est-il obligatoire ?": "eb773e4c6b12",
-   "Puis-je refuser les heures supplémentaires ?": "43c852be41fa"
+   "Puis-je refuser les heures supplémentaires ?": "43c852be41fa",
+   "Combien touche-t-on quand on est licencié, selon l'ancienneté ?": "984694bda758"
   },
   "chomage": {
    "corps": "4db5e95c91fe",
@@ -2202,7 +2224,8 @@
    "Combien de temps dure le chômage ?": "e7ed27fb4f52",
    "J'ai perdu mon emploi, vais-je perdre mon titre de séjour ?": "f86fcde14c5a",
    "Au chômage, puis-je partir en vacances ?": "94215472161a",
-   "Je tombe malade pendant mon chômage, que faire ?": "31c96c3ea75e"
+   "Je tombe malade pendant mon chômage, que faire ?": "31c96c3ea75e",
+   "Mon entreprise met tout le monde au chômage partiel, combien vais-je toucher ?": "52dce9c122de"
   },
   "sante_pratique": {
    "corps": "9c3e15276e63",
@@ -2298,7 +2321,8 @@
    "corps": "866b6e725801",
    "Combien touche-t-on à la naissance d'un enfant ?": "142d4576f3f6",
    "Quel est le montant des allocations familiales ?": "a2c6881215fc",
-   "Mon enfant a 18 ans, les allocations continuent-elles ?": "46516eb2f0ae"
+   "Mon enfant a 18 ans, les allocations continuent-elles ?": "46516eb2f0ae",
+   "Je suis frontalier, quel pays paie les allocations familiales ?": "5a631be9143a"
   },
   "violences": {
    "corps": "c91e3299a1fd",
@@ -2318,7 +2342,8 @@
    "Puis-je prendre un congé sans solde ?": "58b5971b894a",
    "Puis-je avoir un congé pour suivre une formation ?": "99e5fe1d2241",
    "Je tombe malade pendant mes congés, est-ce que je perds mes jours ?": "407b142cfc13",
-   "Mon patron peut-il me faire travailler un jour férié ?": "b623ac92dffe"
+   "Mon patron peut-il me faire travailler un jour férié ?": "b623ac92dffe",
+   "Je viens de commencer, quand puis-je prendre des congés ?": "0f554c564141"
   },
   "titre_sejour": {
    "corps": "a9d4ecab39a8",
@@ -2474,7 +2499,8 @@
    "Mon employeur ne me donne pas de fiche de salaire": "e10372f3738b",
    "Je suis enceinte et en CDD, que se passe-t-il ?": "bed042b05eb4",
    "Mon chef me crie dessus ou m'humilie, est-ce du harcèlement ?": "1e65e0dd593d",
-   "J'ai reçu un avertissement au travail, que faire ?": "21886ec140d8"
+   "J'ai reçu un avertissement au travail, que faire ?": "21886ec140d8",
+   "Mon patron peut-il me filmer ou me surveiller au travail ?": "9262e12cbc13"
   },
   "probleme_logement": {
    "corps": "9cabe761e72c",
@@ -2565,7 +2591,8 @@
    "Comment sont partagées les charges de copropriété ?": "f8a2ec963cd6",
    "La TVA sur un logement neuf est-elle toujours de 3 % ?": "9d4da8b3db72",
    "Pouvons-nous acheter un logement à deux sans être mariés ?": "028e5fac6f37",
-   "Acheter sur plan (VEFA) : quand dois-je payer ?": "f10b83ef6990"
+   "Acheter sur plan (VEFA) : quand dois-je payer ?": "f10b83ef6990",
+   "Je loue mon garage, mon parking ou mon logement : dois-je le déclarer ?": "2e21134e7a48"
   },
   "telecom": {
    "corps": "ac4d81bd6a3a",
@@ -2691,7 +2718,8 @@
    "Quand faut-il changer ses pneus ?": "f7f8f907373c",
    "Faut-il un relevé d'information pour assurer sa voiture au Luxembourg ?": "498d4814c276",
    "J'ai conduit la voiture d'un proche sans être inscrit au contrat, est-ce que ça compte ?": "f0a2fee88d04",
-   "Ma voiture tombe en panne sur l'autoroute, que faire ?": "7bbb258a4e11"
+   "Ma voiture tombe en panne sur l'autoroute, que faire ?": "7bbb258a4e11",
+   "Jusqu'à quel âge faut-il un siège auto pour un enfant ?": "7507d4ab3d4b"
   },
   "quitter": {
    "corps": "77c00c9ee5be",

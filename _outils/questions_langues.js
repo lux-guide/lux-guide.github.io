@@ -8,6 +8,8 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "child car seat until what age": "assurance_auto", "I rent out my parking space do I pay tax": "achat",
+    "cross-border worker child benefit which country": "allocations", "severance pay after 10 years": "contrat_travail", "is night work paid more": "contrat_travail", "camera at work is it legal": "probleme_travail", "how many holidays in my first year": "conges", "short-time work pay": "chomage",
     "car broke down on the motorway": "assurance_auto", "I lost my driving licence": "permis", "can I return something to the shop": "reclamation",
     "do I have to work on 1 May": "conges", "can my boss force me to do overtime": "contrat_travail", "my father had debts do I inherit them": "deces", "how far can I plant a hedge": "probleme_logement", "my dog bit someone": "animaux", "where to throw an old fridge": "dechets", "I got a bill from the hospital": "assurance_sante",
     "work during parental leave": "conge_parental",
@@ -70,6 +72,8 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "cadeira auto criança até que idade": "assurance_auto", "arrendo o meu lugar de estacionamento": "achat",
+    "fronteiriço abono de família que país paga": "allocations", "indemnização por despedimento 10 anos": "contrat_travail", "trabalho noturno pagamento": "contrat_travail", "câmara no trabalho é legal": "probleme_travail", "férias no primeiro ano": "conges", "desemprego parcial quanto recebo": "chomage",
     "carro avariado na autoestrada": "assurance_auto", "perdi a carta de condução": "permis", "posso devolver uma compra na loja": "reclamation",
     "trabalhar no feriado quanto pagam": "conges", "sou obrigado a fazer horas extraordinárias": "contrat_travail", "recusar uma herança com dívidas": "deces", "um cão mordeu o meu filho": "animaux", "onde deitar um frigorífico velho": "dechets", "recebi uma fatura do hospital": "assurance_sante",
     "trabalhar na licença parental": "conge_parental",
@@ -133,6 +137,8 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "Kindersitz bis wann": "assurance_auto", "Stellplatz vermieten Steuer": "achat",
+    "Grenzgänger Kindergeld welches Land": "allocations", "Abfindung nach 10 Jahren": "contrat_travail", "Nachtarbeit Zuschlag": "contrat_travail", "Kamera am Arbeitsplatz erlaubt": "probleme_travail", "Urlaub im ersten Jahr": "conges", "Kurzarbeit wie viel Geld": "chomage",
     "Panne auf der Autobahn": "assurance_auto", "Führerschein verloren": "permis", "kann ich etwas im Geschäft zurückgeben": "reclamation",
     "muss ich am Feiertag arbeiten": "conges", "muss ich Überstunden machen": "contrat_travail", "Erbe ausschlagen wegen Schulden": "deces", "Hecke Abstand zum Nachbarn": "probleme_logement", "mein Hund hat jemanden gebissen": "animaux", "wohin mit dem alten Fernseher": "dechets", "Rechnung vom Krankenhaus bekommen": "assurance_sante",
     "in der Elternzeit arbeiten": "conge_parental",
@@ -196,6 +202,8 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "seggiolino auto fino a che età": "assurance_auto", "affitto il mio posto auto tasse": "achat",
+    "frontaliere assegni familiari quale paese": "allocations", "indennità di licenziamento dopo 10 anni": "contrat_travail", "lavoro notturno supplemento": "contrat_travail", "telecamera al lavoro è legale": "probleme_travail", "ferie il primo anno": "conges", "cassa integrazione quanto ricevo": "chomage",
     "auto in panne in autostrada": "assurance_auto", "ho perso la patente": "permis", "posso restituire un acquisto in negozio": "reclamation",
     "lavorare in un giorno festivo quanto pagano": "conges", "sono obbligato a fare gli straordinari": "contrat_travail", "rifiutare un'eredità con debiti": "deces", "il cane ha morso mio figlio": "animaux", "dove buttare un vecchio frigorifero": "dechets", "ho ricevuto una fattura dall'ospedale": "assurance_sante",
     "lavorare in congedo parentale": "conge_parental",
@@ -259,6 +267,8 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "silla de coche niño hasta qué edad": "assurance_auto", "alquilo mi plaza de garaje impuestos": "achat",
+    "fronterizo ayuda por hijos qué país paga": "allocations", "indemnización por despido 10 años": "contrat_travail", "trabajo nocturno suplemento": "contrat_travail", "cámara en el trabajo es legal": "probleme_travail", "vacaciones el primer año": "conges", "paro parcial cuánto cobro": "chomage",
     "coche averiado en la autopista": "assurance_auto", "he perdido el carné de conducir": "permis", "puedo devolver una compra en la tienda": "reclamation",
     "trabajar en festivo cuánto pagan": "conges", "me obligan a hacer horas extra": "contrat_travail", "rechazar una herencia con deudas": "deces", "un perro ha mordido a mi hijo": "animaux", "dónde tirar una nevera vieja": "dechets", "he recibido una factura del hospital": "assurance_sante",
     "trabajar en permiso parental": "conge_parental",

@@ -5,6 +5,8 @@
 "use strict";
 module.exports = {
   en: {
+    "Can my boss film me or monitor me at work?": ["camera at work is it legal", "can my employer read my emails"],
+    "How much do you get when you are dismissed, depending on length of service?": ["severance pay after 10 years", "redundancy pay"],
     "I changed my mind: must the shop refund me?": ["can I return something to the shop", "return an item I bought in store"],
     "I received a bill after a hospital visit: is that normal?": ["I got a bill from the hospital"],
     "A dog has bitten someone: what should I do?": ["my dog bit someone", "dog bite, bitten by a dog"],
@@ -123,6 +125,8 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "O patrão pode filmar-me ou vigiar-me no trabalho?": ["câmara no trabalho é legal", "câmaras de vigilância no trabalho"],
+    "Quanto se recebe quando se é despedido, conforme a antiguidade?": ["indemnização por despedimento 10 anos"],
     "Mudei de ideias: a loja tem de me reembolsar?": ["posso devolver uma compra na loja"],
     "O patrão pode obrigar-me a trabalhar num feriado?": ["trabalhar no feriado quanto pagam", "trabalhar no Natal ou no 1 de maio"],
     "O meu filho tem dificuldades na escola, quem pode ajudar?": ["explicações de matemática"],
@@ -232,6 +236,9 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche"]
   },
   de: {
+    "Darf mein Chef mich bei der Arbeit filmen oder überwachen?": ["Kamera am Arbeitsplatz erlaubt", "Videoüberwachung am Arbeitsplatz"],
+    "Wird Nachtarbeit besser bezahlt?": ["Nachtarbeit Zuschlag", "Nachtzuschlag"],
+    "Wie viel bekommt man bei einer Kündigung, je nach Dienstjahren?": ["Abfindung nach 10 Jahren", "Abfindung bei Kündigung"],
     "Mein Kind hat Probleme in der Schule, wer hilft?": ["Nachhilfe", "Hausaufgabenhilfe"],
     "Meine Miete ist zu hoch für mich. Hilft der Staat?": ["Mietzuschuss"],
     "An welchem Tag kommt die Müllabfuhr?": ["Müllabfuhr Termine", "wann kommt der Müll"],
@@ -353,6 +360,10 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Il lavoro notturno è pagato di più?": ["lavoro notturno supplemento"],
+    "La mia azienda mette tutti in cassa integrazione (chômage partiel): quanto riceverò?": ["cassa integrazione quanto ricevo"],
+    "Il datore può filmarmi o sorvegliarmi al lavoro?": ["telecamera al lavoro è legale", "telecamere sul posto di lavoro"],
+    "Quanto si riceve quando si è licenziati, secondo l'anzianità?": ["indennità di licenziamento dopo 10 anni"],
     "L'auto si ferma in autostrada: cosa fare?": ["auto in panne in autostrada"],
     "Ho cambiato idea: il negozio deve rimborsarmi?": ["posso restituire un acquisto in negozio"],
     "Mio figlio ha difficoltà a scuola, chi può aiutarlo?": ["ripetizioni", "aiuto compiti"],
@@ -460,6 +471,9 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido"]
   },
   es: {
+    "¿Puede mi jefe grabarme o vigilarme en el trabajo?": ["cámara en el trabajo es legal", "cámaras de vigilancia en el trabajo"],
+    "¿Se paga más el trabajo nocturno?": ["trabajo nocturno suplemento", "plus de nocturnidad"],
+    "¿Cuánto se cobra al ser despedido, según la antigüedad?": ["indemnización por despido 10 años"],
     "¿Puede mi jefe hacerme trabajar en un día festivo?": ["trabajar en Navidad o el 1 de mayo"],
     "¿Puedo negarme a hacer horas extra?": ["me obligan a hacer horas extra"],
     "A mi hijo le cuesta el colegio, ¿quién puede ayudarle?": ["clases particulares", "ayuda con los deberes"],
