@@ -299,7 +299,8 @@
    "Serrure, vitre ou frigo du logement en panne : qui paie ?": "3ee23bdadd82",
    "Rats, souris ou punaises de lit dans mon logement, que faire ?": "92750005f2e3",
    "Ma facture d'eau est trop élevée, que faire ?": "2e5bf869a873",
-   "Il y a un dégât des eaux chez moi, que faire ?": "b203cc9f27a6"
+   "Il y a un dégât des eaux chez moi, que faire ?": "b203cc9f27a6",
+   "Dois-je repeindre l'appartement avant de partir ?": "95bdfa429a3d"
   },
   "violences": {
    "corps": "c91e3299a1fd",
@@ -379,7 +380,8 @@
    "Quelle est la date limite pour la déclaration d'impôt ?": "41cac951b318",
    "Quand vais-je recevoir mon remboursement d'impôt ?": "f762d15a4a6b",
    "Faut-il payer un impôt sur les intérêts de mon épargne ?": "c168592a19c0",
-   "Je ne peux pas payer mes impôts d'un coup, que faire ?": "0f5e526f15c2"
+   "Je ne peux pas payer mes impôts d'un coup, que faire ?": "0f5e526f15c2",
+   "Je vends mes affaires sur Vinted ou Facebook, dois-je payer un impôt ?": "362ba09090b7"
   },
   "deductions": {
    "corps": "9fb149ce3cf6",
@@ -546,7 +548,8 @@
    "Mon vol est annulé ou en retard, à quoi ai-je droit ?": "41f8ff23dd30",
    "Mon assurance refuse de me payer, que faire ?": "735a765ee6f8",
    "J'ai commandé sur internet et rien n'est arrivé, que faire ?": "44c64c441e95",
-   "Mon achat est cassé ou défectueux, que puis-je demander ?": "38bf797958b7"
+   "Mon achat est cassé ou défectueux, que puis-je demander ?": "38bf797958b7",
+   "Combien de temps faut-il garder ses papiers ?": "7079253f787f"
   },
   "assurance_habitation": {
    "corps": "911fb5251bc3",
@@ -953,7 +956,8 @@
    "Serrure, vitre ou frigo du logement en panne : qui paie ?": "3ee23bdadd82",
    "Rats, souris ou punaises de lit dans mon logement, que faire ?": "92750005f2e3",
    "Ma facture d'eau est trop élevée, que faire ?": "2e5bf869a873",
-   "Il y a un dégât des eaux chez moi, que faire ?": "b203cc9f27a6"
+   "Il y a un dégât des eaux chez moi, que faire ?": "b203cc9f27a6",
+   "Dois-je repeindre l'appartement avant de partir ?": "95bdfa429a3d"
   },
   "violences": {
    "corps": "c91e3299a1fd",
@@ -1033,7 +1037,8 @@
    "Quelle est la date limite pour la déclaration d'impôt ?": "41cac951b318",
    "Quand vais-je recevoir mon remboursement d'impôt ?": "f762d15a4a6b",
    "Faut-il payer un impôt sur les intérêts de mon épargne ?": "c168592a19c0",
-   "Je ne peux pas payer mes impôts d'un coup, que faire ?": "0f5e526f15c2"
+   "Je ne peux pas payer mes impôts d'un coup, que faire ?": "0f5e526f15c2",
+   "Je vends mes affaires sur Vinted ou Facebook, dois-je payer un impôt ?": "362ba09090b7"
   },
   "deductions": {
    "corps": "9fb149ce3cf6",
@@ -1200,7 +1205,8 @@
    "Mon vol est annulé ou en retard, à quoi ai-je droit ?": "41f8ff23dd30",
    "Mon assurance refuse de me payer, que faire ?": "735a765ee6f8",
    "J'ai commandé sur internet et rien n'est arrivé, que faire ?": "44c64c441e95",
-   "Mon achat est cassé ou défectueux, que puis-je demander ?": "38bf797958b7"
+   "Mon achat est cassé ou défectueux, que puis-je demander ?": "38bf797958b7",
+   "Combien de temps faut-il garder ses papiers ?": "7079253f787f"
   },
   "assurance_habitation": {
    "corps": "911fb5251bc3",
@@ -1607,7 +1613,8 @@
    "Serrure, vitre ou frigo du logement en panne : qui paie ?": "3ee23bdadd82",
    "Rats, souris ou punaises de lit dans mon logement, que faire ?": "92750005f2e3",
    "Ma facture d'eau est trop élevée, que faire ?": "2e5bf869a873",
-   "Il y a un dégât des eaux chez moi, que faire ?": "b203cc9f27a6"
+   "Il y a un dégât des eaux chez moi, que faire ?": "b203cc9f27a6",
+   "Dois-je repeindre l'appartement avant de partir ?": "95bdfa429a3d"
   },
   "violences": {
    "corps": "c91e3299a1fd",
@@ -1687,7 +1694,8 @@
    "Quelle est la date limite pour la déclaration d'impôt ?": "41cac951b318",
    "Quand vais-je recevoir mon remboursement d'impôt ?": "f762d15a4a6b",
    "Faut-il payer un impôt sur les intérêts de mon épargne ?": "c168592a19c0",
-   "Je ne peux pas payer mes impôts d'un coup, que faire ?": "0f5e526f15c2"
+   "Je ne peux pas payer mes impôts d'un coup, que faire ?": "0f5e526f15c2",
+   "Je vends mes affaires sur Vinted ou Facebook, dois-je payer un impôt ?": "362ba09090b7"
   },
   "deductions": {
    "corps": "9fb149ce3cf6",
@@ -1854,7 +1862,8 @@
    "Mon vol est annulé ou en retard, à quoi ai-je droit ?": "41f8ff23dd30",
    "Mon assurance refuse de me payer, que faire ?": "735a765ee6f8",
    "J'ai commandé sur internet et rien n'est arrivé, que faire ?": "44c64c441e95",
-   "Mon achat est cassé ou défectueux, que puis-je demander ?": "38bf797958b7"
+   "Mon achat est cassé ou défectueux, que puis-je demander ?": "38bf797958b7",
+   "Combien de temps faut-il garder ses papiers ?": "7079253f787f"
   },
   "assurance_habitation": {
    "corps": "911fb5251bc3",
@@ -2282,7 +2291,8 @@
    "Quelle est la date limite pour la déclaration d'impôt ?": "41cac951b318",
    "Quand vais-je recevoir mon remboursement d'impôt ?": "f762d15a4a6b",
    "Faut-il payer un impôt sur les intérêts de mon épargne ?": "c168592a19c0",
-   "Je ne peux pas payer mes impôts d'un coup, que faire ?": "0f5e526f15c2"
+   "Je ne peux pas payer mes impôts d'un coup, que faire ?": "0f5e526f15c2",
+   "Je vends mes affaires sur Vinted ou Facebook, dois-je payer un impôt ?": "362ba09090b7"
   },
   "nationalite": {
    "corps": "a863b0f46ea7",
@@ -2368,7 +2378,8 @@
    "Serrure, vitre ou frigo du logement en panne : qui paie ?": "3ee23bdadd82",
    "Rats, souris ou punaises de lit dans mon logement, que faire ?": "92750005f2e3",
    "Ma facture d'eau est trop élevée, que faire ?": "2e5bf869a873",
-   "Il y a un dégât des eaux chez moi, que faire ?": "b203cc9f27a6"
+   "Il y a un dégât des eaux chez moi, que faire ?": "b203cc9f27a6",
+   "Dois-je repeindre l'appartement avant de partir ?": "95bdfa429a3d"
   },
   "emploi": {
    "corps": "8a7fa8a01ee4",
@@ -2532,7 +2543,8 @@
    "Mon vol est annulé ou en retard, à quoi ai-je droit ?": "41f8ff23dd30",
    "Mon assurance refuse de me payer, que faire ?": "735a765ee6f8",
    "J'ai commandé sur internet et rien n'est arrivé, que faire ?": "44c64c441e95",
-   "Mon achat est cassé ou défectueux, que puis-je demander ?": "38bf797958b7"
+   "Mon achat est cassé ou défectueux, que puis-je demander ?": "38bf797958b7",
+   "Combien de temps faut-il garder ses papiers ?": "7079253f787f"
   },
   "assurance_habitation": {
    "corps": "911fb5251bc3",
