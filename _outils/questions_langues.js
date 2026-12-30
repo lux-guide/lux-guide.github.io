@@ -8,6 +8,7 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "is my dog allowed on the bus": "animaux", "can my wife pick up my passport": "papiers", "money for school bags and books": "allocations", "construction noise at 6am": "probleme_logement",
     "I lost my job what now": "chomage", "can my mother come and live with me": "couple", "my washing machine broke in the rental": "probleme_logement", "where can I leave old furniture": "dechets", "my boss does not pay overtime": "contrat_travail", "I got a speeding ticket": "permis", "can I sell things on my own website": "independant", "proof of life for my pension": "pension", "black spots of damp on the wall": "probleme_logement",
     "social housing": "logement_abordable", "I need a cheap flat from the state": "logement_abordable", "they didn't collect my rubbish": "dechets", "do I have to pay a TV licence": "telecom", "we just got married what tax class": "couple", "summer camp for my kids": "garde",
     "where do I throw away an old mattress": "dechets", "get rid of an old mattress": "dechets", "how do I change doctor": "sante_pratique", "I want to change my family doctor": "sante_pratique", "I want to work part time": "contrat_travail", "can I work on a student visa": "etudes", "can I rent my flat on airbnb": "achat", "I'm pregnant when do I tell my boss": "conge_parental", "my rent went up a lot": "bail", "I need a dentist": "assurance_sante",
@@ -80,6 +81,7 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "levar o cão no autocarro": "animaux", "ajuda para a mochila e os livros da escola": "allocations", "barulho das obras de manhã": "probleme_logement",
     "perdi o meu emprego o que faço": "chomage", "o patrão não paga as horas extra": "contrat_travail", "quanto tempo antes tenho de avisar para sair da casa": "demenager", "vender coisas na internet": "independant", "prova de vida para a pensão": "pension", "manchas de humidade na parede": "probleme_logement",
     "quero uma casa social": "logement_abordable", "não recolheram o meu lixo": "dechets", "pagar taxa de televisão": "telecom", "classe de imposto depois de casar": "couple", "campo de férias para crianças": "garde",
     "onde deitar um colchão velho": "dechets", "quero mudar de médico": "sante_pratique", "posso trabalhar com visto de estudante": "etudes", "posso alugar a minha casa no airbnb": "achat", "a minha mãe idosa não pode viver sozinha": "handicap", "a renda subiu muito": "bail",
@@ -153,6 +155,7 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "Hund im Bus mitnehmen": "animaux", "Pass für jemand anderen abholen": "papiers", "Geld für den Schulranzen": "allocations", "Baulärm am Morgen": "probleme_logement",
     "ich habe meine Arbeit verloren": "chomage", "Waschmaschine in der Mietwohnung kaputt": "probleme_logement", "wo entsorge ich alte Möbel": "dechets", "mein Chef zahlt keine Überstunden": "contrat_travail", "Strafzettel zu schnell gefahren": "permis", "Onlineshop eröffnen": "independant", "Lebensbescheinigung für die Rente": "pension", "schwarze Flecken an der Wand": "probleme_logement",
     "Sozialwohnung beantragen": "logement_abordable", "der Müll wurde nicht abgeholt": "dechets", "Rundfunkbeitrag zahlen": "telecom", "Steuerklasse nach der Heirat": "couple", "Ferienlager für Kinder": "garde",
     "wohin mit einer alten Matratze": "dechets", "ich will den Hausarzt wechseln": "sante_pratique", "ich will Teilzeit arbeiten": "contrat_travail", "darf ich mit Studentenvisum arbeiten": "etudes", "darf ich meine Wohnung auf Airbnb vermieten": "achat", "ich bin schwanger wann sage ich es dem Chef": "conge_parental", "meine Miete wurde stark erhöht": "bail", "mein Lohn kommt zu spät": "contrat_travail", "ich brauche einen Zahnarzt": "assurance_sante",
@@ -226,6 +229,7 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "portare il cane sul treno": "animaux", "soldi per lo zaino e i libri di scuola": "allocations", "rumore del cantiere": "probleme_logement",
     "il capo non paga gli straordinari": "contrat_travail", "aprire un negozio online": "independant", "certificato di esistenza in vita pensione": "pension", "macchie nere di umidità sul muro": "probleme_logement",
     "casa popolare": "logement_abordable", "non hanno ritirato la spazzatura": "dechets", "devo pagare il canone tv": "telecom", "classe d'imposta dopo il matrimonio": "couple", "campo estivo per bambini": "garde",
     "dove butto un vecchio materasso": "dechets", "voglio cambiare medico": "sante_pratique", "voglio lavorare part time": "contrat_travail", "posso lavorare con il visto da studente": "etudes", "posso affittare casa su airbnb": "achat", "sono incinta quando lo dico al capo": "conge_parental", "l'affitto è aumentato troppo": "bail", "il mio stipendio è in ritardo": "contrat_travail", "comprare casa senza anticipo": "achat", "come registro il cane": "animaux", "mi serve un dentista": "assurance_sante",
@@ -299,6 +303,7 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "llevar al perro en el autobús": "animaux", "dinero para los libros del colegio": "allocations", "ruido de las obras": "probleme_logement",
     "dónde tiro muebles viejos": "dechets", "mi jefe no paga las horas extra": "contrat_travail", "con cuánto tiempo aviso para dejar el piso": "demenager", "abrir una tienda online": "independant", "fe de vida para la pensión": "pension", "manchas de humedad en la pared": "probleme_logement",
     "pedir vivienda social": "logement_abordable", "no han recogido la basura": "dechets", "pagar el canon de la tele": "telecom", "clase de impuesto después de casarse": "couple", "campamento de verano para niños": "garde",
     "dónde tiro un colchón viejo": "dechets", "quiero cambiar de médico": "sante_pratique", "quiero trabajar a tiempo parcial": "contrat_travail", "puedo trabajar con visado de estudiante": "etudes", "puedo alquilar mi piso en airbnb": "achat", "estoy embarazada cuándo se lo digo al jefe": "conge_parental", "me han subido mucho el alquiler": "bail", "comprar casa sin entrada": "achat", "necesito un dentista": "assurance_sante",

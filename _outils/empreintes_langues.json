@@ -77,7 +77,8 @@
    "Quel est le montant des allocations familiales ?": "a2c6881215fc",
    "Mon enfant a 18 ans, les allocations continuent-elles ?": "46516eb2f0ae",
    "Je suis frontalier, quel pays paie les allocations familiales ?": "5a631be9143a",
-   "En garde alternée, quel parent touche les allocations familiales ?": "772ae39c7f43"
+   "En garde alternée, quel parent touche les allocations familiales ?": "772ae39c7f43",
+   "Existe-t-il une aide pour les fournitures scolaires ?": "d4f34e2cc686"
   },
   "garde": {
    "corps": "f689bb139d06",
@@ -324,7 +325,8 @@
    "Ma facture d'électricité est trop élevée, que faire ?": "701d88068e3e",
    "À quelle distance du voisin planter une haie ou un arbre ?": "9843897cbd07",
    "J'ai un nid de frelons ou de guêpes chez moi, que faire ?": "76ba83bb3ef0",
-   "Il y a de la moisissure dans mon logement, que faire ?": "f0a6adb78ac7"
+   "Il y a de la moisissure dans mon logement, que faire ?": "f0a6adb78ac7",
+   "Un chantier fait du bruit tôt le matin, est-ce permis ?": "c098d20d2736"
   },
   "violences": {
    "corps": "c91e3299a1fd",
@@ -637,7 +639,8 @@
    "Comment obtenir ou renouveler une carte d'identité ?": "cd0f0bf72f1c",
    "Peut-on changer de nom ou de prénom ?": "4f7b3f413572",
    "J'ai trouvé un portefeuille ou un téléphone, que faire ?": "793a7b899c28",
-   "Puis-je voyager seul avec mon enfant ?": "a060b9e7c6e6"
+   "Puis-je voyager seul avec mon enfant ?": "a060b9e7c6e6",
+   "Quelqu'un peut-il retirer ma carte d'identité ou mon passeport à ma place ?": "da022496e4bc"
   },
   "administration": {
    "corps": "2fcedf1de262",
@@ -661,7 +664,8 @@
    "J'ai trouvé ou perdu un chat ou un chien, que faire ?": "77b3e564a752",
    "Mon chien doit-il être tenu en laisse au Luxembourg ?": "8093ab45174f",
    "Combien coûte la taxe sur les chiens ?": "2803e3b10731",
-   "Un chien a mordu quelqu'un, que faire ?": "dced21dbb482"
+   "Un chien a mordu quelqu'un, que faire ?": "dced21dbb482",
+   "Mon chien peut-il prendre le bus, le tram ou le train ?": "e11127c71fa8"
   },
   "dechets": {
    "corps": "07744034348e",
@@ -808,7 +812,8 @@
    "Quel est le montant des allocations familiales ?": "a2c6881215fc",
    "Mon enfant a 18 ans, les allocations continuent-elles ?": "46516eb2f0ae",
    "Je suis frontalier, quel pays paie les allocations familiales ?": "5a631be9143a",
-   "En garde alternée, quel parent touche les allocations familiales ?": "772ae39c7f43"
+   "En garde alternée, quel parent touche les allocations familiales ?": "772ae39c7f43",
+   "Existe-t-il une aide pour les fournitures scolaires ?": "d4f34e2cc686"
   },
   "garde": {
    "corps": "f689bb139d06",
@@ -1036,7 +1041,8 @@
    "Ma facture d'électricité est trop élevée, que faire ?": "701d88068e3e",
    "À quelle distance du voisin planter une haie ou un arbre ?": "9843897cbd07",
    "J'ai un nid de frelons ou de guêpes chez moi, que faire ?": "76ba83bb3ef0",
-   "Il y a de la moisissure dans mon logement, que faire ?": "f0a6adb78ac7"
+   "Il y a de la moisissure dans mon logement, que faire ?": "f0a6adb78ac7",
+   "Un chantier fait du bruit tôt le matin, est-ce permis ?": "c098d20d2736"
   },
   "violences": {
    "corps": "c91e3299a1fd",
@@ -1349,7 +1355,8 @@
    "Comment obtenir ou renouveler une carte d'identité ?": "cd0f0bf72f1c",
    "Peut-on changer de nom ou de prénom ?": "4f7b3f413572",
    "J'ai trouvé un portefeuille ou un téléphone, que faire ?": "793a7b899c28",
-   "Puis-je voyager seul avec mon enfant ?": "a060b9e7c6e6"
+   "Puis-je voyager seul avec mon enfant ?": "a060b9e7c6e6",
+   "Quelqu'un peut-il retirer ma carte d'identité ou mon passeport à ma place ?": "da022496e4bc"
   },
   "administration": {
    "corps": "2fcedf1de262",
@@ -1373,7 +1380,8 @@
    "J'ai trouvé ou perdu un chat ou un chien, que faire ?": "77b3e564a752",
    "Mon chien doit-il être tenu en laisse au Luxembourg ?": "8093ab45174f",
    "Combien coûte la taxe sur les chiens ?": "2803e3b10731",
-   "Un chien a mordu quelqu'un, que faire ?": "dced21dbb482"
+   "Un chien a mordu quelqu'un, que faire ?": "dced21dbb482",
+   "Mon chien peut-il prendre le bus, le tram ou le train ?": "e11127c71fa8"
   },
   "dechets": {
    "corps": "07744034348e",
@@ -1520,7 +1528,8 @@
    "Quel est le montant des allocations familiales ?": "a2c6881215fc",
    "Mon enfant a 18 ans, les allocations continuent-elles ?": "46516eb2f0ae",
    "Je suis frontalier, quel pays paie les allocations familiales ?": "5a631be9143a",
-   "En garde alternée, quel parent touche les allocations familiales ?": "772ae39c7f43"
+   "En garde alternée, quel parent touche les allocations familiales ?": "772ae39c7f43",
+   "Existe-t-il une aide pour les fournitures scolaires ?": "d4f34e2cc686"
   },
   "garde": {
    "corps": "f689bb139d06",
@@ -1748,7 +1757,8 @@
    "Ma facture d'électricité est trop élevée, que faire ?": "701d88068e3e",
    "À quelle distance du voisin planter une haie ou un arbre ?": "9843897cbd07",
    "J'ai un nid de frelons ou de guêpes chez moi, que faire ?": "76ba83bb3ef0",
-   "Il y a de la moisissure dans mon logement, que faire ?": "f0a6adb78ac7"
+   "Il y a de la moisissure dans mon logement, que faire ?": "f0a6adb78ac7",
+   "Un chantier fait du bruit tôt le matin, est-ce permis ?": "c098d20d2736"
   },
   "violences": {
    "corps": "c91e3299a1fd",
@@ -2061,7 +2071,8 @@
    "Comment obtenir ou renouveler une carte d'identité ?": "cd0f0bf72f1c",
    "Peut-on changer de nom ou de prénom ?": "4f7b3f413572",
    "J'ai trouvé un portefeuille ou un téléphone, que faire ?": "793a7b899c28",
-   "Puis-je voyager seul avec mon enfant ?": "a060b9e7c6e6"
+   "Puis-je voyager seul avec mon enfant ?": "a060b9e7c6e6",
+   "Quelqu'un peut-il retirer ma carte d'identité ou mon passeport à ma place ?": "da022496e4bc"
   },
   "administration": {
    "corps": "2fcedf1de262",
@@ -2085,7 +2096,8 @@
    "J'ai trouvé ou perdu un chat ou un chien, que faire ?": "77b3e564a752",
    "Mon chien doit-il être tenu en laisse au Luxembourg ?": "8093ab45174f",
    "Combien coûte la taxe sur les chiens ?": "2803e3b10731",
-   "Un chien a mordu quelqu'un, que faire ?": "dced21dbb482"
+   "Un chien a mordu quelqu'un, que faire ?": "dced21dbb482",
+   "Mon chien peut-il prendre le bus, le tram ou le train ?": "e11127c71fa8"
   },
   "dechets": {
    "corps": "07744034348e",
@@ -2368,7 +2380,8 @@
    "Quel est le montant des allocations familiales ?": "a2c6881215fc",
    "Mon enfant a 18 ans, les allocations continuent-elles ?": "46516eb2f0ae",
    "Je suis frontalier, quel pays paie les allocations familiales ?": "5a631be9143a",
-   "En garde alternée, quel parent touche les allocations familiales ?": "772ae39c7f43"
+   "En garde alternée, quel parent touche les allocations familiales ?": "772ae39c7f43",
+   "Existe-t-il une aide pour les fournitures scolaires ?": "d4f34e2cc686"
   },
   "violences": {
    "corps": "c91e3299a1fd",
@@ -2575,7 +2588,8 @@
    "Ma facture d'électricité est trop élevée, que faire ?": "701d88068e3e",
    "À quelle distance du voisin planter une haie ou un arbre ?": "9843897cbd07",
    "J'ai un nid de frelons ou de guêpes chez moi, que faire ?": "76ba83bb3ef0",
-   "Il y a de la moisissure dans mon logement, que faire ?": "f0a6adb78ac7"
+   "Il y a de la moisissure dans mon logement, que faire ?": "f0a6adb78ac7",
+   "Un chantier fait du bruit tôt le matin, est-ce permis ?": "c098d20d2736"
   },
   "emploi": {
    "corps": "8a7fa8a01ee4",
@@ -2797,7 +2811,8 @@
    "Comment obtenir ou renouveler une carte d'identité ?": "cd0f0bf72f1c",
    "Peut-on changer de nom ou de prénom ?": "4f7b3f413572",
    "J'ai trouvé un portefeuille ou un téléphone, que faire ?": "793a7b899c28",
-   "Puis-je voyager seul avec mon enfant ?": "a060b9e7c6e6"
+   "Puis-je voyager seul avec mon enfant ?": "a060b9e7c6e6",
+   "Quelqu'un peut-il retirer ma carte d'identité ou mon passeport à ma place ?": "da022496e4bc"
   },
   "administration": {
    "corps": "2fcedf1de262",
@@ -2821,7 +2836,8 @@
    "J'ai trouvé ou perdu un chat ou un chien, que faire ?": "77b3e564a752",
    "Mon chien doit-il être tenu en laisse au Luxembourg ?": "8093ab45174f",
    "Combien coûte la taxe sur les chiens ?": "2803e3b10731",
-   "Un chien a mordu quelqu'un, que faire ?": "dced21dbb482"
+   "Un chien a mordu quelqu'un, que faire ?": "dced21dbb482",
+   "Mon chien peut-il prendre le bus, le tram ou le train ?": "e11127c71fa8"
   },
   "dechets": {
    "corps": "07744034348e",

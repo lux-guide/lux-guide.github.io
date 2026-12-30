@@ -5,6 +5,10 @@
 "use strict";
 module.exports = {
   en: {
+    "A building site is noisy early in the morning, is that allowed?": ["construction noise at 6am"],
+    "Is there help to pay for school supplies?": ["money for school bags and books"],
+    "Can someone else collect my ID card or passport for me?": ["can my wife pick up my passport"],
+    "Can my dog travel by bus, tram or train?": ["is my dog allowed on the bus"],
     "There is mould in my home, what should I do?": ["black spots of damp on the wall"],
     "I live abroad on a Luxembourg pension, do I have to send a life certificate?": ["proof of life for my pension"],
     "Do I need a permit to sell online?": ["can I sell things on my own website"],
@@ -163,6 +167,9 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "Uma obra faz barulho de manhã cedo, é permitido?": ["barulho das obras de manhã"],
+    "Há ajuda para comprar o material escolar?": ["ajuda para a mochila e os livros da escola"],
+    "O meu cão pode andar de autocarro, elétrico ou comboio?": ["levar o cão no autocarro"],
     "Há bolor na minha casa, o que devo fazer?": ["manchas de humidade na parede"],
     "Vivo no estrangeiro com uma pensão luxemburguesa, tenho de enviar um certificado de vida?": ["prova de vida para a pensão"],
     "É preciso uma autorização para vender online?": ["vender coisas na internet"],
@@ -307,6 +314,10 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche", "quanto custa a creche"]
   },
   de: {
+    "Eine Baustelle macht früh am Morgen Lärm, darf sie das?": ["Baulärm am Morgen"],
+    "Gibt es Hilfe für Schulsachen?": ["Geld für den Schulranzen"],
+    "Kann jemand anderes meinen Personalausweis oder Reisepass abholen?": ["Pass für jemand anderen abholen"],
+    "Darf mein Hund in Bus, Tram oder Zug mitfahren?": ["Hund im Bus mitnehmen"],
     "In meiner Wohnung ist Schimmel, was tun?": ["schwarze Flecken an der Wand"],
     "Ich lebe mit einer Luxemburger Rente im Ausland, muss ich eine Lebensbescheinigung schicken?": ["Lebensbescheinigung für die Rente"],
     "Brauche ich eine Genehmigung, um online zu verkaufen?": ["Onlineshop eröffnen"],
@@ -468,6 +479,9 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["Kita Kosten", "was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Un cantiere fa rumore la mattina presto, è permesso?": ["rumore del cantiere"],
+    "C'è un aiuto per il materiale scolastico?": ["soldi per lo zaino e i libri di scuola"],
+    "Il mio cane può salire su autobus, tram o treno?": ["portare il cane sul treno"],
     "C'è muffa in casa mia, cosa fare?": ["macchie nere di umidità sul muro"],
     "Vivo all'estero con una pensione lussemburghese, devo mandare un certificato di esistenza in vita?": ["certificato di esistenza in vita pensione"],
     "Serve un'autorizzazione per vendere online?": ["aprire un negozio online"],
@@ -614,6 +628,9 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido", "quanto costa l'asilo nido"]
   },
   es: {
+    "Una obra hace ruido por la mañana temprano, ¿está permitido?": ["ruido de las obras"],
+    "¿Hay ayuda para el material escolar?": ["dinero para los libros del colegio"],
+    "¿Puede viajar mi perro en autobús, tranvía o tren?": ["llevar al perro en el autobús"],
     "Hay moho en mi vivienda, ¿qué hago?": ["manchas de humedad en la pared"],
     "Vivo en el extranjero con una pensión luxemburguesa, ¿tengo que enviar una fe de vida?": ["fe de vida para la pensión"],
     "¿Hace falta un permiso para vender por internet?": ["abrir una tienda online"],
