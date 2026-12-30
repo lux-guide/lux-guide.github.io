@@ -5,6 +5,10 @@
 "use strict";
 module.exports = {
   en: {
+    "Can I do an apprenticeship as an adult?": ["apprenticeship at 30"],
+    "Can I have an operation in another country and be reimbursed?": ["surgery in Germany reimbursed"],
+    "Where can I see my test results and medical file online?": ["where are my blood test results"],
+    "I fall ill while unemployed, what should I do?": ["sick while unemployed"],
     "Someone is following or harassing me, by phone or online, what should I do?": ["someone keeps calling me"],
     "My child or a relative is missing, what should I do?": ["my son is missing"],
     "My child swallowed something dangerous, what should I do?": ["my baby drank bleach"],
@@ -109,6 +113,9 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "Posso fazer uma aprendizagem em adulto?": ["aprendizagem aos 30 anos"],
+    "Posso ser operado noutro país e ser reembolsado?": ["ser operado na Alemanha"],
+    "Onde vejo os meus resultados de análises e o meu processo médico na internet?": ["resultados das análises de sangue"],
     "As sessões de fisioterapia são reembolsadas?": ["fisioterapeuta reembolso"],
     "O meu filho engoliu um produto perigoso, o que fazer?": ["o bebé bebeu lixívia"],
     "Há fogo ou cheira a gás, o que fazer?": ["há fogo na cozinha"],
@@ -208,6 +215,8 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche"]
   },
   de: {
+    "Kann ich als Erwachsener eine Lehre machen?": ["Lehre mit 30 Jahren"],
+    "Kann ich mich in einem anderen Land operieren lassen und das Geld zurückbekommen?": ["Operation im Ausland"],
     "Jemand verfolgt oder belästigt mich, am Telefon oder im Internet, was tun?": ["ich werde gestalkt"],
     "Mein Kind oder ein Angehöriger ist verschwunden, was tun?": ["mein Sohn ist verschwunden"],
     "Mein Kind hat etwas Giftiges verschluckt, was tun?": ["Kind hat Putzmittel getrunken"],
@@ -323,6 +332,8 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Posso fare un apprendistato da adulto?": ["apprendistato a 30 anni"],
+    "Dove vedo i risultati delle analisi e la mia cartella medica online?": ["risultati degli esami del sangue"],
     "Mio figlio ha ingerito un prodotto pericoloso, che fare?": ["il bambino ha bevuto candeggina"],
     "C'è un incendio o odore di gas, che fare?": ["incendio in cucina"],
     "Mi hanno svaligiato la casa, che fare?": ["ladri in casa mia"],
@@ -420,6 +431,9 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido"]
   },
   es: {
+    "¿Puedo hacer un aprendizaje siendo adulto?": ["aprendizaje a los 30 años"],
+    "¿Puedo operarme en otro país y que me lo reembolsen?": ["operarme en Alemania"],
+    "¿Dónde veo los resultados de mis análisis y mi historial médico en línea?": ["resultados de mis análisis de sangre"],
     "¿Se reembolsan las sesiones de fisioterapia?": ["fisioterapeuta reembolso"],
     "Mi hijo se ha tragado un producto peligroso, ¿qué hago?": ["mi hijo bebió lejía"],
     "Hay fuego o huele a gas, ¿qué hago?": ["fuego en la cocina"],

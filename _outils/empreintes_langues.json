@@ -67,7 +67,8 @@
    "Mon entreprise annonce un plan social, quels sont mes droits ?": "6a64995ac103",
    "Combien de temps dure le chômage ?": "e7ed27fb4f52",
    "J'ai perdu mon emploi, vais-je perdre mon titre de séjour ?": "f86fcde14c5a",
-   "Au chômage, puis-je partir en vacances ?": "94215472161a"
+   "Au chômage, puis-je partir en vacances ?": "94215472161a",
+   "Je tombe malade pendant mon chômage, que faire ?": "31c96c3ea75e"
   },
   "allocations": {
    "corps": "866b6e725801",
@@ -242,7 +243,8 @@
    "Les séances d'orthophonie sont-elles remboursées ?": "249f9aa9d482",
    "J'ai du diabète, le lecteur et les capteurs sont-ils remboursés ?": "10d8e5e7d549",
    "Un appareil auditif est-il remboursé ?": "230d87616a23",
-   "Les séances de kiné sont-elles remboursées ?": "e19f17255a06"
+   "Les séances de kiné sont-elles remboursées ?": "e19f17255a06",
+   "Puis-je me faire opérer dans un autre pays et être remboursé ?": "1d8692051e0d"
   },
   "banque": {
    "corps": "018bb76126ed",
@@ -379,7 +381,8 @@
    "L'ambulance est-elle remboursée ?": "c89f0f402f39",
    "Il y a le feu ou une odeur de gaz, que faire ?": "40f629453649",
    "Mon enfant a avalé un produit dangereux, que faire ?": "bca52ce66adb",
-   "Mon enfant ou un proche a disparu, que faire ?": "78a38d98eba7"
+   "Mon enfant ou un proche a disparu, que faire ?": "78a38d98eba7",
+   "Où voir mes résultats d'analyses et mon dossier médical en ligne ?": "cdff55428f36"
   },
   "declaration_impot": {
    "corps": "129d527d6c44",
@@ -503,7 +506,8 @@
    "Comment se passe le recrutement dans la fonction publique ?": "2361812b747c",
    "Adulte, puis-je reprendre des études ou passer mon diplôme ?": "d1339e20d6e0",
    "Comment devenir chauffeur de bus au Luxembourg ?": "58dfc384140e",
-   "Comment devenir chauffeur de taxi ?": "1c2ff74dfc80"
+   "Comment devenir chauffeur de taxi ?": "1c2ff74dfc80",
+   "Puis-je faire un apprentissage à l'âge adulte ?": "55b41829e8e0"
   },
   "separation": {
    "corps": "48a27db631b6",
@@ -756,7 +760,8 @@
    "Mon entreprise annonce un plan social, quels sont mes droits ?": "6a64995ac103",
    "Combien de temps dure le chômage ?": "e7ed27fb4f52",
    "J'ai perdu mon emploi, vais-je perdre mon titre de séjour ?": "f86fcde14c5a",
-   "Au chômage, puis-je partir en vacances ?": "94215472161a"
+   "Au chômage, puis-je partir en vacances ?": "94215472161a",
+   "Je tombe malade pendant mon chômage, que faire ?": "31c96c3ea75e"
   },
   "allocations": {
    "corps": "866b6e725801",
@@ -912,7 +917,8 @@
    "Les séances d'orthophonie sont-elles remboursées ?": "249f9aa9d482",
    "J'ai du diabète, le lecteur et les capteurs sont-ils remboursés ?": "10d8e5e7d549",
    "Un appareil auditif est-il remboursé ?": "230d87616a23",
-   "Les séances de kiné sont-elles remboursées ?": "e19f17255a06"
+   "Les séances de kiné sont-elles remboursées ?": "e19f17255a06",
+   "Puis-je me faire opérer dans un autre pays et être remboursé ?": "1d8692051e0d"
   },
   "banque": {
    "corps": "018bb76126ed",
@@ -1049,7 +1055,8 @@
    "L'ambulance est-elle remboursée ?": "c89f0f402f39",
    "Il y a le feu ou une odeur de gaz, que faire ?": "40f629453649",
    "Mon enfant a avalé un produit dangereux, que faire ?": "bca52ce66adb",
-   "Mon enfant ou un proche a disparu, que faire ?": "78a38d98eba7"
+   "Mon enfant ou un proche a disparu, que faire ?": "78a38d98eba7",
+   "Où voir mes résultats d'analyses et mon dossier médical en ligne ?": "cdff55428f36"
   },
   "declaration_impot": {
    "corps": "129d527d6c44",
@@ -1173,7 +1180,8 @@
    "Comment se passe le recrutement dans la fonction publique ?": "2361812b747c",
    "Adulte, puis-je reprendre des études ou passer mon diplôme ?": "d1339e20d6e0",
    "Comment devenir chauffeur de bus au Luxembourg ?": "58dfc384140e",
-   "Comment devenir chauffeur de taxi ?": "1c2ff74dfc80"
+   "Comment devenir chauffeur de taxi ?": "1c2ff74dfc80",
+   "Puis-je faire un apprentissage à l'âge adulte ?": "55b41829e8e0"
   },
   "separation": {
    "corps": "48a27db631b6",
@@ -1426,7 +1434,8 @@
    "Mon entreprise annonce un plan social, quels sont mes droits ?": "6a64995ac103",
    "Combien de temps dure le chômage ?": "e7ed27fb4f52",
    "J'ai perdu mon emploi, vais-je perdre mon titre de séjour ?": "f86fcde14c5a",
-   "Au chômage, puis-je partir en vacances ?": "94215472161a"
+   "Au chômage, puis-je partir en vacances ?": "94215472161a",
+   "Je tombe malade pendant mon chômage, que faire ?": "31c96c3ea75e"
   },
   "allocations": {
    "corps": "866b6e725801",
@@ -1582,7 +1591,8 @@
    "Les séances d'orthophonie sont-elles remboursées ?": "249f9aa9d482",
    "J'ai du diabète, le lecteur et les capteurs sont-ils remboursés ?": "10d8e5e7d549",
    "Un appareil auditif est-il remboursé ?": "230d87616a23",
-   "Les séances de kiné sont-elles remboursées ?": "e19f17255a06"
+   "Les séances de kiné sont-elles remboursées ?": "e19f17255a06",
+   "Puis-je me faire opérer dans un autre pays et être remboursé ?": "1d8692051e0d"
   },
   "banque": {
    "corps": "018bb76126ed",
@@ -1719,7 +1729,8 @@
    "L'ambulance est-elle remboursée ?": "c89f0f402f39",
    "Il y a le feu ou une odeur de gaz, que faire ?": "40f629453649",
    "Mon enfant a avalé un produit dangereux, que faire ?": "bca52ce66adb",
-   "Mon enfant ou un proche a disparu, que faire ?": "78a38d98eba7"
+   "Mon enfant ou un proche a disparu, que faire ?": "78a38d98eba7",
+   "Où voir mes résultats d'analyses et mon dossier médical en ligne ?": "cdff55428f36"
   },
   "declaration_impot": {
    "corps": "129d527d6c44",
@@ -1843,7 +1854,8 @@
    "Comment se passe le recrutement dans la fonction publique ?": "2361812b747c",
    "Adulte, puis-je reprendre des études ou passer mon diplôme ?": "d1339e20d6e0",
    "Comment devenir chauffeur de bus au Luxembourg ?": "58dfc384140e",
-   "Comment devenir chauffeur de taxi ?": "1c2ff74dfc80"
+   "Comment devenir chauffeur de taxi ?": "1c2ff74dfc80",
+   "Puis-je faire un apprentissage à l'âge adulte ?": "55b41829e8e0"
   },
   "separation": {
    "corps": "48a27db631b6",
@@ -2139,7 +2151,8 @@
    "Mon entreprise annonce un plan social, quels sont mes droits ?": "6a64995ac103",
    "Combien de temps dure le chômage ?": "e7ed27fb4f52",
    "J'ai perdu mon emploi, vais-je perdre mon titre de séjour ?": "f86fcde14c5a",
-   "Au chômage, puis-je partir en vacances ?": "94215472161a"
+   "Au chômage, puis-je partir en vacances ?": "94215472161a",
+   "Je tombe malade pendant mon chômage, que faire ?": "31c96c3ea75e"
   },
   "sante_pratique": {
    "corps": "9c3e15276e63",
@@ -2168,7 +2181,8 @@
    "L'ambulance est-elle remboursée ?": "c89f0f402f39",
    "Il y a le feu ou une odeur de gaz, que faire ?": "40f629453649",
    "Mon enfant a avalé un produit dangereux, que faire ?": "bca52ce66adb",
-   "Mon enfant ou un proche a disparu, que faire ?": "78a38d98eba7"
+   "Mon enfant ou un proche a disparu, que faire ?": "78a38d98eba7",
+   "Où voir mes résultats d'analyses et mon dossier médical en ligne ?": "cdff55428f36"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -2442,7 +2456,8 @@
    "Comment se passe le recrutement dans la fonction publique ?": "2361812b747c",
    "Adulte, puis-je reprendre des études ou passer mon diplôme ?": "d1339e20d6e0",
    "Comment devenir chauffeur de bus au Luxembourg ?": "58dfc384140e",
-   "Comment devenir chauffeur de taxi ?": "1c2ff74dfc80"
+   "Comment devenir chauffeur de taxi ?": "1c2ff74dfc80",
+   "Puis-je faire un apprentissage à l'âge adulte ?": "55b41829e8e0"
   },
   "demenager": {
    "corps": "abb2cdcfee58",
@@ -2470,7 +2485,8 @@
    "Les séances d'orthophonie sont-elles remboursées ?": "249f9aa9d482",
    "J'ai du diabète, le lecteur et les capteurs sont-ils remboursés ?": "10d8e5e7d549",
    "Un appareil auditif est-il remboursé ?": "230d87616a23",
-   "Les séances de kiné sont-elles remboursées ?": "e19f17255a06"
+   "Les séances de kiné sont-elles remboursées ?": "e19f17255a06",
+   "Puis-je me faire opérer dans un autre pays et être remboursé ?": "1d8692051e0d"
   },
   "achat": {
    "corps": "64be16e8e6a0",

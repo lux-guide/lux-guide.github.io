@@ -8,6 +8,7 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "where are my blood test results": "sante_pratique", "surgery in Germany reimbursed": "assurance_sante", "apprenticeship at 30": "emploi", "sick while unemployed": "chomage",
     "my baby drank bleach": "sante_pratique", "my son is missing": "sante_pratique", "someone keeps calling me": "violences", "hearing aid price": "assurance_sante", "physiotherapist reimbursed": "assurance_sante",
     "smell of gas": "sante_pratique", "my kitchen is on fire": "sante_pratique",
     "fired during probation": "contrat_travail", "summoned to court": "reclamation", "buying a second hand car": "vehicule",
@@ -62,6 +63,7 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "resultados das análises de sangue": "sante_pratique", "ser operado na Alemanha": "assurance_sante", "aprendizagem aos 30 anos": "emploi", "doente no desemprego": "chomage",
     "o bebé bebeu lixívia": "sante_pratique", "a minha filha desapareceu": "sante_pratique", "alguém me segue na rua": "violences", "aparelho auditivo": "assurance_sante", "fisioterapeuta reembolso": "assurance_sante",
     "cheira a gás": "sante_pratique", "há fogo na cozinha": "sante_pratique",
     "despedido no período experimental": "contrat_travail", "convocatória do tribunal": "reclamation", "comprar carro usado": "vehicule",
@@ -117,6 +119,7 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "Laborergebnisse online sehen": "sante_pratique", "Operation im Ausland": "assurance_sante", "Lehre mit 30 Jahren": "emploi", "krank während der Arbeitslosigkeit": "chomage",
     "Kind hat Putzmittel getrunken": "sante_pratique", "mein Sohn ist verschwunden": "sante_pratique", "ich werde gestalkt": "violences", "Hörgerät Kosten": "assurance_sante", "Physiotherapie Krankenkasse": "assurance_sante",
     "es riecht nach Gas": "sante_pratique", "es brennt in der Küche": "sante_pratique",
     "Kündigung in der Probezeit": "contrat_travail", "Ladung vom Gericht": "reclamation", "Gebrauchtwagen kaufen": "vehicule",
@@ -172,6 +175,7 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "risultati degli esami del sangue": "sante_pratique", "farmi operare in Germania": "assurance_sante", "apprendistato a 30 anni": "emploi", "malato durante la disoccupazione": "chomage",
     "il bambino ha bevuto candeggina": "sante_pratique", "mia figlia è scomparsa": "sante_pratique", "qualcuno mi segue per strada": "violences", "apparecchio acustico": "assurance_sante", "fisioterapista rimborso": "assurance_sante",
     "odore di gas": "sante_pratique", "incendio in cucina": "sante_pratique",
     "licenziato durante il periodo di prova": "contrat_travail", "convocazione in tribunale": "reclamation", "comprare auto usata": "vehicule",
@@ -227,6 +231,7 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "resultados de mis análisis de sangre": "sante_pratique", "operarme en Alemania": "assurance_sante", "aprendizaje a los 30 años": "emploi", "enfermo estando en paro": "chomage",
     "mi hijo bebió lejía": "sante_pratique", "mi hija ha desaparecido": "sante_pratique", "alguien me sigue por la calle": "violences", "audífono precio": "assurance_sante", "reembolso de la fisioterapia": "assurance_sante",
     "huele a gas": "sante_pratique", "fuego en la cocina": "sante_pratique",
     "despedido en el período de prueba": "contrat_travail", "citación del tribunal": "reclamation", "comprar coche usado": "vehicule",
