@@ -8,6 +8,8 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "work during parental leave": "conge_parental",
+    "my visa expires soon": "titre_sejour", "tap water safe to drink": "sante_pratique", "electricity bill too high": "probleme_logement", "help with homework": "ecole", "help to pay my rent": "bail",
     "rubbish collection days": "dechets", "when is bin day": "dechets",
     "neighbour's dog barks": "probleme_logement", "can I break my lease early": "demenager", "13th month salary": "contrat_travail",
     "where can I meet people": "langues", "is public transport really free": "transport", "cheap place to live": "logement_abordable", "internet contract cancel": "telecom",
@@ -66,6 +68,8 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "trabalhar na licença parental": "conge_parental",
+    "fatura da luz muito alta": "probleme_logement", "explicações de matemática": "ecole", "ajuda para pagar a renda": "bail", "beber água da torneira": "sante_pratique",
     "dias de recolha do lixo": "dechets",
     "o cão do vizinho ladra": "probleme_logement", "rescindir o arrendamento antes do prazo": "demenager", "subsídio de Natal": "contrat_travail",
     "abono de família": "allocations", "perdi a carteira": "papiers", "receber a reforma em Portugal": "pension", "a minha casa tem bolor": "probleme_logement",
@@ -125,6 +129,8 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "in der Elternzeit arbeiten": "conge_parental",
+    "Stromrechnung zu hoch": "probleme_logement", "Leitungswasser trinken": "sante_pratique", "Hausarzt finden": "sante_pratique", "Nachhilfe": "ecole", "Mietzuschuss": "bail", "ich bin neu hier": "arrivee",
     "Müllabfuhr Termine": "dechets",
     "der Hund des Nachbarn bellt": "probleme_logement", "Mietvertrag vorzeitig kündigen": "demenager", "13. Gehalt": "contrat_travail",
     "Mieterhöhung erlaubt": "bail", "Steuererklärung Frist": "declaration_impot", "Homeoffice als Grenzgänger": "frontaliers", "Einbürgerung Sprachtest": "nationalite", "Hund anmelden": "animaux", "Sonntagsarbeit Zuschlag": "probleme_travail", "Krankengeld wie lange": "maladie", "Führerschein umtauschen": "permis", "Schimmel in der Wohnung": "probleme_logement",
@@ -184,6 +190,8 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "lavorare in congedo parentale": "conge_parental",
+    "bolletta della luce": "probleme_logement", "acqua del rubinetto": "sante_pratique", "aiuto per pagare l'affitto": "bail", "il contratto scade": "contrat_travail", "sono appena arrivato": "arrivee",
     "raccolta rifiuti giorni": "dechets",
     "il cane del vicino abbaia": "probleme_logement", "disdire l'affitto in anticipo": "demenager", "tredicesima obbligatoria": "contrat_travail",
     "aumento dell'affitto": "bail", "muffa in casa": "probleme_logement", "patente italiana valida": "permis", "pensione dall'Italia": "pension", "congedo di maternità": "conge_parental",
@@ -243,6 +251,8 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "trabajar en permiso parental": "conge_parental",
+    "factura de la luz": "probleme_logement", "agua del grifo": "sante_pratique", "ayuda para el alquiler": "bail", "ayuda con los deberes": "ecole",
     "recogida de basura días": "dechets",
     "el perro del vecino ladra": "probleme_logement", "dejar el piso antes de acabar el contrato": "demenager", "paga extra de navidad": "contrat_travail",
     "subida del alquiler": "bail", "moho en casa": "probleme_logement", "clases de francés gratis": "langues", "traer a mis padres": "couple|titre_sejour", "baja por maternidad": "conge_parental",

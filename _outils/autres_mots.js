@@ -5,6 +5,10 @@
 "use strict";
 module.exports = {
   en: {
+    "My child is struggling at school, who can help?": ["tutoring", "help with homework"],
+    "Is the tap water safe to drink in Luxembourg?": ["tap water"],
+    "When should I renew my residence permit?": ["my visa expires soon"],
+    "My rent is too high for me, can the state help?": ["help to pay my rent"],
     "Which day is the rubbish collected?": ["rubbish collection days", "when is bin day"],
     "Can I leave before the end of my lease?": ["can I break my lease early"],
     "Can I do an apprenticeship as an adult?": ["apprenticeship at 30"],
@@ -73,7 +77,7 @@ module.exports = {
     "My landlord is raising the rent. Is that allowed?": ["My rent doubled", "My rent went up"],
     "What costs come on top of the price of a home?": ["I want to buy a house", "Buying a house or a flat"],
     "My neighbour is noisy at night. What can I do?": ["neighbour's dog barks", "My neighbour is too loud"],
-    "How do I find a doctor or a paediatrician?": ["I need a doctor who speaks English", "Doctor who speaks my language"],
+    "How do I find a doctor or a paediatrician?": ["looking for a GP", "I need a doctor who speaks English", "Doctor who speaks my language"],
     "My child has a disability, what financial help is there?": ["My son is disabled, is there any money help", "My daughter is autistic, allowance"],
     "Are my crypto or stock market gains taxed?": ["Tax on bitcoin and shares"],
     "How do I open a restaurant or a café?": ["I want to open a food truck"],
@@ -115,6 +119,8 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "O meu filho tem dificuldades na escola, quem pode ajudar?": ["explicações de matemática"],
+    "A renda é demasiado pesada. O Estado pode ajudar?": ["ajuda para pagar a renda"],
     "Em que dia passa o camião do lixo?": ["dias de recolha do lixo"],
     "Posso sair antes do fim do contrato?": ["rescindir o arrendamento antes do prazo"],
     "O vizinho faz barulho à noite. O que faço?": ["o cão do vizinho ladra"],
@@ -181,7 +187,7 @@ module.exports = {
     "Fui despedido sem me darem a razão, é legal?": ["Fui despedido sem razão"],
     "Quantos dias de teletrabalho pode fazer um transfronteiriço?": ["Quantos dias de teletrabalho posso fazer se moro em França?"],
     "Posso trabalhar no Luxemburgo e morar em França, na Bélgica ou na Alemanha?": ["Moro em França e trabalho no Luxemburgo"],
-    "Como encontro um médico ou um pediatra?": ["Preciso de um médico que fale português"],
+    "Como encontro um médico ou um pediatra?": ["encontrar médico de família", "Preciso de um médico que fale português"],
     "Que número de emergência devo ligar?": ["Chamar uma ambulância ou os bombeiros"],
     "Quero despedir-me, que pré-aviso tenho de dar?": ["Quero despedir-me", "Como me demito"],
     "Quanto tempo tenho para me inscrever na comuna?": ["Onde me registo quando chego ao Luxemburgo"],
@@ -220,6 +226,8 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche"]
   },
   de: {
+    "Mein Kind hat Probleme in der Schule, wer hilft?": ["Nachhilfe", "Hausaufgabenhilfe"],
+    "Meine Miete ist zu hoch für mich. Hilft der Staat?": ["Mietzuschuss"],
     "An welchem Tag kommt die Müllabfuhr?": ["Müllabfuhr Termine", "wann kommt der Müll"],
     "Kann ich vor Vertragsende ausziehen?": ["Mietvertrag vorzeitig kündigen"],
     "Kann ich als Erwachsener eine Lehre machen?": ["Lehre mit 30 Jahren"],
@@ -294,7 +302,7 @@ module.exports = {
     "Ich wurde ohne Begründung entlassen. Ist das erlaubt?": ["Ich wurde ohne Grund entlassen"],
     "Mein Nachbar macht nachts Lärm. Was tun?": ["der Hund des Nachbarn bellt", "Mein Nachbar ist zu laut"],
     "Kann ich in Luxemburg arbeiten und in Frankreich, Belgien oder Deutschland wohnen?": ["Ich wohne in Deutschland und arbeite in Luxemburg"],
-    "Wie finde ich einen Arzt oder Kinderarzt?": ["Ich brauche einen Arzt"],
+    "Wie finde ich einen Arzt oder Kinderarzt?": ["Hausarzt finden", "Ich brauche einen Arzt"],
     "Welche Notrufnummer soll ich wählen?": ["Krankenwagen oder Feuerwehr rufen"],
     "Ich möchte kündigen. Welche Frist gilt?": ["Ich will meinen Job kündigen", "Ich will kündigen"],
     "Wie schnell muss ich mich bei der Gemeinde anmelden?": ["Wo melde ich mich in der Gemeinde an"],
@@ -339,6 +347,9 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Mio figlio ha difficoltà a scuola, chi può aiutarlo?": ["ripetizioni", "aiuto compiti"],
+    "Il mio contratto a termine finisce. Che succede?": ["il contratto scade"],
+    "L'affitto è troppo alto per me. Lo Stato può aiutarmi?": ["aiuto per pagare l'affitto"],
     "In che giorno passa il camion dei rifiuti?": ["raccolta rifiuti giorni"],
     "Posso andarmene prima della fine del contratto?": ["disdire l'affitto in anticipo"],
     "Il vicino fa rumore di notte. Cosa faccio?": ["il cane del vicino abbaia"],
@@ -398,7 +409,7 @@ module.exports = {
     "Quanto mi pagano se lavoro la domenica?": ["Il capo vuole che lavori la domenica", "Lavoro la domenica, quanto guadagno"],
     "Sono stato licenziato senza motivo scritto, è legale?": ["Mi hanno licenziato senza motivo"],
     "Posso lavorare in Lussemburgo e abitare in Francia, Belgio o Germania?": ["Abito in Francia e lavoro in Lussemburgo"],
-    "Come trovo un medico o un pediatra?": ["Ho bisogno di un medico"],
+    "Come trovo un medico o un pediatra?": ["trovare un medico di base", "Ho bisogno di un medico"],
     "Quale numero di emergenza devo chiamare?": ["Chiamare un'ambulanza o i vigili del fuoco"],
     "Voglio dare le dimissioni, quale preavviso devo rispettare?": ["Voglio licenziarmi"],
     "Entro quanto tempo devo registrarmi al comune?": ["Dove mi registro quando arrivo in Lussemburgo"],
@@ -441,6 +452,8 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido"]
   },
   es: {
+    "A mi hijo le cuesta el colegio, ¿quién puede ayudarle?": ["clases particulares", "ayuda con los deberes"],
+    "El alquiler es demasiado caro. ¿Puede ayudarme el Estado?": ["ayuda para el alquiler"],
     "¿Qué día pasa el camión de la basura?": ["recogida de basura días"],
     "¿Puedo irme antes del fin de mi contrato de alquiler?": ["dejar el piso antes de acabar el contrato"],
     "Mi vecino hace ruido por la noche. ¿Qué hago?": ["el perro del vecino ladra"],
@@ -510,7 +523,7 @@ module.exports = {
     "¿Me reembolsan las gafas?": ["Necesito gafas"],
     "Me han despedido sin decir el motivo, ¿es legal?": ["Me han despedido sin motivo"],
     "¿Puedo trabajar en Luxemburgo y vivir en Francia, Bélgica o Alemania?": ["Vivo en Francia y trabajo en Luxemburgo"],
-    "¿Cómo encuentro un médico o un pediatra?": ["Necesito un médico que hable español"],
+    "¿Cómo encuentro un médico o un pediatra?": ["encontrar médico de cabecera", "Necesito un médico que hable español"],
     "¿A qué número de emergencia llamo?": ["Llamar a una ambulancia o a los bomberos"],
     "Quiero dejar mi trabajo, ¿qué preaviso tengo que dar?": ["Quiero dimitir, renunciar al trabajo"],
     "¿Cuánto tiempo tengo para empadronarme en el municipio?": ["Dónde me registro al llegar a Luxemburgo"],

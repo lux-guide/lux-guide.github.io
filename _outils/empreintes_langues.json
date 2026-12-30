@@ -145,7 +145,8 @@
    "Est-il facile d'avoir une place en école européenne publique ?": "6d5da2f132e0",
    "Quel lycée choisir pour mon enfant ?": "67b06b77e67e",
    "Je travaille pour une institution européenne, dans quelle école va mon enfant ?": "70a6185c934d",
-   "Les cours de musique ou de danse sont-ils gratuits pour les enfants ?": "7cdea1d7ef86"
+   "Les cours de musique ou de danse sont-ils gratuits pour les enfants ?": "7cdea1d7ef86",
+   "Mon enfant a du mal à l'école, qui peut l'aider ?": "ae9d900dab74"
   },
   "impots_classes": {
    "corps": "b7128ff7443e",
@@ -308,7 +309,8 @@
    "Rats, souris ou punaises de lit dans mon logement, que faire ?": "92750005f2e3",
    "Ma facture d'eau est trop élevée, que faire ?": "2e5bf869a873",
    "Il y a un dégât des eaux chez moi, que faire ?": "b203cc9f27a6",
-   "Dois-je repeindre l'appartement avant de partir ?": "95bdfa429a3d"
+   "Dois-je repeindre l'appartement avant de partir ?": "95bdfa429a3d",
+   "Ma facture d'électricité est trop élevée, que faire ?": "701d88068e3e"
   },
   "violences": {
    "corps": "c91e3299a1fd",
@@ -342,7 +344,8 @@
    "Comment adopter un enfant ?": "5b3ffc077e93",
    "Quel nom de famille donner à notre bébé ?": "094c9ffe1946",
    "Comment reconnaître mon enfant si nous ne sommes pas mariés ?": "a31535507083",
-   "Puis-je allaiter ou tirer mon lait pendant le travail ?": "5cadfbde4afb"
+   "Puis-je allaiter ou tirer mon lait pendant le travail ?": "5cadfbde4afb",
+   "Puis-je travailler pendant mon congé parental ?": "132656de6063"
   },
   "pension": {
    "corps": "49c619c98413",
@@ -383,7 +386,8 @@
    "Il y a le feu ou une odeur de gaz, que faire ?": "40f629453649",
    "Mon enfant a avalé un produit dangereux, que faire ?": "bca52ce66adb",
    "Mon enfant ou un proche a disparu, que faire ?": "78a38d98eba7",
-   "Où voir mes résultats d'analyses et mon dossier médical en ligne ?": "cdff55428f36"
+   "Où voir mes résultats d'analyses et mon dossier médical en ligne ?": "cdff55428f36",
+   "Peut-on boire l'eau du robinet au Luxembourg ?": "3ee2c4a70dc9"
   },
   "declaration_impot": {
    "corps": "129d527d6c44",
@@ -840,7 +844,8 @@
    "Quel lycée choisir pour mon enfant ?": "67b06b77e67e",
    "Je ne comprends pas l'enseignant de mon enfant, qui peut traduire ?": "9239baee56cd",
    "Je travaille pour une institution européenne, dans quelle école va mon enfant ?": "70a6185c934d",
-   "Les cours de musique ou de danse sont-ils gratuits pour les enfants ?": "7cdea1d7ef86"
+   "Les cours de musique ou de danse sont-ils gratuits pour les enfants ?": "7cdea1d7ef86",
+   "Mon enfant a du mal à l'école, qui peut l'aider ?": "ae9d900dab74"
   },
   "impots_classes": {
    "corps": "b7128ff7443e",
@@ -984,7 +989,8 @@
    "Rats, souris ou punaises de lit dans mon logement, que faire ?": "92750005f2e3",
    "Ma facture d'eau est trop élevée, que faire ?": "2e5bf869a873",
    "Il y a un dégât des eaux chez moi, que faire ?": "b203cc9f27a6",
-   "Dois-je repeindre l'appartement avant de partir ?": "95bdfa429a3d"
+   "Dois-je repeindre l'appartement avant de partir ?": "95bdfa429a3d",
+   "Ma facture d'électricité est trop élevée, que faire ?": "701d88068e3e"
   },
   "violences": {
    "corps": "c91e3299a1fd",
@@ -1018,7 +1024,8 @@
    "Comment adopter un enfant ?": "5b3ffc077e93",
    "Quel nom de famille donner à notre bébé ?": "094c9ffe1946",
    "Comment reconnaître mon enfant si nous ne sommes pas mariés ?": "a31535507083",
-   "Puis-je allaiter ou tirer mon lait pendant le travail ?": "5cadfbde4afb"
+   "Puis-je allaiter ou tirer mon lait pendant le travail ?": "5cadfbde4afb",
+   "Puis-je travailler pendant mon congé parental ?": "132656de6063"
   },
   "pension": {
    "corps": "49c619c98413",
@@ -1059,7 +1066,8 @@
    "Il y a le feu ou une odeur de gaz, que faire ?": "40f629453649",
    "Mon enfant a avalé un produit dangereux, que faire ?": "bca52ce66adb",
    "Mon enfant ou un proche a disparu, que faire ?": "78a38d98eba7",
-   "Où voir mes résultats d'analyses et mon dossier médical en ligne ?": "cdff55428f36"
+   "Où voir mes résultats d'analyses et mon dossier médical en ligne ?": "cdff55428f36",
+   "Peut-on boire l'eau du robinet au Luxembourg ?": "3ee2c4a70dc9"
   },
   "declaration_impot": {
    "corps": "129d527d6c44",
@@ -1516,7 +1524,8 @@
    "Quel lycée choisir pour mon enfant ?": "67b06b77e67e",
    "Je ne comprends pas l'enseignant de mon enfant, qui peut traduire ?": "9239baee56cd",
    "Je travaille pour une institution européenne, dans quelle école va mon enfant ?": "70a6185c934d",
-   "Les cours de musique ou de danse sont-ils gratuits pour les enfants ?": "7cdea1d7ef86"
+   "Les cours de musique ou de danse sont-ils gratuits pour les enfants ?": "7cdea1d7ef86",
+   "Mon enfant a du mal à l'école, qui peut l'aider ?": "ae9d900dab74"
   },
   "impots_classes": {
    "corps": "b7128ff7443e",
@@ -1660,7 +1669,8 @@
    "Rats, souris ou punaises de lit dans mon logement, que faire ?": "92750005f2e3",
    "Ma facture d'eau est trop élevée, que faire ?": "2e5bf869a873",
    "Il y a un dégât des eaux chez moi, que faire ?": "b203cc9f27a6",
-   "Dois-je repeindre l'appartement avant de partir ?": "95bdfa429a3d"
+   "Dois-je repeindre l'appartement avant de partir ?": "95bdfa429a3d",
+   "Ma facture d'électricité est trop élevée, que faire ?": "701d88068e3e"
   },
   "violences": {
    "corps": "c91e3299a1fd",
@@ -1694,7 +1704,8 @@
    "Comment adopter un enfant ?": "5b3ffc077e93",
    "Quel nom de famille donner à notre bébé ?": "094c9ffe1946",
    "Comment reconnaître mon enfant si nous ne sommes pas mariés ?": "a31535507083",
-   "Puis-je allaiter ou tirer mon lait pendant le travail ?": "5cadfbde4afb"
+   "Puis-je allaiter ou tirer mon lait pendant le travail ?": "5cadfbde4afb",
+   "Puis-je travailler pendant mon congé parental ?": "132656de6063"
   },
   "pension": {
    "corps": "49c619c98413",
@@ -1735,7 +1746,8 @@
    "Il y a le feu ou une odeur de gaz, que faire ?": "40f629453649",
    "Mon enfant a avalé un produit dangereux, que faire ?": "bca52ce66adb",
    "Mon enfant ou un proche a disparu, que faire ?": "78a38d98eba7",
-   "Où voir mes résultats d'analyses et mon dossier médical en ligne ?": "cdff55428f36"
+   "Où voir mes résultats d'analyses et mon dossier médical en ligne ?": "cdff55428f36",
+   "Peut-on boire l'eau du robinet au Luxembourg ?": "3ee2c4a70dc9"
   },
   "declaration_impot": {
    "corps": "129d527d6c44",
@@ -2189,7 +2201,8 @@
    "Il y a le feu ou une odeur de gaz, que faire ?": "40f629453649",
    "Mon enfant a avalé un produit dangereux, que faire ?": "bca52ce66adb",
    "Mon enfant ou un proche a disparu, que faire ?": "78a38d98eba7",
-   "Où voir mes résultats d'analyses et mon dossier médical en ligne ?": "cdff55428f36"
+   "Où voir mes résultats d'analyses et mon dossier médical en ligne ?": "cdff55428f36",
+   "Peut-on boire l'eau du robinet au Luxembourg ?": "3ee2c4a70dc9"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -2205,7 +2218,8 @@
    "Est-il facile d'avoir une place en école européenne publique ?": "6d5da2f132e0",
    "Quel lycée choisir pour mon enfant ?": "67b06b77e67e",
    "Je travaille pour une institution européenne, dans quelle école va mon enfant ?": "70a6185c934d",
-   "Les cours de musique ou de danse sont-ils gratuits pour les enfants ?": "7cdea1d7ef86"
+   "Les cours de musique ou de danse sont-ils gratuits pour les enfants ?": "7cdea1d7ef86",
+   "Mon enfant a du mal à l'école, qui peut l'aider ?": "ae9d900dab74"
   },
   "impots_classes": {
    "corps": "b7128ff7443e",
@@ -2344,7 +2358,8 @@
    "Comment adopter un enfant ?": "5b3ffc077e93",
    "Quel nom de famille donner à notre bébé ?": "094c9ffe1946",
    "Comment reconnaître mon enfant si nous ne sommes pas mariés ?": "a31535507083",
-   "Puis-je allaiter ou tirer mon lait pendant le travail ?": "5cadfbde4afb"
+   "Puis-je allaiter ou tirer mon lait pendant le travail ?": "5cadfbde4afb",
+   "Puis-je travailler pendant mon congé parental ?": "132656de6063"
   },
   "choisir_commune": {
    "corps": "681b8f746416",
@@ -2448,7 +2463,8 @@
    "Rats, souris ou punaises de lit dans mon logement, que faire ?": "92750005f2e3",
    "Ma facture d'eau est trop élevée, que faire ?": "2e5bf869a873",
    "Il y a un dégât des eaux chez moi, que faire ?": "b203cc9f27a6",
-   "Dois-je repeindre l'appartement avant de partir ?": "95bdfa429a3d"
+   "Dois-je repeindre l'appartement avant de partir ?": "95bdfa429a3d",
+   "Ma facture d'électricité est trop élevée, que faire ?": "701d88068e3e"
   },
   "emploi": {
    "corps": "8a7fa8a01ee4",
