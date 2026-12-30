@@ -17,6 +17,10 @@
 .fp-q summary::after { content: "+"; flex: none; font-size: 22px; line-height: 1; color: var(--muted); }
 .fp-q[open] summary::after { content: "\2212"; }
 .fp-q summary:hover h3 { text-decoration: underline; text-underline-offset: 3px; }
+.fp-q summary h2 { margin: 0; }
+.fp-q summary h2 small { margin-left: 4px; font: 500 15px var(--sans, sans-serif); color: var(--muted); }
+.fp-theme { scroll-margin-top: 8px; }
+.fp-theme .fp-liste { margin: 14px 0 34px; }
 .fp-q p { margin: 0 0 18px; scroll-margin-top: 170px; }
 .fp-plus summary { padding: 10px 0; font-weight: 600; }
 .fp-plus summary::before { content: "+ "; }

@@ -19,3 +19,7 @@
 .tr-page .qu-stats td:not(.num) { padding-left: 14px; }
 .tr-page .qu-stats td .nb, .tr-page small { white-space: nowrap; }
 @media (max-width: 560px) { .tr-page .qu-stats .num { padding-left: 10px; font-size: 15px; } .tr-page .qu-stats thead .num { white-space: normal; font-size: 13px; } .tr-page .qu-stats td:not(.num) { font-size: 14px; } }
+/* La dernière ligne : un trait entier ou rien. */
+.tr-page .qu-stats tbody tr:last-child > * { border-bottom: 0; }
+/* « Sur cette page » est à côté du texte sur un grand écran, tout en bas sur un téléphone. */
+@media (min-width: 981px) { .tr-aller { display: none; } }
