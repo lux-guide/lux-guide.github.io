@@ -5,6 +5,7 @@
 "use strict";
 module.exports = {
   en: {
+    "My home has been burgled, what should I do?": ["burglars broke into my house"],
     "Do I have to repaint the flat before I leave?": ["do I have to repaint when moving out"],
     "I fall ill during my leave, do I lose the days?": ["I got sick during my holiday"],
     "When are shops open in Luxembourg?": ["are shops open on 1 January", "are supermarkets open on Sunday"],
@@ -198,6 +199,7 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche"]
   },
   de: {
+    "Bei mir wurde eingebrochen, was tun?": ["Einbruch in meiner Wohnung"],
     "Meine Krankschreibung endet und es geht mir nicht besser, was tun?": ["Krankschreibung verlängern"],
     "Der Mietvertrag läuft auf meinen Ex, der ausgezogen ist, darf ich bleiben?": ["Mietvertrag auf den Namen meines Ex", "mein Ex ist ausgezogen und steht im Mietvertrag"],
     "Ich werde im Urlaub krank, verliere ich die Tage?": ["krank im Urlaub", "im Urlaub krank geworden"],
@@ -307,6 +309,7 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Mi hanno svaligiato la casa, che fare?": ["ladri in casa mia"],
     "Per quanto tempo devo conservare i documenti?": ["quanto tempo conservare le bollette"],
     "La mia malattia finisce e non sto meglio, che fare?": ["prolungare la malattia"],
     "Quando sono aperti i negozi in Lussemburgo?": ["negozi aperti la domenica", "supermercato aperto a Capodanno"],
@@ -401,6 +404,7 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido"]
   },
   es: {
+    "Me han agredido en la calle, ¿qué hago?": ["me agredieron en la calle"],
     "Mi ex quiere mudarse con los niños, ¿tiene derecho?": ["mi ex quiere llevarse a los niños", "mi ex se lleva a mis hijos a otro país"],
     "Mi baja médica termina y no estoy mejor, ¿qué hago?": ["prolongar la baja médica"],
     "Me pongo enfermo durante las vacaciones, ¿pierdo los días?": ["me puse enfermo en vacaciones"],

@@ -65,7 +65,9 @@
    "Au chômage, puis-je créer mon entreprise et garder mes indemnités ?": "02978affe614",
    "Mon nouveau travail est moins bien payé que l'ancien, existe-t-il une aide ?": "1a5cc6a74bff",
    "Mon entreprise annonce un plan social, quels sont mes droits ?": "6a64995ac103",
-   "Combien de temps dure le chômage ?": "e7ed27fb4f52"
+   "Combien de temps dure le chômage ?": "e7ed27fb4f52",
+   "J'ai perdu mon emploi, vais-je perdre mon titre de séjour ?": "f86fcde14c5a",
+   "Au chômage, puis-je partir en vacances ?": "94215472161a"
   },
   "allocations": {
    "corps": "866b6e725801",
@@ -304,7 +306,8 @@
   },
   "violences": {
    "corps": "c91e3299a1fd",
-   "Je subis des violences à la maison, qui appeler ?": "d69db71ab058"
+   "Je subis des violences à la maison, qui appeler ?": "d69db71ab058",
+   "J'ai été agressé dans la rue, que faire ?": "ae6ad0f26ea5"
   },
   "conges": {
    "corps": "ccb7c24b7cab",
@@ -556,7 +559,8 @@
    "Faut-il une assurance pour louer un logement ?": "d2fdf10d7ac0",
    "On m'a volé mon vélo ou mon téléphone, que faire ?": "f70047f4b893",
    "À quel moment souscrire l'assurance habitation ?": "9f800933b8eb",
-   "Comment comparer deux contrats d'assurance ?": "296175d87db6"
+   "Comment comparer deux contrats d'assurance ?": "296175d87db6",
+   "On a cambriolé mon logement, que faire ?": "21fe86568566"
   },
   "assurance_auto": {
    "corps": "74af756afb39",
@@ -741,7 +745,9 @@
    "Au chômage, puis-je créer mon entreprise et garder mes indemnités ?": "02978affe614",
    "Mon nouveau travail est moins bien payé que l'ancien, existe-t-il une aide ?": "1a5cc6a74bff",
    "Mon entreprise annonce un plan social, quels sont mes droits ?": "6a64995ac103",
-   "Combien de temps dure le chômage ?": "e7ed27fb4f52"
+   "Combien de temps dure le chômage ?": "e7ed27fb4f52",
+   "J'ai perdu mon emploi, vais-je perdre mon titre de séjour ?": "f86fcde14c5a",
+   "Au chômage, puis-je partir en vacances ?": "94215472161a"
   },
   "allocations": {
    "corps": "866b6e725801",
@@ -961,7 +967,8 @@
   },
   "violences": {
    "corps": "c91e3299a1fd",
-   "Je subis des violences à la maison, qui appeler ?": "d69db71ab058"
+   "Je subis des violences à la maison, qui appeler ?": "d69db71ab058",
+   "J'ai été agressé dans la rue, que faire ?": "ae6ad0f26ea5"
   },
   "conges": {
    "corps": "ccb7c24b7cab",
@@ -1213,7 +1220,8 @@
    "Faut-il une assurance pour louer un logement ?": "d2fdf10d7ac0",
    "On m'a volé mon vélo ou mon téléphone, que faire ?": "f70047f4b893",
    "À quel moment souscrire l'assurance habitation ?": "9f800933b8eb",
-   "Comment comparer deux contrats d'assurance ?": "296175d87db6"
+   "Comment comparer deux contrats d'assurance ?": "296175d87db6",
+   "On a cambriolé mon logement, que faire ?": "21fe86568566"
   },
   "assurance_auto": {
    "corps": "74af756afb39",
@@ -1398,7 +1406,9 @@
    "Au chômage, puis-je créer mon entreprise et garder mes indemnités ?": "02978affe614",
    "Mon nouveau travail est moins bien payé que l'ancien, existe-t-il une aide ?": "1a5cc6a74bff",
    "Mon entreprise annonce un plan social, quels sont mes droits ?": "6a64995ac103",
-   "Combien de temps dure le chômage ?": "e7ed27fb4f52"
+   "Combien de temps dure le chômage ?": "e7ed27fb4f52",
+   "J'ai perdu mon emploi, vais-je perdre mon titre de séjour ?": "f86fcde14c5a",
+   "Au chômage, puis-je partir en vacances ?": "94215472161a"
   },
   "allocations": {
    "corps": "866b6e725801",
@@ -1618,7 +1628,8 @@
   },
   "violences": {
    "corps": "c91e3299a1fd",
-   "Je subis des violences à la maison, qui appeler ?": "d69db71ab058"
+   "Je subis des violences à la maison, qui appeler ?": "d69db71ab058",
+   "J'ai été agressé dans la rue, que faire ?": "ae6ad0f26ea5"
   },
   "conges": {
    "corps": "ccb7c24b7cab",
@@ -1870,7 +1881,8 @@
    "Faut-il une assurance pour louer un logement ?": "d2fdf10d7ac0",
    "On m'a volé mon vélo ou mon téléphone, que faire ?": "f70047f4b893",
    "À quel moment souscrire l'assurance habitation ?": "9f800933b8eb",
-   "Comment comparer deux contrats d'assurance ?": "296175d87db6"
+   "Comment comparer deux contrats d'assurance ?": "296175d87db6",
+   "On a cambriolé mon logement, que faire ?": "21fe86568566"
   },
   "assurance_auto": {
    "corps": "74af756afb39",
@@ -2097,7 +2109,9 @@
    "Au chômage, puis-je créer mon entreprise et garder mes indemnités ?": "02978affe614",
    "Mon nouveau travail est moins bien payé que l'ancien, existe-t-il une aide ?": "1a5cc6a74bff",
    "Mon entreprise annonce un plan social, quels sont mes droits ?": "6a64995ac103",
-   "Combien de temps dure le chômage ?": "e7ed27fb4f52"
+   "Combien de temps dure le chômage ?": "e7ed27fb4f52",
+   "J'ai perdu mon emploi, vais-je perdre mon titre de séjour ?": "f86fcde14c5a",
+   "Au chômage, puis-je partir en vacances ?": "94215472161a"
   },
   "sante_pratique": {
    "corps": "9c3e15276e63",
@@ -2189,7 +2203,8 @@
   },
   "violences": {
    "corps": "c91e3299a1fd",
-   "Je subis des violences à la maison, qui appeler ?": "d69db71ab058"
+   "Je subis des violences à la maison, qui appeler ?": "d69db71ab058",
+   "J'ai été agressé dans la rue, que faire ?": "ae6ad0f26ea5"
   },
   "conges": {
    "corps": "ccb7c24b7cab",
@@ -2551,7 +2566,8 @@
    "Faut-il une assurance pour louer un logement ?": "d2fdf10d7ac0",
    "On m'a volé mon vélo ou mon téléphone, que faire ?": "f70047f4b893",
    "À quel moment souscrire l'assurance habitation ?": "9f800933b8eb",
-   "Comment comparer deux contrats d'assurance ?": "296175d87db6"
+   "Comment comparer deux contrats d'assurance ?": "296175d87db6",
+   "On a cambriolé mon logement, que faire ?": "21fe86568566"
   },
   "assurance_auto": {
    "corps": "74af756afb39",
