@@ -33,6 +33,7 @@
 <link rel="stylesheet" href="../app/styles.css?v=56">
 <link rel="stylesheet" href="../app/entete.css?v=9">
 <link rel="stylesheet" href="../fiches/page.css?v=11">
+<link rel="stylesheet" href="../app/accueil.css?v=10">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Guide in italiano","item":"https://lux-guide.github.io/it/"}]}]}</script>
 <script src="../app/mesure.js?v=6" defer></script>
 </head>
@@ -42,11 +43,32 @@
 <script>try{var t=localStorage.getItem("luxguide.theme.v1");if(t==="clair"||t==="sombre")document.documentElement.setAttribute("data-theme",t==="clair"?"light":"dark")}catch(e){}(function(){var d=document.querySelector(".langues");addEventListener("click",function(e){if(!d.contains(e.target))d.open=false});addEventListener("keydown",function(e){if(e.key==="Escape"&&d.open){d.open=false;d.firstChild.focus()}})})()</script>
 
 <main id="contenu" class="fp">
+<div class="acc-langue"><div>
 <h1>Vivere in Lussemburgo</h1>
 <p class="lead">58 guide pratiche: cosa fare, in che ordine ed entro quando. Ognuna riassume in italiano pagine ufficiali scritte in un'altra lingua e ne indica il link.</p>
 <form id="demande" class="fp-demande"><label for="q">Faccia la Sua domanda</label><div><input id="q" type="text" autocomplete="off" maxlength="200" placeholder="Per esempio: come immatricolo la mia auto?"><button type="submit">Chiedere</button></div></form>
 <div id="reponse" class="fp-reponse" role="status"></div>
 <nav class="fp-themes" aria-label="Tutte le guide"><a href="#t0">Strumenti utili</a><a href="domande.html">Domande frequenti</a><a href="#t1">Ambientarsi</a><a href="#t2">Casa</a><a href="#t3">In caso di difficoltà</a><a href="#t4">Lavoro</a><a href="#t5">Famiglia</a><a href="#t6">Soldi e tasse</a><a href="#t7">Salute</a><a href="#t8">Spostarsi</a></nav>
+</div>
+<div class="acc-carte"><figure class="carte-acc" id="carte-accueil"></figure><p class="acc-portes"><a href="affitti-e-trasporti.html">Affitti e tragitti, in una tabella</a></p></div>
+<script>window.CARTE_MOTS={"titre":"Tempo di viaggio fino alla capitale, con i mezzi pubblici","capitale":"la capitale","plus":"e oltre","vers":"Fino alla capitale","ici":"è già lì","absent":"non trovato","loyer":"Affitto negli annunci","nonPublie":"non pubblicato","mois":" al mese","ouvrir":"Aprire la pagina del comune (in francese)","source":"Calcolo del sito dagli orari ufficiali (data.public.lu), 2 febbraio 2027, arrivo prima delle 8:30.","note":"Un appartamento, annunci 2025-26, Observatoire de l'Habitat","base":"../","sep":".","avant":false}</script>
+<script src="../app/carte_accueil.js?v=2" defer></script>
+<script src="../app/accueil.js?v=2" defer></script>
+</div>
+<section class="acc-debut"><h2>Da dove comincio?</h2>
+<div><div><h3>Arrivo tra poco</h3><ul><li><a href="arrivo.html">I primi otto giorni</a></li><li><a href="previdenza-sociale.html">Previdenza sociale e rimborsi</a></li><li><a href="banca.html">Banca e pagamenti</a></li><li><a href="stipendio-netto.html">Dallo stipendio lordo al netto</a></li></ul></div>
+<div><h3>Cerco dove abitare</h3><ul><li><a href="scegliere-dove-vivere.html">Scegliere dove vivere</a></li><li><a href="affitti-e-trasporti.html">Affitti e tempi di viaggio</a></li><li><a href="trovare-casa.html">Trovare casa</a></li><li><a href="verificare-un-indirizzo.html">Verificare un indirizzo prima di firmare</a></li><li><a href="contratto-di-affitto.html">Firmare un contratto d'affitto</a></li></ul></div>
+<div><h3>Cerco lavoro</h3><ul><li><a href="cercare-lavoro.html">Cercare lavoro</a></li><li><a href="contratto-di-lavoro.html">Contratto di lavoro, periodo di prova e licenziamento</a></li><li><a href="stipendio-netto.html">Dallo stipendio lordo al netto</a></li><li><a href="disoccupazione.html">Perdere il lavoro: disoccupazione e ADEM</a></li></ul></div>
+<div><h3>Abito qui e voglio cambiare casa</h3><ul><li><a href="cambiare-casa.html">Cambiare casa</a></li><li><a href="affitti-e-trasporti.html">Affitti e tempi di viaggio</a></li><li><a href="affitto-massimo.html">Il mio affitto supera il limite di legge?</a></li><li><a href="entrare-in-casa.html">Entrare in casa e arredare</a></li></ul></div>
+<div><h3>Voglio pagare meno tasse</h3><ul><li><a href="detrazioni-fiscali.html">Cosa riduce le Sue imposte</a></li><li><a href="dichiarazione-dei-redditi.html">La dichiarazione dei redditi</a></li><li><a href="risparmio-pensione.html">Risparmiare per la pensione: che cosa Le rende il fisco</a></li><li><a href="assegni-familiari.html">Assegni familiari</a></li></ul></div>
+<div><h3>Quanto mi resta a fine mese?</h3><ul><li><a href="stipendio-netto.html">Dallo stipendio lordo al netto</a></li><li><a href="classi-di-imposta.html">Classi d'imposta</a></li><li><a href="tasse-primo-anno.html">Le tasse del primo anno: cosa fare</a></li><li><a href="assegni-familiari.html">Assegni familiari</a></li></ul></div>
+<div><h3>Lavoro qui e abito oltre confine</h3><ul><li><a href="guida-dei-frontalieri.html">Frontalieri: le regole per Paese</a></li><li><a href="frontaliero.html">Abitare in Francia, in Belgio o in Germania</a></li><li><a href="disoccupazione.html">Perdere il lavoro: disoccupazione e ADEM</a></li><li><a href="universita-e-borse.html">Università e borse di studio</a></li></ul></div>
+<div><h3>Ho un problema e cerco aiuto</h3><ul><li><a href="violenza.html">Violenza: trovare aiuto</a></li><li><a href="problema-con-la-casa.html">Un problema con la casa in affitto</a></li><li><a href="problema-sul-lavoro.html">Un problema sul lavoro</a></li><li><a href="quando-mancano-i-soldi.html">Quando mancano i soldi</a></li><li><a href="lettere-pronte.html">Lettere pronte da inviare</a></li></ul></div></div></section>
+<section class="acc-nouvelles"><h2>Che cosa cambia adesso</h2>
+<ul><li data-fin="2026-12-31"><a href="https://guichet.public.lu/fr/citoyens/aides/famille-education/revenus-modestes/allocation-vie-chere.html" hreflang="fr" rel="noopener"><small>Fino al 31 dicembre 2026</small><b>Assegno carovita 2026: da chiedere entro il 31 dicembre</b><span>Va da 1.817 a 3.637 euro secondo il numero di persone in casa, per i redditi modesti, e il premio energia si chiede insieme. La domanda completa va spedita entro giovedì 31 dicembre 2026 al Fondo nazionale di solidarietà (FNS).</span><em>pagina ufficiale, in francese</em></a></li>
+<li data-fin="2026-12-31"><a href="dichiarazione-dei-redditi.html"><small>Fino al 31 dicembre 2026</small><b>Dichiarazione dei redditi 2025: ultimo giorno, il 31 dicembre</b><span>La dichiarazione per i redditi del 2025 deve arrivare all'ufficio delle imposte (ACD) entro giovedì 31 dicembre 2026.</span><em>La dichiarazione dei redditi</em></a></li>
+<li><a href="https://legilux.public.lu/eli/etat/leg/loi/2026/12/18/a666/jo" hreflang="fr" rel="noopener"><small>18 dicembre 2026</small><b>Dal 2027 un solo aiuto contro il carovita</b><span>Sostituisce l'assegno carovita e il premio energia: da 2.477 a 4.958 euro all'anno secondo il numero di persone in casa, più un supplemento per ogni figlio.</span><em>pagina ufficiale, in francese</em></a></li></ul>
+<script>(function(){var d=new Date(),j=d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2);[].forEach.call(document.querySelectorAll("[data-fin]"),function(e){if(e.getAttribute("data-fin")<j)e.hidden=true})})()</script></section>
 <section id="t0"><h2>Strumenti utili</h2>
 <p class="lead">Danno la risposta per la Sua situazione. Gli ultimi due aprono il sito in francese, ma sono soprattutto numeri e mappe.</p>
 <ul class="fp-liste">

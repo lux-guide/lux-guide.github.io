@@ -611,13 +611,45 @@ function boiteDemande(l) {
   var L = LG[l];
   return '<form id="demande" class="fp-demande"><label for="q">' + L.demande[0] + '</label><div><input id="q" type="text" autocomplete="off" maxlength="200" placeholder="' + esc(L.demande[1]) + '"><button type="submit">' + L.demande[2] + '</button></div></form>\n<div id="reponse" class="fp-reponse" role="status"></div>\n';
 }
+// L'accueil d'une langue : la carte du pays, huit situations, les nouvelles (accueil_langues.js).
+var ACCUEIL = require("./accueil_langues.js"), CARTE = {};
+new Function("window", lire("app/carte_accueil.js"))(CARTE); CARTE = CARTE.CARTE_ACCUEIL;
+function carteTrad(l) {
+  var X = ACCUEIL[l].carte, j = CARTE.sources.trajet.match(/(\d\d)\/(\d\d)\/(\d{4})/), M = {}, a = CARTE.sources.loyer.match(/\d{4}-\d{2}/);
+  if (!j || !a) throw new Error("app/carte_accueil.js : date des horaires ou année des loyers introuvable");
+  Object.keys(X).forEach(function (k) { if (typeof X[k] === "string") M[k] = X[k]; });
+  M.source = X.source(LG[l].date(+j[1], LG[l].mois[j[2] - 1], j[3])); M.note = X.note(a[0]);
+  M.base = "../"; M.sep = l === "en" ? "," : l === "pt" ? "\u00a0" : "."; M.avant = l === "en"; delete M.table;
+  return '<div class="acc-carte"><figure class="carte-acc" id="carte-accueil"></figure><p class="acc-portes"><a href="' + OUTILS_LANGUES[l].communes.fichier + '.html">' + X.table + "</a></p></div>\n<script>window.CARTE_MOTS=" + JSON.stringify(M).replace(/</g, "\\u003c") + '</script>\n<script src="../' + v("app/carte_accueil.js") + '" defer></script>\n<script src="../' + v("app/accueil.js") + '" defer></script>\n';
+}
+function situationsTrad(l) {
+  var X = ACCUEIL[l].situations, T = TRAD[l], O = OUTILS_LANGUES[l];
+  return '<section class="acc-debut"><h2>' + X.titre + '</h2>\n<div>' + ACCUEIL.SITUATIONS.map(function (s) {
+    if (!X[s[0]]) throw new Error(l + "/accueil : situation sans phrase, " + s[0]);
+    return "<div><h3>" + X[s[0]] + "</h3><ul>" + s.slice(1).map(function (c) {
+      var o = c.indexOf("outil:") === 0 && O[c.slice(6)], f = o ? { fichier: o.fichier, titre: o.h1 } : T[c];
+      return f ? '<li><a href="' + f.fichier + '.html">' + esc(f.titre) + "</a></li>" : "";
+    }).join("") + "</ul></div>";
+  }).join("\n") + "</div></section>\n";
+}
+function nouvellesTrad(l) {
+  var X = ACCUEIL[l].nouvelles, L = LG[l], T = TRAD[l];
+  function dite(d) { var p = d.split("-"); return L.date(+p[2], L.mois[p[1] - 1], p[0]); }
+  var n = nouvellesUne().filter(function (n) { if (!X[n.id]) console.log(l + "/accueil : nouvelle à traduire dans _outils/accueil_langues.js, " + n.id); return X[n.id]; });
+  if (!n.length) return "";
+  return '<section class="acc-nouvelles"><h2>' + X.titre + "</h2>\n<ul>" + n.map(function (n) {
+    var t = X[n.id], f = T[n.fiche]; memesNombres(l + "/accueil, " + n.id, [n.titre, n.resume], t);
+    return "<li" + (n.fin ? ' data-fin="' + n.fin + '"' : "") + '><a href="' + (f ? f.fichier + '.html"' : esc(n.source[1]) + '" hreflang="fr" rel="noopener"') + "><small>" + (n.fin ? X.jusqu + " " + dite(n.fin) : dite(n.date)) + "</small><b>" + esc(t[0]) + "</b><span>" + esc(t[1]) + "</span><em>" + (f ? esc(f.titre) : X.source) + "</em></a></li>";
+  }).join("\n") + "</ul>\n" + PASSE + "</section>\n";
+}
 function sommaireTrad(l) {
   var L = LG[l], I = L.index, T = TRAD[l], ids = Object.keys(T), themes = [];
   ids.forEach(function (id) { if (themes.indexOf(T[id].theme) < 0) themes.push(T[id].theme); });
-  var h = '<main id="contenu" class="fp">\n<h1>' + I.h1 + '</h1>\n<p class="lead">' + I.chapo(ids.length) + "</p>\n" +
+  var h = '<main id="contenu" class="fp">\n<div class="acc-langue"><div>\n<h1>' + I.h1 + '</h1>\n<p class="lead">' + I.chapo(ids.length) + "</p>\n" +
     boiteDemande(l) +
     // Une cinquantaine de fiches : sans ces liens, il faut tout faire défiler sur un téléphone.
     '<nav class="fp-themes" aria-label="' + esc(L.toutes) + '">' + '<a href="#t0">' + I.outils + '</a><a href="' + OUTILS_LANGUES[l].questions.fichier + '.html">' + OUTILS_LANGUES[l].questions.court + "</a>" + themes.map(function (th, i) { return '<a href="#t' + (i + 1) + '">' + esc(th) + "</a>"; }).join("") + "</nav>\n" +
+    "</div>\n" + carteTrad(l) + "</div>\n" + situationsTrad(l) + nouvellesTrad(l) +
     // Les outils d'abord : ce sont eux qui donnent une réponse à soi.
     '<section id="t0"><h2>' + I.outils + '</h2>\n<p class="lead">' + I.outilsChapo + '</p>\n<ul class="fp-liste">\n' +
     outilsDe(l).map(function (o) { return '<li><a href="' + o.u + '"' + o.la + ">" + o.t + "</a><p>" + o.d + ".</p></li>"; }).join("\n") + "\n</ul></section>\n" +
@@ -625,7 +657,7 @@ function sommaireTrad(l) {
       return '<li><a href="' + T[id].fichier + '.html">' + esc(T[id].titre) + "</a><p>" + esc(T[id].resume) + "</p></li>"; }).join("\n") + "\n</ul></section>\n"; }).join("") +
     "</main>\n" + '<script src="../' + v("app/langues.js") + '" defer></script>\n';
   return { fichier: l + "/index.html", corps: h, rendre: function () {
-    return tete({ la: l, titre: I.titre(ids.length), desc: I.desc(ids.length), url: SITE + l + "/", type: "website", langues: SOMMAIRES, ld: { "@context": "https://schema.org", "@graph": [fil([[I.ariane, l + "/"]])] } }) + h + piedTrad(l);
+    return tete({ la: l, titre: I.titre(ids.length), desc: I.desc(ids.length), url: SITE + l + "/", type: "website", css: "../app/accueil.css?v=10", langues: SOMMAIRES, ld: { "@context": "https://schema.org", "@graph": [fil([[I.ariane, l + "/"]])] } }) + h + piedTrad(l);
   } };
 }
 
@@ -747,10 +779,11 @@ function flux() {
   return '<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>Ce qui change au Luxembourg</title><link>' + SITE + 'actualites/</link><description>Les nouvelles utiles, résumées, avec leur source officielle.</description><language>fr</language>\n' +
     NOUVELLES.slice(0, 30).map(function (n) { var u = SITE + "actualites/#" + n.id; return "<item><title>" + x(n.titre) + "</title><link>" + u + '</link><guid isPermaLink="true">' + u + "</guid><pubDate>" + new Date(n.date + "T08:00:00Z").toUTCString() + "</pubDate><description>" + x(n.resume + " " + n.change) + "</description></item>"; }).join("\n") + "\n</channel></rss>\n";
 }
+function nouvellesUne() { return NOUVELLES.filter(function (n) { return n.une; }).sort(function (a, b) { return (b.fin ? 1 : 0) - (a.fin ? 1 : 0); }).slice(0, 3); }
 function blocAccueil() {
   // Trois lignes, plus une de réserve si l'une d'elles expire.
   return '<!-- nouvelles : écrit par _outils/pages.js depuis actualites/nouvelles.json -->\n    <section class="acc-nouvelles" aria-labelledby="nouvelles-titre">\n      <h2 id="nouvelles-titre">Ce qui change en ce moment</h2>\n      <ul>' +
-    NOUVELLES.filter(function (n) { return n.une; }).sort(function (a, b) { return (b.fin ? 1 : 0) - (a.fin ? 1 : 0); }).slice(0, 3).map(function (n) { return "<li" + (n.fin ? ' data-fin="' + n.fin + '"' : "") + '><a href="actualites/#' + n.id + '"><small>' + (n.fin ? "Jusqu'au " + dateDite(n.fin) : dateDite(n.date)) + ", " + esc(n.theme.toLowerCase()) + "</small><b>" + esc(n.titre) + "</b></a></li>"; }).join("") +
+    nouvellesUne().map(function (n) { return "<li" + (n.fin ? ' data-fin="' + n.fin + '"' : "") + '><a href="actualites/#' + n.id + '"><small>' + (n.fin ? "Jusqu'au " + dateDite(n.fin) : dateDite(n.date)) + ", " + esc(n.theme.toLowerCase()) + "</small><b>" + esc(n.titre) + "</b></a></li>"; }).join("") +
     '</ul>\n      <p><a href="actualites/">Toutes les nouvelles utiles</a></p>\n      ' + PASSE + "\n    </section>\n    <!-- /nouvelles -->";
 }
 

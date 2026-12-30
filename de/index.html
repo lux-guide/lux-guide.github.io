@@ -33,6 +33,7 @@
 <link rel="stylesheet" href="../app/styles.css?v=56">
 <link rel="stylesheet" href="../app/entete.css?v=9">
 <link rel="stylesheet" href="../fiches/page.css?v=11">
+<link rel="stylesheet" href="../app/accueil.css?v=10">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ratgeber auf Deutsch","item":"https://lux-guide.github.io/de/"}]}]}</script>
 <script src="../app/mesure.js?v=6" defer></script>
 </head>
@@ -42,11 +43,32 @@
 <script>try{var t=localStorage.getItem("luxguide.theme.v1");if(t==="clair"||t==="sombre")document.documentElement.setAttribute("data-theme",t==="clair"?"light":"dark")}catch(e){}(function(){var d=document.querySelector(".langues");addEventListener("click",function(e){if(!d.contains(e.target))d.open=false});addEventListener("keydown",function(e){if(e.key==="Escape"&&d.open){d.open=false;d.firstChild.focus()}})})()</script>
 
 <main id="contenu" class="fp">
+<div class="acc-langue"><div>
 <h1>Leben in Luxemburg</h1>
 <p class="lead">58 praktische Ratgeber: was zu tun ist, in welcher Reihenfolge und bis wann. Jeder fasst offizielle Seiten auf Deutsch zusammen und verlinkt sie.</p>
 <form id="demande" class="fp-demande"><label for="q">Stellen Sie Ihre Frage</label><div><input id="q" type="text" autocomplete="off" maxlength="200" placeholder="Zum Beispiel: Wie melde ich mein Auto an?"><button type="submit">Fragen</button></div></form>
 <div id="reponse" class="fp-reponse" role="status"></div>
 <nav class="fp-themes" aria-label="Alle Ratgeber"><a href="#t0">Nützliche Werkzeuge</a><a href="fragen.html">Häufige Fragen</a><a href="#t1">Ankommen</a><a href="#t2">Wohnen</a><a href="#t3">In schwierigen Lagen</a><a href="#t4">Arbeit</a><a href="#t5">Familie</a><a href="#t6">Geld und Steuern</a><a href="#t7">Gesundheit</a><a href="#t8">Unterwegs</a></nav>
+</div>
+<div class="acc-carte"><figure class="carte-acc" id="carte-accueil"></figure><p class="acc-portes"><a href="mieten-und-fahrzeiten.html">Mieten und Fahrzeiten als Tabelle</a></p></div>
+<script>window.CARTE_MOTS={"titre":"Fahrzeit in die Hauptstadt mit Bus und Bahn","capitale":"die Hauptstadt","plus":"und mehr","vers":"In die Hauptstadt","ici":"Sie sind dort","absent":"nicht gefunden","loyer":"Angebotsmiete","nonPublie":"nicht veröffentlicht","mois":" im Monat","ouvrir":"Seite der Gemeinde öffnen (auf Französisch)","source":"Eigene Berechnung nach den offiziellen Fahrplänen (data.public.lu), 2. Februar 2027, Ankunft vor 8:30 Uhr.","note":"Eine Wohnung, Anzeigen 2025-26, Observatoire de l'Habitat","base":"../","sep":".","avant":false}</script>
+<script src="../app/carte_accueil.js?v=2" defer></script>
+<script src="../app/accueil.js?v=2" defer></script>
+</div>
+<section class="acc-debut"><h2>Wo fange ich an?</h2>
+<div><div><h3>Ich ziehe bald hierher</h3><ul><li><a href="ankunft.html">Die ersten acht Tage</a></li><li><a href="sozialversicherung.html">Sozialversicherung und Erstattung</a></li><li><a href="bankkonto.html">Bank und Zahlungen</a></li><li><a href="brutto-netto-rechner.html">Vom Brutto zum Netto</a></li></ul></div>
+<div><h3>Ich suche einen Wohnort</h3><ul><li><a href="wo-wohnen.html">Die richtige Gemeinde wählen</a></li><li><a href="mieten-und-fahrzeiten.html">Mieten und Fahrzeiten</a></li><li><a href="wohnung-finden.html">Eine Wohnung finden</a></li><li><a href="adresse-pruefen.html">Eine Adresse vor der Unterschrift prüfen</a></li><li><a href="mietvertrag.html">Einen Mietvertrag unterschreiben</a></li></ul></div>
+<div><h3>Ich suche Arbeit</h3><ul><li><a href="arbeit-finden.html">Arbeit finden</a></li><li><a href="arbeitsvertrag.html">Arbeitsvertrag, Probezeit und Kündigung</a></li><li><a href="brutto-netto-rechner.html">Vom Brutto zum Netto</a></li><li><a href="arbeitslosigkeit.html">Arbeitsplatz verloren: Arbeitslosengeld und ADEM</a></li></ul></div>
+<div><h3>Ich wohne hier und will umziehen</h3><ul><li><a href="umziehen.html">Umziehen in Luxemburg</a></li><li><a href="mieten-und-fahrzeiten.html">Mieten und Fahrzeiten</a></li><li><a href="hoechstmiete.html">Liegt meine Miete über der gesetzlichen Grenze?</a></li><li><a href="einziehen-und-einrichten.html">Einziehen und einrichten</a></li></ul></div>
+<div><h3>Ich will weniger Steuern zahlen</h3><ul><li><a href="steuern-sparen.html">Was Ihre Steuer senkt</a></li><li><a href="steuererklaerung.html">Die Steuererklärung</a></li><li><a href="altersvorsorge-steuer.html">Für das Alter sparen: Was das Finanzamt zurückgibt</a></li><li><a href="kindergeld.html">Kindergeld</a></li></ul></div>
+<div><h3>Was bleibt mir am Monatsende?</h3><ul><li><a href="brutto-netto-rechner.html">Vom Brutto zum Netto</a></li><li><a href="steuerklassen.html">Steuerklassen</a></li><li><a href="steuern-im-ersten-jahr.html">Steuern im ersten Jahr</a></li><li><a href="kindergeld.html">Kindergeld</a></li></ul></div>
+<div><h3>Ich arbeite hier und wohne jenseits der Grenze</h3><ul><li><a href="grenzgaenger-nach-land.html">Grenzgänger: die Regeln nach Land</a></li><li><a href="grenzgaenger.html">In Deutschland, Frankreich oder Belgien wohnen</a></li><li><a href="arbeitslosigkeit.html">Arbeitsplatz verloren: Arbeitslosengeld und ADEM</a></li><li><a href="studium-und-beihilfen.html">Studium und Studienbeihilfe</a></li></ul></div>
+<div><h3>Ich habe ein Problem und brauche Hilfe</h3><ul><li><a href="gewalt-hilfe.html">Gewalt: Hilfe finden</a></li><li><a href="probleme-mit-der-wohnung.html">Ein Problem mit meiner Wohnung</a></li><li><a href="probleme-bei-der-arbeit.html">Probleme bei der Arbeit</a></li><li><a href="wenn-das-geld-fehlt.html">Wenn das Geld fehlt</a></li><li><a href="fertige-briefe.html">Fertige Briefe zum Versenden</a></li></ul></div></div></section>
+<section class="acc-nouvelles"><h2>Was sich gerade ändert</h2>
+<ul><li data-fin="2026-12-31"><a href="https://guichet.public.lu/fr/citoyens/aides/famille-education/revenus-modestes/allocation-vie-chere.html" hreflang="fr" rel="noopener"><small>Bis 31. Dezember 2026</small><b>Teuerungszulage 2026: bis 31. Dezember beantragen</b><span>Je nach Haushaltsgröße 1.817 bis 3.637 Euro, für bescheidene Einkommen; die Energieprämie wird gleich mit beantragt. Der vollständige Antrag geht bis spätestens Donnerstag, 31. Dezember 2026, an den Nationalen Solidaritätsfonds (FNS).</span><em>offizielle Seite, auf Französisch</em></a></li>
+<li data-fin="2026-12-31"><a href="steuererklaerung.html"><small>Bis 31. Dezember 2026</small><b>Steuererklärung 2025: letzter Tag ist der 31. Dezember</b><span>Die Erklärung für die Einkünfte von 2025 muss bis spätestens Donnerstag, 31. Dezember 2026, beim Steueramt (ACD) sein.</span><em>Die Steuererklärung</em></a></li>
+<li><a href="https://legilux.public.lu/eli/etat/leg/loi/2026/12/18/a666/jo" hreflang="fr" rel="noopener"><small>18. Dezember 2026</small><b>Ab 2027 nur noch eine Teuerungszulage</b><span>Sie ersetzt die bisherige Teuerungszulage und die Energieprämie: 2.477 bis 4.958 Euro im Jahr je nach Haushaltsgröße, dazu ein Zuschlag pro Kind.</span><em>offizielle Seite, auf Französisch</em></a></li></ul>
+<script>(function(){var d=new Date(),j=d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2);[].forEach.call(document.querySelectorAll("[data-fin]"),function(e){if(e.getAttribute("data-fin")<j)e.hidden=true})})()</script></section>
 <section id="t0"><h2>Nützliche Werkzeuge</h2>
 <p class="lead">Sie geben die Antwort für Ihre eigene Lage. Die letzten zwei öffnen die französische Website, bestehen aber vor allem aus Zahlen und Karten.</p>
 <ul class="fp-liste">

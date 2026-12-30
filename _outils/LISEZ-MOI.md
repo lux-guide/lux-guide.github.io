@@ -162,6 +162,8 @@ La page publique `sources/index.html` est refaite par `node _outils/pages.js`.
 change pour le lecteur), `source` (titre et adresse du texte officiel lu), `fiche` si l'une en parle, `etat` pour une loi
 (En projet, Voté, Publié), `fin` pour le dernier jour utile, `une` pour l'accueil (trois lignes). `node _outils/pages.js`
 écrit ensuite la page, le flux RSS et le bloc de l'accueil.
+Une nouvelle marquée `une` se traduit aussi dans `_outils/accueil_langues.js` (titre et résumé, cinq langues) : `pages.js`
+signale celles qui manquent et refuse un chiffre oublié.
 
 Des journaux, on ne donne que le lien : leur texte leur appartient.
 

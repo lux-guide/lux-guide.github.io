@@ -8,7 +8,7 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
-    "non-compete clause": "contrat_travail", "medical check new job": "contrat_travail", "I want a raise": "contrat_travail", "I am a cross border worker and sick": "maladie", "buying off plan when do I pay": "achat", "bed bugs in my flat": "probleme_logement", "I got a warning at work": "probleme_travail", "is travel time paid": "contrat_travail", "I am disabled what help": "handicap", "how much does an apprentice earn": "etudes",
+    "is my non-compete clause valid": "contrat_travail", "medical check new job": "contrat_travail", "I want a raise": "contrat_travail", "I am a cross border worker and sick": "maladie", "buying off plan when do I pay": "achat", "bed bugs in my flat": "probleme_logement", "I got a warning at work": "probleme_travail", "is travel time paid": "contrat_travail", "I am disabled what help": "handicap", "how much does an apprentice earn": "etudes",
     "my boss yells at me": "probleme_travail", "widow's pension": "deces", "homeless, official address": "coup_dur",
     "they will cut off my electricity": "coup_dur", "recognise my child, unmarried": "conge_parental",
     "lunch break at work": "contrat_travail", "car inspection price": "vehicule", "my fridge broke, i am a tenant": "probleme_logement",

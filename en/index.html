@@ -33,6 +33,7 @@
 <link rel="stylesheet" href="../app/styles.css?v=56">
 <link rel="stylesheet" href="../app/entete.css?v=9">
 <link rel="stylesheet" href="../fiches/page.css?v=11">
+<link rel="stylesheet" href="../app/accueil.css?v=10">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Guides in English","item":"https://lux-guide.github.io/en/"}]}]}</script>
 <script src="../app/mesure.js?v=6" defer></script>
 </head>
@@ -42,11 +43,32 @@
 <script>try{var t=localStorage.getItem("luxguide.theme.v1");if(t==="clair"||t==="sombre")document.documentElement.setAttribute("data-theme",t==="clair"?"light":"dark")}catch(e){}(function(){var d=document.querySelector(".langues");addEventListener("click",function(e){if(!d.contains(e.target))d.open=false});addEventListener("keydown",function(e){if(e.key==="Escape"&&d.open){d.open=false;d.firstChild.focus()}})})()</script>
 
 <main id="contenu" class="fp">
+<div class="acc-langue"><div>
 <h1>Moving to Luxembourg</h1>
 <p class="lead">59 practical guides: what to do, in what order, by when. Each one cites its official sources.</p>
 <form id="demande" class="fp-demande"><label for="q">Ask your question</label><div><input id="q" type="text" autocomplete="off" maxlength="200" placeholder="For example: how do I register my car?"><button type="submit">Ask</button></div></form>
 <div id="reponse" class="fp-reponse" role="status"></div>
 <nav class="fp-themes" aria-label="All guides"><a href="#t0">Useful tools</a><a href="questions.html">Frequent questions</a><a href="#t1">Settling in</a><a href="#t2">Health</a><a href="#t3">Housing</a><a href="#t4">Money and tax</a><a href="#t5">Family</a><a href="#t6">Getting around</a><a href="#t7">When things go wrong</a><a href="#t8">Work</a></nav>
+</div>
+<div class="acc-carte"><figure class="carte-acc" id="carte-accueil"></figure><p class="acc-portes"><a href="rents-and-travel-times.html">Rents and travel times, in a table</a></p></div>
+<script>window.CARTE_MOTS={"titre":"Travel time to the capital, by public transport","capitale":"the capital","plus":"and more","vers":"To the capital","ici":"you are there","absent":"not found","loyer":"Advertised rent","nonPublie":"not published","mois":" a month","ouvrir":"Open the commune's page (in French)","source":"Calculated by this site from official timetables (data.public.lu), 2 February 2027, arriving before 8:30.","note":"A flat, adverts 2025-26, Observatoire de l'Habitat","base":"../","sep":",","avant":true}</script>
+<script src="../app/carte_accueil.js?v=2" defer></script>
+<script src="../app/accueil.js?v=2" defer></script>
+</div>
+<section class="acc-debut"><h2>Where do I start?</h2>
+<div><div><h3>I am moving here soon</h3><ul><li><a href="arrival.html">Your first eight days</a></li><li><a href="residence-permit.html">Coming from outside the EU</a></li><li><a href="social-security.html">Social security and refunds</a></li><li><a href="bank-account.html">Bank account and payments</a></li><li><a href="gross-to-net-salary.html">Gross to net salary</a></li></ul></div>
+<div><h3>I am looking for a place to live</h3><ul><li><a href="choosing-where-to-live.html">Choosing where to live</a></li><li><a href="rents-and-travel-times.html">Rents and travel times</a></li><li><a href="finding-a-home.html">Finding a home to rent</a></li><li><a href="checking-an-address.html">Checking an address before you sign</a></li><li><a href="signing-a-lease.html">Signing a lease</a></li></ul></div>
+<div><h3>I am looking for a job</h3><ul><li><a href="finding-a-job.html">Finding a job</a></li><li><a href="employment-contract.html">Employment contract, trial period, notice and dismissal</a></li><li><a href="gross-to-net-salary.html">Gross to net salary</a></li><li><a href="unemployment.html">Losing your job: unemployment benefit and ADEM</a></li></ul></div>
+<div><h3>I live here and want to move</h3><ul><li><a href="moving-home.html">Moving to another home</a></li><li><a href="rents-and-travel-times.html">Rents and travel times</a></li><li><a href="maximum-rent.html">Is my rent above the legal cap?</a></li><li><a href="moving-in-and-furnishing.html">Moving in and furnishing</a></li></ul></div>
+<div><h3>I want to pay less tax</h3><ul><li><a href="tax-deductions.html">What lowers your tax</a></li><li><a href="tax-return.html">Filing your tax return</a></li><li><a href="pension-savings-tax.html">Saving for retirement: what the tax office gives back</a></li><li><a href="child-benefit.html">Child benefit</a></li></ul></div>
+<div><h3>What will I have left each month?</h3><ul><li><a href="gross-to-net-salary.html">Gross to net salary</a></li><li><a href="tax-classes.html">Tax classes</a></li><li><a href="first-year-tax-tips.html">Your first tax year: what to do</a></li><li><a href="child-benefit.html">Child benefit</a></li></ul></div>
+<div><h3>I work here and live across the border</h3><ul><li><a href="cross-border-guide.html">Cross-border workers: the rules by country</a></li><li><a href="cross-border-worker.html">Living in France, Belgium or Germany</a></li><li><a href="unemployment.html">Losing your job: unemployment benefit and ADEM</a></li><li><a href="studying.html">Higher education and student aid</a></li></ul></div>
+<div><h3>I have a problem and need help</h3><ul><li><a href="violence-help.html">Violence: getting help</a></li><li><a href="problem-with-my-home.html">A problem with my home</a></li><li><a href="problem-at-work.html">A problem at work</a></li><li><a href="money-problems.html">When money runs short</a></li><li><a href="ready-made-letters.html">Letters ready to send</a></li></ul></div></div></section>
+<section class="acc-nouvelles"><h2>What is changing now</h2>
+<ul><li data-fin="2026-12-31"><a href="https://guichet.public.lu/fr/citoyens/aides/famille-education/revenus-modestes/allocation-vie-chere.html" hreflang="fr" rel="noopener"><small>Until 31 December 2026</small><b>Cost-of-living allowance 2026: apply before 31 December</b><span>From €1,817 to €3,637 depending on household size, for modest incomes; the energy bonus is requested with it. Send the complete application by Thursday 31 December 2026 to the National Solidarity Fund (FNS).</span><em>official page, in French</em></a></li>
+<li data-fin="2026-12-31"><a href="tax-return.html"><small>Until 31 December 2026</small><b>2025 tax return: the last day is 31 December</b><span>The return for 2025 income must reach the tax office (ACD) by Thursday 31 December 2026.</span><em>Filing your tax return</em></a></li>
+<li><a href="https://legilux.public.lu/eli/etat/leg/loi/2026/12/18/a666/jo" hreflang="fr" rel="noopener"><small>18 December 2026</small><b>One single cost-of-living supplement from 2027</b><span>It replaces the cost-of-living allowance and the energy bonus: from €2,477 to €4,958 a year depending on household size, plus a supplement per child.</span><em>official page, in French</em></a></li></ul>
+<script>(function(){var d=new Date(),j=d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2);[].forEach.call(document.querySelectorAll("[data-fin]"),function(e){if(e.getAttribute("data-fin")<j)e.hidden=true})})()</script></section>
 <section id="t0"><h2>Useful tools</h2>
 <p class="lead">They work out the answer for your own situation. The last two open the French site, but they are mostly figures and maps.</p>
 <ul class="fp-liste">
