@@ -8,6 +8,9 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "rubbish collection days": "dechets", "when is bin day": "dechets",
+    "neighbour's dog barks": "probleme_logement", "can I break my lease early": "demenager", "13th month salary": "contrat_travail",
+    "where can I meet people": "langues", "is public transport really free": "transport", "cheap place to live": "logement_abordable", "internet contract cancel": "telecom",
     "where are my blood test results": "sante_pratique", "surgery in Germany reimbursed": "assurance_sante", "apprenticeship at 30": "emploi", "sick while unemployed": "chomage",
     "my baby drank bleach": "sante_pratique", "my son is missing": "sante_pratique", "someone keeps calling me": "violences", "hearing aid price": "assurance_sante", "physiotherapist reimbursed": "assurance_sante",
     "smell of gas": "sante_pratique", "my kitchen is on fire": "sante_pratique",
@@ -63,6 +66,9 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "dias de recolha do lixo": "dechets",
+    "o cão do vizinho ladra": "probleme_logement", "rescindir o arrendamento antes do prazo": "demenager", "subsídio de Natal": "contrat_travail",
+    "abono de família": "allocations", "perdi a carteira": "papiers", "receber a reforma em Portugal": "pension", "a minha casa tem bolor": "probleme_logement",
     "resultados das análises de sangue": "sante_pratique", "ser operado na Alemanha": "assurance_sante", "aprendizagem aos 30 anos": "emploi", "doente no desemprego": "chomage",
     "o bebé bebeu lixívia": "sante_pratique", "a minha filha desapareceu": "sante_pratique", "alguém me segue na rua": "violences", "aparelho auditivo": "assurance_sante", "fisioterapeuta reembolso": "assurance_sante",
     "cheira a gás": "sante_pratique", "há fogo na cozinha": "sante_pratique",
@@ -119,6 +125,9 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "Müllabfuhr Termine": "dechets",
+    "der Hund des Nachbarn bellt": "probleme_logement", "Mietvertrag vorzeitig kündigen": "demenager", "13. Gehalt": "contrat_travail",
+    "Mieterhöhung erlaubt": "bail", "Steuererklärung Frist": "declaration_impot", "Homeoffice als Grenzgänger": "frontaliers", "Einbürgerung Sprachtest": "nationalite", "Hund anmelden": "animaux", "Sonntagsarbeit Zuschlag": "probleme_travail", "Krankengeld wie lange": "maladie", "Führerschein umtauschen": "permis", "Schimmel in der Wohnung": "probleme_logement",
     "Laborergebnisse online sehen": "sante_pratique", "Operation im Ausland": "assurance_sante", "Lehre mit 30 Jahren": "emploi", "krank während der Arbeitslosigkeit": "chomage",
     "Kind hat Putzmittel getrunken": "sante_pratique", "mein Sohn ist verschwunden": "sante_pratique", "ich werde gestalkt": "violences", "Hörgerät Kosten": "assurance_sante", "Physiotherapie Krankenkasse": "assurance_sante",
     "es riecht nach Gas": "sante_pratique", "es brennt in der Küche": "sante_pratique",
@@ -175,6 +184,9 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "raccolta rifiuti giorni": "dechets",
+    "il cane del vicino abbaia": "probleme_logement", "disdire l'affitto in anticipo": "demenager", "tredicesima obbligatoria": "contrat_travail",
+    "aumento dell'affitto": "bail", "muffa in casa": "probleme_logement", "patente italiana valida": "permis", "pensione dall'Italia": "pension", "congedo di maternità": "conge_parental",
     "risultati degli esami del sangue": "sante_pratique", "farmi operare in Germania": "assurance_sante", "apprendistato a 30 anni": "emploi", "malato durante la disoccupazione": "chomage",
     "il bambino ha bevuto candeggina": "sante_pratique", "mia figlia è scomparsa": "sante_pratique", "qualcuno mi segue per strada": "violences", "apparecchio acustico": "assurance_sante", "fisioterapista rimborso": "assurance_sante",
     "odore di gas": "sante_pratique", "incendio in cucina": "sante_pratique",
@@ -231,6 +243,9 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "recogida de basura días": "dechets",
+    "el perro del vecino ladra": "probleme_logement", "dejar el piso antes de acabar el contrato": "demenager", "paga extra de navidad": "contrat_travail",
+    "subida del alquiler": "bail", "moho en casa": "probleme_logement", "clases de francés gratis": "langues", "traer a mis padres": "couple|titre_sejour", "baja por maternidad": "conge_parental",
     "resultados de mis análisis de sangre": "sante_pratique", "operarme en Alemania": "assurance_sante", "aprendizaje a los 30 años": "emploi", "enfermo estando en paro": "chomage",
     "mi hijo bebió lejía": "sante_pratique", "mi hija ha desaparecido": "sante_pratique", "alguien me sigue por la calle": "violences", "audífono precio": "assurance_sante", "reembolso de la fisioterapia": "assurance_sante",
     "huele a gas": "sante_pratique", "fuego en la cocina": "sante_pratique",
@@ -312,6 +327,8 @@ Object.keys(BRUTS).forEach(function (l) { Object.keys(BRUTS[l]).forEach(function
 }); });
 // Les questions françaises de _outils/questions.js et de la base restent françaises.
 var fr = (fs.readFileSync(path.join(__dirname, "questions.js"), "utf8").match(/^  "(?:[^"\\]|\\.)*"/gm) || []).map(function (x) { return JSON.parse(x.trim()); });
+// Des recherches en deux ou trois mots, sans petit mot français pour les reconnaître.
+fr = fr.concat(["job étudiant", "baby sitting", "carte grise", "freelance visa", "home office frontalier", "pass navigo", "black friday", "leasing voiture électrique", "salaire net", "salaire ingénieur débutant", "coworking", "burn out", "bail étudiant colocation", "crèche prix", "meilleur quartier", "appartement deux chambres", "divorce amiable", "chômage frontalier belge", "permis poids lourd", "allocation familiale", "luxtrust token perdu", "contrat CDD renouvellement", "mutuelle santé", "tram horaire", "parking résidentiel vignette", "piscine enfants", "prix immobilier Esch", "prime vélo", "passeport urgent", "bulletin scolaire", "apostille diplôme", "cours luxembourgeois", "sport club", "visa schengen", "rendez-vous bierger-center", "dentiste urgence dimanche", "location meublée", "trottinette assurance", "animaux avion", "déménagement camion", "machine à laver", "smartphone cassé", "wifi appartement", "facture gaz", "soldes hiver", "marché noël", "noel boutiques", "cinéma", "médiateur", "naturalisation", "bourse Cedies", "tutelle parents", "procuration vote", "chasse", "pêche permis", "barbecue parc", "drone", "airbnb", "startup"]);
 var perdues = fr.filter(function (q) { return L.detecter(q); });
 perdues.forEach(function (q) { console.log("fr « " + q + " » : prise pour " + L.detecter(q)); });
 console.log(bons + "/" + total + " questions en cinq langues, " + (fr.length - perdues.length) + "/" + fr.length + " questions françaises reconnues.");

@@ -42,6 +42,8 @@ change, le script échoue et la nomme : relire le français, corriger l'anglais,
 Le guide répond aussi en anglais, portugais, allemand, italien et espagnol : `app/langues.js` reconnaît la langue de la
 question et cherche dans `<langue>/guide.json`, fabriqué par `pages.js`. Une fiche traduite a besoin de ses mots
 courants dans `_outils/mots_langues.js`, sinon `pages.js` s'arrête.
+Après avoir ajouté des questions traduites : `node _outils/signes.js`, puis `node _outils/pages.js`. Il tire des fiches les mots propres à chaque langue, pour que « Kindergeld Grenzgänger » soit lu comme de l'allemand sur l'accueil français.
+
 Une question que les gens disent autrement : ajouter leur phrase dans `_outils/autres_mots.js`, sous la question qui y répond. `node _outils/questions_langues.js` pose de
 vraies questions dans chaque langue ; en ajouter une par fiche traduite.
 

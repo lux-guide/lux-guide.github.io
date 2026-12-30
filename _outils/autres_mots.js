@@ -5,6 +5,8 @@
 "use strict";
 module.exports = {
   en: {
+    "Which day is the rubbish collected?": ["rubbish collection days", "when is bin day"],
+    "Can I leave before the end of my lease?": ["can I break my lease early"],
     "Can I do an apprenticeship as an adult?": ["apprenticeship at 30"],
     "Can I have an operation in another country and be reimbursed?": ["surgery in Germany reimbursed"],
     "Where can I see my test results and medical file online?": ["where are my blood test results"],
@@ -70,7 +72,7 @@ module.exports = {
     "I am moving within Luxembourg, what do I declare?": ["I want to change flat", "I am moving to another commune"],
     "My landlord is raising the rent. Is that allowed?": ["My rent doubled", "My rent went up"],
     "What costs come on top of the price of a home?": ["I want to buy a house", "Buying a house or a flat"],
-    "My neighbour is noisy at night. What can I do?": ["My neighbour is too loud"],
+    "My neighbour is noisy at night. What can I do?": ["neighbour's dog barks", "My neighbour is too loud"],
     "How do I find a doctor or a paediatrician?": ["I need a doctor who speaks English", "Doctor who speaks my language"],
     "My child has a disability, what financial help is there?": ["My son is disabled, is there any money help", "My daughter is autistic, allowance"],
     "Are my crypto or stock market gains taxed?": ["Tax on bitcoin and shares"],
@@ -113,6 +115,9 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "Em que dia passa o camião do lixo?": ["dias de recolha do lixo"],
+    "Posso sair antes do fim do contrato?": ["rescindir o arrendamento antes do prazo"],
+    "O vizinho faz barulho à noite. O que faço?": ["o cão do vizinho ladra"],
     "Posso fazer uma aprendizagem em adulto?": ["aprendizagem aos 30 anos"],
     "Posso ser operado noutro país e ser reembolsado?": ["ser operado na Alemanha"],
     "Onde vejo os meus resultados de análises e o meu processo médico na internet?": ["resultados das análises de sangue"],
@@ -215,6 +220,8 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche"]
   },
   de: {
+    "An welchem Tag kommt die Müllabfuhr?": ["Müllabfuhr Termine", "wann kommt der Müll"],
+    "Kann ich vor Vertragsende ausziehen?": ["Mietvertrag vorzeitig kündigen"],
     "Kann ich als Erwachsener eine Lehre machen?": ["Lehre mit 30 Jahren"],
     "Kann ich mich in einem anderen Land operieren lassen und das Geld zurückbekommen?": ["Operation im Ausland"],
     "Jemand verfolgt oder belästigt mich, am Telefon oder im Internet, was tun?": ["ich werde gestalkt"],
@@ -285,7 +292,7 @@ module.exports = {
     "Ich habe nachts oder am Wochenende Zahnschmerzen. Wen rufe ich an?": ["Ich habe Zahnschmerzen"],
     "Zahlt die Krankenkasse meine Brille?": ["Werden Brillen bezahlt", "Ich brauche eine Brille"],
     "Ich wurde ohne Begründung entlassen. Ist das erlaubt?": ["Ich wurde ohne Grund entlassen"],
-    "Mein Nachbar macht nachts Lärm. Was tun?": ["Mein Nachbar ist zu laut"],
+    "Mein Nachbar macht nachts Lärm. Was tun?": ["der Hund des Nachbarn bellt", "Mein Nachbar ist zu laut"],
     "Kann ich in Luxemburg arbeiten und in Frankreich, Belgien oder Deutschland wohnen?": ["Ich wohne in Deutschland und arbeite in Luxemburg"],
     "Wie finde ich einen Arzt oder Kinderarzt?": ["Ich brauche einen Arzt"],
     "Welche Notrufnummer soll ich wählen?": ["Krankenwagen oder Feuerwehr rufen"],
@@ -332,6 +339,9 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "In che giorno passa il camion dei rifiuti?": ["raccolta rifiuti giorni"],
+    "Posso andarmene prima della fine del contratto?": ["disdire l'affitto in anticipo"],
+    "Il vicino fa rumore di notte. Cosa faccio?": ["il cane del vicino abbaia"],
     "Posso fare un apprendistato da adulto?": ["apprendistato a 30 anni"],
     "Dove vedo i risultati delle analisi e la mia cartella medica online?": ["risultati degli esami del sangue"],
     "Mio figlio ha ingerito un prodotto pericoloso, che fare?": ["il bambino ha bevuto candeggina"],
@@ -431,6 +441,9 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido"]
   },
   es: {
+    "¿Qué día pasa el camión de la basura?": ["recogida de basura días"],
+    "¿Puedo irme antes del fin de mi contrato de alquiler?": ["dejar el piso antes de acabar el contrato"],
+    "Mi vecino hace ruido por la noche. ¿Qué hago?": ["el perro del vecino ladra"],
     "¿Puedo hacer un aprendizaje siendo adulto?": ["aprendizaje a los 30 años"],
     "¿Puedo operarme en otro país y que me lo reembolsen?": ["operarme en Alemania"],
     "¿Dónde veo los resultados de mis análisis y mi historial médico en línea?": ["resultados de mis análisis de sangre"],
