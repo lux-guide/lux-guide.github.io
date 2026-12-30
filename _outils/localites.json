@@ -1,0 +1,920 @@
+{
+"date": "2026-12-21",
+"lieux": {
+"Beaufort": [
+"Dillingen",
+"Grundhof"
+],
+"Bech": [
+"Altrier",
+"Blumenthal",
+"Geyershof",
+"Graulinster",
+"Hemstal",
+"Hersberg",
+"Kobenbour",
+"Rippig",
+"Zittig"
+],
+"Beckerich": [
+"Elvange",
+"Hovelange",
+"Huttange",
+"Levelange",
+"Noerdange",
+"Oberpallen",
+"Schweich"
+],
+"Berdorf": [
+"Bollendorf-Pont",
+"Grundhof (Berdorf)",
+"Kalkesbach",
+"Weilerbach"
+],
+"Bertrange": [],
+"Bettembourg": [
+"Abweiler",
+"Fennange",
+"Huncherange",
+"Noertzange"
+],
+"Bettendorf": [
+"Gilsdorf",
+"Moestroff"
+],
+"Betzdorf": [
+"Berg",
+"Mensdorf",
+"Olingen",
+"Roodt-sur-Syre"
+],
+"Bissen": [
+"Roost (Bissen)"
+],
+"Biwer": [
+"Biwerbach",
+"Boudler",
+"Boudlerbach",
+"Breinert",
+"Brouch",
+"Hagelsdorf",
+"Wecker",
+"Wecker-Gare",
+"Weydig"
+],
+"Boulaide": [
+"Baschleiden",
+"Surré"
+],
+"Bourscheid": [
+"Bourscheid-Moulin",
+"Bourscheid-Plage",
+"Closdelt",
+"Dirbach",
+"Enteschbach",
+"Flebour",
+"Friedbusch",
+"Goebelsmühle",
+"Kehmen",
+"Lipperscheid",
+"Michelau",
+"Scheidel",
+"Schlindermanderscheid",
+"Welscheid"
+],
+"Bous-Waldbredimus": [
+"Assel",
+"Bous",
+"Erpeldange",
+"Ersange",
+"Roedt",
+"Rolling",
+"Trintange",
+"Waldbredimus"
+],
+"Clervaux": [
+"Drauffelt",
+"Eselborn",
+"Fischbach",
+"Fossenhof",
+"Grindhausen",
+"Heinerscheid",
+"Hupperdange",
+"Kaaspelterhof",
+"Kaesfurt",
+"Kalborn",
+"Kalborn-Moulin",
+"Kirelshof",
+"Lausdorn",
+"Lieler",
+"Marnach",
+"Mecher",
+"Munshausen",
+"Reuler",
+"Roder",
+"Siebenaler",
+"Tintesmühle",
+"Urspelt",
+"Weicherdange",
+"Wirtgensmühle"
+],
+"Colmar-Berg": [
+"Welsdorf"
+],
+"Consdorf": [
+"Breidweiler",
+"Colbette",
+"Marscherwald",
+"Michelshof",
+"Scheidgen",
+"Wolper"
+],
+"Contern": [
+"Medingen",
+"Moutfort",
+"Oetrange"
+],
+"Dalheim": [
+"Filsdorf",
+"Welfrange"
+],
+"Diekirch": [],
+"Differdange": [
+"Lasauvage",
+"Niederkorn",
+"Oberkorn"
+],
+"Dippach": [
+"Bettange-sur-Mess",
+"Schouweiler",
+"Sprinkange"
+],
+"Dudelange": [],
+"Echternach": [],
+"Ell": [
+"Colpach-Bas",
+"Colpach-Haut",
+"Petit-Nobressart",
+"Roodt (Ell)"
+],
+"Erpeldange-sur-Sûre": [
+"Burden",
+"Ingeldorf"
+],
+"Esch-sur-Alzette": [],
+"Esch-sur-Sûre": [
+"Bonnal",
+"Dirbach",
+"Eschdorf",
+"Heiderscheid",
+"Heiderscheidergrund",
+"Hierheck",
+"Insenborn",
+"Lultzhausen",
+"Merscheid",
+"Neunhausen",
+"Ringel",
+"Tadler"
+],
+"Ettelbruck": [
+"Grentzingen",
+"Warken"
+],
+"Feulen": [
+"Niederfeulen",
+"Oberfeulen"
+],
+"Fischbach": [
+"Angelsberg",
+"Koedange",
+"Schiltzberg",
+"Schoos",
+"Stuppicht",
+"Weyer"
+],
+"Flaxweiler": [
+"Beyren",
+"Gostingen",
+"Niederdonven",
+"Oberdonven"
+],
+"Frisange": [
+"Aspelt",
+"Hellange"
+],
+"Garnich": [
+"Dahlem",
+"Hivange",
+"Kahler"
+],
+"Goesdorf": [
+"Bockholtz (Goesdorf)",
+"Buederscheid",
+"Dahl",
+"Dirbach (Goesdorf)",
+"Goebelsmuehle",
+"Heiderscheidergrund (Goesdorf)",
+"Masseler",
+"Nocher",
+"Nocher-Route",
+"Tadler"
+],
+"Grevenmacher": [],
+"Groussbus-Wal": [
+"Brattert",
+"Buschrodt",
+"Dellen",
+"Grevels",
+"Grosbous",
+"Heispelt",
+"Kuborn",
+"Lehrhof",
+"Rindschleiden",
+"Wahl"
+],
+"Habscht": [
+"Eischen",
+"Greisch",
+"Hobscheid",
+"Leesbach",
+"Roodt/Eisch",
+"Septfontaines",
+"Simmerfarm",
+"Simmerschmelz"
+],
+"Heffingen": [
+"Reuland",
+"Scherbach"
+],
+"Helperknapp": [
+"Ansembourg",
+"Bill",
+"Boevange-sur-Attert",
+"Bour",
+"Brouch",
+"Buschdorf",
+"Claushof",
+"Finsterthal",
+"Grevenknapp",
+"Hollenfels",
+"Kuelbecherhaff",
+"Marienthal",
+"Openthalt",
+"Tuntange"
+],
+"Hesperange": [
+"Alzingen",
+"Fentange",
+"Howald",
+"Itzig"
+],
+"Junglinster": [
+"Altlinster",
+"Beidweiler",
+"Blumenthal",
+"Bourglinster",
+"Eisenborn",
+"Eschweiler",
+"Godbrange",
+"Gonderange",
+"Graulinster",
+"Imbringen",
+"Rodenbourg"
+],
+"Käerjeng": [
+"Bascharage",
+"Clemency",
+"Fingig",
+"Hautcharage",
+"Linger"
+],
+"Kayl": [
+"Tétange"
+],
+"Kehlen": [
+"Direndall",
+"Dondelange",
+"Keispelt",
+"Meispelt",
+"Nospelt",
+"Olm",
+"Weidendall"
+],
+"Kiischpelt": [
+"Alscheid",
+"Enscherange",
+"Kautenbach",
+"Lellingen",
+"Merkholtz",
+"Pintsch",
+"Wilwerwiltz"
+],
+"Koerich": [
+"Goeblange",
+"Goetzingen",
+"Windhof (Koerich)"
+],
+"Kopstal": [
+"Bridel"
+],
+"Lac de la Haute-Sûre": [
+"Bavigne",
+"Harlange",
+"Kaundorf",
+"Liefrange",
+"Mecher",
+"Nothum",
+"Tarchamps",
+"Watrange"
+],
+"Larochette": [
+"Ernzen",
+"Meysembourg"
+],
+"Lenningen": [
+"Canach"
+],
+"Leudelange": [],
+"Lintgen": [
+"Gosseldange",
+"Prettingen"
+],
+"Lorentzweiler": [
+"Asselscheuer",
+"Blaschette",
+"Bofferdange",
+"Helmdange",
+"Hunsdorf",
+"Klingelscheuer"
+],
+"Luxembourg": [
+"Beggen",
+"Belair",
+"Bonnevoie-Nord / Verlorenkost",
+"Bonnevoie-Sud",
+"Cents",
+"Cessange",
+"Clausen",
+"Dommeldange",
+"Eich",
+"Gare",
+"Gasperich",
+"Grund",
+"Hamm",
+"Hollerich",
+"Kirchberg",
+"Limpertsberg",
+"Merl",
+"Muhlenbach",
+"Neudorf / Weimershof",
+"Pfaffenthal",
+"Pulvermühl",
+"Rollingergrund / Belair-Nord",
+"Ville Haute",
+"Weimerskirch"
+],
+"Mamer": [
+"Capellen",
+"Holzem"
+],
+"Manternach": [
+"Berbourg",
+"Lellig",
+"Münschecker"
+],
+"Mersch": [
+"Beringen",
+"Essingen",
+"Moesdorf",
+"Pettingen",
+"Reckange",
+"Rollingen",
+"Schoenfels"
+],
+"Mertert": [
+"Wasserbillig"
+],
+"Mertzig": [],
+"Mondercange": [
+"Bergem",
+"Foetz",
+"Pontpierre"
+],
+"Mondorf-les-Bains": [
+"Altwies",
+"Ellange"
+],
+"Niederanven": [
+"Ernster",
+"Hostert",
+"Oberanven",
+"Rameldange",
+"Senningen",
+"Senningerberg",
+"Staffelstein",
+"Waldhof"
+],
+"Nommern": [
+"Cruchten",
+"Niederglabach",
+"Oberglabach",
+"Schrondweiler"
+],
+"Parc Hosingen": [
+"Bockholtz",
+"Consthum",
+"Dorscheid",
+"Eisenbach",
+"Holzthum",
+"Hoscheid",
+"Hoscheid-Dickt",
+"Hosingen",
+"Neidhausen",
+"Oberschlinder",
+"Rodershausen",
+"Unterschlinder",
+"Wahlhausen"
+],
+"Pétange": [
+"Lamadelaine",
+"Rodange"
+],
+"Préizerdaul": [
+"Bettborn",
+"Platen",
+"Pratz",
+"Reimberg"
+],
+"Putscheid": [
+"Bivels",
+"Gralingen",
+"Merscheid",
+"Nachtmanderscheid",
+"Stolzembourg",
+"Weiler"
+],
+"Rambrouch": [
+"Arsdorf",
+"Bigonville",
+"Bigonville-Poteau",
+"Bilsdorf",
+"Eschette",
+"Flatzbour",
+"Folschette",
+"Haut-Martelange",
+"Holtz",
+"Hostert",
+"Koetschette",
+"Perlé",
+"Riesenhof",
+"Rombach-Martelange",
+"Schwiedelbrouch",
+"Wolwelange"
+],
+"Reckange-sur-Mess": [
+"Ehlange",
+"Limpach",
+"Pissange",
+"Roedgen",
+"Wickrange"
+],
+"Redange/Attert": [
+"Eltz",
+"Lannen",
+"Nagem",
+"Niederpallen",
+"Ospern",
+"Reichlange"
+],
+"Reisdorf": [
+"Bigelbach",
+"Hoesdorf",
+"Wallendorf-Pont"
+],
+"Remich": [],
+"Roeser": [
+"Berchem",
+"Bivange",
+"Crauthem",
+"Kockelscheuer",
+"Livange",
+"Peppange"
+],
+"Rosport-Mompach": [
+"Born",
+"Boursdorf",
+"Dickweiler",
+"Girst",
+"Girsterklaus",
+"Givenich",
+"Herborn",
+"Hinkel",
+"Lilien",
+"Moersdorf",
+"Mompach",
+"Osweiler",
+"Rosport",
+"Steinheim"
+],
+"Rumelange": [],
+"Saeul": [
+"Calmus",
+"Ehner",
+"Kapweiler",
+"Schwebach"
+],
+"Sandweiler": [
+"Findel"
+],
+"Sanem": [
+"Belvaux",
+"Ehlerange",
+"Soleuvre"
+],
+"Schengen": [
+"Bech-Kleinmacher",
+"Burmerange",
+"Elvange",
+"Emerange",
+"Remerschen",
+"Schwebsingen",
+"Wellenstein",
+"Wintrange"
+],
+"Schieren": [
+"Birtrange",
+"Colmar-Pont"
+],
+"Schifflange": [],
+"Schuttrange": [
+"Munsbach",
+"Neuhaeusgen",
+"Schrassig",
+"Uebersyren"
+],
+"Stadtbredimus": [
+"Greiveldange",
+"Huettermuehle"
+],
+"Steinfort": [
+"Grass",
+"Hagen",
+"Kleinbettingen"
+],
+"Steinsel": [
+"Heisdorf",
+"Mullendorf"
+],
+"Strassen": [],
+"Tandel": [
+"Bastendorf",
+"Bettel",
+"Brandenbourg",
+"Fouhren",
+"Hoscheidterhof",
+"Këppenhaff",
+"Landscheid",
+"Longsdorf",
+"Seltz",
+"Walsdorf"
+],
+"Troisvierges": [
+"Basbellain",
+"Biwisch",
+"Drinklange",
+"Goedange",
+"Hautbellain",
+"Huldange",
+"Wilwerdange"
+],
+"Useldange": [
+"Everlange",
+"Rippweiler",
+"Schandel"
+],
+"Vallée de l'Ernz": [
+"Eppeldorf",
+"Ermsdorf",
+"Folkendange",
+"Keiwelbach",
+"Medernach",
+"Savelborn",
+"Stegen"
+],
+"Vianden": [],
+"Vichten": [
+"Michelbouch"
+],
+"Waldbillig": [
+"Christnach",
+"Freckeisen",
+"Grundhof",
+"Haller",
+"Mullerthal",
+"Niesenthal",
+"Savelborn (Waldbillig)"
+],
+"Walferdange": [
+"Bereldange",
+"Helmsange"
+],
+"Weiler-la-Tour": [
+"Hassel",
+"Syren"
+],
+"Weiswampach": [
+"Beiler",
+"Binsfeld",
+"Breidfeld",
+"Holler",
+"Hollermühle",
+"Kaesfurt",
+"Kleemühle",
+"Lausdorn",
+"Leithum",
+"Maulusmühle",
+"Rossmühle",
+"Wemperhardt"
+],
+"Wiltz": [
+"Erpeldange",
+"Eschweiler",
+"Knaphoscheid",
+"Roullingen",
+"Selscheid",
+"Weidingen"
+],
+"Wincrange": [
+"Allerborn",
+"Asselborn",
+"Boevange",
+"Boxhorn",
+"Brachtenbach",
+"Cinqfontaines",
+"Crendal",
+"Deiffelt",
+"Derenbach",
+"Doennange",
+"Hachiville",
+"Hamiville",
+"Hinterhassel",
+"Hoffelt",
+"Lentzweiler",
+"Lullange",
+"Maulusmuehle",
+"Niederwampach",
+"Oberwampach",
+"Rumlange",
+"Sassel",
+"Schimpach",
+"Stockem",
+"Troine",
+"Troine-Route",
+"Weiler"
+],
+"Winseler": [
+"Berlé",
+"Doncols",
+"Gruemelscheid",
+"Noertrange",
+"Pommerloch",
+"Schleif",
+"Sonlez"
+],
+"Wormeldange": [
+"Ahn",
+"Dreiborn",
+"Ehnen",
+"Kapenacker",
+"Machtum",
+"Wormeldange-Haut"
+]
+},
+"autres": {
+"Koerich": [
+"Giewel",
+"Getzen",
+"Kaerch",
+"Wandhaff",
+"Windhof",
+"Windhof (Windhof)"
+],
+"Mamer": [
+"Cap"
+],
+"Habscht": [
+"Roodt (Septfontaines)"
+],
+"Bettembourg": [
+"Obeler",
+"Beetebuerg",
+"Fenneng",
+"Hunchereng",
+"Naertzeng"
+],
+"Esch-sur-Alzette": [
+"Esch/Alzette"
+],
+"Leudelange": [
+"Leideleng"
+],
+"Roeser": [
+"Kockelscheuer (Roeser)"
+],
+"Sanem": [
+"Bieles",
+"Éileréng",
+"Suessem",
+"Zolver"
+],
+"Bertrange": [
+"Bartreng"
+],
+"Niederanven": [
+"Hostert (Niederanven)",
+"Waldhof (Niederanven)"
+],
+"Strassen": [
+"Stroossen"
+],
+"Helperknapp": [
+"Boevange/Attert",
+"Brouch (Mersch)",
+"Aansebuerg",
+"Ansemburg",
+"Bur",
+"Huelmes",
+"Märjendall",
+"Téinten",
+"Tüntingen"
+],
+"Fischbach": [
+"Fischbach (Mersch)",
+"Weyer (Junglinster)"
+],
+"Mersch": [
+"Moesdorf (Mersch)",
+"Reckange (Mersch)"
+],
+"Wincrange": [
+"Hinter-Hassel"
+],
+"Clervaux": [
+"Mecher (Clervaux)",
+"Fëschbich",
+"Fischbach (Clervaux)",
+"Granzen",
+"Hengischt",
+"Héinescht",
+"Hëpperdang",
+"Kisfurt",
+"Kaesfurt (Heinerscheid)",
+"Kaalber",
+"Lausdouaren",
+"Lausdorn (Heinerscheid)",
+"Léiler",
+"Moulin De Kalborn"
+],
+"Weiswampach": [
+"Kaesfurt (Beiler)",
+"Lausdorn (Weiswampach)",
+"Maulusmühle (Weiswamp.)"
+],
+"Bettendorf": [
+"Moestroff (Diekirch)"
+],
+"Erpeldange-sur-Sûre": [
+"Biirden",
+"Ierpeldeng",
+"Angelduerf"
+],
+"Beckerich": [
+"Biekerech",
+"Ielwen",
+"Huewel",
+"Hitten",
+"Leewel",
+"Näerden",
+"Uewerpallen",
+"Schweech"
+],
+"Préizerdaul": [
+"Bieberich",
+"Proz",
+"Remmereg"
+],
+"Ell": [
+"Roodt (Redange)"
+],
+"Rambrouch": [
+"Martelange-Haut",
+"Hostert (Rambrouch)",
+"Riesenhaff"
+],
+"Redange/Attert": [
+"Redange-Sur-Attert"
+],
+"Saeul": [
+"Kaalmes",
+"Iener",
+"Kapweller",
+"Sell",
+"Schwebech"
+],
+"Vichten": [
+"Méchelbuch",
+"Viichten"
+],
+"Groussbus-Wal": [
+"Grevels (Wahl)",
+"Heispelt (Wahl)"
+],
+"Boulaide": [
+"Baschelt",
+"Bauschelt",
+"Sir"
+],
+"Wiltz": [
+"Erpeldange (Eschweiler)",
+"Eschweiler (Wiltz)",
+"Ruljen",
+"Wegdichen",
+"Wooltz"
+],
+"Goesdorf": [
+"Goebelsmühle (Goesdorf)"
+],
+"Lac de la Haute-Sûre": [
+"Mecher (Haute-Sûre)"
+],
+"Esch-sur-Sûre": [
+"Dirbach (Heiderscheid)",
+"Fond De Heiderscheid (H.)",
+"Merscheid (Heiderscheid)",
+"Mëtscheed"
+],
+"Kiischpelt": [
+"Äischer",
+"Lellgen",
+"Pënsch",
+"Wëlwerwolz"
+],
+"Tandel": [
+"Furen",
+"Longsduerf",
+"Walsduerf",
+"Selz",
+"Houschterhaff"
+],
+"Putscheid": [
+"Merscheid (Pütscheid)",
+"Merscheid (Putscheid)",
+"Weiler (Pütscheid)",
+"Weiler (Putscheid)"
+],
+"Beaufort": [
+"Befort",
+"Grundhof (Beaufort)"
+],
+"Bech": [
+"Blumenthal (Bech)",
+"Geyershof (Bech)",
+"Graulinster (Bech)"
+],
+"Berdorf": [
+"Kalkesbach (Berdorf)"
+],
+"Betzdorf": [
+"Berg (Betzdorf)",
+"Betzder",
+"Menster",
+"Ruedt"
+],
+"Biwer": [
+"Brouch (Wecker)"
+],
+"Junglinster": [
+"Graulinster (Junglinster)",
+"Eschweiler (Junglinster)",
+"Blumenthal (Junglinster)"
+],
+"Wormeldange": [
+"Ohn",
+"Dräibur",
+"Éinen",
+"Meechtem",
+"Wormer",
+"Wormerberreg",
+"Kapenaker"
+],
+"Bous-Waldbredimus": [
+"Erpeldange (Bous)"
+],
+"Schengen": [
+"Elvange (Schengen)"
+],
+"Bourscheid": [
+"Dirbach (Bourscheid)"
+]
+}
+}

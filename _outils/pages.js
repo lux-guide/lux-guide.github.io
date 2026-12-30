@@ -250,7 +250,7 @@ function sommaire() {
 }
 
 // ---------- Les communes ----------
-var PORTRAITS = JSON.parse(lire("_outils/portraits.json"));
+var PORTRAITS = JSON.parse(lire("_outils/portraits.json")), LOCALITES = JSON.parse(lire("_outils/localites.json"));
 var LIENS_LONGS = 240; // au-delà, une note de méthode se replie
 function fichierCommune(nom) {
   return nom.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-") + ".html";
@@ -281,6 +281,9 @@ function commune(c) {
   h.push('<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> <a href="./">Communes</a></nav>\n<h1>Vivre ' + esc(a(c.nom)) + '</h1>\n<p class="lead">' + esc(c.canton) + ". Un portrait écrit à partir des chiffres publiés, chacun avec sa source.</p>\n");
   h.push('<dl class="fp-reperes">' + R.map(function (r) { return "<div><dt>" + esc(r[1]) + "</dt><dd>" + esc(r[0]) + "</dd></div>"; }).join("") + "</dl>\n");
   h.push('<div class="detail-corps">\n<article class="detail-texte fp-portrait">\n<p class="hint">Les rangs vont du plus élevé au plus bas : le 1er est le chiffre le plus grand, pas le « meilleur ».</p>\n');
+  // Les villages, ou les quartiers de la capitale : c'est sous ce nom-là que les annonces les donnent.
+  var lieux = LOCALITES.lieux[c.nom];
+  if (lieux.length) h.push("<p><b>" + (c.nom === "Luxembourg" ? "Ses quartiers" : "Dans la commune") + " :</b> " + esc(lieux.join(", ")) + '. <a href="https://data.public.lu/fr/datasets/registre-national-des-localites-et-des-rues/" target="_blank" rel="noopener">Registre national des localités</a>, ' + dateDite(LOCALITES.date) + ".</p>\n");
   c.paras.forEach(function (s) {
     h.push("<h2>" + esc(s.titre) + "</h2>\n");
     s.ph.forEach(function (x) {
@@ -314,12 +317,14 @@ function sommaireCommunes() {
   cantons.sort(function (x, y) { return x.replace(/^Canton d(e |')/, "").localeCompare(y.replace(/^Canton d(e |')/, ""), "fr"); });
   var h = '<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a></nav>\n<h1>Les cent communes du Luxembourg</h1>\n' +
     '<p class="lead">Habitants, loyers, écoles et trajets : un portrait par commune. Pour les classer selon votre budget et votre lieu de travail, passez par <a href="../#trouver">Trouver ma commune</a>. Pour les comparer d\'un coup d\'œil, ouvrez <a href="loyers-et-trajets.html">le tableau des loyers et des trajets</a>.</p>\n' +
+    // Sans script, le champ ne servirait à rien : communes/chercher.js le montre.
+    '<form id="com-cherche" class="com-cherche" role="search" hidden><label for="com-q">Commune, village ou quartier</label><input id="com-q" name="q" type="search" autocomplete="off" placeholder="Bereldange, Belair, Wiltz…"></form>\n<p id="com-dit" class="hint" role="status"></p>\n' +
     cantons.map(function (k) {
       return "<section><h2>" + esc(k) + '</h2>\n<ul class="fp-liste">\n' + PORTRAITS.communes.filter(function (c) { return c.canton === k; }).map(function (c) {
         var d = reperes(c).map(function (r) { return r[2]; }).join(", ");
-        return '<li><a href="' + fichierCommune(c.nom) + '">' + esc(c.nom) + "</a><p>" + esc(d.charAt(0).toUpperCase() + d.slice(1)) + ".</p></li>";
+        return '<li data-l="' + esc(LOCALITES.lieux[c.nom].concat(LOCALITES.autres[c.nom] || []).join("|")) + '"><a href="' + fichierCommune(c.nom) + '">' + esc(c.nom) + "</a><p>" + esc(d.charAt(0).toUpperCase() + d.slice(1)) + ".</p></li>";
       }).join("\n") + "\n</ul></section>\n";
-    }).join("") + "</main>\n";
+    }).join("") + '</main>\n<script src="chercher.js?v=1" defer></script>\n';
   var titre = "Où vivre au Luxembourg : les cent communes, loyers et trajets", desc = "Les cent communes du Luxembourg, canton par canton : habitants, loyer moyen annoncé, prix au m² et temps de trajet jusqu'à la capitale, avec les sources.";
   return { fichier: "communes/index.html", corps: h, rendre: function () {
     return tete({ titre: titre, desc: desc, url: SITE + "communes/", type: "website", ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Communes", "communes/"]])] } }) + h + PIED;
@@ -1316,7 +1321,16 @@ function llms() {
 // chaque passage apprendrait aux moteurs à ne plus croire la date.
 var ancien = existant("sitemap.xml"), jour = new Date().toISOString().slice(0, 10), retard = [];
 function dateDe(url) { var m = ancien.match(new RegExp("<loc>" + url.replace(/[.\/]/g, "\\$&") + "</loc><lastmod>([^<]+)")); return m && m[1]; }
+// « question ? » et « prix : 12 » ne se coupent jamais avant le signe : sur un téléphone, il tombait
+// seul au début de la ligne suivante. En français seulement, et dans le texte seulement.
+function insecables(f, s) {
+  if (!/\.html$/.test(f) || LANGUES.indexOf(f.split("/")[0]) >= 0) return s;
+  return s.split(/(<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<textarea[\s\S]*?<\/textarea>|<pre[\s\S]*?<\/pre>|<title>[\s\S]*?<\/title>|<[^>]+>)/).map(function (x) {
+    return x[0] === "<" ? x : x.replace(/« /g, "«\u00a0").replace(/ (?=[:;?!»])/g, "\u00a0");
+  }).join("");
+}
 function ecrire(f, s) {
+  s = insecables(f, s);
   if (existant(f) === s) return;
   if (VERIFIER) { retard.push(f); return; }
   fs.mkdirSync(path.dirname(path.join(RACINE, f)), { recursive: true });
@@ -1325,7 +1339,7 @@ function ecrire(f, s) {
 var plan = [["", null], ["prevoyance/", null], ["immatriculation/", null]];
 var pages = [sommaire()].concat(KB.fiches.map(fiche), [salaires(), sommaireCommunes(), tableauCommunes()], PORTRAITS.communes.map(commune), [pageLettres(), pageEcheances(), pageLoyer(), pageLois(), pageComparaison(), pageConventions(), pageActualites(), pageFrontaliers(), pageAssuranceVie(), pageQuestions(), pageTravail(), pageRestaurants(), pageEcoles(), pageSources()], [].concat.apply([], LANGUES.map(function (l) { return [sommaireTrad(l), questionsTrad(l), salaireTrad(l), communesTrad(l), lettresTrad(l), echeancesTrad(l), loyerTrad(l), frontaliersTrad(l), acteTrad(l), epargneTrad(l), vieTrad(l)].concat(Object.keys(TRAD[l]).map(function (id) { return ficheTrad(l, id); })); })));
 pages.forEach(function (p) {
-  var adr = p.fichier.replace(/index\.html$/, ""), meme = existant(p.fichier).indexOf(p.corps) !== -1;
+  var adr = p.fichier.replace(/index\.html$/, ""), meme = existant(p.fichier).replace(/\u00a0/g, " ").indexOf(p.corps.replace(/\u00a0/g, " ")) !== -1;
   var date = (meme && dateDe(SITE + adr)) || jour;
   ecrire(p.fichier, p.rendre(date)); plan.push([adr, date]);
 });
