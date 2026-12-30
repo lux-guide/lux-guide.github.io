@@ -289,7 +289,8 @@
    "Un permis de conduire européen reste-t-il valable ?": "9289e7838520",
    "Comment contester une amende de la route ?": "5dfefe0d2d28",
    "La police m'a retiré mon permis, que faire ?": "533761e651ad",
-   "Combien coûte un excès de vitesse au Luxembourg ?": "ce77c2855089"
+   "Combien coûte un excès de vitesse au Luxembourg ?": "ce77c2855089",
+   "J'ai perdu mon permis de conduire, ou on me l'a volé, que faire ?": "9433ef26376e"
   },
   "probleme_logement": {
    "corps": "9cabe761e72c",
@@ -575,7 +576,8 @@
    "J'ai commandé sur internet et rien n'est arrivé, que faire ?": "44c64c441e95",
    "Mon achat est cassé ou défectueux, que puis-je demander ?": "38bf797958b7",
    "Combien de temps faut-il garder ses papiers ?": "7079253f787f",
-   "J'ai reçu une convocation au tribunal, que faire ?": "bd5e6fbd1d49"
+   "J'ai reçu une convocation au tribunal, que faire ?": "bd5e6fbd1d49",
+   "J'ai changé d'avis, le magasin doit-il me rembourser ?": "55b229c48cc0"
   },
   "assurance_habitation": {
    "corps": "911fb5251bc3",
@@ -594,7 +596,8 @@
    "Comment résilier mon assurance auto ou habitation ?": "c603015fd008",
    "Quand faut-il changer ses pneus ?": "f7f8f907373c",
    "Faut-il un relevé d'information pour assurer sa voiture au Luxembourg ?": "498d4814c276",
-   "J'ai conduit la voiture d'un proche sans être inscrit au contrat, est-ce que ça compte ?": "f0a2fee88d04"
+   "J'ai conduit la voiture d'un proche sans être inscrit au contrat, est-ce que ça compte ?": "f0a2fee88d04",
+   "Ma voiture tombe en panne sur l'autoroute, que faire ?": "7bbb258a4e11"
   },
   "quitter": {
    "corps": "77c00c9ee5be",
@@ -976,7 +979,8 @@
    "Mon permis vient d'un pays hors d'Europe, est-il valable ?": "6d962b7a0af6",
    "Un permis de conduire européen reste-t-il valable ?": "9289e7838520",
    "La police m'a retiré mon permis, que faire ?": "533761e651ad",
-   "Combien coûte un excès de vitesse au Luxembourg ?": "ce77c2855089"
+   "Combien coûte un excès de vitesse au Luxembourg ?": "ce77c2855089",
+   "J'ai perdu mon permis de conduire, ou on me l'a volé, que faire ?": "9433ef26376e"
   },
   "probleme_logement": {
    "corps": "9cabe761e72c",
@@ -1262,7 +1266,8 @@
    "J'ai commandé sur internet et rien n'est arrivé, que faire ?": "44c64c441e95",
    "Mon achat est cassé ou défectueux, que puis-je demander ?": "38bf797958b7",
    "Combien de temps faut-il garder ses papiers ?": "7079253f787f",
-   "J'ai reçu une convocation au tribunal, que faire ?": "bd5e6fbd1d49"
+   "J'ai reçu une convocation au tribunal, que faire ?": "bd5e6fbd1d49",
+   "J'ai changé d'avis, le magasin doit-il me rembourser ?": "55b229c48cc0"
   },
   "assurance_habitation": {
    "corps": "911fb5251bc3",
@@ -1281,7 +1286,8 @@
    "Comment résilier mon assurance auto ou habitation ?": "c603015fd008",
    "Quand faut-il changer ses pneus ?": "f7f8f907373c",
    "Faut-il un relevé d'information pour assurer sa voiture au Luxembourg ?": "498d4814c276",
-   "J'ai conduit la voiture d'un proche sans être inscrit au contrat, est-ce que ça compte ?": "f0a2fee88d04"
+   "J'ai conduit la voiture d'un proche sans être inscrit au contrat, est-ce que ça compte ?": "f0a2fee88d04",
+   "Ma voiture tombe en panne sur l'autoroute, que faire ?": "7bbb258a4e11"
   },
   "quitter": {
    "corps": "77c00c9ee5be",
@@ -1663,7 +1669,8 @@
    "Comment contester une amende de la route ?": "5dfefe0d2d28",
    "Mon permis vient d'un pays hors d'Europe, est-il valable ?": "6d962b7a0af6",
    "La police m'a retiré mon permis, que faire ?": "533761e651ad",
-   "Combien coûte un excès de vitesse au Luxembourg ?": "ce77c2855089"
+   "Combien coûte un excès de vitesse au Luxembourg ?": "ce77c2855089",
+   "J'ai perdu mon permis de conduire, ou on me l'a volé, que faire ?": "9433ef26376e"
   },
   "probleme_logement": {
    "corps": "9cabe761e72c",
@@ -1949,7 +1956,8 @@
    "J'ai commandé sur internet et rien n'est arrivé, que faire ?": "44c64c441e95",
    "Mon achat est cassé ou défectueux, que puis-je demander ?": "38bf797958b7",
    "Combien de temps faut-il garder ses papiers ?": "7079253f787f",
-   "J'ai reçu une convocation au tribunal, que faire ?": "bd5e6fbd1d49"
+   "J'ai reçu une convocation au tribunal, que faire ?": "bd5e6fbd1d49",
+   "J'ai changé d'avis, le magasin doit-il me rembourser ?": "55b229c48cc0"
   },
   "assurance_habitation": {
    "corps": "911fb5251bc3",
@@ -1968,7 +1976,8 @@
    "Comment résilier mon assurance auto ou habitation ?": "c603015fd008",
    "Quand faut-il changer ses pneus ?": "f7f8f907373c",
    "Faut-il un relevé d'information pour assurer sa voiture au Luxembourg ?": "498d4814c276",
-   "J'ai conduit la voiture d'un proche sans être inscrit au contrat, est-ce que ça compte ?": "f0a2fee88d04"
+   "J'ai conduit la voiture d'un proche sans être inscrit au contrat, est-ce que ça compte ?": "f0a2fee88d04",
+   "Ma voiture tombe en panne sur l'autoroute, que faire ?": "7bbb258a4e11"
   },
   "quitter": {
    "corps": "77c00c9ee5be",
@@ -2282,7 +2291,8 @@
    "Un permis de conduire européen reste-t-il valable ?": "9289e7838520",
    "Comment contester une amende de la route ?": "5dfefe0d2d28",
    "La police m'a retiré mon permis, que faire ?": "533761e651ad",
-   "Combien coûte un excès de vitesse au Luxembourg ?": "ce77c2855089"
+   "Combien coûte un excès de vitesse au Luxembourg ?": "ce77c2855089",
+   "J'ai perdu mon permis de conduire, ou on me l'a volé, que faire ?": "9433ef26376e"
   },
   "allocations": {
    "corps": "866b6e725801",
@@ -2660,7 +2670,8 @@
    "J'ai commandé sur internet et rien n'est arrivé, que faire ?": "44c64c441e95",
    "Mon achat est cassé ou défectueux, que puis-je demander ?": "38bf797958b7",
    "Combien de temps faut-il garder ses papiers ?": "7079253f787f",
-   "J'ai reçu une convocation au tribunal, que faire ?": "bd5e6fbd1d49"
+   "J'ai reçu une convocation au tribunal, que faire ?": "bd5e6fbd1d49",
+   "J'ai changé d'avis, le magasin doit-il me rembourser ?": "55b229c48cc0"
   },
   "assurance_habitation": {
    "corps": "911fb5251bc3",
@@ -2679,7 +2690,8 @@
    "Comment résilier mon assurance auto ou habitation ?": "c603015fd008",
    "Quand faut-il changer ses pneus ?": "f7f8f907373c",
    "Faut-il un relevé d'information pour assurer sa voiture au Luxembourg ?": "498d4814c276",
-   "J'ai conduit la voiture d'un proche sans être inscrit au contrat, est-ce que ça compte ?": "f0a2fee88d04"
+   "J'ai conduit la voiture d'un proche sans être inscrit au contrat, est-ce que ça compte ?": "f0a2fee88d04",
+   "Ma voiture tombe en panne sur l'autoroute, que faire ?": "7bbb258a4e11"
   },
   "quitter": {
    "corps": "77c00c9ee5be",

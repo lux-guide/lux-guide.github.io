@@ -8,6 +8,7 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "car broke down on the motorway": "assurance_auto", "I lost my driving licence": "permis", "can I return something to the shop": "reclamation",
     "do I have to work on 1 May": "conges", "can my boss force me to do overtime": "contrat_travail", "my father had debts do I inherit them": "deces", "how far can I plant a hedge": "probleme_logement", "my dog bit someone": "animaux", "where to throw an old fridge": "dechets", "I got a bill from the hospital": "assurance_sante",
     "work during parental leave": "conge_parental",
     "my visa expires soon": "titre_sejour", "tap water safe to drink": "sante_pratique", "electricity bill too high": "probleme_logement", "help with homework": "ecole", "help to pay my rent": "bail",
@@ -69,6 +70,7 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "carro avariado na autoestrada": "assurance_auto", "perdi a carta de condução": "permis", "posso devolver uma compra na loja": "reclamation",
     "trabalhar no feriado quanto pagam": "conges", "sou obrigado a fazer horas extraordinárias": "contrat_travail", "recusar uma herança com dívidas": "deces", "um cão mordeu o meu filho": "animaux", "onde deitar um frigorífico velho": "dechets", "recebi uma fatura do hospital": "assurance_sante",
     "trabalhar na licença parental": "conge_parental",
     "fatura da luz muito alta": "probleme_logement", "explicações de matemática": "ecole", "ajuda para pagar a renda": "bail", "beber água da torneira": "sante_pratique",
@@ -131,6 +133,7 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "Panne auf der Autobahn": "assurance_auto", "Führerschein verloren": "permis", "kann ich etwas im Geschäft zurückgeben": "reclamation",
     "muss ich am Feiertag arbeiten": "conges", "muss ich Überstunden machen": "contrat_travail", "Erbe ausschlagen wegen Schulden": "deces", "Hecke Abstand zum Nachbarn": "probleme_logement", "mein Hund hat jemanden gebissen": "animaux", "wohin mit dem alten Fernseher": "dechets", "Rechnung vom Krankenhaus bekommen": "assurance_sante",
     "in der Elternzeit arbeiten": "conge_parental",
     "Stromrechnung zu hoch": "probleme_logement", "Leitungswasser trinken": "sante_pratique", "Hausarzt finden": "sante_pratique", "Nachhilfe": "ecole", "Mietzuschuss": "bail", "ich bin neu hier": "arrivee",
@@ -193,6 +196,7 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "auto in panne in autostrada": "assurance_auto", "ho perso la patente": "permis", "posso restituire un acquisto in negozio": "reclamation",
     "lavorare in un giorno festivo quanto pagano": "conges", "sono obbligato a fare gli straordinari": "contrat_travail", "rifiutare un'eredità con debiti": "deces", "il cane ha morso mio figlio": "animaux", "dove buttare un vecchio frigorifero": "dechets", "ho ricevuto una fattura dall'ospedale": "assurance_sante",
     "lavorare in congedo parentale": "conge_parental",
     "bolletta della luce": "probleme_logement", "acqua del rubinetto": "sante_pratique", "aiuto per pagare l'affitto": "bail", "il contratto scade": "contrat_travail", "sono appena arrivato": "arrivee",
@@ -255,6 +259,7 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "coche averiado en la autopista": "assurance_auto", "he perdido el carné de conducir": "permis", "puedo devolver una compra en la tienda": "reclamation",
     "trabajar en festivo cuánto pagan": "conges", "me obligan a hacer horas extra": "contrat_travail", "rechazar una herencia con deudas": "deces", "un perro ha mordido a mi hijo": "animaux", "dónde tirar una nevera vieja": "dechets", "he recibido una factura del hospital": "assurance_sante",
     "trabajar en permiso parental": "conge_parental",
     "factura de la luz": "probleme_logement", "agua del grifo": "sante_pratique", "ayuda para el alquiler": "bail", "ayuda con los deberes": "ecole",

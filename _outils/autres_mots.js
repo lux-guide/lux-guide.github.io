@@ -5,6 +5,7 @@
 "use strict";
 module.exports = {
   en: {
+    "I changed my mind: must the shop refund me?": ["can I return something to the shop", "return an item I bought in store"],
     "I received a bill after a hospital visit: is that normal?": ["I got a bill from the hospital"],
     "A dog has bitten someone: what should I do?": ["my dog bit someone", "dog bite, bitten by a dog"],
     "Can my boss make me work on a public holiday?": ["do I have to work on 1 May", "working at Christmas or on a bank holiday pay"],
@@ -122,6 +123,7 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "Mudei de ideias: a loja tem de me reembolsar?": ["posso devolver uma compra na loja"],
     "O patrão pode obrigar-me a trabalhar num feriado?": ["trabalhar no feriado quanto pagam", "trabalhar no Natal ou no 1 de maio"],
     "O meu filho tem dificuldades na escola, quem pode ajudar?": ["explicações de matemática"],
     "A renda é demasiado pesada. O Estado pode ajudar?": ["ajuda para pagar a renda"],
@@ -351,6 +353,8 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "L'auto si ferma in autostrada: cosa fare?": ["auto in panne in autostrada"],
+    "Ho cambiato idea: il negozio deve rimborsarmi?": ["posso restituire un acquisto in negozio"],
     "Mio figlio ha difficoltà a scuola, chi può aiutarlo?": ["ripetizioni", "aiuto compiti"],
     "Il mio contratto a termine finisce. Che succede?": ["il contratto scade"],
     "L'affitto è troppo alto per me. Lo Stato può aiutarmi?": ["aiuto per pagare l'affitto"],
