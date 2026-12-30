@@ -27,3 +27,19 @@ conge_parental, animaux, vote, energie, et trois questions. Voir aussi app/avant
 
 - Carburants et tabac : les réponses « L'essence, le mazout et le gaz en bouteille… » (energie) et « Le tabac va-t-il augmenter… » (cout_vie) sont au futur. La taxe réduite sur les carburants finit le 28 février 2027 : relire Legilux à cette date.
 - Allocation de naissance (allocations) et allocation pour un enfant handicapé (handicap) : enlever les montants de 2026, en six langues.
+
+## Préparé le 30 décembre 2026
+
+`_outils/janvier_2027.py` puis `_outils/janvier_2027.sh` font d'un coup, en six langues : salaire
+minimum, stages, cotisations des indépendants, REVIS, naissance, allocations familiales, enfant
+handicapé, congé parental, barème de l'impôt, leasing social, hausse des pensions, carburants, tabac
+et `app/avantages.js`. Essayé sur une copie : tous les passages trouvés, essais bons.
+
+Avant de les lancer : relire les paramètres sociaux de janvier sur ccss.public.lu (salaire minimum,
+plafond cotisable, indice) et les montants de la CAE et du REVIS. Ensuite, à la main :
+
+- `cout_vie` : le plafond cotisable et la part des soins de santé, dès qu'ils sont publiés.
+- `changements_2027` : le formulaire du complément de vie chère, et sa limite de revenu de janvier.
+- `energie` : les phrases au futur sur les vélos, les bornes et la facture.
+- `etudes` : le titre de la source CCSS, qui cite encore 2 771,33 euros.
+- L'épargne-logement (`conseil_fiscal`) garde la condition d'âge : elle vaut encore pour la déclaration de 2026.
