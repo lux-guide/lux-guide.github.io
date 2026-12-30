@@ -294,6 +294,7 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Il datore di lavoro deve aumentarmi lo stipendio?": ["voglio un aumento di stipendio", "chiedere un aumento"],
     "Non ho una casa fissa, posso avere un indirizzo ufficiale?": ["Senza casa, indirizzo ufficiale"],
     "Mio marito o mia moglie è morto, ho diritto a una pensione?": ["Pensione di reversibilità"],
     "Sono pagato sotto il salario minimo, che fare?": ["Pagato meno del minimo"],
@@ -383,6 +384,8 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido"]
   },
   es: {
+    "He recibido una amonestación en el trabajo, ¿qué hago?": ["me han dado una amonestación en el trabajo"],
+    "¿Mi empresa tiene que subirme el sueldo?": ["quiero un aumento de sueldo", "pedir un aumento"],
     "No tengo domicilio fijo, ¿puedo tener una dirección oficial?": ["Sin hogar, dirección oficial"],
     "Mi marido o mi mujer ha muerto, ¿tengo derecho a una pensión?": ["Pensión de viudedad"],
     "¿Cuánto dura el paro?": ["Cuántos meses de paro"],

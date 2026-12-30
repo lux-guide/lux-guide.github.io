@@ -113,7 +113,11 @@
    "Combien de pauses ai-je droit au travail ?": "32afd8f0f81c",
    "Mon employeur ne me donne pas mon certificat de travail, que faire ?": "56fe823e9f30",
    "Je travaille en intérim, quels sont mes droits ?": "d352519285d9",
-   "Je suis payé en dessous du salaire minimum, que faire ?": "02e27d08a183"
+   "Je suis payé en dessous du salaire minimum, que faire ?": "02e27d08a183",
+   "Ma clause de non-concurrence est-elle valable ?": "e3f291551d9f",
+   "La visite médicale d'embauche est-elle obligatoire ?": "e1b6251c2568",
+   "Mon employeur doit-il m'augmenter ?": "759eb6e4012e",
+   "Le trajet jusqu'au travail est-il payé ?": "c246aee3dd9e"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -160,7 +164,8 @@
    "Combien suis-je payé si je travaille le dimanche ?": "15990c60b10e",
    "Mon employeur ne me donne pas de fiche de salaire": "e10372f3738b",
    "Je suis enceinte et en CDD, que se passe-t-il ?": "bed042b05eb4",
-   "Mon chef me crie dessus ou m'humilie, est-ce du harcèlement ?": "1e65e0dd593d"
+   "Mon chef me crie dessus ou m'humilie, est-ce du harcèlement ?": "1e65e0dd593d",
+   "J'ai reçu un avertissement au travail, que faire ?": "21886ec140d8"
   },
   "titre_sejour": {
    "corps": "a9d4ecab39a8",
@@ -189,7 +194,8 @@
    "Je suis épuisé par mon travail, je pense au burn-out : que faire ?": "0c2cb7d6be19",
    "Combien de temps puis-je rester en arrêt maladie ?": "9d252a6e3ee9",
    "Faut-il un certificat médical pour un seul jour de maladie ?": "3291a04bf0be",
-   "Après un long arrêt, puis-je reprendre le travail petit à petit ?": "6820d90b3684"
+   "Après un long arrêt, puis-je reprendre le travail petit à petit ?": "6820d90b3684",
+   "Je suis frontalier et malade, à qui envoyer mon arrêt ?": "4e7a909fa9c8"
   },
   "frontalier": {
    "corps": "be9038450d3c",
@@ -279,7 +285,8 @@
    "La fumée ou les odeurs de mon voisin me gênent, que faire ?": "55dd83e0ded8",
    "Les branches de l'arbre du voisin dépassent chez moi, que faire ?": "f5ecbdbbad08",
    "Mon voisin construit trop près de chez moi, que faire ?": "4faa71c46866",
-   "Serrure, vitre ou frigo du logement en panne : qui paie ?": "3ee23bdadd82"
+   "Serrure, vitre ou frigo du logement en panne : qui paie ?": "3ee23bdadd82",
+   "Rats, souris ou punaises de lit dans mon logement, que faire ?": "92750005f2e3"
   },
   "violences": {
    "corps": "c91e3299a1fd",
@@ -380,7 +387,8 @@
    "Le syndic de mon immeuble ne fait rien, que faire ?": "15c9afc5aa52",
    "Comment sont partagées les charges de copropriété ?": "f8a2ec963cd6",
    "La TVA sur un logement neuf est-elle toujours de 3 % ?": "9d4da8b3db72",
-   "Pouvons-nous acheter un logement à deux sans être mariés ?": "028e5fac6f37"
+   "Pouvons-nous acheter un logement à deux sans être mariés ?": "028e5fac6f37",
+   "Acheter sur plan (VEFA) : quand dois-je payer ?": "f10b83ef6990"
   },
   "vehicule": {
    "corps": "f6cb06fe922b",
@@ -436,7 +444,8 @@
    "Combien coûtent les frais d'inscription à l'université ?": "31afcd9f8e66",
    "Comment trouver un logement étudiant au Luxembourg ?": "85d8d578ff47",
    "Étudiant non européen, puis-je rester après mon diplôme pour chercher un emploi ?": "ed11db9b4087",
-   "Je viens d'un pays hors Europe, comment faire un stage au Luxembourg ?": "dfdbff699247"
+   "Je viens d'un pays hors Europe, comment faire un stage au Luxembourg ?": "dfdbff699247",
+   "Combien gagne un apprenti au Luxembourg ?": "0842e1143e6a"
   },
   "couple": {
    "corps": "0999c69841b4",
@@ -488,7 +497,8 @@
    "Comment obtenir une carte d'invalidité ?": "c92a372707d7",
    "Comment demander l'assurance dépendance ?": "59f9c651a17d",
    "Mon enfant a un handicap, quelle aide financière ?": "2e638d16d300",
-   "Comment mettre un parent sous tutelle ?": "6c61489c5357"
+   "Comment mettre un parent sous tutelle ?": "6c61489c5357",
+   "Je suis adulte et handicapé, à quelles aides ai-je droit ?": "c51da52fe9cd"
   },
   "langues": {
    "corps": "6ca2027f382b",
@@ -755,7 +765,11 @@
    "Combien de pauses ai-je droit au travail ?": "32afd8f0f81c",
    "Mon employeur ne me donne pas mon certificat de travail, que faire ?": "56fe823e9f30",
    "Je travaille en intérim, quels sont mes droits ?": "d352519285d9",
-   "Je suis payé en dessous du salaire minimum, que faire ?": "02e27d08a183"
+   "Je suis payé en dessous du salaire minimum, que faire ?": "02e27d08a183",
+   "Ma clause de non-concurrence est-elle valable ?": "e3f291551d9f",
+   "La visite médicale d'embauche est-elle obligatoire ?": "e1b6251c2568",
+   "Mon employeur doit-il m'augmenter ?": "759eb6e4012e",
+   "Le trajet jusqu'au travail est-il payé ?": "c246aee3dd9e"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -802,7 +816,8 @@
    "Combien suis-je payé si je travaille le dimanche ?": "15990c60b10e",
    "Mon employeur ne me donne pas de fiche de salaire": "e10372f3738b",
    "Je suis enceinte et en CDD, que se passe-t-il ?": "bed042b05eb4",
-   "Mon chef me crie dessus ou m'humilie, est-ce du harcèlement ?": "1e65e0dd593d"
+   "Mon chef me crie dessus ou m'humilie, est-ce du harcèlement ?": "1e65e0dd593d",
+   "J'ai reçu un avertissement au travail, que faire ?": "21886ec140d8"
   },
   "maladie": {
    "corps": "d1f9901755e6",
@@ -812,7 +827,8 @@
    "Après un long arrêt, puis-je reprendre le travail petit à petit ?": "6820d90b3684",
    "Combien de temps puis-je rester en arrêt maladie ?": "9d252a6e3ee9",
    "Faut-il un certificat médical pour un seul jour de maladie ?": "3291a04bf0be",
-   "Je suis épuisé par mon travail, je pense au burn-out : que faire ?": "0c2cb7d6be19"
+   "Je suis épuisé par mon travail, je pense au burn-out : que faire ?": "0c2cb7d6be19",
+   "Je suis frontalier et malade, à qui envoyer mon arrêt ?": "4e7a909fa9c8"
   },
   "frontalier": {
    "corps": "be9038450d3c",
@@ -902,7 +918,8 @@
    "La fumée ou les odeurs de mon voisin me gênent, que faire ?": "55dd83e0ded8",
    "Les branches de l'arbre du voisin dépassent chez moi, que faire ?": "f5ecbdbbad08",
    "Mon voisin construit trop près de chez moi, que faire ?": "4faa71c46866",
-   "Serrure, vitre ou frigo du logement en panne : qui paie ?": "3ee23bdadd82"
+   "Serrure, vitre ou frigo du logement en panne : qui paie ?": "3ee23bdadd82",
+   "Rats, souris ou punaises de lit dans mon logement, que faire ?": "92750005f2e3"
   },
   "violences": {
    "corps": "c91e3299a1fd",
@@ -1003,7 +1020,8 @@
    "La TVA sur un logement neuf est-elle toujours de 3 % ?": "9d4da8b3db72",
    "Existe-t-il une prime de l'État pour acheter son logement ?": "d21f5bd41dba",
    "Acheter un logement à deux sans être mariés, à quoi faire attention ?": "eee0763d1109",
-   "Pouvons-nous acheter un logement à deux sans être mariés ?": "028e5fac6f37"
+   "Pouvons-nous acheter un logement à deux sans être mariés ?": "028e5fac6f37",
+   "Acheter sur plan (VEFA) : quand dois-je payer ?": "f10b83ef6990"
   },
   "vehicule": {
    "corps": "f6cb06fe922b",
@@ -1059,7 +1077,8 @@
    "Combien coûtent les frais d'inscription à l'université ?": "31afcd9f8e66",
    "Comment trouver un logement étudiant au Luxembourg ?": "85d8d578ff47",
    "Étudiant non européen, puis-je rester après mon diplôme pour chercher un emploi ?": "ed11db9b4087",
-   "Je viens d'un pays hors Europe, comment faire un stage au Luxembourg ?": "dfdbff699247"
+   "Je viens d'un pays hors Europe, comment faire un stage au Luxembourg ?": "dfdbff699247",
+   "Combien gagne un apprenti au Luxembourg ?": "0842e1143e6a"
   },
   "couple": {
    "corps": "0999c69841b4",
@@ -1111,7 +1130,8 @@
    "Comment obtenir une carte d'invalidité ?": "c92a372707d7",
    "Comment demander l'assurance dépendance ?": "59f9c651a17d",
    "Mon enfant a un handicap, quelle aide financière ?": "2e638d16d300",
-   "Comment mettre un parent sous tutelle ?": "6c61489c5357"
+   "Comment mettre un parent sous tutelle ?": "6c61489c5357",
+   "Je suis adulte et handicapé, à quelles aides ai-je droit ?": "c51da52fe9cd"
   },
   "langues": {
    "corps": "6ca2027f382b",
@@ -1378,7 +1398,11 @@
    "Combien de pauses ai-je droit au travail ?": "32afd8f0f81c",
    "Mon employeur ne me donne pas mon certificat de travail, que faire ?": "56fe823e9f30",
    "Je travaille en intérim, quels sont mes droits ?": "d352519285d9",
-   "Je suis payé en dessous du salaire minimum, que faire ?": "02e27d08a183"
+   "Je suis payé en dessous du salaire minimum, que faire ?": "02e27d08a183",
+   "Ma clause de non-concurrence est-elle valable ?": "e3f291551d9f",
+   "La visite médicale d'embauche est-elle obligatoire ?": "e1b6251c2568",
+   "Mon employeur doit-il m'augmenter ?": "759eb6e4012e",
+   "Le trajet jusqu'au travail est-il payé ?": "c246aee3dd9e"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -1425,7 +1449,8 @@
    "Combien suis-je payé si je travaille le dimanche ?": "15990c60b10e",
    "Mon employeur ne me donne pas de fiche de salaire": "e10372f3738b",
    "Je suis enceinte et en CDD, que se passe-t-il ?": "bed042b05eb4",
-   "Mon chef me crie dessus ou m'humilie, est-ce du harcèlement ?": "1e65e0dd593d"
+   "Mon chef me crie dessus ou m'humilie, est-ce du harcèlement ?": "1e65e0dd593d",
+   "J'ai reçu un avertissement au travail, que faire ?": "21886ec140d8"
   },
   "maladie": {
    "corps": "d1f9901755e6",
@@ -1435,7 +1460,8 @@
    "Je suis épuisé par mon travail, je pense au burn-out : que faire ?": "0c2cb7d6be19",
    "Combien de temps puis-je rester en arrêt maladie ?": "9d252a6e3ee9",
    "Faut-il un certificat médical pour un seul jour de maladie ?": "3291a04bf0be",
-   "Après un long arrêt, puis-je reprendre le travail petit à petit ?": "6820d90b3684"
+   "Après un long arrêt, puis-je reprendre le travail petit à petit ?": "6820d90b3684",
+   "Je suis frontalier et malade, à qui envoyer mon arrêt ?": "4e7a909fa9c8"
   },
   "frontalier": {
    "corps": "be9038450d3c",
@@ -1525,7 +1551,8 @@
    "On me refuse un logement à cause de mon origine, que faire ?": "ad342ed63ad0",
    "Les branches de l'arbre du voisin dépassent chez moi, que faire ?": "f5ecbdbbad08",
    "Mon voisin construit trop près de chez moi, que faire ?": "4faa71c46866",
-   "Serrure, vitre ou frigo du logement en panne : qui paie ?": "3ee23bdadd82"
+   "Serrure, vitre ou frigo du logement en panne : qui paie ?": "3ee23bdadd82",
+   "Rats, souris ou punaises de lit dans mon logement, que faire ?": "92750005f2e3"
   },
   "violences": {
    "corps": "c91e3299a1fd",
@@ -1626,7 +1653,8 @@
    "Comment sont partagées les charges de copropriété ?": "f8a2ec963cd6",
    "La TVA sur un logement neuf est-elle toujours de 3 % ?": "9d4da8b3db72",
    "Acheter un logement à deux sans être mariés, à quoi faire attention ?": "eee0763d1109",
-   "Pouvons-nous acheter un logement à deux sans être mariés ?": "028e5fac6f37"
+   "Pouvons-nous acheter un logement à deux sans être mariés ?": "028e5fac6f37",
+   "Acheter sur plan (VEFA) : quand dois-je payer ?": "f10b83ef6990"
   },
   "vehicule": {
    "corps": "f6cb06fe922b",
@@ -1682,7 +1710,8 @@
    "Combien coûtent les frais d'inscription à l'université ?": "31afcd9f8e66",
    "Comment trouver un logement étudiant au Luxembourg ?": "85d8d578ff47",
    "Étudiant non européen, puis-je rester après mon diplôme pour chercher un emploi ?": "ed11db9b4087",
-   "Je viens d'un pays hors Europe, comment faire un stage au Luxembourg ?": "dfdbff699247"
+   "Je viens d'un pays hors Europe, comment faire un stage au Luxembourg ?": "dfdbff699247",
+   "Combien gagne un apprenti au Luxembourg ?": "0842e1143e6a"
   },
   "couple": {
    "corps": "0999c69841b4",
@@ -1734,7 +1763,8 @@
    "Comment obtenir une carte d'invalidité ?": "c92a372707d7",
    "Comment demander l'assurance dépendance ?": "59f9c651a17d",
    "Mon enfant a un handicap, quelle aide financière ?": "2e638d16d300",
-   "Comment mettre un parent sous tutelle ?": "6c61489c5357"
+   "Comment mettre un parent sous tutelle ?": "6c61489c5357",
+   "Je suis adulte et handicapé, à quelles aides ai-je droit ?": "c51da52fe9cd"
   },
   "langues": {
    "corps": "6ca2027f382b",
@@ -1971,7 +2001,11 @@
    "Combien de pauses ai-je droit au travail ?": "32afd8f0f81c",
    "Mon employeur ne me donne pas mon certificat de travail, que faire ?": "56fe823e9f30",
    "Je travaille en intérim, quels sont mes droits ?": "d352519285d9",
-   "Je suis payé en dessous du salaire minimum, que faire ?": "02e27d08a183"
+   "Je suis payé en dessous du salaire minimum, que faire ?": "02e27d08a183",
+   "Ma clause de non-concurrence est-elle valable ?": "e3f291551d9f",
+   "La visite médicale d'embauche est-elle obligatoire ?": "e1b6251c2568",
+   "Mon employeur doit-il m'augmenter ?": "759eb6e4012e",
+   "Le trajet jusqu'au travail est-il payé ?": "c246aee3dd9e"
   },
   "chomage": {
    "corps": "4db5e95c91fe",
@@ -2130,7 +2164,8 @@
    "Je suis épuisé par mon travail, je pense au burn-out : que faire ?": "0c2cb7d6be19",
    "Combien de temps puis-je rester en arrêt maladie ?": "9d252a6e3ee9",
    "Faut-il un certificat médical pour un seul jour de maladie ?": "3291a04bf0be",
-   "Après un long arrêt, puis-je reprendre le travail petit à petit ?": "6820d90b3684"
+   "Après un long arrêt, puis-je reprendre le travail petit à petit ?": "6820d90b3684",
+   "Je suis frontalier et malade, à qui envoyer mon arrêt ?": "4e7a909fa9c8"
   },
   "garde": {
    "corps": "f689bb139d06",
@@ -2232,7 +2267,8 @@
    "Combien suis-je payé si je travaille le dimanche ?": "15990c60b10e",
    "Mon employeur ne me donne pas de fiche de salaire": "e10372f3738b",
    "Je suis enceinte et en CDD, que se passe-t-il ?": "bed042b05eb4",
-   "Mon chef me crie dessus ou m'humilie, est-ce du harcèlement ?": "1e65e0dd593d"
+   "Mon chef me crie dessus ou m'humilie, est-ce du harcèlement ?": "1e65e0dd593d",
+   "J'ai reçu un avertissement au travail, que faire ?": "21886ec140d8"
   },
   "probleme_logement": {
    "corps": "9cabe761e72c",
@@ -2250,7 +2286,8 @@
    "La fumée ou les odeurs de mon voisin me gênent, que faire ?": "55dd83e0ded8",
    "Les branches de l'arbre du voisin dépassent chez moi, que faire ?": "f5ecbdbbad08",
    "Mon voisin construit trop près de chez moi, que faire ?": "4faa71c46866",
-   "Serrure, vitre ou frigo du logement en panne : qui paie ?": "3ee23bdadd82"
+   "Serrure, vitre ou frigo du logement en panne : qui paie ?": "3ee23bdadd82",
+   "Rats, souris ou punaises de lit dans mon logement, que faire ?": "92750005f2e3"
   },
   "emploi": {
    "corps": "8a7fa8a01ee4",
@@ -2310,7 +2347,8 @@
    "Le syndic de mon immeuble ne fait rien, que faire ?": "15c9afc5aa52",
    "Comment sont partagées les charges de copropriété ?": "f8a2ec963cd6",
    "La TVA sur un logement neuf est-elle toujours de 3 % ?": "9d4da8b3db72",
-   "Pouvons-nous acheter un logement à deux sans être mariés ?": "028e5fac6f37"
+   "Pouvons-nous acheter un logement à deux sans être mariés ?": "028e5fac6f37",
+   "Acheter sur plan (VEFA) : quand dois-je payer ?": "f10b83ef6990"
   },
   "telecom": {
    "corps": "ac4d81bd6a3a",
@@ -2343,7 +2381,8 @@
    "Combien coûtent les frais d'inscription à l'université ?": "31afcd9f8e66",
    "Comment trouver un logement étudiant au Luxembourg ?": "85d8d578ff47",
    "Étudiant non européen, puis-je rester après mon diplôme pour chercher un emploi ?": "ed11db9b4087",
-   "Je viens d'un pays hors Europe, comment faire un stage au Luxembourg ?": "dfdbff699247"
+   "Je viens d'un pays hors Europe, comment faire un stage au Luxembourg ?": "dfdbff699247",
+   "Combien gagne un apprenti au Luxembourg ?": "0842e1143e6a"
   },
   "couple": {
    "corps": "0999c69841b4",
@@ -2381,7 +2420,8 @@
    "Comment obtenir une carte d'invalidité ?": "c92a372707d7",
    "Comment demander l'assurance dépendance ?": "59f9c651a17d",
    "Mon enfant a un handicap, quelle aide financière ?": "2e638d16d300",
-   "Comment mettre un parent sous tutelle ?": "6c61489c5357"
+   "Comment mettre un parent sous tutelle ?": "6c61489c5357",
+   "Je suis adulte et handicapé, à quelles aides ai-je droit ?": "c51da52fe9cd"
   },
   "langues": {
    "corps": "6ca2027f382b",

@@ -8,6 +8,7 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "non-compete clause": "contrat_travail", "medical check new job": "contrat_travail", "I want a raise": "contrat_travail", "I am a cross border worker and sick": "maladie", "buying off plan when do I pay": "achat", "bed bugs in my flat": "probleme_logement", "I got a warning at work": "probleme_travail", "is travel time paid": "contrat_travail", "I am disabled what help": "handicap", "how much does an apprentice earn": "etudes",
     "my boss yells at me": "probleme_travail", "widow's pension": "deces", "homeless, official address": "coup_dur",
     "they will cut off my electricity": "coup_dur", "recognise my child, unmarried": "conge_parental",
     "lunch break at work": "contrat_travail", "car inspection price": "vehicule", "my fridge broke, i am a tenant": "probleme_logement",
@@ -49,6 +50,7 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "cláusula de não concorrência": "contrat_travail", "consulta médica de admissão": "contrat_travail", "quero um aumento de salário": "contrat_travail", "sou fronteiriço e estou doente": "maladie", "comprar casa em planta": "achat", "percevejos em casa": "probleme_logement", "recebi uma advertência no trabalho": "probleme_travail", "o tempo de trajeto é pago": "contrat_travail", "tenho uma deficiência que ajudas": "handicap", "quanto ganha um aprendiz": "etudes",
     "pensão de viúva": "deces", "autocarro noturno": "transport", "sem-abrigo, morada oficial": "coup_dur",
     "vão cortar-me a luz": "coup_dur", "quantos meses de desemprego": "chomage",
     "pausa para almoço": "contrat_travail", "preço da inspeção do carro": "vehicule", "o frigorífico avariou, sou inquilino": "probleme_logement",
@@ -91,6 +93,7 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "Wettbewerbsverbot im Arbeitsvertrag": "contrat_travail", "Einstellungsuntersuchung Pflicht": "contrat_travail", "ich will mehr Lohn": "contrat_travail", "ich bin Grenzgänger und krank": "maladie", "Wohnung vom Plan kaufen": "achat", "Bettwanzen in der Wohnung": "probleme_logement", "ich habe eine Abmahnung bekommen": "probleme_travail", "wird die Fahrzeit bezahlt": "contrat_travail", "ich bin behindert welche Hilfen": "handicap", "wie viel verdient ein Lehrling": "etudes",
     "Witwenrente beantragen": "deces", "Obdachlos, Adresse": "coup_dur",
     "Strom wird abgestellt": "coup_dur", "Vaterschaft anerkennen, unverheiratet": "conge_parental", "Wie viele Monate Arbeitslosengeld": "chomage", "Gehalt in Frankreich angeben": "frontalier",
     "Mittagspause bei der Arbeit": "contrat_travail", "TÜV in Luxemburg, technische Kontrolle Preis": "vehicule", "Kühlschrank kaputt, Mieter": "probleme_logement",
@@ -133,6 +136,7 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "clausola di non concorrenza": "contrat_travail", "visita medica di assunzione": "contrat_travail", "voglio un aumento di stipendio": "contrat_travail", "sono frontaliero e malato": "maladie", "comprare casa sulla carta": "achat", "cimici dei letti in casa": "probleme_logement", "ho avuto un richiamo scritto": "probleme_travail", "il tragitto è pagato": "contrat_travail", "sono disabile quali aiuti": "handicap", "quanto guadagna un apprendista": "etudes",
     "pagato meno del minimo": "contrat_travail", "pensione di reversibilità": "deces", "senza casa, indirizzo ufficiale": "coup_dur",
     "mi staccano la luce": "coup_dur", "quanti mesi di disoccupazione": "chomage",
     "pausa pranzo al lavoro": "contrat_travail", "prezzo della revisione": "vehicule", "il frigo è rotto, sono in affitto": "probleme_logement",
@@ -175,6 +179,7 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "cláusula de no competencia": "contrat_travail", "examen médico al empezar a trabajar": "contrat_travail", "quiero un aumento de sueldo": "contrat_travail", "soy fronterizo y estoy enfermo": "maladie", "comprar piso sobre plano": "achat", "chinches en casa": "probleme_logement", "me han dado una amonestación en el trabajo": "probleme_travail", "se paga el trayecto": "contrat_travail", "tengo una discapacidad qué ayudas": "handicap", "cuánto gana un aprendiz": "etudes",
     "pensión de viudedad": "deces", "sin hogar, dirección oficial": "coup_dur",
     "me van a cortar la luz": "coup_dur", "cuántos meses de paro": "chomage",
     "pausa para comer en el trabajo": "contrat_travail", "itv en luxemburgo precio": "vehicule", "se rompió la nevera, soy inquilino": "probleme_logement",
