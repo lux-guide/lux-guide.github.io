@@ -129,7 +129,8 @@
    "Je travaille sans contrat écrit, est-ce que j'ai des droits ?": "8fa8dd55a6d7",
    "Un patron me demande un essai gratuit avant de m'embaucher, est-ce légal ?": "1c529fc55238",
    "On me renvoie pendant ma période d'essai, quels sont mes droits ?": "20c0a9da714c",
-   "La prime de Noël ou le 13e mois est-il obligatoire ?": "eb773e4c6b12"
+   "La prime de Noël ou le 13e mois est-il obligatoire ?": "eb773e4c6b12",
+   "Puis-je refuser les heures supplémentaires ?": "43c852be41fa"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -246,7 +247,8 @@
    "J'ai du diabète, le lecteur et les capteurs sont-ils remboursés ?": "10d8e5e7d549",
    "Un appareil auditif est-il remboursé ?": "230d87616a23",
    "Les séances de kiné sont-elles remboursées ?": "e19f17255a06",
-   "Puis-je me faire opérer dans un autre pays et être remboursé ?": "1d8692051e0d"
+   "Puis-je me faire opérer dans un autre pays et être remboursé ?": "1d8692051e0d",
+   "J'ai reçu une facture après l'hôpital, est-ce normal ?": "95ed3a107e85"
   },
   "banque": {
    "corps": "018bb76126ed",
@@ -310,7 +312,8 @@
    "Ma facture d'eau est trop élevée, que faire ?": "2e5bf869a873",
    "Il y a un dégât des eaux chez moi, que faire ?": "b203cc9f27a6",
    "Dois-je repeindre l'appartement avant de partir ?": "95bdfa429a3d",
-   "Ma facture d'électricité est trop élevée, que faire ?": "701d88068e3e"
+   "Ma facture d'électricité est trop élevée, que faire ?": "701d88068e3e",
+   "À quelle distance du voisin planter une haie ou un arbre ?": "9843897cbd07"
   },
   "violences": {
    "corps": "c91e3299a1fd",
@@ -329,7 +332,8 @@
    "Qu'est-ce qu'une convention collective, et comment savoir si j'en ai une ?": "f23d3e082a8d",
    "Puis-je prendre un congé sans solde ?": "58b5971b894a",
    "Puis-je avoir un congé pour suivre une formation ?": "99e5fe1d2241",
-   "Je tombe malade pendant mes congés, est-ce que je perds mes jours ?": "407b142cfc13"
+   "Je tombe malade pendant mes congés, est-ce que je perds mes jours ?": "407b142cfc13",
+   "Mon patron peut-il me faire travailler un jour férié ?": "b623ac92dffe"
   },
   "conge_parental": {
    "corps": "840e32dcb4bc",
@@ -529,7 +533,8 @@
    "Comment faire un testament ?": "ac059e4bb53c",
    "Une donation, combien ça coûte et qui s'en occupe ?": "f0ebe9d35389",
    "Combien coûte une donation de sa maison à ses enfants ?": "61a2a7243fa6",
-   "Mon conjoint est décédé, ai-je droit à une pension ?": "9b5a1a7bb5cd"
+   "Mon conjoint est décédé, ai-je droit à une pension ?": "9b5a1a7bb5cd",
+   "Puis-je refuser un héritage, par exemple s'il y a des dettes ?": "28b692fcb6c8"
   },
   "handicap": {
    "corps": "b4e74b802751",
@@ -633,7 +638,8 @@
    "Mon chien ou mon chat vient d'un pays hors de l'Union européenne, que faut-il ?": "dc10805ad315",
    "J'ai trouvé ou perdu un chat ou un chien, que faire ?": "77b3e564a752",
    "Mon chien doit-il être tenu en laisse au Luxembourg ?": "8093ab45174f",
-   "Combien coûte la taxe sur les chiens ?": "2803e3b10731"
+   "Combien coûte la taxe sur les chiens ?": "2803e3b10731",
+   "Un chien a mordu quelqu'un, que faire ?": "dced21dbb482"
   },
   "dechets": {
    "corps": "07744034348e",
@@ -642,7 +648,8 @@
    "Que faire des vieux médicaments ?": "685bb84d0609",
    "Que faire de mon sapin de Noël après les fêtes ?": "b89f3c780f34",
    "Comment fonctionne le tri des déchets ?": "6d8074ea284e",
-   "Quel jour passe le camion des poubelles ?": "75ef043e5996"
+   "Quel jour passe le camion des poubelles ?": "75ef043e5996",
+   "Où jeter une vieille télé, un frigo ou un petit appareil électrique ?": "f00f34ac3717"
   },
   "choisir_commune": {
    "corps": "681b8f746416",
@@ -828,7 +835,8 @@
    "Je travaille sans contrat écrit, est-ce que j'ai des droits ?": "8fa8dd55a6d7",
    "Un patron me demande un essai gratuit avant de m'embaucher, est-ce légal ?": "1c529fc55238",
    "On me renvoie pendant ma période d'essai, quels sont mes droits ?": "20c0a9da714c",
-   "La prime de Noël ou le 13e mois est-il obligatoire ?": "eb773e4c6b12"
+   "La prime de Noël ou le 13e mois est-il obligatoire ?": "eb773e4c6b12",
+   "Puis-je refuser les heures supplémentaires ?": "43c852be41fa"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -926,7 +934,8 @@
    "J'ai du diabète, le lecteur et les capteurs sont-ils remboursés ?": "10d8e5e7d549",
    "Un appareil auditif est-il remboursé ?": "230d87616a23",
    "Les séances de kiné sont-elles remboursées ?": "e19f17255a06",
-   "Puis-je me faire opérer dans un autre pays et être remboursé ?": "1d8692051e0d"
+   "Puis-je me faire opérer dans un autre pays et être remboursé ?": "1d8692051e0d",
+   "J'ai reçu une facture après l'hôpital, est-ce normal ?": "95ed3a107e85"
   },
   "banque": {
    "corps": "018bb76126ed",
@@ -990,7 +999,8 @@
    "Ma facture d'eau est trop élevée, que faire ?": "2e5bf869a873",
    "Il y a un dégât des eaux chez moi, que faire ?": "b203cc9f27a6",
    "Dois-je repeindre l'appartement avant de partir ?": "95bdfa429a3d",
-   "Ma facture d'électricité est trop élevée, que faire ?": "701d88068e3e"
+   "Ma facture d'électricité est trop élevée, que faire ?": "701d88068e3e",
+   "À quelle distance du voisin planter une haie ou un arbre ?": "9843897cbd07"
   },
   "violences": {
    "corps": "c91e3299a1fd",
@@ -1009,7 +1019,8 @@
    "Qu'est-ce qu'une convention collective, et comment savoir si j'en ai une ?": "f23d3e082a8d",
    "Puis-je prendre un congé sans solde ?": "58b5971b894a",
    "Puis-je avoir un congé pour suivre une formation ?": "99e5fe1d2241",
-   "Je tombe malade pendant mes congés, est-ce que je perds mes jours ?": "407b142cfc13"
+   "Je tombe malade pendant mes congés, est-ce que je perds mes jours ?": "407b142cfc13",
+   "Mon patron peut-il me faire travailler un jour férié ?": "b623ac92dffe"
   },
   "conge_parental": {
    "corps": "840e32dcb4bc",
@@ -1209,7 +1220,8 @@
    "Comment faire un testament ?": "ac059e4bb53c",
    "Une donation, combien ça coûte et qui s'en occupe ?": "f0ebe9d35389",
    "Combien coûte une donation de sa maison à ses enfants ?": "61a2a7243fa6",
-   "Mon conjoint est décédé, ai-je droit à une pension ?": "9b5a1a7bb5cd"
+   "Mon conjoint est décédé, ai-je droit à une pension ?": "9b5a1a7bb5cd",
+   "Puis-je refuser un héritage, par exemple s'il y a des dettes ?": "28b692fcb6c8"
   },
   "handicap": {
    "corps": "b4e74b802751",
@@ -1313,7 +1325,8 @@
    "Mon chien ou mon chat vient d'un pays hors de l'Union européenne, que faut-il ?": "dc10805ad315",
    "J'ai trouvé ou perdu un chat ou un chien, que faire ?": "77b3e564a752",
    "Mon chien doit-il être tenu en laisse au Luxembourg ?": "8093ab45174f",
-   "Combien coûte la taxe sur les chiens ?": "2803e3b10731"
+   "Combien coûte la taxe sur les chiens ?": "2803e3b10731",
+   "Un chien a mordu quelqu'un, que faire ?": "dced21dbb482"
   },
   "dechets": {
    "corps": "07744034348e",
@@ -1322,7 +1335,8 @@
    "Que faire des vieux médicaments ?": "685bb84d0609",
    "Que faire de mon sapin de Noël après les fêtes ?": "b89f3c780f34",
    "Comment fonctionne le tri des déchets ?": "6d8074ea284e",
-   "Quel jour passe le camion des poubelles ?": "75ef043e5996"
+   "Quel jour passe le camion des poubelles ?": "75ef043e5996",
+   "Où jeter une vieille télé, un frigo ou un petit appareil électrique ?": "f00f34ac3717"
   },
   "choisir_commune": {
    "corps": "681b8f746416",
@@ -1508,7 +1522,8 @@
    "Je travaille sans contrat écrit, est-ce que j'ai des droits ?": "8fa8dd55a6d7",
    "Un patron me demande un essai gratuit avant de m'embaucher, est-ce légal ?": "1c529fc55238",
    "On me renvoie pendant ma période d'essai, quels sont mes droits ?": "20c0a9da714c",
-   "La prime de Noël ou le 13e mois est-il obligatoire ?": "eb773e4c6b12"
+   "La prime de Noël ou le 13e mois est-il obligatoire ?": "eb773e4c6b12",
+   "Puis-je refuser les heures supplémentaires ?": "43c852be41fa"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -1606,7 +1621,8 @@
    "J'ai du diabète, le lecteur et les capteurs sont-ils remboursés ?": "10d8e5e7d549",
    "Un appareil auditif est-il remboursé ?": "230d87616a23",
    "Les séances de kiné sont-elles remboursées ?": "e19f17255a06",
-   "Puis-je me faire opérer dans un autre pays et être remboursé ?": "1d8692051e0d"
+   "Puis-je me faire opérer dans un autre pays et être remboursé ?": "1d8692051e0d",
+   "J'ai reçu une facture après l'hôpital, est-ce normal ?": "95ed3a107e85"
   },
   "banque": {
    "corps": "018bb76126ed",
@@ -1670,7 +1686,8 @@
    "Ma facture d'eau est trop élevée, que faire ?": "2e5bf869a873",
    "Il y a un dégât des eaux chez moi, que faire ?": "b203cc9f27a6",
    "Dois-je repeindre l'appartement avant de partir ?": "95bdfa429a3d",
-   "Ma facture d'électricité est trop élevée, que faire ?": "701d88068e3e"
+   "Ma facture d'électricité est trop élevée, que faire ?": "701d88068e3e",
+   "À quelle distance du voisin planter une haie ou un arbre ?": "9843897cbd07"
   },
   "violences": {
    "corps": "c91e3299a1fd",
@@ -1689,7 +1706,8 @@
    "Qu'est-ce qu'une convention collective, et comment savoir si j'en ai une ?": "f23d3e082a8d",
    "Puis-je prendre un congé sans solde ?": "58b5971b894a",
    "Puis-je avoir un congé pour suivre une formation ?": "99e5fe1d2241",
-   "Je tombe malade pendant mes congés, est-ce que je perds mes jours ?": "407b142cfc13"
+   "Je tombe malade pendant mes congés, est-ce que je perds mes jours ?": "407b142cfc13",
+   "Mon patron peut-il me faire travailler un jour férié ?": "b623ac92dffe"
   },
   "conge_parental": {
    "corps": "840e32dcb4bc",
@@ -1889,7 +1907,8 @@
    "Comment faire un testament ?": "ac059e4bb53c",
    "Une donation, combien ça coûte et qui s'en occupe ?": "f0ebe9d35389",
    "Combien coûte une donation de sa maison à ses enfants ?": "61a2a7243fa6",
-   "Mon conjoint est décédé, ai-je droit à une pension ?": "9b5a1a7bb5cd"
+   "Mon conjoint est décédé, ai-je droit à une pension ?": "9b5a1a7bb5cd",
+   "Puis-je refuser un héritage, par exemple s'il y a des dettes ?": "28b692fcb6c8"
   },
   "handicap": {
    "corps": "b4e74b802751",
@@ -1993,7 +2012,8 @@
    "Mon chien ou mon chat vient d'un pays hors de l'Union européenne, que faut-il ?": "dc10805ad315",
    "J'ai trouvé ou perdu un chat ou un chien, que faire ?": "77b3e564a752",
    "Mon chien doit-il être tenu en laisse au Luxembourg ?": "8093ab45174f",
-   "Combien coûte la taxe sur les chiens ?": "2803e3b10731"
+   "Combien coûte la taxe sur les chiens ?": "2803e3b10731",
+   "Un chien a mordu quelqu'un, que faire ?": "dced21dbb482"
   },
   "dechets": {
    "corps": "07744034348e",
@@ -2002,7 +2022,8 @@
    "Que faire des vieux médicaments ?": "685bb84d0609",
    "Que faire de mon sapin de Noël après les fêtes ?": "b89f3c780f34",
    "Comment fonctionne le tri des déchets ?": "6d8074ea284e",
-   "Quel jour passe le camion des poubelles ?": "75ef043e5996"
+   "Quel jour passe le camion des poubelles ?": "75ef043e5996",
+   "Où jeter une vieille télé, un frigo ou un petit appareil électrique ?": "f00f34ac3717"
   },
   "choisir_commune": {
    "corps": "681b8f746416",
@@ -2157,7 +2178,8 @@
    "Je travaille sans contrat écrit, est-ce que j'ai des droits ?": "8fa8dd55a6d7",
    "Un patron me demande un essai gratuit avant de m'embaucher, est-ce légal ?": "1c529fc55238",
    "On me renvoie pendant ma période d'essai, quels sont mes droits ?": "20c0a9da714c",
-   "La prime de Noël ou le 13e mois est-il obligatoire ?": "eb773e4c6b12"
+   "La prime de Noël ou le 13e mois est-il obligatoire ?": "eb773e4c6b12",
+   "Puis-je refuser les heures supplémentaires ?": "43c852be41fa"
   },
   "chomage": {
    "corps": "4db5e95c91fe",
@@ -2285,7 +2307,8 @@
    "Qu'est-ce qu'une convention collective, et comment savoir si j'en ai une ?": "f23d3e082a8d",
    "Puis-je prendre un congé sans solde ?": "58b5971b894a",
    "Puis-je avoir un congé pour suivre une formation ?": "99e5fe1d2241",
-   "Je tombe malade pendant mes congés, est-ce que je perds mes jours ?": "407b142cfc13"
+   "Je tombe malade pendant mes congés, est-ce que je perds mes jours ?": "407b142cfc13",
+   "Mon patron peut-il me faire travailler un jour férié ?": "b623ac92dffe"
   },
   "titre_sejour": {
    "corps": "a9d4ecab39a8",
@@ -2464,7 +2487,8 @@
    "Ma facture d'eau est trop élevée, que faire ?": "2e5bf869a873",
    "Il y a un dégât des eaux chez moi, que faire ?": "b203cc9f27a6",
    "Dois-je repeindre l'appartement avant de partir ?": "95bdfa429a3d",
-   "Ma facture d'électricité est trop élevée, que faire ?": "701d88068e3e"
+   "Ma facture d'électricité est trop élevée, que faire ?": "701d88068e3e",
+   "À quelle distance du voisin planter une haie ou un arbre ?": "9843897cbd07"
   },
   "emploi": {
    "corps": "8a7fa8a01ee4",
@@ -2509,7 +2533,8 @@
    "J'ai du diabète, le lecteur et les capteurs sont-ils remboursés ?": "10d8e5e7d549",
    "Un appareil auditif est-il remboursé ?": "230d87616a23",
    "Les séances de kiné sont-elles remboursées ?": "e19f17255a06",
-   "Puis-je me faire opérer dans un autre pays et être remboursé ?": "1d8692051e0d"
+   "Puis-je me faire opérer dans un autre pays et être remboursé ?": "1d8692051e0d",
+   "J'ai reçu une facture après l'hôpital, est-ce normal ?": "95ed3a107e85"
   },
   "achat": {
    "corps": "64be16e8e6a0",
@@ -2593,7 +2618,8 @@
    "Comment faire un testament ?": "ac059e4bb53c",
    "Une donation, combien ça coûte et qui s'en occupe ?": "f0ebe9d35389",
    "Combien coûte une donation de sa maison à ses enfants ?": "61a2a7243fa6",
-   "Mon conjoint est décédé, ai-je droit à une pension ?": "9b5a1a7bb5cd"
+   "Mon conjoint est décédé, ai-je droit à une pension ?": "9b5a1a7bb5cd",
+   "Puis-je refuser un héritage, par exemple s'il y a des dettes ?": "28b692fcb6c8"
   },
   "handicap": {
    "corps": "b4e74b802751",
@@ -2697,7 +2723,8 @@
    "Mon chien ou mon chat vient d'un pays hors de l'Union européenne, que faut-il ?": "dc10805ad315",
    "J'ai trouvé ou perdu un chat ou un chien, que faire ?": "77b3e564a752",
    "Mon chien doit-il être tenu en laisse au Luxembourg ?": "8093ab45174f",
-   "Combien coûte la taxe sur les chiens ?": "2803e3b10731"
+   "Combien coûte la taxe sur les chiens ?": "2803e3b10731",
+   "Un chien a mordu quelqu'un, que faire ?": "dced21dbb482"
   },
   "dechets": {
    "corps": "07744034348e",
@@ -2706,7 +2733,8 @@
    "Que faire des vieux médicaments ?": "685bb84d0609",
    "Que faire de mon sapin de Noël après les fêtes ?": "b89f3c780f34",
    "Comment fonctionne le tri des déchets ?": "6d8074ea284e",
-   "Quel jour passe le camion des poubelles ?": "75ef043e5996"
+   "Quel jour passe le camion des poubelles ?": "75ef043e5996",
+   "Où jeter une vieille télé, un frigo ou un petit appareil électrique ?": "f00f34ac3717"
   },
   "lire_adresse": {
    "corps": "932a0c40dbf2",

@@ -5,6 +5,9 @@
 "use strict";
 module.exports = {
   en: {
+    "I received a bill after a hospital visit: is that normal?": ["I got a bill from the hospital"],
+    "A dog has bitten someone: what should I do?": ["my dog bit someone", "dog bite, bitten by a dog"],
+    "Can my boss make me work on a public holiday?": ["do I have to work on 1 May", "working at Christmas or on a bank holiday pay"],
     "My child is struggling at school, who can help?": ["tutoring", "help with homework"],
     "Is the tap water safe to drink in Luxembourg?": ["tap water"],
     "When should I renew my residence permit?": ["my visa expires soon"],
@@ -119,6 +122,7 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "O patrão pode obrigar-me a trabalhar num feriado?": ["trabalhar no feriado quanto pagam", "trabalhar no Natal ou no 1 de maio"],
     "O meu filho tem dificuldades na escola, quem pode ajudar?": ["explicações de matemática"],
     "A renda é demasiado pesada. O Estado pode ajudar?": ["ajuda para pagar a renda"],
     "Em que dia passa o camião do lixo?": ["dias de recolha do lixo"],
@@ -452,6 +456,8 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido"]
   },
   es: {
+    "¿Puede mi jefe hacerme trabajar en un día festivo?": ["trabajar en Navidad o el 1 de mayo"],
+    "¿Puedo negarme a hacer horas extra?": ["me obligan a hacer horas extra"],
     "A mi hijo le cuesta el colegio, ¿quién puede ayudarle?": ["clases particulares", "ayuda con los deberes"],
     "El alquiler es demasiado caro. ¿Puede ayudarme el Estado?": ["ayuda para el alquiler"],
     "¿Qué día pasa el camión de la basura?": ["recogida de basura días"],
