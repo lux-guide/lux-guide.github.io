@@ -101,6 +101,7 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "Quanto custa um excesso de velocidade no Luxemburgo?": ["multa por excesso de velocidade", "radar apanhou-me quanto pago"],
     "Fico doente durante as férias, perco os dias?": ["fiquei doente nas férias"],
     "Quando estão abertas as lojas no Luxemburgo?": ["lojas abertas ao domingo", "supermercado aberto no feriado"],
     "As minhas despesas de condomínio subiram muito, posso contestá-las?": ["as despesas do condomínio duplicaram", "despesas de condomínio demasiado altas"],
@@ -196,6 +197,8 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche"]
   },
   de: {
+    "Meine Krankschreibung endet und es geht mir nicht besser, was tun?": ["Krankschreibung verlängern"],
+    "Der Mietvertrag läuft auf meinen Ex, der ausgezogen ist, darf ich bleiben?": ["Mietvertrag auf den Namen meines Ex", "mein Ex ist ausgezogen und steht im Mietvertrag"],
     "Ich werde im Urlaub krank, verliere ich die Tage?": ["krank im Urlaub", "im Urlaub krank geworden"],
     "Wann haben die Geschäfte in Luxemburg geöffnet?": ["Supermarkt am Sonntag offen", "Läden an Silvester offen"],
     "Wird der Krankenwagen erstattet?": ["was kostet der Krankenwagen", "Preis Krankenwagen Rettungswagen", "Rechnung Krankenwagen"],
@@ -303,6 +306,7 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "La mia malattia finisce e non sto meglio, che fare?": ["prolungare la malattia"],
     "Quando sono aperti i negozi in Lussemburgo?": ["negozi aperti la domenica", "supermercato aperto a Capodanno"],
     "Le mie spese condominiali sono aumentate molto, posso contestarle?": ["spese condominiali troppo alte"],
     "Il datore di lavoro deve aumentarmi lo stipendio?": ["voglio un aumento di stipendio", "chiedere un aumento"],
@@ -395,6 +399,8 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido"]
   },
   es: {
+    "Mi ex quiere mudarse con los niños, ¿tiene derecho?": ["mi ex quiere llevarse a los niños", "mi ex se lleva a mis hijos a otro país"],
+    "Mi baja médica termina y no estoy mejor, ¿qué hago?": ["prolongar la baja médica"],
     "Me pongo enfermo durante las vacaciones, ¿pierdo los días?": ["me puse enfermo en vacaciones"],
     "¿Puedo tirar fuegos artificiales o petardos en Año Nuevo?": ["petardos en nochevieja"],
     "¿Cuándo abren las tiendas en Luxemburgo?": ["tiendas abiertas el domingo", "supermercado abierto en festivo"],

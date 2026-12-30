@@ -8,6 +8,7 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "the lease is in my ex's name": "bail", "how much is a speeding ticket": "permis", "my sick leave is over but I'm still ill": "maladie", "water leak from my neighbour": "probleme_logement",
     "are shops open on 1 January": "sorties", "can I set off fireworks": "sorties", "I got sick during my holiday": "conges",
     "I can't pay my taxes": "declaration_impot", "my service charges doubled": "bail",
     "the commune refuses to register me": "arrivee", "free trial day before hiring": "contrat_travail", "is the ambulance refunded": "sante_pratique",
@@ -56,6 +57,7 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "o contrato está em nome do meu ex": "bail", "multa por excesso de velocidade": "permis", "a minha baixa acabou e ainda estou doente": "maladie", "fuga de água do vizinho": "probleme_logement",
     "lojas abertas ao domingo": "sorties", "fogo de artifício no ano novo": "sorties", "fiquei doente nas férias": "conges",
     "não consigo pagar os impostos": "declaration_impot", "as despesas do condomínio duplicaram": "bail",
     "a comuna recusa a minha inscrição": "arrivee", "dia de teste gratuito": "contrat_travail", "preço da ambulância": "sante_pratique",
@@ -105,6 +107,7 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "Mietvertrag auf den Namen meines Ex": "bail", "geblitzt wie viel kostet das": "permis", "Krankschreibung verlängern": "maladie", "Wasserschaden in der Wohnung": "probleme_logement",
     "Supermarkt am Sonntag offen": "sorties", "Silvester Feuerwerk erlaubt": "sorties", "krank im Urlaub": "conges",
     "ich kann meine Steuern nicht zahlen": "declaration_impot", "Nebenkosten zu hoch": "bail",
     "Gemeinde will mich nicht anmelden": "arrivee", "umsonst probearbeiten": "contrat_travail", "was kostet der Krankenwagen": "sante_pratique",
@@ -154,6 +157,7 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "il contratto d'affitto è a nome del mio ex": "bail", "multa per eccesso di velocità": "permis", "prolungare la malattia": "maladie", "perdita d'acqua dal vicino": "probleme_logement",
     "negozi aperti la domenica": "sorties", "fuochi d'artificio a capodanno": "sorties", "mi sono ammalato in ferie": "conges",
     "non riesco a pagare le tasse": "declaration_impot", "spese condominiali troppo alte": "bail",
     "il comune rifiuta la mia iscrizione": "arrivee", "giorno di prova gratis al lavoro": "contrat_travail", "quanto costa l'ambulanza": "sante_pratique",
@@ -203,6 +207,7 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "el contrato está a nombre de mi ex": "bail", "multa por exceso de velocidad": "permis", "prolongar la baja médica": "maladie", "fuga de agua del vecino": "probleme_logement",
     "tiendas abiertas el domingo": "sorties", "petardos en nochevieja": "sorties", "me puse enfermo en vacaciones": "conges",
     "no puedo pagar los impuestos": "declaration_impot", "gastos de comunidad muy altos": "bail",
     "el municipio no quiere inscribirme": "arrivee", "día de prueba gratis en el trabajo": "contrat_travail", "cuánto cuesta la ambulancia": "sante_pratique",
