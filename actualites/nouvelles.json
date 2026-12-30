@@ -15,6 +15,19 @@
   "fiche": "changements_2027"
  },
  {
+  "id": "walletz",
+  "date": "2026-12-29",
+  "theme": "Services publics",
+  "etat": "En projet",
+  "titre": "Walletz : une carte d'identité dans le téléphone, mais pas encore",
+  "resume": "L'État prépare une application de portefeuille numérique, Walletz. Elle servira à se connecter à MyGuichet, puis à garder la carte d'identité et le permis en version numérique.",
+  "change": "Rien à faire pour l'instant : l'application sortira une fois la loi votée. Gardez votre LuxTrust et vos papiers.",
+  "source": [
+   "Guichet.lu, 29 décembre 2026",
+   "https://guichet.public.lu/fr/citoyens/actualites/2026/decembre/29-walletz.html"
+  ]
+ },
+ {
   "id": "guichet-pommerloch-2026-12",
   "date": "2026-12-28",
   "fin": "2026-12-31",

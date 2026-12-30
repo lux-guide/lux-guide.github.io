@@ -158,7 +158,7 @@
       savoir: "C'est le notaire qui fait la demande à la signature de l'acte. Le logement doit être occupé dans les deux ans, quatre pour un terrain ou un logement en construction, pendant au moins deux ans d'affilée.",
       sources: [
         { t: "Legilux, loi du 18 décembre 2026, Bëllegen Akt (page lue le 24 décembre 2026)", u: "https://legilux.public.lu/eli/etat/leg/loi/2026/12/18/a676/jo" },
-        { t: "Guichet.lu, crédit d'impôt sur les actes notariés (page lue le 24 décembre 2026)", u: "https://guichet.public.lu/fr/citoyens/aides/logement-construction/aides-indirectes/credit-impot-actes-notaries.html" },
+        { t: "Guichet.lu, crédit d'impôt sur les actes notariés (page lue le 30 décembre 2026)", u: "https://guichet.public.lu/fr/citoyens/aides/logement-construction/aides-indirectes/credit-impot-actes-notaries.html" },
         { t: "Gouvernement luxembourgeois, nouvelles modalités des avantages fiscaux en matière de logement, 2 juin 2025", u: "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2025/06-juin/02-roth-avantages-fiscaux.html" },
         { t: "Gouvernement luxembourgeois, Bëllegen Akt porté à 45 000 euros, 17 décembre 2026 (page lue le 24 décembre 2026)", u: "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/17-roth-bellegen-akt.html" },
         { t: "Chambre des députés, séance du 17 décembre 2026, Bëllegen Akt (page lue le 24 décembre 2026)", u: "https://www.chd.lu/fr/seance-publique-17-decembre-2026-Bellegen-Akt" }
