@@ -5,6 +5,9 @@
 "use strict";
 module.exports = {
   en: {
+    "Someone is following or harassing me, by phone or online, what should I do?": ["someone keeps calling me"],
+    "My child or a relative is missing, what should I do?": ["my son is missing"],
+    "My child swallowed something dangerous, what should I do?": ["my baby drank bleach"],
     "There is a fire or a smell of gas, what should I do?": ["my kitchen is on fire"],
     "What should I check when buying a used car in Luxembourg?": ["buying a second hand car"],
     "I am being let go during my trial period, what are my rights?": ["fired during probation"],
@@ -106,6 +109,8 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "As sessões de fisioterapia são reembolsadas?": ["fisioterapeuta reembolso"],
+    "O meu filho engoliu um produto perigoso, o que fazer?": ["o bebé bebeu lixívia"],
     "Há fogo ou cheira a gás, o que fazer?": ["há fogo na cozinha"],
     "Quanto custa um excesso de velocidade no Luxemburgo?": ["multa por excesso de velocidade", "radar apanhou-me quanto pago"],
     "Fico doente durante as férias, perco os dias?": ["fiquei doente nas férias"],
@@ -203,6 +208,9 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche"]
   },
   de: {
+    "Jemand verfolgt oder belästigt mich, am Telefon oder im Internet, was tun?": ["ich werde gestalkt"],
+    "Mein Kind oder ein Angehöriger ist verschwunden, was tun?": ["mein Sohn ist verschwunden"],
+    "Mein Kind hat etwas Giftiges verschluckt, was tun?": ["Kind hat Putzmittel getrunken"],
     "Es brennt oder riecht nach Gas, was tun?": ["es brennt in der Küche"],
     "Was muss ich beim Kauf eines Gebrauchtwagens in Luxemburg prüfen?": ["Gebrauchtwagen kaufen"],
     "Bei mir wurde eingebrochen, was tun?": ["Einbruch in meiner Wohnung"],
@@ -315,6 +323,7 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Mio figlio ha ingerito un prodotto pericoloso, che fare?": ["il bambino ha bevuto candeggina"],
     "C'è un incendio o odore di gas, che fare?": ["incendio in cucina"],
     "Mi hanno svaligiato la casa, che fare?": ["ladri in casa mia"],
     "Per quanto tempo devo conservare i documenti?": ["quanto tempo conservare le bollette"],
@@ -411,6 +420,8 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido"]
   },
   es: {
+    "¿Se reembolsan las sesiones de fisioterapia?": ["fisioterapeuta reembolso"],
+    "Mi hijo se ha tragado un producto peligroso, ¿qué hago?": ["mi hijo bebió lejía"],
     "Hay fuego o huele a gas, ¿qué hago?": ["fuego en la cocina"],
     "¿Qué comprobar al comprar un coche usado en Luxemburgo?": ["comprar coche usado"],
     "Me han agredido en la calle, ¿qué hago?": ["me agredieron en la calle"],
