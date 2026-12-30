@@ -8,6 +8,7 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "where do I throw away an old mattress": "dechets", "get rid of an old mattress": "dechets", "how do I change doctor": "sante_pratique", "I want to change my family doctor": "sante_pratique", "I want to work part time": "contrat_travail", "can I work on a student visa": "etudes", "can I rent my flat on airbnb": "achat", "I'm pregnant when do I tell my boss": "conge_parental", "my rent went up a lot": "bail", "I need a dentist": "assurance_sante",
     "CNS won't reimburse me": "assurance_sante", "health insurance refused my claim": "assurance_sante", "I want to work as a childminder": "garde", "how much can I earn on top of my pension": "pension",
     "heating is broken": "probleme_logement", "the heating does not work": "probleme_logement", "resident parking permit": "dechets", "I want to start a business": "independant",
     "my son is sick and I have to work": "maladie", "my daughter is ill can I miss work": "maladie", "can I get money back from the doctor": "assurance_sante", "how do I get refunded for the doctor": "assurance_sante", "my contract ends next month": "contrat_travail", "cheap place to live near luxembourg city": "choisir_commune", "where is rent cheaper": "choisir_commune", "how many holidays do I have": "conges",
@@ -77,6 +78,7 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "onde deitar um colchão velho": "dechets", "quero mudar de médico": "sante_pratique", "posso trabalhar com visto de estudante": "etudes", "posso alugar a minha casa no airbnb": "achat", "a minha mãe idosa não pode viver sozinha": "handicap", "a renda subiu muito": "bail",
     "a CNS não me reembolsa": "assurance_sante", "quero trabalhar como ama": "garde", "quanto posso ganhar além da reforma": "pension",
     "o aquecimento está avariado": "probleme_logement", "fuga de água em casa": "probleme_logement", "cartão de estacionamento para residentes": "dechets", "abrir uma empresa": "independant",
     "reembolso de uma consulta médica": "assurance_sante", "o meu contrato acaba no próximo mês": "contrat_travail", "onde é mais barato viver": "choisir_commune", "onde são as rendas mais baixas": "choisir_commune", "quantas férias tenho": "conges",
@@ -147,6 +149,7 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "wohin mit einer alten Matratze": "dechets", "ich will den Hausarzt wechseln": "sante_pratique", "ich will Teilzeit arbeiten": "contrat_travail", "darf ich mit Studentenvisum arbeiten": "etudes", "darf ich meine Wohnung auf Airbnb vermieten": "achat", "ich bin schwanger wann sage ich es dem Chef": "conge_parental", "meine Miete wurde stark erhöht": "bail", "mein Lohn kommt zu spät": "contrat_travail", "ich brauche einen Zahnarzt": "assurance_sante",
     "Krankenkasse zahlt nicht": "assurance_sante", "ich möchte als Tagesmutter arbeiten": "garde", "wie viel darf ich neben der Rente verdienen": "pension",
     "Heizung kaputt": "probleme_logement", "Heizung geht nicht": "probleme_logement", "Flug annulliert": "reclamation", "Flug verspätet": "reclamation", "Parkausweis": "dechets", "Anwohnerparken": "dechets", "Kindergeld Höhe": "allocations", "wie hoch ist das Kindergeld": "allocations",
     "mein Kind ist krank und ich muss arbeiten": "maladie", "Kind krank zu Hause bleiben": "maladie", "Geld zurück vom Arztbesuch": "assurance_sante", "mein Vertrag läuft nächsten Monat aus": "contrat_travail", "wo ist es günstiger zu wohnen": "choisir_commune", "wo sind die Mieten niedriger": "choisir_commune", "wie viel Urlaub habe ich": "conges",
@@ -217,6 +220,7 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "dove butto un vecchio materasso": "dechets", "voglio cambiare medico": "sante_pratique", "voglio lavorare part time": "contrat_travail", "posso lavorare con il visto da studente": "etudes", "posso affittare casa su airbnb": "achat", "sono incinta quando lo dico al capo": "conge_parental", "l'affitto è aumentato troppo": "bail", "il mio stipendio è in ritardo": "contrat_travail", "comprare casa senza anticipo": "achat", "come registro il cane": "animaux", "mi serve un dentista": "assurance_sante",
     "la CNS non mi rimborsa": "assurance_sante", "voglio lavorare come babysitter a casa mia": "garde", "quanto posso guadagnare oltre alla pensione": "pension",
     "il riscaldamento non funziona": "probleme_logement", "caldaia rotta": "probleme_logement", "parcheggio residenti": "dechets", "aprire un'azienda": "independant", "aprire un'attività": "independant",
     "rimborso della visita medica": "assurance_sante", "il mio contratto finisce il mese prossimo": "contrat_travail", "dove costa meno vivere": "choisir_commune", "dove gli affitti costano meno": "choisir_commune", "quante ferie ho": "conges", "mi hanno rubato la bici": "assurance_habitation",
@@ -287,6 +291,7 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "dónde tiro un colchón viejo": "dechets", "quiero cambiar de médico": "sante_pratique", "quiero trabajar a tiempo parcial": "contrat_travail", "puedo trabajar con visado de estudiante": "etudes", "puedo alquilar mi piso en airbnb": "achat", "estoy embarazada cuándo se lo digo al jefe": "conge_parental", "me han subido mucho el alquiler": "bail", "comprar casa sin entrada": "achat", "necesito un dentista": "assurance_sante",
     "la CNS no me reembolsa": "assurance_sante", "quiero trabajar cuidando niños en casa": "garde", "cuánto puedo ganar además de la pensión": "pension",
     "la calefacción no funciona": "probleme_logement", "caldera averiada": "probleme_logement", "aparcamiento para residentes": "dechets", "abrir una empresa": "independant", "montar un negocio": "independant",
     "reembolso de la consulta médica": "assurance_sante", "mi contrato termina el mes que viene": "contrat_travail", "dónde es más barato vivir": "choisir_commune", "dónde son más baratos los alquileres": "choisir_commune", "cuántas vacaciones tengo": "conges",
