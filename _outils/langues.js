@@ -10,7 +10,18 @@
 var PETIT = { fr: "Français", en: "English", pt: "Português", de: "Deutsch", it: "Italiano", es: "Español" };
 module.exports = {
   NOMS: PETIT,
+  // Le menu des pages traduites, dans l'ordre du menu français (app/entete.js). « Aide » y remplace
+  // « S'informer » : la loi, les nouvelles et les données n'existent qu'en français.
+  MENU: [
+    ["demarches", "arrivee", "titre_sejour", "matricule", "papiers", "vehicule", "permis", "outil:lettres", "outil:echeances"],
+    ["travail", "emploi", "outil:salaire", "contrat_travail", "conges", "outil:frontaliers", "chomage"],
+    ["argent", "banque", "impots_classes", "declaration_impot", "deductions", "allocations", "outil:epargne", "outil:vie"],
+    ["logement", "choisir_commune", "outil:communes", "recherche_logement", "bail", "outil:loyer", "demenager", "achat"],
+    ["vivre", "ecole", "garde", "transport", "sante_pratique", "langues", "sorties"],
+    ["aide", "outil:questions", "coup_dur", "probleme_logement", "probleme_travail", "violences", "deces"]
+  ],
   en: {
+    familles: ["Paperwork", "Work", "Money", "Housing", "Daily life", "Help"],
     locale: "en_GB", marque: ["Living", "in Luxembourg"], toutes: "All guides", accueilAria: "Living in Luxembourg, all guides in English", menu: "Main", choix: "Language", fil: "Breadcrumb",
     mois: ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"], date: function (j, m, a) { return j + " " + m + " " + a; }, lue: "read on",
     demande: ["Ask your question", "For example: how do I register my car?", "Ask"],
@@ -26,6 +37,7 @@ module.exports = {
     liens: [["Gross to net salary", "Monthly take-home pay from €3,000 to €12,000 gross, by tax class"], ["Rents and travel times", "All one hundred communes in one table you can sort"], ["Find my commune", "Your budget, your workplace, what matters to you: the communes ranked"], ["Maps", "Rents, prices, schools and population, commune by commune"]]
   },
   pt: {
+    familles: ["Documentos", "Trabalho", "Dinheiro", "Habitação", "Dia a dia", "Ajuda"],
     locale: "pt_PT", marque: ["Viver", "no Luxemburgo"], toutes: "Todos os guias", accueilAria: "Viver no Luxemburgo, todos os guias em português", menu: "Principal", choix: "Idioma", fil: "Localização",
     mois: ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"], date: function (j, m, a) { return j + " de " + m + " de " + a; }, lue: "lida em",
     demande: ["Faça a sua pergunta", "Por exemplo: como matriculo o meu carro?", "Perguntar"],
@@ -41,6 +53,7 @@ module.exports = {
     liens: [["Do salário bruto ao líquido", "O que recebe por mês, de 3 000 a 12 000 € brutos, por classe de imposto"], ["Rendas e tempos de viagem", "As cem comunas num quadro que pode ordenar"], ["Encontrar a minha comuna", "O seu orçamento, o seu trabalho, o que conta para si: as comunas classificadas"], ["Mapas", "Rendas, preços, escolas e população, comuna a comuna"]]
   },
   de: {
+    familles: ["Behörden", "Arbeit", "Geld", "Wohnen", "Alltag", "Hilfe"],
     locale: "de_DE", marque: ["Leben", "in Luxemburg"], toutes: "Alle Ratgeber", accueilAria: "Leben in Luxemburg, alle Ratgeber auf Deutsch", menu: "Hauptmenü", choix: "Sprache", fil: "Brotkrümelnavigation",
     mois: ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"], date: function (j, m, a) { return j + ". " + m + " " + a; }, lue: "gelesen am",
     demande: ["Stellen Sie Ihre Frage", "Zum Beispiel: Wie melde ich mein Auto an?", "Fragen"],
@@ -56,6 +69,7 @@ module.exports = {
     liens: [["Vom Brutto zum Netto", "Was monatlich bleibt, von 3.000 bis 12.000 € brutto, nach Steuerklasse"], ["Mieten und Fahrzeiten", "Alle hundert Gemeinden in einer sortierbaren Tabelle"], ["Meine Gemeinde finden", "Ihr Budget, Ihr Arbeitsort, was Ihnen wichtig ist: die Gemeinden als Rangliste"], ["Karten", "Mieten, Preise, Schulen und Bevölkerung, Gemeinde für Gemeinde"]]
   },
   it: {
+    familles: ["Pratiche", "Lavoro", "Soldi", "Casa", "Vita qui", "Aiuto"],
     locale: "it_IT", marque: ["Vivere", "in Lussemburgo"], toutes: "Tutte le guide", accueilAria: "Vivere in Lussemburgo, tutte le guide in italiano", menu: "Principale", choix: "Lingua", fil: "Percorso",
     mois: ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre"], date: function (j, m, a) { return j + " " + m + " " + a; }, lue: "letta il",
     demande: ["Faccia la Sua domanda", "Per esempio: come immatricolo la mia auto?", "Chiedere"],
@@ -71,6 +85,7 @@ module.exports = {
     liens: [["Dal lordo al netto", "Quanto resta al mese, da 3.000 a 12.000 € lordi, per classe d'imposta"], ["Affitti e tempi di viaggio", "I cento comuni in una tabella ordinabile"], ["Trovare il mio comune", "Il budget, il lavoro, ciò che conta per Lei: i comuni in classifica"], ["Mappe", "Affitti, prezzi, scuole e popolazione, comune per comune"]]
   },
   es: {
+    familles: ["Trámites", "Trabajo", "Dinero", "Vivienda", "Vida diaria", "Ayuda"],
     locale: "es_ES", marque: ["Vivir", "en Luxemburgo"], toutes: "Todas las guías", accueilAria: "Vivir en Luxemburgo, todas las guías en español", menu: "Principal", choix: "Idioma", fil: "Ruta",
     mois: ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"], date: function (j, m, a) { return j + " de " + m + " de " + a; }, lue: "leída el",
     demande: ["Haga su pregunta", "Por ejemplo: ¿cómo matriculo mi coche?", "Preguntar"],

@@ -163,6 +163,8 @@ change pour le lecteur), `source` (titre et adresse du texte officiel lu), `fich
 (En projet, Voté, Publié), `fin` pour le dernier jour utile, `une` pour l'accueil (trois lignes). `node _outils/pages.js`
 écrit ensuite la page, le flux RSS et le bloc de l'accueil.
 Une nouvelle marquée `une` se traduit aussi dans `_outils/accueil_langues.js` (titre et résumé, cinq langues) : `pages.js`
+
+Le menu a six familles, rangées par besoin. En français, elles sont dans `app/entete.js` (`FAMILLES`) : une page nouvelle y prend une entrée, et la rubrique ouverte se marque seule d'après l'adresse. Dans les autres langues, elles sont dans `_outils/langues.js` (`MENU`, puis `familles` pour les noms) et `app/menu.js` les anime.
 signale celles qui manquent et refuse un chiffre oublié.
 
 Des journaux, on ne donne que le lien : leur texte leur appartient.

@@ -452,16 +452,30 @@ function pageSources() {
 // Un dessin et non un emoji : Windows affiche les drapeaux emoji en deux lettres.
 // Le nom de la langue reste écrit à côté, le drapeau est donc muet pour un lecteur d'écran.
 function drapeau(l) { return '<img class="drapeau" src="../assets/drapeaux/' + l + '.svg" alt="" width="20" height="15">'; }
+// Les familles du menu, avec les noms des guides et des outils traduits (MENU, langues.js). Une
+// fiche absente d'une langue disparaît de son menu, sans lien mort. ici : la page que l'on lit.
+function famillesTrad(l, ici) {
+  var T = TRAD[l], O = OUTILS_LANGUES[l];
+  return '<div class="en-familles" id="en-familles">' + LG.MENU.map(function (m, i) {
+    var dedans = false, liens = m.slice(1).map(function (c) {
+      var o = c.indexOf("outil:") === 0 && O[c.slice(6)], f = o ? { fichier: o.fichier, titre: c === "outil:questions" ? o.court : o.h1 } : T[c];
+      if (!f) return "";
+      var la = ici === l + "/" + f.fichier + ".html"; if (la) dedans = true;
+      return '<a href="' + f.fichier + '.html"' + (la ? ' aria-current="page"' : "") + ">" + esc(f.titre) + "</a>";
+    }).join("");
+    if (!LG[l].familles[i]) throw new Error(l + " : famille du menu sans nom, " + m[0]);
+    return '<details class="en-f"><summary' + (dedans ? ' class="actif"' : "") + ">" + esc(LG[l].familles[i]) + '<span class="chev" aria-hidden="true"></span></summary><div>' + liens + "</div></details>";
+  }).join("") + "</div>";
+}
 function enteteTrad(l, langues) {
   var L = LG[l];
   return '<header class="top"><div class="top-in"><a class="brand" href="./" aria-label="' + esc(L.accueilAria) + '">' +
   '<span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.6 8.4 13.4 13.4 8.4 15.6 10.6 10.6z" fill="currentColor"/></svg></span>' +
   '<span class="brand-lock"><span class="brand-txt">' + L.marque[0] + '</span> <span class="brand-desc">' + L.marque[1] + "</span></span></a>" +
-  '<nav class="en-nav" aria-label="' + L.menu + '"><a href="./">' + L.toutes + '</a><details class="langues"><summary aria-label="' + L.choix + " : " + LG.NOMS[l] + '">' + drapeau(l) + l.toUpperCase() + "</summary><div>" +
+  '<nav class="en-nav" aria-label="' + L.menu + '"><button type="button" class="en-menu" aria-expanded="false" aria-controls="en-familles" hidden>Menu</button>' + famillesTrad(l, langues && langues[l]) + '<details class="langues"><summary aria-label="' + L.choix + " : " + LG.NOMS[l] + '">' + drapeau(l) + l.toUpperCase() + "</summary><div>" +
   Object.keys(SOMMAIRES).filter(function (x) { return x !== l; }).map(function (x) { return '<a href="../' + (langues[x] || SOMMAIRES[x]) + '" lang="' + x + '" hreflang="' + x + '">' + drapeau(x) + LG.NOMS[x] + "</a>"; }).join("") + "</div></details></nav></div></header>\n" +
   '<script>try{var t=localStorage.getItem("luxguide.theme.v1");if(t==="clair"||t==="sombre")document.documentElement.setAttribute("data-theme",t==="clair"?"light":"dark")}catch(e){}' +
-  // Un clic ailleurs ou Échap referme le menu des langues, comme sur le reste du site.
-  '(function(){var d=document.querySelector(".langues");addEventListener("click",function(e){if(!d.contains(e.target))d.open=false});addEventListener("keydown",function(e){if(e.key==="Escape"&&d.open){d.open=false;d.firstChild.focus()}})})()</script>\n\n';
+  "</script>\n<script src=\"../app/menu.js?v=1\" defer></script>\n\n";
 }
 function piedTrad(l) {
   return '\n<footer class="fp-pied"><p>' + LG[l].pied + '</p>\n<p><a href="./">' + LG[l].piedToutes + '</a> <a href="' + OUTILS_LANGUES[l].questions.fichier + '.html">' + OUTILS_LANGUES[l].questions.court + "</a> " +
