@@ -1,7 +1,9 @@
 # Passage au 1er janvier 2027 (ticket 037) : 80 passages préparés et essayés le 30 décembre 2026, en six langues.
 # Usage : python3 _outils/janvier_2027.py && bash _outils/janvier_2027.sh, puis supprimer les deux fichiers.
 # S'arrête sans rien écrire si un passage a changé entre-temps.
-import re,sys
+import datetime,os,re,sys
+# Avant l'heure, seulement sur une copie : ESSAI=1 python3 _outils/janvier_2027.py
+if datetime.date.today()<datetime.date(2027,1,1) and os.environ.get('ESSAI')!='1': sys.exit("Trop tôt : à lancer à partir du 1er janvier 2027.")
 KB='app/kb.js'; AV='app/avantages.js'; T='_outils/traductions_%s.js'
 E={}
 def e(p,a,b): E.setdefault(p,[]).append((a,b))
