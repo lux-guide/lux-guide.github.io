@@ -335,6 +335,33 @@ Object.keys(BRUTS).forEach(function (l) { Object.keys(BRUTS[l]).forEach(function
   if (L.brutDemande(l, q) === BRUTS[l][q] && (!/3500.*(net|fico)/.test(q) || L.detecter(q) === l)) bons++;
   else console.log(l + " « " + q + " » : brut attendu " + BRUTS[l][q] + ", lu " + L.brutDemande(l, q) + ", langue lue : " + L.detecter(q));
 }); });
+// Un mot tout seul ouvre le guide prévu dans app/langues.js, qui doit exister.
+Object.keys(L.SEULS).forEach(function (l) {
+  var I = L.indexer(l, JSON.parse(fs.readFileSync(path.join(__dirname, "..", l, "guide.json"), "utf8")));
+  Object.keys(L.SEULS[l]).forEach(function (m) {
+    var r = L.chercher(l, I, m); total++;
+    if (r.sure && r.fiche.f === L.SEULS[l][m]) bons++; else console.log(l + " « " + m + " » : " + L.SEULS[l][m] + " n'existe pas.");
+  });
+});
+// Un village ou un quartier : sa commune, son loyer, son trajet. null : la question a un autre sujet.
+require("vm").runInThisContext("window = globalThis;" + fs.readFileSync(path.join(__dirname, "../app/carte_accueil.js"), "utf8"));
+var LIEUX = {
+  en: { "where is Bereldange": "Walferdange", "living in Bonnevoie": "Luxembourg City", "rent in Howald": "Hesperange", "is Esch safe": "Esch-sur-Alzette", "which commune is Belair in": "Luxembourg City", "should I live in Junglinster or Mersch": "Junglinster|Mersch", "living in Luxembourg": null, "school in Bonnevoie": null, "how to get to Findel": null },
+  pt: { "onde fica Bereldange": "Walferdange", "viver em Differdange": "Differdange", "renda em Bonnevoie": "Cidade do Luxemburgo", "escola em Esch": null, "viver no Luxemburgo": null },
+  de: { "wo liegt Bereldange": "Walferdange", "wohnen in Howald": "Hesperange", "wohnen in Strassen": "Strassen", "Miete in Bonnevoie": "Luxemburg-Stadt", "zu welcher Gemeinde gehört Rodange": "Pétange", "Lärm auf den Straßen": null, "Straßen": null },
+  it: { "dove si trova Belval": "Esch-sur-Alzette|Sanem", "vivere a Limpertsberg": "Lussemburgo città", "affitto a Dudelange": "Dudelange", "scuola a Strassen": null },
+  es: { "dónde está Bereldange": "Walferdange", "vivir en Kirchberg": "Ciudad de Luxemburgo", "alquiler en Differdange": "Differdange", "colegio en Mersch": null }
+};
+Object.keys(LIEUX).forEach(function (l) {
+  var I = L.indexer(l, JSON.parse(fs.readFileSync(path.join(__dirname, "..", l, "guide.json"), "utf8")));
+  Object.keys(LIEUX[l]).forEach(function (q) {
+    total++;
+    var r = L.lieu(l, I, q), eu = r && r.points.map(function (p) { return p.split(": ")[0]; }).join("|"), dite = L.detecter(q);
+    if (process.env.VOIR && r) console.log(l, q, "=>", r.question, "/", r.texte, "/", r.points.join(" "));
+    if (eu === LIEUX[l][q] && (!r || dite === l)) bons++;
+    else console.log(l + " « " + q + " » : lieu attendu " + LIEUX[l][q] + ", lu " + eu + ", langue lue : " + dite);
+  });
+});
 // Les questions françaises de _outils/questions.js et de la base restent françaises.
 var fr = (fs.readFileSync(path.join(__dirname, "questions.js"), "utf8").match(/^  "(?:[^"\\]|\\.)*"/gm) || []).map(function (x) { return JSON.parse(x.trim()); });
 // Des recherches en deux ou trois mots, sans petit mot français pour les reconnaître.

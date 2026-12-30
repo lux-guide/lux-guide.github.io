@@ -302,31 +302,8 @@ window.CHAT = (function () {
   var LIEUX = null;
   function lieux() {
     var C = window.CARTE_ACCUEIL;
-    if (LIEUX || !C || !C.lieux) return LIEUX || [];
-    LIEUX = [];
-    var vus = {};
-    function noter(nom, mot, c) {
-      if (mot.length < 3) return;
-      if (!vus[mot]) LIEUX.push(vus[mot] = { mot: mot, nom: nom, c: [] });
-      if (vus[mot].c.indexOf(c) < 0) vus[mot].c.push(c);
-    }
-    C.communes.forEach(function (c) {
-      var n = normaliser(c[0]);
-      if (n !== "luxembourg") noter(c[0], n, c); // le nom du pays : seule « Luxembourg-Ville » est un lieu
-      else { noter("Luxembourg-Ville", "luxembourg ville", c); noter("Luxembourg-Ville", "la capitale", c); }
-      // Le nom court, comme on le dit : « Mondorf », « Esch ».
-      var court = n.match(/^(mondorf|esch|redange|reckange|rosport|colmar|bous) /);
-      if (court && n !== "esch sur sure") noter(c[0], court[1], c);
-      (C.lieux[c[0]] || "").split("|").filter(Boolean).forEach(function (l) {
-        l.split(" / ").forEach(function (x) {
-          noter(x, normaliser(x), c);
-          // « Bonnevoie » tout court, quand le registre n'a que Bonnevoie-Nord et Bonnevoie-Sud.
-          if (/-(Nord|Sud)$/.test(x)) noter(x.replace(/-(Nord|Sud)$/, ""), normaliser(x.replace(/-(Nord|Sud)$/, "")), c);
-        });
-      });
-    });
-    LIEUX.sort(function (a, b) { return b.mot.length - a.mot.length; });
-    return LIEUX;
+    if (!LIEUX && C && C.nomsDeLieux) LIEUX = C.nomsDeLieux(normaliser);
+    return LIEUX || [];
   }
   // Ces lieux portent aussi un nom de tous les jours, ou celui de l'aeroport : ils ne
   // comptent que si la question parle clairement d'y habiter.

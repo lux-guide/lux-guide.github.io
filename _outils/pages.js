@@ -684,7 +684,7 @@ function sommaireTrad(l) {
 }
 
 // app/langues.js charge le calcul du salaire à la demande : les versions suivent celles de l'accueil.
-["bareme", "simulateur"].forEach(function (f) { var x = new RegExp("app/" + f + "\\.js\\?v=\\d+"), a = lire("index.html").match(x)[0]; if (lire("app/langues.js").indexOf(a) < 0) throw new Error("app/langues.js : mettre " + a); });
+["bareme", "simulateur", "carte_accueil"].forEach(function (f) { var x = new RegExp("app/" + f + "\\.js\\?v=\\d+"), a = lire("index.html").match(x)[0]; if (lire("app/langues.js").indexOf(a) < 0) throw new Error("app/langues.js : mettre " + a); });
 // Ce que app/langues.js lit pour répondre dans la langue : les fiches traduites, sans habillage.
 function outilsGuide(l) {
   var S = w.SIM, O = OUTILS_LANGUES[l], an = S.annees().slice(-1)[0]; S.choisirAnnee(an);

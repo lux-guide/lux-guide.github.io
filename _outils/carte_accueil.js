@@ -180,6 +180,34 @@ var communes = ZONES.map(function (z, i) {
   return [z.nom, f, minutes(relever(P, TRAJET, "trajet")), l === null ? null : +l.replace(/\D/g, ""), Math.round(c[0]), Math.round(c[1]), d];
 }).sort(function (a, b) { return a[1] < b[1] ? -1 : 1; });
 
+// Écrite telle quelle dans app/carte_accueil.js : app/chat.js et app/langues.js y lisent les
+// lieux du plus long au plus court, chacun avec les communes qui le contiennent.
+function nomsDeLieux(normaliser) {
+  var liste = [], vus = {}, L = this.lieux;
+  function noter(nom, mot, c) {
+    if (mot.length < 3) return;
+    if (!vus[mot]) liste.push(vus[mot] = { mot: mot, nom: nom, c: [] });
+    if (vus[mot].c.indexOf(c) < 0) vus[mot].c.push(c);
+  }
+  this.communes.forEach(function (c) {
+    var n = normaliser(c[0]), court = n.match(/^(mondorf|esch|redange|reckange|rosport|colmar|bous) /);
+    // Le nom du pays n'est pas un lieu : seule la ville en est un.
+    if (n !== "luxembourg") noter(c[0], n, c);
+    else ["luxembourg ville", "la capitale", "luxembourg city", "luxemburg stadt", "stadt luxemburg", "cidade do luxemburgo", "ciudad de luxemburgo", "citta di lussemburgo", "lussemburgo citta"].forEach(function (x) { noter("Luxembourg-Ville", x, c); });
+    // Le nom court, comme on le dit : « Mondorf », « Esch ».
+    if (court && n !== "esch sur sure") noter(c[0], court[1], c);
+    (L[c[0]] || "").split("|").filter(Boolean).forEach(function (l) {
+      l.split(" / ").forEach(function (x) {
+        noter(x, normaliser(x), c);
+        // « Bonnevoie » tout court, quand le registre n'a que Bonnevoie-Nord et Bonnevoie-Sud.
+        var nu = x.replace(/-(Nord|Sud)$/, "");
+        if (nu !== x) noter(nu, normaliser(nu), c);
+      });
+    });
+  });
+  return liste.sort(function (a, b) { return b.mot.length - a.mot.length; });
+}
+
 var croix = projeter(50, 6), txt = "// Fabriqué par _outils/carte_accueil.js depuis cartes/communes_kb.js et\n// _outils/portraits.json : ne pas corriger à la main.\n" +
   "// Une commune : nom, page, minutes jusqu'à la capitale, loyer annoncé, centre x et y, contour.\n" +
   "window.CARTE_ACCUEIL={\n\"l\":" + Math.ceil((maxX - minX) * ECH) + ",\"h\":" + HAUTEUR +
@@ -191,7 +219,7 @@ var croix = projeter(50, 6), txt = "// Fabriqué par _outils/carte_accueil.js de
   // Villages, quartiers et autres noms de chaque commune, pour les questions du guide (_outils/localites.py).
   "\"lieux\":" + JSON.stringify(communes.reduce(function (o, c) {
     var l = LOCALITES.lieux[c[0]].concat(LOCALITES.autres[c[0]] || []); if (l.length) o[c[0]] = l.join("|"); return o;
-  }, {})) + "\n};\n";
+  }, {})) + "\n};\n" + "window.CARTE_ACCUEIL.nomsDeLieux=" + nomsDeLieux + ";\n";
 
 if (process.argv.indexOf("--verifier") !== -1) {
   if (!fs.existsSync(SORTIE) || fs.readFileSync(SORTIE, "utf8") !== txt) { console.error("app/carte_accueil.js est en retard : node _outils/carte_accueil.js"); process.exit(1); }
