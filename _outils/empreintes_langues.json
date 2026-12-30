@@ -88,7 +88,8 @@
    "Existe-t-il une aide pour la crèche ?": "2f5ccae02d44",
    "Qui peut garder mon enfant avant et après l'école ?": "16ac0f08879e",
    "Mes parents peuvent-ils garder mon enfant et être payés ?": "37ea8537c631",
-   "Comment devenir assistant parental ?": "9cd93d6d458c"
+   "Comment devenir assistant parental ?": "9cd93d6d458c",
+   "Où trouver une colonie de vacances pour mon enfant ?": "99dad412c363"
   },
   "contrat_travail": {
    "corps": "da455144cbe4",
@@ -473,7 +474,8 @@
    "Puis-je garder mon numéro de téléphone si je change d'opérateur ?": "410d3ce13b8e",
    "Comment comparer les offres d'internet et de téléphone ?": "c68b01cad8ab",
    "Combien de temps pour avoir internet ?": "fb3b5db316b8",
-   "Comment résilier mon contrat internet ou de téléphone ?": "22dc95c3e424"
+   "Comment résilier mon contrat internet ou de téléphone ?": "22dc95c3e424",
+   "Faut-il payer une redevance télé au Luxembourg ?": "cf03b643af03"
   },
   "independant": {
    "corps": "e7d1dbb4ec4e",
@@ -512,7 +514,8 @@
    "Peut-on se marier seulement à l'église ?": "9940f2063e44",
    "Combien de temps à l'avance faut-il déposer un dossier de mariage à la commune ?": "580338fb678c",
    "On vient de se pacser, est-ce qu'on passe tout de suite en classe 2 ?": "c336770f67b5",
-   "Mon PACS français ou ma cohabitation légale belge est-il reconnu au Luxembourg ?": "e9753d0929bd"
+   "Mon PACS français ou ma cohabitation légale belge est-il reconnu au Luxembourg ?": "e9753d0929bd",
+   "Quand passe-t-on en classe d'impôt 2 après un mariage ?": "e47d741dd6a0"
   },
   "emploi": {
    "corps": "8a7fa8a01ee4",
@@ -665,7 +668,8 @@
    "Que faire de mon sapin de Noël après les fêtes ?": "b89f3c780f34",
    "Comment fonctionne le tri des déchets ?": "6d8074ea284e",
    "Quel jour passe le camion des poubelles ?": "75ef043e5996",
-   "Où jeter une vieille télé, un frigo ou un petit appareil électrique ?": "f00f34ac3717"
+   "Où jeter une vieille télé, un frigo ou un petit appareil électrique ?": "f00f34ac3717",
+   "Ma poubelle n'a pas été vidée, qui appeler ?": "46449be368cf"
   },
   "choisir_commune": {
    "corps": "681b8f746416",
@@ -680,7 +684,9 @@
   },
   "logement_abordable": {
    "corps": "c7141f6ebbd6",
-   "Qui peut prétendre à un logement à coût modéré ?": "0bbd5e1837a4"
+   "Qui peut prétendre à un logement à coût modéré ?": "0bbd5e1837a4",
+   "Comment demander un logement social ou abordable à louer ?": "6ce72cb4b181",
+   "Quel est le loyer d'un logement social ?": "33a521782c05"
   },
   "conseil_fiscal": {
    "corps": "7d332d4e699c",
@@ -810,7 +816,8 @@
    "Existe-t-il une aide pour la crèche ?": "2f5ccae02d44",
    "Qui peut garder mon enfant avant et après l'école ?": "16ac0f08879e",
    "Mes parents peuvent-ils garder mon enfant et être payés ?": "37ea8537c631",
-   "Comment devenir assistant parental ?": "9cd93d6d458c"
+   "Comment devenir assistant parental ?": "9cd93d6d458c",
+   "Où trouver une colonie de vacances pour mon enfant ?": "99dad412c363"
   },
   "contrat_travail": {
    "corps": "da455144cbe4",
@@ -1176,7 +1183,8 @@
    "Puis-je garder mon numéro de téléphone si je change d'opérateur ?": "410d3ce13b8e",
    "Comment comparer les offres d'internet et de téléphone ?": "c68b01cad8ab",
    "Combien de temps pour avoir internet ?": "fb3b5db316b8",
-   "Comment résilier mon contrat internet ou de téléphone ?": "22dc95c3e424"
+   "Comment résilier mon contrat internet ou de téléphone ?": "22dc95c3e424",
+   "Faut-il payer une redevance télé au Luxembourg ?": "cf03b643af03"
   },
   "independant": {
    "corps": "e7d1dbb4ec4e",
@@ -1215,7 +1223,8 @@
    "Peut-on se marier seulement à l'église ?": "9940f2063e44",
    "Combien de temps à l'avance faut-il déposer un dossier de mariage à la commune ?": "580338fb678c",
    "On vient de se pacser, est-ce qu'on passe tout de suite en classe 2 ?": "c336770f67b5",
-   "Mon PACS français ou ma cohabitation légale belge est-il reconnu au Luxembourg ?": "e9753d0929bd"
+   "Mon PACS français ou ma cohabitation légale belge est-il reconnu au Luxembourg ?": "e9753d0929bd",
+   "Quand passe-t-on en classe d'impôt 2 après un mariage ?": "e47d741dd6a0"
   },
   "emploi": {
    "corps": "8a7fa8a01ee4",
@@ -1368,7 +1377,8 @@
    "Que faire de mon sapin de Noël après les fêtes ?": "b89f3c780f34",
    "Comment fonctionne le tri des déchets ?": "6d8074ea284e",
    "Quel jour passe le camion des poubelles ?": "75ef043e5996",
-   "Où jeter une vieille télé, un frigo ou un petit appareil électrique ?": "f00f34ac3717"
+   "Où jeter une vieille télé, un frigo ou un petit appareil électrique ?": "f00f34ac3717",
+   "Ma poubelle n'a pas été vidée, qui appeler ?": "46449be368cf"
   },
   "choisir_commune": {
    "corps": "681b8f746416",
@@ -1383,7 +1393,9 @@
   },
   "logement_abordable": {
    "corps": "c7141f6ebbd6",
-   "Qui peut prétendre à un logement à coût modéré ?": "0bbd5e1837a4"
+   "Qui peut prétendre à un logement à coût modéré ?": "0bbd5e1837a4",
+   "Comment demander un logement social ou abordable à louer ?": "6ce72cb4b181",
+   "Quel est le loyer d'un logement social ?": "33a521782c05"
   },
   "conseil_fiscal": {
    "corps": "7d332d4e699c",
@@ -1513,7 +1525,8 @@
    "Existe-t-il une aide pour la crèche ?": "2f5ccae02d44",
    "Qui peut garder mon enfant avant et après l'école ?": "16ac0f08879e",
    "Mes parents peuvent-ils garder mon enfant et être payés ?": "37ea8537c631",
-   "Comment devenir assistant parental ?": "9cd93d6d458c"
+   "Comment devenir assistant parental ?": "9cd93d6d458c",
+   "Où trouver une colonie de vacances pour mon enfant ?": "99dad412c363"
   },
   "contrat_travail": {
    "corps": "da455144cbe4",
@@ -1879,7 +1892,8 @@
    "Puis-je garder mon numéro de téléphone si je change d'opérateur ?": "410d3ce13b8e",
    "Comment comparer les offres d'internet et de téléphone ?": "c68b01cad8ab",
    "Combien de temps pour avoir internet ?": "fb3b5db316b8",
-   "Comment résilier mon contrat internet ou de téléphone ?": "22dc95c3e424"
+   "Comment résilier mon contrat internet ou de téléphone ?": "22dc95c3e424",
+   "Faut-il payer une redevance télé au Luxembourg ?": "cf03b643af03"
   },
   "independant": {
    "corps": "e7d1dbb4ec4e",
@@ -1918,7 +1932,8 @@
    "Peut-on se marier seulement à l'église ?": "9940f2063e44",
    "Combien de temps à l'avance faut-il déposer un dossier de mariage à la commune ?": "580338fb678c",
    "On vient de se pacser, est-ce qu'on passe tout de suite en classe 2 ?": "c336770f67b5",
-   "Mon PACS français ou ma cohabitation légale belge est-il reconnu au Luxembourg ?": "e9753d0929bd"
+   "Mon PACS français ou ma cohabitation légale belge est-il reconnu au Luxembourg ?": "e9753d0929bd",
+   "Quand passe-t-on en classe d'impôt 2 après un mariage ?": "e47d741dd6a0"
   },
   "emploi": {
    "corps": "8a7fa8a01ee4",
@@ -2071,7 +2086,8 @@
    "Que faire de mon sapin de Noël après les fêtes ?": "b89f3c780f34",
    "Comment fonctionne le tri des déchets ?": "6d8074ea284e",
    "Quel jour passe le camion des poubelles ?": "75ef043e5996",
-   "Où jeter une vieille télé, un frigo ou un petit appareil électrique ?": "f00f34ac3717"
+   "Où jeter une vieille télé, un frigo ou un petit appareil électrique ?": "f00f34ac3717",
+   "Ma poubelle n'a pas été vidée, qui appeler ?": "46449be368cf"
   },
   "choisir_commune": {
    "corps": "681b8f746416",
@@ -2086,7 +2102,9 @@
   },
   "logement_abordable": {
    "corps": "c7141f6ebbd6",
-   "Qui peut prétendre à un logement à coût modéré ?": "0bbd5e1837a4"
+   "Qui peut prétendre à un logement à coût modéré ?": "0bbd5e1837a4",
+   "Comment demander un logement social ou abordable à louer ?": "6ce72cb4b181",
+   "Quel est le loyer d'un logement social ?": "33a521782c05"
   },
   "conseil_fiscal": {
    "corps": "7d332d4e699c",
@@ -2421,7 +2439,8 @@
    "Existe-t-il une aide pour la crèche ?": "2f5ccae02d44",
    "Qui peut garder mon enfant avant et après l'école ?": "16ac0f08879e",
    "Mes parents peuvent-ils garder mon enfant et être payés ?": "37ea8537c631",
-   "Comment devenir assistant parental ?": "9cd93d6d458c"
+   "Comment devenir assistant parental ?": "9cd93d6d458c",
+   "Où trouver une colonie de vacances pour mon enfant ?": "99dad412c363"
   },
   "conge_parental": {
    "corps": "840e32dcb4bc",
@@ -2622,7 +2641,8 @@
    "Puis-je garder mon numéro de téléphone si je change d'opérateur ?": "410d3ce13b8e",
    "Comment comparer les offres d'internet et de téléphone ?": "c68b01cad8ab",
    "Combien de temps pour avoir internet ?": "fb3b5db316b8",
-   "Comment résilier mon contrat internet ou de téléphone ?": "22dc95c3e424"
+   "Comment résilier mon contrat internet ou de téléphone ?": "22dc95c3e424",
+   "Faut-il payer une redevance télé au Luxembourg ?": "cf03b643af03"
   },
   "independant": {
    "corps": "e7d1dbb4ec4e",
@@ -2661,7 +2681,8 @@
    "Peut-on se marier seulement à l'église ?": "9940f2063e44",
    "Combien de temps à l'avance faut-il déposer un dossier de mariage à la commune ?": "580338fb678c",
    "On vient de se pacser, est-ce qu'on passe tout de suite en classe 2 ?": "c336770f67b5",
-   "Mon PACS français ou ma cohabitation légale belge est-il reconnu au Luxembourg ?": "e9753d0929bd"
+   "Mon PACS français ou ma cohabitation légale belge est-il reconnu au Luxembourg ?": "e9753d0929bd",
+   "Quand passe-t-on en classe d'impôt 2 après un mariage ?": "e47d741dd6a0"
   },
   "separation": {
    "corps": "48a27db631b6",
@@ -2798,7 +2819,8 @@
    "Que faire de mon sapin de Noël après les fêtes ?": "b89f3c780f34",
    "Comment fonctionne le tri des déchets ?": "6d8074ea284e",
    "Quel jour passe le camion des poubelles ?": "75ef043e5996",
-   "Où jeter une vieille télé, un frigo ou un petit appareil électrique ?": "f00f34ac3717"
+   "Où jeter une vieille télé, un frigo ou un petit appareil électrique ?": "f00f34ac3717",
+   "Ma poubelle n'a pas été vidée, qui appeler ?": "46449be368cf"
   },
   "lire_adresse": {
    "corps": "932a0c40dbf2",
@@ -2808,7 +2830,9 @@
   },
   "logement_abordable": {
    "corps": "c7141f6ebbd6",
-   "Qui peut prétendre à un logement à coût modéré ?": "0bbd5e1837a4"
+   "Qui peut prétendre à un logement à coût modéré ?": "0bbd5e1837a4",
+   "Comment demander un logement social ou abordable à louer ?": "6ce72cb4b181",
+   "Quel est le loyer d'un logement social ?": "33a521782c05"
   },
   "conseil_fiscal": {
    "corps": "7d332d4e699c",

@@ -5,6 +5,11 @@
 "use strict";
 module.exports = {
   en: {
+    "Where can I find a summer camp for my child?": ["summer camp for my kids"],
+    "When do we move to tax class 2 after getting married?": ["we just got married what tax class"],
+    "Do I have to pay a TV licence in Luxembourg?": ["do I have to pay a TV licence"],
+    "My bin was not emptied, who do I call?": ["they didn't collect my rubbish"],
+    "How do I apply for social or affordable housing to rent?": ["social housing", "I need a cheap flat from the state"],
     "Can I let my home on Airbnb?": ["can I rent my flat on airbnb"],
     "Can a foreign student work while studying?": ["can I work on a student visa"],
     "Can I ask to work part-time?": ["I want to work part time"],
@@ -151,6 +156,11 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "Onde encontrar uma colónia de férias para o meu filho?": ["campo de férias para crianças"],
+    "Quando se passa à classe de imposto 2 depois do casamento?": ["classe de imposto depois de casar"],
+    "É preciso pagar uma taxa de televisão no Luxemburgo?": ["pagar taxa de televisão"],
+    "O meu contentor do lixo não foi esvaziado, a quem ligo?": ["não recolheram o meu lixo"],
+    "Como pedir uma habitação social ou acessível para arrendar?": ["quero uma casa social"],
     "O meu pai ou a minha mãe já não pode viver só: que soluções há?": ["a minha mãe idosa não pode viver sozinha"],
     "Posso alugar a minha casa no Airbnb?": ["posso alugar a minha casa no airbnb"],
     "Um estudante estrangeiro pode trabalhar durante os estudos?": ["posso trabalhar com visto de estudante"],
@@ -285,6 +295,11 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche", "quanto custa a creche"]
   },
   de: {
+    "Wo finde ich ein Ferienlager für mein Kind?": ["Ferienlager für Kinder"],
+    "Ab wann gilt nach der Heirat die Steuerklasse 2?": ["Steuerklasse nach der Heirat"],
+    "Muss man in Luxemburg Rundfunkgebühren zahlen?": ["Rundfunkbeitrag zahlen"],
+    "Meine Mülltonne wurde nicht geleert, wen rufe ich an?": ["der Müll wurde nicht abgeholt"],
+    "Wie beantrage ich eine Sozialwohnung oder eine bezahlbare Mietwohnung?": ["Sozialwohnung beantragen"],
     "Darf ich meine Wohnung über Airbnb vermieten?": ["darf ich meine Wohnung auf Airbnb vermieten"],
     "Dürfen ausländische Studierende neben dem Studium arbeiten?": ["darf ich mit Studentenvisum arbeiten"],
     "Kann ich in Teilzeit wechseln?": ["ich will Teilzeit arbeiten"],
@@ -437,6 +452,11 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["Kita Kosten", "was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Dove trovare un campo estivo per mio figlio?": ["campo estivo per bambini"],
+    "Quando si passa alla classe d'imposta 2 dopo il matrimonio?": ["classe d'imposta dopo il matrimonio"],
+    "Bisogna pagare un canone TV in Lussemburgo?": ["devo pagare il canone tv"],
+    "Il mio bidone non è stato svuotato, chi chiamo?": ["non hanno ritirato la spazzatura"],
+    "Come chiedere una casa popolare o a prezzo accessibile in affitto?": ["casa popolare"],
     "Come dichiarare il cane in Lussemburgo?": ["come registro il cane"],
     "Posso affittare la mia casa su Airbnb?": ["posso affittare casa su airbnb"],
     "Uno studente straniero può lavorare durante gli studi?": ["posso lavorare con il visto da studente"],
@@ -574,6 +594,11 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido", "quanto costa l'asilo nido"]
   },
   es: {
+    "¿Dónde encontrar un campamento de vacaciones para mi hijo?": ["campamento de verano para niños"],
+    "¿Cuándo se pasa a la clase de impuesto 2 después de casarse?": ["clase de impuesto después de casarse"],
+    "¿Hay que pagar un canon de televisión en Luxemburgo?": ["pagar el canon de la tele"],
+    "No han vaciado mi cubo de basura, ¿a quién llamo?": ["no han recogido la basura"],
+    "¿Cómo pedir una vivienda social o asequible en alquiler?": ["pedir vivienda social"],
     "¿Un estudiante extranjero puede trabajar mientras estudia?": ["puedo trabajar con visado de estudiante"],
     "¿Qué es un médico de referencia (médecin référent)?": ["quiero cambiar de médico"],
     "¿Dónde tirar un sofá viejo o un mueble?": ["dónde tiro un colchón viejo"],
