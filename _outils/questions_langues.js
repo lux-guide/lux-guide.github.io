@@ -8,6 +8,8 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "smell of gas": "sante_pratique", "my kitchen is on fire": "sante_pratique",
+    "fired during probation": "contrat_travail", "summoned to court": "reclamation", "buying a second hand car": "vehicule",
     "lost my job residence permit": "chomage", "unemployed can I go on holiday": "chomage", "burglars broke into my house": "assurance_habitation", "someone hit me in the street": "violences",
     "do I pay tax on Vinted sales": "declaration_impot", "my child travels abroad with grandparents": "papiers", "how long to keep payslips": "reclamation", "do I have to repaint when moving out": "probleme_logement",
     "the lease is in my ex's name": "bail", "how much is a speeding ticket": "permis", "my sick leave is over but I'm still ill": "maladie", "water leak from my neighbour": "probleme_logement",
@@ -59,6 +61,8 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "cheira a gás": "sante_pratique", "há fogo na cozinha": "sante_pratique",
+    "despedido no período experimental": "contrat_travail", "convocatória do tribunal": "reclamation", "comprar carro usado": "vehicule",
     "perdi o emprego e a residência": "chomage", "desempregado posso ir de férias": "chomage", "assaltaram a minha casa": "assurance_habitation", "fui agredido na rua": "violences",
     "pagar imposto das vendas na Vinted": "declaration_impot", "o meu filho viaja com os avós": "papiers", "quanto tempo guardar recibos": "reclamation", "tenho de pintar as paredes ao sair": "probleme_logement",
     "o contrato está em nome do meu ex": "bail", "multa por excesso de velocidade": "permis", "a minha baixa acabou e ainda estou doente": "maladie", "fuga de água do vizinho": "probleme_logement",
@@ -111,6 +115,8 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "es riecht nach Gas": "sante_pratique", "es brennt in der Küche": "sante_pratique",
+    "Kündigung in der Probezeit": "contrat_travail", "Ladung vom Gericht": "reclamation", "Gebrauchtwagen kaufen": "vehicule",
     "Arbeit verloren Aufenthaltstitel": "chomage", "arbeitslos und Urlaub": "chomage", "Einbruch in meiner Wohnung": "assurance_habitation", "auf der Straße angegriffen": "violences",
     "Vinted Steuern zahlen": "declaration_impot", "Kind reist mit Großeltern": "papiers", "wie lange Lohnzettel aufbewahren": "reclamation", "Wohnung streichen beim Auszug": "probleme_logement",
     "Mietvertrag auf den Namen meines Ex": "bail", "geblitzt wie viel kostet das": "permis", "Krankschreibung verlängern": "maladie", "Wasserschaden in der Wohnung": "probleme_logement",
@@ -163,6 +169,8 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "odore di gas": "sante_pratique", "incendio in cucina": "sante_pratique",
+    "licenziato durante il periodo di prova": "contrat_travail", "convocazione in tribunale": "reclamation", "comprare auto usata": "vehicule",
     "perso il lavoro permesso di soggiorno": "chomage", "disoccupato posso andare in vacanza": "chomage", "ladri in casa mia": "assurance_habitation", "aggredito per strada": "violences",
     "tasse sulle vendite Vinted": "declaration_impot", "mio figlio viaggia con i nonni": "papiers", "quanto tempo conservare le bollette": "reclamation", "ridipingere casa quando vado via": "probleme_logement",
     "il contratto d'affitto è a nome del mio ex": "bail", "multa per eccesso di velocità": "permis", "prolungare la malattia": "maladie", "perdita d'acqua dal vicino": "probleme_logement",
@@ -215,6 +223,8 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "huele a gas": "sante_pratique", "fuego en la cocina": "sante_pratique",
+    "despedido en el período de prueba": "contrat_travail", "citación del tribunal": "reclamation", "comprar coche usado": "vehicule",
     "perdí el trabajo permiso de residencia": "chomage", "en paro puedo ir de vacaciones": "chomage", "robo en mi casa": "assurance_habitation", "me agredieron en la calle": "violences",
     "impuestos por vender en Vinted": "declaration_impot", "mi hijo viaja con los abuelos": "papiers", "cuánto tiempo guardar facturas": "reclamation", "pintar el piso al irme": "probleme_logement",
     "el contrato está a nombre de mi ex": "bail", "multa por exceso de velocidad": "permis", "prolongar la baja médica": "maladie", "fuga de agua del vecino": "probleme_logement",

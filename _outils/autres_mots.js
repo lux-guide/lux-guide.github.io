@@ -5,6 +5,9 @@
 "use strict";
 module.exports = {
   en: {
+    "There is a fire or a smell of gas, what should I do?": ["my kitchen is on fire"],
+    "What should I check when buying a used car in Luxembourg?": ["buying a second hand car"],
+    "I am being let go during my trial period, what are my rights?": ["fired during probation"],
     "My home has been burgled, what should I do?": ["burglars broke into my house"],
     "Do I have to repaint the flat before I leave?": ["do I have to repaint when moving out"],
     "I fall ill during my leave, do I lose the days?": ["I got sick during my holiday"],
@@ -103,6 +106,7 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "Há fogo ou cheira a gás, o que fazer?": ["há fogo na cozinha"],
     "Quanto custa um excesso de velocidade no Luxemburgo?": ["multa por excesso de velocidade", "radar apanhou-me quanto pago"],
     "Fico doente durante as férias, perco os dias?": ["fiquei doente nas férias"],
     "Quando estão abertas as lojas no Luxemburgo?": ["lojas abertas ao domingo", "supermercado aberto no feriado"],
@@ -199,6 +203,8 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche"]
   },
   de: {
+    "Es brennt oder riecht nach Gas, was tun?": ["es brennt in der Küche"],
+    "Was muss ich beim Kauf eines Gebrauchtwagens in Luxemburg prüfen?": ["Gebrauchtwagen kaufen"],
     "Bei mir wurde eingebrochen, was tun?": ["Einbruch in meiner Wohnung"],
     "Meine Krankschreibung endet und es geht mir nicht besser, was tun?": ["Krankschreibung verlängern"],
     "Der Mietvertrag läuft auf meinen Ex, der ausgezogen ist, darf ich bleiben?": ["Mietvertrag auf den Namen meines Ex", "mein Ex ist ausgezogen und steht im Mietvertrag"],
@@ -309,6 +315,7 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "C'è un incendio o odore di gas, che fare?": ["incendio in cucina"],
     "Mi hanno svaligiato la casa, che fare?": ["ladri in casa mia"],
     "Per quanto tempo devo conservare i documenti?": ["quanto tempo conservare le bollette"],
     "La mia malattia finisce e non sto meglio, che fare?": ["prolungare la malattia"],
@@ -404,6 +411,8 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido"]
   },
   es: {
+    "Hay fuego o huele a gas, ¿qué hago?": ["fuego en la cocina"],
+    "¿Qué comprobar al comprar un coche usado en Luxemburgo?": ["comprar coche usado"],
     "Me han agredido en la calle, ¿qué hago?": ["me agredieron en la calle"],
     "Mi ex quiere mudarse con los niños, ¿tiene derecho?": ["mi ex quiere llevarse a los niños", "mi ex se lleva a mis hijos a otro país"],
     "Mi baja médica termina y no estoy mejor, ¿qué hago?": ["prolongar la baja médica"],
