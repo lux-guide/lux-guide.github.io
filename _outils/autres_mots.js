@@ -5,6 +5,9 @@
 "use strict";
 module.exports = {
   en: {
+    "I fall ill during my leave, do I lose the days?": ["I got sick during my holiday"],
+    "When are shops open in Luxembourg?": ["are shops open on 1 January", "are supermarkets open on Sunday"],
+    "My service charges have gone up a lot, can I dispute them?": ["my service charges doubled", "my building charges are too high"],
     "I have no fixed home, can I get an official address?": ["Homeless, official address"],
     "My husband or wife has died, am I entitled to a pension?": ["Widow's pension"],
     "My boss shouts at me or humiliates me, is it harassment?": ["My boss yells at me"],
@@ -98,6 +101,9 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "Fico doente durante as férias, perco os dias?": ["fiquei doente nas férias"],
+    "Quando estão abertas as lojas no Luxemburgo?": ["lojas abertas ao domingo", "supermercado aberto no feriado"],
+    "As minhas despesas de condomínio subiram muito, posso contestá-las?": ["as despesas do condomínio duplicaram", "despesas de condomínio demasiado altas"],
     "Não tenho casa fixa, posso ter uma morada oficial?": ["Sem-abrigo, morada oficial"],
     "Há autocarros à noite para voltar para casa?": ["Autocarro noturno"],
     "O meu marido ou a minha mulher morreu, tenho direito a uma pensão?": ["Pensão de viúva"],
@@ -190,6 +196,9 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche"]
   },
   de: {
+    "Ich werde im Urlaub krank, verliere ich die Tage?": ["krank im Urlaub", "im Urlaub krank geworden"],
+    "Wann haben die Geschäfte in Luxemburg geöffnet?": ["Supermarkt am Sonntag offen", "Läden an Silvester offen"],
+    "Wird der Krankenwagen erstattet?": ["was kostet der Krankenwagen", "Preis Krankenwagen Rettungswagen", "Rechnung Krankenwagen"],
     "Ich habe keinen festen Wohnsitz. Kann ich eine offizielle Adresse bekommen?": ["Obdachlos, Adresse"],
     "Mein Ehepartner ist gestorben. Habe ich Anspruch auf eine Rente?": ["Witwenrente beantragen"],
     "Ich wohne in Frankreich: Muss ich mein Luxemburger Gehalt dort angeben?": ["Gehalt in Frankreich angeben"],
@@ -294,6 +303,8 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Quando sono aperti i negozi in Lussemburgo?": ["negozi aperti la domenica", "supermercato aperto a Capodanno"],
+    "Le mie spese condominiali sono aumentate molto, posso contestarle?": ["spese condominiali troppo alte"],
     "Il datore di lavoro deve aumentarmi lo stipendio?": ["voglio un aumento di stipendio", "chiedere un aumento"],
     "Non ho una casa fissa, posso avere un indirizzo ufficiale?": ["Senza casa, indirizzo ufficiale"],
     "Mio marito o mia moglie è morto, ho diritto a una pensione?": ["Pensione di reversibilità"],
@@ -384,6 +395,11 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido"]
   },
   es: {
+    "Me pongo enfermo durante las vacaciones, ¿pierdo los días?": ["me puse enfermo en vacaciones"],
+    "¿Puedo tirar fuegos artificiales o petardos en Año Nuevo?": ["petardos en nochevieja"],
+    "¿Cuándo abren las tiendas en Luxemburgo?": ["tiendas abiertas el domingo", "supermercado abierto en festivo"],
+    "Mis gastos de comunidad han subido mucho, ¿puedo reclamar?": ["gastos de comunidad muy altos", "me cobran demasiados gastos de comunidad"],
+    "El municipio se niega a inscribirme, ¿qué hago?": ["el municipio no quiere inscribirme", "la comuna no me quiere registrar"],
     "He recibido una amonestación en el trabajo, ¿qué hago?": ["me han dado una amonestación en el trabajo"],
     "¿Mi empresa tiene que subirme el sueldo?": ["quiero un aumento de sueldo", "pedir un aumento"],
     "No tengo domicilio fijo, ¿puedo tener una dirección oficial?": ["Sin hogar, dirección oficial"],

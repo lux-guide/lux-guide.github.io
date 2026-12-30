@@ -7,7 +7,8 @@
    "Comment obtient-on le matricule ?": "2fcffce6b4e6",
    "Dans quel délai faut-il se déclarer à la commune ?": "6e67a0a2860f",
    "Les délais d'arrivée sont-ils les mêmes hors Union européenne ?": "960ab43d7cf0",
-   "La déclaration à la commune suffit-elle ?": "a91b0b50a340"
+   "La déclaration à la commune suffit-elle ?": "a91b0b50a340",
+   "La commune refuse de m'inscrire, que faire ?": "fec7eecda889"
   },
   "matricule": {
    "corps": "c58c521b24ba",
@@ -51,7 +52,8 @@
    "Mon locataire ne paie plus, que faire ?": "71165ddd26cb",
    "Un logement meublé peut-il coûter beaucoup plus cher ?": "3dbe76919ec5",
    "Comment saisir la commission des loyers ?": "1f425fffc9ec",
-   "Je veux quitter une colocation, comment faire ?": "9c1c1551bca9"
+   "Je veux quitter une colocation, comment faire ?": "9c1c1551bca9",
+   "Mes charges ont beaucoup augmenté, puis-je les contester ?": "8732785ff446"
   },
   "chomage": {
    "corps": "4db5e95c91fe",
@@ -120,7 +122,8 @@
    "Mon employeur doit-il m'augmenter ?": "759eb6e4012e",
    "Le trajet jusqu'au travail est-il payé ?": "c246aee3dd9e",
    "Mon patron peut-il me faire travailler le samedi ?": "36a6d82c4335",
-   "Je travaille sans contrat écrit, est-ce que j'ai des droits ?": "8fa8dd55a6d7"
+   "Je travaille sans contrat écrit, est-ce que j'ai des droits ?": "8fa8dd55a6d7",
+   "Un patron me demande un essai gratuit avant de m'embaucher, est-ce légal ?": "1c529fc55238"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -308,7 +311,8 @@
    "Un jour férié tombe un samedi : est-ce que je le récupère ?": "7580aee595f5",
    "Qu'est-ce qu'une convention collective, et comment savoir si j'en ai une ?": "f23d3e082a8d",
    "Puis-je prendre un congé sans solde ?": "58b5971b894a",
-   "Puis-je avoir un congé pour suivre une formation ?": "99e5fe1d2241"
+   "Puis-je avoir un congé pour suivre une formation ?": "99e5fe1d2241",
+   "Je tombe malade pendant mes congés, est-ce que je perds mes jours ?": "407b142cfc13"
   },
   "conge_parental": {
    "corps": "840e32dcb4bc",
@@ -359,7 +363,8 @@
    "Faut-il passer par un généraliste pour voir un spécialiste ?": "b2565f3e0f9e",
    "Suis-je donneur d'organes au Luxembourg ?": "2bf6c3f62e77",
    "Où faire un test du VIH gratuit et anonyme ?": "6d1a17370e81",
-   "Alcool, drogue, jeux : où trouver de l'aide ?": "1db016ba94e0"
+   "Alcool, drogue, jeux : où trouver de l'aide ?": "1db016ba94e0",
+   "L'ambulance est-elle remboursée ?": "c89f0f402f39"
   },
   "declaration_impot": {
    "corps": "129d527d6c44",
@@ -369,7 +374,8 @@
    "Mes gains en crypto ou en bourse sont-ils imposés ?": "f32b74cb8aae",
    "Quelle est la date limite pour la déclaration d'impôt ?": "41cac951b318",
    "Quand vais-je recevoir mon remboursement d'impôt ?": "f762d15a4a6b",
-   "Faut-il payer un impôt sur les intérêts de mon épargne ?": "c168592a19c0"
+   "Faut-il payer un impôt sur les intérêts de mon épargne ?": "c168592a19c0",
+   "Je ne peux pas payer mes impôts d'un coup, que faire ?": "0f5e526f15c2"
   },
   "deductions": {
    "corps": "9fb149ce3cf6",
@@ -657,7 +663,9 @@
    "Comment aller au concert ou au théâtre avec un petit revenu ?": "73b457839dac",
    "Où se promener ou randonner au Luxembourg ?": "3459643e73f1",
    "Quelles fêtes ont lieu chaque année au Luxembourg ?": "c9a9db4b1294",
-   "Combien coûte la visite des casemates et du château de Vianden ?": "f9a2b19cd895"
+   "Combien coûte la visite des casemates et du château de Vianden ?": "f9a2b19cd895",
+   "Quand les magasins sont-ils ouverts au Luxembourg ?": "a87d683779c7",
+   "Puis-je tirer un feu d'artifice ou des pétards au Nouvel An ?": "23128f9796e6"
   }
  },
  "de": {
@@ -668,7 +676,8 @@
    "Comment obtient-on le matricule ?": "2fcffce6b4e6",
    "Dans quel délai faut-il se déclarer à la commune ?": "6e67a0a2860f",
    "Les délais d'arrivée sont-ils les mêmes hors Union européenne ?": "960ab43d7cf0",
-   "La déclaration à la commune suffit-elle ?": "a91b0b50a340"
+   "La déclaration à la commune suffit-elle ?": "a91b0b50a340",
+   "La commune refuse de m'inscrire, que faire ?": "fec7eecda889"
   },
   "matricule": {
    "corps": "c58c521b24ba",
@@ -712,7 +721,8 @@
    "Mon locataire ne paie plus, que faire ?": "71165ddd26cb",
    "Un logement meublé peut-il coûter beaucoup plus cher ?": "3dbe76919ec5",
    "Comment saisir la commission des loyers ?": "1f425fffc9ec",
-   "Je veux quitter une colocation, comment faire ?": "9c1c1551bca9"
+   "Je veux quitter une colocation, comment faire ?": "9c1c1551bca9",
+   "Mes charges ont beaucoup augmenté, puis-je les contester ?": "8732785ff446"
   },
   "chomage": {
    "corps": "4db5e95c91fe",
@@ -781,7 +791,8 @@
    "Mon employeur doit-il m'augmenter ?": "759eb6e4012e",
    "Le trajet jusqu'au travail est-il payé ?": "c246aee3dd9e",
    "Mon patron peut-il me faire travailler le samedi ?": "36a6d82c4335",
-   "Je travaille sans contrat écrit, est-ce que j'ai des droits ?": "8fa8dd55a6d7"
+   "Je travaille sans contrat écrit, est-ce que j'ai des droits ?": "8fa8dd55a6d7",
+   "Un patron me demande un essai gratuit avant de m'embaucher, est-ce légal ?": "1c529fc55238"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -950,7 +961,8 @@
    "Un jour férié tombe un samedi : est-ce que je le récupère ?": "7580aee595f5",
    "Qu'est-ce qu'une convention collective, et comment savoir si j'en ai une ?": "f23d3e082a8d",
    "Puis-je prendre un congé sans solde ?": "58b5971b894a",
-   "Puis-je avoir un congé pour suivre une formation ?": "99e5fe1d2241"
+   "Puis-je avoir un congé pour suivre une formation ?": "99e5fe1d2241",
+   "Je tombe malade pendant mes congés, est-ce que je perds mes jours ?": "407b142cfc13"
   },
   "conge_parental": {
    "corps": "840e32dcb4bc",
@@ -1001,7 +1013,8 @@
    "Les vaccins sont-ils obligatoires ?": "39a877e8f724",
    "Suis-je donneur d'organes au Luxembourg ?": "2bf6c3f62e77",
    "Où faire un test du VIH gratuit et anonyme ?": "6d1a17370e81",
-   "Alcool, drogue, jeux : où trouver de l'aide ?": "1db016ba94e0"
+   "Alcool, drogue, jeux : où trouver de l'aide ?": "1db016ba94e0",
+   "L'ambulance est-elle remboursée ?": "c89f0f402f39"
   },
   "declaration_impot": {
    "corps": "129d527d6c44",
@@ -1011,7 +1024,8 @@
    "Mes gains en crypto ou en bourse sont-ils imposés ?": "f32b74cb8aae",
    "Quelle est la date limite pour la déclaration d'impôt ?": "41cac951b318",
    "Quand vais-je recevoir mon remboursement d'impôt ?": "f762d15a4a6b",
-   "Faut-il payer un impôt sur les intérêts de mon épargne ?": "c168592a19c0"
+   "Faut-il payer un impôt sur les intérêts de mon épargne ?": "c168592a19c0",
+   "Je ne peux pas payer mes impôts d'un coup, que faire ?": "0f5e526f15c2"
   },
   "deductions": {
    "corps": "9fb149ce3cf6",
@@ -1299,7 +1313,9 @@
    "Comment aller au concert ou au théâtre avec un petit revenu ?": "73b457839dac",
    "Où se promener ou randonner au Luxembourg ?": "3459643e73f1",
    "Quelles fêtes ont lieu chaque année au Luxembourg ?": "c9a9db4b1294",
-   "Combien coûte la visite des casemates et du château de Vianden ?": "f9a2b19cd895"
+   "Combien coûte la visite des casemates et du château de Vianden ?": "f9a2b19cd895",
+   "Quand les magasins sont-ils ouverts au Luxembourg ?": "a87d683779c7",
+   "Puis-je tirer un feu d'artifice ou des pétards au Nouvel An ?": "23128f9796e6"
   }
  },
  "it": {
@@ -1310,7 +1326,8 @@
    "Comment obtient-on le matricule ?": "2fcffce6b4e6",
    "Dans quel délai faut-il se déclarer à la commune ?": "6e67a0a2860f",
    "Les délais d'arrivée sont-ils les mêmes hors Union européenne ?": "960ab43d7cf0",
-   "La déclaration à la commune suffit-elle ?": "a91b0b50a340"
+   "La déclaration à la commune suffit-elle ?": "a91b0b50a340",
+   "La commune refuse de m'inscrire, que faire ?": "fec7eecda889"
   },
   "matricule": {
    "corps": "c58c521b24ba",
@@ -1354,7 +1371,8 @@
    "Mon locataire ne paie plus, que faire ?": "71165ddd26cb",
    "Un logement meublé peut-il coûter beaucoup plus cher ?": "3dbe76919ec5",
    "Comment saisir la commission des loyers ?": "1f425fffc9ec",
-   "Je veux quitter une colocation, comment faire ?": "9c1c1551bca9"
+   "Je veux quitter une colocation, comment faire ?": "9c1c1551bca9",
+   "Mes charges ont beaucoup augmenté, puis-je les contester ?": "8732785ff446"
   },
   "chomage": {
    "corps": "4db5e95c91fe",
@@ -1423,7 +1441,8 @@
    "Mon employeur doit-il m'augmenter ?": "759eb6e4012e",
    "Le trajet jusqu'au travail est-il payé ?": "c246aee3dd9e",
    "Mon patron peut-il me faire travailler le samedi ?": "36a6d82c4335",
-   "Je travaille sans contrat écrit, est-ce que j'ai des droits ?": "8fa8dd55a6d7"
+   "Je travaille sans contrat écrit, est-ce que j'ai des droits ?": "8fa8dd55a6d7",
+   "Un patron me demande un essai gratuit avant de m'embaucher, est-ce légal ?": "1c529fc55238"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -1592,7 +1611,8 @@
    "Un jour férié tombe un samedi : est-ce que je le récupère ?": "7580aee595f5",
    "Qu'est-ce qu'une convention collective, et comment savoir si j'en ai une ?": "f23d3e082a8d",
    "Puis-je prendre un congé sans solde ?": "58b5971b894a",
-   "Puis-je avoir un congé pour suivre une formation ?": "99e5fe1d2241"
+   "Puis-je avoir un congé pour suivre une formation ?": "99e5fe1d2241",
+   "Je tombe malade pendant mes congés, est-ce que je perds mes jours ?": "407b142cfc13"
   },
   "conge_parental": {
    "corps": "840e32dcb4bc",
@@ -1643,7 +1663,8 @@
    "Les vaccins sont-ils obligatoires ?": "39a877e8f724",
    "Suis-je donneur d'organes au Luxembourg ?": "2bf6c3f62e77",
    "Où faire un test du VIH gratuit et anonyme ?": "6d1a17370e81",
-   "Alcool, drogue, jeux : où trouver de l'aide ?": "1db016ba94e0"
+   "Alcool, drogue, jeux : où trouver de l'aide ?": "1db016ba94e0",
+   "L'ambulance est-elle remboursée ?": "c89f0f402f39"
   },
   "declaration_impot": {
    "corps": "129d527d6c44",
@@ -1653,7 +1674,8 @@
    "Mes gains en crypto ou en bourse sont-ils imposés ?": "f32b74cb8aae",
    "Quelle est la date limite pour la déclaration d'impôt ?": "41cac951b318",
    "Quand vais-je recevoir mon remboursement d'impôt ?": "f762d15a4a6b",
-   "Faut-il payer un impôt sur les intérêts de mon épargne ?": "c168592a19c0"
+   "Faut-il payer un impôt sur les intérêts de mon épargne ?": "c168592a19c0",
+   "Je ne peux pas payer mes impôts d'un coup, que faire ?": "0f5e526f15c2"
   },
   "deductions": {
    "corps": "9fb149ce3cf6",
@@ -1941,7 +1963,9 @@
    "Comment aller au concert ou au théâtre avec un petit revenu ?": "73b457839dac",
    "Où se promener ou randonner au Luxembourg ?": "3459643e73f1",
    "Quelles fêtes ont lieu chaque année au Luxembourg ?": "c9a9db4b1294",
-   "Combien coûte la visite des casemates et du château de Vianden ?": "f9a2b19cd895"
+   "Combien coûte la visite des casemates et du château de Vianden ?": "f9a2b19cd895",
+   "Quand les magasins sont-ils ouverts au Luxembourg ?": "a87d683779c7",
+   "Puis-je tirer un feu d'artifice ou des pétards au Nouvel An ?": "23128f9796e6"
   }
  },
  "es": {
@@ -1952,7 +1976,8 @@
    "Comment obtient-on le matricule ?": "2fcffce6b4e6",
    "Dans quel délai faut-il se déclarer à la commune ?": "6e67a0a2860f",
    "Les délais d'arrivée sont-ils les mêmes hors Union européenne ?": "960ab43d7cf0",
-   "La déclaration à la commune suffit-elle ?": "a91b0b50a340"
+   "La déclaration à la commune suffit-elle ?": "a91b0b50a340",
+   "La commune refuse de m'inscrire, que faire ?": "fec7eecda889"
   },
   "matricule": {
    "corps": "c58c521b24ba",
@@ -1995,7 +2020,8 @@
    "Mon locataire ne paie plus, que faire ?": "71165ddd26cb",
    "Un logement meublé peut-il coûter beaucoup plus cher ?": "3dbe76919ec5",
    "Comment saisir la commission des loyers ?": "1f425fffc9ec",
-   "Je veux quitter une colocation, comment faire ?": "9c1c1551bca9"
+   "Je veux quitter une colocation, comment faire ?": "9c1c1551bca9",
+   "Mes charges ont beaucoup augmenté, puis-je les contester ?": "8732785ff446"
   },
   "contrat_travail": {
    "corps": "da455144cbe4",
@@ -2037,7 +2063,8 @@
    "Mon employeur doit-il m'augmenter ?": "759eb6e4012e",
    "Le trajet jusqu'au travail est-il payé ?": "c246aee3dd9e",
    "Mon patron peut-il me faire travailler le samedi ?": "36a6d82c4335",
-   "Je travaille sans contrat écrit, est-ce que j'ai des droits ?": "8fa8dd55a6d7"
+   "Je travaille sans contrat écrit, est-ce que j'ai des droits ?": "8fa8dd55a6d7",
+   "Un patron me demande un essai gratuit avant de m'embaucher, est-ce légal ?": "1c529fc55238"
   },
   "chomage": {
    "corps": "4db5e95c91fe",
@@ -2073,7 +2100,8 @@
    "Faut-il passer par un généraliste pour voir un spécialiste ?": "b2565f3e0f9e",
    "Suis-je donneur d'organes au Luxembourg ?": "2bf6c3f62e77",
    "Où faire un test du VIH gratuit et anonyme ?": "6d1a17370e81",
-   "Alcool, drogue, jeux : où trouver de l'aide ?": "1db016ba94e0"
+   "Alcool, drogue, jeux : où trouver de l'aide ?": "1db016ba94e0",
+   "L'ambulance est-elle remboursée ?": "c89f0f402f39"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -2150,7 +2178,8 @@
    "Un jour férié tombe un samedi : est-ce que je le récupère ?": "7580aee595f5",
    "Qu'est-ce qu'une convention collective, et comment savoir si j'en ai une ?": "f23d3e082a8d",
    "Puis-je prendre un congé sans solde ?": "58b5971b894a",
-   "Puis-je avoir un congé pour suivre une formation ?": "99e5fe1d2241"
+   "Puis-je avoir un congé pour suivre une formation ?": "99e5fe1d2241",
+   "Je tombe malade pendant mes congés, est-ce que je perds mes jours ?": "407b142cfc13"
   },
   "titre_sejour": {
    "corps": "a9d4ecab39a8",
@@ -2237,7 +2266,8 @@
    "Mes gains en crypto ou en bourse sont-ils imposés ?": "f32b74cb8aae",
    "Quelle est la date limite pour la déclaration d'impôt ?": "41cac951b318",
    "Quand vais-je recevoir mon remboursement d'impôt ?": "f762d15a4a6b",
-   "Faut-il payer un impôt sur les intérêts de mon épargne ?": "c168592a19c0"
+   "Faut-il payer un impôt sur les intérêts de mon épargne ?": "c168592a19c0",
+   "Je ne peux pas payer mes impôts d'un coup, que faire ?": "0f5e526f15c2"
   },
   "nationalite": {
    "corps": "a863b0f46ea7",
@@ -2602,7 +2632,9 @@
    "Comment aller au concert ou au théâtre avec un petit revenu ?": "73b457839dac",
    "Où se promener ou randonner au Luxembourg ?": "3459643e73f1",
    "Quelles fêtes ont lieu chaque année au Luxembourg ?": "c9a9db4b1294",
-   "Combien coûte la visite des casemates et du château de Vianden ?": "f9a2b19cd895"
+   "Combien coûte la visite des casemates et du château de Vianden ?": "f9a2b19cd895",
+   "Quand les magasins sont-ils ouverts au Luxembourg ?": "a87d683779c7",
+   "Puis-je tirer un feu d'artifice ou des pétards au Nouvel An ?": "23128f9796e6"
   }
  },
  "lettres": "ebfce713763c",

@@ -8,6 +8,9 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "are shops open on 1 January": "sorties", "can I set off fireworks": "sorties", "I got sick during my holiday": "conges",
+    "I can't pay my taxes": "declaration_impot", "my service charges doubled": "bail",
+    "the commune refuses to register me": "arrivee", "free trial day before hiring": "contrat_travail", "is the ambulance refunded": "sante_pratique",
     "no written contract": "contrat_travail", "breastfeed at work": "conge_parental", "become a taxi driver": "emploi", "tax on savings interest": "declaration_impot",
     "I want to change banks": "banque",
     "leave a flat share": "bail", "my account is overdrawn": "banque", "work on Saturday": "contrat_travail", "my water bill is too high": "probleme_logement",
@@ -53,6 +56,9 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "lojas abertas ao domingo": "sorties", "fogo de artifício no ano novo": "sorties", "fiquei doente nas férias": "conges",
+    "não consigo pagar os impostos": "declaration_impot", "as despesas do condomínio duplicaram": "bail",
+    "a comuna recusa a minha inscrição": "arrivee", "dia de teste gratuito": "contrat_travail", "preço da ambulância": "sante_pratique",
     "trabalho sem contrato": "contrat_travail", "amamentar no trabalho": "conge_parental", "quero ser taxista": "emploi", "imposto sobre os juros da poupança": "declaration_impot",
     "quero mudar de banco": "banque",
     "sair de uma casa partilhada": "bail", "a minha conta está a descoberto": "banque", "trabalhar ao sábado": "contrat_travail", "fatura da água muito alta": "probleme_logement",
@@ -99,6 +105,9 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "Supermarkt am Sonntag offen": "sorties", "Silvester Feuerwerk erlaubt": "sorties", "krank im Urlaub": "conges",
+    "ich kann meine Steuern nicht zahlen": "declaration_impot", "Nebenkosten zu hoch": "bail",
+    "Gemeinde will mich nicht anmelden": "arrivee", "umsonst probearbeiten": "contrat_travail", "was kostet der Krankenwagen": "sante_pratique",
     "arbeite ohne Vertrag": "contrat_travail", "stillen bei der Arbeit": "conge_parental", "Taxifahrer werden": "emploi", "Steuern auf Zinsen": "declaration_impot",
     "ich will die Bank wechseln": "banque",
     "aus der Wohngemeinschaft ausziehen": "bail", "mein Konto ist überzogen": "banque", "samstags arbeiten": "contrat_travail", "Wasserrechnung zu hoch": "probleme_logement",
@@ -145,6 +154,9 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "negozi aperti la domenica": "sorties", "fuochi d'artificio a capodanno": "sorties", "mi sono ammalato in ferie": "conges",
+    "non riesco a pagare le tasse": "declaration_impot", "spese condominiali troppo alte": "bail",
+    "il comune rifiuta la mia iscrizione": "arrivee", "giorno di prova gratis al lavoro": "contrat_travail", "quanto costa l'ambulanza": "sante_pratique",
     "lavoro senza contratto": "contrat_travail", "allattare al lavoro": "conge_parental", "diventare tassista": "emploi", "tasse sugli interessi": "declaration_impot",
     "voglio cambiare banca": "banque",
     "lasciare una casa condivisa": "bail", "il mio conto è in rosso": "banque", "lavorare il sabato": "contrat_travail", "bolletta dell'acqua troppo alta": "probleme_logement",
@@ -191,6 +203,9 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "tiendas abiertas el domingo": "sorties", "petardos en nochevieja": "sorties", "me puse enfermo en vacaciones": "conges",
+    "no puedo pagar los impuestos": "declaration_impot", "gastos de comunidad muy altos": "bail",
+    "el municipio no quiere inscribirme": "arrivee", "día de prueba gratis en el trabajo": "contrat_travail", "cuánto cuesta la ambulancia": "sante_pratique",
     "trabajo sin contrato": "contrat_travail", "dar el pecho en el trabajo": "conge_parental", "quiero ser taxista": "emploi", "impuestos por los intereses de mis ahorros": "declaration_impot",
     "quiero cambiar de banco": "banque",
     "dejar un piso compartido": "bail", "mi cuenta está en números rojos": "banque", "trabajar los sábados": "contrat_travail", "factura del agua muy alta": "probleme_logement",
