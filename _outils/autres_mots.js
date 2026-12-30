@@ -5,6 +5,7 @@
 "use strict";
 module.exports = {
   en: {
+    "Rats, mice or bed bugs in my home, what can I do?": ["rats in the cellar", "mice in my flat"],
     "Can my boss film me or monitor me at work?": ["camera at work is it legal", "can my employer read my emails"],
     "How much do you get when you are dismissed, depending on length of service?": ["severance pay after 10 years", "redundancy pay"],
     "I changed my mind: must the shop refund me?": ["can I return something to the shop", "return an item I bought in store"],
@@ -125,6 +126,7 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "Ratos, ratazanas ou percevejos em casa, o que fazer?": ["ratos na cave"],
     "O patrão pode filmar-me ou vigiar-me no trabalho?": ["câmara no trabalho é legal", "câmaras de vigilância no trabalho"],
     "Quanto se recebe quando se é despedido, conforme a antiguidade?": ["indemnização por despedimento 10 anos"],
     "Mudei de ideias: a loja tem de me reembolsar?": ["posso devolver uma compra na loja"],
@@ -236,6 +238,7 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche"]
   },
   de: {
+    "Ratten, Mäuse oder Bettwanzen in der Wohnung: Was tun?": ["Ratten im Keller", "Mäuse in der Wohnung"],
     "Darf mein Chef mich bei der Arbeit filmen oder überwachen?": ["Kamera am Arbeitsplatz erlaubt", "Videoüberwachung am Arbeitsplatz"],
     "Wird Nachtarbeit besser bezahlt?": ["Nachtarbeit Zuschlag", "Nachtzuschlag"],
     "Wie viel bekommt man bei einer Kündigung, je nach Dienstjahren?": ["Abfindung nach 10 Jahren", "Abfindung bei Kündigung"],
@@ -360,6 +363,7 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Ratti, topi o cimici dei letti in casa, che fare?": ["topi in cantina"],
     "Il lavoro notturno è pagato di più?": ["lavoro notturno supplemento"],
     "La mia azienda mette tutti in cassa integrazione (chômage partiel): quanto riceverò?": ["cassa integrazione quanto ricevo"],
     "Il datore può filmarmi o sorvegliarmi al lavoro?": ["telecamera al lavoro è legale", "telecamere sul posto di lavoro"],
@@ -471,6 +475,7 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido"]
   },
   es: {
+    "Ratas, ratones o chinches en casa, ¿qué hago?": ["ratas en el sótano"],
     "¿Puede mi jefe grabarme o vigilarme en el trabajo?": ["cámara en el trabajo es legal", "cámaras de vigilancia en el trabajo"],
     "¿Se paga más el trabajo nocturno?": ["trabajo nocturno suplemento", "plus de nocturnidad"],
     "¿Cuánto se cobra al ser despedido, según la antigüedad?": ["indemnización por despido 10 años"],

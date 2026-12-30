@@ -708,6 +708,9 @@ function guideTrad(l) {
   });
   // Les autres façons de dire une question, rangées par le numéro de la question.
   G.forEach(function (f) { f.q.forEach(function (x, i) { if (A[x[0]]) { (f.a = f.a || {})[i] = A[x[0]]; servies++; } }); });
+  // Deux questions traduites avec les mêmes mots trahissent une réponse écrite deux fois en français.
+  var vues = {};
+  G.forEach(function (f) { f.q.forEach(function (x) { if (vues[x[0]]) throw new Error("Question en double, " + l + " : « " + x[0] + " » dans " + vues[x[0]] + " et " + f.f); vues[x[0]] = f.f; }); });
   if (servies !== Object.keys(A).length) throw new Error("_outils/autres_mots.js, " + l + " : question inconnue ou en double : " + Object.keys(A).filter(function (q) { return !G.some(function (f) { return f.q.some(function (x) { return x[0] === q; }); }); }).join(" | "));
   return G.concat(outilsGuide(l));
 }

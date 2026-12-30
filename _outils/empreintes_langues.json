@@ -76,7 +76,8 @@
    "Combien touche-t-on à la naissance d'un enfant ?": "142d4576f3f6",
    "Quel est le montant des allocations familiales ?": "a2c6881215fc",
    "Mon enfant a 18 ans, les allocations continuent-elles ?": "46516eb2f0ae",
-   "Je suis frontalier, quel pays paie les allocations familiales ?": "5a631be9143a"
+   "Je suis frontalier, quel pays paie les allocations familiales ?": "5a631be9143a",
+   "En garde alternée, quel parent touche les allocations familiales ?": "772ae39c7f43"
   },
   "garde": {
    "corps": "f689bb139d06",
@@ -318,7 +319,8 @@
    "Il y a un dégât des eaux chez moi, que faire ?": "b203cc9f27a6",
    "Dois-je repeindre l'appartement avant de partir ?": "95bdfa429a3d",
    "Ma facture d'électricité est trop élevée, que faire ?": "701d88068e3e",
-   "À quelle distance du voisin planter une haie ou un arbre ?": "9843897cbd07"
+   "À quelle distance du voisin planter une haie ou un arbre ?": "9843897cbd07",
+   "J'ai un nid de frelons ou de guêpes chez moi, que faire ?": "76ba83bb3ef0"
   },
   "violences": {
    "corps": "c91e3299a1fd",
@@ -437,7 +439,8 @@
    "La TVA sur un logement neuf est-elle toujours de 3 % ?": "9d4da8b3db72",
    "Pouvons-nous acheter un logement à deux sans être mariés ?": "028e5fac6f37",
    "Acheter sur plan (VEFA) : quand dois-je payer ?": "f10b83ef6990",
-   "Je loue mon garage, mon parking ou mon logement : dois-je le déclarer ?": "2e21134e7a48"
+   "Je loue mon garage, mon parking ou mon logement : dois-je le déclarer ?": "2e21134e7a48",
+   "Ma maison neuve a des fissures ou des défauts, qui doit réparer ?": "fab995df8420"
   },
   "vehicule": {
    "corps": "f6cb06fe922b",
@@ -529,7 +532,8 @@
    "corps": "48a27db631b6",
    "Qui garde le logement en cas de divorce ?": "2e63e51a2dbe",
    "Comment divorcer au Luxembourg ?": "d84c752498ea",
-   "Mon ex veut déménager avec les enfants, en a-t-il le droit ?": "5c2df03b51d1"
+   "Mon ex veut déménager avec les enfants, en a-t-il le droit ?": "5c2df03b51d1",
+   "Comment se calcule la pension alimentaire pour un enfant ?": "94d224c8f5fb"
   },
   "deces": {
    "corps": "6e55d8ac6096",
@@ -792,7 +796,8 @@
    "Combien touche-t-on à la naissance d'un enfant ?": "142d4576f3f6",
    "Quel est le montant des allocations familiales ?": "a2c6881215fc",
    "Mon enfant a 18 ans, les allocations continuent-elles ?": "46516eb2f0ae",
-   "Je suis frontalier, quel pays paie les allocations familiales ?": "5a631be9143a"
+   "Je suis frontalier, quel pays paie les allocations familiales ?": "5a631be9143a",
+   "En garde alternée, quel parent touche les allocations familiales ?": "772ae39c7f43"
   },
   "garde": {
    "corps": "f689bb139d06",
@@ -1015,7 +1020,8 @@
    "Il y a un dégât des eaux chez moi, que faire ?": "b203cc9f27a6",
    "Dois-je repeindre l'appartement avant de partir ?": "95bdfa429a3d",
    "Ma facture d'électricité est trop élevée, que faire ?": "701d88068e3e",
-   "À quelle distance du voisin planter une haie ou un arbre ?": "9843897cbd07"
+   "À quelle distance du voisin planter une haie ou un arbre ?": "9843897cbd07",
+   "J'ai un nid de frelons ou de guêpes chez moi, que faire ?": "76ba83bb3ef0"
   },
   "violences": {
    "corps": "c91e3299a1fd",
@@ -1134,7 +1140,8 @@
    "Acheter un logement à deux sans être mariés, à quoi faire attention ?": "eee0763d1109",
    "Pouvons-nous acheter un logement à deux sans être mariés ?": "028e5fac6f37",
    "Acheter sur plan (VEFA) : quand dois-je payer ?": "f10b83ef6990",
-   "Je loue mon garage, mon parking ou mon logement : dois-je le déclarer ?": "2e21134e7a48"
+   "Je loue mon garage, mon parking ou mon logement : dois-je le déclarer ?": "2e21134e7a48",
+   "Ma maison neuve a des fissures ou des défauts, qui doit réparer ?": "fab995df8420"
   },
   "vehicule": {
    "corps": "f6cb06fe922b",
@@ -1226,7 +1233,8 @@
    "corps": "48a27db631b6",
    "Qui garde le logement en cas de divorce ?": "2e63e51a2dbe",
    "Comment divorcer au Luxembourg ?": "d84c752498ea",
-   "Mon ex veut déménager avec les enfants, en a-t-il le droit ?": "5c2df03b51d1"
+   "Mon ex veut déménager avec les enfants, en a-t-il le droit ?": "5c2df03b51d1",
+   "Comment se calcule la pension alimentaire pour un enfant ?": "94d224c8f5fb"
   },
   "deces": {
    "corps": "6e55d8ac6096",
@@ -1489,7 +1497,8 @@
    "Combien touche-t-on à la naissance d'un enfant ?": "142d4576f3f6",
    "Quel est le montant des allocations familiales ?": "a2c6881215fc",
    "Mon enfant a 18 ans, les allocations continuent-elles ?": "46516eb2f0ae",
-   "Je suis frontalier, quel pays paie les allocations familiales ?": "5a631be9143a"
+   "Je suis frontalier, quel pays paie les allocations familiales ?": "5a631be9143a",
+   "En garde alternée, quel parent touche les allocations familiales ?": "772ae39c7f43"
   },
   "garde": {
    "corps": "f689bb139d06",
@@ -1712,7 +1721,8 @@
    "Il y a un dégât des eaux chez moi, que faire ?": "b203cc9f27a6",
    "Dois-je repeindre l'appartement avant de partir ?": "95bdfa429a3d",
    "Ma facture d'électricité est trop élevée, que faire ?": "701d88068e3e",
-   "À quelle distance du voisin planter une haie ou un arbre ?": "9843897cbd07"
+   "À quelle distance du voisin planter une haie ou un arbre ?": "9843897cbd07",
+   "J'ai un nid de frelons ou de guêpes chez moi, que faire ?": "76ba83bb3ef0"
   },
   "violences": {
    "corps": "c91e3299a1fd",
@@ -1831,7 +1841,8 @@
    "Acheter un logement à deux sans être mariés, à quoi faire attention ?": "eee0763d1109",
    "Pouvons-nous acheter un logement à deux sans être mariés ?": "028e5fac6f37",
    "Acheter sur plan (VEFA) : quand dois-je payer ?": "f10b83ef6990",
-   "Je loue mon garage, mon parking ou mon logement : dois-je le déclarer ?": "2e21134e7a48"
+   "Je loue mon garage, mon parking ou mon logement : dois-je le déclarer ?": "2e21134e7a48",
+   "Ma maison neuve a des fissures ou des défauts, qui doit réparer ?": "fab995df8420"
   },
   "vehicule": {
    "corps": "f6cb06fe922b",
@@ -1923,7 +1934,8 @@
    "corps": "48a27db631b6",
    "Qui garde le logement en cas de divorce ?": "2e63e51a2dbe",
    "Comment divorcer au Luxembourg ?": "d84c752498ea",
-   "Mon ex veut déménager avec les enfants, en a-t-il le droit ?": "5c2df03b51d1"
+   "Mon ex veut déménager avec les enfants, en a-t-il le droit ?": "5c2df03b51d1",
+   "Comment se calcule la pension alimentaire pour un enfant ?": "94d224c8f5fb"
   },
   "deces": {
    "corps": "6e55d8ac6096",
@@ -2322,7 +2334,8 @@
    "Combien touche-t-on à la naissance d'un enfant ?": "142d4576f3f6",
    "Quel est le montant des allocations familiales ?": "a2c6881215fc",
    "Mon enfant a 18 ans, les allocations continuent-elles ?": "46516eb2f0ae",
-   "Je suis frontalier, quel pays paie les allocations familiales ?": "5a631be9143a"
+   "Je suis frontalier, quel pays paie les allocations familiales ?": "5a631be9143a",
+   "En garde alternée, quel parent touche les allocations familiales ?": "772ae39c7f43"
   },
   "violences": {
    "corps": "c91e3299a1fd",
@@ -2524,7 +2537,8 @@
    "Il y a un dégât des eaux chez moi, que faire ?": "b203cc9f27a6",
    "Dois-je repeindre l'appartement avant de partir ?": "95bdfa429a3d",
    "Ma facture d'électricité est trop élevée, que faire ?": "701d88068e3e",
-   "À quelle distance du voisin planter une haie ou un arbre ?": "9843897cbd07"
+   "À quelle distance du voisin planter une haie ou un arbre ?": "9843897cbd07",
+   "J'ai un nid de frelons ou de guêpes chez moi, que faire ?": "76ba83bb3ef0"
   },
   "emploi": {
    "corps": "8a7fa8a01ee4",
@@ -2592,7 +2606,8 @@
    "La TVA sur un logement neuf est-elle toujours de 3 % ?": "9d4da8b3db72",
    "Pouvons-nous acheter un logement à deux sans être mariés ?": "028e5fac6f37",
    "Acheter sur plan (VEFA) : quand dois-je payer ?": "f10b83ef6990",
-   "Je loue mon garage, mon parking ou mon logement : dois-je le déclarer ?": "2e21134e7a48"
+   "Je loue mon garage, mon parking ou mon logement : dois-je le déclarer ?": "2e21134e7a48",
+   "Ma maison neuve a des fissures ou des défauts, qui doit réparer ?": "fab995df8420"
   },
   "telecom": {
    "corps": "ac4d81bd6a3a",
@@ -2644,7 +2659,8 @@
    "corps": "48a27db631b6",
    "Qui garde le logement en cas de divorce ?": "2e63e51a2dbe",
    "Comment divorcer au Luxembourg ?": "d84c752498ea",
-   "Mon ex veut déménager avec les enfants, en a-t-il le droit ?": "5c2df03b51d1"
+   "Mon ex veut déménager avec les enfants, en a-t-il le droit ?": "5c2df03b51d1",
+   "Comment se calcule la pension alimentaire pour un enfant ?": "94d224c8f5fb"
   },
   "deces": {
    "corps": "6e55d8ac6096",
