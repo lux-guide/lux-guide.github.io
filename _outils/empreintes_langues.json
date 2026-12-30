@@ -323,7 +323,8 @@
    "Dois-je repeindre l'appartement avant de partir ?": "95bdfa429a3d",
    "Ma facture d'électricité est trop élevée, que faire ?": "701d88068e3e",
    "À quelle distance du voisin planter une haie ou un arbre ?": "9843897cbd07",
-   "J'ai un nid de frelons ou de guêpes chez moi, que faire ?": "76ba83bb3ef0"
+   "J'ai un nid de frelons ou de guêpes chez moi, que faire ?": "76ba83bb3ef0",
+   "Il y a de la moisissure dans mon logement, que faire ?": "f0a6adb78ac7"
   },
   "violences": {
    "corps": "c91e3299a1fd",
@@ -371,7 +372,8 @@
    "À quel âge peut-on partir à la retraite au Luxembourg ?": "f0f7c6905760",
    "J'ai travaillé en France puis au Luxembourg, est-ce que mes années françaises comptent ?": "887309b0dc68",
    "Je vis au Luxembourg avec une pension française, belge ou allemande : où payer l'impôt ?": "ee9c4007276f",
-   "Où voir mon relevé de carrière pour la pension ?": "a6243143db7d"
+   "Où voir mon relevé de carrière pour la pension ?": "a6243143db7d",
+   "Je vis à l'étranger avec une pension luxembourgeoise, dois-je envoyer un certificat de vie ?": "7dcbca42aa0b"
   },
   "sante_pratique": {
    "corps": "9c3e15276e63",
@@ -484,7 +486,8 @@
    "Combien coûtent les cotisations sociales quand on est indépendant ?": "4f0adb52caca",
    "Comment un indépendant paie-t-il ses impôts ?": "192807a5a4de",
    "Comment ouvrir un restaurant ou un café ?": "474cab035200",
-   "Peut-on exercer une activité indépendante en plus d'un emploi salarié ?": "16d433df8b96"
+   "Peut-on exercer une activité indépendante en plus d'un emploi salarié ?": "16d433df8b96",
+   "Faut-il une autorisation pour vendre en ligne ?": "e249de432e96"
   },
   "etudes": {
    "corps": "0653a7f266e7",
@@ -1032,7 +1035,8 @@
    "Dois-je repeindre l'appartement avant de partir ?": "95bdfa429a3d",
    "Ma facture d'électricité est trop élevée, que faire ?": "701d88068e3e",
    "À quelle distance du voisin planter une haie ou un arbre ?": "9843897cbd07",
-   "J'ai un nid de frelons ou de guêpes chez moi, que faire ?": "76ba83bb3ef0"
+   "J'ai un nid de frelons ou de guêpes chez moi, que faire ?": "76ba83bb3ef0",
+   "Il y a de la moisissure dans mon logement, que faire ?": "f0a6adb78ac7"
   },
   "violences": {
    "corps": "c91e3299a1fd",
@@ -1080,7 +1084,8 @@
    "À quel âge peut-on partir à la retraite au Luxembourg ?": "f0f7c6905760",
    "J'ai travaillé en France puis au Luxembourg, est-ce que mes années françaises comptent ?": "887309b0dc68",
    "Où voir mon relevé de carrière pour la pension ?": "a6243143db7d",
-   "Puis-je toucher ma pension luxembourgeoise à l'étranger ?": "4ee62ec3932c"
+   "Puis-je toucher ma pension luxembourgeoise à l'étranger ?": "4ee62ec3932c",
+   "Je vis à l'étranger avec une pension luxembourgeoise, dois-je envoyer un certificat de vie ?": "7dcbca42aa0b"
   },
   "sante_pratique": {
    "corps": "9c3e15276e63",
@@ -1193,7 +1198,8 @@
    "Combien coûtent les cotisations sociales quand on est indépendant ?": "4f0adb52caca",
    "Comment un indépendant paie-t-il ses impôts ?": "192807a5a4de",
    "Comment ouvrir un restaurant ou un café ?": "474cab035200",
-   "Peut-on exercer une activité indépendante en plus d'un emploi salarié ?": "16d433df8b96"
+   "Peut-on exercer une activité indépendante en plus d'un emploi salarié ?": "16d433df8b96",
+   "Faut-il une autorisation pour vendre en ligne ?": "e249de432e96"
   },
   "etudes": {
    "corps": "0653a7f266e7",
@@ -1741,7 +1747,8 @@
    "Dois-je repeindre l'appartement avant de partir ?": "95bdfa429a3d",
    "Ma facture d'électricité est trop élevée, que faire ?": "701d88068e3e",
    "À quelle distance du voisin planter une haie ou un arbre ?": "9843897cbd07",
-   "J'ai un nid de frelons ou de guêpes chez moi, que faire ?": "76ba83bb3ef0"
+   "J'ai un nid de frelons ou de guêpes chez moi, que faire ?": "76ba83bb3ef0",
+   "Il y a de la moisissure dans mon logement, que faire ?": "f0a6adb78ac7"
   },
   "violences": {
    "corps": "c91e3299a1fd",
@@ -1789,7 +1796,8 @@
    "À quel âge peut-on partir à la retraite au Luxembourg ?": "f0f7c6905760",
    "J'ai travaillé en France puis au Luxembourg, est-ce que mes années françaises comptent ?": "887309b0dc68",
    "Je vis au Luxembourg avec une pension française, belge ou allemande : où payer l'impôt ?": "ee9c4007276f",
-   "Où voir mon relevé de carrière pour la pension ?": "a6243143db7d"
+   "Où voir mon relevé de carrière pour la pension ?": "a6243143db7d",
+   "Je vis à l'étranger avec une pension luxembourgeoise, dois-je envoyer un certificat de vie ?": "7dcbca42aa0b"
   },
   "sante_pratique": {
    "corps": "9c3e15276e63",
@@ -1902,7 +1910,8 @@
    "Combien coûtent les cotisations sociales quand on est indépendant ?": "4f0adb52caca",
    "Comment un indépendant paie-t-il ses impôts ?": "192807a5a4de",
    "Comment ouvrir un restaurant ou un café ?": "474cab035200",
-   "Peut-on exercer une activité indépendante en plus d'un emploi salarié ?": "16d433df8b96"
+   "Peut-on exercer une activité indépendante en plus d'un emploi salarié ?": "16d433df8b96",
+   "Faut-il une autorisation pour vendre en ligne ?": "e249de432e96"
   },
   "etudes": {
    "corps": "0653a7f266e7",
@@ -2505,7 +2514,8 @@
    "À quel âge peut-on partir à la retraite au Luxembourg ?": "f0f7c6905760",
    "J'ai travaillé en France puis au Luxembourg, est-ce que mes années françaises comptent ?": "887309b0dc68",
    "Je vis au Luxembourg avec une pension française, belge ou allemande : où payer l'impôt ?": "ee9c4007276f",
-   "Où voir mon relevé de carrière pour la pension ?": "a6243143db7d"
+   "Où voir mon relevé de carrière pour la pension ?": "a6243143db7d",
+   "Je vis à l'étranger avec une pension luxembourgeoise, dois-je envoyer un certificat de vie ?": "7dcbca42aa0b"
   },
   "deductions": {
    "corps": "9fb149ce3cf6",
@@ -2564,7 +2574,8 @@
    "Dois-je repeindre l'appartement avant de partir ?": "95bdfa429a3d",
    "Ma facture d'électricité est trop élevée, que faire ?": "701d88068e3e",
    "À quelle distance du voisin planter une haie ou un arbre ?": "9843897cbd07",
-   "J'ai un nid de frelons ou de guêpes chez moi, que faire ?": "76ba83bb3ef0"
+   "J'ai un nid de frelons ou de guêpes chez moi, que faire ?": "76ba83bb3ef0",
+   "Il y a de la moisissure dans mon logement, que faire ?": "f0a6adb78ac7"
   },
   "emploi": {
    "corps": "8a7fa8a01ee4",
@@ -2651,7 +2662,8 @@
    "Combien coûtent les cotisations sociales quand on est indépendant ?": "4f0adb52caca",
    "Comment un indépendant paie-t-il ses impôts ?": "192807a5a4de",
    "Comment ouvrir un restaurant ou un café ?": "474cab035200",
-   "Peut-on exercer une activité indépendante en plus d'un emploi salarié ?": "16d433df8b96"
+   "Peut-on exercer une activité indépendante en plus d'un emploi salarié ?": "16d433df8b96",
+   "Faut-il une autorisation pour vendre en ligne ?": "e249de432e96"
   },
   "etudes": {
    "corps": "0653a7f266e7",
