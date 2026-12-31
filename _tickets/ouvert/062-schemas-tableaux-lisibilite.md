@@ -7,6 +7,7 @@ Demandé le 31 décembre 2026 : faciliter la lecture et la compréhension, fiche
 - Vingt et un schémas en six langues (`_outils/schemas.js`, posés par `_outils/lisible.js`) : arrêt maladie, préavis, congé parental, arrivée, achat, chômage, bail, classes d'impôt, déclaration, permis, nationalité, allocations, pension, déménagement, école, garde, indépendant.
 - Délais et montants en gras, liens entre fiches dans le texte.
 - Tableau comparatif commun (`comparatif()` dans `_outils/pages.js`, `app/tableau.css`, `app/tableau.js`) : assurance vie, comparaison des lois.
+- Les mêmes schémas dans le guide interactif (`app/schemas.js`, fabriqué ; monter son `?v=` dans `app/ui.js` après une mise en ligne).
 - Titres collés et première colonne figée : salaires, cent communes, conventions, contrats habitation.
 - Menu à icônes et photos ; une icône par sujet (`_outils/icones.js`).
 - Carte de l'accueil à neuf grandeurs, au hasard, au choix ou selon les lectures.
@@ -14,7 +15,6 @@ Demandé le 31 décembre 2026 : faciliter la lecture et la compréhension, fiche
 ## Reste
 
 - Schémas, dans cet ordre : vehicule, titre_sejour, assurance_sante, deces, separation, frontalier, energie (après janvier).
-- Les schémas dans le guide interactif (`app/ui.js`), qui montre encore les fiches sans eux.
 - Tableaux comparatifs à créer : contrats de crèche et d'assistant parental, formules d'assurance auto, banque.
 - Relire les chiffres des schémas à chaque changement de barème : `_outils/schemas.js`.
 

@@ -1557,6 +1557,30 @@
     });
   }
 
+  // Les schémas de la fiche, les mêmes que sur sa page (app/schemas.js, fabriqué par
+  // _outils/pages.js). Un clic sur une autre fiche pendant le chargement ne les pose nulle part.
+  var schemasDemandes = null;
+  function poserSchemas(id, texte) {
+    function poser() {
+      ((window.SCHEMAS || {})[id] || []).forEach(function (s) {
+        var h = texte.querySelectorAll("h2"), ou = s[0] ? h[s[0] - 1] : texte.querySelector("p:not(.chapo)");
+        if (!ou) return;
+        while (ou.nextElementSibling && ou.nextElementSibling.classList.contains("sch")) ou = ou.nextElementSibling;
+        ou.insertAdjacentHTML("afterend", s[1]);
+      });
+    }
+    if (window.SCHEMAS) { poser(); return; }
+    if (!schemasDemandes) {
+      schemasDemandes = [];
+      var c = document.createElement("link"), n = document.createElement("script");
+      c.rel = "stylesheet"; c.href = "app/schemas.css?v=1";
+      n.src = "app/schemas.js?v=1";
+      n.onload = function () { schemasDemandes.forEach(function (f) { f(); }); };
+      document.head.appendChild(c); document.head.appendChild(n);
+    }
+    schemasDemandes.push(poser);
+  }
+
   function montrerFiche(id, sansHash) {
     var f = window.KB.fiches.filter(function (x) { return x.id === id; })[0];
     if (!f) { rendreFiches(); return; }
@@ -1614,6 +1638,8 @@
       });
       texte.appendChild(par);
     });
+
+    if (!guidee) poserSchemas(f.id, texte);
 
     (guidee ? [] : f.tableaux || []).forEach(function (t) {
       texte.appendChild(el("h3", null, t.titre));

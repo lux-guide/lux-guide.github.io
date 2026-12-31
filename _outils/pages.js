@@ -1469,6 +1469,14 @@ function ecrireAccueil() {
 ecrire("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
   plan.map(function (p) { return "<url><loc>" + SITE + p[0] + "</loc>" + (p[1] ? "<lastmod>" + p[1] + "</lastmod>" : "") + "</url>"; }).join("\n") + "\n</urlset>\n");
 ecrire("llms.txt", llms());
+// Les mêmes schémas pour le guide interactif de l'accueil (app/ui.js) : chargés à la première
+// fiche ouverte, eux et leur style, repris de fiches/page.css pour n'être écrits qu'une fois.
+ecrire("app/schemas.js", "// Fabriqué par _outils/pages.js : ne pas modifier ici, mais dans _outils/schemas.js.\nwindow.SCHEMAS = " + JSON.stringify(Object.keys(LISIBLE.SCHEMAS).reduce(function (o, id) {
+  o[id] = LISIBLE.SCHEMAS[id].map(function (x) { return [x.h, LISIBLE.schema(x, "fr")]; }); return o;
+}, {}), null, 0).replace(/\],"/g, '],\n"') + ";\n");
+var STYLE_SCH = lire("fiches/page.css").match(/\/\* -+ Les schémas [\s\S]*?@media print \{ \.sch \{[^\n]*\n/);
+if (!STYLE_SCH) throw new Error("Le style des schémas n'est plus dans fiches/page.css.");
+ecrire("app/schemas.css", "/* Repris de fiches/page.css par _outils/pages.js. */\n" + STYLE_SCH[0]);
 ecrire("robots.txt", "User-agent: *\nAllow: /\n\nSitemap: " + SITE + "sitemap.xml\n");
 
 // Une fiche retirée de la base laisse une page orpheline : on la signale, on ne l'efface pas.

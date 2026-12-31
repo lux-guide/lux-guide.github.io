@@ -1,0 +1,53 @@
+/* Repris de fiches/page.css par _outils/pages.js. */
+/* ---------- Les schémas (_outils/schemas.js) ----------
+   Une seule teinte, plus ou moins soutenue : la couleur dit l'ordre ou la série, jamais
+   l'information seule, qui est toujours écrite. */
+.sch { margin: 22px 0 28px; padding: 20px 22px 22px; border: 1px solid var(--border); border-radius: 16px; background: var(--surface); }
+.sch figcaption { margin: 0 0 18px; font-size: 16px; font-weight: 650; line-height: 1.35; color: var(--text); }
+.sch ol { list-style: none; margin: 0; padding: 0; display: flex; }
+.sch li { display: flex; flex-direction: column; margin: 0; font-size: 14.5px; line-height: 1.4; color: var(--muted); }
+.sch li b { margin: 2px 0; font-size: 16px; font-weight: 650; line-height: 1.3; color: var(--text); }
+.sch .sch-q { font-size: 14px; font-weight: 650; color: var(--accent); }
+.detail-texte .sch .sch-note { margin: 18px 0 0; padding-top: 14px; border-top: 1px solid var(--border); font-size: 14.5px; line-height: 1.5; color: var(--text-2); }
+/* La frise : des périodes bout à bout, de la longueur de leur durée. */
+.sch-frise ol { gap: 4px; }
+.sch-frise li { flex: var(--p) 1 0; min-width: 132px; padding-right: 12px; }
+.sch-frise li::before { content: ""; height: 14px; margin: 0 -12px 12px 0; background: var(--accent); }
+.sch-frise li:nth-child(2)::before { background: color-mix(in srgb, var(--accent) 55%, var(--surface)); }
+.sch-frise li:nth-child(3)::before { background: color-mix(in srgb, var(--accent) 24%, var(--surface)); }
+.sch-frise li:first-child::before { border-radius: 7px 0 0 7px; }
+.sch-frise li:last-child::before { border-radius: 0 7px 7px 0; }
+/* Les étapes : une pastille par étape, reliées par un filet. */
+.sch-etapes ol { gap: 20px; }
+.sch-etapes li { flex: 1 1 0; position: relative; }
+.sch-ic { display: grid; place-items: center; width: 42px; height: 42px; margin-bottom: 12px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); }
+.sch-ic svg { width: 21px; height: 21px; }
+.sch-etapes li:not(:last-child)::after { content: ""; position: absolute; top: 20px; left: 52px; right: -10px; height: 2px; background: var(--border-fort); }
+/* Les barres : la valeur au bout, le nom de la série dans la légende. */
+.sch-cle { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+.detail-texte .sch .sch-cle { margin: -6px 0 16px; font-size: 14px; color: var(--text-2); }
+.sch-cle span::before { content: ""; display: inline-block; width: 12px; height: 12px; margin-right: 7px; border-radius: 4px; vertical-align: -1px; background: var(--b); }
+.sch .s0 { --b: var(--accent); }
+.sch .s1 { --b: color-mix(in srgb, var(--accent) 38%, var(--surface)); }
+.sch dl { display: grid; gap: 14px; margin: 0; }
+.sch dl > div { display: grid; grid-template-columns: minmax(120px, 34%) 1fr; gap: 4px 16px; align-items: center; }
+.sch dt { grid-row: span 2; font-size: 14.5px; line-height: 1.35; color: var(--text-2); }
+.sch dd { grid-column: 2; display: flex; align-items: center; gap: 10px; margin: 0; }
+.sch dd i { flex: none; width: calc((100% - var(--v, 86px)) * var(--k)); height: 16px; border-radius: 0 5px 5px 0; background: var(--b); }
+.sch dd b { flex: none; font-size: 14.5px; font-weight: 650; color: var(--text); font-variant-numeric: tabular-nums; }
+.sch-lu { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (max-width: 640px) {
+  .sch { padding: 18px 16px; }
+  .sch ol { flex-direction: column; }
+  .sch-frise li { flex: none; min-width: 0; position: relative; padding: 0 0 18px 26px; }
+  .sch-frise li:last-child { padding-bottom: 0; }
+  .sch-frise li::before { position: absolute; left: 0; top: 0; bottom: 0; width: 10px; height: auto; margin: 0; }
+  .sch-frise li:first-child::before { border-radius: 5px 5px 0 0; }
+  .sch-frise li:last-child::before { border-radius: 0 0 5px 5px; }
+  .sch-etapes li { flex: none; padding-left: 56px; min-height: 42px; }
+  .sch-ic { position: absolute; left: 0; top: 0; margin: 0; }
+  .sch-etapes li:not(:last-child)::after { top: 46px; bottom: -16px; left: 20px; right: auto; width: 2px; height: auto; }
+  .sch dl > div { grid-template-columns: 1fr; }
+  .sch dt, .sch dd { grid-column: 1; grid-row: auto; }
+}
+@media print { .sch { break-inside: avoid; } }
