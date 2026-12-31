@@ -392,7 +392,7 @@ function loisSalaire() {
     return /legilux/.test(s.u) && !/tabac/.test(s.t) && l.map(function (x) { return x.u; }).indexOf(s.u) === i; });
 }
 // Ce qu'il reste d'un brut, en part : un petit chiffre gris à côté du net.
-function part(n, brut, l) { return '<span class="part">' + Math.round(n / brut * 100) + (l === "en" ? "%" : "\u00a0%") + "</span>"; }
+function part(n, brut, l) { return ' <span class="part">' + Math.round(n / brut * 100) + (l === "en" ? "%" : "\u00a0%") + "</span>"; }
 // La barre du brut au net, au-dessus du détail. app/net.js la fait bouger avec les réponses.
 var BARRE_NET = { fr: ["Net", "Cotisations", "Impôt"], en: ["Net", "Contributions", "Tax"], pt: ["Líquido", "Contribuições", "Imposto"], de: ["Netto", "Beiträge", "Steuer"], it: ["Netto", "Contributi", "Imposta"], es: ["Neto", "Cotizaciones", "Impuesto"] };
 function barreNet(x, l) {
