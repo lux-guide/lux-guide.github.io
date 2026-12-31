@@ -54,7 +54,8 @@
    "Comment saisir la commission des loyers ?": "1f425fffc9ec",
    "Je veux quitter une colocation, comment faire ?": "9c1c1551bca9",
    "Mes charges ont beaucoup augmenté, puis-je les contester ?": "8732785ff446",
-   "Le bail est au nom de mon ex, qui est parti, puis-je rester ?": "b4d34ddb59dc"
+   "Le bail est au nom de mon ex, qui est parti, puis-je rester ?": "b4d34ddb59dc",
+   "Qui paie la taxe des poubelles, le locataire ou le propriétaire ?": "133d4a015a32"
   },
   "chomage": {
    "corps": "4db5e95c91fe",
@@ -78,7 +79,8 @@
    "Mon enfant a 18 ans, les allocations continuent-elles ?": "46516eb2f0ae",
    "Je suis frontalier, quel pays paie les allocations familiales ?": "5a631be9143a",
    "En garde alternée, quel parent touche les allocations familiales ?": "772ae39c7f43",
-   "Existe-t-il une aide pour les fournitures scolaires ?": "d4f34e2cc686"
+   "Existe-t-il une aide pour les fournitures scolaires ?": "d4f34e2cc686",
+   "Je n'ai pas reçu mes allocations familiales, que faire ?": "12f202e03990"
   },
   "garde": {
    "corps": "f689bb139d06",
@@ -156,7 +158,8 @@
    "Je travaille pour une institution européenne, dans quelle école va mon enfant ?": "70a6185c934d",
    "Les cours de musique ou de danse sont-ils gratuits pour les enfants ?": "7cdea1d7ef86",
    "Mon enfant a du mal à l'école, qui peut l'aider ?": "ae9d900dab74",
-   "Mon enfant va-t-il apprendre à lire en français ou en allemand ?": "87a5fc9541f2"
+   "Mon enfant va-t-il apprendre à lire en français ou en allemand ?": "87a5fc9541f2",
+   "Mon enfant a une maladie, comment l'école peut-elle s'en occuper ?": "eed8888c5a24"
   },
   "impots_classes": {
    "corps": "b7128ff7443e",
@@ -168,7 +171,8 @@
    "Qui relève de la classe 1a ?": "ea66ed73e088",
    "Comment l'impôt est-il prélevé quand on est deux à travailler ?": "3fd2f44393e1",
    "Existe-t-il une classe d'impôt 1b ?": "f0448478719d",
-   "Quelle différence entre classe 1 et classe 2 ?": "767dbcca697b"
+   "Quelle différence entre classe 1 et classe 2 ?": "767dbcca697b",
+   "J'ai un deuxième emploi, combien d'impôt sur ce salaire ?": "8312ebefbb81"
   },
   "nationalite": {
    "corps": "a863b0f46ea7",
@@ -288,7 +292,8 @@
    "Mon train est en retard, puis-je être remboursé ?": "a83e35601526",
    "Le train est-il gratuit depuis Thionville, Arlon ou Trèves ?": "7f14023f1799",
    "Mon vélo électrique doit-il avoir une plaque ou une assurance ?": "f3ff6fc1e0ba",
-   "Y a-t-il des bus la nuit pour rentrer ?": "00ad38b8b8b4"
+   "Y a-t-il des bus la nuit pour rentrer ?": "00ad38b8b8b4",
+   "J'ai oublié un objet dans le bus, que faire ?": "e19c2582a71f"
   },
   "permis": {
    "corps": "3964c9b3c54c",
@@ -804,7 +809,8 @@
    "Comment saisir la commission des loyers ?": "1f425fffc9ec",
    "Je veux quitter une colocation, comment faire ?": "9c1c1551bca9",
    "Mes charges ont beaucoup augmenté, puis-je les contester ?": "8732785ff446",
-   "Le bail est au nom de mon ex, qui est parti, puis-je rester ?": "b4d34ddb59dc"
+   "Le bail est au nom de mon ex, qui est parti, puis-je rester ?": "b4d34ddb59dc",
+   "Qui paie la taxe des poubelles, le locataire ou le propriétaire ?": "133d4a015a32"
   },
   "chomage": {
    "corps": "4db5e95c91fe",
@@ -828,7 +834,8 @@
    "Mon enfant a 18 ans, les allocations continuent-elles ?": "46516eb2f0ae",
    "Je suis frontalier, quel pays paie les allocations familiales ?": "5a631be9143a",
    "En garde alternée, quel parent touche les allocations familiales ?": "772ae39c7f43",
-   "Existe-t-il une aide pour les fournitures scolaires ?": "d4f34e2cc686"
+   "Existe-t-il une aide pour les fournitures scolaires ?": "d4f34e2cc686",
+   "Je n'ai pas reçu mes allocations familiales, que faire ?": "12f202e03990"
   },
   "garde": {
    "corps": "f689bb139d06",
@@ -906,7 +913,8 @@
    "Je travaille pour une institution européenne, dans quelle école va mon enfant ?": "70a6185c934d",
    "Les cours de musique ou de danse sont-ils gratuits pour les enfants ?": "7cdea1d7ef86",
    "Mon enfant a du mal à l'école, qui peut l'aider ?": "ae9d900dab74",
-   "Mon enfant va-t-il apprendre à lire en français ou en allemand ?": "87a5fc9541f2"
+   "Mon enfant va-t-il apprendre à lire en français ou en allemand ?": "87a5fc9541f2",
+   "Mon enfant a une maladie, comment l'école peut-elle s'en occuper ?": "eed8888c5a24"
   },
   "impots_classes": {
    "corps": "b7128ff7443e",
@@ -918,7 +926,8 @@
    "Qui relève de la classe 1a ?": "ea66ed73e088",
    "Comment l'impôt est-il prélevé quand on est deux à travailler ?": "3fd2f44393e1",
    "Existe-t-il une classe d'impôt 1b ?": "f0448478719d",
-   "Quelle différence entre classe 1 et classe 2 ?": "767dbcca697b"
+   "Quelle différence entre classe 1 et classe 2 ?": "767dbcca697b",
+   "J'ai un deuxième emploi, combien d'impôt sur ce salaire ?": "8312ebefbb81"
   },
   "nationalite": {
    "corps": "a863b0f46ea7",
@@ -1019,7 +1028,8 @@
    "Comment aller à l'aéroport ?": "b1a13ec7a0cf",
    "Mon train est en retard, puis-je être remboursé ?": "a83e35601526",
    "Mon vélo électrique doit-il avoir une plaque ou une assurance ?": "f3ff6fc1e0ba",
-   "Y a-t-il des bus la nuit pour rentrer ?": "00ad38b8b8b4"
+   "Y a-t-il des bus la nuit pour rentrer ?": "00ad38b8b8b4",
+   "J'ai oublié un objet dans le bus, que faire ?": "e19c2582a71f"
   },
   "permis": {
    "corps": "3964c9b3c54c",
@@ -1535,7 +1545,8 @@
    "Comment saisir la commission des loyers ?": "1f425fffc9ec",
    "Je veux quitter une colocation, comment faire ?": "9c1c1551bca9",
    "Mes charges ont beaucoup augmenté, puis-je les contester ?": "8732785ff446",
-   "Le bail est au nom de mon ex, qui est parti, puis-je rester ?": "b4d34ddb59dc"
+   "Le bail est au nom de mon ex, qui est parti, puis-je rester ?": "b4d34ddb59dc",
+   "Qui paie la taxe des poubelles, le locataire ou le propriétaire ?": "133d4a015a32"
   },
   "chomage": {
    "corps": "4db5e95c91fe",
@@ -1559,7 +1570,8 @@
    "Mon enfant a 18 ans, les allocations continuent-elles ?": "46516eb2f0ae",
    "Je suis frontalier, quel pays paie les allocations familiales ?": "5a631be9143a",
    "En garde alternée, quel parent touche les allocations familiales ?": "772ae39c7f43",
-   "Existe-t-il une aide pour les fournitures scolaires ?": "d4f34e2cc686"
+   "Existe-t-il une aide pour les fournitures scolaires ?": "d4f34e2cc686",
+   "Je n'ai pas reçu mes allocations familiales, que faire ?": "12f202e03990"
   },
   "garde": {
    "corps": "f689bb139d06",
@@ -1637,7 +1649,8 @@
    "Je travaille pour une institution européenne, dans quelle école va mon enfant ?": "70a6185c934d",
    "Les cours de musique ou de danse sont-ils gratuits pour les enfants ?": "7cdea1d7ef86",
    "Mon enfant a du mal à l'école, qui peut l'aider ?": "ae9d900dab74",
-   "Mon enfant va-t-il apprendre à lire en français ou en allemand ?": "87a5fc9541f2"
+   "Mon enfant va-t-il apprendre à lire en français ou en allemand ?": "87a5fc9541f2",
+   "Mon enfant a une maladie, comment l'école peut-elle s'en occuper ?": "eed8888c5a24"
   },
   "impots_classes": {
    "corps": "b7128ff7443e",
@@ -1649,7 +1662,8 @@
    "Qui relève de la classe 1a ?": "ea66ed73e088",
    "Comment l'impôt est-il prélevé quand on est deux à travailler ?": "3fd2f44393e1",
    "Existe-t-il une classe d'impôt 1b ?": "f0448478719d",
-   "Quelle différence entre classe 1 et classe 2 ?": "767dbcca697b"
+   "Quelle différence entre classe 1 et classe 2 ?": "767dbcca697b",
+   "J'ai un deuxième emploi, combien d'impôt sur ce salaire ?": "8312ebefbb81"
   },
   "nationalite": {
    "corps": "a863b0f46ea7",
@@ -1750,7 +1764,8 @@
    "Mon train est en retard, puis-je être remboursé ?": "a83e35601526",
    "Le train est-il gratuit depuis Thionville, Arlon ou Trèves ?": "7f14023f1799",
    "Mon vélo électrique doit-il avoir une plaque ou une assurance ?": "f3ff6fc1e0ba",
-   "Y a-t-il des bus la nuit pour rentrer ?": "00ad38b8b8b4"
+   "Y a-t-il des bus la nuit pour rentrer ?": "00ad38b8b8b4",
+   "J'ai oublié un objet dans le bus, que faire ?": "e19c2582a71f"
   },
   "permis": {
    "corps": "3964c9b3c54c",
@@ -2265,7 +2280,8 @@
    "Comment saisir la commission des loyers ?": "1f425fffc9ec",
    "Je veux quitter une colocation, comment faire ?": "9c1c1551bca9",
    "Mes charges ont beaucoup augmenté, puis-je les contester ?": "8732785ff446",
-   "Le bail est au nom de mon ex, qui est parti, puis-je rester ?": "b4d34ddb59dc"
+   "Le bail est au nom de mon ex, qui est parti, puis-je rester ?": "b4d34ddb59dc",
+   "Qui paie la taxe des poubelles, le locataire ou le propriétaire ?": "133d4a015a32"
   },
   "contrat_travail": {
    "corps": "da455144cbe4",
@@ -2376,7 +2392,8 @@
    "Je travaille pour une institution européenne, dans quelle école va mon enfant ?": "70a6185c934d",
    "Les cours de musique ou de danse sont-ils gratuits pour les enfants ?": "7cdea1d7ef86",
    "Mon enfant a du mal à l'école, qui peut l'aider ?": "ae9d900dab74",
-   "Mon enfant va-t-il apprendre à lire en français ou en allemand ?": "87a5fc9541f2"
+   "Mon enfant va-t-il apprendre à lire en français ou en allemand ?": "87a5fc9541f2",
+   "Mon enfant a une maladie, comment l'école peut-elle s'en occuper ?": "eed8888c5a24"
   },
   "impots_classes": {
    "corps": "b7128ff7443e",
@@ -2388,7 +2405,8 @@
    "Qui relève de la classe 1a ?": "ea66ed73e088",
    "Comment l'impôt est-il prélevé quand on est deux à travailler ?": "3fd2f44393e1",
    "Existe-t-il une classe d'impôt 1b ?": "f0448478719d",
-   "Quelle différence entre classe 1 et classe 2 ?": "767dbcca697b"
+   "Quelle différence entre classe 1 et classe 2 ?": "767dbcca697b",
+   "J'ai un deuxième emploi, combien d'impôt sur ce salaire ?": "8312ebefbb81"
   },
   "vehicule": {
    "corps": "f6cb06fe922b",
@@ -2430,7 +2448,8 @@
    "Mon enfant a 18 ans, les allocations continuent-elles ?": "46516eb2f0ae",
    "Je suis frontalier, quel pays paie les allocations familiales ?": "5a631be9143a",
    "En garde alternée, quel parent touche les allocations familiales ?": "772ae39c7f43",
-   "Existe-t-il une aide pour les fournitures scolaires ?": "d4f34e2cc686"
+   "Existe-t-il une aide pour les fournitures scolaires ?": "d4f34e2cc686",
+   "Je n'ai pas reçu mes allocations familiales, que faire ?": "12f202e03990"
   },
   "violences": {
    "corps": "c91e3299a1fd",
@@ -2566,7 +2585,8 @@
    "Mon train est en retard, puis-je être remboursé ?": "a83e35601526",
    "Le train est-il gratuit depuis Thionville, Arlon ou Trèves ?": "7f14023f1799",
    "Mon vélo électrique doit-il avoir une plaque ou une assurance ?": "f3ff6fc1e0ba",
-   "Y a-t-il des bus la nuit pour rentrer ?": "00ad38b8b8b4"
+   "Y a-t-il des bus la nuit pour rentrer ?": "00ad38b8b8b4",
+   "J'ai oublié un objet dans le bus, que faire ?": "e19c2582a71f"
   },
   "pension": {
    "corps": "49c619c98413",

@@ -5,6 +5,9 @@
 "use strict";
 module.exports = {
   en: {
+    "Can my employer change my hours without my agreement?": ["my boss changed my schedule overnight", "employer changed my shifts"],
+    "I left something on the bus, what should I do?": ["I lost my bag on the bus tram train", "lost property bus"],
+    "My child has a medical condition, how can the school deal with it?": ["my child has asthma allergy school should know", "my kid is allergic what about the school canteen"],
     "Will childcare get cheaper in 2027?": ["childcare getting cheaper april 2027"],
     "How much does a personalised number plate cost?": ["custom license plate price"],
     "My used car has a fault, must the garage repair it?": ["second hand car warranty"],
@@ -177,12 +180,14 @@ module.exports = {
     "My licence comes from outside Europe. Is it valid?": ["Do I need to change my foreign driving licence", "Do I need to change my driving licence from India, China or Brazil", "exchange licence India USA Brazil Morocco Turkey"],
     "Am I protected against dismissal if I am pregnant?": ["I have been fired while pregnant", "my boss dismissed me because I am pregnant"],
     "How long do I have to register with the commune?": ["how long can I stay without registering"],
-    "How can I bring my family to Luxembourg?": ["my wife is joining me from Brazil", "my husband wants to join me here", "bring my husband and children here", "family visa for my wife"],
+    "How can I bring my family to Luxembourg?": ["bring my wife husband from india", "how do I bring my wife to Luxembourg", "my wife is joining me from Brazil", "my husband wants to join me here", "bring my husband and children here", "family visa for my wife"],
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "Esqueci-me de um objeto no autocarro, o que faço?": ["perdi a mochila mala no autocarro comboio"],
+    "O meu filho tem uma doença, como é que a escola pode ajudar?": ["o meu filho é alérgico asma escola avisar cantina"],
     "O meu carro usado tem um defeito, a oficina tem de o reparar?": ["garantia carro usado"],
-    "Que farmácia está aberta à noite?": ["farmácia de serviço"],
+    "Que farmácia está aberta à noite?": ["farmácia de serviço 1 de janeiro feriado", "farmácia de serviço"],
     "Posso ter dois empregos ao mesmo tempo?": ["posso ter dois trabalhos"],
     "Onde me posso vacinar, e é reembolsado?": ["vacina da gripe"],
     "A internet deixou de funcionar em casa, o que faço?": ["a internet não funciona"],
@@ -332,7 +337,7 @@ module.exports = {
     "A minha casa foi vendida. Tenho de sair?": ["o senhorio quer vender a casa, tenho de sair"],
     "Os transportes públicos são mesmo gratuitos?": ["o autocarro é grátis", "preciso de bilhete para o autocarro ou o elétrico"],
     "O bebé nasceu. O que faço primeiro?": ["como registo o meu bebé", "registar o nascimento"],
-    "Como pago uma multa de radar?": ["fui multado por excesso de velocidade", "recebi uma multa"],
+    "Como pago uma multa de radar?": ["apanhei uma multa de velocidade", "multa por excesso de velocidade", "fui multado por excesso de velocidade", "recebi uma multa"],
     "O patrão não me paga o salário. O que faço?": ["não recebi o salário", "Ainda não recebi o meu salário", "o meu patrão não me pagou", "salário em atraso", "não recebi o ordenado este mês"],
     "O senhorio não me devolve a caução. O que faço?": ["como recebo a caução de volta", "recuperar a caução"],
     "Como trazer os meus pais para o Luxemburgo?": ["trazer a minha mãe para viver comigo", "trazer o meu pai"],
@@ -340,9 +345,12 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche", "quanto custa a creche"]
   },
   de: {
+    "Ich habe mein Kindergeld nicht bekommen, was tun?": ["Kindergeld nicht angekommen", "Kindergeld kommt nicht wann"],
+    "Ich habe etwas im Bus vergessen, was tun?": ["Tasche Rucksack im Bus Zug verloren vergessen"],
+    "Mein Kind hat eine Krankheit, wie kann die Schule damit umgehen?": ["Kind Allergie Asthma Schule Bescheid sagen"],
     "Mein Gebrauchtwagen hat einen Mangel: Muss der Händler ihn reparieren?": ["Garantie Gebrauchtwagen Händler"],
     "Der andere Elternteil zahlt keinen Unterhalt. Was tun?": ["Unterhalt nicht gezahlt"],
-    "Welche Apotheke hat nachts geöffnet?": ["Notapotheke"],
+    "Welche Apotheke hat nachts geöffnet?": ["Apotheke offen Feiertag 1. Januar", "Notapotheke"],
     "Wo kann ich mich impfen lassen, und wird das bezahlt?": ["Grippeimpfung"],
     "Mein Internet zu Hause geht nicht mehr, was tun?": ["Internet funktioniert nicht"],
     "Ich komme aus einem Land außerhalb der EU: Zahle ich Zoll auf meine Möbel?": ["Möbel aus der Schweiz mitbringen Zoll"],
@@ -517,6 +525,8 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["Kita Kosten", "was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Ho dimenticato un oggetto sull'autobus, cosa faccio?": ["ho perso la borsa lo zaino sull'autobus treno"],
+    "Mio figlio ha una malattia, come può occuparsene la scuola?": ["figlio allergico asma scuola mensa avvisare"],
     "La mia auto usata ha un difetto, il venditore deve ripararla?": ["garanzia auto usata"],
     "Come si calcola l'assegno di mantenimento per un figlio?": ["quanto è l'assegno di mantenimento", "importo dell'assegno di mantenimento"],
     "Quale farmacia è aperta di notte?": ["farmacia di turno"],
@@ -678,6 +688,8 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido", "quanto costa l'asilo nido"]
   },
   es: {
+    "He olvidado algo en el autobús, ¿qué hago?": ["perdí el bolso la mochila en el autobús tren"],
+    "Mi hijo tiene una enfermedad, ¿cómo puede atenderlo la escuela?": ["hija alérgica asma escuela comedor avisar"],
     "Mi coche de segunda mano tiene un defecto, ¿debe repararlo el vendedor?": ["garantía coche de segunda mano"],
     "¿Qué farmacia está abierta por la noche?": ["farmacia de guardia"],
     "¿Dónde me puedo vacunar, y me lo reembolsan?": ["vacuna de la gripe"],

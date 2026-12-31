@@ -123,6 +123,16 @@ window.CHAT = (function () {
   // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
+    [/\b(deuxieme|second|2e|2eme) (emploi|travail|boulot|job|salaire)\b.*\b(impots?|taxe|retien\w*|taux)\b.*|\b(impots?|retien\w*|taux)\b.*\b(deuxieme|second|2e|2eme) (emploi|travail|boulot|job|salaire)\b.*/g, "deuxieme emploi combien impot sur ce salaire"],
+    [/\b(allergique|asthmatique|epileptique|diabetique|allergie|asthme|diabete|epilepsie)\b.*\b(ecole|creche|cantine|maison relais|instituteur|institutrice)\b.*/g, "enfant maladie ecole s en occuper pai"],
+    [/\b(pere|mere|papa|maman|frere|soeur|fils|fille|mari|femme|grand pere|grand mere) (est |vient de )?(mort|morte|mourir|decede|decedee|deceder)\b.*\bcombien de jours\b.*/g, "combien de jours de conge pour un deces"],
+    [/\b(pacse|pacser|pacs)\b.*\bjours? de conges?\b/g, "combien de jours de conge pour un mariage partenariat"],
+    [/\bpasser a temps partiel\b.*/g, "demander a passer a temps partiel"],
+    [/\b(vieux |vieille )?(frigo|refrigerateur|lave linge|congelateur)\b/g, "frigo appareil electrique"],
+    [/\bmedecin (de garde |ouvert )?(le |au )?(1er|premier) janvier\b|\bmedecin de garde\b/g, "medecin voir le soir ou le dimanche"],
+    [/\bpharmacie (de garde |ouverte )?(le |au )?(1er|premier) janvier\b/g, "pharmacie ouverte la nuit"],
+    [/\bj habite (au )?(luxembourg )?(et|mais) je travaille (en|dans un pays) (allemagne|france|belgique|voisin)\b|\bje travaille en (allemagne|france|belgique) (et|mais) j habite\b/g, "j habite au luxembourg mais je travaille dans un pays voisin"],
+    [/\bpeindre (les murs|mon appart\w*|mon logement|ma chambre)\b/g, "repeindre changer la couleur pendant le bail"],
     [/\bapprenne(nt)? a lire\b/g, "apprendre a lire"],
     [/\b(enlever|deduire|deduise|retirer|avancer) (la |ma |une )?prime\b.*\b(voiture|auto)( electrique)?\b/g, "avancer la prime pour une voiture electrique concessionnaire"],
     [/\bavancer (l argent|le prix|la somme)( \w+)? .*\b(pompe a chaleur|isolation|travaux|fenetres)\b/g, "aide pour isoler ma maison"],

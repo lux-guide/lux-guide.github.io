@@ -8,6 +8,7 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "my son has asthma what should the school know": "ecole", "I lost my bag on the bus": "transport", "my family allowance has not arrived": "allocations", "who pays for the bins tenant or landlord": "bail", "my boss changed my schedule overnight": "contrat_travail", "how do I bring my wife from india": "titre_sejour", "tax on a second job": "impots_classes",
     "will my son learn to read in french at school": "ecole", "is childcare getting cheaper in april 2027": "garde", "can the dealer deduct the electric car grant": "vehicule",
     "how much is a custom license plate": "vehicule", "can I change my health insurance fund": "assurance_sante",
     "second hand car warranty": "reclamation",
@@ -87,6 +88,7 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "o meu filho é alérgico a quem digo na escola": "ecole", "perdi a mochila no autocarro": "transport", "o abono de família não chegou": "allocations", "apanhei uma multa de velocidade": "permis", "farmácia de serviço no dia 1 de janeiro": "sante_pratique", "imposto do segundo emprego": "impots_classes",
     "o meu filho pode aprender a ler em francês na escola": "ecole", "a creche vai ser mais barata em abril de 2027": "garde",
     "quero mudar de caixa de doença": "assurance_sante",
     "garantia carro usado": "reclamation",
@@ -167,6 +169,7 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "mein Kind hat eine Allergie wer sagt es der Schule": "ecole", "Tasche im Bus vergessen": "transport", "Kindergeld nicht angekommen": "allocations", "Apotheke offen am 1. Januar": "sante_pratique", "Steuer auf den zweiten Job": "impots_classes",
     "kann mein Kind auf Französisch lesen lernen": "ecole", "wird die Krippe billiger": "garde",
     "Wunschkennzeichen Kosten": "vehicule", "Krankenkasse wechseln": "assurance_sante",
     "Garantie Gebrauchtwagen Händler": "reclamation",
@@ -247,6 +250,7 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "mio figlio è allergico a scuola cosa faccio": "ecole", "ho perso la borsa sull'autobus": "transport", "assegni familiari non arrivati": "allocations", "tasse sul secondo lavoro": "impots_classes",
     "mio figlio può imparare a leggere in francese a scuola": "ecole", "il nido costerà meno ad aprile 2027": "garde",
     "ogni quanto la revisione dell'auto": "vehicule",
     "garanzia auto usata": "reclamation",
@@ -327,6 +331,7 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "mi hija es alérgica qué hago en la escuela": "ecole", "perdí el bolso en el autobús": "transport", "no me han pagado la prestación familiar": "allocations", "impuesto del segundo empleo": "impots_classes",
     "mi hijo puede aprender a leer en francés en la escuela": "ecole", "la guardería será más barata en abril de 2027": "garde",
     "cada cuánto la inspección del coche": "vehicule",
     "garantía coche de segunda mano": "reclamation", "no me funciona internet": "telecom",
