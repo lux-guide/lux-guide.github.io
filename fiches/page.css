@@ -77,7 +77,8 @@
 .fp-large [aria-sort="ascending"] button::after { content: " \2191"; }
 .fp-large [aria-sort="descending"] button::after { content: " \2193"; }
 .fp-large tbody th { position: sticky; left: 0; z-index: 1; padding: 0; background: var(--surface); color: var(--text); font-size: 14.5px; text-transform: none; letter-spacing: 0; }
-.fp-large tbody th a { display: flex; align-items: center; min-height: 44px; padding: 0 16px; }
+.fp-large tbody th a { display: flex; align-items: center; min-height: 44px; padding: 0 16px; color: var(--text); text-decoration: none; }
+.fp-large tbody th a:hover, .fp-large tbody th a:focus-visible { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
 .fp-large td { padding: 0 16px; white-space: nowrap; }
 .fp-large .vide { color: var(--muted); font-size: 13px; }
 @media (max-width: 700px) { .fp-large tbody th a { max-width: 128px; padding: 4px 10px; } .fp-large td { padding: 0 12px; } .fp-large thead button { padding: 6px 12px; } .fp .table-wrap:not(.fp-large) :is(th, td) { padding: 11px 9px; letter-spacing: 0; } }
@@ -119,7 +120,8 @@
 @media print { .en-nav { display: none; } }
 :root:not([lang="fr"]) { --h-bas: 0px; }
 /* La page des sources */
-.src-liste { list-style: none; margin: 0 0 34px; padding: 0; }
+.src-liste, .fp .src-liste { list-style: none; margin: 0 0 34px; padding: 0; }
+a.btn { text-decoration: none; }
 .src-liste li { padding: 13px 0; border-top: 1px solid var(--border); overflow-wrap: anywhere; }
 .src-liste p { margin: 4px 0 0; font-size: 14px; line-height: 1.5; color: var(--muted); }
 /* La question posée dans une autre langue, en haut du sommaire */
@@ -144,6 +146,7 @@
 .fp-net[hidden] { display: none; }
 .fp-net label { display: grid; gap: 6px; font-size: 15px; font-weight: 600; align-content: end; }
 .fp-net input, .fp-net select { height: 50px; margin: 0; width: 100%; box-sizing: border-box; padding: 0 12px; border: 1px solid var(--border-fort); border-radius: 10px; background: var(--surface); color: var(--text); font: inherit; font-size: 16px; font-weight: 400; }
+.fp .fp-net select { height: 50px; min-height: 0; }
 .fp-net input:focus-visible, .fp-net select:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 #net-detail .total td { font-weight: 700; }
 .fp > .qu-page .qu-plus p { max-width: 72ch; }

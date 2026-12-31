@@ -25,5 +25,5 @@
       }).forEach(function (r) { corps.appendChild(r); });
     });
   });
-  titres[4].setAttribute("aria-sort", "ascending");
+  titres[2].setAttribute("aria-sort", "ascending");
 })();
