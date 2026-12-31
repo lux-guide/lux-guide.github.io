@@ -15,7 +15,7 @@ Demandé le 31 décembre 2026 : faciliter la lecture et la compréhension, fiche
 
 ## Reste
 
-- Tableaux comparatifs à créer : banque.
+- Tableau comparatif des banques (frais de compte, de carte, de virement) : bloqué le 31 décembre 2026, les sites des banques et le comparateur officiel ne sont pas joignables depuis la session. Ne rien écrire sans avoir lu leurs tarifs.
 - Relire les chiffres des schémas à chaque changement de barème : `_outils/schemas.js`.
 
 - Le graphe : y joindre les échéances et les lettres comme sujets à part.
