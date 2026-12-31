@@ -5,6 +5,10 @@
 "use strict";
 module.exports = {
   en: {
+    "My child is disabled or autistic, which school will they go to?": ["school for an autistic child"],
+    "Can I give money to my child without a notary?": ["give money to my son"],
+    "A tradesperson is charging me too much, what do I do?": ["the plumber charged me too much"],
+    "My mother or father is losing their memory, who can help?": ["my father has dementia"],
     "Where does a cross-border worker pay tax?": ["I live in Trier and work in Luxembourg which taxes"],
     "I worked in France and then in Luxembourg, do my French years count?": ["pension if I only worked 5 years here"],
     "My car breaks down on the motorway: what should I do?": ["my car won't start"],
@@ -200,6 +204,10 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "Para que escola vai uma criança com deficiência ou autismo?": ["escola para criança autista"],
+    "Posso dar dinheiro ao meu filho sem ir ao notário?": ["dar dinheiro ao meu filho"],
+    "Um profissional cobra-me demais, o que fazer?": ["o canalizador cobrou-me demais"],
+    "A minha mãe ou o meu pai está a perder a memória, quem ajuda?": ["o meu pai tem Alzheimer"],
     "O meu cônjuge não trabalha. Está segurado comigo?": ["seguro de saúde para a minha mulher"],
     "Trabalhei noutro país da Europa, esses anos contam para a reforma?": ["reforma trabalhei em Portugal e no Luxemburgo"],
     "Como escolher a comuna onde viver?": ["que comuna é boa para famílias"],
@@ -374,6 +382,10 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche", "quanto custa a creche"]
   },
   de: {
+    "Mein Kind ist behindert oder autistisch, in welche Schule kommt es?": ["Schule für autistisches Kind"],
+    "Kann ich meinem Kind ohne Notar Geld schenken?": ["meinem Sohn Geld geben"],
+    "Ein Handwerker verlangt zu viel, was tun?": ["Handwerkerrechnung zu hoch"],
+    "Meine Mutter oder mein Vater verliert das Gedächtnis, wer hilft?": ["mein Vater hat Demenz"],
     "Mit wie viel Jahren kann ich in Luxemburg in Rente gehen?": ["Rente ab wann"],
     "Wo zahle ich als Grenzgänger meine Steuern?": ["ich wohne in Trier wo zahle ich Steuern"],
     "Wie wähle ich die richtige Gemeinde?": ["welche Gemeinde ist gut für Familien"],
@@ -567,6 +579,10 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["Kita Kosten", "was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Mio figlio è disabile o autistico, in quale scuola andrà?": ["scuola per bambino autistico"],
+    "Posso dare dei soldi a mio figlio senza notaio?": ["dare soldi a mio figlio"],
+    "Un artigiano mi fa pagare troppo, cosa fare?": ["l'idraulico mi ha fatto pagare troppo"],
+    "Mia madre o mio padre perde la memoria, a chi rivolgersi?": ["mio padre ha l'Alzheimer"],
     "Ho lavorato in un altro paese europeo, quegli anni contano per la pensione?": ["pensione ho lavorato in Italia e in Lussemburgo"],
     "Cosa fare dopo un infortunio sul lavoro o nel tragitto?": ["incidente andando al lavoro"],
     "Come scegliere il comune dove vivere?": ["quale comune è adatto alle famiglie"],
@@ -743,6 +759,10 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido", "quanto costa l'asilo nido"]
   },
   es: {
+    "Mi hijo tiene una discapacidad o autismo, ¿a qué escuela irá?": ["escuela para niño autista"],
+    "¿Puedo dar dinero a mi hijo sin ir al notario?": ["dar dinero a mi hijo"],
+    "Un profesional me cobra demasiado, ¿qué hago?": ["el fontanero me ha cobrado demasiado"],
+    "Mi madre o mi padre pierde la memoria, ¿a quién acudir?": ["mi padre tiene Alzheimer"],
     "Trabajé en otro país europeo, ¿cuentan esos años para la jubilación?": ["jubilación trabajé en España y en Luxemburgo"],
     "¿Cómo elijo el municipio donde vivir?": ["qué municipio es bueno para familias"],
     "¿Cómo divorciarse en Luxemburgo?": ["mi marido me deja", "mi mujer me deja"],

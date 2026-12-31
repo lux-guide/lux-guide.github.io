@@ -160,7 +160,8 @@
    "Les cours de musique ou de danse sont-ils gratuits pour les enfants ?": "7cdea1d7ef86",
    "Mon enfant a du mal à l'école, qui peut l'aider ?": "ae9d900dab74",
    "Mon enfant va-t-il apprendre à lire en français ou en allemand ?": "87a5fc9541f2",
-   "Mon enfant a une maladie, comment l'école peut-elle s'en occuper ?": "eed8888c5a24"
+   "Mon enfant a une maladie, comment l'école peut-elle s'en occuper ?": "eed8888c5a24",
+   "Mon enfant est handicapé ou autiste, dans quelle école ira-t-il ?": "475a54f4b04c"
   },
   "impots_classes": {
    "corps": "b7128ff7443e",
@@ -388,7 +389,8 @@
    "J'ai travaillé en France puis au Luxembourg, est-ce que mes années françaises comptent ?": "887309b0dc68",
    "Je vis au Luxembourg avec une pension française, belge ou allemande : où payer l'impôt ?": "ee9c4007276f",
    "Où voir mon relevé de carrière pour la pension ?": "a6243143db7d",
-   "Je vis à l'étranger avec une pension luxembourgeoise, dois-je envoyer un certificat de vie ?": "7dcbca42aa0b"
+   "Je vis à l'étranger avec une pension luxembourgeoise, dois-je envoyer un certificat de vie ?": "7dcbca42aa0b",
+   "Puis-je récupérer mes cotisations de retraite avant 65 ans ?": "9a3716c0d1b8"
   },
   "sante_pratique": {
    "corps": "9c3e15276e63",
@@ -574,7 +576,8 @@
    "Une donation, combien ça coûte et qui s'en occupe ?": "f0ebe9d35389",
    "Combien coûte une donation de sa maison à ses enfants ?": "61a2a7243fa6",
    "Mon conjoint est décédé, ai-je droit à une pension ?": "9b5a1a7bb5cd",
-   "Puis-je refuser un héritage, par exemple s'il y a des dettes ?": "28b692fcb6c8"
+   "Puis-je refuser un héritage, par exemple s'il y a des dettes ?": "28b692fcb6c8",
+   "Puis-je donner de l'argent à mon enfant sans passer chez le notaire ?": "c53a96e9711e"
   },
   "handicap": {
    "corps": "b4e74b802751",
@@ -584,7 +587,8 @@
    "Comment demander l'assurance dépendance ?": "59f9c651a17d",
    "Mon enfant a un handicap, quelle aide financière ?": "2e638d16d300",
    "Comment mettre un parent sous tutelle ?": "6c61489c5357",
-   "Je suis adulte et handicapé, à quelles aides ai-je droit ?": "c51da52fe9cd"
+   "Je suis adulte et handicapé, à quelles aides ai-je droit ?": "c51da52fe9cd",
+   "Ma mère ou mon père perd la mémoire, vers qui me tourner ?": "f8efcd271a01"
   },
   "langues": {
    "corps": "6ca2027f382b",
@@ -618,7 +622,8 @@
    "J'ai reçu une convocation au tribunal, que faire ?": "bd5e6fbd1d49",
    "J'ai changé d'avis, le magasin doit-il me rembourser ?": "55b229c48cc0",
    "Comment porter plainte à la police ?": "de1f5f874858",
-   "Ma voiture d'occasion a un défaut, le garage doit-il réparer ?": "9dbd96c3fcf8"
+   "Ma voiture d'occasion a un défaut, le garage doit-il réparer ?": "9dbd96c3fcf8",
+   "Un artisan me facture trop cher, que faire ?": "ab4970893fa7"
   },
   "assurance_habitation": {
    "corps": "911fb5251bc3",
@@ -924,7 +929,8 @@
    "Les cours de musique ou de danse sont-ils gratuits pour les enfants ?": "7cdea1d7ef86",
    "Mon enfant a du mal à l'école, qui peut l'aider ?": "ae9d900dab74",
    "Mon enfant va-t-il apprendre à lire en français ou en allemand ?": "87a5fc9541f2",
-   "Mon enfant a une maladie, comment l'école peut-elle s'en occuper ?": "eed8888c5a24"
+   "Mon enfant a une maladie, comment l'école peut-elle s'en occuper ?": "eed8888c5a24",
+   "Mon enfant est handicapé ou autiste, dans quelle école ira-t-il ?": "475a54f4b04c"
   },
   "impots_classes": {
    "corps": "b7128ff7443e",
@@ -1133,7 +1139,8 @@
    "J'ai travaillé en France puis au Luxembourg, est-ce que mes années françaises comptent ?": "887309b0dc68",
    "Où voir mon relevé de carrière pour la pension ?": "a6243143db7d",
    "Puis-je toucher ma pension luxembourgeoise à l'étranger ?": "4ee62ec3932c",
-   "Je vis à l'étranger avec une pension luxembourgeoise, dois-je envoyer un certificat de vie ?": "7dcbca42aa0b"
+   "Je vis à l'étranger avec une pension luxembourgeoise, dois-je envoyer un certificat de vie ?": "7dcbca42aa0b",
+   "Puis-je récupérer mes cotisations de retraite avant 65 ans ?": "9a3716c0d1b8"
   },
   "sante_pratique": {
    "corps": "9c3e15276e63",
@@ -1319,7 +1326,8 @@
    "Une donation, combien ça coûte et qui s'en occupe ?": "f0ebe9d35389",
    "Combien coûte une donation de sa maison à ses enfants ?": "61a2a7243fa6",
    "Mon conjoint est décédé, ai-je droit à une pension ?": "9b5a1a7bb5cd",
-   "Puis-je refuser un héritage, par exemple s'il y a des dettes ?": "28b692fcb6c8"
+   "Puis-je refuser un héritage, par exemple s'il y a des dettes ?": "28b692fcb6c8",
+   "Puis-je donner de l'argent à mon enfant sans passer chez le notaire ?": "c53a96e9711e"
   },
   "handicap": {
    "corps": "b4e74b802751",
@@ -1329,7 +1337,8 @@
    "Comment demander l'assurance dépendance ?": "59f9c651a17d",
    "Mon enfant a un handicap, quelle aide financière ?": "2e638d16d300",
    "Comment mettre un parent sous tutelle ?": "6c61489c5357",
-   "Je suis adulte et handicapé, à quelles aides ai-je droit ?": "c51da52fe9cd"
+   "Je suis adulte et handicapé, à quelles aides ai-je droit ?": "c51da52fe9cd",
+   "Ma mère ou mon père perd la mémoire, vers qui me tourner ?": "f8efcd271a01"
   },
   "langues": {
    "corps": "6ca2027f382b",
@@ -1363,7 +1372,8 @@
    "J'ai reçu une convocation au tribunal, que faire ?": "bd5e6fbd1d49",
    "J'ai changé d'avis, le magasin doit-il me rembourser ?": "55b229c48cc0",
    "Comment porter plainte à la police ?": "de1f5f874858",
-   "Ma voiture d'occasion a un défaut, le garage doit-il réparer ?": "9dbd96c3fcf8"
+   "Ma voiture d'occasion a un défaut, le garage doit-il réparer ?": "9dbd96c3fcf8",
+   "Un artisan me facture trop cher, que faire ?": "ab4970893fa7"
   },
   "assurance_habitation": {
    "corps": "911fb5251bc3",
@@ -1669,7 +1679,8 @@
    "Les cours de musique ou de danse sont-ils gratuits pour les enfants ?": "7cdea1d7ef86",
    "Mon enfant a du mal à l'école, qui peut l'aider ?": "ae9d900dab74",
    "Mon enfant va-t-il apprendre à lire en français ou en allemand ?": "87a5fc9541f2",
-   "Mon enfant a une maladie, comment l'école peut-elle s'en occuper ?": "eed8888c5a24"
+   "Mon enfant a une maladie, comment l'école peut-elle s'en occuper ?": "eed8888c5a24",
+   "Mon enfant est handicapé ou autiste, dans quelle école ira-t-il ?": "475a54f4b04c"
   },
   "impots_classes": {
    "corps": "b7128ff7443e",
@@ -1878,7 +1889,8 @@
    "J'ai travaillé en France puis au Luxembourg, est-ce que mes années françaises comptent ?": "887309b0dc68",
    "Je vis au Luxembourg avec une pension française, belge ou allemande : où payer l'impôt ?": "ee9c4007276f",
    "Où voir mon relevé de carrière pour la pension ?": "a6243143db7d",
-   "Je vis à l'étranger avec une pension luxembourgeoise, dois-je envoyer un certificat de vie ?": "7dcbca42aa0b"
+   "Je vis à l'étranger avec une pension luxembourgeoise, dois-je envoyer un certificat de vie ?": "7dcbca42aa0b",
+   "Puis-je récupérer mes cotisations de retraite avant 65 ans ?": "9a3716c0d1b8"
   },
   "sante_pratique": {
    "corps": "9c3e15276e63",
@@ -2064,7 +2076,8 @@
    "Une donation, combien ça coûte et qui s'en occupe ?": "f0ebe9d35389",
    "Combien coûte une donation de sa maison à ses enfants ?": "61a2a7243fa6",
    "Mon conjoint est décédé, ai-je droit à une pension ?": "9b5a1a7bb5cd",
-   "Puis-je refuser un héritage, par exemple s'il y a des dettes ?": "28b692fcb6c8"
+   "Puis-je refuser un héritage, par exemple s'il y a des dettes ?": "28b692fcb6c8",
+   "Puis-je donner de l'argent à mon enfant sans passer chez le notaire ?": "c53a96e9711e"
   },
   "handicap": {
    "corps": "b4e74b802751",
@@ -2074,7 +2087,8 @@
    "Comment demander l'assurance dépendance ?": "59f9c651a17d",
    "Mon enfant a un handicap, quelle aide financière ?": "2e638d16d300",
    "Comment mettre un parent sous tutelle ?": "6c61489c5357",
-   "Je suis adulte et handicapé, à quelles aides ai-je droit ?": "c51da52fe9cd"
+   "Je suis adulte et handicapé, à quelles aides ai-je droit ?": "c51da52fe9cd",
+   "Ma mère ou mon père perd la mémoire, vers qui me tourner ?": "f8efcd271a01"
   },
   "langues": {
    "corps": "6ca2027f382b",
@@ -2108,7 +2122,8 @@
    "J'ai reçu une convocation au tribunal, que faire ?": "bd5e6fbd1d49",
    "J'ai changé d'avis, le magasin doit-il me rembourser ?": "55b229c48cc0",
    "Comment porter plainte à la police ?": "de1f5f874858",
-   "Ma voiture d'occasion a un défaut, le garage doit-il réparer ?": "9dbd96c3fcf8"
+   "Ma voiture d'occasion a un défaut, le garage doit-il réparer ?": "9dbd96c3fcf8",
+   "Un artisan me facture trop cher, que faire ?": "ab4970893fa7"
   },
   "assurance_habitation": {
    "corps": "911fb5251bc3",
@@ -2421,7 +2436,8 @@
    "Les cours de musique ou de danse sont-ils gratuits pour les enfants ?": "7cdea1d7ef86",
    "Mon enfant a du mal à l'école, qui peut l'aider ?": "ae9d900dab74",
    "Mon enfant va-t-il apprendre à lire en français ou en allemand ?": "87a5fc9541f2",
-   "Mon enfant a une maladie, comment l'école peut-elle s'en occuper ?": "eed8888c5a24"
+   "Mon enfant a une maladie, comment l'école peut-elle s'en occuper ?": "eed8888c5a24",
+   "Mon enfant est handicapé ou autiste, dans quelle école ira-t-il ?": "475a54f4b04c"
   },
   "impots_classes": {
    "corps": "b7128ff7443e",
@@ -2629,7 +2645,8 @@
    "J'ai travaillé en France puis au Luxembourg, est-ce que mes années françaises comptent ?": "887309b0dc68",
    "Je vis au Luxembourg avec une pension française, belge ou allemande : où payer l'impôt ?": "ee9c4007276f",
    "Où voir mon relevé de carrière pour la pension ?": "a6243143db7d",
-   "Je vis à l'étranger avec une pension luxembourgeoise, dois-je envoyer un certificat de vie ?": "7dcbca42aa0b"
+   "Je vis à l'étranger avec une pension luxembourgeoise, dois-je envoyer un certificat de vie ?": "7dcbca42aa0b",
+   "Puis-je récupérer mes cotisations de retraite avant 65 ans ?": "9a3716c0d1b8"
   },
   "deductions": {
    "corps": "9fb149ce3cf6",
@@ -2833,7 +2850,8 @@
    "Une donation, combien ça coûte et qui s'en occupe ?": "f0ebe9d35389",
    "Combien coûte une donation de sa maison à ses enfants ?": "61a2a7243fa6",
    "Mon conjoint est décédé, ai-je droit à une pension ?": "9b5a1a7bb5cd",
-   "Puis-je refuser un héritage, par exemple s'il y a des dettes ?": "28b692fcb6c8"
+   "Puis-je refuser un héritage, par exemple s'il y a des dettes ?": "28b692fcb6c8",
+   "Puis-je donner de l'argent à mon enfant sans passer chez le notaire ?": "c53a96e9711e"
   },
   "handicap": {
    "corps": "b4e74b802751",
@@ -2843,7 +2861,8 @@
    "Comment demander l'assurance dépendance ?": "59f9c651a17d",
    "Mon enfant a un handicap, quelle aide financière ?": "2e638d16d300",
    "Comment mettre un parent sous tutelle ?": "6c61489c5357",
-   "Je suis adulte et handicapé, à quelles aides ai-je droit ?": "c51da52fe9cd"
+   "Je suis adulte et handicapé, à quelles aides ai-je droit ?": "c51da52fe9cd",
+   "Ma mère ou mon père perd la mémoire, vers qui me tourner ?": "f8efcd271a01"
   },
   "langues": {
    "corps": "6ca2027f382b",
@@ -2877,7 +2896,8 @@
    "J'ai reçu une convocation au tribunal, que faire ?": "bd5e6fbd1d49",
    "J'ai changé d'avis, le magasin doit-il me rembourser ?": "55b229c48cc0",
    "Comment porter plainte à la police ?": "de1f5f874858",
-   "Ma voiture d'occasion a un défaut, le garage doit-il réparer ?": "9dbd96c3fcf8"
+   "Ma voiture d'occasion a un défaut, le garage doit-il réparer ?": "9dbd96c3fcf8",
+   "Un artisan me facture trop cher, que faire ?": "ab4970893fa7"
   },
   "assurance_habitation": {
    "corps": "911fb5251bc3",

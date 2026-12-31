@@ -123,6 +123,12 @@ window.CHAT = (function () {
   // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
+    [/^(mon|ma) (fils|fille|enfant) est (autiste|handicapee?)$/, "mon enfant a un handicap quelle aide financiere"],
+    [/^(ma |mon )?(mere|pere|mari|femme|grand mere|grand pere|maman|papa) (perd la (memoire|tete)|a (alzheimer|la maladie d alzheimer)|oublie tout)$/, "ma mere ou mon pere perd la memoire"],
+    [/^(les )?aboiements?\b.*|^(le )?chien (du|de mon|de ma|des) (voisine?s?|voisins) aboie.*/, "mon voisin fait du bruit la nuit"],
+    [/^.{0,60}\brecuperer (mes|ses|les) cotisations?\b.{0,40}$|^remboursement (de |des )?(mes )?cotisations.{0,30}$/, "recuperer mes cotisations de retraite avant 65 ans"],
+    [/^(transferer|toucher|recevoir|verser) (ma|sa) (pension|retraite) (a l |vers l )etranger$/, "toucher ma pension luxembourgeoise a l etranger"],
+    [/^mon enfant (a un handicap|est handicape|est autiste) quelle ecole$|^(quelle )?ecole (pour|d) (un |une |les )?(enfants? |eleves? )?(autistes?|handicapee?s?|dyslexiques?|hyperactifs?)$/, "mon enfant est handicape ou autiste dans quelle ecole ira t il"],
     [/^je (suis nouve(au|lle)|viens d arriver|debarque)( au| au luxembourg| ici| dans le pays)?$/, "dans quel ordre faire les demarches en arrivant"],
     [/^ou (habiter|vivre|se loger|louer|acheter) (avec un |pour un |a )?(petit budget|pas cher|moins cher)\b.*$/, "dans quelles communes le logement est il moins cher"],
     [/^(quelle|meilleure|une bonne) commune (pour|avec) (une |les |des |ma )?(famille|enfant)s?$/, "sur quels criteres choisir sa commune"],

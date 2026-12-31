@@ -8,6 +8,8 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "school for an autistic child": "ecole",
+    "my father has dementia": "handicap", "the plumber charged me too much": "reclamation", "give money to my son": "deces",
     "pension if I only worked 5 years here": "pension", "I live in Trier and work in Luxembourg which taxes": "frontalier", "can I drive with my American licence": "permis", "open a small business": "independant",
     "my husband is leaving me": "separation", "my wife is leaving me": "separation", "which town is good for families": "choisir_commune", "I got hurt on my way to work": "probleme_travail", "my parents want to move in with me": "couple", "I had a small crash in a car park": "assurance_auto", "my car won't start": "assurance_auto", "how do I become a citizen": "nationalite",
     "what are tax advances": "declaration_impot", "my boss called me to a meeting with HR": "probleme_travail", "school bus": "transport",
@@ -94,6 +96,8 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "escola para criança autista": "ecole",
+    "o meu pai tem Alzheimer": "handicap", "o canalizador cobrou-me demais": "reclamation", "dar dinheiro ao meu filho": "deces",
     "reforma trabalhei em Portugal e no Luxemburgo": "pension", "posso conduzir com a carta brasileira": "permis", "seguro de saúde para a minha mulher": "assurance_sante",
     "o meu marido vai deixar-me": "separation", "a minha mulher vai deixar-me": "separation", "que comuna é boa para famílias": "choisir_commune", "como obter a nacionalidade": "nationalite",
     "porque tenho de pagar impostos adiantados": "declaration_impot", "o patrão convocou-me para uma reunião com os recursos humanos": "probleme_travail", "autocarro da escola": "transport",
@@ -181,6 +185,8 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "Schule für autistisches Kind": "ecole",
+    "mein Vater hat Demenz": "handicap", "Handwerkerrechnung zu hoch": "reclamation", "meinem Sohn Geld geben": "deces",
     "ich wohne in Trier wo zahle ich Steuern": "frontalier", "Rente ab wann": "pension",
     "mein Mann verlässt mich": "separation", "meine Frau verlässt mich": "separation", "welche Gemeinde ist gut für Familien": "choisir_commune",
     "Steuervorauszahlung warum": "declaration_impot", "Vorladung zum Gespräch mit der Personalabteilung": "probleme_travail", "Schulbus": "transport",
@@ -268,6 +274,8 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "scuola per bambino autistico": "ecole",
+    "mio padre ha l'Alzheimer": "handicap", "l'idraulico mi ha fatto pagare troppo": "reclamation", "dare soldi a mio figlio": "deces",
     "pensione ho lavorato in Italia e in Lussemburgo": "pension", "aprire una piccola impresa": "independant",
     "mio marito mi lascia": "separation", "mia moglie mi lascia": "separation", "quale comune è adatto alle famiglie": "choisir_commune", "incidente andando al lavoro": "probleme_travail", "dove vivere spendendo poco": "choisir_commune",
     "perché devo pagare un acconto sulle tasse": "declaration_impot", "il capo mi ha convocato per un colloquio con le risorse umane": "probleme_travail", "scuolabus": "transport",
@@ -355,6 +363,8 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "escuela para niño autista": "ecole",
+    "mi padre tiene Alzheimer": "handicap", "el fontanero me ha cobrado demasiado": "reclamation", "dar dinero a mi hijo": "deces",
     "jubilación trabajé en España y en Luxemburgo": "pension", "abrir un negocio pequeño": "independant",
     "mi marido me deja": "separation", "mi mujer me deja": "separation", "qué municipio es bueno para familias": "choisir_commune",
     "anticipos trimestrales de impuestos": "declaration_impot", "mi jefe me ha convocado a una reunión con recursos humanos": "probleme_travail", "autobús del colegio": "transport",
