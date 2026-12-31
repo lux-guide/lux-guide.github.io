@@ -5,6 +5,9 @@
 "use strict";
 module.exports = {
   en: {
+    "How much does a bus across the border cost?": ["bus pass from Thionville price"],
+    "Can I resign without working my notice?": ["quit my job immediately"],
+    "What happens to leave I have not taken by the end of the year?": ["can I carry over holiday to next year"],
     "Does my foreign car insurance no-claims bonus count in Luxembourg?": ["car insurance too expensive for a young driver"],
     "Someone damaged my parked car and left, what do I do?": ["my car was scratched in a car park"],
     "How much am I paid when I am on sick leave?": ["sick pay how much"],
@@ -220,6 +223,9 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "Quanto custa o autocarro para passar a fronteira?": ["passe de autocarro para fronteiriços"],
+    "Posso demitir-me sem cumprir o aviso prévio?": ["sair do trabalho sem aviso prévio"],
+    "O que acontece às férias que não gozei até ao fim do ano?": ["passar férias para o ano seguinte"],
     "O meu bónus de seguro automóvel estrangeiro conta no Luxemburgo?": ["seguro do carro para jovem condutor"],
     "Danificaram o meu carro estacionado e foram-se embora, o que fazer?": ["riscaram o meu carro"],
     "Quanto recebo quando estou de baixa por doença?": ["quanto se recebe de baixa médica"],
@@ -412,6 +418,9 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche", "quanto custa a creche"]
   },
   de: {
+    "Was kostet der Bus über die Grenze?": ["Monatskarte Bus Trier Luxemburg"],
+    "Kann ich ohne Kündigungsfrist kündigen?": ["sofort kündigen ohne Frist"],
+    "Was passiert mit Urlaub, den ich bis Jahresende nicht genommen habe?": ["Resturlaub ins nächste Jahr mitnehmen"],
     "Zählt mein ausländischer Schadenfreiheitsrabatt in Luxemburg?": ["Autoversicherung für Fahranfänger"],
     "Jemand hat mein geparktes Auto beschädigt und ist weggefahren, was tun?": ["mein Auto wurde zerkratzt"],
     "Wie viel Geld bekomme ich, wenn ich krankgeschrieben bin?": ["Wie viel Krankengeld bekomme ich"],
@@ -625,6 +634,9 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["Kita Kosten", "was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Quanto costa l'autobus per attraversare la frontiera?": ["abbonamento autobus frontalieri"],
+    "Posso dimettermi senza fare il preavviso?": ["licenziarmi subito senza preavviso"],
+    "Che fine fanno le ferie non prese entro la fine dell'anno?": ["ferie residue anno prossimo"],
     "Il mio bonus auto estero vale in Lussemburgo?": ["assicurazione auto neopatentato"],
     "Hanno danneggiato la mia auto parcheggiata e sono andati via, cosa fare?": ["mi hanno graffiato la macchina"],
     "Quanto sono pagato quando sono in malattia?": ["quanto prendo in malattia"],
@@ -817,6 +829,9 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido", "quanto costa l'asilo nido"]
   },
   es: {
+    "¿Cuánto cuesta el autobús para cruzar la frontera?": ["abono de autobús para fronterizos"],
+    "¿Puedo dimitir sin cumplir el preaviso?": ["dejar el trabajo sin preaviso"],
+    "¿Qué pasa con las vacaciones que no he tomado a final de año?": ["pasar vacaciones al año siguiente"],
     "¿Vale en Luxemburgo mi bonificación del seguro de coche extranjero?": ["seguro de coche para conductor novel"],
     "Han dañado mi coche aparcado y se han ido, ¿qué hago?": ["me han rayado el coche"],
     "¿Cuánto cobro cuando estoy de baja por enfermedad?": ["cuánto cobro de baja médica"],

@@ -8,6 +8,7 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "can I carry over holiday to next year": "conges", "quit my job immediately": "contrat_travail", "bus pass from Thionville price": "transport",
     "sick pay how much": "maladie", "my car was scratched in a car park": "assurance_auto", "car insurance too expensive for a young driver": "assurance_auto",
     "can I have a dog in my flat": "bail", "do I need to speak French to work here": "langues", "my husband died what should I do": "deces", "hospital bill too high": "assurance_sante",
     "file my tax return online": "declaration_impot", "driving licence at 17": "permis", "move to France but keep my job": "frontalier",
@@ -101,6 +102,7 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "passar férias para o ano seguinte": "conges", "sair do trabalho sem aviso prévio": "contrat_travail", "passe de autocarro para fronteiriços": "transport",
     "quanto se recebe de baixa médica": "maladie", "riscaram o meu carro": "assurance_auto", "seguro do carro para jovem condutor": "assurance_auto",
     "posso ter um cão no apartamento": "bail", "preciso de falar francês para trabalhar": "langues", "o meu pai morreu o que fazer": "deces",
     "entregar o IRS online": "declaration_impot", "carta de condução aos 17 anos": "permis", "mudar para França e continuar a trabalhar no Luxemburgo": "frontalier",
@@ -195,6 +197,7 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "Resturlaub ins nächste Jahr mitnehmen": "conges", "sofort kündigen ohne Frist": "contrat_travail", "Monatskarte Bus Trier Luxemburg": "transport",
     "Wie viel Krankengeld bekomme ich": "maladie", "mein Auto wurde zerkratzt": "assurance_auto", "Autoversicherung für Fahranfänger": "assurance_auto",
     "Darf ich einen Hund in der Wohnung haben": "bail", "Muss ich Französisch können um hier zu arbeiten": "langues", "mein Vater ist gestorben was tun": "deces", "Krankenhausrechnung zu hoch": "assurance_sante",
     "Steuererklärung online machen": "declaration_impot", "Führerschein mit 17": "permis", "nach Deutschland ziehen und weiter in Luxemburg arbeiten": "frontalier",
@@ -289,6 +292,7 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "ferie residue anno prossimo": "conges", "licenziarmi subito senza preavviso": "contrat_travail", "abbonamento autobus frontalieri": "transport",
     "quanto prendo in malattia": "maladie", "mi hanno graffiato la macchina": "assurance_auto", "assicurazione auto neopatentato": "assurance_auto",
     "è morto mio padre cosa fare": "deces",
     "fare la dichiarazione dei redditi online": "declaration_impot", "patente a 17 anni": "permis", "trasferirmi in Francia e continuare a lavorare in Lussemburgo": "frontalier",
@@ -383,6 +387,7 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "pasar vacaciones al año siguiente": "conges", "dejar el trabajo sin preaviso": "contrat_travail", "abono de autobús para fronterizos": "transport",
     "cuánto cobro de baja médica": "maladie", "me han rayado el coche": "assurance_auto", "seguro de coche para conductor novel": "assurance_auto",
     "puedo tener un perro en el piso": "bail", "necesito hablar francés para trabajar": "langues", "ha muerto mi padre qué hago": "deces", "factura del hospital muy alta": "assurance_sante",
     "hacer la declaración de la renta por internet": "declaration_impot", "carnet de conducir a los 17": "permis", "mudarme a Francia y seguir trabajando en Luxemburgo": "frontalier",

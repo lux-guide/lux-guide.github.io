@@ -123,6 +123,14 @@ window.CHAT = (function () {
   // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
+    [/^(peut on |on peut |mon patron peut il )?(me )?changer mes horaires\b.{0,30}$/, "mon employeur peut il changer mes horaires sans mon accord"],
+    [/^(ma )?fiche de (paie|paye|salaire) je (ne )?comprends (pas|rien)$/, "que doit contenir ma fiche de paie"],
+    [/^(je veux |puis je )?sous louer( .{0,30})?$/, "puis je sous louer mon logement ou une chambre"],
+    [/^le syndic me (reclame|demande) .{0,20}$/, "comment sont partagees les charges de copropriete"],
+    [/^combien de jours de conges? par an$/, "combien de jours de conge donne la loi"],
+    [/^j ai (trop )?bu et j ai conduit$/, "combien d alcool peut on boire avant de conduire"],
+    [/^(mon fils|ma fille|mon enfant|mon ado) veut (arreter|quitter) l ecole$/, "a quel age l ecole est elle obligatoire"],
+    [/^changer (de |d )(fournisseur|operateur|abonnement) (d )?internet$/, "comment resilier mon contrat internet ou de telephone"],
     [/^(retraite|pension|partir) (anticipee )?(a )?5[789] ans$/, "a quel age peut on partir a la retraite"],
     [/^(validation|reconnaissance|equivalence|valider|faire reconnaitre) (de |du )?(mon |un )?diplome( etranger)?$/, "mon diplome etranger est il reconnu"],
     [/^harcelement (scolaire|a l ecole)$/, "mon enfant est harcele a l ecole"],
