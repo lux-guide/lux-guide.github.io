@@ -5,6 +5,9 @@
 "use strict";
 module.exports = {
   en: {
+    "My parcel is lost, what do I do?": ["my package never arrived"],
+    "How do I get a residence certificate without going to the commune?": ["residence certificate online"],
+    "My father or mother is ill, can I take leave to help them?": ["carer's leave for sick parent"],
     "Is a Christmas bonus or 13th month compulsory?": ["13th month salary", "13th month salary mandatory"],
     "My partner found a job in Luxembourg, what about me?": ["my wife got a job in Luxembourg what about me"],
     "I want to rent out my flat, what are my obligations?": ["become a landlord rental income tax"],
@@ -230,6 +233,9 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "A minha encomenda perdeu-se, o que faço?": ["a minha encomenda nunca chegou"],
+    "Como obter um certificado de residência sem ir à comuna?": ["certificado de residência online"],
+    "O meu pai ou a minha mãe está doente, posso tirar uma licença para ajudar?": ["dias para cuidar da minha mãe doente"],
     "O meu cônjuge encontrou trabalho no Luxemburgo, e eu?": ["o meu marido arranjou trabalho no Luxemburgo e eu"],
     "Quero arrendar o meu apartamento, quais são as minhas obrigações?": ["declarar rendas que recebo"],
     "Porque é que o meu prémio ou 13.º mês paga mais imposto do que o salário?": ["imposto sobre o 13.º mês"],
@@ -431,6 +437,9 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche", "quanto custa a creche"]
   },
   de: {
+    "Mein Paket ist verloren, was tun?": ["mein Paket ist nie angekommen"],
+    "Wie bekomme ich eine Wohnsitzbescheinigung, ohne zur Gemeinde zu gehen?": ["Wohnsitzbescheinigung online"],
+    "Mein Vater oder meine Mutter ist krank, kann ich zum Helfen Urlaub nehmen?": ["Urlaub um kranke Mutter zu pflegen"],
     "Mein Partner hat Arbeit in Luxemburg gefunden, und ich?": ["mein Mann hat Arbeit in Luxemburg und ich"],
     "Ich möchte meine Wohnung vermieten, was muss ich beachten?": ["Muss ich Mieteinnahmen versteuern"],
     "Warum wird meine Prämie oder mein 13. Monatsgehalt höher besteuert als mein Gehalt?": ["Steuer auf Weihnachtsgeld"],
@@ -653,6 +662,9 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["Kita Kosten", "was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Il mio pacco è andato perso, cosa faccio?": ["il mio pacco non è mai arrivato"],
+    "Come ottenere un certificato di residenza senza andare in comune?": ["certificato di residenza online"],
+    "Mio padre o mia madre è malato, posso prendere un congedo per aiutarlo?": ["giorni per assistere un genitore malato"],
     "Il mio coniuge ha trovato lavoro in Lussemburgo, e io?": ["mia moglie ha trovato lavoro in Lussemburgo e io"],
     "Voglio affittare il mio appartamento, quali sono i miei obblighi?": ["dichiarare gli affitti che ricevo"],
     "Perché il mio premio o la tredicesima è più tassato dello stipendio?": ["tasse sulla tredicesima"],
@@ -854,6 +866,9 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido", "quanto costa l'asilo nido"]
   },
   es: {
+    "Mi paquete se ha perdido, ¿qué hago?": ["mi paquete nunca llegó"],
+    "¿Cómo obtener un certificado de residencia sin ir al ayuntamiento?": ["certificado de residencia por internet"],
+    "Mi padre o mi madre está enfermo, ¿puedo pedir un permiso para ayudarle?": ["días para cuidar a mi madre enferma"],
     "Mi pareja ha encontrado trabajo en Luxemburgo, ¿y yo?": ["mi marido trabaja en Luxemburgo y yo"],
     "Quiero alquilar mi piso a otra persona, ¿qué obligaciones tengo?": ["declarar los alquileres que cobro"],
     "¿Por qué mi prima o mi paga extra tributa más que mi salario?": ["impuestos sobre la paga extra"],

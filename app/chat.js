@@ -123,6 +123,9 @@ window.CHAT = (function () {
   // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
+    [/^(renegocier mon (credit|pret)( immobilier)?|je veux changer de banque pour mon (credit|pret)( immobilier)?)$/, "puis je rembourser mon pret immobilier plus tot"],
+    [/^(s occuper d un|conge pour( aider)?( un| mon| ma)?|aider (un|mon|ma)) (parent|pere|mere|proche)( age| agee)? malade( conge)?$/, "mon pere ou ma mere est malade puis je prendre un conge pour l aider"],
+    [/^certificat de composition (de )?(menage|familiale)$/, "comment obtenir un certificat de residence sans aller a la commune"],
     [/^((je veux |comment )?(louer|mettre) mon (appartement|logement)( en location)?|je veux louer ma maison)( comment faire)?$/, "je veux louer mon appartement quelles sont mes obligations"],
     [/^frontalier (belge|francais|allemand) (perte d emploi|licencie|chomage)$/, "je suis frontalier et je viens d etre licencie au luxembourg qui me verse le chomage"],
     [/^burn ?out arret .{0,30}$/, "combien de temps puis je rester en arret maladie"],

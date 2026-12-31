@@ -8,7 +8,8 @@
    "Dans quel délai faut-il se déclarer à la commune ?": "6e67a0a2860f",
    "Les délais d'arrivée sont-ils les mêmes hors Union européenne ?": "960ab43d7cf0",
    "La déclaration à la commune suffit-elle ?": "a91b0b50a340",
-   "La commune refuse de m'inscrire, que faire ?": "fec7eecda889"
+   "La commune refuse de m'inscrire, que faire ?": "fec7eecda889",
+   "Comment obtenir un certificat de résidence sans aller à la commune ?": "c85ff2d6839d"
   },
   "matricule": {
    "corps": "c58c521b24ba",
@@ -375,7 +376,8 @@
    "Je tombe malade pendant mes congés, est-ce que je perds mes jours ?": "407b142cfc13",
    "Mon patron peut-il me faire travailler un jour férié ?": "b623ac92dffe",
    "Je viens de commencer, quand puis-je prendre des congés ?": "0f554c564141",
-   "Que deviennent mes congés non pris à la fin de l'année ?": "691963765cb9"
+   "Que deviennent mes congés non pris à la fin de l'année ?": "691963765cb9",
+   "Mon père ou ma mère est malade, puis-je prendre un congé pour l'aider ?": "ebcc06f23f37"
   },
   "conge_parental": {
    "corps": "840e32dcb4bc",
@@ -644,7 +646,8 @@
    "J'ai changé d'avis, le magasin doit-il me rembourser ?": "55b229c48cc0",
    "Comment porter plainte à la police ?": "de1f5f874858",
    "Ma voiture d'occasion a un défaut, le garage doit-il réparer ?": "9dbd96c3fcf8",
-   "Un artisan me facture trop cher, que faire ?": "ab4970893fa7"
+   "Un artisan me facture trop cher, que faire ?": "ab4970893fa7",
+   "Mon colis est perdu, que faire ?": "44c30274b0aa"
   },
   "assurance_habitation": {
    "corps": "911fb5251bc3",
@@ -801,7 +804,8 @@
    "Dans quel délai faut-il se déclarer à la commune ?": "6e67a0a2860f",
    "Les délais d'arrivée sont-ils les mêmes hors Union européenne ?": "960ab43d7cf0",
    "La déclaration à la commune suffit-elle ?": "a91b0b50a340",
-   "La commune refuse de m'inscrire, que faire ?": "fec7eecda889"
+   "La commune refuse de m'inscrire, que faire ?": "fec7eecda889",
+   "Comment obtenir un certificat de résidence sans aller à la commune ?": "c85ff2d6839d"
   },
   "matricule": {
    "corps": "c58c521b24ba",
@@ -1149,7 +1153,8 @@
    "Je tombe malade pendant mes congés, est-ce que je perds mes jours ?": "407b142cfc13",
    "Mon patron peut-il me faire travailler un jour férié ?": "b623ac92dffe",
    "Je viens de commencer, quand puis-je prendre des congés ?": "0f554c564141",
-   "Que deviennent mes congés non pris à la fin de l'année ?": "691963765cb9"
+   "Que deviennent mes congés non pris à la fin de l'année ?": "691963765cb9",
+   "Mon père ou ma mère est malade, puis-je prendre un congé pour l'aider ?": "ebcc06f23f37"
   },
   "conge_parental": {
    "corps": "840e32dcb4bc",
@@ -1418,7 +1423,8 @@
    "J'ai changé d'avis, le magasin doit-il me rembourser ?": "55b229c48cc0",
    "Comment porter plainte à la police ?": "de1f5f874858",
    "Ma voiture d'occasion a un défaut, le garage doit-il réparer ?": "9dbd96c3fcf8",
-   "Un artisan me facture trop cher, que faire ?": "ab4970893fa7"
+   "Un artisan me facture trop cher, que faire ?": "ab4970893fa7",
+   "Mon colis est perdu, que faire ?": "44c30274b0aa"
   },
   "assurance_habitation": {
    "corps": "911fb5251bc3",
@@ -1575,7 +1581,8 @@
    "Dans quel délai faut-il se déclarer à la commune ?": "6e67a0a2860f",
    "Les délais d'arrivée sont-ils les mêmes hors Union européenne ?": "960ab43d7cf0",
    "La déclaration à la commune suffit-elle ?": "a91b0b50a340",
-   "La commune refuse de m'inscrire, que faire ?": "fec7eecda889"
+   "La commune refuse de m'inscrire, que faire ?": "fec7eecda889",
+   "Comment obtenir un certificat de résidence sans aller à la commune ?": "c85ff2d6839d"
   },
   "matricule": {
    "corps": "c58c521b24ba",
@@ -1923,7 +1930,8 @@
    "Je tombe malade pendant mes congés, est-ce que je perds mes jours ?": "407b142cfc13",
    "Mon patron peut-il me faire travailler un jour férié ?": "b623ac92dffe",
    "Je viens de commencer, quand puis-je prendre des congés ?": "0f554c564141",
-   "Que deviennent mes congés non pris à la fin de l'année ?": "691963765cb9"
+   "Que deviennent mes congés non pris à la fin de l'année ?": "691963765cb9",
+   "Mon père ou ma mère est malade, puis-je prendre un congé pour l'aider ?": "ebcc06f23f37"
   },
   "conge_parental": {
    "corps": "840e32dcb4bc",
@@ -2192,7 +2200,8 @@
    "J'ai changé d'avis, le magasin doit-il me rembourser ?": "55b229c48cc0",
    "Comment porter plainte à la police ?": "de1f5f874858",
    "Ma voiture d'occasion a un défaut, le garage doit-il réparer ?": "9dbd96c3fcf8",
-   "Un artisan me facture trop cher, que faire ?": "ab4970893fa7"
+   "Un artisan me facture trop cher, que faire ?": "ab4970893fa7",
+   "Mon colis est perdu, que faire ?": "44c30274b0aa"
   },
   "assurance_habitation": {
    "corps": "911fb5251bc3",
@@ -2349,7 +2358,8 @@
    "Dans quel délai faut-il se déclarer à la commune ?": "6e67a0a2860f",
    "Les délais d'arrivée sont-ils les mêmes hors Union européenne ?": "960ab43d7cf0",
    "La déclaration à la commune suffit-elle ?": "a91b0b50a340",
-   "La commune refuse de m'inscrire, que faire ?": "fec7eecda889"
+   "La commune refuse de m'inscrire, que faire ?": "fec7eecda889",
+   "Comment obtenir un certificat de résidence sans aller à la commune ?": "c85ff2d6839d"
   },
   "matricule": {
    "corps": "c58c521b24ba",
@@ -2594,7 +2604,8 @@
    "Je tombe malade pendant mes congés, est-ce que je perds mes jours ?": "407b142cfc13",
    "Mon patron peut-il me faire travailler un jour férié ?": "b623ac92dffe",
    "Je viens de commencer, quand puis-je prendre des congés ?": "0f554c564141",
-   "Que deviennent mes congés non pris à la fin de l'année ?": "691963765cb9"
+   "Que deviennent mes congés non pris à la fin de l'année ?": "691963765cb9",
+   "Mon père ou ma mère est malade, puis-je prendre un congé pour l'aider ?": "ebcc06f23f37"
   },
   "titre_sejour": {
    "corps": "a9d4ecab39a8",
@@ -2990,7 +3001,8 @@
    "J'ai changé d'avis, le magasin doit-il me rembourser ?": "55b229c48cc0",
    "Comment porter plainte à la police ?": "de1f5f874858",
    "Ma voiture d'occasion a un défaut, le garage doit-il réparer ?": "9dbd96c3fcf8",
-   "Un artisan me facture trop cher, que faire ?": "ab4970893fa7"
+   "Un artisan me facture trop cher, que faire ?": "ab4970893fa7",
+   "Mon colis est perdu, que faire ?": "44c30274b0aa"
   },
   "assurance_habitation": {
    "corps": "911fb5251bc3",
