@@ -123,6 +123,7 @@ window.CHAT = (function () {
   // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
+    [/^(quelle )?assurance (auto|voiture) (chez )?(foyer|lalux|baloise|axa)( .{0,30})?$/, "au tiers ou tous risques que choisir pour ma voiture"],
     [/^(peut on |on peut |mon patron peut il )?(me )?changer mes horaires\b.{0,30}$/, "mon employeur peut il changer mes horaires sans mon accord"],
     [/^(ma )?fiche de (paie|paye|salaire) je (ne )?comprends (pas|rien)$/, "que doit contenir ma fiche de paie"],
     [/^(je veux |puis je )?sous louer( .{0,30})?$/, "puis je sous louer mon logement ou une chambre"],

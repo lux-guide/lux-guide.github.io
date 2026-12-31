@@ -233,11 +233,12 @@ function tableauFiche(id, l) {
   if (!X) return "";
   function mots(t) { return [t.titre, t.note].concat([].concat.apply([], t.cols), [].concat.apply([], t.lignes.map(function (r) { return [r[0]].concat(r[1].map(function (c) { return c.rien || (c.v ? c.v + " " + c.t : c); })); }))); }
   if (l !== "fr") memesNombres(l + "/" + id + " (tableau)", mots(X.fr), mots(T));
-  return "<h2>" + esc(T.titre) + "</h2>\n" + comparatif({ cle: "fiche-" + id, comparer: T.comparer, cols: T.cols.map(function (c) { return { nom: esc(c[0]), sous: "<span>" + esc(c[1]) + "</span>" }; }),
+  var tel = X.tel ? '<a href="tel:+352' + X.tel.replace(/ /g, "") + '">' + X.tel.replace(/ /g, "\u00a0") + "</a>" : "";
+  return "<h2>" + esc(T.titre) + "</h2>\n" + comparatif({ cle: "fiche-" + id, comparer: T.comparer, cols: T.cols.map(function (c, i) { return { nom: esc(c[0]), sous: X.liens ? '<a href="' + X.liens[i] + '" rel="noopener">' + esc(c[1]) + "</a>" : "<span>" + esc(c[1]) + "</span>" }; }),
     lignes: T.lignes.map(function (r, i) { return { nom: esc(r[0]), ic: X.ic[i], cases: r[1].map(function (c) {
       if (c.rien) return { rien: 1, h: esc(c.rien) };
       if (c.v) return { brut: 1, h: '<b class="tc-v">' + esc(insecable(c.v)) + "</b>" + esc(c.t) };
-      return { h: insecable(esc(c)).replace("{tel}", '<a href="tel:+352' + X.tel.replace(/ /g, "") + '">' + X.tel.replace(/ /g, "\u00a0") + "</a>") };
+      return { h: insecable(esc(c)).replace("{tel}", tel) };
     }) }; }) }) + '<p class="hint">' + esc(T.note) + "</p>\n";
 }
 function fiche(f) {
