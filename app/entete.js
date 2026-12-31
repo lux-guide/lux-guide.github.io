@@ -186,10 +186,17 @@
   h += '<button type="button" class="tab-menu" id="menu-btn" aria-expanded="false" aria-controls="entete-menu">' + DESSINS.menu + "<span>Menu</span></button>";
   h += '<div class="familles" id="entete-menu">' + FAMILLES.map(famille).join("") + "</div>";
   h += '<button type="button" class="tab-chercher" id="chercher-btn" aria-haspopup="dialog">' + DESSINS.chercher + "<span>Chercher</span></button>";
+  // « Une question ? » est retiré de la barre tant que l'assistant ne répond pas
+  // assez bien (demande du 31 décembre 2026). Sa page garde son adresse, #assistant.
+  // Pour le remettre : true ici, et quatre colonnes au lieu de trois dans la barre
+  // du téléphone (entete.css).
+  var ASSISTANT_VISIBLE = false;
   var QUESTION = DESSINS.question + '<span class="tab-pt" aria-hidden="true"></span>' + mot("Une question ?", "Question");
   // L'assistant : celui du guide, ou celui de la rubrique quand elle a le sien.
   // Il est au meme endroit sur toutes les pages, et repond sur ce qu'on lit.
-  if (guide) {
+  if (!ASSISTANT_VISIBLE) {
+    // Rien dans la barre.
+  } else if (guide) {
     h += '<button id="tab-assistant" data-panel="assistant" aria-controls="panel-assistant" class="tab-assistant" aria-label="Une question ?">' + QUESTION + "</button>";
   } else if (volet) {
     h += '<button id="assistant-btn" class="tab-assistant" aria-expanded="false" aria-label="Une question ?" aria-controls="' + esc(volet) + '">' + QUESTION + "</button>";
