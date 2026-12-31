@@ -629,6 +629,8 @@
     ["luxguide.droits.v1", "Votre situation dans « À quoi ai-je droit »"],
     ["luxguide.echeances.v1", "Vos dates, sur la page Mes échéances"],
     ["luxguide.loyer.v1", "Votre loyer, sur la page Loyer maximal"],
+    ["luxguide.gouts.v1", "La carte choisie à l'accueil, et si vous avez accepté les cookies, les thèmes que vous lisez"],
+    ["luxguide.tableau.v1", "Les colonnes gardées dans les tableaux comparatifs"],
     ["luxguide.epargne.v1", "Votre âge et votre foyer, sur la page Épargne et retraite dans une autre langue"],
     ["luxguide.pays.v1", "Votre pays, sur la page Frontaliers"],
     ["luxguide.chemin.v1", "La situation choisie sur l'accueil et les étapes déjà ouvertes"],

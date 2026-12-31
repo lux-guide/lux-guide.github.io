@@ -113,7 +113,10 @@
   }
   nav.addEventListener("animationend", function (e) {
     if (e.animationName !== "car-avance") return;
-    aller((ici + 1) % vues.length);
+    var suite = (ici + 1) % vues.length;
+    // La carte revient avec une autre grandeur : app/accueil.js la choisit.
+    if (!suite) document.getElementById("carte-accueil").dispatchEvent(new Event("revient"));
+    aller(suite);
   });
   onglets.forEach(function (o, i) { o.addEventListener("click", function () { jouer(false); aller(i); }); });
   lecture.addEventListener("click", function () { jouer(!boite.classList.contains("joue")); });

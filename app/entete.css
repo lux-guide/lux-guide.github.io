@@ -179,28 +179,57 @@ nav.tabs button.grp-btn[aria-expanded="true"] .chev { transform: translateY(1px)
 /* Le menu est en position fixe et non absolue : la bande de sections defile
    horizontalement sur telephone, un menu pose dedans y serait coupe. Sa place
    exacte est calculee a l'ouverture, sous le bouton de sa famille. */
+/* Six familles, six couleurs : elles ne teintent que l'icône et son carré, pour reconnaître un
+   thème d'un coup d'oeil. Le texte garde les couleurs du site. */
+.th-demarches { --th: #0a4fa8; } .th-travail { --th: #a85b00; } .th-argent { --th: #0b7a4b; }
+.th-logement { --th: #b23a2e; } .th-vivre { --th: #7a3fa0; } .th-informer, .th-aide { --th: #0c7285; }
+.ico { display: block; width: 22px; height: 22px; fill: none; color: inherit; }
+.ico-c {
+  display: inline-flex; align-items: center; justify-content: center; flex: none; width: 42px; height: 42px; border-radius: 12px;
+  color: color-mix(in srgb, var(--th, var(--accent)) 78%, var(--text)); background: color-mix(in srgb, var(--th, var(--accent)) 11%, var(--surface));
+  transition: background .16s, color .16s;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .ico-c { color: color-mix(in srgb, var(--th, var(--accent)) 45%, var(--text)); background: color-mix(in srgb, var(--th, var(--accent)) 32%, var(--surface)); } }
+:root[data-theme="dark"] .ico-c { color: color-mix(in srgb, var(--th, var(--accent)) 45%, var(--text)); background: color-mix(in srgb, var(--th, var(--accent)) 32%, var(--surface)); }
+
 .menu {
-  position: fixed; z-index: 70; min-width: 264px; max-width: min(92vw, 380px);
+  position: fixed; z-index: 70; box-sizing: border-box; width: min(1080px, calc(100vw - 24px)); max-height: calc(100vh - var(--h-top) - 24px); overflow-y: auto;
   background: var(--surface); border: 1px solid var(--border-fort);
-  border-radius: 15px; box-shadow: 0 14px 38px rgba(11, 15, 22, .17);
-  padding: 6px; display: grid; gap: 2px;
+  border-radius: 20px; box-shadow: 0 24px 60px rgba(11, 15, 22, .18);
+  padding: 14px; display: grid; grid-template-columns: 262px minmax(0, 1fr); gap: 12px 18px;
 }
 .menu[hidden] { display: none; }
+.mn-vue { position: relative; grid-row: 1 / span 2; min-height: 236px; border-radius: 13px; overflow: hidden; color: #fff; display: flex; flex-direction: column; justify-content: flex-end; padding: 18px; background: #14202f; }
+.mn-vue img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.mn-vue::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(6, 12, 22, .86), rgba(6, 12, 22, .30) 52%, rgba(6, 12, 22, 0) 78%); }
+.mn-vue span, .mn-vue em { position: relative; z-index: 1; font-style: normal; }
+.mn-vue span { font-family: var(--serif); font-size: 29px; line-height: 1.1; }
+.mn-vue em { margin-top: 5px; font-size: 14px; line-height: 1.4; }
+.mn-items { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; align-content: start; }
 nav.tabs .menu a { text-decoration: none; font: inherit; }
-nav.tabs .menu button, nav.tabs .menu a {
-  display: block; width: 100%; text-align: left; white-space: normal;
-  padding: 9px 11px; border-radius: 11px; color: var(--text-2);
+nav.tabs .mn-items > * {
+  display: flex; align-items: flex-start; gap: 13px; width: 100%; box-sizing: border-box; text-align: left; white-space: normal;
+  padding: 11px 12px; border-radius: 13px; color: var(--text-2);
   scroll-snap-align: none;
 }
-nav.tabs .menu button b, nav.tabs .menu a b { display: block; font-size: 14.5px; font-weight: 600; color: var(--text); }
-nav.tabs .menu button i, nav.tabs .menu a i {
-  display: block; font-style: normal; font-size: 12.5px; line-height: 1.4;
-  color: var(--muted); margin-top: 2px;
-}
-nav.tabs .menu button:hover, nav.tabs .menu a:hover,
-nav.tabs .menu a:focus-visible { background: var(--surface-2); }
+.mn-t { min-width: 0; }
+.mn-t b { display: block; font-size: 15px; font-weight: 620; line-height: 1.35; color: var(--text); }
+.mn-t i { display: block; font-style: normal; font-size: 13px; line-height: 1.4; color: var(--muted); margin-top: 2px; }
+nav.tabs .mn-items > :hover, nav.tabs .mn-items > :focus-visible { background: var(--surface-2); }
+nav.tabs .mn-items > :hover .ico-c, nav.tabs .mn-items > :focus-visible .ico-c { color: var(--surface); background: color-mix(in srgb, var(--th) 82%, var(--text)); }
 nav.tabs .menu [aria-current] { background: var(--accent-soft); }
 nav.tabs .menu [aria-current] b { color: var(--accent); }
+.mn-guides { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 4px; align-self: end; margin: 0 12px; padding-top: 10px; border-top: 1px solid var(--border); font-size: 13.5px; }
+.mn-guides > span { margin-right: 6px; color: var(--muted); }
+nav.tabs .mn-guides a { display: inline-flex; align-items: center; min-height: 36px; padding: 0 9px; border-radius: 9px; font-size: 13.5px; font-weight: 550; color: var(--text-2); }
+nav.tabs .mn-guides a:hover, nav.tabs .mn-guides a:focus-visible { color: var(--accent); background: var(--surface-2); }
+@media (min-width: 880px) and (prefers-reduced-motion: no-preference) {
+  .menu:not(.suite) { animation: mn-vient .2s cubic-bezier(.2, .7, .2, 1); }
+  .menu:not(.suite) .mn-vue img { animation: mn-vue .7s cubic-bezier(.2, .7, .2, 1); }
+  @keyframes mn-vient { from { opacity: 0; transform: translateY(-8px); } }
+  @keyframes mn-vue { from { transform: scale(1.07); } }
+}
+@media (min-width: 880px) and (max-width: 1039px) { .menu { grid-template-columns: 210px minmax(0, 1fr); } }
 
 /* L'assistant n'est pas une page de plus, c'est quelqu'un qui attend. Un point
    qui respire le signale, discretement : pas de couleur criarde, pas de
@@ -388,16 +417,20 @@ main[tabindex="-1"]:focus, h1[tabindex="-1"]:focus, section.panel[tabindex="-1"]
   }
   .familles .grp-btn .onglet-ico { width: 19px; height: 19px; }
   .familles .menu {
-    position: static; display: grid; grid-template-columns: 1fr 1fr; gap: 6px;
-    min-width: 0; max-width: none; padding: 0; border: 0; box-shadow: none; background: none; border-radius: 0;
+    position: static; display: block; width: auto; max-height: none; overflow: visible;
+    padding: 0; border: 0; box-shadow: none; background: none; border-radius: 0;
   }
-  @media (min-width: 560px) { .familles .menu { grid-template-columns: repeat(3, 1fr); } }
-  nav.tabs .menu button, nav.tabs .menu a {
-    display: flex; align-items: center; min-height: 46px; padding: 7px 12px;
-    background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+  .mn-vue, .mn-guides { display: none; }
+  .mn-items { gap: 6px; }
+  @media (min-width: 560px) { .mn-items { grid-template-columns: repeat(3, 1fr); } }
+  nav.tabs .mn-items > * {
+    align-items: center; gap: 10px; min-height: 54px; padding: 7px 10px;
+    background: var(--surface); border: 1px solid var(--border); border-radius: 13px;
   }
-  nav.tabs .menu button b, nav.tabs .menu a b { font-size: 14px; line-height: 1.25; font-weight: 560; }
-  nav.tabs .menu button i, nav.tabs .menu a i { display: none; }
+  .mn-items .ico-c { width: 34px; height: 34px; border-radius: 10px; }
+  .mn-items .ico { width: 19px; height: 19px; }
+  .mn-t b { font-size: 14px; line-height: 1.25; font-weight: 560; }
+  .mn-t i { display: none; }
   nav.tabs .menu [aria-current] { border-color: var(--accent); }
   /* La recherche est dans la barre, sous le pouce : pas deux loupes. */
   .outil.outil-chercher { display: none; }

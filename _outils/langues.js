@@ -22,6 +22,7 @@ module.exports = {
   ],
   en: {
     familles: ["Paperwork", "Work", "Money", "Housing", "Daily life", "Help"],
+    dits: ["One thing at a time, in the right order.", "Finding a job, signing, reading your payslip.", "Keep more, pay the right amount.", "Where to live, and at what price.", "Getting around, learning, going out.", "When something goes wrong."],
     locale: "en_GB", marque: ["Living", "in Luxembourg"], toutes: "All guides", accueilAria: "Living in Luxembourg, all guides in English", menu: "Main", choix: "Language", fil: "Breadcrumb",
     mois: ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"], date: function (j, m, a) { return j + " " + m + " " + a; }, lue: "read on",
     demande: ["Ask your question", "For example: how do I register my car?", "Ask"],
@@ -38,6 +39,7 @@ module.exports = {
   },
   pt: {
     familles: ["Documentos", "Trabalho", "Dinheiro", "Habitação", "Dia a dia", "Ajuda"],
+    dits: ["Uma coisa de cada vez, pela ordem certa.", "Procurar, assinar, perceber o recibo.", "Guardar mais, pagar o que é justo.", "Onde viver, e a que preço.", "Circular, aprender, sair.", "Quando algo corre mal."],
     locale: "pt_PT", marque: ["Viver", "no Luxemburgo"], toutes: "Todos os guias", accueilAria: "Viver no Luxemburgo, todos os guias em português", menu: "Principal", choix: "Idioma", fil: "Localização",
     mois: ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"], date: function (j, m, a) { return j + " de " + m + " de " + a; }, lue: "lida em",
     demande: ["Faça a sua pergunta", "Por exemplo: como matriculo o meu carro?", "Perguntar"],
@@ -54,6 +56,7 @@ module.exports = {
   },
   de: {
     familles: ["Behörden", "Arbeit", "Geld", "Wohnen", "Alltag", "Hilfe"],
+    dits: ["Eins nach dem anderen, in der richtigen Reihenfolge.", "Suchen, unterschreiben, die Lohnabrechnung verstehen.", "Mehr behalten, richtig zahlen.", "Wo man wohnt, und zu welchem Preis.", "Unterwegs sein, lernen, ausgehen.", "Wenn etwas schiefgeht."],
     locale: "de_DE", marque: ["Leben", "in Luxemburg"], toutes: "Alle Ratgeber", accueilAria: "Leben in Luxemburg, alle Ratgeber auf Deutsch", menu: "Hauptmenü", choix: "Sprache", fil: "Brotkrümelnavigation",
     mois: ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"], date: function (j, m, a) { return j + ". " + m + " " + a; }, lue: "gelesen am",
     demande: ["Stellen Sie Ihre Frage", "Zum Beispiel: Wie melde ich mein Auto an?", "Fragen"],
@@ -70,6 +73,7 @@ module.exports = {
   },
   it: {
     familles: ["Pratiche", "Lavoro", "Soldi", "Casa", "Vita qui", "Aiuto"],
+    dits: ["Una cosa alla volta, nell'ordine giusto.", "Cercare, firmare, capire la busta paga.", "Tenere di più, pagare il giusto.", "Dove vivere, e a che prezzo.", "Muoversi, imparare, uscire.", "Quando qualcosa va storto."],
     locale: "it_IT", marque: ["Vivere", "in Lussemburgo"], toutes: "Tutte le guide", accueilAria: "Vivere in Lussemburgo, tutte le guide in italiano", menu: "Principale", choix: "Lingua", fil: "Percorso",
     mois: ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre"], date: function (j, m, a) { return j + " " + m + " " + a; }, lue: "letta il",
     demande: ["Faccia la Sua domanda", "Per esempio: come immatricolo la mia auto?", "Chiedere"],
@@ -86,6 +90,7 @@ module.exports = {
   },
   es: {
     familles: ["Trámites", "Trabajo", "Dinero", "Vivienda", "Vida diaria", "Ayuda"],
+    dits: ["Una cosa a la vez, en el orden correcto.", "Buscar, firmar, entender la nómina.", "Guardar más, pagar lo justo.", "Dónde vivir, y a qué precio.", "Moverse, aprender, salir.", "Cuando algo va mal."],
     locale: "es_ES", marque: ["Vivir", "en Luxemburgo"], toutes: "Todas las guías", accueilAria: "Vivir en Luxemburgo, todas las guías en español", menu: "Principal", choix: "Idioma", fil: "Ruta",
     mois: ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"], date: function (j, m, a) { return j + " de " + m + " de " + a; }, lue: "leída el",
     demande: ["Haga su pregunta", "Por ejemplo: ¿cómo matriculo mi coche?", "Preguntar"],

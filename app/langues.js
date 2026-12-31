@@ -269,7 +269,7 @@
     return salaire(l, I, q, racine).then(function (r) {
       if (r) return r;
       // Déjà là sur les accueils ; ailleurs, sans réseau, on répond sans connaître les lieux.
-      var pret = w.CARTE_ACCUEIL ? Promise.resolve() : script(racine + "app/carte_accueil.js?v=3").catch(function () {});
+      var pret = w.CARTE_ACCUEIL ? Promise.resolve() : script(racine + "app/carte_accueil.js?v=4").catch(function () {});
       return pret.then(function () { return lieu(l, I, q) || chercher(l, I, sansLieux(q)); });
     });
   }
