@@ -5,6 +5,11 @@
 "use strict";
 module.exports = {
   en: {
+    "Is a Christmas bonus or 13th month compulsory?": ["13th month salary", "13th month salary mandatory"],
+    "My partner found a job in Luxembourg, what about me?": ["my wife got a job in Luxembourg what about me"],
+    "I want to rent out my flat, what are my obligations?": ["become a landlord rental income tax"],
+    "Why is my bonus or 13th month taxed more than my salary?": ["tax on bonus"],
+    "Can I refuse to work on Sundays?": ["boss wants me to work Sundays"],
     "Does my commute lower my taxes?": ["deduct travel to work from tax"],
     "How much is the yearly car tax?": ["road tax price for my car"],
     "How much does a bus across the border cost?": ["bus pass from Thionville price"],
@@ -225,6 +230,10 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "O meu cônjuge encontrou trabalho no Luxemburgo, e eu?": ["o meu marido arranjou trabalho no Luxemburgo e eu"],
+    "Quero arrendar o meu apartamento, quais são as minhas obrigações?": ["declarar rendas que recebo"],
+    "Porque é que o meu prémio ou 13.º mês paga mais imposto do que o salário?": ["imposto sobre o 13.º mês"],
+    "Posso recusar trabalhar ao domingo?": ["o patrão quer que trabalhe ao domingo"],
     "O meu trajeto para o trabalho reduz os meus impostos?": ["deduzir quilómetros nos impostos"],
     "Quanto custa o imposto anual do carro?": ["selo do carro quanto se paga"],
     "Quanto custa o autocarro para passar a fronteira?": ["passe de autocarro para fronteiriços"],
@@ -422,6 +431,10 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche", "quanto custa a creche"]
   },
   de: {
+    "Mein Partner hat Arbeit in Luxemburg gefunden, und ich?": ["mein Mann hat Arbeit in Luxemburg und ich"],
+    "Ich möchte meine Wohnung vermieten, was muss ich beachten?": ["Muss ich Mieteinnahmen versteuern"],
+    "Warum wird meine Prämie oder mein 13. Monatsgehalt höher besteuert als mein Gehalt?": ["Steuer auf Weihnachtsgeld"],
+    "Darf ich Sonntagsarbeit ablehnen?": ["Chef will dass ich sonntags arbeite"],
     "Senkt mein Arbeitsweg meine Steuern?": ["Pendlerpauschale Fahrtkosten absetzen"],
     "Wie viel kostet die Autosteuer im Jahr?": ["was kostet die Kfz-Steuer in Luxemburg"],
     "Was kostet der Bus über die Grenze?": ["Monatskarte Bus Trier Luxemburg"],
@@ -640,6 +653,10 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["Kita Kosten", "was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Il mio coniuge ha trovato lavoro in Lussemburgo, e io?": ["mia moglie ha trovato lavoro in Lussemburgo e io"],
+    "Voglio affittare il mio appartamento, quali sono i miei obblighi?": ["dichiarare gli affitti che ricevo"],
+    "Perché il mio premio o la tredicesima è più tassato dello stipendio?": ["tasse sulla tredicesima"],
+    "Posso rifiutare di lavorare la domenica?": ["il capo vuole che lavori la domenica"],
     "Il tragitto per andare al lavoro riduce le mie tasse?": ["detrarre i chilometri casa lavoro"],
     "Quanto costa il bollo auto all'anno?": ["tassa automobilistica diesel"],
     "Quanto costa l'autobus per attraversare la frontiera?": ["abbonamento autobus frontalieri"],
@@ -837,6 +854,10 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido", "quanto costa l'asilo nido"]
   },
   es: {
+    "Mi pareja ha encontrado trabajo en Luxemburgo, ¿y yo?": ["mi marido trabaja en Luxemburgo y yo"],
+    "Quiero alquilar mi piso a otra persona, ¿qué obligaciones tengo?": ["declarar los alquileres que cobro"],
+    "¿Por qué mi prima o mi paga extra tributa más que mi salario?": ["impuestos sobre la paga extra"],
+    "¿Puedo negarme a trabajar los domingos?": ["mi jefe quiere que trabaje el domingo"],
     "¿Mi trayecto al trabajo reduce mis impuestos?": ["desgravar kilómetros al trabajo"],
     "¿Qué precio tiene la viñeta anual del coche?": ["impuesto de circulación del coche"],
     "¿Cuánto cuesta el autobús para cruzar la frontera?": ["abono de autobús para fronterizos"],

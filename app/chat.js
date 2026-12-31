@@ -123,6 +123,11 @@ window.CHAT = (function () {
   // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
+    [/^((je veux |comment )?(louer|mettre) mon (appartement|logement)( en location)?|je veux louer ma maison)( comment faire)?$/, "je veux louer mon appartement quelles sont mes obligations"],
+    [/^frontalier (belge|francais|allemand) (perte d emploi|licencie|chomage)$/, "je suis frontalier et je viens d etre licencie au luxembourg qui me verse le chomage"],
+    [/^burn ?out arret .{0,30}$/, "combien de temps puis je rester en arret maladie"],
+    [/^mon (patron|chef|employeur) (veut|exige) que je (vienne|travaille) le dimanche$/, "puis je refuser de travailler le dimanche"],
+    [/^(mon mari|ma femme|mon conjoint|ma conjointe|mon copain|ma copine) (a trouve|va|commence) .{2,40} et moi( .{0,20})?$/, "mon conjoint a trouve un travail au luxembourg et moi"],
     [/^(la )?(vignette|taxe) (de |pour )?(la |ma )?(voiture|auto) .{0,15}$/, "combien coute la taxe auto chaque annee"],
     [/^mon trajet (domicile travail|au travail) .{0,12}deductible$/, "mon trajet pour aller au travail reduit il mes impots"],
     [/^(on |je |nous )?(vient|viens|venons) d arriver( .{0,20})?( par ou commencer)?$/, "dans quel ordre faire les demarches en arrivant"],
