@@ -4,6 +4,7 @@
 //   h     : le schéma se place juste après ce sous-titre (1 = le premier ; 0 = après le chapeau)
 //   type  : "frise"  des périodes qui se suivent ; p = leur longueur relative
 //           "etapes" des choses à faire, dans l'ordre
+//           "choix"  deux voies côte à côte, sans ordre entre elles
 //           "barres" des valeurs à comparer ; v = les valeurs, une par série
 //   fr, en, pt, de, it, es : t = le titre, i = les lignes, s = les séries, n = une note.
 // Les mêmes chiffres sont exigés dans les six langues (_outils/pages.js s'arrête sinon).
@@ -188,5 +189,39 @@ module.exports = {
       de: { t: "Der Start, in der richtigen Reihenfolge", i: [["Vor der ersten Rechnung", "Die Niederlassungsgenehmigung", "Viele Tätigkeiten brauchen sie"], ["Binnen 8 Tagen nach dem Start", "Die Sozialversicherung", "Anmeldung beim Centre commun"], ["Kleines Einkommen", "Die Befreiung, auf Antrag", "Ein zweites Formular, dafür kein Schutz"]] },
       it: { t: "Cominciare, nell'ordine giusto", i: [["Prima della prima fattura", "L'autorizzazione di stabilimento", "Molte attività la richiedono"], ["Entro 8 giorni dall'inizio", "La sicurezza sociale", "Dichiarazione di entrata al Centre commun"], ["Reddito basso", "L'esenzione, su domanda", "Un secondo modulo, e nessuna copertura in cambio"]] },
       es: { t: "Empezar, en el orden correcto", i: [["Antes de la primera factura", "La autorización de establecimiento", "Muchas actividades la exigen"], ["En los 8 días tras empezar", "La seguridad social", "Declaración de entrada en el Centre commun"], ["Ingresos bajos", "La exención, previa solicitud", "Un segundo formulario, y sin cobertura a cambio"]] } }
+  ],
+  titre_sejour: [
+    { h: 0, type: "etapes", ic: ["globe", "guichet", "soin", "identite"],
+      fr: { t: "Du visa au titre de séjour", i: [["Avant de partir", "Le visa D", "À l'ambassade, pas depuis le Luxembourg"], ["Dans les 3 jours", "La commune", "Déclaration d'arrivée"], ["Ensuite", "Le contrôle médical", "Médecin et dépistage de la tuberculose"], ["3 mois avant la fin du visa", "Le titre de séjour", "Demande au plus tard à cette date, 80 euros"]] },
+      en: { t: "From the visa to the residence permit", i: [["Before you leave", "The D visa", "At the embassy, not from Luxembourg"], ["Within 3 days", "The commune", "Declaration of arrival"], ["Then", "The medical check", "Doctor and tuberculosis screening"], ["3 months before the visa ends", "The residence permit", "Apply by then at the latest, 80 euros"]] },
+      pt: { t: "Do visto ao título de residência", i: [["Antes de partir", "O visto D", "Na embaixada, não a partir do Luxemburgo"], ["Nos 3 dias seguintes", "A comuna", "Declaração de chegada"], ["Depois", "O controlo médico", "Médico e rastreio da tuberculose"], ["3 meses antes do fim do visto", "O título de residência", "Pedido até essa data, 80 euros"]] },
+      es: { t: "Del visado al permiso de residencia", i: [["Antes de salir", "El visado D", "En la embajada, no desde Luxemburgo"], ["En los 3 días siguientes", "El ayuntamiento", "Declaración de llegada"], ["Después", "El control médico", "Médico y prueba de tuberculosis"], ["3 meses antes del fin del visado", "El permiso de residencia", "Solicitud como muy tarde entonces, 80 euros"]] } }
+  ],
+  frontalier: [
+    { h: 3, type: "choix", ic: ["impot", "bouclier"],
+      fr: { t: "Deux plafonds pour le télétravail, à surveiller séparément", i: [["L'impôt", "34 jours par an", "Au-delà, le Luxembourg n'impose plus la part gagnée ailleurs"], ["La sécurité sociale", "Une part du temps de travail", "Au-delà, santé, allocations et retraite changent de pays"]] },
+      en: { t: "Two limits for remote work, to watch separately", i: [["Tax", "34 days a year", "Beyond that, Luxembourg no longer taxes the part earned elsewhere"], ["Social security", "A share of your working time", "Beyond that, health, benefits and pension change country"]] },
+      pt: { t: "Dois limites para o teletrabalho, a vigiar em separado", i: [["O imposto", "34 dias por ano", "Acima disso, o Luxemburgo deixa de tributar a parte ganha fora"], ["A segurança social", "Uma parte do tempo de trabalho", "Acima disso, saúde, abonos e reforma mudam de país"]] },
+      de: { t: "Zwei Grenzen fürs Homeoffice, getrennt im Blick behalten", i: [["Die Steuer", "34 Tage im Jahr", "Darüber besteuert Luxemburg den anderswo verdienten Teil nicht mehr"], ["Die Sozialversicherung", "Ein Anteil der Arbeitszeit", "Darüber wechseln Krankenkasse, Kindergeld und Rente das Land"]] },
+      it: { t: "Due limiti per il telelavoro, da seguire separatamente", i: [["L'imposta", "34 giorni all'anno", "Oltre, il Lussemburgo non tassa più la parte guadagnata altrove"], ["La sicurezza sociale", "Una quota dell'orario di lavoro", "Oltre, sanità, assegni e pensione cambiano Paese"]] },
+      es: { t: "Dos límites para el teletrabajo, que se vigilan por separado", i: [["El impuesto", "34 días al año", "Por encima, Luxemburgo deja de gravar la parte ganada fuera"], ["La seguridad social", "Una parte del tiempo de trabajo", "Por encima, sanidad, prestaciones y pensión cambian de país"]] } }
+  ],
+  deces: [
+    { h: 0, type: "etapes", ic: ["guichet", "lettre", "euro", "calendrier"],
+      fr: { t: "Une chose après l'autre", i: [["Les premiers jours", "Déclarer à la commune", "Celle du lieu du décès ; les pompes funèbres peuvent le faire"], ["Ensuite", "Prévenir les organismes", "Caisses, employeur, banque, assurances"], ["À demander", "Pension de survie, indemnité funéraire", "Rien n'est versé sans demande"], ["Dans les 6 mois", "Déclarer la succession", "Pour un décès au Luxembourg"]] },
+      en: { t: "One thing at a time", i: [["The first days", "Declare it at the commune", "The one where the death took place; the undertaker can do it"], ["Then", "Tell the organisations", "Funds, employer, bank, insurers"], ["To apply for", "Survivor's pension, funeral allowance", "Nothing is paid without a request"], ["Within 6 months", "Declare the estate", "For a death in Luxembourg"]] },
+      pt: { t: "Uma coisa de cada vez", i: [["Os primeiros dias", "Declarar na comuna", "A do local do óbito; a agência funerária pode fazê-lo"], ["Depois", "Avisar os organismos", "Caixas, empregador, banco, seguros"], ["A pedir", "Pensão de sobrevivência, subsídio de funeral", "Nada é pago sem pedido"], ["Nos 6 meses", "Declarar a herança", "Para um óbito no Luxemburgo"]] },
+      de: { t: "Eins nach dem anderen", i: [["In den ersten Tagen", "Bei der Gemeinde melden", "Am Sterbeort; der Bestatter kann das übernehmen"], ["Danach", "Die Stellen informieren", "Kassen, Arbeitgeber, Bank, Versicherungen"], ["Zu beantragen", "Hinterbliebenenrente, Sterbegeld", "Ohne Antrag wird nichts gezahlt"], ["Binnen 6 Monaten", "Den Nachlass erklären", "Bei einem Todesfall in Luxemburg"]] },
+      it: { t: "Una cosa alla volta", i: [["I primi giorni", "Dichiarare al comune", "Quello del luogo del decesso; può farlo l'impresa funebre"], ["Poi", "Avvisare gli enti", "Casse, datore di lavoro, banca, assicurazioni"], ["Da chiedere", "Pensione ai superstiti, indennità funeraria", "Nulla è versato senza domanda"], ["Entro 6 mesi", "Dichiarare la successione", "Per un decesso in Lussemburgo"]] },
+      es: { t: "Una cosa después de otra", i: [["Los primeros días", "Declararlo en el ayuntamiento", "El del lugar del fallecimiento; la funeraria puede hacerlo"], ["Después", "Avisar a los organismos", "Cajas, empleador, banco, seguros"], ["Hay que pedirlo", "Pensión de supervivencia, ayuda funeraria", "Nada se paga sin solicitud"], ["En los 6 meses", "Declarar la herencia", "Para un fallecimiento en Luxemburgo"]] } }
+  ],
+  separation: [
+    { h: 0, type: "choix", ic: ["contrat", "balance"],
+      fr: { t: "Êtes-vous d'accord sur tout ?", i: [["Oui", "Le consentement mutuel", "Un avocat ou un notaire rédige la convention"], ["Non", "La rupture irrémédiable", "Un avocat saisit le juge aux affaires familiales"]] },
+      en: { t: "Do you agree on everything?", i: [["Yes", "Divorce by mutual consent", "A lawyer or notary writes the agreement"], ["No", "Irretrievable breakdown", "A lawyer takes it to the family court judge"]] },
+      pt: { t: "Estão de acordo em tudo?", i: [["Sim", "O divórcio por mútuo consentimento", "Um advogado ou notário redige o acordo"], ["Não", "A rutura irremediável", "Um advogado recorre ao juiz de família"]] },
+      de: { t: "Sind Sie sich in allem einig?", i: [["Ja", "Die einvernehmliche Scheidung", "Ein Anwalt oder Notar schreibt die Vereinbarung"], ["Nein", "Die unheilbare Zerrüttung", "Ein Anwalt ruft das Familiengericht an"]] },
+      it: { t: "Siete d'accordo su tutto?", i: [["Sì", "Il divorzio consensuale", "Un avvocato o un notaio scrive l'accordo"], ["No", "La rottura irrimediabile", "Un avvocato si rivolge al giudice della famiglia"]] },
+      es: { t: "¿Están de acuerdo en todo?", i: [["Sí", "El divorcio de mutuo acuerdo", "Un abogado o un notario redacta el convenio"], ["No", "La ruptura irremediable", "Un abogado acude al juez de familia"]] } }
   ]
 };

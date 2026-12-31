@@ -245,6 +245,8 @@ a.btn { text-decoration: none; }
 .sch-ic svg { width: 21px; height: 21px; }
 .sch-etapes li:not(:last-child)::after { content: ""; position: absolute; top: 20px; left: 52px; right: -10px; height: 2px; background: var(--border-fort); }
 /* Les barres : la valeur au bout, le nom de la série dans la légende. */
+.sch-choix ol { gap: 14px; }
+.sch-choix li { flex: 1 1 0; padding: 18px; border-radius: 13px; background: var(--surface-2); }
 .sch-cle { display: flex; flex-wrap: wrap; gap: 4px 20px; }
 .detail-texte .sch .sch-cle { margin: -6px 0 16px; font-size: 14px; color: var(--text-2); }
 .sch-cle span::before { content: ""; display: inline-block; width: 12px; height: 12px; margin-right: 7px; border-radius: 4px; vertical-align: -1px; background: var(--b); }
@@ -266,7 +268,7 @@ a.btn { text-decoration: none; }
   .sch-frise li:first-child::before { border-radius: 5px 5px 0 0; }
   .sch-frise li:last-child::before { border-radius: 0 0 5px 5px; }
   .sch-etapes li { flex: none; padding-left: 56px; min-height: 42px; }
-  .sch-ic { position: absolute; left: 0; top: 0; margin: 0; }
+  .sch-etapes .sch-ic { position: absolute; left: 0; top: 0; margin: 0; }
   .sch-etapes li:not(:last-child)::after { top: 46px; bottom: -16px; left: 20px; right: auto; width: 2px; height: auto; }
   .sch dl > div { grid-template-columns: 1fr; }
   .sch dt, .sch dd { grid-column: 1; grid-row: auto; }

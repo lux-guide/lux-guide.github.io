@@ -236,6 +236,11 @@ article.car-vue > .car-note { margin: -4px 28px 16px; font-size: 12.5px; }
 .acc-fam-tete { display: flex; align-items: baseline; gap: 14px; margin-bottom: 18px; }
 .acc-fam-tete h3 { margin: 0; font-family: var(--serif); font-weight: 400; font-size: 28px; line-height: 1.1; letter-spacing: -.2px; }
 .acc-fam-tete span { font-size: 14px; color: var(--muted); }
+/* Le fil de la première fiche trouvée : ce qui se fait avant, ce qui suit. */
+.accueil-fil { grid-column: 1 / -1; padding: 15px 20px; border-radius: 16px; background: var(--surface-2); font-size: 15px; line-height: 1.55; color: var(--text-2); }
+.accueil-fil b { font-weight: 650; color: var(--text); }
+.accueil-fil p { margin: 3px 0 0; }
+.accueil-fil a { color: var(--accent); text-decoration: underline; text-decoration-color: var(--border-fort); text-underline-offset: 4px; }
 /* Un outil en grand, les autres en liste : dans chaque famille, on sait par
    lequel commencer. Le grand change de côté une famille sur deux. */
 .acc-fam-corps { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 0 44px; }

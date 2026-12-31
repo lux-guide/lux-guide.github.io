@@ -1961,6 +1961,23 @@
           montrerFiche(f.id);
         }));
       });
+      // Ce qui se fait avant la première fiche trouvée, et ce qui suit (app/avant.js).
+      var premier = hits[0] && hits[0].fiche, au = premier && (window.AVANT || {})[premier.id];
+      if (au) {
+        var fil = el("div", "accueil-fil");
+        [["À faire avant : ", au[0]], ["Ensuite : ", au[1]]].forEach(function (x) {
+          var fs = x[1].map(function (id) { return window.KB.fiches.filter(function (f) { return f.id === id; })[0]; }).filter(Boolean);
+          if (!fs.length) return;
+          var p = el("p", null, x[0]);
+          fs.forEach(function (f, i) {
+            if (i) p.appendChild(document.createTextNode(", "));
+            var a = el("a", null, f.titre.split(" : ")[0]); a.href = "#fiche/" + f.id; p.appendChild(a);
+          });
+          fil.appendChild(p);
+        });
+        fil.insertBefore(el("b", null, premier.titre), fil.firstChild);
+        g.insertBefore(fil, g.firstChild);
+      }
       direResultats((hits.length ? hits.length + (hits.length > 1 ? " fiches" : " fiche") : "") +
         (hits.length && qfaq.length ? " et " : "") +
         (qfaq.length ? qfaq.length + (qfaq.length > 1 ? " questions" : " question") : "") +
@@ -1973,6 +1990,14 @@
       }
       activerApparition(g);
     }
+    // Un millier d'octets, demandés quand on s'apprête à chercher.
+    if (qa) qa.addEventListener("focus", function () {
+      if (window.AVANT) return;
+      window.AVANT = {};
+      var n = document.createElement("script"); n.src = "app/avant.js?v=1";
+      n.onload = function () { if (qa.value.trim().length > 1) chercherAccueil(); };
+      document.head.appendChild(n);
+    }, { once: true });
     if (qa) qa.addEventListener("input", chercherAccueil);
     if (qa) qa.addEventListener("keydown", function (e) {
       if (e.key !== "Enter") return;

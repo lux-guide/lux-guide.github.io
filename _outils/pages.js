@@ -1542,6 +1542,10 @@ ecrire("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="ht
   plan.map(function (p) { return "<url><loc>" + SITE + p[0] + "</loc>" + (p[1] ? "<lastmod>" + p[1] + "</lastmod>" : "") + "</url>"; }).join("\n") + "\n</urlset>\n");
 ecrire("llms.txt", llms());
 ecrire("graphe.json", grapheJson());
+// Pour la recherche de l'accueil : par fiche, celles d'avant et celles d'après, trois au plus.
+ecrire("app/avant.js", "// Fabriqué par _outils/pages.js depuis _outils/graphe.js.\nwindow.AVANT = " + JSON.stringify(KB.fiches.reduce(function (o, f) {
+  var a = RESEAU.autour(f.id).avant; if (a[0].length + a[1].length) o[f.id] = [a[1].slice(0, 3), a[0].slice(0, 3)]; return o;
+}, {})) + ";\n");
 // Les mêmes schémas pour le guide interactif de l'accueil (app/ui.js) : chargés à la première
 // fiche ouverte, eux et leur style, repris de fiches/page.css pour n'être écrits qu'une fois.
 ecrire("app/schemas.js", "// Fabriqué par _outils/pages.js : ne pas modifier ici, mais dans _outils/schemas.js.\nwindow.SCHEMAS = " + JSON.stringify(Object.keys(LISIBLE.SCHEMAS).reduce(function (o, id) {
