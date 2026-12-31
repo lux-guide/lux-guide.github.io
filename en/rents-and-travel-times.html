@@ -30,7 +30,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="../assets/polices/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/polices/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../app/styles.css?v=57">
+<link rel="stylesheet" href="../app/styles.css?v=58">
 <link rel="stylesheet" href="../app/entete.css?v=12">
 <link rel="stylesheet" href="../fiches/page.css?v=14">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Luxembourg rents and travel times: the hundred communes","description":"Advertised rent, price per m² and public transport time to Luxembourg City and Kirchberg, for all hundred communes, in one table you can sort.","inLanguage":"en","url":"https://lux-guide.github.io/en/rents-and-travel-times.html","dateModified":"2026-12-31","publisher":{"@type":"Organization","name":"Vivre au Luxembourg","url":"https://lux-guide.github.io/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Guides in English","item":"https://lux-guide.github.io/en/"},{"@type":"ListItem","position":2,"name":"Rents and travel times","item":"https://lux-guide.github.io/en/rents-and-travel-times.html"}]}]}</script>
@@ -46,9 +46,9 @@
 <nav class="fp-fil" aria-label="Breadcrumb"><a href="./">All guides</a></nav>
 <h1>Rents and travel times</h1>
 <p class="lead">What a home costs, and how long it takes to reach the capital by public transport. Touch a column title to sort.</p>
-<form id="com-filtre" class="fp-net" data-n="Communes found: #." data-sans="Without a published figure, so not shown: #." hidden aria-label="Find communes within your budget"><label>Highest rent, in euros<input name="loyer" type="number" inputmode="numeric" min="0" step="50" placeholder="1500"></label><label>Travelling to<select name="vers"><option value="2">The capital</option><option value="5">Kirchberg</option></select></label><label>Longest trip<select name="min"><option value="0">No limit</option><option value="20">20 min</option><option value="30">30 min</option><option value="45">45 min</option><option value="60">60 min</option><option value="90">90 min</option></select></label></form>
+<form id="com-filtre" class="fp-net" data-n="Communes found: #." data-sans="Without a published figure, so not shown: #." hidden aria-label="Find communes within your budget"><label>Name of the commune<input name="nom" type="search" autocomplete="off" placeholder="Mamer"></label><label>Highest rent, in euros<input name="loyer" type="number" inputmode="numeric" min="0" step="50" placeholder="1500"></label><label>Travelling to<select name="vers"><option value="2">The capital</option><option value="5">Kirchberg</option></select></label><label>Longest trip<select name="min"><option value="0">No limit</option><option value="20">20 min</option><option value="30">30 min</option><option value="45">45 min</option><option value="60">60 min</option><option value="90">90 min</option></select></label></form>
 <p id="com-dit" class="hint" role="status"></p>
-<div class="table-wrap fp-large" tabindex="0" role="region" aria-label="Table of the hundred communes"><table id="tab-communes"><thead><tr><th>Commune</th><th class="num">Rent</th><th class="num">To the capital</th><th class="num">Flat, per m²</th><th class="num">House, per m²</th><th class="num">To Kirchberg</th></tr></thead><tbody>
+<div class="table-wrap fp-large" tabindex="0" role="region" aria-label="Table of the hundred communes"><table id="tab-communes" data-epingler="Keep # at the top to compare"><thead><tr><th>Commune</th><th class="num">Rent</th><th class="num">To the capital</th><th class="num">Flat, per m²</th><th class="num">House, per m²</th><th class="num">To Kirchberg</th></tr></thead><tbody>
 <tr><th scope="row"><a href="../communes/luxembourg.html" hreflang="fr">Luxembourg</a></th><td class="num" data-v="1988">€1,988</td><td class="num" data-v="0">on the spot</td><td class="num" data-v="11884">€11,884</td><td class="num" data-v="8474">€8,474</td><td class="num" data-v="16">16 min</td></tr>
 <tr><th scope="row"><a href="../communes/strassen.html" hreflang="fr">Strassen</a></th><td class="num" data-v="2076">€2,076</td><td class="num" data-v="15">15 min</td><td class="num" data-v="10572">€10,572</td><td class="num" data-v="8405">€8,405</td><td class="num" data-v="26">26 min</td></tr>
 <tr><th scope="row"><a href="../communes/kopstal.html" hreflang="fr">Kopstal</a></th><td class="num" data-v="2339">€2,339</td><td class="num" data-v="16">16 min</td><td class="num" data-v="8997">€8,997</td><td class="num" data-v="8331">€8,331</td><td class="num" data-v="29">29 min</td></tr>
@@ -155,8 +155,8 @@
 <p class="hint">Sources: Observatoire de l'Habitat, adverts 2025-26; this site's calculation from the national public transport timetables (data.public.lu, gtfs-20261223-20270702.zip), for 2 February 2027.</p>
 <p><a href="choosing-where-to-live.html"><b>Choosing where to live</b></a></p>
 </main>
-<script src="../communes/tri.js?v=2"></script>
-<script src="../app/filtre.js?v=1"></script>
+<script src="../communes/tri.js?v=3"></script>
+<script src="../app/filtre.js?v=2"></script>
 
 <footer class="fp-pied"><p>Independent guide, not linked to the Luxembourg State. Only the official pages cited as sources are authoritative.</p>
 <p><a href="./">All guides in English</a> <a href="questions.html">Frequent questions</a>  <a href="#" data-cookies>Cookies</a></p></footer>

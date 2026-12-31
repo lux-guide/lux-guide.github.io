@@ -30,7 +30,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="../assets/polices/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/polices/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../app/styles.css?v=57">
+<link rel="stylesheet" href="../app/styles.css?v=58">
 <link rel="stylesheet" href="../app/entete.css?v=12">
 <link rel="stylesheet" href="../fiches/page.css?v=14">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Stipendio netto in Lussemburgo: calcolo e tabella 2027","description":"Quanto resta di uno stipendio lordo in Lussemburgo nel 2027? Calcolo e tabella da 3.000 a 12.000 € lordi al mese, in classe 1, 1a e 2. In classe 1, 5.000 € lordi lasciano circa 3.702 €.","inLanguage":"it","url":"https://lux-guide.github.io/it/stipendio-netto.html","dateModified":"2026-12-31","publisher":{"@type":"Organization","name":"Vivre au Luxembourg","url":"https://lux-guide.github.io/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Guide in italiano","item":"https://lux-guide.github.io/it/"},{"@type":"ListItem","position":2,"name":"Dallo stipendio lordo al netto","item":"https://lux-guide.github.io/it/stipendio-netto.html"}]}]}</script>
@@ -50,7 +50,8 @@
 <p class="chapo">Con le regole del 2027, 5.000 € lordi al mese lasciano circa <b>3.702 € netti</b> a una persona in classe 1.</p>
 <h2>Il Suo stipendio, regole del 2027</h2>
 <form id="net-form" class="fp-net" data-an="2027" hidden><label>Lordo al mese, in euro<input name="brut" type="number" inputmode="numeric" min="0" step="50" value="5000"></label><label>Classe d'imposta<select name="classe"><option value="classe1">Classe 1</option><option value="classe1a">Classe 1a</option><option value="classe2">Classe 2</option></select></label><label>Mensilità all'anno<select name="mois"><option>12</option><option>13</option><option>14</option></select></label></form>
-<div class="table-wrap" id="net-detail" aria-live="polite"><table><thead><tr><th>Al mese</th><th class="num">€</th></tr></thead><tbody>
+<div class="net-barre" id="net-barre" aria-hidden="true"><div><i class="n0" style="--p:74.0"></i><i class="n1" style="--p:12.7"></i><i class="n2" style="--p:13.2"></i></div><p><span class="n0">Netto<b>74 %</b></span><span class="n1">Contributi<b>13 %</b></span><span class="n2">Imposta<b>13 %</b></span></p></div>
+<div class="table-wrap tient" id="net-detail" aria-live="polite"><table><thead><tr><th>Al mese</th><th class="num">€</th></tr></thead><tbody>
 <tr><td>Stipendio lordo</td><td class="num">5.000 €</td></tr>
 <tr><td>Contributi malattia e pensione</td><td class="num">- 578 €</td></tr>
 <tr><td>Assicurazione dipendenza</td><td class="num">- 60 €</td></tr>
@@ -61,61 +62,61 @@
 <p class="hint">Ogni riga è arrotondata all'euro: la somma può variare di un euro. Ciò che scrive resta sul Suo dispositivo.</p>
 <p><a href="classi-di-imposta.html"><b>Non conosce la Sua classe? Legga la guida sulle classi d'imposta</b></a></p>
 <h2>Netto al mese, regole del 2027</h2>
-<div class="table-wrap"><table><thead><tr><th>Lordo al mese</th><th class="num">Classe 1</th><th class="num">Classe 1a</th><th class="num">Classe 2</th></tr></thead><tbody>
-<tr><td>3.000 €</td><td class="num">2.697 €</td><td class="num">2.846 €</td><td class="num">2.855 €</td></tr>
-<tr><td>3.250 €</td><td class="num">2.791 €</td><td class="num">2.954 €</td><td class="num">2.973 €</td></tr>
-<tr><td>3.500 €</td><td class="num">2.875 €</td><td class="num">3.055 €</td><td class="num">3.087 €</td></tr>
-<tr><td>3.750 €</td><td class="num">3.000 €</td><td class="num">3.193 €</td><td class="num">3.244 €</td></tr>
-<tr><td>4.000 €</td><td class="num">3.152 €</td><td class="num">3.354 €</td><td class="num">3.432 €</td></tr>
-<tr><td>4.250 €</td><td class="num">3.297 €</td><td class="num">3.508 €</td><td class="num">3.618 €</td></tr>
-<tr><td>4.500 €</td><td class="num">3.437 €</td><td class="num">3.653 €</td><td class="num">3.803 €</td></tr>
-<tr><td>4.750 €</td><td class="num">3.572 €</td><td class="num">3.790 €</td><td class="num">3.987 €</td></tr>
-<tr><td>5.000 €</td><td class="num">3.702 €</td><td class="num">3.917 €</td><td class="num">4.167 €</td></tr>
-<tr><td>5.250 €</td><td class="num">3.826 €</td><td class="num">4.039 €</td><td class="num">4.346 €</td></tr>
-<tr><td>5.500 €</td><td class="num">3.947 €</td><td class="num">4.159 €</td><td class="num">4.521 €</td></tr>
-<tr><td>5.750 €</td><td class="num">4.067 €</td><td class="num">4.279 €</td><td class="num">4.694 €</td></tr>
-<tr><td>6.000 €</td><td class="num">4.187 €</td><td class="num">4.399 €</td><td class="num">4.864 €</td></tr>
-<tr><td>6.500 €</td><td class="num">4.428 €</td><td class="num">4.640 €</td><td class="num">5.196 €</td></tr>
-<tr><td>7.000 €</td><td class="num">4.675 €</td><td class="num">4.887 €</td><td class="num">5.525 €</td></tr>
-<tr><td>7.500 €</td><td class="num">4.925 €</td><td class="num">5.137 €</td><td class="num">5.845 €</td></tr>
-<tr><td>8.000 €</td><td class="num">5.176 €</td><td class="num">5.388 €</td><td class="num">6.156 €</td></tr>
-<tr><td>8.500 €</td><td class="num">5.427 €</td><td class="num">5.639 €</td><td class="num">6.455 €</td></tr>
-<tr><td>9.000 €</td><td class="num">5.678 €</td><td class="num">5.890 €</td><td class="num">6.744 €</td></tr>
-<tr><td>9.500 €</td><td class="num">5.928 €</td><td class="num">6.140 €</td><td class="num">7.023 €</td></tr>
-<tr><td>10.000 €</td><td class="num">6.179 €</td><td class="num">6.391 €</td><td class="num">7.291 €</td></tr>
-<tr><td>10.500 €</td><td class="num">6.430 €</td><td class="num">6.642 €</td><td class="num">7.549 €</td></tr>
-<tr><td>11.000 €</td><td class="num">6.680 €</td><td class="num">6.892 €</td><td class="num">7.800 €</td></tr>
-<tr><td>11.500 €</td><td class="num">6.931 €</td><td class="num">7.142 €</td><td class="num">8.051 €</td></tr>
-<tr><td>12.000 €</td><td class="num">7.177 €</td><td class="num">7.388 €</td><td class="num">8.301 €</td></tr>
+<div class="table-wrap tient"><table><thead><tr><th>Lordo al mese</th><th class="num">Classe 1</th><th class="num">Classe 1a</th><th class="num">Classe 2</th></tr></thead><tbody>
+<tr><td>3.000 €</td><td class="num">2.697 €<span class="part">90 %</span></td><td class="num">2.846 €<span class="part">95 %</span></td><td class="num">2.855 €<span class="part">95 %</span></td></tr>
+<tr><td>3.250 €</td><td class="num">2.791 €<span class="part">86 %</span></td><td class="num">2.954 €<span class="part">91 %</span></td><td class="num">2.973 €<span class="part">91 %</span></td></tr>
+<tr><td>3.500 €</td><td class="num">2.875 €<span class="part">82 %</span></td><td class="num">3.055 €<span class="part">87 %</span></td><td class="num">3.087 €<span class="part">88 %</span></td></tr>
+<tr><td>3.750 €</td><td class="num">3.000 €<span class="part">80 %</span></td><td class="num">3.193 €<span class="part">85 %</span></td><td class="num">3.244 €<span class="part">87 %</span></td></tr>
+<tr><td>4.000 €</td><td class="num">3.152 €<span class="part">79 %</span></td><td class="num">3.354 €<span class="part">84 %</span></td><td class="num">3.432 €<span class="part">86 %</span></td></tr>
+<tr><td>4.250 €</td><td class="num">3.297 €<span class="part">78 %</span></td><td class="num">3.508 €<span class="part">83 %</span></td><td class="num">3.618 €<span class="part">85 %</span></td></tr>
+<tr><td>4.500 €</td><td class="num">3.437 €<span class="part">76 %</span></td><td class="num">3.653 €<span class="part">81 %</span></td><td class="num">3.803 €<span class="part">85 %</span></td></tr>
+<tr><td>4.750 €</td><td class="num">3.572 €<span class="part">75 %</span></td><td class="num">3.790 €<span class="part">80 %</span></td><td class="num">3.987 €<span class="part">84 %</span></td></tr>
+<tr><td>5.000 €</td><td class="num">3.702 €<span class="part">74 %</span></td><td class="num">3.917 €<span class="part">78 %</span></td><td class="num">4.167 €<span class="part">83 %</span></td></tr>
+<tr><td>5.250 €</td><td class="num">3.826 €<span class="part">73 %</span></td><td class="num">4.039 €<span class="part">77 %</span></td><td class="num">4.346 €<span class="part">83 %</span></td></tr>
+<tr><td>5.500 €</td><td class="num">3.947 €<span class="part">72 %</span></td><td class="num">4.159 €<span class="part">76 %</span></td><td class="num">4.521 €<span class="part">82 %</span></td></tr>
+<tr><td>5.750 €</td><td class="num">4.067 €<span class="part">71 %</span></td><td class="num">4.279 €<span class="part">74 %</span></td><td class="num">4.694 €<span class="part">82 %</span></td></tr>
+<tr><td>6.000 €</td><td class="num">4.187 €<span class="part">70 %</span></td><td class="num">4.399 €<span class="part">73 %</span></td><td class="num">4.864 €<span class="part">81 %</span></td></tr>
+<tr><td>6.500 €</td><td class="num">4.428 €<span class="part">68 %</span></td><td class="num">4.640 €<span class="part">71 %</span></td><td class="num">5.196 €<span class="part">80 %</span></td></tr>
+<tr><td>7.000 €</td><td class="num">4.675 €<span class="part">67 %</span></td><td class="num">4.887 €<span class="part">70 %</span></td><td class="num">5.525 €<span class="part">79 %</span></td></tr>
+<tr><td>7.500 €</td><td class="num">4.925 €<span class="part">66 %</span></td><td class="num">5.137 €<span class="part">68 %</span></td><td class="num">5.845 €<span class="part">78 %</span></td></tr>
+<tr><td>8.000 €</td><td class="num">5.176 €<span class="part">65 %</span></td><td class="num">5.388 €<span class="part">67 %</span></td><td class="num">6.156 €<span class="part">77 %</span></td></tr>
+<tr><td>8.500 €</td><td class="num">5.427 €<span class="part">64 %</span></td><td class="num">5.639 €<span class="part">66 %</span></td><td class="num">6.455 €<span class="part">76 %</span></td></tr>
+<tr><td>9.000 €</td><td class="num">5.678 €<span class="part">63 %</span></td><td class="num">5.890 €<span class="part">65 %</span></td><td class="num">6.744 €<span class="part">75 %</span></td></tr>
+<tr><td>9.500 €</td><td class="num">5.928 €<span class="part">62 %</span></td><td class="num">6.140 €<span class="part">65 %</span></td><td class="num">7.023 €<span class="part">74 %</span></td></tr>
+<tr><td>10.000 €</td><td class="num">6.179 €<span class="part">62 %</span></td><td class="num">6.391 €<span class="part">64 %</span></td><td class="num">7.291 €<span class="part">73 %</span></td></tr>
+<tr><td>10.500 €</td><td class="num">6.430 €<span class="part">61 %</span></td><td class="num">6.642 €<span class="part">63 %</span></td><td class="num">7.549 €<span class="part">72 %</span></td></tr>
+<tr><td>11.000 €</td><td class="num">6.680 €<span class="part">61 %</span></td><td class="num">6.892 €<span class="part">63 %</span></td><td class="num">7.800 €<span class="part">71 %</span></td></tr>
+<tr><td>11.500 €</td><td class="num">6.931 €<span class="part">60 %</span></td><td class="num">7.142 €<span class="part">62 %</span></td><td class="num">8.051 €<span class="part">70 %</span></td></tr>
+<tr><td>12.000 €</td><td class="num">7.177 €<span class="part">60 %</span></td><td class="num">7.388 €<span class="part">62 %</span></td><td class="num">8.301 €<span class="part">69 %</span></td></tr>
 </tbody></table></div>
 <p class="hint">Classe 2: la coppia è tassata insieme e questo stipendio è il suo unico reddito. Con due stipendi l'imposta è più alta.</p>
 <h2>Netto al mese, regole del 2026</h2>
-<div class="table-wrap"><table><thead><tr><th>Lordo al mese</th><th class="num">Classe 1</th><th class="num">Classe 1a</th><th class="num">Classe 2</th></tr></thead><tbody>
-<tr><td>3.000 €</td><td class="num">2.579 €</td><td class="num">2.727 €</td><td class="num">2.739 €</td></tr>
-<tr><td>3.250 €</td><td class="num">2.716 €</td><td class="num">2.880 €</td><td class="num">2.902 €</td></tr>
-<tr><td>3.500 €</td><td class="num">2.844 €</td><td class="num">3.023 €</td><td class="num">3.060 €</td></tr>
-<tr><td>3.750 €</td><td class="num">2.984 €</td><td class="num">3.177 €</td><td class="num">3.235 €</td></tr>
-<tr><td>4.000 €</td><td class="num">3.133 €</td><td class="num">3.335 €</td><td class="num">3.423 €</td></tr>
-<tr><td>4.250 €</td><td class="num">3.277 €</td><td class="num">3.485 €</td><td class="num">3.609 €</td></tr>
-<tr><td>4.500 €</td><td class="num">3.415 €</td><td class="num">3.627 €</td><td class="num">3.793 €</td></tr>
-<tr><td>4.750 €</td><td class="num">3.548 €</td><td class="num">3.759 €</td><td class="num">3.976 €</td></tr>
-<tr><td>5.000 €</td><td class="num">3.675 €</td><td class="num">3.884 €</td><td class="num">4.155 €</td></tr>
-<tr><td>5.250 €</td><td class="num">3.797 €</td><td class="num">4.004 €</td><td class="num">4.332 €</td></tr>
-<tr><td>5.500 €</td><td class="num">3.918 €</td><td class="num">4.125 €</td><td class="num">4.507 €</td></tr>
-<tr><td>5.750 €</td><td class="num">4.038 €</td><td class="num">4.245 €</td><td class="num">4.677 €</td></tr>
-<tr><td>6.000 €</td><td class="num">4.158 €</td><td class="num">4.365 €</td><td class="num">4.846 €</td></tr>
-<tr><td>6.500 €</td><td class="num">4.399 €</td><td class="num">4.606 €</td><td class="num">5.175 €</td></tr>
-<tr><td>7.000 €</td><td class="num">4.646 €</td><td class="num">4.853 €</td><td class="num">5.499 €</td></tr>
-<tr><td>7.500 €</td><td class="num">4.897 €</td><td class="num">5.104 €</td><td class="num">5.816 €</td></tr>
-<tr><td>8.000 €</td><td class="num">5.147 €</td><td class="num">5.354 €</td><td class="num">6.123 €</td></tr>
-<tr><td>8.500 €</td><td class="num">5.398 €</td><td class="num">5.605 €</td><td class="num">6.419 €</td></tr>
-<tr><td>9.000 €</td><td class="num">5.649 €</td><td class="num">5.856 €</td><td class="num">6.703 €</td></tr>
-<tr><td>9.500 €</td><td class="num">5.899 €</td><td class="num">6.106 €</td><td class="num">6.976 €</td></tr>
-<tr><td>10.000 €</td><td class="num">6.150 €</td><td class="num">6.357 €</td><td class="num">7.238 €</td></tr>
-<tr><td>10.500 €</td><td class="num">6.401 €</td><td class="num">6.608 €</td><td class="num">7.492 €</td></tr>
-<tr><td>11.000 €</td><td class="num">6.652 €</td><td class="num">6.859 €</td><td class="num">7.743 €</td></tr>
-<tr><td>11.500 €</td><td class="num">6.899 €</td><td class="num">7.106 €</td><td class="num">7.993 €</td></tr>
-<tr><td>12.000 €</td><td class="num">7.145 €</td><td class="num">7.352 €</td><td class="num">8.244 €</td></tr>
+<div class="table-wrap tient"><table><thead><tr><th>Lordo al mese</th><th class="num">Classe 1</th><th class="num">Classe 1a</th><th class="num">Classe 2</th></tr></thead><tbody>
+<tr><td>3.000 €</td><td class="num">2.579 €<span class="part">86 %</span></td><td class="num">2.727 €<span class="part">91 %</span></td><td class="num">2.739 €<span class="part">91 %</span></td></tr>
+<tr><td>3.250 €</td><td class="num">2.716 €<span class="part">84 %</span></td><td class="num">2.880 €<span class="part">89 %</span></td><td class="num">2.902 €<span class="part">89 %</span></td></tr>
+<tr><td>3.500 €</td><td class="num">2.844 €<span class="part">81 %</span></td><td class="num">3.023 €<span class="part">86 %</span></td><td class="num">3.060 €<span class="part">87 %</span></td></tr>
+<tr><td>3.750 €</td><td class="num">2.984 €<span class="part">80 %</span></td><td class="num">3.177 €<span class="part">85 %</span></td><td class="num">3.235 €<span class="part">86 %</span></td></tr>
+<tr><td>4.000 €</td><td class="num">3.133 €<span class="part">78 %</span></td><td class="num">3.335 €<span class="part">83 %</span></td><td class="num">3.423 €<span class="part">86 %</span></td></tr>
+<tr><td>4.250 €</td><td class="num">3.277 €<span class="part">77 %</span></td><td class="num">3.485 €<span class="part">82 %</span></td><td class="num">3.609 €<span class="part">85 %</span></td></tr>
+<tr><td>4.500 €</td><td class="num">3.415 €<span class="part">76 %</span></td><td class="num">3.627 €<span class="part">81 %</span></td><td class="num">3.793 €<span class="part">84 %</span></td></tr>
+<tr><td>4.750 €</td><td class="num">3.548 €<span class="part">75 %</span></td><td class="num">3.759 €<span class="part">79 %</span></td><td class="num">3.976 €<span class="part">84 %</span></td></tr>
+<tr><td>5.000 €</td><td class="num">3.675 €<span class="part">74 %</span></td><td class="num">3.884 €<span class="part">78 %</span></td><td class="num">4.155 €<span class="part">83 %</span></td></tr>
+<tr><td>5.250 €</td><td class="num">3.797 €<span class="part">72 %</span></td><td class="num">4.004 €<span class="part">76 %</span></td><td class="num">4.332 €<span class="part">83 %</span></td></tr>
+<tr><td>5.500 €</td><td class="num">3.918 €<span class="part">71 %</span></td><td class="num">4.125 €<span class="part">75 %</span></td><td class="num">4.507 €<span class="part">82 %</span></td></tr>
+<tr><td>5.750 €</td><td class="num">4.038 €<span class="part">70 %</span></td><td class="num">4.245 €<span class="part">74 %</span></td><td class="num">4.677 €<span class="part">81 %</span></td></tr>
+<tr><td>6.000 €</td><td class="num">4.158 €<span class="part">69 %</span></td><td class="num">4.365 €<span class="part">73 %</span></td><td class="num">4.846 €<span class="part">81 %</span></td></tr>
+<tr><td>6.500 €</td><td class="num">4.399 €<span class="part">68 %</span></td><td class="num">4.606 €<span class="part">71 %</span></td><td class="num">5.175 €<span class="part">80 %</span></td></tr>
+<tr><td>7.000 €</td><td class="num">4.646 €<span class="part">66 %</span></td><td class="num">4.853 €<span class="part">69 %</span></td><td class="num">5.499 €<span class="part">79 %</span></td></tr>
+<tr><td>7.500 €</td><td class="num">4.897 €<span class="part">65 %</span></td><td class="num">5.104 €<span class="part">68 %</span></td><td class="num">5.816 €<span class="part">78 %</span></td></tr>
+<tr><td>8.000 €</td><td class="num">5.147 €<span class="part">64 %</span></td><td class="num">5.354 €<span class="part">67 %</span></td><td class="num">6.123 €<span class="part">77 %</span></td></tr>
+<tr><td>8.500 €</td><td class="num">5.398 €<span class="part">64 %</span></td><td class="num">5.605 €<span class="part">66 %</span></td><td class="num">6.419 €<span class="part">76 %</span></td></tr>
+<tr><td>9.000 €</td><td class="num">5.649 €<span class="part">63 %</span></td><td class="num">5.856 €<span class="part">65 %</span></td><td class="num">6.703 €<span class="part">74 %</span></td></tr>
+<tr><td>9.500 €</td><td class="num">5.899 €<span class="part">62 %</span></td><td class="num">6.106 €<span class="part">64 %</span></td><td class="num">6.976 €<span class="part">73 %</span></td></tr>
+<tr><td>10.000 €</td><td class="num">6.150 €<span class="part">62 %</span></td><td class="num">6.357 €<span class="part">64 %</span></td><td class="num">7.238 €<span class="part">72 %</span></td></tr>
+<tr><td>10.500 €</td><td class="num">6.401 €<span class="part">61 %</span></td><td class="num">6.608 €<span class="part">63 %</span></td><td class="num">7.492 €<span class="part">71 %</span></td></tr>
+<tr><td>11.000 €</td><td class="num">6.652 €<span class="part">60 %</span></td><td class="num">6.859 €<span class="part">62 %</span></td><td class="num">7.743 €<span class="part">70 %</span></td></tr>
+<tr><td>11.500 €</td><td class="num">6.899 €<span class="part">60 %</span></td><td class="num">7.106 €<span class="part">62 %</span></td><td class="num">7.993 €<span class="part">70 %</span></td></tr>
+<tr><td>12.000 €</td><td class="num">7.145 €<span class="part">60 %</span></td><td class="num">7.352 €<span class="part">61 %</span></td><td class="num">8.244 €<span class="part">69 %</span></td></tr>
 </tbody></table></div>
 <h2>Cosa suppongono queste cifre</h2>
 <ul><li>Un dipendente del settore privato, senza premi né benefici in natura.</li><li>Senza credito d'imposta per genitori soli.</li><li>Le due deduzioni di base: 540 € di spese di lavoro e 480 € di spese speciali all'anno.</li></ul>
@@ -135,7 +136,7 @@
 </main>
 <script src="../app/bareme.js?v=40"></script>
 <script src="../app/simulateur.js?v=42"></script>
-<script src="../app/net.js?v=1"></script>
+<script src="../app/net.js?v=2"></script>
 
 <footer class="fp-pied"><p>Guida indipendente, senza legami con lo Stato lussemburghese. Fanno fede solo le pagine ufficiali citate come fonti.</p>
 <p><a href="./">Tutte le guide in italiano</a> <a href="domande.html">Domande frequenti</a>  <a href="#" data-cookies>Cookies</a></p></footer>

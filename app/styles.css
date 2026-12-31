@@ -364,6 +364,16 @@ p { color: var(--text-2); }
   overflow-x: auto; margin: 18px 0; border: 1px solid var(--border);
   border-radius: var(--r-m); background: var(--surface); box-shadow: var(--ombre-s);
 }
+/* Un tableau de comparaison garde ses titres sous la barre du site sur grand écran, et sa première
+   colonne sur téléphone, où il défile de côté. overflow: clip arrondit les coins sans créer un
+   cadre auquel les titres se colleraient. */
+@media (min-width: 900px) {
+  .table-wrap:has(> .mrh-table, > #vert-table):not(.lo-wrap) { overflow: clip; }
+  .table-wrap:not(.lo-wrap) > :is(.mrh-table, #vert-table) thead th { position: sticky; top: var(--h-top); z-index: 3; background: var(--surface-2); box-shadow: inset 0 -1px 0 var(--border-fort); }
+}
+@media (max-width: 899px) {
+  .table-wrap > :is(.mrh-table, #vert-table) :is(th, td):first-child { position: sticky; left: 0; z-index: 2; background: var(--surface); box-shadow: 1px 0 0 var(--border); }
+}
 table { border-collapse: collapse; width: 100%; font-size: 14.5px; }
 th, td { text-align: left; padding: 13px 18px; border-bottom: 1px solid var(--border); }
 tbody tr:last-child td { border-bottom: 0; }

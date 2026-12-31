@@ -30,7 +30,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="../assets/polices/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/polices/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../app/styles.css?v=57">
+<link rel="stylesheet" href="../app/styles.css?v=58">
 <link rel="stylesheet" href="../app/entete.css?v=12">
 <link rel="stylesheet" href="../fiches/page.css?v=14">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Rendas e transportes nas cem comunas do Luxemburgo","description":"Renda anunciada, preço por m² e tempo de transporte público até à capital e ao Kirchberg, nas cem comunas do Luxemburgo, num quadro que pode ordenar.","inLanguage":"pt","url":"https://lux-guide.github.io/pt/rendas-e-transportes.html","dateModified":"2026-12-31","publisher":{"@type":"Organization","name":"Vivre au Luxembourg","url":"https://lux-guide.github.io/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Guias em português","item":"https://lux-guide.github.io/pt/"},{"@type":"ListItem","position":2,"name":"Rendas e tempos de viagem","item":"https://lux-guide.github.io/pt/rendas-e-transportes.html"}]}]}</script>
@@ -46,9 +46,9 @@
 <nav class="fp-fil" aria-label="Localização"><a href="./">Todos os guias</a></nav>
 <h1>Rendas e tempos de viagem</h1>
 <p class="lead">Quanto custa uma casa, e quanto tempo se demora até à capital em transportes públicos. Toque no título de uma coluna para ordenar.</p>
-<form id="com-filtre" class="fp-net" data-n="Comunas encontradas: #." data-sans="Sem número publicado, por isso não mostradas: #." hidden aria-label="Encontrar comunas para o seu orçamento"><label>Renda máxima, em euros<input name="loyer" type="number" inputmode="numeric" min="0" step="50" placeholder="1500"></label><label>Destino<select name="vers"><option value="2">A capital</option><option value="5">O Kirchberg</option></select></label><label>Viagem máxima<select name="min"><option value="0">Sem limite</option><option value="20">20 min</option><option value="30">30 min</option><option value="45">45 min</option><option value="60">60 min</option><option value="90">90 min</option></select></label></form>
+<form id="com-filtre" class="fp-net" data-n="Comunas encontradas: #." data-sans="Sem número publicado, por isso não mostradas: #." hidden aria-label="Encontrar comunas para o seu orçamento"><label>Nome da comuna<input name="nom" type="search" autocomplete="off" placeholder="Mamer"></label><label>Renda máxima, em euros<input name="loyer" type="number" inputmode="numeric" min="0" step="50" placeholder="1500"></label><label>Destino<select name="vers"><option value="2">A capital</option><option value="5">O Kirchberg</option></select></label><label>Viagem máxima<select name="min"><option value="0">Sem limite</option><option value="20">20 min</option><option value="30">30 min</option><option value="45">45 min</option><option value="60">60 min</option><option value="90">90 min</option></select></label></form>
 <p id="com-dit" class="hint" role="status"></p>
-<div class="table-wrap fp-large" tabindex="0" role="region" aria-label="Quadro das cem comunas"><table id="tab-communes"><thead><tr><th>Comuna</th><th class="num">Renda</th><th class="num">Até à capital</th><th class="num">Apartamento, por m²</th><th class="num">Casa, por m²</th><th class="num">Até ao Kirchberg</th></tr></thead><tbody>
+<div class="table-wrap fp-large" tabindex="0" role="region" aria-label="Quadro das cem comunas"><table id="tab-communes" data-epingler="Manter # em cima para comparar"><thead><tr><th>Comuna</th><th class="num">Renda</th><th class="num">Até à capital</th><th class="num">Apartamento, por m²</th><th class="num">Casa, por m²</th><th class="num">Até ao Kirchberg</th></tr></thead><tbody>
 <tr><th scope="row"><a href="../communes/luxembourg.html" hreflang="fr">Luxembourg</a></th><td class="num" data-v="1988">1 988 €</td><td class="num" data-v="0">no local</td><td class="num" data-v="11884">11 884 €</td><td class="num" data-v="8474">8 474 €</td><td class="num" data-v="16">16 min</td></tr>
 <tr><th scope="row"><a href="../communes/strassen.html" hreflang="fr">Strassen</a></th><td class="num" data-v="2076">2 076 €</td><td class="num" data-v="15">15 min</td><td class="num" data-v="10572">10 572 €</td><td class="num" data-v="8405">8 405 €</td><td class="num" data-v="26">26 min</td></tr>
 <tr><th scope="row"><a href="../communes/kopstal.html" hreflang="fr">Kopstal</a></th><td class="num" data-v="2339">2 339 €</td><td class="num" data-v="16">16 min</td><td class="num" data-v="8997">8 997 €</td><td class="num" data-v="8331">8 331 €</td><td class="num" data-v="29">29 min</td></tr>
@@ -155,8 +155,8 @@
 <p class="hint">Fontes: Observatoire de l'Habitat, anúncios 2025-26; cálculo deste site com os horários nacionais dos transportes públicos (data.public.lu, gtfs-20261223-20270702.zip), para 2 de fevereiro de 2027.</p>
 <p><a href="escolher-onde-viver.html"><b>Escolher onde viver</b></a></p>
 </main>
-<script src="../communes/tri.js?v=2"></script>
-<script src="../app/filtre.js?v=1"></script>
+<script src="../communes/tri.js?v=3"></script>
+<script src="../app/filtre.js?v=2"></script>
 
 <footer class="fp-pied"><p>Guia independente, sem ligação ao Estado luxemburguês. Só as páginas oficiais citadas como fontes fazem fé.</p>
 <p><a href="./">Todos os guias em português</a> <a href="perguntas.html">Perguntas frequentes</a>  <a href="#" data-cookies>Cookies</a></p></footer>

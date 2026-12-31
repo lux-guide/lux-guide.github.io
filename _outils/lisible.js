@@ -8,6 +8,12 @@ var TRACES = {
   lettre: '<rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/>',
   valise: '<path d="M12 3 5 6v5c0 4.6 2.9 8 7 10 4.1-2 7-5.4 7-10V6z"/><path d="m9 12 2.2 2.2L15.2 10"/>',
   globe: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/>',
+  part: '<path d="M12 3a9 9 0 1 0 9 9h-9z"/><path d="M16 3.5A9 9 0 0 1 20.5 8H16z"/>',
+  piece: '<circle cx="12" cy="12" r="9"/><path d="M15.5 8.6a4.6 4.6 0 1 0 0 6.8M7.5 11h5M7.5 13.4h5"/>',
+  depart: '<path d="M6 21V4M6 5h11l-2.5 3.5L17 12H6"/>',
+  retour: '<path d="M4 9h11a5 5 0 0 1 0 10H8"/><path d="m8 5-4 4 4 4"/>',
+  plus: '<circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/>',
+  famille: '<circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="10" r="2.2"/><path d="M3 20c0-3.6 2.6-6 6-6s6 2.4 6 6M16.5 14.5c2.6 0 4.5 1.8 4.5 4.5"/>',
   maison: '<path d="m4 11 8-7 8 7"/><path d="M6 10v10h12V10M10 20v-6h4v6"/>'
 };
 function icone(n) {
@@ -64,4 +70,4 @@ function lisible(id, l, adresse) {
     return gras(h).replace(/\u0001(.)\u0001/g, function (_, c) { return liens[c.charCodeAt(0) - 0xe000]; });
   };
 }
-module.exports = { SCHEMAS: SCHEMAS, schema: schema, textes: textes, lisible: lisible };
+module.exports = { SCHEMAS: SCHEMAS, schema: schema, textes: textes, lisible: lisible, icone: icone, gras: gras };

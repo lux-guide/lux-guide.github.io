@@ -71,6 +71,13 @@
 .detail-texte ul { padding-left: 20px; }
 .detail-texte > ul li, .fp > ul li { margin: 7px 0; line-height: 1.6; }
 .fp > ul { max-width: 76ch; padding-left: 20px; }
+/* Un tableau qui tient dans la page garde ses titres sous la barre du site. overflow: clip arrondit
+   les coins sans créer de cadre qui défile, sinon les titres se colleraient à ce cadre. */
+.table-wrap.tient { overflow: clip; }
+.tient thead th { position: sticky; top: var(--h-top); z-index: 2; background: var(--surface-2); box-shadow: inset 0 -1px 0 var(--border-fort); }
+.tient td:first-child { font-weight: 600; color: var(--text); }
+.tient .part { display: inline-block; min-width: 38px; margin-left: 9px; color: var(--muted); font-size: 12.5px; }
+@media (max-width: 700px) { .tient .part { display: none; } }
 /* Le tableau défile dans son cadre, titres et noms de communes restent en vue. */
 .fp-large { max-height: 78vh; overflow: auto; }
 .fp-large table { border-collapse: separate; border-spacing: 0; }
@@ -81,11 +88,44 @@
 .fp-large [aria-sort="ascending"] button::after { content: " \2191"; }
 .fp-large [aria-sort="descending"] button::after { content: " \2193"; }
 .fp-large tbody th { position: sticky; left: 0; z-index: 1; padding: 0; background: var(--surface); color: var(--text); font-size: 14.5px; text-transform: none; letter-spacing: 0; }
-.fp-large tbody th a { display: flex; align-items: center; min-height: 44px; padding: 0 16px; color: var(--text); text-decoration: none; }
+.fp-large tbody th { white-space: nowrap; }
+.fp-large tbody th a { display: inline-flex; vertical-align: middle; align-items: center; min-height: 44px; padding: 0 16px; color: var(--text); text-decoration: none; }
 .fp-large tbody th a:hover, .fp-large tbody th a:focus-visible { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
 .fp-large td { padding: 0 16px; white-space: nowrap; }
 .fp-large .vide { color: var(--muted); font-size: 13px; }
 @media (max-width: 700px) { .fp-large tbody th a { max-width: 128px; padding: 4px 10px; } .fp-large td { padding: 0 12px; } .fp-large thead button { padding: 6px 12px; } .fp .table-wrap:not(.fp-large) :is(th, td) { padding: 11px 9px; letter-spacing: 0; } }
+/* Un trait sous chaque chiffre, à sa mesure : l'écart entre deux communes se voit avant de se lire. */
+.fp-large td.num { position: relative; }
+.fp-large td[style]::after { content: ""; position: absolute; right: 16px; bottom: 5px; width: calc((100% - 32px) * .92); height: 3px; border-radius: 3px; background: linear-gradient(to left, color-mix(in srgb, var(--accent) 55%, transparent) var(--p), transparent 0); }
+.epingle { display: inline-flex; align-items: center; justify-content: center; vertical-align: middle; width: 44px; height: 44px; margin: 0 -14px 0 2px; padding: 0; border: 0; background: none; color: var(--muted); cursor: pointer; opacity: .55; }
+.epingle svg { width: 18px; height: 18px; }
+.epingle:hover, .epingle:focus-visible, .epingle[aria-pressed="true"] { color: var(--accent); opacity: 1; }
+.epingle[aria-pressed="true"] svg { fill: currentColor; }
+.fp-large tr.garde > * { background: color-mix(in srgb, var(--accent) 8%, var(--surface)); }
+/* Une commune gardée reste collée sous les titres quand on descend dans la liste : c'est à elle
+   que l'on compare. --g est son rang, posé par communes/tri.js. */
+.fp-large tr.colle > * { position: sticky; top: calc(48px + var(--g) * 46px); z-index: 2; }
+.fp-large tr.colle > th { z-index: 3; }
+.fp-large tr.garde { height: 46px; }
+.fp-large thead th { z-index: 4; }
+.fp-large thead th:first-child { z-index: 5; }
+.fp-large tbody th a { white-space: normal; }
+.fp-large tr.fin > * { border-bottom: 2px solid var(--accent); }
+.fp-large td.bas { color: var(--accent); font-weight: 700; }
+/* Du brut au net, en une barre de trois parts */
+.net-barre { margin: 22px 0 18px; }
+.net-barre div { display: flex; gap: 3px; height: 30px; overflow: hidden; border-radius: 9px; }
+.net-barre i { flex: var(--p) 1 0; min-width: 0; transition: flex-grow .45s cubic-bezier(.2, .7, .2, 1); }
+.net-barre .n0 { --n: var(--accent); }
+.net-barre .n1 { --n: color-mix(in srgb, var(--accent) 48%, var(--bg)); }
+.net-barre .n2 { --n: color-mix(in srgb, var(--accent) 22%, var(--bg)); }
+.net-barre i { background: var(--n); }
+.detail-texte .net-barre p { display: flex; flex-wrap: wrap; gap: 4px 28px; margin: 10px 0 0; font-size: 14px; color: var(--text-2); }
+.net-barre span { display: inline-flex; align-items: center; gap: 7px; }
+.net-barre span::before { content: ""; width: 11px; height: 11px; border-radius: 3px; background: var(--n); }
+.net-barre b { color: var(--text); font-variant-numeric: tabular-nums; }
+@media (max-width: 700px) { .detail-texte .net-barre p { gap: 4px 16px; } .fp-large td[style]::after { right: 12px; width: calc(100% - 24px); } .epingle { margin-right: -10px; } }
+@media (prefers-reduced-motion: reduce) { .net-barre i { transition: none; } }
 @media print { .fp-large { max-height: none; } }
 /* Le fil d'Ariane, et la barre des pages traduites */
 .fp-fil { display: flex; flex-wrap: wrap; align-items: center; gap: 0 5px; }
@@ -150,7 +190,7 @@ a.btn { text-decoration: none; }
 .fp-net input, .fp-net select { height: 50px; margin: 0; width: 100%; box-sizing: border-box; padding: 0 12px; border: 1px solid var(--border-fort); border-radius: 10px; background: var(--surface); color: var(--text); font: inherit; font-size: 16px; font-weight: 400; }
 .fp .fp-net select { height: 50px; min-height: 0; }
 .fp-net input:focus-visible, .fp-net select:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
-#net-detail .total td { font-weight: 700; }
+#net-detail tbody tr:last-child td { font-weight: 700; background: var(--accent-soft); color: var(--accent); }
 .fp > .qu-page .qu-plus p { max-width: 72ch; }
 .com-cherche { max-width: 460px; margin: 22px 0 6px; }
 .com-cherche label { display: block; margin-bottom: 8px; font-weight: 600; }

@@ -27,7 +27,7 @@
 /* La comparaison : quatre colonnes, puis un pays sous l'autre sur téléphone. */
 .lc { margin: 44px 0 0; }
 .lc-tete, .lc-l { display: grid; gap: 0 28px; }
-.lc-tete { grid-template-columns: minmax(0, 1fr) minmax(0, 3.36fr); padding: 10px 0; font-size: 15px; font-weight: 650; color: var(--text-2); }
+.lc-tete { grid-template-columns: minmax(0, 1fr) minmax(0, 3.36fr); padding: 10px 0; font-size: 15px; font-weight: 650; color: var(--text-2); position: sticky; top: var(--h-top, 70px); z-index: 3; background: var(--bg); box-shadow: 0 1px 0 var(--border-fort); }
 .lc-tete div { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 28px; }
 .lc-tete div span:first-child { color: var(--accent); }
 .lc-l { grid-template-columns: minmax(0, 1fr) minmax(0, 3.36fr); border-top: 1px solid var(--border); }
