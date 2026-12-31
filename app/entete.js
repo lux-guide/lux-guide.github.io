@@ -209,7 +209,7 @@
   // Qui ne lit pas le français ne lira pas les menus : le drapeau de la langue lue, à la même place
   // partout, et chaque langue écrite dans sa langue. Sur une fiche traduite, le lien
   // mène à sa traduction ; ailleurs, au sommaire de la langue.
-  h += '<details class="langues"><summary class="outil" title="Languages, idiomas, Sprachen, lingue" aria-label="Langues : English, português, Deutsch, italiano, español"><img class="drapeau" src="' + esc(racine) + 'assets/drapeaux/fr.svg" alt="" width="20" height="15"></summary><div>' +
+  h += '<details class="langues"><summary class="outil" title="Languages, idiomas, Sprachen, lingue" aria-label="Langues : English, português, Deutsch, italiano, español"><img class="drapeau" src="' + esc(racine) + 'assets/drapeaux/fr.svg" alt="" width="20" height="15">FR</summary><div>' +
     [["en", "English"], ["pt", "Português"], ["de", "Deutsch"], ["it", "Italiano"], ["es", "Español"]].map(function (l) {
       var t = document.querySelector('link[rel="alternate"][hreflang="' + l[0] + '"]');
       return '<a lang="' + l[0] + '" hreflang="' + l[0] + '" href="' + esc(racine + (t ? t.getAttribute("href").split("/").slice(-2).join("/") : l[0] + "/")) + '"><img class="drapeau" src="' + esc(racine) + "assets/drapeaux/" + l[0] + '.svg" alt="" width="20" height="15">' + l[1] + "</a>";

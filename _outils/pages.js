@@ -179,7 +179,7 @@ function tete(o) {
     '<link rel="preload" href="../assets/polices/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>\n' +
     '<link rel="preload" href="../assets/polices/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>\n' +
     '<link rel="stylesheet" href="../' + v("app/styles.css") + '">\n<link rel="stylesheet" href="../' + v("app/entete.css") + '">\n' +
-    '<link rel="stylesheet" href="../fiches/page.css?v=13">\n' + (o.css ? '<link rel="stylesheet" href="' + o.css + '">\n' : "") +
+    '<link rel="stylesheet" href="../fiches/page.css?v=14">\n' + (o.css ? '<link rel="stylesheet" href="' + o.css + '">\n' : "") +
     '<script type="application/ld+json">' + JSON.stringify(o.ld).replace(/</g, "\\u003c") + "</script>\n" +
     '<script src="../' + v("app/mesure.js") + '" defer></script>\n</head>\n<body>\n\n' +
     (o.la ? enteteTrad(o.la, o.langues) : '<header class="top" id="entete" data-racine="../"></header>\n<script src="../' + v("app/entete.js") + '"></script>\n\n');
@@ -200,15 +200,31 @@ function table(t) {
 }
 
 function appels(p) { return esc(p).replace(/\b113\b/g, '<a href="tel:113">113</a>').replace(/20 60 10 60/g, '<a href="tel:+35220601060">20 60 10 60</a>'); }
+// Le texte d'une fiche, avec ses schémas (_outils/schemas.js) sous le sous-titre qu'ils expliquent.
+var LISIBLE = require("./lisible.js");
+function corpsFiche(id, l, corps, rendu) {
+  var S = LISIBLE.SCHEMAS[id] || [], n = 0, poses = 0;
+  function poser() { return S.filter(function (x) { return x.h === n; }).map(function (x) {
+    if (l !== "fr") memesNombres(l + "/" + id + " (schéma)", LISIBLE.textes(x, "fr"), LISIBLE.textes(x, l));
+    poses++; return LISIBLE.schema(x, l);
+  }).join(""); }
+  var h = corps.map(function (p, i) {
+    if (p && p.h) { n++; return "<h2>" + esc(p.h) + "</h2>\n" + poser(); }
+    return rendu(p) + (i === 0 ? poser() : "");
+  }).join("");
+  if (poses !== S.length) throw new Error("Schéma sans place : " + l + "/" + id);
+  return h;
+}
 function fiche(f) {
   var url = SITE + "fiches/" + page(f), outil = OUTILS[f.cat] || DEFAUT, h = [];
-  h.push('<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> <a href="./">Fiches</a> <span aria-hidden="true">/</span> <a href="./#' + f.cat.toLowerCase() + '">' + esc(cat(f.cat)) + "</a>" + (versions(f.id) ? '<span class="fp-langue">' + LANGUES.filter(function (l) { return TRAD[l][f.id]; }).map(function (l) { return '<a lang="' + l + '" hreflang="' + l + '" href="../' + versions(f.id)[l] + '">' + drapeau(l) + LG.NOMS[l] + "</a>"; }).join(" ") + "</span>" : "") + "</nav>\n");
+  h.push('<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> <a href="./">Fiches</a> <span aria-hidden="true">/</span> <a href="./#' + f.cat.toLowerCase() + '">' + esc(cat(f.cat)) + "</a></nav>\n");
   h.push("<h1>" + esc(f.titre) + "</h1>\n" + '<div class="detail-corps">\n<article class="detail-texte">\n<p class="chapo">' + esc(f.resume) + "</p>\n");
   var qs = KB.faq.filter(function (q) { return q.fiche === f.id; });
   h.push(raccourcis(qs.length, "Questions fréquentes", "À retenir", "Sources officielles"));
   // Sur la fiche des violences, un numéro d'urgence s'appelle d'un doigt (même règle dans app/ui.js).
-  function para(p) { return f.id === "violences" ? appels(p) : esc(p); }
-  (f.corps || []).forEach(function (p) { h.push(p && p.h ? "<h2>" + esc(p.h) + "</h2>\n" : "<p>" + para(p) + "</p>\n"); });
+  var clair = LISIBLE.lisible(f.id, "fr", function (id) { var x = KB.fiches.filter(function (y) { return y.id === id; })[0]; return x && page(x); });
+  function para(p) { return f.id === "violences" ? appels(p) : clair(esc(p)); }
+  h.push(corpsFiche(f.id, "fr", f.corps || [], function (p) { return "<p>" + para(p) + "</p>\n"; }));
   (f.tableaux || []).forEach(function (t) { h.push(table(t)); });
   if (qs.length) {
     h.push('<h2 id="questions">' + (qs.length > 1 ? "Questions fréquentes" : "Question fréquente") + "</h2>\n");
@@ -499,9 +515,10 @@ function enteteTrad(l, langues) {
   '<script>try{var t=localStorage.getItem("luxguide.theme.v1");if(t==="clair"||t==="sombre")document.documentElement.setAttribute("data-theme",t==="clair"?"light":"dark")}catch(e){}' +
   "</script>\n<script src=\"../app/menu.js?v=1\" defer></script>\n\n";
 }
+// Les langues ne sont proposées qu'une fois, par le bouton de l'en-tête : on ne change pas de
+// langue à chaque page. Ne pas remettre de rangée de langues dans le fil ni dans le pied.
 function piedTrad(l) {
   return '\n<footer class="fp-pied"><p>' + LG[l].pied + '</p>\n<p><a href="./">' + LG[l].piedToutes + '</a> <a href="' + OUTILS_LANGUES[l].questions.fichier + '.html">' + OUTILS_LANGUES[l].questions.court + "</a> " +
-    Object.keys(SOMMAIRES).filter(function (x) { return x !== l; }).map(function (x) { return '<a href="../' + SOMMAIRES[x] + '" lang="' + x + '" hreflang="' + x + '">' + drapeau(x) + LG.NOMS[x] + "</a>"; }).join(" ") +
     ' <a href="#" data-cookies>Cookies</a></p></footer>\n</body>\n</html>\n';
 }
 function lue(t, l) {
@@ -537,7 +554,7 @@ function pageOutil(l, quoi, titre, desc, corps, css) {
   } };
 }
 function debutOutil(l, h1, fr) {
-  return '<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="' + LG[l].fil + '"><a href="./">' + LG[l].toutes + '</a><a class="fp-langue" lang="fr" hreflang="fr" href="' + fr + '">' + drapeau("fr") + "Lire en français</a></nav>\n<h1>" + esc(h1) + "</h1>\n";
+  return '<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="' + LG[l].fil + '"><a href="./">' + LG[l].toutes + "</a></nav>\n<h1>" + esc(h1) + "</h1>\n";
 }
 function salaireTrad(l) {
   var S = w.SIM, X = OUTILS_LANGUES[l].salaire, L = LG[l], annees = S.annees().slice().reverse(), an = annees[0], h = [], CL = ["classe1", "classe1a", "classe2"];
@@ -622,9 +639,10 @@ function ficheTrad(l, id) {
     faq = t.faq.map(function (x) { return [x[1], x[2]]; });
   }
   var fich = l + "/" + t.fichier + ".html", url = SITE + fich, h = [];
-  h.push('<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="' + L.fil + '"><a href="./">' + L.toutes + '</a> <span aria-hidden="true">/</span> <span>' + esc(t.theme) + '</span><a class="fp-langue" lang="fr" hreflang="fr" href="../fiches/' + page(f) + '">' + drapeau("fr") + 'Lire en français</a></nav>\n');
+  h.push('<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="' + L.fil + '"><a href="./">' + L.toutes + '</a> <span aria-hidden="true">/</span> <span>' + esc(t.theme) + '</span></nav>\n');
   h.push("<h1>" + esc(t.titre) + '</h1>\n<div class="detail-corps">\n<article class="detail-texte">\n<p class="chapo">' + esc(t.resume) + "</p>\n" + raccourcis(faq.length, L.questions[1], L.cle, L.sources));
-  t.corps.forEach(function (p) { h.push(p.h ? "<h2>" + esc(p.h) + "</h2>\n" : p.l ? "<ul>" + p.l.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("\n") + "</ul>\n" : "<p>" + (id === "violences" ? appels(p) : esc(p)) + "</p>\n"); });
+  var clair = LISIBLE.lisible(id, l, function (x) { return T[x] && T[x].fichier + ".html"; });
+  h.push(corpsFiche(id, l, t.corps, function (p) { return p.l ? "<ul>" + p.l.map(function (x) { return "<li>" + clair(esc(x)) + "</li>"; }).join("\n") + "</ul>\n" : "<p>" + (id === "violences" ? appels(p) : clair(esc(p))) + "</p>\n"; }));
   h.push('<h2 id="questions">' + L.questions[faq.length > 1 ? 1 : 0] + "</h2>\n" + questionsPage(faq, id));
   h.push('</article>\n<aside class="detail-cote">\n<div class="bloc cle" id="essentiel"><h2>' + L.cle + "</h2><ul>" + t.aRetenir.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul></div>\n");
   // Le nom d'une source reste en français hors anglais : c'est celui de la page qu'on va lire.
@@ -697,7 +715,7 @@ function sommaireTrad(l) {
     '<script>(function(){var t=[].slice.call(document.querySelectorAll(".fp-theme"));if(innerWidth>700)t.forEach(function(d){d.open=true});function v(){var d=document.getElementById(location.hash.slice(1));if(d&&t.indexOf(d)>=0){d.open=true;d.scrollIntoView()}}v();addEventListener("hashchange",v);[].forEach.call(document.querySelectorAll(".fp-themes a"),function(a){a.addEventListener("click",function(){var h=(a.getAttribute("href")||"").split("#")[1],d=h&&document.getElementById(h);if(d&&t.indexOf(d)>=0)d.open=true})})})()</script>\n' +
     "</main>\n" + '<script src="../' + v("app/langues.js") + '" defer></script>\n';
   return { fichier: l + "/index.html", corps: h, rendre: function () {
-    return tete({ la: l, titre: I.titre(ids.length), desc: I.desc(ids.length), url: SITE + l + "/", type: "website", css: "../app/accueil.css?v=10", langues: SOMMAIRES, ld: { "@context": "https://schema.org", "@graph": [fil([[I.ariane, l + "/"]])] } }) + h + piedTrad(l);
+    return tete({ la: l, titre: I.titre(ids.length), desc: I.desc(ids.length), url: SITE + l + "/", type: "website", css: "../app/accueil.css?v=11", langues: SOMMAIRES, ld: { "@context": "https://schema.org", "@graph": [fil([[I.ariane, l + "/"]])] } }) + h + piedTrad(l);
   } };
 }
 

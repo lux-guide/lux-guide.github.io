@@ -109,6 +109,8 @@ nav.tabs > a.entree { display: inline-flex; align-items: center; gap: 7px; }
 /* Un filet : le blanc du drapeau français ou italien se perdrait sur fond clair. */
 .drapeau { display: inline-block; width: 20px; height: 15px; margin-right: 8px; border-radius: 3px; vertical-align: -2px; box-shadow: 0 0 0 1px color-mix(in srgb, var(--text) 18%, transparent); }
 .outil .drapeau { margin: 0; }
+/* Le sigle à côté du drapeau : le bouton est le seul endroit où changer de langue, il doit se lire. */
+.langues summary.outil { display: flex; align-items: center; gap: 7px; width: auto; padding: 0 10px; font-size: 13px; font-weight: 650; color: var(--text); }
 .langues summary::-webkit-details-marker { display: none; }
 .langues > div { position: absolute; right: 0; top: calc(100% + 8px); z-index: 60; min-width: 160px; padding: 6px; background: var(--surface); border: 1px solid var(--border-fort); border-radius: 12px; box-shadow: 0 12px 32px rgb(0 0 0 / .16); }
 .langues > div a { display: flex; align-items: center; min-height: 44px; padding: 0 12px; border-radius: 8px; color: var(--text); font-size: 15px; text-decoration: none; }

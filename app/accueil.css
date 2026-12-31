@@ -388,7 +388,8 @@ article.car-vue > .car-note { margin: -4px 28px 16px; font-size: 12.5px; }
 .acc-debut > div > div { border-top: 1px solid var(--border-fort); padding-top: 14px; }
 .acc-debut h3 { margin: 0 0 6px; font-size: 18px; line-height: 1.35; }
 .acc-debut ul { list-style: none; margin: 0; padding: 0; }
-.acc-debut li a { display: block; padding: 7px 0; font-size: 15px; line-height: 1.4; }
+.acc-debut li a { display: block; padding: 7px 0; font-size: 15px; line-height: 1.4; color: var(--text-2); text-decoration: none; }
+.acc-debut li a:hover, .acc-debut li a:focus-visible { color: var(--accent); }
 .acc-nouvelles li span { display: block; margin-top: 6px; font-size: 15px; line-height: 1.5; color: var(--muted); }
 .acc-nouvelles li em { display: block; margin-top: 8px; font-size: 14px; font-style: normal; color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
 @media (max-width: 899px) {
