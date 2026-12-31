@@ -9,7 +9,7 @@
 #fr-calcul h3 { margin: 0 0 14px; font-size: 18px; }
 .fr-champs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; align-items: end; }
 .fr-champs label { display: block; margin: 0; font-size: 14px; font-weight: 550; line-height: 1.35; }
-.fr-champs input, .fr-champs select { display: block; width: 100%; min-height: 46px; margin: 6px 0 0; padding: 8px 12px; border: 1px solid var(--border-fort); border-radius: 10px; background: var(--surface); color: var(--text); font: inherit; font-size: 16px; }
+.fr-champs input, .fr-champs select { display: block; width: 100%; height: 50px; min-height: 0; margin: 6px 0 0; padding: 8px 12px; border: 1px solid var(--border-fort); border-radius: 10px; background: var(--surface); color: var(--text); font: inherit; font-size: 16px; }
 @media (max-width: 760px) { .fr-champs { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .fr-res { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 30px; margin-top: 20px; }
 @media (max-width: 600px) { .fr-res { grid-template-columns: 1fr; } }

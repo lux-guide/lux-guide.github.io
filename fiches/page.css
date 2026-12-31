@@ -29,12 +29,24 @@
 .detail-cote .bloc.cle h2 { color: var(--warn); }
 .detail-cote a { padding: 4px 0; overflow-wrap: anywhere; }
 .detail-cote .hint { margin: 2px 0 10px; }
+/* À côté du texte, une pile de liens soulignés en bleu fatigue l'œil : un filet entre les lignes suffit,
+   et le bleu revient quand on pointe. Le fond chaud reste réservé aux points à retenir. */
+.detail-cote .bloc > a, .detail-cote .fp-plus > a { display: block; margin: 0; padding: 10px 0; min-height: 0; border-top: 1px solid var(--border); line-height: 1.45; color: var(--text); text-decoration: none; }
+.detail-cote .bloc > h2 + a { border-top: 0; }
+.detail-cote .bloc > a:last-child { padding-bottom: 2px; }
+.detail-cote .bloc > a:hover, .detail-cote .bloc > a:focus-visible, .detail-cote .fp-plus > a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.detail-cote .bloc > a + .hint { margin: -6px 0 10px; }
+.detail-cote .bloc > a + .hint:last-child { margin: 8px 0 0; }
+.detail-cote .bloc.cle:has(> a) { background: var(--accent-soft); border-color: transparent; }
+.detail-cote .bloc.cle:has(> a) > a { border-color: color-mix(in srgb, var(--accent) 16%, transparent); }
+.detail-cote .bloc.cle:has(> a) h2 { color: var(--text); }
 .fp-liste { list-style: none; margin: 0 0 34px; padding: 0; display: grid; gap: 14px 34px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); }
 .fp-liste a { display: inline-block; padding: 4px 0; font-size: 17px; font-weight: 600; }
 .fp-liste p { margin: 0; color: var(--muted); font-size: 15px; line-height: 1.5; }
 .fp section { scroll-margin-top: 90px; }
 .fp-pied { max-width: var(--max); margin: 0 auto; padding: 22px 24px 60px; border-top: 1px solid var(--border); font-size: 14px; color: var(--muted); }
-.fp-pied a { display: inline-block; padding: 6px 14px 6px 0; }
+.fp-pied a { display: inline-block; padding: 6px 14px 6px 0; color: var(--text-2); text-decoration: none; }
+.fp-pied a:hover, .fp-pied a:focus-visible { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
 @media (max-width: 700px) { .fp-pied { padding-left: 16px; padding-right: 16px; } }
 @media print { .top, .fp-fil, .fp-pied { display: none; } .detail-corps { display: block; } }
 /* Sur papier, on ne peut rien déplier : tout s'imprime ouvert. */

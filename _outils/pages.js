@@ -1073,7 +1073,7 @@ function pageFrontaliers() {
     F.SOURCES.map(function (s) { return lien(s[1], s[0]); }).join("\n") + '<p class="hint">Pages lues le 27 décembre 2026. Pour les règles de votre pays, sa propre administration fait foi.</p></div>\n</aside>\n</div>\n</main>\n<script src="../app/frontaliers.js?v=2"></script>\n');
   var corps = h.join("");
   return { fichier: "frontaliers/index.html", corps: corps, rendre: function (date) {
-    return tete({ titre: "Frontaliers au Luxembourg : impôt, télétravail, santé, allocations", desc: desc, url: SITE + "frontaliers/", type: "article", css: "frontaliers.css?v=1", langues: versionsOutil("frontaliers"), ld: graphe(titre, desc, SITE + "frontaliers/", date, [["Accueil", ""], ["Frontaliers", "frontaliers/"]]) }) + corps + PIED;
+    return tete({ titre: "Frontaliers au Luxembourg : impôt, télétravail, santé, allocations", desc: desc, url: SITE + "frontaliers/", type: "article", css: "frontaliers.css?v=2", langues: versionsOutil("frontaliers"), ld: graphe(titre, desc, SITE + "frontaliers/", date, [["Accueil", ""], ["Frontaliers", "frontaliers/"]]) }) + corps + PIED;
   } };
 }
 
@@ -1110,7 +1110,7 @@ function frontaliersTrad(l) {
     h.push("</section>");
   });
   h.push('</div>\n<aside class="detail-cote">\n<div class="bloc cle"><h2>' + U.outils + "</h2>" + [vers("frontalier"), outil("salaire"), outil("lettres"), outil("echeances")].join("") + '</div>\n<div class="bloc"><h2>' + U.sources + "</h2>" + F.SOURCES.map(function (s) { return lien(s[1], s[0]).replace("<a ", '<a hreflang="fr" '); }).join("\n") + '<p class="hint">' + U.avis + '</p></div>\n</aside>\n</div>\n</main>\n<script type="application/json" id="fr-l">' + JSON.stringify(T).replace(/</g, "\\u003c") + '</script>\n<script src="../app/frontaliers.js?v=2"></script>\n');
-  return pageOutil(l, "frontaliers", U.titre, U.desc, h.join(""), "../frontaliers/frontaliers.css?v=1");
+  return pageOutil(l, "frontaliers", U.titre, U.desc, h.join(""), "../frontaliers/frontaliers.css?v=2");
 }
 
 // ---------- L'acte de vente en deux langues ----------
@@ -1300,7 +1300,7 @@ function pageEcoles() {
   h.push('</div>\n<aside class="detail-cote">\n<div class="bloc cle"><h2>Sur cette page</h2><a href="#lycees">Comparer les lycées</a><a href="#voies">Comprendre les noms</a><a href="#dates">Les dates de 2027</a><a href="#visite">Que demander pendant la visite</a><a href="#primaire">Pour les plus petits</a></div>\n<div class="bloc"><h2>Sources</h2>' + a(GRILLE, "Ministère de l'Éducation, offre scolaire " + R.rentree + " (PDF)") + a(CAL, "Ministère de l'Éducation, calendrier 2026/2027 (PDF)") + a(OFFRE, "Ministère de l'Éducation, offre scolaire du secondaire") + a(INTER, "Ministère de l'Éducation, offre internationale") + '<p class="hint">Pages lues le 28 décembre 2026.</p></div>\n</aside>\n</div>\n</main>\n<script src="../app/ecoles.js?v=1" defer></script>\n');
   var corps = h.join("\n");
   return { fichier: "ecoles/index.html", corps: corps, rendre: function (date) {
-    return tete({ titre: "Quel lycée choisir au Luxembourg : langue, classe d'accueil, inscription 2027", desc: desc, url: url, type: "article", css: "../restaurants/restaurants.css?v=3", ld: graphe(titre, desc, url, date, [["Accueil", ""], ["Écoles", "ecoles/"]]) }) + corps + PIED;
+    return tete({ titre: "Quel lycée choisir au Luxembourg : langue, classe d'accueil, inscription 2027", desc: desc, url: url, type: "article", css: "../restaurants/restaurants.css?v=4", ld: graphe(titre, desc, url, date, [["Accueil", ""], ["Écoles", "ecoles/"]]) }) + corps + PIED;
   } };
 }
 
@@ -1313,7 +1313,7 @@ function pageRestaurants() {
   function avec(e) { return L.filter(function (r) { return r.e.indexOf(e) !== -1; }); }
   function dateFr(d) { return +d.slice(8) + " " + MOIS[+d.slice(5, 7) - 1] + " " + d.slice(0, 4); }
   function lieu(r) { return r.v && r.v !== r.c ? r.v : r.c; }
-  function liste(l) { return "<ul>" + l.map(function (r) { return "<li><b>" + esc(r.n) + "</b>, " + esc(lieu(r)) + (r.k ? ", jusqu'à " + r.k + " personnes" : "") + (r.s ? ' (<a href="' + esc(r.s) + '" target="_blank" rel="noopener">son site</a>)' : "") + "</li>"; }).join("") + "</ul>"; }
+  function liste(l) { return '<ul class="re-liste">' + l.map(function (r) { return "<li>" + (r.s ? '<a href="' + esc(r.s) + '" target="_blank" rel="noopener">' + esc(r.n) + "</a>" : "<b>" + esc(r.n) + "</b>") + "<span>" + esc(lieu(r)) + "</span>" + (r.k ? "<span>jusqu'à " + r.k + " personnes</span>" : "") + "</li>"; }).join("") + "</ul>"; }
   var communes = []; L.forEach(function (r) { if (communes.indexOf(r.c) === -1) communes.push(r.c); }); communes.sort(function (a, b) { return a.localeCompare(b, "fr"); });
   var GROUPES = [["Pour qui", [["enfants", "Enfants"], ["fete", "Anniversaire"], ["affaires", "Repas d'affaires"]]], ["Ambiance", [["convivial", "Convivial"], ["gastronomique", "Gastronomique"], ["terrasse", "Terrasse"], ["vue", "Belle vue"]]], ["Pratique", [["dimanche", "Ouvert le dimanche"], ["fauteuil", "Accès en fauteuil"], ["emporter", "À emporter"]]], ["Régime", [["vegetarien", "Végétarien"], ["halal", "Halal"], ["gluten", "Sans gluten"]]]];
   h.push('<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> Restaurants</nav>\n<h1>' + titre + '</h1>\n' +
@@ -1329,7 +1329,7 @@ function pageRestaurants() {
   h.push('</div>\n<aside class="detail-cote">\n<div class="bloc cle"><h2>Sur cette page</h2><a href="#plat">Chercher</a><a href="#enfants">Où les enfants peuvent jouer</a><a href="#fetes">Anniversaire ou groupe</a><a href="#avis">Bien lire les avis</a><a href="#liste">D\'où vient cette liste</a></div>\n<div class="bloc"><h2>Sources</h2><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© les contributeurs d\'OpenStreetMap, licence ODbL</a><a href="https://data.public.lu/fr/datasets/base-de-donnees-nationale-des-attractions-touristiques-national-database-of-tourism-attractions/" target="_blank" rel="noopener">Luxembourg for Tourism, licence CC BY</a><a href="restaurants.json">La liste réunie, licence ODbL</a></div>\n</aside>\n</div>\n</main>\n<script src="../app/restaurants.js?v=2" defer></script>\n');
   var corps = h.join("\n");
   return { fichier: "restaurants/index.html", corps: corps, rendre: function (date) {
-    return tete({ titre: "Restaurants au Luxembourg : par plat, avec enfants, anniversaire, groupe", desc: desc, url: url, type: "article", css: "restaurants.css?v=3", ld: graphe(titre, desc, url, date, [["Accueil", ""], ["Restaurants", "restaurants/"]]) }) + corps + PIED;
+    return tete({ titre: "Restaurants au Luxembourg : par plat, avec enfants, anniversaire, groupe", desc: desc, url: url, type: "article", css: "restaurants.css?v=4", ld: graphe(titre, desc, url, date, [["Accueil", ""], ["Restaurants", "restaurants/"]]) }) + corps + PIED;
   } };
 }
 
