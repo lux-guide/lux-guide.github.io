@@ -5,6 +5,7 @@
 "use strict";
 module.exports = {
   en: {
+    "I am coming from an EU country with my dog or cat, what do I need?": ["can I bring my cat"],
     "While unemployed, can I turn down a job offered by ADEM?": ["I refused a job do I lose my unemployment benefit"],
     "My neighbour damaged something of mine, who pays?": ["my neighbour broke my fence who pays"],
     "My child broke something, do I have to pay?": ["my son broke a window at school"],
@@ -124,7 +125,7 @@ module.exports = {
     "I work for an EU institution, which school can my child go to?": ["I work for the European Commission, which school for my kids"],
     "My employer wants to end my contract by mutual agreement, should I sign?": ["Sign a mutual termination agreement"],
     "My company announces mass redundancies (plan social), what are my rights?": ["My company is laying off many people", "collective dismissal layoffs"],
-    "Is dental care reimbursed?": ["I need a dentist", "The dentist wants 800 euros"],
+    "Is dental care reimbursed?": ["how much does a dentist cost", "I need a dentist", "The dentist wants 800 euros"],
     "How much am I paid if I work on a Sunday?": ["My boss wants me to work on Sunday"],
     "In a shared flat, do I have to pay if a flatmate stops paying?": ["My flatmate left without paying"],
     "I can no longer pay my bills. Who can help me?": ["I can't pay my loan any more"],
@@ -189,6 +190,7 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "Venho de um país da União com o meu cão ou gato, o que é preciso?": ["posso trazer o meu cão"],
     "No desemprego, posso recusar um emprego proposto pela ADEM?": ["recusei um emprego perco o subsídio de desemprego"],
     "O meu vizinho estragou uma coisa minha, quem paga?": ["o vizinho partiu a minha vedação quem paga"],
     "O meu filho partiu uma coisa, tenho de pagar?": ["o meu filho partiu um vidro na escola"],
@@ -289,7 +291,7 @@ module.exports = {
     "O senhorio aumenta a renda. Pode fazê-lo?": ["a renda subiu muito", "A minha renda duplicou"],
     "O meu filho faz 18 anos, continuo a receber o abono?": ["O meu filho fez 18 anos, ainda recebo abono"],
     "Como trazer a minha família para o Luxemburgo?": ["A minha mulher chega do Brasil no próximo mês"],
-    "O dentista é reembolsado?": ["O dentista pede 800 euros"],
+    "O dentista é reembolsado?": ["quanto custa um dentista", "O dentista pede 800 euros"],
     "A polícia tirou-me a carta de condução, o que faço?": ["Fiquei sem carta de condução"],
     "Trouxe o carro do meu país, como o matriculo?": ["como legalizar o meu carro português", "matricular o meu carro no Luxemburgo", "Comprei um carro na Alemanha, como faço"],
     "Como ponho um familiar sob tutela?": ["O meu pai tem Alzheimer ou demência, quem decide por ele"],
@@ -355,6 +357,7 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche", "quanto custa a creche"]
   },
   de: {
+    "Ich komme mit Hund oder Katze aus einem EU-Land, was brauche ich?": ["Katze mitbringen"],
     "Darf ich als Arbeitsloser eine Stelle der ADEM ablehnen?": ["Job abgelehnt verliere ich mein Arbeitslosengeld"],
     "Mein Nachbar hat bei mir etwas beschädigt, wer zahlt?": ["Nachbar hat meinen Zaun beschädigt wer zahlt"],
     "Mein Kind hat etwas kaputt gemacht, muss ich zahlen?": ["mein Sohn hat in der Schule eine Scheibe eingeschlagen"],
@@ -540,6 +543,7 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["Kita Kosten", "was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Arrivo da un paese dell'Unione con il cane o il gatto, cosa serve?": ["posso portare il gatto"],
     "In disoccupazione, posso rifiutare un lavoro proposto dall'ADEM?": ["ho rifiutato un lavoro perdo la disoccupazione"],
     "Il vicino ha danneggiato qualcosa di mio, chi paga?": ["il vicino ha rotto la mia recinzione chi paga"],
     "Mio figlio ha rotto qualcosa, devo pagare?": ["mio figlio ha rotto un vetro a scuola"],
@@ -708,6 +712,7 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido", "quanto costa l'asilo nido"]
   },
   es: {
+    "Llego de un país de la Unión con mi perro o mi gato, ¿qué necesito?": ["puedo llevar a mi gato"],
     "En paro, ¿puedo rechazar un empleo propuesto por la ADEM?": ["he rechazado un trabajo pierdo el paro"],
     "Mi vecino ha dañado algo mío, ¿quién paga?": ["el vecino ha roto mi valla quién paga"],
     "Mi hijo ha roto algo, ¿tengo que pagar?": ["mi hijo ha roto un cristal en el colegio"],

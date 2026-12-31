@@ -123,6 +123,8 @@ window.CHAT = (function () {
   // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
+    [/\b(mon|ma|mes) locataires? (ne |n )?(paie|paient|a|ont|refuse|doit|est)\b.*\b(retard|loyers?|pas|plus|paye|payer)\b.*/g, "mon locataire ne paie plus que faire"],
+    [/\b(amener|emmener|ramener|demenager?|venir|viens|arrive)\b.*\b(mon|mes|un) (chats?|chiens?|animal|animaux)\b.*/g, function (m) { return /hors|maroc|turquie|ukraine|bresil|angleterre|royaume|serbie|bosnie|usa|etats/.test(m) ? "mon chien ou mon chat vient d un pays hors de l union europeenne" : /vacances|bus|train|tram|restaurant/.test(m) ? m : "j arrive d un pays de l union avec mon chien ou mon chat"; }],
     [/^(mon |le )?contrat commence\b.*\bpas (encore )?(de |trouve )(logement|appartement)\b.*/g, "ou se loger les premieres semaines en arrivant"],
     [/^formation (payee|gratuite|financee)\b.*|\bchanger de metier\b.*\bformation\b.*/g, "conge pour suivre une formation"],
     [/\b(mon|ma|notre|mes) (fils|fille|enfants?|petit|petite|gamin|gamine) (a|ont) (casse|cassee?|abime|raye|brise)\b.*/g, "mon enfant a casse quelque chose dois je payer"],
