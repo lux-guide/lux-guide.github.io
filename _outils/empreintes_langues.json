@@ -146,7 +146,8 @@
    "Puis-je refuser les heures supplémentaires ?": "43c852be41fa",
    "Combien touche-t-on quand on est licencié, selon l'ancienneté ?": "984694bda758",
    "Je suis en période d'essai et je veux partir, comment faire ?": "85c09862267a",
-   "Puis-je démissionner sans faire mon préavis ?": "c9a6f27d4f70"
+   "Puis-je démissionner sans faire mon préavis ?": "c9a6f27d4f70",
+   "Comment savoir si mon employeur m'a déclaré ?": "433f73ab9bd3"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -166,7 +167,8 @@
    "Mon enfant a du mal à l'école, qui peut l'aider ?": "ae9d900dab74",
    "Mon enfant va-t-il apprendre à lire en français ou en allemand ?": "87a5fc9541f2",
    "Mon enfant a une maladie, comment l'école peut-elle s'en occuper ?": "eed8888c5a24",
-   "Mon enfant est handicapé ou autiste, dans quelle école ira-t-il ?": "475a54f4b04c"
+   "Mon enfant est handicapé ou autiste, dans quelle école ira-t-il ?": "475a54f4b04c",
+   "Puis-je faire l'école à la maison à mon enfant ?": "5cccccb8d52e"
   },
   "impots_classes": {
    "corps": "b7128ff7443e",
@@ -942,7 +944,8 @@
    "Puis-je refuser les heures supplémentaires ?": "43c852be41fa",
    "Combien touche-t-on quand on est licencié, selon l'ancienneté ?": "984694bda758",
    "Je suis en période d'essai et je veux partir, comment faire ?": "85c09862267a",
-   "Puis-je démissionner sans faire mon préavis ?": "c9a6f27d4f70"
+   "Puis-je démissionner sans faire mon préavis ?": "c9a6f27d4f70",
+   "Comment savoir si mon employeur m'a déclaré ?": "433f73ab9bd3"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -962,7 +965,8 @@
    "Mon enfant a du mal à l'école, qui peut l'aider ?": "ae9d900dab74",
    "Mon enfant va-t-il apprendre à lire en français ou en allemand ?": "87a5fc9541f2",
    "Mon enfant a une maladie, comment l'école peut-elle s'en occuper ?": "eed8888c5a24",
-   "Mon enfant est handicapé ou autiste, dans quelle école ira-t-il ?": "475a54f4b04c"
+   "Mon enfant est handicapé ou autiste, dans quelle école ira-t-il ?": "475a54f4b04c",
+   "Puis-je faire l'école à la maison à mon enfant ?": "5cccccb8d52e"
   },
   "impots_classes": {
    "corps": "b7128ff7443e",
@@ -1719,7 +1723,8 @@
    "Puis-je refuser les heures supplémentaires ?": "43c852be41fa",
    "Combien touche-t-on quand on est licencié, selon l'ancienneté ?": "984694bda758",
    "Je suis en période d'essai et je veux partir, comment faire ?": "85c09862267a",
-   "Puis-je démissionner sans faire mon préavis ?": "c9a6f27d4f70"
+   "Puis-je démissionner sans faire mon préavis ?": "c9a6f27d4f70",
+   "Comment savoir si mon employeur m'a déclaré ?": "433f73ab9bd3"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -1739,7 +1744,8 @@
    "Mon enfant a du mal à l'école, qui peut l'aider ?": "ae9d900dab74",
    "Mon enfant va-t-il apprendre à lire en français ou en allemand ?": "87a5fc9541f2",
    "Mon enfant a une maladie, comment l'école peut-elle s'en occuper ?": "eed8888c5a24",
-   "Mon enfant est handicapé ou autiste, dans quelle école ira-t-il ?": "475a54f4b04c"
+   "Mon enfant est handicapé ou autiste, dans quelle école ira-t-il ?": "475a54f4b04c",
+   "Puis-je faire l'école à la maison à mon enfant ?": "5cccccb8d52e"
   },
   "impots_classes": {
    "corps": "b7128ff7443e",
@@ -2455,7 +2461,8 @@
    "Puis-je refuser les heures supplémentaires ?": "43c852be41fa",
    "Combien touche-t-on quand on est licencié, selon l'ancienneté ?": "984694bda758",
    "Je suis en période d'essai et je veux partir, comment faire ?": "85c09862267a",
-   "Puis-je démissionner sans faire mon préavis ?": "c9a6f27d4f70"
+   "Puis-je démissionner sans faire mon préavis ?": "c9a6f27d4f70",
+   "Comment savoir si mon employeur m'a déclaré ?": "433f73ab9bd3"
   },
   "chomage": {
    "corps": "4db5e95c91fe",
@@ -2523,7 +2530,8 @@
    "Mon enfant a du mal à l'école, qui peut l'aider ?": "ae9d900dab74",
    "Mon enfant va-t-il apprendre à lire en français ou en allemand ?": "87a5fc9541f2",
    "Mon enfant a une maladie, comment l'école peut-elle s'en occuper ?": "eed8888c5a24",
-   "Mon enfant est handicapé ou autiste, dans quelle école ira-t-il ?": "475a54f4b04c"
+   "Mon enfant est handicapé ou autiste, dans quelle école ira-t-il ?": "475a54f4b04c",
+   "Puis-je faire l'école à la maison à mon enfant ?": "5cccccb8d52e"
   },
   "impots_classes": {
    "corps": "b7128ff7443e",

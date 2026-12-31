@@ -5,6 +5,8 @@
 "use strict";
 module.exports = {
   en: {
+    "Can I homeschool my child?": ["homeschooling my kids in Luxembourg"],
+    "How do I know if my employer has declared me?": ["my boss has not declared me"],
     "My parcel is lost, what do I do?": ["my package never arrived"],
     "How do I get a residence certificate without going to the commune?": ["residence certificate online"],
     "My father or mother is ill, can I take leave to help them?": ["carer's leave for sick parent"],
@@ -233,6 +235,8 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "Posso ensinar o meu filho em casa?": ["ensino em casa para o meu filho"],
+    "Como saber se o meu patrão me declarou?": ["o patrão não me declarou à segurança social"],
     "A minha encomenda perdeu-se, o que faço?": ["a minha encomenda nunca chegou"],
     "Como obter um certificado de residência sem ir à comuna?": ["certificado de residência online"],
     "O meu pai ou a minha mãe está doente, posso tirar uma licença para ajudar?": ["dias para cuidar da minha mãe doente"],
@@ -437,6 +441,8 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche", "quanto custa a creche"]
   },
   de: {
+    "Darf ich mein Kind zu Hause unterrichten?": ["Hausunterricht für mein Kind"],
+    "Woher weiß ich, ob mein Arbeitgeber mich angemeldet hat?": ["mein Chef hat mich nicht angemeldet"],
     "Mein Paket ist verloren, was tun?": ["mein Paket ist nie angekommen"],
     "Wie bekomme ich eine Wohnsitzbescheinigung, ohne zur Gemeinde zu gehen?": ["Wohnsitzbescheinigung online"],
     "Mein Vater oder meine Mutter ist krank, kann ich zum Helfen Urlaub nehmen?": ["Urlaub um kranke Mutter zu pflegen"],
@@ -662,6 +668,8 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["Kita Kosten", "was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Posso fare scuola a casa a mio figlio?": ["istruzione a casa per mio figlio"],
+    "Come so se il datore di lavoro mi ha dichiarato?": ["il capo non mi ha messo in regola"],
     "Il mio pacco è andato perso, cosa faccio?": ["il mio pacco non è mai arrivato"],
     "Come ottenere un certificato di residenza senza andare in comune?": ["certificato di residenza online"],
     "Mio padre o mia madre è malato, posso prendere un congedo per aiutarlo?": ["giorni per assistere un genitore malato"],
@@ -866,6 +874,8 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido", "quanto costa l'asilo nido"]
   },
   es: {
+    "¿Puedo educar a mi hijo en casa?": ["educar a los niños en casa"],
+    "¿Cómo sé si la empresa me ha dado de alta?": ["mi jefe no me ha dado de alta"],
     "Mi paquete se ha perdido, ¿qué hago?": ["mi paquete nunca llegó"],
     "¿Cómo obtener un certificado de residencia sin ir al ayuntamiento?": ["certificado de residencia por internet"],
     "Mi padre o mi madre está enfermo, ¿puedo pedir un permiso para ayudarle?": ["días para cuidar a mi madre enferma"],

@@ -123,6 +123,13 @@ window.CHAT = (function () {
   // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
+    [/^(je veux |puis je |comment )?donner (ma|notre) maison a (mes|nos|mon|ma) (enfants?|fils|fille)$/, "combien coute une donation de sa maison a ses enfants"],
+    [/^(j ai )?(deux|2|plusieurs) (employeurs|patrons|salaires) .{0,20}impots?$/, "j ai un deuxieme emploi combien d impot sur ce salaire"],
+    [/^harcelement (au|dans mon|dans le) (bureau|travail|boulot|service)$/, "je subis un harcelement au travail que faire"],
+    [/^augmenter ma (pension|retraite)$/, "puis je racheter des annees de retraite"],
+    [/^travailler apres (la retraite|6\d ans)$/, "puis je travailler en touchant ma pension"],
+    [/^louer (un appartement |un logement )?sans cdi$/, "comment se cherche un logement au luxembourg"],
+    [/^(l )?(eau chaude|chaudiere|chauffage) (coupee?|en panne|ne marche plus)$/, "le proprietaire refuse de faire des reparations que faire"],
     [/^(renegocier mon (credit|pret)( immobilier)?|je veux changer de banque pour mon (credit|pret)( immobilier)?)$/, "puis je rembourser mon pret immobilier plus tot"],
     [/^(s occuper d un|conge pour( aider)?( un| mon| ma)?|aider (un|mon|ma)) (parent|pere|mere|proche)( age| agee)? malade( conge)?$/, "mon pere ou ma mere est malade puis je prendre un conge pour l aider"],
     [/^certificat de composition (de )?(menage|familiale)$/, "comment obtenir un certificat de residence sans aller a la commune"],

@@ -8,6 +8,7 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "my boss has not declared me": "contrat_travail", "homeschooling my kids in Luxembourg": "ecole",
     "carer's leave for sick parent": "conges", "residence certificate online": "arrivee", "my package never arrived what should I do": "reclamation",
     "boss wants me to work Sundays": "probleme_travail", "tax on bonus": "impots_classes", "become a landlord rental income tax": "achat", "my wife got a job in Luxembourg what about me": "emploi",
     "road tax price for my car": "vehicule", "deduct travel to work from tax": "deductions",
@@ -105,6 +106,7 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "o patrão não me declarou à segurança social": "contrat_travail", "ensino em casa para o meu filho": "ecole",
     "dias para cuidar da minha mãe doente": "conges", "quero pedir o certificado de residência online": "arrivee", "a minha encomenda nunca chegou": "reclamation",
     "o patrão quer que trabalhe ao domingo": "probleme_travail", "imposto sobre o 13.º mês": "impots_classes", "declarar rendas que recebo": "achat", "o meu marido arranjou trabalho no Luxemburgo e eu": "emploi",
     "selo do carro quanto se paga": "vehicule", "deduzir quilómetros nos impostos": "deductions",
@@ -203,6 +205,7 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "mein Chef hat mich nicht angemeldet": "contrat_travail", "Hausunterricht für mein Kind": "ecole",
     "Urlaub um kranke Mutter zu pflegen": "conges", "Wohnsitzbescheinigung online bekommen, wie geht das": "arrivee", "mein Paket ist nie angekommen": "reclamation",
     "Chef will dass ich sonntags arbeite": "probleme_travail", "Steuer auf Weihnachtsgeld": "impots_classes", "Muss ich Mieteinnahmen versteuern": "achat", "mein Mann hat Arbeit in Luxemburg und ich": "emploi",
     "was kostet die Kfz-Steuer in Luxemburg": "vehicule", "Pendlerpauschale Fahrtkosten absetzen": "deductions",
@@ -301,6 +304,7 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "il capo non mi ha messo in regola": "contrat_travail", "istruzione a casa per mio figlio": "ecole",
     "giorni per assistere un genitore malato": "conges", "certificato di residenza online": "arrivee", "il mio pacco non è mai arrivato": "reclamation",
     "il capo vuole che lavori la domenica": "probleme_travail", "tasse sulla tredicesima": "impots_classes", "dichiarare gli affitti che ricevo": "achat", "mia moglie ha trovato lavoro in Lussemburgo e io": "emploi",
     "tassa automobilistica diesel": "vehicule", "detrarre i chilometri casa lavoro": "deductions",
@@ -399,6 +403,7 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "mi jefe no me ha dado de alta": "contrat_travail", "educar a los niños en casa": "ecole",
     "días para cuidar a mi madre enferma": "conges", "certificado de residencia por internet": "arrivee", "mi paquete nunca llegó": "reclamation",
     "mi jefe quiere que trabaje el domingo": "probleme_travail", "impuestos sobre la paga extra": "impots_classes", "declarar los alquileres que cobro": "achat", "mi marido trabaja en Luxemburgo y yo": "emploi",
     "impuesto de circulación del coche": "vehicule", "desgravar kilómetros al trabajo": "deductions",
