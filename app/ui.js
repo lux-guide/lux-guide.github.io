@@ -3625,7 +3625,7 @@
 
     // Le panneau reste ouvert d'une visite a l'autre s'il l'etait.
     try {
-      if (localStorage.getItem(STORAGE_RAIL) === "1" && railPossible()) montrerWidget();
+      if (BULLE_VISIBLE && localStorage.getItem(STORAGE_RAIL) === "1" && railPossible()) montrerWidget();
     } catch (e) { /* stockage indisponible */ }
 
     // Passer sous le seuil du rail rend la bulle : le contenu reprend sa largeur.
@@ -3675,7 +3675,8 @@
     w.hidden = true;
     wb.hidden = !bulleUtile();
     document.body.classList.remove("rail-ouvert");
-    if (dedans && !wb.hidden) wb.focus();
+    var retour = wb.hidden ? $("#palette-btn") : wb;
+    if (dedans && retour) retour.focus();
     try { localStorage.setItem(STORAGE_RAIL, "0"); } catch (e) {}
     if (carteObj) setTimeout(function () { carteObj.invalidateSize(); }, 260);
   }
@@ -3683,7 +3684,14 @@
   // Sur la page Assistant, la bulle ouvrirait la conversation deja affichee.
   // Elle ne sert a rien et, sur un petit ecran, elle recouvre le bouton
   // d'envoi. On la retire de cette page seulement.
+  //
+  // Et partout ailleurs, elle est retiree tant que l'assistant ne repond pas
+  // assez bien (demande du 31 decembre 2026), comme « Une question ? » dans la
+  // barre (ASSISTANT_VISIBLE, app/entete.js). Pour la remettre : true ici, et
+  // retirer « hidden » de #widget-btn dans index.html.
+  var BULLE_VISIBLE = false;
   function bulleUtile() {
+    if (!BULLE_VISIBLE) return false;
     var p = $("#panel-assistant");
     return !p || p.hidden;
   }
