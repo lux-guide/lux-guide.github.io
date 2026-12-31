@@ -5,6 +5,14 @@
 "use strict";
 module.exports = {
   en: {
+    "Is wild camping allowed?": ["sleep in a tent in the forest"],
+    "I want to adopt a dog, where do I start?": ["adopt a dog from a shelter"],
+    "How do I file a complaint with the police?": ["report a crime to the police"],
+    "What goes in the blue bag?": ["what do I put in the blue bin bag"],
+    "How do I take my employer to court?": ["sue my boss"],
+    "What do I risk if I drive without insurance?": ["driving with no car insurance"],
+    "Heating breakdown or water leak: who pays for the repair?": ["heating broken for a week", "no hot water in my flat", "heating is broken", "the heating does not work"],
+    "How do I get a passport?": ["my passport expired", "renew my passport"],
     "A building site is noisy early in the morning, is that allowed?": ["construction noise at 6am"],
     "Is there help to pay for school supplies?": ["money for school bags and books"],
     "Can someone else collect my ID card or passport for me?": ["can my wife pick up my passport"],
@@ -124,7 +132,7 @@ module.exports = {
     "I am moving within Luxembourg, what do I declare?": ["I am moving to another commune", "I want to change flat", "I am moving to another commune"],
     "My landlord is raising the rent. Is that allowed?": ["my rent went up a lot", "My rent doubled", "My rent went up"],
     "What costs come on top of the price of a home?": ["I want to buy a house", "Buying a house or a flat"],
-    "My neighbour is noisy at night. What can I do?": ["heating is broken", "the heating does not work", "neighbour's dog barks", "My neighbour is too loud"],
+    "My neighbour is noisy at night. What can I do?": ["neighbour's dog barks", "My neighbour is too loud"],
     "How do I find a doctor or a paediatrician?": ["I need a doctor who speaks English", "looking for a GP", "I need a doctor who speaks English", "Doctor who speaks my language"],
     "My child has a disability, what financial help is there?": ["My son is disabled, is there any money help", "My daughter is autistic, allowance"],
     "Are my crypto or stock market gains taxed?": ["Tax on bitcoin and shares"],
@@ -167,6 +175,12 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "É permitido fazer campismo selvagem?": ["campismo selvagem"],
+    "Quero adotar um cão, por onde começo?": ["adotar um cão num abrigo"],
+    "Como apresentar queixa à polícia?": ["quero apresentar queixa"],
+    "O que se põe no saco azul?": ["o que vai no saco azul"],
+    "Como levar o meu empregador a tribunal?": ["pôr o patrão em tribunal"],
+    "O que arrisco se conduzir sem seguro?": ["andar de carro sem seguro"],
     "Uma obra faz barulho de manhã cedo, é permitido?": ["barulho das obras de manhã"],
     "Há ajuda para comprar o material escolar?": ["ajuda para a mochila e os livros da escola"],
     "O meu cão pode andar de autocarro, elétrico ou comboio?": ["levar o cão no autocarro"],
@@ -314,6 +328,12 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche", "quanto custa a creche"]
   },
   de: {
+    "Ist Wildcampen erlaubt?": ["im Wald zelten"],
+    "Ich möchte einen Hund adoptieren, wo fange ich an?": ["Hund aus dem Tierheim"],
+    "Wie erstatte ich Anzeige bei der Polizei?": ["Anzeige erstatten"],
+    "Was kommt in den blauen Sack?": ["blauer Sack was darf rein"],
+    "Wie gehe ich gegen meinen Arbeitgeber vor Gericht?": ["Chef verklagen"],
+    "Was droht mir, wenn ich ohne Versicherung fahre?": ["Auto fahren ohne Versicherung Strafe"],
     "Eine Baustelle macht früh am Morgen Lärm, darf sie das?": ["Baulärm am Morgen"],
     "Gibt es Hilfe für Schulsachen?": ["Geld für den Schulranzen"],
     "Kann jemand anderes meinen Personalausweis oder Reisepass abholen?": ["Pass für jemand anderen abholen"],
@@ -479,6 +499,12 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["Kita Kosten", "was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Si può fare campeggio libero?": ["campeggio libero"],
+    "Voglio adottare un cane, da dove comincio?": ["adottare un cane dal canile"],
+    "Come si sporge denuncia alla polizia?": ["sporgere denuncia"],
+    "Cosa si mette nel sacco blu?": ["sacco blu cosa mettere"],
+    "Come porto il mio datore di lavoro in tribunale?": ["fare causa al datore di lavoro"],
+    "Cosa rischio se guido senza assicurazione?": ["guidare senza assicurazione multa"],
     "Un cantiere fa rumore la mattina presto, è permesso?": ["rumore del cantiere"],
     "C'è un aiuto per il materiale scolastico?": ["soldi per lo zaino e i libri di scuola"],
     "Il mio cane può salire su autobus, tram o treno?": ["portare il cane sul treno"],
@@ -628,6 +654,12 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido", "quanto costa l'asilo nido"]
   },
   es: {
+    "¿Se puede hacer acampada libre?": ["acampada libre"],
+    "Quiero adoptar un perro, ¿por dónde empiezo?": ["adoptar un perro de un refugio"],
+    "¿Cómo pongo una denuncia en la policía?": ["poner una denuncia"],
+    "¿Qué va en la bolsa azul?": ["bolsa azul qué poner"],
+    "¿Cómo llevo a mi empresa a los tribunales?": ["denunciar a mi jefe en el tribunal"],
+    "¿Qué arriesgo si conduzco sin seguro?": ["conducir sin seguro multa"],
     "Una obra hace ruido por la mañana temprano, ¿está permitido?": ["ruido de las obras"],
     "¿Hay ayuda para el material escolar?": ["dinero para los libros del colegio"],
     "¿Puede viajar mi perro en autobús, tranvía o tren?": ["llevar al perro en el autobús"],

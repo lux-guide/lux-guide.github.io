@@ -8,6 +8,8 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "report a crime to the police": "reclamation", "adopt a dog from a shelter": "animaux", "sleep in a tent in the forest": "sorties",
+    "my passport expired": "papiers", "renew my passport": "papiers", "heating broken for a week": "probleme_logement", "no hot water in my flat": "probleme_logement", "driving with no car insurance": "assurance_auto", "sue my boss": "probleme_travail", "what do I put in the blue bin bag": "dechets",
     "is my dog allowed on the bus": "animaux", "can my wife pick up my passport": "papiers", "money for school bags and books": "allocations", "construction noise at 6am": "probleme_logement",
     "I lost my job what now": "chomage", "can my mother come and live with me": "couple", "my washing machine broke in the rental": "probleme_logement", "where can I leave old furniture": "dechets", "my boss does not pay overtime": "contrat_travail", "I got a speeding ticket": "permis", "can I sell things on my own website": "independant", "proof of life for my pension": "pension", "black spots of damp on the wall": "probleme_logement",
     "social housing": "logement_abordable", "I need a cheap flat from the state": "logement_abordable", "they didn't collect my rubbish": "dechets", "do I have to pay a TV licence": "telecom", "we just got married what tax class": "couple", "summer camp for my kids": "garde",
@@ -81,6 +83,8 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "quero apresentar queixa": "reclamation", "adotar um cão num abrigo": "animaux", "campismo selvagem": "sorties",
+    "andar de carro sem seguro": "assurance_auto", "pôr o patrão em tribunal": "probleme_travail", "o que vai no saco azul": "dechets",
     "levar o cão no autocarro": "animaux", "ajuda para a mochila e os livros da escola": "allocations", "barulho das obras de manhã": "probleme_logement",
     "perdi o meu emprego o que faço": "chomage", "o patrão não paga as horas extra": "contrat_travail", "quanto tempo antes tenho de avisar para sair da casa": "demenager", "vender coisas na internet": "independant", "prova de vida para a pensão": "pension", "manchas de humidade na parede": "probleme_logement",
     "quero uma casa social": "logement_abordable", "não recolheram o meu lixo": "dechets", "pagar taxa de televisão": "telecom", "classe de imposto depois de casar": "couple", "campo de férias para crianças": "garde",
@@ -155,6 +159,8 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "Anzeige erstatten": "reclamation", "Hund aus dem Tierheim": "animaux", "im Wald zelten": "sorties",
+    "Auto fahren ohne Versicherung Strafe": "assurance_auto", "Chef verklagen": "probleme_travail", "blauer Sack was darf rein": "dechets", "altes Sofa entsorgen": "dechets",
     "Hund im Bus mitnehmen": "animaux", "Pass für jemand anderen abholen": "papiers", "Geld für den Schulranzen": "allocations", "Baulärm am Morgen": "probleme_logement",
     "ich habe meine Arbeit verloren": "chomage", "Waschmaschine in der Mietwohnung kaputt": "probleme_logement", "wo entsorge ich alte Möbel": "dechets", "mein Chef zahlt keine Überstunden": "contrat_travail", "Strafzettel zu schnell gefahren": "permis", "Onlineshop eröffnen": "independant", "Lebensbescheinigung für die Rente": "pension", "schwarze Flecken an der Wand": "probleme_logement",
     "Sozialwohnung beantragen": "logement_abordable", "der Müll wurde nicht abgeholt": "dechets", "Rundfunkbeitrag zahlen": "telecom", "Steuerklasse nach der Heirat": "couple", "Ferienlager für Kinder": "garde",
@@ -229,6 +235,8 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "sporgere denuncia": "reclamation", "adottare un cane dal canile": "animaux", "campeggio libero": "sorties",
+    "guidare senza assicurazione multa": "assurance_auto", "fare causa al datore di lavoro": "probleme_travail", "sacco blu cosa mettere": "dechets",
     "portare il cane sul treno": "animaux", "soldi per lo zaino e i libri di scuola": "allocations", "rumore del cantiere": "probleme_logement",
     "il capo non paga gli straordinari": "contrat_travail", "aprire un negozio online": "independant", "certificato di esistenza in vita pensione": "pension", "macchie nere di umidità sul muro": "probleme_logement",
     "casa popolare": "logement_abordable", "non hanno ritirato la spazzatura": "dechets", "devo pagare il canone tv": "telecom", "classe d'imposta dopo il matrimonio": "couple", "campo estivo per bambini": "garde",
@@ -303,6 +311,8 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "poner una denuncia": "reclamation", "adoptar un perro de un refugio": "animaux", "acampada libre": "sorties",
+    "conducir sin seguro multa": "assurance_auto", "denunciar a mi jefe en el tribunal": "probleme_travail", "bolsa azul qué poner": "dechets",
     "llevar al perro en el autobús": "animaux", "dinero para los libros del colegio": "allocations", "ruido de las obras": "probleme_logement",
     "dónde tiro muebles viejos": "dechets", "mi jefe no paga las horas extra": "contrat_travail", "con cuánto tiempo aviso para dejar el piso": "demenager", "abrir una tienda online": "independant", "fe de vida para la pensión": "pension", "manchas de humedad en la pared": "probleme_logement",
     "pedir vivienda social": "logement_abordable", "no han recogido la basura": "dechets", "pagar el canon de la tele": "telecom", "clase de impuesto después de casarse": "couple", "campamento de verano para niños": "garde",
