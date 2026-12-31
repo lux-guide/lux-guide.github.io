@@ -195,7 +195,8 @@
    "Mon chef me crie dessus ou m'humilie, est-ce du harcèlement ?": "1e65e0dd593d",
    "J'ai reçu un avertissement au travail, que faire ?": "21886ec140d8",
    "Mon patron peut-il me filmer ou me surveiller au travail ?": "9262e12cbc13",
-   "Comment aller au tribunal contre mon employeur ?": "e12cb9bfd8e7"
+   "Comment aller au tribunal contre mon employeur ?": "e12cb9bfd8e7",
+   "Je suis convoqué à un entretien préalable, que faire ?": "c6cc00ad5cda"
   },
   "titre_sejour": {
    "corps": "a9d4ecab39a8",
@@ -295,7 +296,8 @@
    "Mon vélo électrique doit-il avoir une plaque ou une assurance ?": "f3ff6fc1e0ba",
    "Y a-t-il des bus la nuit pour rentrer ?": "00ad38b8b8b4",
    "J'ai oublié un objet dans le bus, que faire ?": "e19c2582a71f",
-   "Combien coûte le parking près de la gare de Luxembourg ?": "e2ec230c0ebb"
+   "Combien coûte le parking près de la gare de Luxembourg ?": "e2ec230c0ebb",
+   "Le bus scolaire est-il gratuit ?": "3140c0d04100"
   },
   "permis": {
    "corps": "3964c9b3c54c",
@@ -429,7 +431,8 @@
    "Quand vais-je recevoir mon remboursement d'impôt ?": "f762d15a4a6b",
    "Faut-il payer un impôt sur les intérêts de mon épargne ?": "c168592a19c0",
    "Je ne peux pas payer mes impôts d'un coup, que faire ?": "0f5e526f15c2",
-   "Je vends mes affaires sur Vinted ou Facebook, dois-je payer un impôt ?": "362ba09090b7"
+   "Je vends mes affaires sur Vinted ou Facebook, dois-je payer un impôt ?": "362ba09090b7",
+   "Les impôts me demandent des avances, pourquoi ?": "f608b3262a8c"
   },
   "deductions": {
    "corps": "9fb149ce3cf6",
@@ -956,7 +959,8 @@
    "Mon chef me crie dessus ou m'humilie, est-ce du harcèlement ?": "1e65e0dd593d",
    "J'ai reçu un avertissement au travail, que faire ?": "21886ec140d8",
    "Mon patron peut-il me filmer ou me surveiller au travail ?": "9262e12cbc13",
-   "Comment aller au tribunal contre mon employeur ?": "e12cb9bfd8e7"
+   "Comment aller au tribunal contre mon employeur ?": "e12cb9bfd8e7",
+   "Je suis convoqué à un entretien préalable, que faire ?": "c6cc00ad5cda"
   },
   "maladie": {
    "corps": "d1f9901755e6",
@@ -1037,7 +1041,8 @@
    "Mon vélo électrique doit-il avoir une plaque ou une assurance ?": "f3ff6fc1e0ba",
    "Y a-t-il des bus la nuit pour rentrer ?": "00ad38b8b8b4",
    "J'ai oublié un objet dans le bus, que faire ?": "e19c2582a71f",
-   "Combien coûte le parking près de la gare de Luxembourg ?": "e2ec230c0ebb"
+   "Combien coûte le parking près de la gare de Luxembourg ?": "e2ec230c0ebb",
+   "Le bus scolaire est-il gratuit ?": "3140c0d04100"
   },
   "permis": {
    "corps": "3964c9b3c54c",
@@ -1171,7 +1176,8 @@
    "Quand vais-je recevoir mon remboursement d'impôt ?": "f762d15a4a6b",
    "Faut-il payer un impôt sur les intérêts de mon épargne ?": "c168592a19c0",
    "Je ne peux pas payer mes impôts d'un coup, que faire ?": "0f5e526f15c2",
-   "Je vends mes affaires sur Vinted ou Facebook, dois-je payer un impôt ?": "362ba09090b7"
+   "Je vends mes affaires sur Vinted ou Facebook, dois-je payer un impôt ?": "362ba09090b7",
+   "Les impôts me demandent des avances, pourquoi ?": "f608b3262a8c"
   },
   "deductions": {
    "corps": "9fb149ce3cf6",
@@ -1698,7 +1704,8 @@
    "Mon chef me crie dessus ou m'humilie, est-ce du harcèlement ?": "1e65e0dd593d",
    "J'ai reçu un avertissement au travail, que faire ?": "21886ec140d8",
    "Mon patron peut-il me filmer ou me surveiller au travail ?": "9262e12cbc13",
-   "Comment aller au tribunal contre mon employeur ?": "e12cb9bfd8e7"
+   "Comment aller au tribunal contre mon employeur ?": "e12cb9bfd8e7",
+   "Je suis convoqué à un entretien préalable, que faire ?": "c6cc00ad5cda"
   },
   "maladie": {
    "corps": "d1f9901755e6",
@@ -1779,7 +1786,8 @@
    "Mon vélo électrique doit-il avoir une plaque ou une assurance ?": "f3ff6fc1e0ba",
    "Y a-t-il des bus la nuit pour rentrer ?": "00ad38b8b8b4",
    "J'ai oublié un objet dans le bus, que faire ?": "e19c2582a71f",
-   "Combien coûte le parking près de la gare de Luxembourg ?": "e2ec230c0ebb"
+   "Combien coûte le parking près de la gare de Luxembourg ?": "e2ec230c0ebb",
+   "Le bus scolaire est-il gratuit ?": "3140c0d04100"
   },
   "permis": {
    "corps": "3964c9b3c54c",
@@ -1913,7 +1921,8 @@
    "Quand vais-je recevoir mon remboursement d'impôt ?": "f762d15a4a6b",
    "Faut-il payer un impôt sur les intérêts de mon épargne ?": "c168592a19c0",
    "Je ne peux pas payer mes impôts d'un coup, que faire ?": "0f5e526f15c2",
-   "Je vends mes affaires sur Vinted ou Facebook, dois-je payer un impôt ?": "362ba09090b7"
+   "Je vends mes affaires sur Vinted ou Facebook, dois-je payer un impôt ?": "362ba09090b7",
+   "Les impôts me demandent des avances, pourquoi ?": "f608b3262a8c"
   },
   "deductions": {
    "corps": "9fb149ce3cf6",
@@ -2583,7 +2592,8 @@
    "Quand vais-je recevoir mon remboursement d'impôt ?": "f762d15a4a6b",
    "Faut-il payer un impôt sur les intérêts de mon épargne ?": "c168592a19c0",
    "Je ne peux pas payer mes impôts d'un coup, que faire ?": "0f5e526f15c2",
-   "Je vends mes affaires sur Vinted ou Facebook, dois-je payer un impôt ?": "362ba09090b7"
+   "Je vends mes affaires sur Vinted ou Facebook, dois-je payer un impôt ?": "362ba09090b7",
+   "Les impôts me demandent des avances, pourquoi ?": "f608b3262a8c"
   },
   "nationalite": {
    "corps": "a863b0f46ea7",
@@ -2606,7 +2616,8 @@
    "Mon vélo électrique doit-il avoir une plaque ou une assurance ?": "f3ff6fc1e0ba",
    "Y a-t-il des bus la nuit pour rentrer ?": "00ad38b8b8b4",
    "J'ai oublié un objet dans le bus, que faire ?": "e19c2582a71f",
-   "Combien coûte le parking près de la gare de Luxembourg ?": "e2ec230c0ebb"
+   "Combien coûte le parking près de la gare de Luxembourg ?": "e2ec230c0ebb",
+   "Le bus scolaire est-il gratuit ?": "3140c0d04100"
   },
   "pension": {
    "corps": "49c619c98413",
@@ -2653,7 +2664,8 @@
    "Mon chef me crie dessus ou m'humilie, est-ce du harcèlement ?": "1e65e0dd593d",
    "J'ai reçu un avertissement au travail, que faire ?": "21886ec140d8",
    "Mon patron peut-il me filmer ou me surveiller au travail ?": "9262e12cbc13",
-   "Comment aller au tribunal contre mon employeur ?": "e12cb9bfd8e7"
+   "Comment aller au tribunal contre mon employeur ?": "e12cb9bfd8e7",
+   "Je suis convoqué à un entretien préalable, que faire ?": "c6cc00ad5cda"
   },
   "probleme_logement": {
    "corps": "9cabe761e72c",

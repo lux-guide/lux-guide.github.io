@@ -123,6 +123,20 @@ window.CHAT = (function () {
   // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
+    // Un entretien pour être engagé, ou un rendez-vous à l'ADEM : rien à voir avec un licenciement.
+    [/^.{0,30}\bentretien d embauche$/, "quel cv faire"],
+    [/^(l )?adem (me |m a )convoque.{0,40}$|^convocation.{0,20}\badem$/, "rendez vous adem obligations"],
+    [/^.{0,20}\bconvo(cation|quee?)\b.{0,20}\b(entretien|rh|patron|employeur|direction)$|^.{0,12}\b(patron|employeur|rh|chef) (me |m a )convoquee?\b.{0,40}$/, "je suis convoque a un entretien prealable"],
+    [/\bacomptes? (d |sur l |sur les )?impots?\b/g, "avances impot demandent"],
+    [/\bbus (de l ecole|du lycee)\b/g, "bus scolaire"],
+    [/\baccrochage\b/g, "accident de voiture"],
+    [/\b(fait mal|blessee?|tombee?|accident) (en allant|en venant|sur le chemin|en rentrant)\b.*/g, "accident du travail ou de trajet"],
+    [/\b(ma |mon )?(voiture|auto) (ne |n )?(demarre|marche|roule) (plus|pas)\b/g, "voiture en panne"],
+    [/\b(test|examen) de (langue )?luxembourgeois\b/g, "reussir l examen de langue sproochentest"],
+    [/\bnom de famille des deux parents\b|\bprenom du bebe nom\b/g, "quel nom de famille donner a notre bebe"],
+    [/\bdeclarer la naissance\b.*/g, "mon enfant nait au luxembourg ou et quand le declarer"],
+    [/\bma copine (americaine|bresilienne|marocaine|anglaise|indienne|turque|russe|chinoise|canadienne)\b|\bmon copain (americain|bresilien|marocain|anglais|indien|turc|russe|chinois|canadien)\b/g, "mon partenaire n est pas europeen et nous ne sommes pas maries"],
+    [/\b(mari|femme) (me quitte|m a quittee?|veut (me quitter|divorcer))\b/g, "comment divorcer"],
     [/\b(mon|ma|mes) locataires? (ne |n )?(paie|paient|a|ont|refuse|doit|est)\b.*\b(retard|loyers?|pas|plus|paye|payer)\b.*/g, "mon locataire ne paie plus que faire"],
     [/\b(amener|emmener|ramener|demenager?|venir|viens|arrive)\b.*\b(mon|mes|un) (chats?|chiens?|animal|animaux)\b.*/g, function (m) { return /hors|maroc|turquie|ukraine|bresil|angleterre|royaume|serbie|bosnie|usa|etats/.test(m) ? "mon chien ou mon chat vient d un pays hors de l union europeenne" : /vacances|bus|train|tram|restaurant/.test(m) ? m : "j arrive d un pays de l union avec mon chien ou mon chat"; }],
     [/^(mon |le )?contrat commence\b.*\bpas (encore )?(de |trouve )(logement|appartement)\b.*/g, "ou se loger les premieres semaines en arrivant"],
@@ -263,7 +277,9 @@ window.CHAT = (function () {
     if (!termes.length) return null;
     I.faq.forEach(function (d) {
       // Une question courte et proche passe devant une longue qui contient tout.
-      var titre = racines(d.o.q), mienne = titre.concat(racines(d.o.mots || "")), communs = titre.filter(function (r) { return termes.indexOf(r) !== -1; }).length;
+      // Les racines d'une question du guide ne changent pas : calculees une fois, pas a chaque question posee.
+      if (!d.titre) { d.titre = racines(d.o.q); d.mienne = d.titre.concat(racines(d.o.mots || "")); }
+      var titre = d.titre, mienne = d.mienne, communs = titre.filter(function (r) { return termes.indexOf(r) !== -1; }).length;
       var s = couverture(d.p, termes, I, true) + .12 * (titre.length ? communs / titre.length : 0);
       if (s > bestScore && termes.some(function (t) { return mienne.indexOf(t) !== -1; })) { bestScore = s; best = d.o; }
     });

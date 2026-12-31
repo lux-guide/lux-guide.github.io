@@ -5,6 +5,9 @@
 "use strict";
 module.exports = {
   en: {
+    "Is the school bus free?": ["school bus"],
+    "I have been called to a pre-dismissal interview, what do I do?": ["my boss called me to a meeting with HR"],
+    "The tax office is asking me for advance payments, why?": ["what are tax advances"],
     "I am coming from an EU country with my dog or cat, what do I need?": ["can I bring my cat"],
     "While unemployed, can I turn down a job offered by ADEM?": ["I refused a job do I lose my unemployment benefit"],
     "My neighbour damaged something of mine, who pays?": ["my neighbour broke my fence who pays"],
@@ -190,6 +193,9 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "O autocarro escolar é gratuito?": ["autocarro da escola"],
+    "Fui convocado para uma entrevista antes do despedimento, o que fazer?": ["o patrão convocou-me para uma reunião com os recursos humanos"],
+    "As finanças pedem-me pagamentos por conta, porquê?": ["porque tenho de pagar impostos adiantados"],
     "Venho de um país da União com o meu cão ou gato, o que é preciso?": ["posso trazer o meu cão"],
     "No desemprego, posso recusar um emprego proposto pela ADEM?": ["recusei um emprego perco o subsídio de desemprego"],
     "O meu vizinho estragou uma coisa minha, quem paga?": ["o vizinho partiu a minha vedação quem paga"],
@@ -357,6 +363,9 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche", "quanto custa a creche"]
   },
   de: {
+    "Ist der Schulbus kostenlos?": ["Schulbus"],
+    "Ich bin zu einem Gespräch vor der Kündigung geladen, was tun?": ["Vorladung zum Gespräch mit der Personalabteilung"],
+    "Das Steueramt verlangt Vorauszahlungen von mir, warum?": ["Steuervorauszahlung warum"],
     "Ich komme mit Hund oder Katze aus einem EU-Land, was brauche ich?": ["Katze mitbringen"],
     "Darf ich als Arbeitsloser eine Stelle der ADEM ablehnen?": ["Job abgelehnt verliere ich mein Arbeitslosengeld"],
     "Mein Nachbar hat bei mir etwas beschädigt, wer zahlt?": ["Nachbar hat meinen Zaun beschädigt wer zahlt"],
@@ -543,6 +552,9 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["Kita Kosten", "was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Lo scuolabus è gratuito?": ["scuolabus"],
+    "Sono convocato a un colloquio prima del licenziamento, cosa fare?": ["il capo mi ha convocato per un colloquio con le risorse umane"],
+    "Il fisco mi chiede degli acconti, perché?": ["perché devo pagare un acconto sulle tasse"],
     "Arrivo da un paese dell'Unione con il cane o il gatto, cosa serve?": ["posso portare il gatto"],
     "In disoccupazione, posso rifiutare un lavoro proposto dall'ADEM?": ["ho rifiutato un lavoro perdo la disoccupazione"],
     "Il vicino ha danneggiato qualcosa di mio, chi paga?": ["il vicino ha rotto la mia recinzione chi paga"],
@@ -712,6 +724,9 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido", "quanto costa l'asilo nido"]
   },
   es: {
+    "¿El autobús escolar es gratis?": ["autobús del colegio"],
+    "Me han convocado a una entrevista previa al despido, ¿qué hago?": ["mi jefe me ha convocado a una reunión con recursos humanos"],
+    "Hacienda me pide pagos anticipados, ¿por qué?": ["anticipos trimestrales de impuestos"],
     "Llego de un país de la Unión con mi perro o mi gato, ¿qué necesito?": ["puedo llevar a mi gato"],
     "En paro, ¿puedo rechazar un empleo propuesto por la ADEM?": ["he rechazado un trabajo pierdo el paro"],
     "Mi vecino ha dañado algo mío, ¿quién paga?": ["el vecino ha roto mi valla quién paga"],
