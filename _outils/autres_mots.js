@@ -5,6 +5,9 @@
 "use strict";
 module.exports = {
   en: {
+    "A relative has died, what do I need to do?": ["my husband died what should I do"],
+    "Can I find a job without speaking French?": ["do I need to speak French to work here"],
+    "Can my landlord forbid a pet?": ["can I have a dog in my flat"],
     "I am moving across the border and keeping my job in Luxembourg, what do I do?": ["move to France but keep my job"],
     "Can my child drive at 17?": ["driving licence at 17"],
     "How do I fill in and send my tax return?": ["file my tax return online"],
@@ -97,7 +100,7 @@ module.exports = {
     "Can my boss film me or monitor me at work?": ["camera at work is it legal", "can my employer read my emails"],
     "How much do you get when you are dismissed, depending on length of service?": ["severance pay after 10 years", "redundancy pay"],
     "I changed my mind: must the shop refund me?": ["can I return something to the shop", "return an item I bought in store"],
-    "I received a bill after a hospital visit: is that normal?": ["I got a bill from the hospital"],
+    "I received a bill after a hospital visit: is that normal?": ["hospital bill too high", "I got a bill from the hospital"],
     "A dog has bitten someone: what should I do?": ["my dog bit someone", "dog bite, bitten by a dog"],
     "Can my boss make me work on a public holiday?": ["do I have to work on 1 May", "working at Christmas or on a bank holiday pay"],
     "My child is struggling at school, who can help?": ["tutoring", "help with homework"],
@@ -214,6 +217,8 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "Morreu um familiar: que devo fazer?": ["o meu pai morreu o que fazer"],
+    "Posso encontrar trabalho sem falar francês?": ["preciso de falar francês para trabalhar"],
     "Vou viver do outro lado da fronteira e mantenho o trabalho no Luxemburgo, o que fazer?": ["mudar para França e continuar a trabalhar no Luxemburgo"],
     "O meu filho pode conduzir aos 17 anos?": ["carta de condução aos 17 anos"],
     "Como preencher e enviar a minha declaração de impostos?": ["entregar o IRS online"],
@@ -350,7 +355,7 @@ module.exports = {
     "Uma consulta no psicólogo é reembolsada?": ["Quanto paga a CNS por um psicólogo"],
     "O patrão pode mudar o meu horário sem o meu acordo?": ["O patrão mudou o meu horário"],
     "Posso receber o salário numa conta de outro país?": ["Posso ter uma conta em Portugal para receber o salário"],
-    "O senhorio pode proibir animais?": ["Posso ter um cão ou um gato no apartamento"],
+    "O senhorio pode proibir animais?": ["posso ter um cão no apartamento", "Posso ter um cão ou um gato no apartamento"],
     "O outro progenitor não paga a pensão de alimentos, o que faço?": ["O pai do meu filho não paga a pensão", "A mãe do meu filho não paga a pensão dos filhos"],
     "Quanto é o salário mínimo no Luxemburgo?": ["Quanto é o salário mínimo"],
     "Posso ter dupla nacionalidade?": ["Posso ter duas nacionalidades"],
@@ -401,6 +406,9 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche", "quanto custa a creche"]
   },
   de: {
+    "Ich habe nach dem Krankenhaus eine Rechnung bekommen: Ist das normal?": ["Krankenhausrechnung zu hoch"],
+    "Ein Angehöriger ist gestorben: Was muss ich tun?": ["mein Vater ist gestorben was tun"],
+    "Finde ich Arbeit, ohne Französisch zu sprechen?": ["Muss ich Französisch können um hier zu arbeiten"],
     "Ich ziehe über die Grenze und behalte meine Arbeit in Luxemburg, was tun?": ["nach Deutschland ziehen und weiter in Luxemburg arbeiten"],
     "Darf mein Kind mit 17 Auto fahren?": ["Führerschein mit 17"],
     "Wie fülle ich meine Steuererklärung aus und schicke sie ab?": ["Steuererklärung online machen"],
@@ -551,7 +559,7 @@ module.exports = {
     "Ich bin alleinerziehend. Welche Hilfen gibt es?": ["Ich bin alleinerziehende Mutter"],
     "Kann mein Gehalt auf ein ausländisches Konto gehen?": ["Kann ich mein deutsches Konto behalten"],
     "Darf der Arbeitgeber meine Arbeitszeiten ohne meine Zustimmung ändern?": ["Mein Chef ändert meine Arbeitszeiten"],
-    "Darf der Vermieter Haustiere verbieten?": ["Darf ich einen Hund oder eine Katze in der Wohnung halten"],
+    "Darf der Vermieter Haustiere verbieten?": ["Darf ich einen Hund in der Wohnung haben", "Darf ich einen Hund oder eine Katze in der Wohnung halten"],
     "Wie hoch ist der Mindestlohn in Luxemburg?": ["Wie hoch ist der Mindestlohn"],
     "Wer zahlt den Makler bei einer Mietwohnung?": ["Was kostet der Makler, Maklergebühr"],
     "Wie lange dauert die Probezeit?": ["Wie lange ist die Probezeit"],
@@ -608,6 +616,7 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["Kita Kosten", "was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "È morto un familiare: cosa devo fare?": ["è morto mio padre cosa fare"],
     "Mi trasferisco oltre confine e tengo il lavoro in Lussemburgo, cosa fare?": ["trasferirmi in Francia e continuare a lavorare in Lussemburgo"],
     "Mio figlio può guidare a 17 anni?": ["patente a 17 anni"],
     "Come compilare e inviare la dichiarazione dei redditi?": ["fare la dichiarazione dei redditi online"],
@@ -796,6 +805,8 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido", "quanto costa l'asilo nido"]
   },
   es: {
+    "He recibido una factura después del hospital: ¿es normal?": ["factura del hospital muy alta"],
+    "¿Puedo encontrar trabajo sin hablar francés?": ["necesito hablar francés para trabajar"],
     "Me mudo al otro lado de la frontera y conservo mi trabajo en Luxemburgo, ¿qué hago?": ["mudarme a Francia y seguir trabajando en Luxemburgo"],
     "¿Puede mi hijo conducir a los 17 años?": ["carnet de conducir a los 17"],
     "¿Cómo relleno y envío mi declaración de la renta?": ["hacer la declaración de la renta por internet"],
@@ -917,7 +928,7 @@ module.exports = {
     "Mi empresa anuncia un despido colectivo (plan social), ¿qué derechos tengo?": ["Mi empresa va a despedir a mucha gente"],
     "¿Cuándo recibo la devolución de impuestos?": ["Cuándo me devuelven los impuestos"],
     "El propietario me sube el alquiler. ¿Puede hacerlo?": ["me han subido mucho el alquiler", "Me han doblado el alquiler"],
-    "Ha fallecido un familiar: ¿qué hay que hacer?": ["Mi marido ha muerto"],
+    "Ha fallecido un familiar: ¿qué hay que hacer?": ["ha muerto mi padre qué hago", "Mi marido ha muerto"],
     "¿Cómo traer a mi familia a Luxemburgo?": ["Mi mujer llega de Brasil el mes que viene"],
     "¿Cuánto tiempo puedo estar de baja por enfermedad?": ["Llevo dos meses de baja"],
     "El propietario no quiere hacer las reparaciones, ¿qué hago?": ["La calefacción no funciona"],
@@ -932,7 +943,7 @@ module.exports = {
     "¿Puedo alquilar mi vivienda en Airbnb?": ["puedo alquilar mi piso en airbnb", "Puedo poner mi piso en Airbnb"],
     "Crío solo a mis hijos, ¿qué ayudas tengo?": ["Soy madre soltera"],
     "¿Qué puedo deducir de los impuestos?": ["Qué gastos puedo desgravar"],
-    "¿Puede el propietario prohibir animales?": ["Puedo tener un perro o un gato en el piso"],
+    "¿Puede el propietario prohibir animales?": ["puedo tener un perro en el piso", "Puedo tener un perro o un gato en el piso"],
     "El otro progenitor no paga la pensión de alimentos, ¿qué hago?": ["El padre de mi hijo no paga la pensión", "La madre de mis hijos no paga la pensión"],
     "¿Cómo casarse en Luxemburgo?": ["Quiero casarme"],
     "¿Cuánto es el salario mínimo en Luxemburgo?": ["Cuánto es el salario mínimo"],
