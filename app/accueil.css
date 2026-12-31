@@ -164,6 +164,8 @@
 .pays-rampe em { display: block; margin-top: 4px; font-style: normal; font-size: 12px; line-height: 1.3; color: var(--text-2); text-align: right; transform: translateX(50%); }
 .pays-rampe span:not(:last-child) em { width: 100%; text-align: center; transform: translateX(50%); }
 .pays-rampe span:last-child em { transform: none; }
+/* Sur un petit écran, « and more » touchait le dernier chiffre : un + suffit. */
+@media (max-width: 480px) { .pays-rampe span:last-child em { font-size: 0; } .pays-rampe span:last-child em::after { content: "+"; font-size: 13px; } }
 .pays-legende .pays-source { font-size: 12px; line-height: 1.5; color: var(--muted); }
 .acc-portes { display: flex; flex-wrap: wrap; gap: 0 26px; max-width: 560px; margin: 4px auto 0; }
 #accueil-chemins + .acc-plan, .acc-debut .acc-plan { max-width: none; margin: 18px 0 0; }

@@ -800,13 +800,21 @@ function guideTrad(l) {
 LANGUES.forEach(function (l) { if (lire("app/mesure.js").indexOf(TRAD[l].violences.fichier) < 0) throw new Error(l + "/violences : ajouter « " + TRAD[l].violences.fichier + " » à la liste de app/mesure.js."); });
 
 // ---------- Les lettres ----------
+// Une icône par lettre, dans la couleur de sa famille : on la reconnaît avant de lire.
+var LETTRES_ICONES = { "conge-bail": "cle", "depart-accord": "contrat", "quitter-colocation": "carton", garantie: "euro", "hausse-loyer": "hausse", "contester-loyer": "balance", "salaire-impaye": "portefeuille",
+  demission: "sortie", "motifs-licenciement": "question", "certificat-travail": "dossier", "conge-parental": "bebe", "contester-facture": "eclair", "resilier-assurance": "parapluie" };
+function choixLettre(x, t, c) {
+  var th = { Logement: "logement", Travail: "travail", Quotidien: "vivre" }[x.groupe];
+  if (!LETTRES_ICONES[x.id]) throw new Error("Lettre sans icône : " + x.id);
+  return '<li><a class="th-' + th + '" href="#' + x.id + '"><span class="ico-c">' + ICONES.icone(LETTRES_ICONES[x.id], "../") + "</span><b>" + esc(t) + "</b><span>" + esc(c) + "</span></a></li>";
+}
 // Les modèles à trous, écrits dans la page ; app/lettres.js y pose les formulaires.
 function pageLettres() {
   var L = w.LETTRES, titre = "Lettres prêtes à envoyer", h = [];
   var desc = L.liste.length + " modèles de lettres pour le Luxembourg : congé du bail, garantie locative, loyer, démission, congé parental, facture. Le délai est calculé, la source est citée.";
   h.push('<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> Lettres</nav>\n<h1>' + titre + '</h1>\n<p class="chapo">Choisissez la situation, remplissez quelques champs : la lettre s\'écrit, avec la date limite pour l\'envoyer.</p>\n<nav class="lt-choix" aria-label="Choisir une lettre">');
   ["Logement", "Travail", "Quotidien"].forEach(function (g) {
-    h.push("<div><h2>" + g + "</h2><ul>" + L.liste.filter(function (l) { return l.groupe === g; }).map(function (l) { return '<li><a href="#' + l.id + '"><b>' + esc(l.titre) + "</b><span>" + esc(l.court) + "</span></a></li>"; }).join("") + "</ul></div>");
+    h.push("<div><h2>" + g + "</h2><ul>" + L.liste.filter(function (l) { return l.groupe === g; }).map(function (l) { return choixLettre(l, l.titre, l.court); }).join("") + "</ul></div>");
   });
   h.push('</nav>\n<div id="lettres">');
   L.liste.forEach(function (l) {
@@ -816,7 +824,7 @@ function pageLettres() {
   h.push('</div>\n<p class="hint" style="margin-top:34px">Ce sont des modèles, pas un conseil juridique. En cas de litige, relisez votre contrat et demandez conseil avant d\'envoyer.</p>\n</main>\n<script src="../app/lettres.js?v=4"></script>\n');
   var corps = h.join("");
   return { fichier: "lettres/index.html", corps: corps, rendre: function () {
-    return tete({ titre: "Lettres types au Luxembourg : bail, garantie, démission", desc: desc, url: SITE + "lettres/", type: "website", css: "lettres.css?v=1", langues: versionsOutil("lettres"), ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Lettres", "lettres/"]])] } }) + corps + PIED;
+    return tete({ titre: "Lettres types au Luxembourg : bail, garantie, démission", desc: desc, url: SITE + "lettres/", type: "website", css: "lettres.css?v=2", langues: versionsOutil("lettres"), ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Lettres", "lettres/"]])] } }) + corps + PIED;
   } };
 }
 
@@ -827,7 +835,7 @@ function lettresTrad(l) {
   if (RELUES.lettres !== empreinteLettres()) perimees.push(l + "/lettres (puis --relu-lettres)");
   h.push(debutOutil(l, U.h1, "../lettres/") + '<p class="chapo">' + U.chapo + '</p>\n<nav class="lt-choix" aria-label="' + esc(U.choisir) + '">');
   G.forEach(function (g, i) {
-    h.push("<div><h2>" + U.groupes[i] + "</h2><ul>" + L.liste.filter(function (x) { return x.groupe === g; }).map(function (x) { return '<li><a href="#' + x.id + '"><b>' + esc(X.l[x.id].t) + "</b><span>" + esc(X.l[x.id].c) + "</span></a></li>"; }).join("") + "</ul></div>");
+    h.push("<div><h2>" + U.groupes[i] + "</h2><ul>" + L.liste.filter(function (x) { return x.groupe === g; }).map(function (x) { return choixLettre(x, X.l[x.id].t, X.l[x.id].c); }).join("") + "</ul></div>");
   });
   h.push('</nav>\n<div id="lettres">');
   L.liste.forEach(function (x) {
@@ -844,7 +852,7 @@ function lettresTrad(l) {
   ["qui", "nom", "adresse", "ville", "dest", "destAdresse", "copier", "imprimer", "word", "garde", "copiee", "telecharge", "echec", "reste", "logement", "envoi"].forEach(function (k) { mots.ui[k] = U[k]; });
   L.liste.forEach(function (x) { var t = X.l[x.id]; mots.l[x.id] = { a: t.a, ch: t.ch, dl: t.dl }; });
   h.push('</div>\n<p class="hint" style="margin-top:34px">' + U.avis + '</p>\n</main>\n<script type="application/json" id="lettres-l">' + JSON.stringify(mots).replace(/</g, "\\u003c") + '</script>\n<script src="../app/lettres.js?v=4"></script>\n');
-  return pageOutil(l, "lettres", U.titre, U.desc, h.join(""), "../lettres/lettres.css?v=1");
+  return pageOutil(l, "lettres", U.titre, U.desc, h.join(""), "../lettres/lettres.css?v=2");
 }
 
 // ---------- Ce qui change ----------
