@@ -1448,9 +1448,24 @@ function autour(id, l) {
   function rang(t, cl, liens) { if (liens.length) rangs += '<div class="gr-r t-' + cl + '"><dt>' + esc(t) + "</dt><dd>" + liens.join("") + "</dd></div>"; }
   function puce(n) { return '<a href="' + n.u + '">' + esc(n.t) + "</a>"; }
   var avant = col(A.avant[1], M.t.avant[1], "gr-av"), apres = col(A.avant[0], M.t.avant[0], "gr-ap");
+  var ailleurs = RESEAU.delais(id), page = function (q) { return l === "fr" ? "../" + versionsOutil(q).fr : OUTILS_LANGUES[l][q].fichier + ".html"; };
+  ailleurs.forEach(function (d) { if (!w.ECHEANCES.regles.some(function (r) { return r.id === d; })) throw new Error("Délai inconnu : " + d); });
+  // Les délais viennent en premier : c'est ce qu'on perd à lire trop tard.
+  var delais = w.ECHEANCES.regles.filter(function (r) { return r.f[0] === id || ailleurs.indexOf(r.id) >= 0; }).map(function (r) {
+    var x = l === "fr" ? [typeof r.t === "function" ? r.t() : r.t, r.quand] : ECHEANCES_LANGUES[l].r[r.id];
+    return '<span class="gr-d"><b>' + esc([].concat(x[0])[0]) + "</b> " + esc(x[1]) + "</span>";
+  });
+  rang(M.t.delai[0], "delai", delais);
   ["ouvre", "change", "mal", "aussi"].forEach(function (t) { [0, 1].forEach(function (s) { rang(M.t[t][s], t, ici(A[t][s]).map(puce)); }); });
+  rang(M.t.lettre[0], "lettre", RESEAU.lettres(id).map(function (q) {
+    var x = w.LETTRES.liste.filter(function (y) { return y.id === q; })[0];
+    if (!x) throw new Error("Lettre inconnue : " + q);
+    return x.fiche[0] === id ? "" : '<a href="' + page("lettres") + "#" + q + '">' + esc(l === "fr" ? x.titre : LETTRES_LANGUES[l].l[q].t) + "</a>";
+  }).filter(Boolean));
   var O = l === "fr" ? versionsOutil : null;
-  rang(M.t.outil[0], "outil", RESEAU.outils(id).map(function (q) {
+  var outils = RESEAU.outils(id);
+  if (delais.length && outils.indexOf("echeances") < 0) outils.push("echeances");
+  rang(M.t.outil[0], "outil", outils.map(function (q) {
     return '<a href="' + (O ? "../" + O(q).fr : OUTILS_LANGUES[l][q].fichier + ".html") + '">' + esc(O ? OUTILS_NOMS[q] : OUTILS_LANGUES[l][q].h1) + "</a>";
   }));
   if (l === "fr") rang(M.t.loi[0], "loi", RESEAU.lois(id).map(function (q) { var x = w.LOIS_NOMS[q]; if (!x) throw new Error("Loi inconnue : " + q); return '<a href="../lois/#texte=' + q + '">' + esc(x) + "</a>"; }));

@@ -11,14 +11,13 @@ Demandé le 31 décembre 2026 : faciliter la lecture et la compréhension, fiche
 - Titres collés et première colonne figée : salaires, cent communes, conventions, contrats habitation.
 - Menu à icônes et photos ; une icône par sujet (`_outils/icones.js`).
 - Carte de l'accueil à neuf grandeurs, au hasard, au choix ou selon les lectures.
-- Le graphe du guide (`_outils/graphe.js`) : 110 liens typés et vérifiés entre les 62 fiches, 16 moments de la vie, 13 organismes. Il fait le bloc « Autour de cette démarche » de chaque fiche, la page `plan/` en six langues et `graphe.json`.
+- Le graphe du guide (`_outils/graphe.js`) : 110 liens typés et vérifiés entre les 62 fiches, 16 moments de la vie, 13 organismes. Il fait le bloc « Autour de cette démarche » de chaque fiche, la page `plan/` en six langues et `graphe.json`. Chaque fiche y montre aussi ses délais (`app/echeances.js`) et les lettres utiles (`app/lettres.js`).
 
 ## Reste
 
 - Tableau comparatif des banques (frais de compte, de carte, de virement) : bloqué le 31 décembre 2026, les sites des banques et le comparateur officiel ne sont pas joignables depuis la session. Ne rien écrire sans avoir lu leurs tarifs.
 - Relire les chiffres des schémas à chaque changement de barème : `_outils/schemas.js`.
 
-- Le graphe : y joindre les échéances et les lettres comme sujets à part.
 
 ## Règle
 

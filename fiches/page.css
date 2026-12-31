@@ -295,6 +295,7 @@ a.btn { text-decoration: none; }
 .gr-av .gr-n::after, .gr-ap .gr-n::before { content: ""; position: absolute; top: 50%; width: 22px; height: 2px; background: var(--border-fort); }
 /* Un montant par colonne, que chaque étiquette rejoint : toutes mènent au même point. */
 .gr-l::after { content: ""; position: absolute; top: 28px; bottom: 28px; width: 2px; background: var(--border-fort); }
+.gr-l:has(.gr-n:only-of-type)::after { content: none; }
 .gr-av .gr-l::after { left: calc(100% + 21px); } .gr-ap .gr-l::after { right: calc(100% + 21px); }
 .gr-av .gr-n::after { left: 100%; }
 .gr-ap .gr-n::before { right: 100%; }
@@ -310,6 +311,8 @@ a.btn { text-decoration: none; }
 .gr-r dt::before { content: ""; display: inline-block; width: 10px; height: 10px; margin-right: 10px; border-radius: 50%; background: var(--l, var(--border-fort)); }
 .gr-r dd { margin: 0; display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 15px; line-height: 1.5; color: var(--text-2); }
 .gr-r dd a { color: var(--accent); text-decoration: underline; text-decoration-color: var(--border-fort); text-underline-offset: 4px; }
+.gr-r.t-delai { --l: var(--accent); }
+.gr-d { flex: 1 1 100%; } .gr-d b { display: block; font-weight: 600; color: var(--text); }
 .gr-r dd a:hover { text-decoration-color: currentColor; }
 .detail-texte > .gr .gr-plan { margin: 16px 0 0; }
 .gr-plan a { display: inline-flex; align-items: center; gap: 9px; font-size: 15px; font-weight: 600; color: var(--accent); text-decoration: none; }

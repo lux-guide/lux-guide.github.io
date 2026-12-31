@@ -51,6 +51,15 @@ var LIENS = {
 };
 
 // Les moments de la vie, et les fiches à lire dans l'ordre. f, t : l'icône et la couleur.
+// Une lettre (app/lettres.js) est déjà dans la colonne de sa fiche ; ici, les autres fiches où elle sert.
+var LETTRES = {
+  "conge-bail": "demenager bail", "depart-accord": "demenager bail probleme_logement", "quitter-colocation": "demenager bail", garantie: "bail demenager probleme_logement",
+  "hausse-loyer": "bail probleme_logement", "contester-loyer": "bail probleme_logement", "salaire-impaye": "contrat_travail probleme_travail coup_dur", demission: "contrat_travail emploi",
+  "motifs-licenciement": "chomage probleme_travail contrat_travail", "certificat-travail": "chomage contrat_travail", "conge-parental": "conge_parental",
+  "contester-facture": "reclamation telecom energie", "resilier-assurance": "assurance_auto assurance_habitation"
+};
+// Un délai (app/echeances.js) porte sa fiche ; ici, les autres fiches où il compte.
+var DELAIS = { conge: "demenager", garantie: "demenager", resilier: "assurance_auto", chomage: "emploi", declarer: "conge_parental", voiture: "arrivee" };
 var MOMENTS = [
   ["arriver", "avion", "demarches", "titre_sejour arrivee matricule banque impots_classes conseil_fiscal", { fr: "J'arrive au Luxembourg", en: "I am moving to Luxembourg", pt: "Vou chegar ao Luxemburgo", de: "Ich ziehe nach Luxemburg", it: "Arrivo in Lussemburgo", es: "Llego a Luxemburgo" }],
   ["louer", "cle", "logement", "choisir_commune recherche_logement lire_adresse bail assurance_habitation emmenagement", { fr: "Je cherche à louer", en: "I want to rent", pt: "Quero arrendar", de: "Ich suche eine Mietwohnung", it: "Cerco casa in affitto", es: "Busco piso de alquiler" }],
@@ -99,27 +108,27 @@ var LOIS = {
 
 // Les mots de l'habillage. t : [A vers B, B vers A] pour chaque type.
 var MOTS = {
-  fr: { titre: "Autour de cette démarche", ici: "Vous êtes ici", plan: "Voir tout le plan du guide", t: { avant: ["Ensuite", "À faire avant"], ouvre: ["Cela donne droit à", "C'est possible grâce à"], change: ["Cela change aussi", "Cela dépend de"], mal: ["Si ça se passe mal", "Le point de départ"], aussi: ["À lire avec", "À lire avec"], org: ["Qui s'en occupe"], outil: ["Pour calculer ou préparer"], lettre: ["Lettres prêtes"], loi: ["Ce que dit la loi"] },
+  fr: { titre: "Autour de cette démarche", ici: "Vous êtes ici", plan: "Voir tout le plan du guide", t: { avant: ["Ensuite", "À faire avant"], ouvre: ["Cela donne droit à", "C'est possible grâce à"], change: ["Cela change aussi", "Cela dépend de"], mal: ["Si ça se passe mal", "Le point de départ"], aussi: ["À lire avec", "À lire avec"], org: ["Qui s'en occupe"], outil: ["Pour calculer ou préparer"], lettre: ["Lettres prêtes"], delai: ["Les délais"], loi: ["Ce que dit la loi"] },
     legende: { avant: "à faire avant", ouvre: "donne droit à", change: "modifie", mal: "si ça se passe mal", aussi: "à lire ensemble" },
     fichier: "plan/index", h1: "Plan du guide", seo: "Plan du guide : toutes les démarches au Luxembourg, reliées entre elles", court: "Toutes les démarches et ce qui les relie",
     chapo: "Choisissez ce qui vous arrive, ou touchez un sujet : le plan montre ce qu'il faut faire avant, ce qui suit et ce que cela change.", moments: "Que vous arrive-t-il ?", carte: "Tous les sujets, par thème", ouvrir: "Lire cette fiche", vide: "Touchez un sujet pour voir ses liens.", tout: "Fermer", ordre: "À lire dans cet ordre", texte: "#n sujets, #l liens. Chaque lien vient du texte des fiches." },
-  en: { titre: "What goes with this", ici: "You are here", plan: "See the whole guide map", t: { avant: ["Next", "Do this first"], ouvre: ["This gives you", "Possible thanks to"], change: ["This also changes", "This depends on"], mal: ["If it goes wrong", "Where it starts"], aussi: ["Read together with", "Read together with"], org: ["Who deals with it"], outil: ["To work it out or prepare"], lettre: ["Letters ready to send"], loi: ["What the law says"] },
+  en: { titre: "What goes with this", ici: "You are here", plan: "See the whole guide map", t: { avant: ["Next", "Do this first"], ouvre: ["This gives you", "Possible thanks to"], change: ["This also changes", "This depends on"], mal: ["If it goes wrong", "Where it starts"], aussi: ["Read together with", "Read together with"], org: ["Who deals with it"], outil: ["To work it out or prepare"], lettre: ["Letters ready to send"], delai: ["Deadlines"], loi: ["What the law says"] },
     legende: { avant: "comes first", ouvre: "gives you", change: "changes", mal: "if it goes wrong", aussi: "read together" },
     fichier: "guide-map", h1: "Guide map", seo: "Guide map: every procedure in Luxembourg and how they connect", court: "Every procedure and what connects them",
     chapo: "Choose what is happening to you, or tap a topic: the map shows what to do first, what comes next and what it changes.", moments: "What is happening?", carte: "All topics, by theme", ouvrir: "Read this guide", vide: "Tap a topic to see its links.", tout: "Close", ordre: "Read in this order", texte: "#n topics, #l links. Every link comes from the text of the guides." },
-  pt: { titre: "O que está ligado a isto", ici: "Está aqui", plan: "Ver o mapa completo do guia", t: { avant: ["A seguir", "A fazer antes"], ouvre: ["Isto dá direito a", "Possível graças a"], change: ["Isto também altera", "Isto depende de"], mal: ["Se correr mal", "O ponto de partida"], aussi: ["Ler em conjunto com", "Ler em conjunto com"], org: ["Quem trata disto"], outil: ["Para calcular ou preparar"], lettre: ["Cartas prontas"], loi: ["O que diz a lei"] },
+  pt: { titre: "O que está ligado a isto", ici: "Está aqui", plan: "Ver o mapa completo do guia", t: { avant: ["A seguir", "A fazer antes"], ouvre: ["Isto dá direito a", "Possível graças a"], change: ["Isto também altera", "Isto depende de"], mal: ["Se correr mal", "O ponto de partida"], aussi: ["Ler em conjunto com", "Ler em conjunto com"], org: ["Quem trata disto"], outil: ["Para calcular ou preparar"], lettre: ["Cartas prontas"], delai: ["Os prazos"], loi: ["O que diz a lei"] },
     legende: { avant: "a fazer antes", ouvre: "dá direito a", change: "altera", mal: "se correr mal", aussi: "ler em conjunto" },
     fichier: "mapa-do-guia", h1: "Mapa do guia", seo: "Mapa do guia: todas as formalidades no Luxemburgo e como se ligam", court: "Todas as formalidades e o que as liga",
     chapo: "Escolha o que lhe está a acontecer, ou toque num tema: o mapa mostra o que fazer antes, o que vem a seguir e o que isso altera.", moments: "O que lhe está a acontecer?", carte: "Todos os temas", ouvrir: "Ler esta ficha", vide: "Toque num tema para ver as ligações.", tout: "Fechar", ordre: "A ler por esta ordem", texte: "#n temas, #l ligações. Cada ligação vem do texto das fichas." },
-  de: { titre: "Was damit zusammenhängt", ici: "Sie sind hier", plan: "Die ganze Ratgeber-Karte ansehen", t: { avant: ["Danach", "Zuerst erledigen"], ouvre: ["Das ermöglicht", "Möglich durch"], change: ["Das ändert auch", "Das hängt ab von"], mal: ["Wenn es schiefgeht", "Wo es anfängt"], aussi: ["Dazu passt", "Dazu passt"], org: ["Wer zuständig ist"], outil: ["Zum Rechnen oder Vorbereiten"], lettre: ["Fertige Briefe"], loi: ["Was das Gesetz sagt"] },
+  de: { titre: "Was damit zusammenhängt", ici: "Sie sind hier", plan: "Die ganze Ratgeber-Karte ansehen", t: { avant: ["Danach", "Zuerst erledigen"], ouvre: ["Das ermöglicht", "Möglich durch"], change: ["Das ändert auch", "Das hängt ab von"], mal: ["Wenn es schiefgeht", "Wo es anfängt"], aussi: ["Dazu passt", "Dazu passt"], org: ["Wer zuständig ist"], outil: ["Zum Rechnen oder Vorbereiten"], lettre: ["Fertige Briefe"], delai: ["Fristen"], loi: ["Was das Gesetz sagt"] },
     legende: { avant: "kommt zuerst", ouvre: "ermöglicht", change: "ändert", mal: "wenn es schiefgeht", aussi: "gehört zusammen" },
     fichier: "ratgeber-karte", h1: "Ratgeber-Karte", seo: "Ratgeber-Karte: alle Behördengänge in Luxemburg und wie sie zusammenhängen", court: "Alle Schritte und was sie verbindet",
     chapo: "Wählen Sie, was bei Ihnen gerade ansteht, oder tippen Sie auf ein Thema: Die Karte zeigt, was zuerst kommt, was danach folgt und was sich dadurch ändert.", moments: "Was steht bei Ihnen an?", carte: "Alle Themen", ouvrir: "Diesen Ratgeber lesen", vide: "Tippen Sie auf ein Thema, um die Verbindungen zu sehen.", tout: "Schließen", ordre: "In dieser Reihenfolge lesen", texte: "#n Themen, #l Verbindungen. Jede Verbindung stammt aus dem Text der Ratgeber." },
-  it: { titre: "Che cosa è collegato", ici: "Lei è qui", plan: "Vedere tutta la mappa della guida", t: { avant: ["Poi", "Da fare prima"], ouvre: ["Questo dà diritto a", "Possibile grazie a"], change: ["Questo cambia anche", "Questo dipende da"], mal: ["Se va male", "Il punto di partenza"], aussi: ["Da leggere insieme a", "Da leggere insieme a"], org: ["Chi se ne occupa"], outil: ["Per calcolare o preparare"], lettre: ["Lettere pronte"], loi: ["Che cosa dice la legge"] },
+  it: { titre: "Che cosa è collegato", ici: "Lei è qui", plan: "Vedere tutta la mappa della guida", t: { avant: ["Poi", "Da fare prima"], ouvre: ["Questo dà diritto a", "Possibile grazie a"], change: ["Questo cambia anche", "Questo dipende da"], mal: ["Se va male", "Il punto di partenza"], aussi: ["Da leggere insieme a", "Da leggere insieme a"], org: ["Chi se ne occupa"], outil: ["Per calcolare o preparare"], lettre: ["Lettere pronte"], delai: ["Le scadenze"], loi: ["Che cosa dice la legge"] },
     legende: { avant: "da fare prima", ouvre: "dà diritto a", change: "cambia", mal: "se va male", aussi: "da leggere insieme" },
     fichier: "mappa-della-guida", h1: "Mappa della guida", seo: "Mappa della guida: tutte le pratiche in Lussemburgo e come si collegano", court: "Tutte le pratiche e che cosa le collega",
     chapo: "Scelga che cosa Le succede, o tocchi un tema: la mappa mostra che cosa fare prima, che cosa viene dopo e che cosa cambia.", moments: "Che cosa Le succede?", carte: "Tutti i temi", ouvrir: "Leggere questa scheda", vide: "Tocchi un tema per vedere i collegamenti.", tout: "Chiudere", ordre: "Da leggere in quest'ordine", texte: "#n temi, #l collegamenti. Ogni collegamento viene dal testo delle schede." },
-  es: { titre: "Lo que va con esto", ici: "Está aquí", plan: "Ver todo el mapa de la guía", t: { avant: ["Después", "Hacer antes"], ouvre: ["Esto da derecho a", "Posible gracias a"], change: ["Esto también cambia", "Esto depende de"], mal: ["Si sale mal", "El punto de partida"], aussi: ["Leer junto con", "Leer junto con"], org: ["Quién se ocupa"], outil: ["Para calcular o preparar"], lettre: ["Cartas listas"], loi: ["Lo que dice la ley"] },
+  es: { titre: "Lo que va con esto", ici: "Está aquí", plan: "Ver todo el mapa de la guía", t: { avant: ["Después", "Hacer antes"], ouvre: ["Esto da derecho a", "Posible gracias a"], change: ["Esto también cambia", "Esto depende de"], mal: ["Si sale mal", "El punto de partida"], aussi: ["Leer junto con", "Leer junto con"], org: ["Quién se ocupa"], outil: ["Para calcular o preparar"], lettre: ["Cartas listas"], delai: ["Los plazos"], loi: ["Lo que dice la ley"] },
     legende: { avant: "se hace antes", ouvre: "da derecho a", change: "cambia", mal: "si sale mal", aussi: "leer juntos" },
     fichier: "mapa-de-la-guia", h1: "Mapa de la guía", seo: "Mapa de la guía: todos los trámites en Luxemburgo y cómo se conectan", court: "Todos los trámites y lo que los une",
     chapo: "Elija lo que le pasa, o toque un tema: el mapa muestra qué hacer antes, qué viene después y qué cambia.", moments: "¿Qué le pasa?", carte: "Todos los temas", ouvrir: "Leer esta ficha", vide: "Toque un tema para ver sus enlaces.", tout: "Cerrar", ordre: "Leer en este orden", texte: "#n temas, #l enlaces. Cada enlace viene del texto de las fichas." }
@@ -161,7 +170,7 @@ function construire(KB) {
   var suite = {}; liens.forEach(function (l) { if (l[1] === "avant") (suite[l[0]] = suite[l[0]] || []).push(l[2]); });
   Object.keys(suite).forEach(function (d) { (function aller(x, c) { (suite[x] || []).forEach(function (y) { if (y === d) fautes.push("boucle : " + c.concat(y).join(" > ")); else if (c.indexOf(y) < 0) aller(y, c.concat(y)); }); })(d, [d]); });
   MOMENTS.forEach(function (m) { m[3].split(" ").forEach(function (id) { connue(id, "moment " + m[0]); }); });
-  [OUTILS, LOIS].forEach(function (o) { Object.keys(o).forEach(function (k) { o[k].split(" ").forEach(function (id) { connue(id, k); }); }); });
+  [OUTILS, LOIS, LETTRES, DELAIS].forEach(function (o) { Object.keys(o).forEach(function (k) { o[k].split(" ").forEach(function (id) { connue(id, k); }); }); });
   KB.fiches.forEach(function (f) { if (!liens.some(function (l) { return l[0] === f.id || l[2] === f.id; })) fautes.push("fiche sans aucun lien : " + f.id); });
   var org = {};
   KB.fiches.forEach(function (f) {
@@ -172,7 +181,7 @@ function construire(KB) {
   function de(o, id) { return Object.keys(o).filter(function (k) { return o[k].split(" ").indexOf(id) >= 0; }); }
   return {
     liens: liens, org: org,
-    outils: function (id) { return de(OUTILS, id); }, lois: function (id) { return de(LOIS, id); },
+    outils: function (id) { return de(OUTILS, id); }, lois: function (id) { return de(LOIS, id); }, lettres: function (id) { return de(LETTRES, id); }, delais: function (id) { return de(DELAIS, id); },
     // Les voisins d'une fiche : { avant: [[suivantes], [précédentes]], … }
     autour: function (id) {
       var r = {}; TYPES.forEach(function (t) { r[t] = [[], []]; });
