@@ -5,6 +5,9 @@
 "use strict";
 module.exports = {
   en: {
+    "While unemployed, can I turn down a job offered by ADEM?": ["I refused a job do I lose my unemployment benefit"],
+    "My neighbour damaged something of mine, who pays?": ["my neighbour broke my fence who pays"],
+    "My child broke something, do I have to pay?": ["my son broke a window at school"],
     "How much is parking near Luxembourg station?": ["parking at the train station price"],
     "Who gets custody of the children after a separation?": ["who gets the kids if we divorce"],
     "Can my employer change my hours without my agreement?": ["my boss changed my schedule overnight", "employer changed my shifts"],
@@ -186,6 +189,9 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "No desemprego, posso recusar um emprego proposto pela ADEM?": ["recusei um emprego perco o subsídio de desemprego"],
+    "O meu vizinho estragou uma coisa minha, quem paga?": ["o vizinho partiu a minha vedação quem paga"],
+    "O meu filho partiu uma coisa, tenho de pagar?": ["o meu filho partiu um vidro na escola"],
     "Quanto custa estacionar perto da estação do Luxemburgo?": ["estacionamento na estação preço"],
     "Quem fica com a guarda dos filhos depois de uma separação?": ["quem fica com os filhos no divórcio"],
     "Esqueci-me de um objeto no autocarro, o que faço?": ["perdi a mochila mala no autocarro comboio"],
@@ -349,6 +355,9 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche", "quanto custa a creche"]
   },
   de: {
+    "Darf ich als Arbeitsloser eine Stelle der ADEM ablehnen?": ["Job abgelehnt verliere ich mein Arbeitslosengeld"],
+    "Mein Nachbar hat bei mir etwas beschädigt, wer zahlt?": ["Nachbar hat meinen Zaun beschädigt wer zahlt"],
+    "Mein Kind hat etwas kaputt gemacht, muss ich zahlen?": ["mein Sohn hat in der Schule eine Scheibe eingeschlagen"],
     "Was kostet das Parken am Bahnhof Luxemburg?": ["Parken Parkplatz Bahnhof Preis"],
     "Wer bekommt nach einer Trennung das Sorgerecht?": ["Scheidung wer bekommt die Kinder"],
     "Ich habe mein Kindergeld nicht bekommen, was tun?": ["Kindergeld nicht angekommen", "Kindergeld kommt nicht wann"],
@@ -531,6 +540,9 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["Kita Kosten", "was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "In disoccupazione, posso rifiutare un lavoro proposto dall'ADEM?": ["ho rifiutato un lavoro perdo la disoccupazione"],
+    "Il vicino ha danneggiato qualcosa di mio, chi paga?": ["il vicino ha rotto la mia recinzione chi paga"],
+    "Mio figlio ha rotto qualcosa, devo pagare?": ["mio figlio ha rotto un vetro a scuola"],
     "Quanto costa parcheggiare vicino alla stazione di Lussemburgo?": ["parcheggio stazione prezzo"],
     "Chi ha l'affidamento dei figli dopo una separazione?": ["divorzio chi tiene i figli"],
     "Ho dimenticato un oggetto sull'autobus, cosa faccio?": ["ho perso la borsa lo zaino sull'autobus treno"],
@@ -696,6 +708,9 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido", "quanto costa l'asilo nido"]
   },
   es: {
+    "En paro, ¿puedo rechazar un empleo propuesto por la ADEM?": ["he rechazado un trabajo pierdo el paro"],
+    "Mi vecino ha dañado algo mío, ¿quién paga?": ["el vecino ha roto mi valla quién paga"],
+    "Mi hijo ha roto algo, ¿tengo que pagar?": ["mi hijo ha roto un cristal en el colegio"],
     "¿Cuánto cuesta aparcar cerca de la estación de Luxemburgo?": ["aparcar aparcamiento estación precio"],
     "¿Quién se queda con la custodia de los hijos tras una separación?": ["divorcio quién se queda con los niños"],
     "He olvidado algo en el autobús, ¿qué hago?": ["perdí el bolso la mochila en el autobús tren"],

@@ -123,6 +123,14 @@ window.CHAT = (function () {
   // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
+    [/^(mon |le )?contrat commence\b.*\bpas (encore )?(de |trouve )(logement|appartement)\b.*/g, "ou se loger les premieres semaines en arrivant"],
+    [/^formation (payee|gratuite|financee)\b.*|\bchanger de metier\b.*\bformation\b.*/g, "conge pour suivre une formation"],
+    [/\b(mon|ma|notre|mes) (fils|fille|enfants?|petit|petite|gamin|gamine) (a|ont) (casse|cassee?|abime|raye|brise)\b.*/g, "mon enfant a casse quelque chose dois je payer"],
+    [/\b(mon |la |le |ma )?(voisin|voisine) (a|m a) (casse|abime|raye|brise|endommage|detruit)\b.*/g, "mon voisin a abime quelque chose chez moi qui paie"],
+    [/\brefuse (un|une|l) (emploi|travail|poste|offre)\b.*\b(chomage|adem|indemnites?)\b.*/g, "au chomage refuser un emploi propose par l adem"],
+    [/\b(mari|femme|conjointe?) est frontaliere? et moi resident\w*\b.*|\b(mari|femme|conjointe?) ne travaille pas\b.*\b(secu|securite sociale|assurance|assuree?|couverte?|cns)\b.*/g, function (m) { return /classe|impot/.test(m) ? "quand passe t on en classe d impot 2 apres un mariage" : "conjoint ne travaille pas assurance maladie avec moi"; }],
+    [/\benfant (doit etre |va etre |est |se fait )(opere|operee|hospitalise|hospitalisee|operer)\b.*/g, "mon enfant est malade puis je rester a la maison"],
+    [/\bj arrive (en|le|au) .*\bpar (quoi|ou) (je )?commence[rz]?\b/g, "dans quel ordre faire les demarches en arrivant"],
     [/\b(qui garde|chez qui vont|avec qui restent) (les|mes|nos) enfants\b/g, "garde des enfants separation"],
     [/\bp ?r (gratuits?|prix|tarif|ou)\b|\b(ou sont les )p ?r\b/g, "garer ma voiture sans payer cher parking relais"],
     [/\b(vendre|vends) (ma|une) voiture( a un particulier)?\b/g, "comment vendre ma voiture"],

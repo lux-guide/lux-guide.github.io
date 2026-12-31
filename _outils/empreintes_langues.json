@@ -70,7 +70,8 @@
    "J'ai perdu mon emploi, vais-je perdre mon titre de séjour ?": "f86fcde14c5a",
    "Au chômage, puis-je partir en vacances ?": "94215472161a",
    "Je tombe malade pendant mon chômage, que faire ?": "31c96c3ea75e",
-   "Mon entreprise met tout le monde au chômage partiel, combien vais-je toucher ?": "52dce9c122de"
+   "Mon entreprise met tout le monde au chômage partiel, combien vais-je toucher ?": "52dce9c122de",
+   "Au chômage, puis-je refuser un emploi proposé par l'ADEM ?": "a4607a785227"
   },
   "allocations": {
    "corps": "866b6e725801",
@@ -622,7 +623,9 @@
    "On m'a volé mon vélo ou mon téléphone, que faire ?": "f70047f4b893",
    "À quel moment souscrire l'assurance habitation ?": "9f800933b8eb",
    "Comment comparer deux contrats d'assurance ?": "296175d87db6",
-   "On a cambriolé mon logement, que faire ?": "21fe86568566"
+   "On a cambriolé mon logement, que faire ?": "21fe86568566",
+   "Mon enfant a cassé quelque chose, dois-je payer ?": "fe280420a7d3",
+   "Mon voisin a abîmé quelque chose chez moi, qui paie ?": "b716793c9d94"
   },
   "assurance_auto": {
    "corps": "74af756afb39",
@@ -827,7 +830,8 @@
    "J'ai perdu mon emploi, vais-je perdre mon titre de séjour ?": "f86fcde14c5a",
    "Au chômage, puis-je partir en vacances ?": "94215472161a",
    "Je tombe malade pendant mon chômage, que faire ?": "31c96c3ea75e",
-   "Mon entreprise met tout le monde au chômage partiel, combien vais-je toucher ?": "52dce9c122de"
+   "Mon entreprise met tout le monde au chômage partiel, combien vais-je toucher ?": "52dce9c122de",
+   "Au chômage, puis-je refuser un emploi proposé par l'ADEM ?": "a4607a785227"
   },
   "allocations": {
    "corps": "866b6e725801",
@@ -1360,7 +1364,9 @@
    "On m'a volé mon vélo ou mon téléphone, que faire ?": "f70047f4b893",
    "À quel moment souscrire l'assurance habitation ?": "9f800933b8eb",
    "Comment comparer deux contrats d'assurance ?": "296175d87db6",
-   "On a cambriolé mon logement, que faire ?": "21fe86568566"
+   "On a cambriolé mon logement, que faire ?": "21fe86568566",
+   "Mon enfant a cassé quelque chose, dois-je payer ?": "fe280420a7d3",
+   "Mon voisin a abîmé quelque chose chez moi, qui paie ?": "b716793c9d94"
   },
   "assurance_auto": {
    "corps": "74af756afb39",
@@ -1565,7 +1571,8 @@
    "J'ai perdu mon emploi, vais-je perdre mon titre de séjour ?": "f86fcde14c5a",
    "Au chômage, puis-je partir en vacances ?": "94215472161a",
    "Je tombe malade pendant mon chômage, que faire ?": "31c96c3ea75e",
-   "Mon entreprise met tout le monde au chômage partiel, combien vais-je toucher ?": "52dce9c122de"
+   "Mon entreprise met tout le monde au chômage partiel, combien vais-je toucher ?": "52dce9c122de",
+   "Au chômage, puis-je refuser un emploi proposé par l'ADEM ?": "a4607a785227"
   },
   "allocations": {
    "corps": "866b6e725801",
@@ -2098,7 +2105,9 @@
    "On m'a volé mon vélo ou mon téléphone, que faire ?": "f70047f4b893",
    "À quel moment souscrire l'assurance habitation ?": "9f800933b8eb",
    "Comment comparer deux contrats d'assurance ?": "296175d87db6",
-   "On a cambriolé mon logement, que faire ?": "21fe86568566"
+   "On a cambriolé mon logement, que faire ?": "21fe86568566",
+   "Mon enfant a cassé quelque chose, dois-je payer ?": "fe280420a7d3",
+   "Mon voisin a abîmé quelque chose chez moi, qui paie ?": "b716793c9d94"
   },
   "assurance_auto": {
    "corps": "74af756afb39",
@@ -2349,7 +2358,8 @@
    "J'ai perdu mon emploi, vais-je perdre mon titre de séjour ?": "f86fcde14c5a",
    "Au chômage, puis-je partir en vacances ?": "94215472161a",
    "Je tombe malade pendant mon chômage, que faire ?": "31c96c3ea75e",
-   "Mon entreprise met tout le monde au chômage partiel, combien vais-je toucher ?": "52dce9c122de"
+   "Mon entreprise met tout le monde au chômage partiel, combien vais-je toucher ?": "52dce9c122de",
+   "Au chômage, puis-je refuser un emploi proposé par l'ADEM ?": "a4607a785227"
   },
   "sante_pratique": {
    "corps": "9c3e15276e63",
@@ -2860,7 +2870,9 @@
    "On m'a volé mon vélo ou mon téléphone, que faire ?": "f70047f4b893",
    "À quel moment souscrire l'assurance habitation ?": "9f800933b8eb",
    "Comment comparer deux contrats d'assurance ?": "296175d87db6",
-   "On a cambriolé mon logement, que faire ?": "21fe86568566"
+   "On a cambriolé mon logement, que faire ?": "21fe86568566",
+   "Mon enfant a cassé quelque chose, dois-je payer ?": "fe280420a7d3",
+   "Mon voisin a abîmé quelque chose chez moi, qui paie ?": "b716793c9d94"
   },
   "assurance_auto": {
    "corps": "74af756afb39",
