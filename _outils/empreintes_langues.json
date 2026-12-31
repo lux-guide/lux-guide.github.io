@@ -230,7 +230,8 @@
    "Faut-il un certificat médical pour un seul jour de maladie ?": "3291a04bf0be",
    "Après un long arrêt, puis-je reprendre le travail petit à petit ?": "6820d90b3684",
    "Je suis frontalier et malade, à qui envoyer mon arrêt ?": "4e7a909fa9c8",
-   "Mon arrêt maladie se termine et je ne vais pas mieux, que faire ?": "12b36fd25625"
+   "Mon arrêt maladie se termine et je ne vais pas mieux, que faire ?": "12b36fd25625",
+   "Combien suis-je payé quand je suis en arrêt maladie ?": "438ff365d47f"
   },
   "frontalier": {
    "corps": "be9038450d3c",
@@ -397,7 +398,8 @@
    "Je vis au Luxembourg avec une pension française, belge ou allemande : où payer l'impôt ?": "ee9c4007276f",
    "Où voir mon relevé de carrière pour la pension ?": "a6243143db7d",
    "Je vis à l'étranger avec une pension luxembourgeoise, dois-je envoyer un certificat de vie ?": "7dcbca42aa0b",
-   "Puis-je récupérer mes cotisations de retraite avant 65 ans ?": "9a3716c0d1b8"
+   "Puis-je récupérer mes cotisations de retraite avant 65 ans ?": "9a3716c0d1b8",
+   "Puis-je racheter des années de retraite ?": "0bec7d360020"
   },
   "sante_pratique": {
    "corps": "9c3e15276e63",
@@ -655,7 +657,9 @@
    "J'ai conduit la voiture d'un proche sans être inscrit au contrat, est-ce que ça compte ?": "f0a2fee88d04",
    "Ma voiture tombe en panne sur l'autoroute, que faire ?": "7bbb258a4e11",
    "Jusqu'à quel âge faut-il un siège auto pour un enfant ?": "7507d4ab3d4b",
-   "Que risque-t-on à conduire sans assurance ?": "2eb8a4bd20b8"
+   "Que risque-t-on à conduire sans assurance ?": "2eb8a4bd20b8",
+   "On a abîmé ma voiture garée et la personne est partie, que faire ?": "1cbf2954c2ce",
+   "Mon bonus d'assurance auto étranger compte-t-il au Luxembourg ?": "2d0ae66d307b"
   },
   "quitter": {
    "corps": "77c00c9ee5be",
@@ -988,7 +992,8 @@
    "Faut-il un certificat médical pour un seul jour de maladie ?": "3291a04bf0be",
    "Je suis épuisé par mon travail, je pense au burn-out : que faire ?": "0c2cb7d6be19",
    "Je suis frontalier et malade, à qui envoyer mon arrêt ?": "4e7a909fa9c8",
-   "Mon arrêt maladie se termine et je ne vais pas mieux, que faire ?": "12b36fd25625"
+   "Mon arrêt maladie se termine et je ne vais pas mieux, que faire ?": "12b36fd25625",
+   "Combien suis-je payé quand je suis en arrêt maladie ?": "438ff365d47f"
   },
   "frontalier": {
    "corps": "be9038450d3c",
@@ -1155,7 +1160,8 @@
    "Où voir mon relevé de carrière pour la pension ?": "a6243143db7d",
    "Puis-je toucher ma pension luxembourgeoise à l'étranger ?": "4ee62ec3932c",
    "Je vis à l'étranger avec une pension luxembourgeoise, dois-je envoyer un certificat de vie ?": "7dcbca42aa0b",
-   "Puis-je récupérer mes cotisations de retraite avant 65 ans ?": "9a3716c0d1b8"
+   "Puis-je récupérer mes cotisations de retraite avant 65 ans ?": "9a3716c0d1b8",
+   "Puis-je racheter des années de retraite ?": "0bec7d360020"
   },
   "sante_pratique": {
    "corps": "9c3e15276e63",
@@ -1413,7 +1419,9 @@
    "J'ai conduit la voiture d'un proche sans être inscrit au contrat, est-ce que ça compte ?": "f0a2fee88d04",
    "Ma voiture tombe en panne sur l'autoroute, que faire ?": "7bbb258a4e11",
    "Jusqu'à quel âge faut-il un siège auto pour un enfant ?": "7507d4ab3d4b",
-   "Que risque-t-on à conduire sans assurance ?": "2eb8a4bd20b8"
+   "Que risque-t-on à conduire sans assurance ?": "2eb8a4bd20b8",
+   "On a abîmé ma voiture garée et la personne est partie, que faire ?": "1cbf2954c2ce",
+   "Mon bonus d'assurance auto étranger compte-t-il au Luxembourg ?": "2d0ae66d307b"
   },
   "quitter": {
    "corps": "77c00c9ee5be",
@@ -1746,7 +1754,8 @@
    "Faut-il un certificat médical pour un seul jour de maladie ?": "3291a04bf0be",
    "Après un long arrêt, puis-je reprendre le travail petit à petit ?": "6820d90b3684",
    "Je suis frontalier et malade, à qui envoyer mon arrêt ?": "4e7a909fa9c8",
-   "Mon arrêt maladie se termine et je ne vais pas mieux, que faire ?": "12b36fd25625"
+   "Mon arrêt maladie se termine et je ne vais pas mieux, que faire ?": "12b36fd25625",
+   "Combien suis-je payé quand je suis en arrêt maladie ?": "438ff365d47f"
   },
   "frontalier": {
    "corps": "be9038450d3c",
@@ -1913,7 +1922,8 @@
    "Je vis au Luxembourg avec une pension française, belge ou allemande : où payer l'impôt ?": "ee9c4007276f",
    "Où voir mon relevé de carrière pour la pension ?": "a6243143db7d",
    "Je vis à l'étranger avec une pension luxembourgeoise, dois-je envoyer un certificat de vie ?": "7dcbca42aa0b",
-   "Puis-je récupérer mes cotisations de retraite avant 65 ans ?": "9a3716c0d1b8"
+   "Puis-je récupérer mes cotisations de retraite avant 65 ans ?": "9a3716c0d1b8",
+   "Puis-je racheter des années de retraite ?": "0bec7d360020"
   },
   "sante_pratique": {
    "corps": "9c3e15276e63",
@@ -2171,7 +2181,9 @@
    "J'ai conduit la voiture d'un proche sans être inscrit au contrat, est-ce que ça compte ?": "f0a2fee88d04",
    "Ma voiture tombe en panne sur l'autoroute, que faire ?": "7bbb258a4e11",
    "Jusqu'à quel âge faut-il un siège auto pour un enfant ?": "7507d4ab3d4b",
-   "Que risque-t-on à conduire sans assurance ?": "2eb8a4bd20b8"
+   "Que risque-t-on à conduire sans assurance ?": "2eb8a4bd20b8",
+   "On a abîmé ma voiture garée et la personne est partie, que faire ?": "1cbf2954c2ce",
+   "Mon bonus d'assurance auto étranger compte-t-il au Luxembourg ?": "2d0ae66d307b"
   },
   "quitter": {
    "corps": "77c00c9ee5be",
@@ -2591,7 +2603,8 @@
    "Faut-il un certificat médical pour un seul jour de maladie ?": "3291a04bf0be",
    "Après un long arrêt, puis-je reprendre le travail petit à petit ?": "6820d90b3684",
    "Je suis frontalier et malade, à qui envoyer mon arrêt ?": "4e7a909fa9c8",
-   "Mon arrêt maladie se termine et je ne vais pas mieux, que faire ?": "12b36fd25625"
+   "Mon arrêt maladie se termine et je ne vais pas mieux, que faire ?": "12b36fd25625",
+   "Combien suis-je payé quand je suis en arrêt maladie ?": "438ff365d47f"
   },
   "garde": {
    "corps": "f689bb139d06",
@@ -2677,7 +2690,8 @@
    "Je vis au Luxembourg avec une pension française, belge ou allemande : où payer l'impôt ?": "ee9c4007276f",
    "Où voir mon relevé de carrière pour la pension ?": "a6243143db7d",
    "Je vis à l'étranger avec une pension luxembourgeoise, dois-je envoyer un certificat de vie ?": "7dcbca42aa0b",
-   "Puis-je récupérer mes cotisations de retraite avant 65 ans ?": "9a3716c0d1b8"
+   "Puis-je récupérer mes cotisations de retraite avant 65 ans ?": "9a3716c0d1b8",
+   "Puis-je racheter des années de retraite ?": "0bec7d360020"
   },
   "deductions": {
    "corps": "9fb149ce3cf6",
@@ -2953,7 +2967,9 @@
    "J'ai conduit la voiture d'un proche sans être inscrit au contrat, est-ce que ça compte ?": "f0a2fee88d04",
    "Ma voiture tombe en panne sur l'autoroute, que faire ?": "7bbb258a4e11",
    "Jusqu'à quel âge faut-il un siège auto pour un enfant ?": "7507d4ab3d4b",
-   "Que risque-t-on à conduire sans assurance ?": "2eb8a4bd20b8"
+   "Que risque-t-on à conduire sans assurance ?": "2eb8a4bd20b8",
+   "On a abîmé ma voiture garée et la personne est partie, que faire ?": "1cbf2954c2ce",
+   "Mon bonus d'assurance auto étranger compte-t-il au Luxembourg ?": "2d0ae66d307b"
   },
   "quitter": {
    "corps": "77c00c9ee5be",

@@ -123,6 +123,8 @@ window.CHAT = (function () {
   // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
+    [/^(retraite|pension|partir) (anticipee )?(a )?5[789] ans$/, "a quel age peut on partir a la retraite"],
+    [/^(validation|reconnaissance|equivalence|valider|faire reconnaitre) (de |du )?(mon |un )?diplome( etranger)?$/, "mon diplome etranger est il reconnu"],
     [/^harcelement (scolaire|a l ecole)$/, "mon enfant est harcele a l ecole"],
     [/^(mes parents sont|mon pere est|ma mere est|mon mari est|ma femme est) (morte?s?|decedee?s?) que faire$/, "un proche est decede que faut il faire"],
     [/^(pacs|partenariat) (avantages? )?impots?$/, "on vient de se pacser est ce qu on passe tout de suite en classe 2"],

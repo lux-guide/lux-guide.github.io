@@ -5,6 +5,9 @@
 "use strict";
 module.exports = {
   en: {
+    "Does my foreign car insurance no-claims bonus count in Luxembourg?": ["car insurance too expensive for a young driver"],
+    "Someone damaged my parked car and left, what do I do?": ["my car was scratched in a car park"],
+    "How much am I paid when I am on sick leave?": ["sick pay how much"],
     "A relative has died, what do I need to do?": ["my husband died what should I do"],
     "Can I find a job without speaking French?": ["do I need to speak French to work here"],
     "Can my landlord forbid a pet?": ["can I have a dog in my flat"],
@@ -217,6 +220,9 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "O meu bónus de seguro automóvel estrangeiro conta no Luxemburgo?": ["seguro do carro para jovem condutor"],
+    "Danificaram o meu carro estacionado e foram-se embora, o que fazer?": ["riscaram o meu carro"],
+    "Quanto recebo quando estou de baixa por doença?": ["quanto se recebe de baixa médica"],
     "Morreu um familiar: que devo fazer?": ["o meu pai morreu o que fazer"],
     "Posso encontrar trabalho sem falar francês?": ["preciso de falar francês para trabalhar"],
     "Vou viver do outro lado da fronteira e mantenho o trabalho no Luxemburgo, o que fazer?": ["mudar para França e continuar a trabalhar no Luxemburgo"],
@@ -406,6 +412,9 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche", "quanto custa a creche"]
   },
   de: {
+    "Zählt mein ausländischer Schadenfreiheitsrabatt in Luxemburg?": ["Autoversicherung für Fahranfänger"],
+    "Jemand hat mein geparktes Auto beschädigt und ist weggefahren, was tun?": ["mein Auto wurde zerkratzt"],
+    "Wie viel Geld bekomme ich, wenn ich krankgeschrieben bin?": ["Wie viel Krankengeld bekomme ich"],
     "Ich habe nach dem Krankenhaus eine Rechnung bekommen: Ist das normal?": ["Krankenhausrechnung zu hoch"],
     "Ein Angehöriger ist gestorben: Was muss ich tun?": ["mein Vater ist gestorben was tun"],
     "Finde ich Arbeit, ohne Französisch zu sprechen?": ["Muss ich Französisch können um hier zu arbeiten"],
@@ -616,6 +625,9 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["Kita Kosten", "was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Il mio bonus auto estero vale in Lussemburgo?": ["assicurazione auto neopatentato"],
+    "Hanno danneggiato la mia auto parcheggiata e sono andati via, cosa fare?": ["mi hanno graffiato la macchina"],
+    "Quanto sono pagato quando sono in malattia?": ["quanto prendo in malattia"],
     "È morto un familiare: cosa devo fare?": ["è morto mio padre cosa fare"],
     "Mi trasferisco oltre confine e tengo il lavoro in Lussemburgo, cosa fare?": ["trasferirmi in Francia e continuare a lavorare in Lussemburgo"],
     "Mio figlio può guidare a 17 anni?": ["patente a 17 anni"],
@@ -805,6 +817,9 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido", "quanto costa l'asilo nido"]
   },
   es: {
+    "¿Vale en Luxemburgo mi bonificación del seguro de coche extranjero?": ["seguro de coche para conductor novel"],
+    "Han dañado mi coche aparcado y se han ido, ¿qué hago?": ["me han rayado el coche"],
+    "¿Cuánto cobro cuando estoy de baja por enfermedad?": ["cuánto cobro de baja médica"],
     "He recibido una factura después del hospital: ¿es normal?": ["factura del hospital muy alta"],
     "¿Puedo encontrar trabajo sin hablar francés?": ["necesito hablar francés para trabajar"],
     "Me mudo al otro lado de la frontera y conservo mi trabajo en Luxemburgo, ¿qué hago?": ["mudarme a Francia y seguir trabajando en Luxemburgo"],
