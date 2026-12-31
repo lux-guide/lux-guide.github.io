@@ -1,6 +1,6 @@
 // Ce qui rend une fiche plus facile à lire : les schémas, les délais et les montants en gras,
 // et un lien vers la fiche qui explique un mot. Tout est posé à la fabrication, rien à charger.
-var SCHEMAS = require("./schemas.js");
+var SCHEMAS = require("./schemas.js"), DESSINS = require("./icones.js").D;
 function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
 
 var TRACES = {
@@ -17,8 +17,9 @@ var TRACES = {
   maison: '<path d="m4 11 8-7 8 7"/><path d="M6 10v10h12V10M10 20v-6h4v6"/>'
 };
 function icone(n) {
-  if (!TRACES[n]) throw new Error("Icône inconnue : " + n);
-  return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + TRACES[n] + "</svg>";
+  var trace = TRACES[n] || DESSINS[n];
+  if (!trace) throw new Error("Icône inconnue : " + n);
+  return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + trace + "</svg>";
 }
 function dire(v, l) { return String(v).replace(".", l === "en" ? "." : ","); }
 function schema(x, l) {
@@ -29,7 +30,7 @@ function schema(x, l) {
     corps = (T.s ? '<p class="sch-cle">' + T.s.map(function (s, i) { return '<span class="s' + i + '">' + esc(s) + "</span>"; }).join("") + "</p>" : "") + "<dl>" + T.i.map(function (t, i) {
       return "<div><dt>" + esc(t) + "</dt>" + x.v[i].map(function (v, k) {
         var u = T.u[v === 1 ? 0 : 1];
-        return '<dd class="s' + k + '" style="--k:' + Math.round(v / max * 1000) / 1000 + '"><i></i><b>' + dire(v, l) + (l === "en" && u === "%" ? "" : "\u00a0") + esc(u) + "</b>" + (T.s ? '<span class="sch-lu"> ' + esc(T.s[k]) + "</span>" : "") + "</dd>";
+        return '<dd class="s' + k + '" style="--k:' + Math.round(v / max * 1000) / 1000 + '"><i></i><b>' + (l === "en" && u === "€" ? u + dire(v, l) : dire(v, l) + (l === "en" && u === "%" ? "" : "\u00a0") + esc(u)) + "</b>" + (T.s ? '<span class="sch-lu"> ' + esc(T.s[k]) + "</span>" : "") + "</dd>";
       }).join("") + "</div>";
     }).join("") + "</dl>";
   } else corps = "<ol>" + T.i.map(function (t, i) {
