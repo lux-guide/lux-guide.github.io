@@ -391,7 +391,7 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
-    "impuesto de circulación cuánto se paga": "vehicule", "desgravar kilómetros al trabajo": "deductions",
+    "impuesto de circulación del coche": "vehicule", "desgravar kilómetros al trabajo": "deductions",
     "pasar vacaciones al año siguiente": "conges", "dejar el trabajo sin preaviso": "contrat_travail", "abono de autobús para fronterizos": "transport",
     "cuánto cobro de baja médica": "maladie", "me han rayado el coche": "assurance_auto", "seguro de coche para conductor novel": "assurance_auto",
     "puedo tener un perro en el piso": "bail", "necesito hablar francés para trabajar": "langues", "ha muerto mi padre qué hago": "deces", "factura del hospital muy alta": "assurance_sante",

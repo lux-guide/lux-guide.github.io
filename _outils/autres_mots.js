@@ -838,7 +838,7 @@ module.exports = {
   },
   es: {
     "¿Mi trayecto al trabajo reduce mis impuestos?": ["desgravar kilómetros al trabajo"],
-    "¿Cuánto cuesta el impuesto anual del coche?": ["impuesto de circulación cuánto se paga"],
+    "¿Qué precio tiene la viñeta anual del coche?": ["impuesto de circulación del coche"],
     "¿Cuánto cuesta el autobús para cruzar la frontera?": ["abono de autobús para fronterizos"],
     "¿Puedo dimitir sin cumplir el preaviso?": ["dejar el trabajo sin preaviso"],
     "¿Qué pasa con las vacaciones que no he tomado a final de año?": ["pasar vacaciones al año siguiente"],
