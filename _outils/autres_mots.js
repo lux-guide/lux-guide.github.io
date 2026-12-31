@@ -5,6 +5,7 @@
 "use strict";
 module.exports = {
   en: {
+    "How much does a personalised number plate cost?": ["custom license plate price"],
     "My used car has a fault, must the garage repair it?": ["second hand car warranty"],
     "Where can I get vaccinated, and is it refunded?": ["flu vaccine", "where to get a flu shot"],
     "My home internet has stopped working, what do I do?": ["my wifi is down"],

@@ -258,7 +258,8 @@
    "Les séances de kiné sont-elles remboursées ?": "e19f17255a06",
    "Puis-je me faire opérer dans un autre pays et être remboursé ?": "1d8692051e0d",
    "J'ai reçu une facture après l'hôpital, est-ce normal ?": "95ed3a107e85",
-   "La CNS refuse de me rembourser, comment contester ?": "e1efed0974d7"
+   "La CNS refuse de me rembourser, comment contester ?": "e1efed0974d7",
+   "Puis-je choisir ou changer de caisse de maladie ?": "593c4277ee71"
   },
   "banque": {
    "corps": "018bb76126ed",
@@ -463,7 +464,9 @@
    "Comment s'immatricule un véhicule importé ?": "b0a88f786dc4",
    "Ma voiture est refusée au contrôle technique, que faire ?": "fe2a6d2d9c00",
    "Où passer le contrôle technique et combien ça coûte ?": "1d8916ab48a4",
-   "Que vérifier quand j'achète une voiture d'occasion au Luxembourg ?": "99c4b653c1de"
+   "Que vérifier quand j'achète une voiture d'occasion au Luxembourg ?": "99c4b653c1de",
+   "Tous les combien faut-il passer le contrôle technique ?": "31658b7bf56c",
+   "Combien coûte une plaque personnalisée ?": "d5e2a2b94173"
   },
   "demenager": {
    "corps": "abb2cdcfee58",
@@ -983,7 +986,8 @@
    "Les séances de kiné sont-elles remboursées ?": "e19f17255a06",
    "Puis-je me faire opérer dans un autre pays et être remboursé ?": "1d8692051e0d",
    "J'ai reçu une facture après l'hôpital, est-ce normal ?": "95ed3a107e85",
-   "La CNS refuse de me rembourser, comment contester ?": "e1efed0974d7"
+   "La CNS refuse de me rembourser, comment contester ?": "e1efed0974d7",
+   "Puis-je choisir ou changer de caisse de maladie ?": "593c4277ee71"
   },
   "banque": {
    "corps": "018bb76126ed",
@@ -1188,7 +1192,9 @@
    "Comment s'immatricule un véhicule importé ?": "b0a88f786dc4",
    "Ma voiture est refusée au contrôle technique, que faire ?": "fe2a6d2d9c00",
    "Où passer le contrôle technique et combien ça coûte ?": "1d8916ab48a4",
-   "Que vérifier quand j'achète une voiture d'occasion au Luxembourg ?": "99c4b653c1de"
+   "Que vérifier quand j'achète une voiture d'occasion au Luxembourg ?": "99c4b653c1de",
+   "Tous les combien faut-il passer le contrôle technique ?": "31658b7bf56c",
+   "Combien coûte une plaque personnalisée ?": "d5e2a2b94173"
   },
   "demenager": {
    "corps": "abb2cdcfee58",
@@ -1708,7 +1714,8 @@
    "Les séances de kiné sont-elles remboursées ?": "e19f17255a06",
    "Puis-je me faire opérer dans un autre pays et être remboursé ?": "1d8692051e0d",
    "J'ai reçu une facture après l'hôpital, est-ce normal ?": "95ed3a107e85",
-   "La CNS refuse de me rembourser, comment contester ?": "e1efed0974d7"
+   "La CNS refuse de me rembourser, comment contester ?": "e1efed0974d7",
+   "Puis-je choisir ou changer de caisse de maladie ?": "593c4277ee71"
   },
   "banque": {
    "corps": "018bb76126ed",
@@ -1913,7 +1920,9 @@
    "Comment s'immatricule un véhicule importé ?": "b0a88f786dc4",
    "Ma voiture est refusée au contrôle technique, que faire ?": "fe2a6d2d9c00",
    "Où passer le contrôle technique et combien ça coûte ?": "1d8916ab48a4",
-   "Que vérifier quand j'achète une voiture d'occasion au Luxembourg ?": "99c4b653c1de"
+   "Que vérifier quand j'achète une voiture d'occasion au Luxembourg ?": "99c4b653c1de",
+   "Tous les combien faut-il passer le contrôle technique ?": "31658b7bf56c",
+   "Combien coûte une plaque personnalisée ?": "d5e2a2b94173"
   },
   "demenager": {
    "corps": "abb2cdcfee58",
@@ -2384,7 +2393,9 @@
    "Comment s'immatricule un véhicule importé ?": "b0a88f786dc4",
    "Ma voiture est refusée au contrôle technique, que faire ?": "fe2a6d2d9c00",
    "Où passer le contrôle technique et combien ça coûte ?": "1d8916ab48a4",
-   "Que vérifier quand j'achète une voiture d'occasion au Luxembourg ?": "99c4b653c1de"
+   "Que vérifier quand j'achète une voiture d'occasion au Luxembourg ?": "99c4b653c1de",
+   "Tous les combien faut-il passer le contrôle technique ?": "31658b7bf56c",
+   "Combien coûte une plaque personnalisée ?": "d5e2a2b94173"
   },
   "permis": {
    "corps": "3964c9b3c54c",
@@ -2664,7 +2675,8 @@
    "Les séances de kiné sont-elles remboursées ?": "e19f17255a06",
    "Puis-je me faire opérer dans un autre pays et être remboursé ?": "1d8692051e0d",
    "J'ai reçu une facture après l'hôpital, est-ce normal ?": "95ed3a107e85",
-   "La CNS refuse de me rembourser, comment contester ?": "e1efed0974d7"
+   "La CNS refuse de me rembourser, comment contester ?": "e1efed0974d7",
+   "Puis-je choisir ou changer de caisse de maladie ?": "593c4277ee71"
   },
   "achat": {
    "corps": "64be16e8e6a0",

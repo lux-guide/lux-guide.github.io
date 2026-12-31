@@ -123,6 +123,14 @@ window.CHAT = (function () {
   // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
+    [/\b(donner|don de|don du) (mon |du )?sang\b/g, "hemodonation"],
+    [/\b(proprio|proprietaire|bailleur)( \w+)? (recuperer|reprendre|recupere|reprend) .*\b(fils|fille|enfant|mere|pere|parents?|lui)\b/g, "bailleur peut il me demander de partir besoin personnel"],
+    [/\bbail (finit|se termine|se finit|s arrete|prend fin|arrive a sa fin)\b.*/g, "bail echeance reconduction"],
+    [/\b(j ai |avec )(un|une|deux|trois|quatre|cinq|\d) enfants? combien (je|on|vais je|est ce que je) (touche|recois|toucher|recevoir|percois)\b/g, "quel est le montant des allocations familiales"],
+    [/\b(ou )?(faire )?garder (mon |notre |un )?(bebe|nourrisson)\b.*/g, "creche existe t il une aide pour la creche"],
+    [/\bje (quitte|viens de) .*\bpar (quoi|ou) (je )?commence[rz]?\b/g, "dans quel ordre faire les demarches en arrivant"],
+    [/\b(arreter de travailler|arreter le travail|partir) (a|des) (5[5-9]|6\d) ans\b/g, "a quel age partir a la retraite"],
+    [/\bcontrat (s arrete|se termine|finit|prend fin)( \w+)? je suis enceinte\b/g, "je suis enceinte et en cdd"],
     [/^(je suis )?frontaliere? (belge|allemande?) (et )?ou (declarer|payer) mes impots\b/g, "ou un frontalier paie t il ses impots"], // Quelqu'un qui va mal doit toujours recevoir les numéros d'écoute, quels que soient ses mots.
     [/\b(je )?(ne )?vais (vraiment |pas du tout |tres )*(pas )?(bien|mal)\b|\bca (ne )?va pas( du tout| bien)?\b|\b(pense|penser|pensees) (au |a me |de )?(suicide|suicider|suicidaires?)\b|\b(veux|envie de|voudrais) (me suicider|mourir|me tuer)\b|\benvie d en finir\b|\ben finir avec la vie\b|\bmettre fin a mes jours\b|\bplus envie de vivre\b|\bsuis (tres |vraiment )?(en depression|depressi(f|ve)|deprimee?|suicidaire)\b/g, "suicide"],
     // « arrivé » ne dit rien ailleurs, mais un salaire qui n'est pas arrivé est un salaire impayé.
