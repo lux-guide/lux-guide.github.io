@@ -224,3 +224,7 @@ Dans `_outils/forums.js`, `plus` donne les questions repliées d'un thème et `d
 ## Les villages et les quartiers des communes
 
 `_outils/localites.json` dit dans quelle commune est chaque village ou quartier : la recherche de `communes/` et la ligne « Dans la commune » des portraits s'en servent. Il vient du registre national des localités (CC0), qui change peu : le refaire une fois par an, ou après une fusion de communes, comme écrit en tête de `_outils/localites.py`.
+
+## Le graphe du guide
+
+`_outils/graphe.js` dit ce qui va avec quoi : quelle démarche se fait avant, à quoi elle donne droit, ce qu'elle change, où aller si elle se passe mal. Une ligne par lien : `bail > emmenagement : mot-preuve`. Le mot-preuve doit se trouver dans le texte d'une des deux fiches, sinon `pages.js` s'arrête et dit quel lien relire. Une nouvelle fiche doit avoir au moins un lien. Le bloc des fiches, la page `plan/` et `graphe.json` se refont avec `node _outils/pages.js`.

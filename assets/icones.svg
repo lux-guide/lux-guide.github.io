@@ -66,6 +66,7 @@
 <symbol id="fauteuil" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="4.8" r="1.8"/><path d="M10.5 8.5v5.5H16l2.5 5M10.5 10.8h4.5M8 11.3a4.9 4.9 0 1 0 6 6.5"/></symbol>
 <symbol id="sortie" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13.5 4H6v16h7.5M10.5 12H20M16.5 8.5 20 12l-3.5 3.5"/></symbol>
 <symbol id="guichet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 9.5h17M5 9.5V20h14V9.5M3.5 9.5 5.5 4.5h13l2 5M9 20v-5.5h6V20"/></symbol>
+<symbol id="reseau" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="12" r="2.5"/><circle cx="17.5" cy="5.5" r="2.5"/><circle cx="17.5" cy="18.5" r="2.5"/><path d="m8.2 10.8 7-4M8.2 13.2l7 4"/></symbol>
 <symbol id="de" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M8.5 8.5h.01M15.5 8.5h.01M12 12h.01M8.5 15.5h.01M15.5 15.5h.01"/></symbol>
 <symbol id="porte" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 21V4.5L15 3v18M4 21h16M15 5.5h3V21M12 12v1.5"/></symbol>
 </svg>

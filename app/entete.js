@@ -72,6 +72,7 @@
     { id: "informer", libelle: "S'informer", dit: "Des réponses, avec leurs sources.",
       guides: [["coup-dur", "Coup dur"], ["probleme-travail", "Problème au travail"], ["probleme-logement", "Problème de logement"], ["violences", "Violences"], ["reclamation", "Réclamer"]], items: [
       { panneau: "faq", ic: "question", nom: "Questions et réponses", aide: "Les questions que tout le monde se pose" },
+      { rubrique: "plan", ic: "reseau", page: "plan/", nom: "Plan du guide", aide: "Toutes les démarches et ce qui les relie" },
       { rubrique: "actualites", ic: "journal", page: "actualites/", nom: "Ce qui change", aide: "Lois votées, aides, impôts : les nouvelles utiles" },
       { rubrique: "lois", ic: "loi", page: "lois/", nom: "Ce que dit la loi", aide: "Cherchez dans les textes officiels, article par article" },
       { panneau: "donnees", ic: "graphique", nom: "Données publiques", aide: "D'où sortent les chiffres du site" }

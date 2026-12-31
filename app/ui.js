@@ -1669,6 +1669,13 @@
       bc.appendChild(ulc); cote.appendChild(bc);
     }
 
+    // Ce qui se fait avant, ce qui suit : le plan le montre (plan/, _outils/graphe.js).
+    if (/^[a-z_0-9]+$/.test(f.id) && f.id !== "violences") {
+      var bp = el("div", "bloc"), ap = el("a", null, "Voir ce qui se fait avant et ce qui suit");
+      bp.appendChild(el("h4", null, "Autour de cette démarche"));
+      ap.href = "plan/#" + f.id; bp.appendChild(ap); cote.appendChild(bp);
+    }
+
     if (f.sources && f.sources.length) {
       var bs = el("div", "bloc");
       bs.appendChild(el("h4", null, "Sources officielles"));

@@ -1,0 +1,80 @@
+/* Le plan du guide. Ici la couleur dit le type d'un lien, jamais le thème : les icônes restent
+   dans la teinte du texte. Les couleurs des liens (.t-…) sont dans fiches/page.css. */
+.fp .pl-moments { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 8px; margin: 0 0 40px; }
+.pl-m { border: 1px solid var(--border); border-radius: 14px; background: var(--surface); }
+.pl-m summary { display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 7px 14px 7px 9px; font-size: 15px; line-height: 1.3; cursor: pointer; list-style: none; border-radius: 14px; }
+.pl-m summary::-webkit-details-marker { display: none; }
+.pl-m summary b { font-weight: 600; }
+.pl-m .ico-c { flex: none; }
+.pl-m summary:hover { background: var(--surface-2); }
+.pl-m.choisi { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+.pl-m ol { margin: 0; padding: 2px 16px 14px 34px; font-size: 14.5px; line-height: 1.9; }
+
+.pl-tableau { position: relative; columns: 4 220px; column-gap: 40px; }
+.pl-tableau section { break-inside: avoid; margin: 0 0 24px; }
+.pl-tableau h3 { margin: 0 0 8px; font-size: 14px; font-weight: 650; color: var(--muted); }
+.pl-n { position: relative; z-index: 1; display: flex; align-items: center; gap: 9px; width: 100%; margin: 0 0 5px; padding: 8px 11px; border: 1px solid var(--border); border-radius: 11px; background: var(--surface); color: var(--text); font: inherit; font-size: 14px; line-height: 1.3; text-align: left; text-decoration: none; transition: opacity .25s, border-color .2s, box-shadow .2s, background .2s; }
+.pl-n .ico { flex: none; width: 18px; height: 18px; color: var(--muted); }
+.pl-n:hover { border-color: var(--border-fort); background: var(--surface-2); }
+.pl-n.lie { border-color: var(--l); }
+.pl-n[aria-current] { border-color: var(--accent); background: var(--accent); color: var(--surface); }
+.pl-n[aria-current] .ico { color: inherit; }
+.pl-traits { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.pl-traits path { fill: none; stroke: var(--border-fort); stroke-width: 1.2; opacity: .55; }
+.pl-traits .vif { stroke: var(--l); stroke-width: 2.2; opacity: 1; }
+.pl-traits .t-mal, .pl-traits .t-change { stroke-dasharray: 7 5; }
+.pl-traits .t-aussi { stroke-dasharray: 2 5; stroke-linecap: round; }
+
+/* La scène : le sujet choisi au milieu, ce qui y mène à gauche, ce qui en part à droite. Un
+   groupe par sens, sa couleur sur le trait et sur la pastille, son nom toujours écrit. */
+.pl-scene { position: relative; margin: 0 0 44px; padding: 30px; border-radius: 24px; background: var(--surface-2); scroll-margin-top: 84px; }
+.pl-ego { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 250px) minmax(0, 1fr); gap: 26px 84px; align-items: center; }
+.pl-cote { display: flex; flex-direction: column; gap: 20px; z-index: 1; }
+.pl-g h4 { display: flex; align-items: center; gap: 9px; margin: 0 0 7px; font-size: 14px; font-weight: 650; color: var(--text-2); }
+.pl-g h4::before { content: ""; flex: none; width: 11px; height: 11px; border-radius: 50%; background: var(--l); }
+.pl-g button { display: flex; align-items: center; gap: 11px; width: 100%; min-height: 46px; margin: 0 0 6px; padding: 7px 13px; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); color: var(--text); font: inherit; font-size: 15px; font-weight: 550; line-height: 1.3; text-align: left; cursor: pointer; transition: border-color .16s, transform .16s; }
+.pl-g button:hover, .pl-g button:focus-visible { border-color: var(--l); transform: translateY(-1px); }
+.pl-g .ico { flex: none; width: 20px; height: 20px; color: var(--l); }
+.pl-moi { z-index: 1; display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 28px 18px 24px; border-radius: 20px; background: var(--accent); color: #fff; text-align: center; }
+.pl-moi .ico { width: 34px; height: 34px; }
+.pl-moi h3 { margin: 0; font-family: var(--serif); font-size: 29px; font-weight: 400; line-height: 1.08; color: inherit; }
+.pl-moi a { padding: 10px 16px; border-radius: 11px; background: #fff; color: #0a4fa8; font-size: 15px; font-weight: 650; text-decoration: none; }
+.pl-moi a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.fp .pl-moi p { margin: 0; color: #fff; font-size: 13.5px; line-height: 1.45; opacity: .9; }
+.pl-bas { grid-column: 1 / -1; z-index: 1; }
+.pl-bas > div { display: flex; flex-wrap: wrap; gap: 6px; }
+.pl-bas button { width: auto; }
+.pl-traits.ego path { stroke: var(--l); stroke-width: 2; opacity: .8; }
+.pl-chemin { list-style: none; counter-reset: p; display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 14px 28px; margin: 20px 0 0; padding: 0; }
+.pl-chemin li { counter-increment: p; position: relative; display: flex; }
+.pl-chemin a { flex: 1; display: flex; flex-direction: column; gap: 10px; padding: 16px; border: 1px solid var(--border); border-radius: 15px; background: var(--surface); color: var(--text); font-size: 15.5px; font-weight: 600; line-height: 1.3; text-decoration: none; }
+.pl-chemin a::before { content: counter(p); display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--accent); color: var(--surface); font-size: 14px; font-weight: 700; }
+.pl-chemin a:hover { border-color: var(--accent); }
+.pl-chemin li:not(:last-child)::after { content: ""; position: absolute; left: calc(100% + 9px); top: 50%; width: 9px; height: 9px; margin-top: -6px; border: solid var(--muted); border-width: 2px 2px 0 0; rotate: 45deg; }
+.pl-titre { margin: 0; font-family: var(--serif); font-size: 31px; font-weight: 400; line-height: 1.1; }
+.pl-titre + p { margin: 6px 0 0; color: var(--text-2); }
+.pl-tout { margin-top: 20px; padding: 6px 0; border: 0; background: none; color: var(--muted); font: inherit; font-size: 14.5px; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+.pl-note { margin-top: 24px; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .pl-moi { background: #16407c; } }
+:root[data-theme="dark"] .pl-moi { background: #16407c; }
+@media (prefers-reduced-motion: no-preference) {
+  .pl-traits.ego path { stroke-dashoffset: 0; animation: pl-vient .5s .12s ease both; }
+  /* Sans déplacement : les traits se mesurent pendant que les étiquettes apparaissent. */
+  .pl-ego .pl-moi { animation: pl-vient .32s ease both; }
+  .pl-ego .pl-g { animation: pl-vient .34s ease both; animation-delay: calc(var(--i, 0) * 45ms); }
+  .pl-chemin li { animation: pl-pose .34s ease both; animation-delay: calc(var(--i, 0) * 45ms); }
+  @keyframes pl-vient { from { opacity: 0; } }
+  @keyframes pl-pose { from { opacity: 0; transform: translateY(8px); } }
+}
+@media (max-width: 860px) {
+  .pl-scene { padding: 20px 16px; border-radius: 20px; }
+  .pl-ego { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+  .pl-ego .pl-moi { order: -1; }
+  .pl-traits { display: none; }
+  .pl-chemin { grid-template-columns: 1fr; gap: 10px; }
+  .pl-chemin a { flex-direction: row; align-items: center; padding: 12px 14px; }
+  .pl-chemin li::after { content: none !important; }
+  .pl-tableau { columns: 2 150px; column-gap: 10px; }
+  .pl-n { padding: 9px; font-size: 13.5px; }
+}
+@media (max-width: 560px) { .fp .pl-moments { grid-template-columns: repeat(2, minmax(0, 1fr)); } .pl-m summary { gap: 9px; padding-right: 8px; font-size: 14px; } }

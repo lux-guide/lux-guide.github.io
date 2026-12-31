@@ -18,7 +18,7 @@ module.exports = {
     ["argent", "banque", "impots_classes", "declaration_impot", "deductions", "allocations", "outil:epargne", "outil:vie"],
     ["logement", "choisir_commune", "outil:communes", "recherche_logement", "bail", "outil:loyer", "demenager", "achat"],
     ["vivre", "ecole", "garde", "transport", "sante_pratique", "langues", "sorties"],
-    ["aide", "outil:questions", "coup_dur", "probleme_logement", "probleme_travail", "violences", "deces"]
+    ["aide", "outil:plan", "outil:questions", "coup_dur", "probleme_logement", "probleme_travail", "violences", "deces"]
   ],
   en: {
     familles: ["Paperwork", "Work", "Money", "Housing", "Daily life", "Help"],

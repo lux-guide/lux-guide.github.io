@@ -4,6 +4,8 @@
 
 ## L'essentiel
 
+- [Plan du guide](https://lux-guide.github.io/plan/): toutes les fiches et les liens entre elles : ce qui se fait avant, ce qui suit, ce que cela change
+- [Le même plan, en données](https://lux-guide.github.io/graphe.json): fiches, organismes, moments de la vie et liens typés, titres en six langues
 - [Questions fréquentes](https://lux-guide.github.io/questions/): réponses courtes, classées par ce que les gens demandent sur les forums
 - [Trouver du travail](https://lux-guide.github.io/travail/): métiers qui recrutent, concours européens de 2027, emplois de l'État
 - [Choisir un lycée](https://lux-guide.github.io/ecoles/): 39 lycées comparés : langue des cours, classe d'accueil, bac européen ou international, internat, dates d'inscription
