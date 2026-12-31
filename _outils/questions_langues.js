@@ -8,6 +8,7 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "file my tax return online": "declaration_impot", "driving licence at 17": "permis", "move to France but keep my job": "frontalier",
     "how do I get a tax number": "arrivee", "when will the CNS pay me back": "assurance_sante",
     "register a birth": "conge_parental", "resign during probation": "contrat_travail", "lost my bank card": "banque",
     "school for an autistic child": "ecole",
@@ -98,6 +99,7 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "entregar o IRS online": "declaration_impot", "carta de condução aos 17 anos": "permis", "mudar para França e continuar a trabalhar no Luxemburgo": "frontalier",
     "quanto tempo demora a receber o reembolso da CNS": "assurance_sante", "como pedir a pensão": "pension",
     "registar o nascimento do bebé": "conge_parental", "demitir-me no período experimental": "contrat_travail", "perdi o cartão do banco": "banque",
     "escola para criança autista": "ecole",
@@ -189,6 +191,7 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "Steuererklärung online machen": "declaration_impot", "Führerschein mit 17": "permis", "nach Deutschland ziehen und weiter in Luxemburg arbeiten": "frontalier",
     "Wie kündige ich meine Wohnung": "demenager", "Was kostet ein Kindergartenplatz": "garde",
     "Geburt anmelden": "conge_parental", "in der Probezeit kündigen": "contrat_travail", "Bankkarte verloren": "banque",
     "Schule für autistisches Kind": "ecole",
@@ -280,6 +283,7 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "fare la dichiarazione dei redditi online": "declaration_impot", "patente a 17 anni": "permis", "trasferirmi in Francia e continuare a lavorare in Lussemburgo": "frontalier",
     "mia moglie è incinta": "conge_parental",
     "dichiarare la nascita": "conge_parental", "dimettersi in periodo di prova": "contrat_travail", "ho perso il bancomat": "banque",
     "scuola per bambino autistico": "ecole",
@@ -371,6 +375,7 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "hacer la declaración de la renta por internet": "declaration_impot", "carnet de conducir a los 17": "permis", "mudarme a Francia y seguir trabajando en Luxemburgo": "frontalier",
     "mi mujer está embarazada": "conge_parental",
     "registrar el nacimiento": "conge_parental", "dejar el trabajo en periodo de prueba": "contrat_travail", "he perdido la tarjeta del banco": "banque",
     "escuela para niño autista": "ecole",

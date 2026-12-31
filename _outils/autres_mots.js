@@ -5,6 +5,9 @@
 "use strict";
 module.exports = {
   en: {
+    "I am moving across the border and keeping my job in Luxembourg, what do I do?": ["move to France but keep my job"],
+    "Can my child drive at 17?": ["driving licence at 17"],
+    "How do I fill in and send my tax return?": ["file my tax return online"],
     "How long does the CNS take to refund me?": ["when will the CNS pay me back"],
     "Is there help for nursery costs?": ["how much is nursery"],
     "I am retiring soon, what do I have to do?": ["how to apply for my pension"],
@@ -211,6 +214,9 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "Vou viver do outro lado da fronteira e mantenho o trabalho no Luxemburgo, o que fazer?": ["mudar para França e continuar a trabalhar no Luxemburgo"],
+    "O meu filho pode conduzir aos 17 anos?": ["carta de condução aos 17 anos"],
+    "Como preencher e enviar a minha declaração de impostos?": ["entregar o IRS online"],
     "Há uma ajuda para a creche?": ["quanto custa a creche"],
     "Vou reformar-me em breve. O que tenho de fazer?": ["como pedir a pensão"],
     "Como se obtém o matricule?": ["como obter o número de identificação"],
@@ -395,6 +401,9 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche", "quanto custa a creche"]
   },
   de: {
+    "Ich ziehe über die Grenze und behalte meine Arbeit in Luxemburg, was tun?": ["nach Deutschland ziehen und weiter in Luxemburg arbeiten"],
+    "Darf mein Kind mit 17 Auto fahren?": ["Führerschein mit 17"],
+    "Wie fülle ich meine Steuererklärung aus und schicke sie ab?": ["Steuererklärung online machen"],
     "Gibt es Hilfe für die Krippe?": ["Was kostet ein Kindergartenplatz"],
     "Ich gehe bald in Rente. Was muss ich tun?": ["Rente beantragen"],
     "Welche Kündigungsfrist gilt für meine Wohnung?": ["Wie kündige ich meine Wohnung"],
@@ -599,6 +608,9 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["Kita Kosten", "was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Mi trasferisco oltre confine e tengo il lavoro in Lussemburgo, cosa fare?": ["trasferirmi in Francia e continuare a lavorare in Lussemburgo"],
+    "Mio figlio può guidare a 17 anni?": ["patente a 17 anni"],
+    "Come compilare e inviare la dichiarazione dei redditi?": ["fare la dichiarazione dei redditi online"],
     "Vado presto in pensione. Cosa devo fare?": ["come chiedere la pensione"],
     "Quanto preavviso devo dare per lasciare l'appartamento?": ["disdire l'affitto"],
     "Ho perso la carta bancaria, o me l'hanno rubata, cosa fare?": ["ho perso il bancomat"],
@@ -784,6 +796,9 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido", "quanto costa l'asilo nido"]
   },
   es: {
+    "Me mudo al otro lado de la frontera y conservo mi trabajo en Luxemburgo, ¿qué hago?": ["mudarme a Francia y seguir trabajando en Luxemburgo"],
+    "¿Puede mi hijo conducir a los 17 años?": ["carnet de conducir a los 17"],
+    "¿Cómo relleno y envío mi declaración de la renta?": ["hacer la declaración de la renta por internet"],
     "Me voy a jubilar pronto. ¿Qué tengo que hacer?": ["cómo pedir la jubilación"],
     "He perdido mi tarjeta bancaria, o me la han robado, ¿qué hago?": ["he perdido la tarjeta del banco"],
     "Estoy en periodo de prueba y quiero irme, ¿cómo lo hago?": ["dejar el trabajo en periodo de prueba"],

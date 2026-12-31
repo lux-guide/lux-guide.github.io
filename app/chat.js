@@ -123,6 +123,15 @@ window.CHAT = (function () {
   // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
+    [/^harcelement (scolaire|a l ecole)$/, "mon enfant est harcele a l ecole"],
+    [/^(mes parents sont|mon pere est|ma mere est|mon mari est|ma femme est) (morte?s?|decedee?s?) que faire$/, "un proche est decede que faut il faire"],
+    [/^(pacs|partenariat) (avantages? )?impots?$/, "on vient de se pacser est ce qu on passe tout de suite en classe 2"],
+    [/^je (pars|quitte|veux partir) avant la fin (du|de mon) bail$/, "puis je partir avant la fin de mon bail"],
+    [/^(animaux|animal|chiens?|chats?) (interdits?|autorises?) (dans|par) (le |mon )?(bail|appartement|contrat)$/, "mon proprietaire peut il interdire un animal"],
+    [/^stationnement (residents?|residentiel|riverains?)$/, "ou garer ma voiture pres de chez moi"],
+    [/^medecin sans (rendez vous|rdv)$/, "quel medecin voir le soir ou le dimanche"],
+    [/^(plus d )?eau chaude( en panne)?$/, "le chauffage ou une fuite d eau qui paie la reparation"],
+    [/^(le |un )?notaire (coute combien|combien ca coute|prix)$/, "quels frais s ajoutent au prix d achat d un logement"],
     [/^(j ai besoin d un|il me faut un|quel|faut il un) visa (pour|de) travail(ler)?( au( luxembourg)?)?$/, "je ne suis pas europeen comment obtenir un titre de sejour"],
     [/^je suis (marocaine?|tunisienne?|tunisien|algerienne?|algerien|senegalaise?|camerounaise?|bresilienne?|bresilien|indienne?|indien|turque?|turc) (et )?j ai (trouve )?un (travail|emploi|contrat|job).{0,20}$/, "je ne suis pas europeen comment obtenir un titre de sejour"],
     [/^la cns ne m a (toujours )?(pas|rien) (encore )?rembourse$/, "combien de temps la cns met elle a me rembourser"],

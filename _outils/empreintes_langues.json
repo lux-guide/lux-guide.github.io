@@ -247,7 +247,8 @@
    "Je travaille au Luxembourg, puis-je accoucher dans mon pays ?": "54730905ac64",
    "J'habite en France, en Belgique ou en Allemagne sans être européen : puis-je travailler au Luxembourg ?": "f33965a97f9f",
    "Qu'est-ce qui coûte moins cher de l'autre côté de la frontière ?": "22d969eceac6",
-   "Frontalier français : dois-je déclarer mon salaire luxembourgeois en France ?": "5715d9bf0526"
+   "Frontalier français : dois-je déclarer mon salaire luxembourgeois en France ?": "5715d9bf0526",
+   "Je déménage de l'autre côté de la frontière et je garde mon travail au Luxembourg, que faire ?": "4b3a85959f3a"
   },
   "assurance_sante": {
    "corps": "287bd67535c9",
@@ -317,7 +318,8 @@
    "Comment contester une amende de la route ?": "5dfefe0d2d28",
    "La police m'a retiré mon permis, que faire ?": "533761e651ad",
    "Combien coûte un excès de vitesse au Luxembourg ?": "ce77c2855089",
-   "J'ai perdu mon permis de conduire, ou on me l'a volé, que faire ?": "9433ef26376e"
+   "J'ai perdu mon permis de conduire, ou on me l'a volé, que faire ?": "9433ef26376e",
+   "Mon enfant peut-il conduire à 17 ans ?": "1a66fbae8fc6"
   },
   "probleme_logement": {
    "corps": "9cabe761e72c",
@@ -439,7 +441,8 @@
    "Faut-il payer un impôt sur les intérêts de mon épargne ?": "c168592a19c0",
    "Je ne peux pas payer mes impôts d'un coup, que faire ?": "0f5e526f15c2",
    "Je vends mes affaires sur Vinted ou Facebook, dois-je payer un impôt ?": "362ba09090b7",
-   "Les impôts me demandent des avances, pourquoi ?": "f608b3262a8c"
+   "Les impôts me demandent des avances, pourquoi ?": "f608b3262a8c",
+   "Comment remplir et envoyer ma déclaration d'impôt ?": "ca71d2eba6ea"
   },
   "deductions": {
    "corps": "9fb149ce3cf6",
@@ -1002,7 +1005,8 @@
    "J'habite en France, en Belgique ou en Allemagne sans être européen : puis-je travailler au Luxembourg ?": "f33965a97f9f",
    "J'habite en France : dois-je déclarer mon compte luxembourgeois ?": "923b0e9ca90a",
    "Qu'est-ce qui coûte moins cher de l'autre côté de la frontière ?": "22d969eceac6",
-   "Frontalier français : dois-je déclarer mon salaire luxembourgeois en France ?": "5715d9bf0526"
+   "Frontalier français : dois-je déclarer mon salaire luxembourgeois en France ?": "5715d9bf0526",
+   "Je déménage de l'autre côté de la frontière et je garde mon travail au Luxembourg, que faire ?": "4b3a85959f3a"
   },
   "assurance_sante": {
    "corps": "287bd67535c9",
@@ -1072,7 +1076,8 @@
    "Un permis de conduire européen reste-t-il valable ?": "9289e7838520",
    "La police m'a retiré mon permis, que faire ?": "533761e651ad",
    "Combien coûte un excès de vitesse au Luxembourg ?": "ce77c2855089",
-   "J'ai perdu mon permis de conduire, ou on me l'a volé, que faire ?": "9433ef26376e"
+   "J'ai perdu mon permis de conduire, ou on me l'a volé, que faire ?": "9433ef26376e",
+   "Mon enfant peut-il conduire à 17 ans ?": "1a66fbae8fc6"
   },
   "probleme_logement": {
    "corps": "9cabe761e72c",
@@ -1194,7 +1199,8 @@
    "Faut-il payer un impôt sur les intérêts de mon épargne ?": "c168592a19c0",
    "Je ne peux pas payer mes impôts d'un coup, que faire ?": "0f5e526f15c2",
    "Je vends mes affaires sur Vinted ou Facebook, dois-je payer un impôt ?": "362ba09090b7",
-   "Les impôts me demandent des avances, pourquoi ?": "f608b3262a8c"
+   "Les impôts me demandent des avances, pourquoi ?": "f608b3262a8c",
+   "Comment remplir et envoyer ma déclaration d'impôt ?": "ca71d2eba6ea"
   },
   "deductions": {
    "corps": "9fb149ce3cf6",
@@ -1757,7 +1763,8 @@
    "J'habite en France, en Belgique ou en Allemagne sans être européen : puis-je travailler au Luxembourg ?": "f33965a97f9f",
    "J'ai un emploi au Luxembourg et un petit travail dans mon pays : quelle sécurité sociale ?": "f58f67853b00",
    "Qu'est-ce qui coûte moins cher de l'autre côté de la frontière ?": "22d969eceac6",
-   "Frontalier français : dois-je déclarer mon salaire luxembourgeois en France ?": "5715d9bf0526"
+   "Frontalier français : dois-je déclarer mon salaire luxembourgeois en France ?": "5715d9bf0526",
+   "Je déménage de l'autre côté de la frontière et je garde mon travail au Luxembourg, que faire ?": "4b3a85959f3a"
   },
   "assurance_sante": {
    "corps": "287bd67535c9",
@@ -1827,7 +1834,8 @@
    "Mon permis vient d'un pays hors d'Europe, est-il valable ?": "6d962b7a0af6",
    "La police m'a retiré mon permis, que faire ?": "533761e651ad",
    "Combien coûte un excès de vitesse au Luxembourg ?": "ce77c2855089",
-   "J'ai perdu mon permis de conduire, ou on me l'a volé, que faire ?": "9433ef26376e"
+   "J'ai perdu mon permis de conduire, ou on me l'a volé, que faire ?": "9433ef26376e",
+   "Mon enfant peut-il conduire à 17 ans ?": "1a66fbae8fc6"
   },
   "probleme_logement": {
    "corps": "9cabe761e72c",
@@ -1949,7 +1957,8 @@
    "Faut-il payer un impôt sur les intérêts de mon épargne ?": "c168592a19c0",
    "Je ne peux pas payer mes impôts d'un coup, que faire ?": "0f5e526f15c2",
    "Je vends mes affaires sur Vinted ou Facebook, dois-je payer un impôt ?": "362ba09090b7",
-   "Les impôts me demandent des avances, pourquoi ?": "f608b3262a8c"
+   "Les impôts me demandent des avances, pourquoi ?": "f608b3262a8c",
+   "Comment remplir et envoyer ma déclaration d'impôt ?": "ca71d2eba6ea"
   },
   "deductions": {
    "corps": "9fb149ce3cf6",
@@ -2501,7 +2510,8 @@
    "Comment contester une amende de la route ?": "5dfefe0d2d28",
    "La police m'a retiré mon permis, que faire ?": "533761e651ad",
    "Combien coûte un excès de vitesse au Luxembourg ?": "ce77c2855089",
-   "J'ai perdu mon permis de conduire, ou on me l'a volé, que faire ?": "9433ef26376e"
+   "J'ai perdu mon permis de conduire, ou on me l'a volé, que faire ?": "9433ef26376e",
+   "Mon enfant peut-il conduire à 17 ans ?": "1a66fbae8fc6"
   },
   "allocations": {
    "corps": "866b6e725801",
@@ -2568,7 +2578,8 @@
    "Je travaille au Luxembourg, puis-je accoucher dans mon pays ?": "54730905ac64",
    "J'habite en France, en Belgique ou en Allemagne sans être européen : puis-je travailler au Luxembourg ?": "f33965a97f9f",
    "Qu'est-ce qui coûte moins cher de l'autre côté de la frontière ?": "22d969eceac6",
-   "Frontalier français : dois-je déclarer mon salaire luxembourgeois en France ?": "5715d9bf0526"
+   "Frontalier français : dois-je déclarer mon salaire luxembourgeois en France ?": "5715d9bf0526",
+   "Je déménage de l'autre côté de la frontière et je garde mon travail au Luxembourg, que faire ?": "4b3a85959f3a"
   },
   "maladie": {
    "corps": "d1f9901755e6",
@@ -2628,7 +2639,8 @@
    "Faut-il payer un impôt sur les intérêts de mon épargne ?": "c168592a19c0",
    "Je ne peux pas payer mes impôts d'un coup, que faire ?": "0f5e526f15c2",
    "Je vends mes affaires sur Vinted ou Facebook, dois-je payer un impôt ?": "362ba09090b7",
-   "Les impôts me demandent des avances, pourquoi ?": "f608b3262a8c"
+   "Les impôts me demandent des avances, pourquoi ?": "f608b3262a8c",
+   "Comment remplir et envoyer ma déclaration d'impôt ?": "ca71d2eba6ea"
   },
   "nationalite": {
    "corps": "a863b0f46ea7",
