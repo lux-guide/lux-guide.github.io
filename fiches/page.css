@@ -150,6 +150,20 @@
 .com-cherche { max-width: 460px; margin: 22px 0 6px; }
 .com-cherche label { display: block; margin-bottom: 8px; font-weight: 600; }
 .com-cherche input { width: 100%; min-height: 48px; font-size: 17px; }
+/* Les cent communes : une ligne chacune, les mêmes colonnes d'un canton à l'autre. */
+.com-t { width: 100%; table-layout: fixed; border-collapse: collapse; margin: 0 0 40px; font-variant-numeric: tabular-nums; }
+.com-t th, .com-t td { padding: 11px 0 11px 12px; border: 0; border-bottom: 1px solid var(--border); background: none; font-size: 16px; line-height: 1.4; text-align: right; vertical-align: baseline; letter-spacing: 0; text-transform: none; color: var(--text); }
+.com-t tbody tr:last-child > * { border-bottom: 1px solid var(--border); }
+.com-t thead th { position: static; padding-top: 0; border-bottom-color: var(--border-fort); font-size: 14px; font-weight: 500; letter-spacing: 0; text-transform: none; color: var(--muted); }
+.com-t th:first-child { width: 34%; padding-left: 0; text-align: left; }
+.com-t tbody a { display: block; font-weight: 600; color: var(--text); text-decoration: none; }
+.com-t tbody a:hover, .com-t tbody a:focus-visible { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.com-t .com-vide { color: var(--muted); font-size: 14px; }
+@media (max-width: 700px) {
+  .com-t .com-l { display: none; }
+  .com-t th, .com-t td { font-size: 15px; padding-left: 8px; }
+  .com-t .com-vide { font-size: 13px; }
+}
 /* Le raccourci vers les questions, en haut des fiches longues. */
 .fp .fp-aller { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 26px; }
 .fp-aller a { display: inline-flex; align-items: center; min-height: 44px; box-sizing: border-box; padding: 8px 16px; border: 1px solid var(--border-fort); border-radius: 999px; font-size: 15px; font-weight: 550; line-height: 1.3; text-decoration: none; }

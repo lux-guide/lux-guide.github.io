@@ -566,7 +566,7 @@ details.e-autres summary { cursor: pointer; color: var(--accent); font-weight: 6
 .badge {
   font-size: var(--micro); padding: 4px 11px; border-radius: 999px; font-weight: 620;
   background: var(--surface-2); color: var(--muted); border: 1px solid var(--border);
-  vertical-align: middle; text-transform: uppercase; letter-spacing: .8px;
+  vertical-align: middle; font-family: var(--sans); text-transform: uppercase; letter-spacing: .8px;
 }
 .badge.on { background: color-mix(in srgb, var(--ok) 14%, transparent); color: var(--ok); border-color: color-mix(in srgb, var(--ok) 42%, transparent); }
 

@@ -317,6 +317,10 @@ function commune(c) {
     ] } }) + corps + PIED;
   } };
 }
+// Les colonnes de la liste des communes : le repère, son titre court, et si le téléphone s'en passe.
+var COLONNES = [
+  [REPERES[3][1], "Trajet"], [REPERES[1][1], "Loyer"], [REPERES[2][1], "Prix au m²"], [REPERES[0][1], "Habitants", true]
+];
 function sommaireCommunes() {
   var cantons = [];
   PORTRAITS.communes.forEach(function (c) { if (cantons.indexOf(c.canton) < 0) cantons.push(c.canton); });
@@ -325,11 +329,16 @@ function sommaireCommunes() {
     '<p class="lead">Habitants, loyers, écoles et trajets : un portrait par commune. Pour les classer selon votre budget et votre lieu de travail, passez par <a href="../#trouver">Trouver ma commune</a>. Pour les comparer d\'un coup d\'œil, ouvrez <a href="loyers-et-trajets.html">le tableau des loyers et des trajets</a>.</p>\n' +
     // Sans script, le champ ne servirait à rien : communes/chercher.js le montre.
     '<form id="com-cherche" class="com-cherche" role="search" hidden><label for="com-q">Commune, village ou quartier</label><input id="com-q" name="q" type="search" autocomplete="off" placeholder="Bereldange, Belair, Wiltz…"></form>\n<p id="com-dit" class="hint" role="status"></p>\n' +
+    '<p class="hint com-legende">Trajet en transport public jusqu\'au centre de la capitale. Loyer moyen annoncé d\'un appartement, par mois. Prix annoncé d\'un appartement.</p>\n' +
     cantons.map(function (k) {
-      return "<section><h2>" + esc(k) + '</h2>\n<ul class="fp-liste">\n' + PORTRAITS.communes.filter(function (c) { return c.canton === k; }).map(function (c) {
-        var d = reperes(c).map(function (r) { return r[2]; }).join(", ");
-        return '<li data-l="' + esc(LOCALITES.lieux[c.nom].concat(LOCALITES.autres[c.nom] || []).join("|")) + '"><a href="' + fichierCommune(c.nom) + '">' + esc(c.nom) + "</a><p>" + esc(d.charAt(0).toUpperCase() + d.slice(1)) + ".</p></li>";
-      }).join("\n") + "\n</ul></section>\n";
+      return "<section><h2>" + esc(k) + '</h2>\n<table class="com-t"><thead><tr><th scope="col">Commune</th>' + COLONNES.map(function (x) { return '<th scope="col"' + (x[2] ? ' class="com-l"' : "") + ">" + x[1] + "</th>"; }).join("") + "</tr></thead><tbody>\n" + PORTRAITS.communes.filter(function (c) { return c.canton === k; }).map(function (c) {
+        var R = reperes(c);
+        return '<tr data-l="' + esc(LOCALITES.lieux[c.nom].concat(LOCALITES.autres[c.nom] || []).join("|")) + '"><th scope="row"><a href="' + fichierCommune(c.nom) + '">' + esc(c.nom) + "</a></th>" + COLONNES.map(function (x) {
+          var r = R.filter(function (y) { return y[1] === x[0]; })[0];
+          // Une donnée absente se dit, elle ne laisse pas une case vide.
+          return "<td" + (x[2] ? ' class="com-l"' : "") + ">" + (r ? esc(r[0]) : c.nom === "Luxembourg" && /trajet|transport/.test(x[0]) ? "sur place" : '<span class="com-vide">non publié</span>') + "</td>";
+        }).join("") + "</tr>";
+      }).join("\n") + "\n</tbody></table></section>\n";
     }).join("") + '</main>\n<script src="chercher.js?v=1" defer></script>\n';
   var titre = "Où vivre au Luxembourg : les cent communes, loyers et trajets", desc = "Les cent communes du Luxembourg, canton par canton : habitants, loyer moyen annoncé, prix au m² et temps de trajet jusqu'à la capitale, avec les sources.";
   return { fichier: "communes/index.html", corps: h, rendre: function () {
@@ -563,6 +572,7 @@ function communesTrad(l) {
   var h = debutOutil(l, X.h1, "../communes/loyers-et-trajets.html") + '<p class="lead">' + X.chapo + "</p>\n" +
     // Sans script, les filtres ne serviraient à rien : app/filtre.js les montre.
     '<form id="com-filtre" class="fp-net" data-n="' + X.filtre.n + '" data-sans="' + X.filtre.sans + '" hidden aria-label="' + esc(X.filtre.titre) + '"><label>' + X.filtre.loyer + '<input name="loyer" type="number" inputmode="numeric" min="0" step="50" placeholder="1500"></label><label>' + X.filtre.vers + '<select name="vers"><option value="4">' + X.filtre.lieux[0] + '</option><option value="5">' + X.filtre.lieux[1] + '</option></select></label><label>' + X.filtre.min + '<select name="min"><option value="0">' + X.filtre.tous + "</option>" + [20, 30, 45, 60, 90].map(function (n) { return '<option value="' + n + '">' + n + " min</option>"; }).join("") + '</select></label></form>\n<p id="com-dit" class="hint" role="status"></p>\n' +
+    '<p class="hint com-legende">Trajet en transport public jusqu\'au centre de la capitale. Loyer moyen annoncé d\'un appartement, par mois. Prix annoncé d\'un appartement.</p>\n' +
     '<div class="table-wrap fp-large" tabindex="0" role="region" aria-label="' + X.region + '"><table id="tab-communes"><thead><tr>' + X.cols.map(function (c, i) { return "<th" + (i ? ' class="num"' : "") + ">" + c + "</th>"; }).join("") + "</tr></thead><tbody>\n" +
     rangs.map(function (x) { return '<tr><th scope="row"><a href="../communes/' + fichierCommune(x.nom) + '" hreflang="fr">' + esc(x.nom) + "</a></th>" + x.v.map(function (n, i) {
       if (i === 3 && x.sur) return '<td class="num" data-v="0">' + X.place + "</td>";
@@ -939,7 +949,7 @@ function pageLois() {
     }).join("") +
     '<h3>À savoir</h3><p>Une loi se lit rarement seule : un règlement, une convention collective ou un juge peuvent la préciser. Pour un cas réel, demandez conseil. Ces textes ont une valeur d\'information : seul le Journal officiel fait foi. Le Code de la sécurité sociale et la loi sur l\'impôt n\'y sont pas encore.</p><p class="hint">Textes : ' + lien("https://data.public.lu/fr/datasets/legilux-journal-officiel-du-grand-duche-de-luxembourg-1/", "Legilux, Journal officiel du Grand-Duché de Luxembourg") + ", données ouvertes sous licence CC BY. Votre recherche se fait dans votre navigateur et n'est envoyée nulle part.</p></div>\n</main>\n<script src=\"../app/lois.js?v=1\"></script>\n";
   return { fichier: "lois/index.html", corps: corps, rendre: function () {
-    return tete({ titre: "Chercher dans les lois du Luxembourg : bail, travail, séjour", desc: desc, url: SITE + "lois/", type: "website", css: "lois.css?v=4", ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Chercher dans les lois", "lois/"]])] } }) + corps + PIED;
+    return tete({ titre: "Chercher dans les lois du Luxembourg : bail, travail, séjour", desc: desc, url: SITE + "lois/", type: "website", css: "lois.css?v=5", ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Chercher dans les lois", "lois/"]])] } }) + corps + PIED;
   } };
 }
 
@@ -959,7 +969,7 @@ function pageComparaison() {
     }).join("\n") +
     '<div class="lo-liste"><h2>À lire avec prudence</h2><p>Ce tableau donne la règle générale. Une convention collective, un contrat ou une situation particulière peuvent la changer, souvent en mieux pour vous. En Belgique, le bail dépend de la région : ces textes restent à vérifier. Le lien mène à la page officielle.</p><p class="hint">Textes lus le ' + C.lu + ' sur Legilux, Service-Public.gouv.fr, le Code du travail numérique français et le SPF Emploi belge.</p><p><a href="conventions.html">Les conventions collectives, secteur par secteur</a><br><a href="./">Chercher dans les lois du Luxembourg</a><br><a href="../frontaliers/">Le guide des frontaliers</a></p></div>\n</main>\n';
   return { fichier: "lois/comparer.html", corps: corps, rendre: function () {
-    return tete({ titre: "Travail et logement : Luxembourg, France et Belgique comparés", desc: desc, url: SITE + "lois/comparer.html", type: "article", css: "lois.css?v=4", ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Ce que dit la loi", "lois/"], ["Comparer", "lois/comparer.html"]])] } }) + corps + PIED;
+    return tete({ titre: "Travail et logement : Luxembourg, France et Belgique comparés", desc: desc, url: SITE + "lois/comparer.html", type: "article", css: "lois.css?v=5", ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Ce que dit la loi", "lois/"], ["Comparer", "lois/comparer.html"]])] } }) + corps + PIED;
   } };
 }
 
@@ -994,7 +1004,7 @@ function pageConventions() {
     '<h2>Les autres conventions trouvées</h2><p>Elles sont aussi au Journal officiel. Le texte complet est ancien ou éparpillé en plusieurs avenants : nous ne les avons pas résumées.</p><ul>' + C.autres.map(function (a) { return "<li>" + lien(a[2], a[0]) + " <span>" + esc(a[1]) + "</span></li>"; }).join("") + "</ul>" +
     '<h2>À lire avec prudence</h2><p>C\'est un résumé : les textes prévoient des conditions et des exceptions. Vérifiez avant de vous en servir.</p><p class="hint">Règlements et annexes lus le ' + C.lu + ' sur Legilux, Journal officiel du Grand-Duché de Luxembourg.</p><p><a href="../fiches/conges.html">Congés et jours fériés : la règle générale</a><br><a href="comparer.html">Comparer avec la France et la Belgique</a></p></div>\n</main>\n';
   return { fichier: "lois/conventions.html", corps: corps, rendre: function () {
-    return tete({ titre: "Conventions collectives au Luxembourg : congés et 13e mois", desc: desc, url: SITE + "lois/conventions.html", type: "article", css: "lois.css?v=4", ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Ce que dit la loi", "lois/"], ["Conventions collectives", "lois/conventions.html"]])] } }) + corps + PIED;
+    return tete({ titre: "Conventions collectives au Luxembourg : congés et 13e mois", desc: desc, url: SITE + "lois/conventions.html", type: "article", css: "lois.css?v=5", ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Ce que dit la loi", "lois/"], ["Conventions collectives", "lois/conventions.html"]])] } }) + corps + PIED;
   } };
 }
 

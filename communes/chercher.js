@@ -5,7 +5,7 @@
   var f = document.getElementById("com-cherche"), dit = document.getElementById("com-dit");
   if (!f || !dit) return;
   function cle(s) { return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, " ").trim(); }
-  var lignes = [].map.call(document.querySelectorAll("li[data-l]"), function (li) {
+  var lignes = [].map.call(document.querySelectorAll("tr[data-l]"), function (li) {
     var nom = li.querySelector("a").textContent;
     return { li: li, nom: nom, cle: cle(nom), lieux: (li.getAttribute("data-l") || "").split("|").filter(Boolean).map(function (n) { return [n, cle(n)]; }) };
   });
@@ -20,7 +20,7 @@
       n++;
       if (!ici) lieux.push(v[0][0] + " : commune de " + l.nom);
     });
-    [].forEach.call(document.querySelectorAll("main section"), function (s) { s.hidden = !s.querySelector("li[data-l]:not([hidden])"); });
+    [].forEach.call(document.querySelectorAll("main section"), function (s) { s.hidden = !s.querySelector("tr[data-l]:not([hidden])"); });
     dit.textContent = !q ? "" : !n ? "Aucun lieu de ce nom. Essayez les premières lettres." : lieux.length && lieux.length < 5 ? lieux.join(". ") + "." : n + (n > 1 ? " communes." : " commune.");
   }
   f.hidden = false;
