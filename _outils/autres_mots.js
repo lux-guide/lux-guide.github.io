@@ -5,6 +5,8 @@
 "use strict";
 module.exports = {
   en: {
+    "Does my commute lower my taxes?": ["deduct travel to work from tax"],
+    "How much is the yearly car tax?": ["road tax price for my car"],
     "How much does a bus across the border cost?": ["bus pass from Thionville price"],
     "Can I resign without working my notice?": ["quit my job immediately"],
     "What happens to leave I have not taken by the end of the year?": ["can I carry over holiday to next year"],
@@ -223,6 +225,8 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "O meu trajeto para o trabalho reduz os meus impostos?": ["deduzir quilómetros nos impostos"],
+    "Quanto custa o imposto anual do carro?": ["selo do carro quanto se paga"],
     "Quanto custa o autocarro para passar a fronteira?": ["passe de autocarro para fronteiriços"],
     "Posso demitir-me sem cumprir o aviso prévio?": ["sair do trabalho sem aviso prévio"],
     "O que acontece às férias que não gozei até ao fim do ano?": ["passar férias para o ano seguinte"],
@@ -418,6 +422,8 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche", "quanto custa a creche"]
   },
   de: {
+    "Senkt mein Arbeitsweg meine Steuern?": ["Pendlerpauschale Fahrtkosten absetzen"],
+    "Wie viel kostet die Autosteuer im Jahr?": ["was kostet die Kfz-Steuer in Luxemburg"],
     "Was kostet der Bus über die Grenze?": ["Monatskarte Bus Trier Luxemburg"],
     "Kann ich ohne Kündigungsfrist kündigen?": ["sofort kündigen ohne Frist"],
     "Was passiert mit Urlaub, den ich bis Jahresende nicht genommen habe?": ["Resturlaub ins nächste Jahr mitnehmen"],
@@ -634,6 +640,8 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["Kita Kosten", "was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Il tragitto per andare al lavoro riduce le mie tasse?": ["detrarre i chilometri casa lavoro"],
+    "Quanto costa il bollo auto all'anno?": ["tassa automobilistica diesel"],
     "Quanto costa l'autobus per attraversare la frontiera?": ["abbonamento autobus frontalieri"],
     "Posso dimettermi senza fare il preavviso?": ["licenziarmi subito senza preavviso"],
     "Che fine fanno le ferie non prese entro la fine dell'anno?": ["ferie residue anno prossimo"],
@@ -829,6 +837,8 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido", "quanto costa l'asilo nido"]
   },
   es: {
+    "¿Mi trayecto al trabajo reduce mis impuestos?": ["desgravar kilómetros al trabajo"],
+    "¿Cuánto cuesta el impuesto anual del coche?": ["impuesto de circulación cuánto se paga"],
     "¿Cuánto cuesta el autobús para cruzar la frontera?": ["abono de autobús para fronterizos"],
     "¿Puedo dimitir sin cumplir el preaviso?": ["dejar el trabajo sin preaviso"],
     "¿Qué pasa con las vacaciones que no he tomado a final de año?": ["pasar vacaciones al año siguiente"],

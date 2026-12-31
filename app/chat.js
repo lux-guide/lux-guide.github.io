@@ -123,6 +123,12 @@ window.CHAT = (function () {
   // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
+    [/^(la )?(vignette|taxe) (de |pour )?(la |ma )?(voiture|auto) .{0,15}$/, "combien coute la taxe auto chaque annee"],
+    [/^mon trajet (domicile travail|au travail) .{0,12}deductible$/, "mon trajet pour aller au travail reduit il mes impots"],
+    [/^(on |je |nous )?(vient|viens|venons) d arriver( .{0,20})?( par ou commencer)?$/, "dans quel ordre faire les demarches en arrivant"],
+    [/^(se |me )?faire operer combien .{0,20}$/, "combien coute un sejour a l hopital"],
+    [/^(quelle )?aides? (quand|si) (on|je) (ne )?gagne (pas|peu)( assez)?$/, "qu est ce que le revis et qui y a droit"],
+    [/^j habite .{2,25} (et )?je travaille .{4,25} ou (je |dois je )?paie(r)? (mes|les) impots$/, "ou un frontalier paie t il ses impots"],
     [/^(quelle )?assurance (auto|voiture) (chez )?(foyer|lalux|baloise|axa)( .{0,30})?$/, "au tiers ou tous risques que choisir pour ma voiture"],
     [/^(peut on |on peut |mon patron peut il )?(me )?changer mes horaires\b.{0,30}$/, "mon employeur peut il changer mes horaires sans mon accord"],
     [/^(ma )?fiche de (paie|paye|salaire) je (ne )?comprends (pas|rien)$/, "que doit contenir ma fiche de paie"],
