@@ -123,6 +123,9 @@ window.CHAT = (function () {
   // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
+    [/^je (suis nouve(au|lle)|viens d arriver|debarque)( au| au luxembourg| ici| dans le pays)?$/, "dans quel ordre faire les demarches en arrivant"],
+    [/^ou (habiter|vivre|se loger|louer|acheter) (avec un |pour un |a )?(petit budget|pas cher|moins cher)\b.*$/, "dans quelles communes le logement est il moins cher"],
+    [/^(quelle|meilleure|une bonne) commune (pour|avec) (une |les |des |ma )?(famille|enfant)s?$/, "sur quels criteres choisir sa commune"],
     // Un entretien pour être engagé, ou un rendez-vous à l'ADEM : rien à voir avec un licenciement.
     [/^.{0,30}\bentretien d embauche$/, "quel cv faire"],
     [/^(l )?adem (me |m a )convoque.{0,40}$|^convocation.{0,20}\badem$/, "rendez vous adem obligations"],
