@@ -71,7 +71,8 @@
    "Au chômage, puis-je partir en vacances ?": "94215472161a",
    "Je tombe malade pendant mon chômage, que faire ?": "31c96c3ea75e",
    "Mon entreprise met tout le monde au chômage partiel, combien vais-je toucher ?": "52dce9c122de",
-   "Au chômage, puis-je refuser un emploi proposé par l'ADEM ?": "a4607a785227"
+   "Au chômage, puis-je refuser un emploi proposé par l'ADEM ?": "a4607a785227",
+   "Mon CDD se termine, ai-je droit au chômage ?": "efd403a0b0e1"
   },
   "allocations": {
    "corps": "866b6e725801",
@@ -141,7 +142,8 @@
    "On me renvoie pendant ma période d'essai, quels sont mes droits ?": "20c0a9da714c",
    "La prime de Noël ou le 13e mois est-il obligatoire ?": "eb773e4c6b12",
    "Puis-je refuser les heures supplémentaires ?": "43c852be41fa",
-   "Combien touche-t-on quand on est licencié, selon l'ancienneté ?": "984694bda758"
+   "Combien touche-t-on quand on est licencié, selon l'ancienneté ?": "984694bda758",
+   "Je suis en période d'essai et je veux partir, comment faire ?": "85c09862267a"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -268,7 +270,8 @@
    "Puis-je me faire opérer dans un autre pays et être remboursé ?": "1d8692051e0d",
    "J'ai reçu une facture après l'hôpital, est-ce normal ?": "95ed3a107e85",
    "La CNS refuse de me rembourser, comment contester ?": "e1efed0974d7",
-   "Puis-je choisir ou changer de caisse de maladie ?": "593c4277ee71"
+   "Puis-je choisir ou changer de caisse de maladie ?": "593c4277ee71",
+   "Combien de temps la CNS met-elle à me rembourser ?": "96f34a16476b"
   },
   "banque": {
    "corps": "018bb76126ed",
@@ -282,7 +285,8 @@
    "Un compte bancaire étranger peut-il servir à recevoir le salaire ?": "9dcd06daf95c",
    "La banque ferme mon compte ou me le refuse, que faire ?": "17c3d6671063",
    "Mon compte est à découvert, que peut faire la banque ?": "f43ba6508513",
-   "Je veux changer de banque, est-ce compliqué ?": "d50b8fd52b9a"
+   "Je veux changer de banque, est-ce compliqué ?": "d50b8fd52b9a",
+   "J'ai perdu ma carte bancaire, ou on me l'a volée, que faire ?": "11d011c34040"
   },
   "transport": {
    "corps": "ac618b6fa728",
@@ -377,7 +381,8 @@
    "Quel nom de famille donner à notre bébé ?": "094c9ffe1946",
    "Comment reconnaître mon enfant si nous ne sommes pas mariés ?": "a31535507083",
    "Puis-je allaiter ou tirer mon lait pendant le travail ?": "5cadfbde4afb",
-   "Puis-je travailler pendant mon congé parental ?": "132656de6063"
+   "Puis-je travailler pendant mon congé parental ?": "132656de6063",
+   "Mon bébé vient de naître, quelles démarches ?": "1a4ff8f6bd5b"
   },
   "pension": {
    "corps": "49c619c98413",
@@ -840,7 +845,8 @@
    "Au chômage, puis-je partir en vacances ?": "94215472161a",
    "Je tombe malade pendant mon chômage, que faire ?": "31c96c3ea75e",
    "Mon entreprise met tout le monde au chômage partiel, combien vais-je toucher ?": "52dce9c122de",
-   "Au chômage, puis-je refuser un emploi proposé par l'ADEM ?": "a4607a785227"
+   "Au chômage, puis-je refuser un emploi proposé par l'ADEM ?": "a4607a785227",
+   "Mon CDD se termine, ai-je droit au chômage ?": "efd403a0b0e1"
   },
   "allocations": {
    "corps": "866b6e725801",
@@ -910,7 +916,8 @@
    "On me renvoie pendant ma période d'essai, quels sont mes droits ?": "20c0a9da714c",
    "La prime de Noël ou le 13e mois est-il obligatoire ?": "eb773e4c6b12",
    "Puis-je refuser les heures supplémentaires ?": "43c852be41fa",
-   "Combien touche-t-on quand on est licencié, selon l'ancienneté ?": "984694bda758"
+   "Combien touche-t-on quand on est licencié, selon l'ancienneté ?": "984694bda758",
+   "Je suis en période d'essai et je veux partir, comment faire ?": "85c09862267a"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -1018,7 +1025,8 @@
    "Puis-je me faire opérer dans un autre pays et être remboursé ?": "1d8692051e0d",
    "J'ai reçu une facture après l'hôpital, est-ce normal ?": "95ed3a107e85",
    "La CNS refuse de me rembourser, comment contester ?": "e1efed0974d7",
-   "Puis-je choisir ou changer de caisse de maladie ?": "593c4277ee71"
+   "Puis-je choisir ou changer de caisse de maladie ?": "593c4277ee71",
+   "Combien de temps la CNS met-elle à me rembourser ?": "96f34a16476b"
   },
   "banque": {
    "corps": "018bb76126ed",
@@ -1032,7 +1040,8 @@
    "Un compte bancaire étranger peut-il servir à recevoir le salaire ?": "9dcd06daf95c",
    "La banque ferme mon compte ou me le refuse, que faire ?": "17c3d6671063",
    "Mon compte est à découvert, que peut faire la banque ?": "f43ba6508513",
-   "Je veux changer de banque, est-ce compliqué ?": "d50b8fd52b9a"
+   "Je veux changer de banque, est-ce compliqué ?": "d50b8fd52b9a",
+   "J'ai perdu ma carte bancaire, ou on me l'a volée, que faire ?": "11d011c34040"
   },
   "transport": {
    "corps": "ac618b6fa728",
@@ -1127,7 +1136,8 @@
    "Quel nom de famille donner à notre bébé ?": "094c9ffe1946",
    "Comment reconnaître mon enfant si nous ne sommes pas mariés ?": "a31535507083",
    "Puis-je allaiter ou tirer mon lait pendant le travail ?": "5cadfbde4afb",
-   "Puis-je travailler pendant mon congé parental ?": "132656de6063"
+   "Puis-je travailler pendant mon congé parental ?": "132656de6063",
+   "Mon bébé vient de naître, quelles démarches ?": "1a4ff8f6bd5b"
   },
   "pension": {
    "corps": "49c619c98413",
@@ -1590,7 +1600,8 @@
    "Au chômage, puis-je partir en vacances ?": "94215472161a",
    "Je tombe malade pendant mon chômage, que faire ?": "31c96c3ea75e",
    "Mon entreprise met tout le monde au chômage partiel, combien vais-je toucher ?": "52dce9c122de",
-   "Au chômage, puis-je refuser un emploi proposé par l'ADEM ?": "a4607a785227"
+   "Au chômage, puis-je refuser un emploi proposé par l'ADEM ?": "a4607a785227",
+   "Mon CDD se termine, ai-je droit au chômage ?": "efd403a0b0e1"
   },
   "allocations": {
    "corps": "866b6e725801",
@@ -1660,7 +1671,8 @@
    "On me renvoie pendant ma période d'essai, quels sont mes droits ?": "20c0a9da714c",
    "La prime de Noël ou le 13e mois est-il obligatoire ?": "eb773e4c6b12",
    "Puis-je refuser les heures supplémentaires ?": "43c852be41fa",
-   "Combien touche-t-on quand on est licencié, selon l'ancienneté ?": "984694bda758"
+   "Combien touche-t-on quand on est licencié, selon l'ancienneté ?": "984694bda758",
+   "Je suis en période d'essai et je veux partir, comment faire ?": "85c09862267a"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -1768,7 +1780,8 @@
    "Puis-je me faire opérer dans un autre pays et être remboursé ?": "1d8692051e0d",
    "J'ai reçu une facture après l'hôpital, est-ce normal ?": "95ed3a107e85",
    "La CNS refuse de me rembourser, comment contester ?": "e1efed0974d7",
-   "Puis-je choisir ou changer de caisse de maladie ?": "593c4277ee71"
+   "Puis-je choisir ou changer de caisse de maladie ?": "593c4277ee71",
+   "Combien de temps la CNS met-elle à me rembourser ?": "96f34a16476b"
   },
   "banque": {
    "corps": "018bb76126ed",
@@ -1782,7 +1795,8 @@
    "Un compte bancaire étranger peut-il servir à recevoir le salaire ?": "9dcd06daf95c",
    "La banque ferme mon compte ou me le refuse, que faire ?": "17c3d6671063",
    "Mon compte est à découvert, que peut faire la banque ?": "f43ba6508513",
-   "Je veux changer de banque, est-ce compliqué ?": "d50b8fd52b9a"
+   "Je veux changer de banque, est-ce compliqué ?": "d50b8fd52b9a",
+   "J'ai perdu ma carte bancaire, ou on me l'a volée, que faire ?": "11d011c34040"
   },
   "transport": {
    "corps": "ac618b6fa728",
@@ -1877,7 +1891,8 @@
    "Quel nom de famille donner à notre bébé ?": "094c9ffe1946",
    "Comment reconnaître mon enfant si nous ne sommes pas mariés ?": "a31535507083",
    "Puis-je allaiter ou tirer mon lait pendant le travail ?": "5cadfbde4afb",
-   "Puis-je travailler pendant mon congé parental ?": "132656de6063"
+   "Puis-je travailler pendant mon congé parental ?": "132656de6063",
+   "Mon bébé vient de naître, quelles démarches ?": "1a4ff8f6bd5b"
   },
   "pension": {
    "corps": "49c619c98413",
@@ -2295,7 +2310,8 @@
    "Un compte bancaire étranger peut-il servir à recevoir le salaire ?": "9dcd06daf95c",
    "La banque ferme mon compte ou me le refuse, que faire ?": "17c3d6671063",
    "Mon compte est à découvert, que peut faire la banque ?": "f43ba6508513",
-   "Je veux changer de banque, est-ce compliqué ?": "d50b8fd52b9a"
+   "Je veux changer de banque, est-ce compliqué ?": "d50b8fd52b9a",
+   "J'ai perdu ma carte bancaire, ou on me l'a volée, que faire ?": "11d011c34040"
   },
   "recherche_logement": {
    "corps": "65df36f09ffb",
@@ -2370,7 +2386,8 @@
    "On me renvoie pendant ma période d'essai, quels sont mes droits ?": "20c0a9da714c",
    "La prime de Noël ou le 13e mois est-il obligatoire ?": "eb773e4c6b12",
    "Puis-je refuser les heures supplémentaires ?": "43c852be41fa",
-   "Combien touche-t-on quand on est licencié, selon l'ancienneté ?": "984694bda758"
+   "Combien touche-t-on quand on est licencié, selon l'ancienneté ?": "984694bda758",
+   "Je suis en période d'essai et je veux partir, comment faire ?": "85c09862267a"
   },
   "chomage": {
    "corps": "4db5e95c91fe",
@@ -2386,7 +2403,8 @@
    "Au chômage, puis-je partir en vacances ?": "94215472161a",
    "Je tombe malade pendant mon chômage, que faire ?": "31c96c3ea75e",
    "Mon entreprise met tout le monde au chômage partiel, combien vais-je toucher ?": "52dce9c122de",
-   "Au chômage, puis-je refuser un emploi proposé par l'ADEM ?": "a4607a785227"
+   "Au chômage, puis-je refuser un emploi proposé par l'ADEM ?": "a4607a785227",
+   "Mon CDD se termine, ai-je droit au chômage ?": "efd403a0b0e1"
   },
   "sante_pratique": {
    "corps": "9c3e15276e63",
@@ -2591,7 +2609,8 @@
    "Quel nom de famille donner à notre bébé ?": "094c9ffe1946",
    "Comment reconnaître mon enfant si nous ne sommes pas mariés ?": "a31535507083",
    "Puis-je allaiter ou tirer mon lait pendant le travail ?": "5cadfbde4afb",
-   "Puis-je travailler pendant mon congé parental ?": "132656de6063"
+   "Puis-je travailler pendant mon congé parental ?": "132656de6063",
+   "Mon bébé vient de naître, quelles démarches ?": "1a4ff8f6bd5b"
   },
   "choisir_commune": {
    "corps": "681b8f746416",
@@ -2757,7 +2776,8 @@
    "Puis-je me faire opérer dans un autre pays et être remboursé ?": "1d8692051e0d",
    "J'ai reçu une facture après l'hôpital, est-ce normal ?": "95ed3a107e85",
    "La CNS refuse de me rembourser, comment contester ?": "e1efed0974d7",
-   "Puis-je choisir ou changer de caisse de maladie ?": "593c4277ee71"
+   "Puis-je choisir ou changer de caisse de maladie ?": "593c4277ee71",
+   "Combien de temps la CNS met-elle à me rembourser ?": "96f34a16476b"
   },
   "achat": {
    "corps": "64be16e8e6a0",

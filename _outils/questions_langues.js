@@ -8,6 +8,8 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "how do I get a tax number": "arrivee", "when will the CNS pay me back": "assurance_sante",
+    "register a birth": "conge_parental", "resign during probation": "contrat_travail", "lost my bank card": "banque",
     "school for an autistic child": "ecole",
     "my father has dementia": "handicap", "the plumber charged me too much": "reclamation", "give money to my son": "deces",
     "pension if I only worked 5 years here": "pension", "I live in Trier and work in Luxembourg which taxes": "frontalier", "can I drive with my American licence": "permis", "open a small business": "independant",
@@ -96,6 +98,8 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "quanto tempo demora a receber o reembolso da CNS": "assurance_sante", "como pedir a pensão": "pension",
+    "registar o nascimento do bebé": "conge_parental", "demitir-me no período experimental": "contrat_travail", "perdi o cartão do banco": "banque",
     "escola para criança autista": "ecole",
     "o meu pai tem Alzheimer": "handicap", "o canalizador cobrou-me demais": "reclamation", "dar dinheiro ao meu filho": "deces",
     "reforma trabalhei em Portugal e no Luxemburgo": "pension", "posso conduzir com a carta brasileira": "permis", "seguro de saúde para a minha mulher": "assurance_sante",
@@ -185,6 +189,8 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "Wie kündige ich meine Wohnung": "demenager", "Was kostet ein Kindergartenplatz": "garde",
+    "Geburt anmelden": "conge_parental", "in der Probezeit kündigen": "contrat_travail", "Bankkarte verloren": "banque",
     "Schule für autistisches Kind": "ecole",
     "mein Vater hat Demenz": "handicap", "Handwerkerrechnung zu hoch": "reclamation", "meinem Sohn Geld geben": "deces",
     "ich wohne in Trier wo zahle ich Steuern": "frontalier", "Rente ab wann": "pension",
@@ -274,6 +280,8 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "mia moglie è incinta": "conge_parental",
+    "dichiarare la nascita": "conge_parental", "dimettersi in periodo di prova": "contrat_travail", "ho perso il bancomat": "banque",
     "scuola per bambino autistico": "ecole",
     "mio padre ha l'Alzheimer": "handicap", "l'idraulico mi ha fatto pagare troppo": "reclamation", "dare soldi a mio figlio": "deces",
     "pensione ho lavorato in Italia e in Lussemburgo": "pension", "aprire una piccola impresa": "independant",
@@ -363,6 +371,8 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "mi mujer está embarazada": "conge_parental",
+    "registrar el nacimiento": "conge_parental", "dejar el trabajo en periodo de prueba": "contrat_travail", "he perdido la tarjeta del banco": "banque",
     "escuela para niño autista": "ecole",
     "mi padre tiene Alzheimer": "handicap", "el fontanero me ha cobrado demasiado": "reclamation", "dar dinero a mi hijo": "deces",
     "jubilación trabajé en España y en Luxemburgo": "pension", "abrir un negocio pequeño": "independant",

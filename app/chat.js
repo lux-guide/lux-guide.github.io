@@ -123,6 +123,12 @@ window.CHAT = (function () {
   // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
+    [/^(j ai besoin d un|il me faut un|quel|faut il un) visa (pour|de) travail(ler)?( au( luxembourg)?)?$/, "je ne suis pas europeen comment obtenir un titre de sejour"],
+    [/^je suis (marocaine?|tunisienne?|tunisien|algerienne?|algerien|senegalaise?|camerounaise?|bresilienne?|bresilien|indienne?|indien|turque?|turc) (et )?j ai (trouve )?un (travail|emploi|contrat|job).{0,20}$/, "je ne suis pas europeen comment obtenir un titre de sejour"],
+    [/^la cns ne m a (toujours )?(pas|rien) (encore )?rembourse$/, "combien de temps la cns met elle a me rembourser"],
+    [/^(mon |le )?permis( de conduire)? (expire|arrive a expiration|se termine|n est plus valable)( bientot| en \d{4})?$/, "mon permis est perime comment le renouveler"],
+    [/^(devenir|etre|me mettre) independant (a cote|en plus) (de |d )(mon |un )?(travail|emploi|job)$/, "activite independante en plus d un emploi salarie"],
+    [/^(mon )?controle technique (est )?(perime|depasse|expire)( amende)?$/, "tous les combien faut il passer le controle technique"],
     [/^(mon|ma) (fils|fille|enfant) est (autiste|handicapee?)$/, "mon enfant a un handicap quelle aide financiere"],
     [/^(ma |mon )?(mere|pere|mari|femme|grand mere|grand pere|maman|papa) (perd la (memoire|tete)|a (alzheimer|la maladie d alzheimer)|oublie tout)$/, "ma mere ou mon pere perd la memoire"],
     [/^(les )?aboiements?\b.*|^(le )?chien (du|de mon|de ma|des) (voisine?s?|voisins) aboie.*/, "mon voisin fait du bruit la nuit"],
