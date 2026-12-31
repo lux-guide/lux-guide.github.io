@@ -179,7 +179,7 @@ function tete(o) {
     '<link rel="preload" href="../assets/polices/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>\n' +
     '<link rel="preload" href="../assets/polices/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>\n' +
     '<link rel="stylesheet" href="../' + v("app/styles.css") + '">\n<link rel="stylesheet" href="../' + v("app/entete.css") + '">\n' +
-    '<link rel="stylesheet" href="../fiches/page.css?v=12">\n' + (o.css ? '<link rel="stylesheet" href="' + o.css + '">\n' : "") +
+    '<link rel="stylesheet" href="../fiches/page.css?v=13">\n' + (o.css ? '<link rel="stylesheet" href="' + o.css + '">\n' : "") +
     '<script type="application/ld+json">' + JSON.stringify(o.ld).replace(/</g, "\\u003c") + "</script>\n" +
     '<script src="../' + v("app/mesure.js") + '" defer></script>\n</head>\n<body>\n\n' +
     (o.la ? enteteTrad(o.la, o.langues) : '<header class="top" id="entete" data-racine="../"></header>\n<script src="../' + v("app/entete.js") + '"></script>\n\n');
@@ -1364,9 +1364,13 @@ function dateDe(url) { var m = ancien.match(new RegExp("<loc>" + url.replace(/[.
 // « question ? » et « prix : 12 » ne se coupent jamais avant le signe : sur un téléphone, il tombait
 // seul au début de la ligne suivante. En français seulement, et dans le texte seulement.
 function insecables(f, s) {
-  if (!/\.html$/.test(f) || LANGUES.indexOf(f.split("/")[0]) >= 0) return s;
+  if (!/\.html$/.test(f)) return s;
+  var francais = LANGUES.indexOf(f.split("/")[0]) < 0;
   return s.split(/(<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<textarea[\s\S]*?<\/textarea>|<pre[\s\S]*?<\/pre>|<title>[\s\S]*?<\/title>|<[^>]+>)/).map(function (x) {
-    return x[0] === "<" ? x : x.replace(/« /g, "«\u00a0").replace(/ (?=[:;?!»])/g, "\u00a0");
+    if (x[0] === "<") return x;
+    // « 25 % » ne se coupe pas en fin de ligne, dans aucune langue.
+    x = x.replace(/(\d) (?=[%€])/g, "$1\u00a0");
+    return francais ? x.replace(/« /g, "«\u00a0").replace(/ (?=[:;?!»])/g, "\u00a0") : x;
   }).join("");
 }
 function ecrire(f, s) {

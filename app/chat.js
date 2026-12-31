@@ -123,6 +123,55 @@ window.CHAT = (function () {
   // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
+    [/^(mon|ma) (fils|fille|enfant) est (autiste|handicapee?)$/, "mon enfant a un handicap quelle aide financiere"],
+    [/^(ma |mon )?(mere|pere|mari|femme|grand mere|grand pere|maman|papa) (perd la (memoire|tete)|a (alzheimer|la maladie d alzheimer)|oublie tout)$/, "ma mere ou mon pere perd la memoire"],
+    [/^(les )?aboiements?\b.*|^(le )?chien (du|de mon|de ma|des) (voisine?s?|voisins) aboie.*/, "mon voisin fait du bruit la nuit"],
+    [/^.{0,60}\brecuperer (mes|ses|les) cotisations?\b.{0,40}$|^remboursement (de |des )?(mes )?cotisations.{0,30}$/, "recuperer mes cotisations de retraite avant 65 ans"],
+    [/^(transferer|toucher|recevoir|verser) (ma|sa) (pension|retraite) (a l |vers l )etranger$/, "toucher ma pension luxembourgeoise a l etranger"],
+    [/^mon enfant (a un handicap|est handicape|est autiste) quelle ecole$|^(quelle )?ecole (pour|d) (un |une |les )?(enfants? |eleves? )?(autistes?|handicapee?s?|dyslexiques?|hyperactifs?)$/, "mon enfant est handicape ou autiste dans quelle ecole ira t il"],
+    [/^je (suis nouve(au|lle)|viens d arriver|debarque)( au| au luxembourg| ici| dans le pays)?$/, "dans quel ordre faire les demarches en arrivant"],
+    [/^ou (habiter|vivre|se loger|louer|acheter) (avec un |pour un |a )?(petit budget|pas cher|moins cher)\b.*$/, "dans quelles communes le logement est il moins cher"],
+    [/^(quelle|meilleure|une bonne) commune (pour|avec) (une |les |des |ma )?(famille|enfant)s?$/, "sur quels criteres choisir sa commune"],
+    // Un entretien pour être engagé, ou un rendez-vous à l'ADEM : rien à voir avec un licenciement.
+    [/^.{0,30}\bentretien d embauche$/, "quel cv faire"],
+    [/^(l )?adem (me |m a )convoque.{0,40}$|^convocation.{0,20}\badem$/, "rendez vous adem obligations"],
+    [/^.{0,20}\bconvo(cation|quee?)\b.{0,20}\b(entretien|rh|patron|employeur|direction)$|^.{0,12}\b(patron|employeur|rh|chef) (me |m a )convoquee?\b.{0,40}$/, "je suis convoque a un entretien prealable"],
+    [/\bacomptes? (d |sur l |sur les )?impots?\b/g, "avances impot demandent"],
+    [/\bbus (de l ecole|du lycee)\b/g, "bus scolaire"],
+    [/\baccrochage\b/g, "accident de voiture"],
+    [/\b(fait mal|blessee?|tombee?|accident) (en allant|en venant|sur le chemin|en rentrant)\b.*/g, "accident du travail ou de trajet"],
+    [/\b(ma |mon )?(voiture|auto) (ne |n )?(demarre|marche|roule) (plus|pas)\b/g, "voiture en panne"],
+    [/\b(test|examen) de (langue )?luxembourgeois\b/g, "reussir l examen de langue sproochentest"],
+    [/\bnom de famille des deux parents\b|\bprenom du bebe nom\b/g, "quel nom de famille donner a notre bebe"],
+    [/\bdeclarer la naissance\b.*/g, "mon enfant nait au luxembourg ou et quand le declarer"],
+    [/\bma copine (americaine|bresilienne|marocaine|anglaise|indienne|turque|russe|chinoise|canadienne)\b|\bmon copain (americain|bresilien|marocain|anglais|indien|turc|russe|chinois|canadien)\b/g, "mon partenaire n est pas europeen et nous ne sommes pas maries"],
+    [/\b(mari|femme) (me quitte|m a quittee?|veut (me quitter|divorcer))\b/g, "comment divorcer"],
+    [/\b(mon|ma|mes) locataires? (ne |n )?(paie|paient|a|ont|refuse|doit|est)\b.*\b(retard|loyers?|pas|plus|paye|payer)\b.*/g, "mon locataire ne paie plus que faire"],
+    [/\b(amener|emmener|ramener|demenager?|venir|viens|arrive)\b.*\b(mon|mes|un) (chats?|chiens?|animal|animaux)\b.*/g, function (m) { return /hors|maroc|turquie|ukraine|bresil|angleterre|royaume|serbie|bosnie|usa|etats/.test(m) ? "mon chien ou mon chat vient d un pays hors de l union europeenne" : /vacances|bus|train|tram|restaurant/.test(m) ? m : "j arrive d un pays de l union avec mon chien ou mon chat"; }],
+    [/^(mon |le )?contrat commence\b.*\bpas (encore )?(de |trouve )(logement|appartement)\b.*/g, "ou se loger les premieres semaines en arrivant"],
+    [/^formation (payee|gratuite|financee)\b.*|\bchanger de metier\b.*\bformation\b.*/g, "conge pour suivre une formation"],
+    [/\b(mon|ma|notre|mes) (fils|fille|enfants?|petit|petite|gamin|gamine) (a|ont) (casse|cassee?|abime|raye|brise)\b.*/g, "mon enfant a casse quelque chose dois je payer"],
+    [/\b(mon |la |le |ma )?(voisin|voisine) (a|m a) (casse|abime|raye|brise|endommage|detruit)\b.*/g, "mon voisin a abime quelque chose chez moi qui paie"],
+    [/\brefuse (un|une|l) (emploi|travail|poste|offre)\b.*\b(chomage|adem|indemnites?)\b.*/g, "au chomage refuser un emploi propose par l adem"],
+    [/\b(mari|femme|conjointe?) est frontaliere? et moi resident\w*\b.*|\b(mari|femme|conjointe?) ne travaille pas\b.*\b(secu|securite sociale|assurance|assuree?|couverte?|cns)\b.*/g, function (m) { return /classe|impot/.test(m) ? "quand passe t on en classe d impot 2 apres un mariage" : "conjoint ne travaille pas assurance maladie avec moi"; }],
+    [/\benfant (doit etre |va etre |est |se fait )(opere|operee|hospitalise|hospitalisee|operer)\b.*/g, "mon enfant est malade puis je rester a la maison"],
+    [/\bj arrive (en|le|au) .*\bpar (quoi|ou) (je )?commence[rz]?\b/g, "dans quel ordre faire les demarches en arrivant"],
+    [/\b(qui garde|chez qui vont|avec qui restent) (les|mes|nos) enfants\b/g, "garde des enfants separation"],
+    [/\bp ?r (gratuits?|prix|tarif|ou)\b|\b(ou sont les )p ?r\b/g, "garer ma voiture sans payer cher parking relais"],
+    [/\b(vendre|vends) (ma|une) voiture( a un particulier)?\b/g, "comment vendre ma voiture"],
+    [/\b(combien coute|prix) (un |le |chez le )?dentiste\b/g, "soins chez le dentiste rembourses"],
+    [/\b(quand|comment) (prevenir|dire a|annoncer a) (mon |ma )?(employeur|patronne?|chef|cheffe)( que)?( je suis)? enceinte\b|\bgrossesse quand prevenir\b.*/g, "je suis enceinte que dois je faire"],
+    [/\bnotaire (combien|prix|cout)\b.*|\bfrais de notaire\b/g, "frais s ajoutent au prix d achat honoraires du notaire"],
+    [/\b(deuxieme|second|2e|2eme) (emploi|travail|boulot|job|salaire)\b.*\b(impots?|taxe|retien\w*|taux)\b.*|\b(impots?|retien\w*|taux)\b.*\b(deuxieme|second|2e|2eme) (emploi|travail|boulot|job|salaire)\b.*/g, "deuxieme emploi combien impot sur ce salaire"],
+    [/\b(allergique|asthmatique|epileptique|diabetique|allergie|asthme|diabete|epilepsie)\b.*\b(ecole|creche|cantine|maison relais|instituteur|institutrice)\b.*/g, "enfant maladie ecole s en occuper pai"],
+    [/\b(pere|mere|papa|maman|frere|soeur|fils|fille|mari|femme|grand pere|grand mere) (est |vient de )?(mort|morte|mourir|decede|decedee|deceder)\b.*\bcombien de jours\b.*/g, "combien de jours de conge pour un deces"],
+    [/\b(pacse|pacser|pacs)\b.*\bjours? de conges?\b/g, "combien de jours de conge pour un mariage partenariat"],
+    [/\bpasser a temps partiel\b.*/g, "demander a passer a temps partiel"],
+    [/\b(vieux |vieille )?(frigo|refrigerateur|lave linge|congelateur)\b/g, "frigo appareil electrique"],
+    [/\bmedecin (de garde |ouvert )?(le |au )?(1er|premier) janvier\b|\bmedecin de garde\b/g, "medecin voir le soir ou le dimanche"],
+    [/\bpharmacie (de garde |ouverte )?(le |au )?(1er|premier) janvier\b/g, "pharmacie ouverte la nuit"],
+    [/\bj habite (au )?(luxembourg )?(et|mais) je travaille (en|dans un pays) (allemagne|france|belgique|voisin)\b|\bje travaille en (allemagne|france|belgique) (et|mais) j habite\b/g, "j habite au luxembourg mais je travaille dans un pays voisin"],
+    [/\bpeindre (les murs|mon appart\w*|mon logement|ma chambre)\b/g, "repeindre changer la couleur pendant le bail"],
     [/\bapprenne(nt)? a lire\b/g, "apprendre a lire"],
     [/\b(enlever|deduire|deduise|retirer|avancer) (la |ma |une )?prime\b.*\b(voiture|auto)( electrique)?\b/g, "avancer la prime pour une voiture electrique concessionnaire"],
     [/\bavancer (l argent|le prix|la somme)( \w+)? .*\b(pompe a chaleur|isolation|travaux|fenetres)\b/g, "aide pour isoler ma maison"],
@@ -237,7 +286,9 @@ window.CHAT = (function () {
     if (!termes.length) return null;
     I.faq.forEach(function (d) {
       // Une question courte et proche passe devant une longue qui contient tout.
-      var titre = racines(d.o.q), mienne = titre.concat(racines(d.o.mots || "")), communs = titre.filter(function (r) { return termes.indexOf(r) !== -1; }).length;
+      // Les racines d'une question du guide ne changent pas : calculees une fois, pas a chaque question posee.
+      if (!d.titre) { d.titre = racines(d.o.q); d.mienne = d.titre.concat(racines(d.o.mots || "")); }
+      var titre = d.titre, mienne = d.mienne, communs = titre.filter(function (r) { return termes.indexOf(r) !== -1; }).length;
       var s = couverture(d.p, termes, I, true) + .12 * (titre.length ? communs / titre.length : 0);
       if (s > bestScore && termes.some(function (t) { return mienne.indexOf(t) !== -1; })) { bestScore = s; best = d.o; }
     });

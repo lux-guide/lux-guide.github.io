@@ -54,7 +54,8 @@
    "Comment saisir la commission des loyers ?": "1f425fffc9ec",
    "Je veux quitter une colocation, comment faire ?": "9c1c1551bca9",
    "Mes charges ont beaucoup augmenté, puis-je les contester ?": "8732785ff446",
-   "Le bail est au nom de mon ex, qui est parti, puis-je rester ?": "b4d34ddb59dc"
+   "Le bail est au nom de mon ex, qui est parti, puis-je rester ?": "b4d34ddb59dc",
+   "Qui paie la taxe des poubelles, le locataire ou le propriétaire ?": "133d4a015a32"
   },
   "chomage": {
    "corps": "4db5e95c91fe",
@@ -69,7 +70,8 @@
    "J'ai perdu mon emploi, vais-je perdre mon titre de séjour ?": "f86fcde14c5a",
    "Au chômage, puis-je partir en vacances ?": "94215472161a",
    "Je tombe malade pendant mon chômage, que faire ?": "31c96c3ea75e",
-   "Mon entreprise met tout le monde au chômage partiel, combien vais-je toucher ?": "52dce9c122de"
+   "Mon entreprise met tout le monde au chômage partiel, combien vais-je toucher ?": "52dce9c122de",
+   "Au chômage, puis-je refuser un emploi proposé par l'ADEM ?": "a4607a785227"
   },
   "allocations": {
    "corps": "866b6e725801",
@@ -78,7 +80,8 @@
    "Mon enfant a 18 ans, les allocations continuent-elles ?": "46516eb2f0ae",
    "Je suis frontalier, quel pays paie les allocations familiales ?": "5a631be9143a",
    "En garde alternée, quel parent touche les allocations familiales ?": "772ae39c7f43",
-   "Existe-t-il une aide pour les fournitures scolaires ?": "d4f34e2cc686"
+   "Existe-t-il une aide pour les fournitures scolaires ?": "d4f34e2cc686",
+   "Je n'ai pas reçu mes allocations familiales, que faire ?": "12f202e03990"
   },
   "garde": {
    "corps": "f689bb139d06",
@@ -156,7 +159,9 @@
    "Je travaille pour une institution européenne, dans quelle école va mon enfant ?": "70a6185c934d",
    "Les cours de musique ou de danse sont-ils gratuits pour les enfants ?": "7cdea1d7ef86",
    "Mon enfant a du mal à l'école, qui peut l'aider ?": "ae9d900dab74",
-   "Mon enfant va-t-il apprendre à lire en français ou en allemand ?": "87a5fc9541f2"
+   "Mon enfant va-t-il apprendre à lire en français ou en allemand ?": "87a5fc9541f2",
+   "Mon enfant a une maladie, comment l'école peut-elle s'en occuper ?": "eed8888c5a24",
+   "Mon enfant est handicapé ou autiste, dans quelle école ira-t-il ?": "475a54f4b04c"
   },
   "impots_classes": {
    "corps": "b7128ff7443e",
@@ -168,7 +173,8 @@
    "Qui relève de la classe 1a ?": "ea66ed73e088",
    "Comment l'impôt est-il prélevé quand on est deux à travailler ?": "3fd2f44393e1",
    "Existe-t-il une classe d'impôt 1b ?": "f0448478719d",
-   "Quelle différence entre classe 1 et classe 2 ?": "767dbcca697b"
+   "Quelle différence entre classe 1 et classe 2 ?": "767dbcca697b",
+   "J'ai un deuxième emploi, combien d'impôt sur ce salaire ?": "8312ebefbb81"
   },
   "nationalite": {
    "corps": "a863b0f46ea7",
@@ -190,7 +196,8 @@
    "Mon chef me crie dessus ou m'humilie, est-ce du harcèlement ?": "1e65e0dd593d",
    "J'ai reçu un avertissement au travail, que faire ?": "21886ec140d8",
    "Mon patron peut-il me filmer ou me surveiller au travail ?": "9262e12cbc13",
-   "Comment aller au tribunal contre mon employeur ?": "e12cb9bfd8e7"
+   "Comment aller au tribunal contre mon employeur ?": "e12cb9bfd8e7",
+   "Je suis convoqué à un entretien préalable, que faire ?": "c6cc00ad5cda"
   },
   "titre_sejour": {
    "corps": "a9d4ecab39a8",
@@ -288,7 +295,10 @@
    "Mon train est en retard, puis-je être remboursé ?": "a83e35601526",
    "Le train est-il gratuit depuis Thionville, Arlon ou Trèves ?": "7f14023f1799",
    "Mon vélo électrique doit-il avoir une plaque ou une assurance ?": "f3ff6fc1e0ba",
-   "Y a-t-il des bus la nuit pour rentrer ?": "00ad38b8b8b4"
+   "Y a-t-il des bus la nuit pour rentrer ?": "00ad38b8b8b4",
+   "J'ai oublié un objet dans le bus, que faire ?": "e19c2582a71f",
+   "Combien coûte le parking près de la gare de Luxembourg ?": "e2ec230c0ebb",
+   "Le bus scolaire est-il gratuit ?": "3140c0d04100"
   },
   "permis": {
    "corps": "3964c9b3c54c",
@@ -379,7 +389,8 @@
    "J'ai travaillé en France puis au Luxembourg, est-ce que mes années françaises comptent ?": "887309b0dc68",
    "Je vis au Luxembourg avec une pension française, belge ou allemande : où payer l'impôt ?": "ee9c4007276f",
    "Où voir mon relevé de carrière pour la pension ?": "a6243143db7d",
-   "Je vis à l'étranger avec une pension luxembourgeoise, dois-je envoyer un certificat de vie ?": "7dcbca42aa0b"
+   "Je vis à l'étranger avec une pension luxembourgeoise, dois-je envoyer un certificat de vie ?": "7dcbca42aa0b",
+   "Puis-je récupérer mes cotisations de retraite avant 65 ans ?": "9a3716c0d1b8"
   },
   "sante_pratique": {
    "corps": "9c3e15276e63",
@@ -422,7 +433,8 @@
    "Quand vais-je recevoir mon remboursement d'impôt ?": "f762d15a4a6b",
    "Faut-il payer un impôt sur les intérêts de mon épargne ?": "c168592a19c0",
    "Je ne peux pas payer mes impôts d'un coup, que faire ?": "0f5e526f15c2",
-   "Je vends mes affaires sur Vinted ou Facebook, dois-je payer un impôt ?": "362ba09090b7"
+   "Je vends mes affaires sur Vinted ou Facebook, dois-je payer un impôt ?": "362ba09090b7",
+   "Les impôts me demandent des avances, pourquoi ?": "f608b3262a8c"
   },
   "deductions": {
    "corps": "9fb149ce3cf6",
@@ -551,7 +563,8 @@
    "Qui garde le logement en cas de divorce ?": "2e63e51a2dbe",
    "Comment divorcer au Luxembourg ?": "d84c752498ea",
    "Mon ex veut déménager avec les enfants, en a-t-il le droit ?": "5c2df03b51d1",
-   "Comment se calcule la pension alimentaire pour un enfant ?": "94d224c8f5fb"
+   "Comment se calcule la pension alimentaire pour un enfant ?": "94d224c8f5fb",
+   "Qui a la garde des enfants après une séparation ?": "a88e601eb3b6"
   },
   "deces": {
    "corps": "6e55d8ac6096",
@@ -563,7 +576,8 @@
    "Une donation, combien ça coûte et qui s'en occupe ?": "f0ebe9d35389",
    "Combien coûte une donation de sa maison à ses enfants ?": "61a2a7243fa6",
    "Mon conjoint est décédé, ai-je droit à une pension ?": "9b5a1a7bb5cd",
-   "Puis-je refuser un héritage, par exemple s'il y a des dettes ?": "28b692fcb6c8"
+   "Puis-je refuser un héritage, par exemple s'il y a des dettes ?": "28b692fcb6c8",
+   "Puis-je donner de l'argent à mon enfant sans passer chez le notaire ?": "c53a96e9711e"
   },
   "handicap": {
    "corps": "b4e74b802751",
@@ -573,7 +587,8 @@
    "Comment demander l'assurance dépendance ?": "59f9c651a17d",
    "Mon enfant a un handicap, quelle aide financière ?": "2e638d16d300",
    "Comment mettre un parent sous tutelle ?": "6c61489c5357",
-   "Je suis adulte et handicapé, à quelles aides ai-je droit ?": "c51da52fe9cd"
+   "Je suis adulte et handicapé, à quelles aides ai-je droit ?": "c51da52fe9cd",
+   "Ma mère ou mon père perd la mémoire, vers qui me tourner ?": "f8efcd271a01"
   },
   "langues": {
    "corps": "6ca2027f382b",
@@ -607,7 +622,8 @@
    "J'ai reçu une convocation au tribunal, que faire ?": "bd5e6fbd1d49",
    "J'ai changé d'avis, le magasin doit-il me rembourser ?": "55b229c48cc0",
    "Comment porter plainte à la police ?": "de1f5f874858",
-   "Ma voiture d'occasion a un défaut, le garage doit-il réparer ?": "9dbd96c3fcf8"
+   "Ma voiture d'occasion a un défaut, le garage doit-il réparer ?": "9dbd96c3fcf8",
+   "Un artisan me facture trop cher, que faire ?": "ab4970893fa7"
   },
   "assurance_habitation": {
    "corps": "911fb5251bc3",
@@ -615,7 +631,9 @@
    "On m'a volé mon vélo ou mon téléphone, que faire ?": "f70047f4b893",
    "À quel moment souscrire l'assurance habitation ?": "9f800933b8eb",
    "Comment comparer deux contrats d'assurance ?": "296175d87db6",
-   "On a cambriolé mon logement, que faire ?": "21fe86568566"
+   "On a cambriolé mon logement, que faire ?": "21fe86568566",
+   "Mon enfant a cassé quelque chose, dois-je payer ?": "fe280420a7d3",
+   "Mon voisin a abîmé quelque chose chez moi, qui paie ?": "b716793c9d94"
   },
   "assurance_auto": {
    "corps": "74af756afb39",
@@ -678,7 +696,8 @@
    "Combien coûte la taxe sur les chiens ?": "2803e3b10731",
    "Un chien a mordu quelqu'un, que faire ?": "dced21dbb482",
    "Mon chien peut-il prendre le bus, le tram ou le train ?": "e11127c71fa8",
-   "Je veux adopter un chien, par où commencer ?": "4582e4845c1b"
+   "Je veux adopter un chien, par où commencer ?": "4582e4845c1b",
+   "J'arrive d'un pays de l'Union avec mon chien ou mon chat, que faut-il ?": "022aa98b65ed"
   },
   "dechets": {
    "corps": "07744034348e",
@@ -804,7 +823,8 @@
    "Comment saisir la commission des loyers ?": "1f425fffc9ec",
    "Je veux quitter une colocation, comment faire ?": "9c1c1551bca9",
    "Mes charges ont beaucoup augmenté, puis-je les contester ?": "8732785ff446",
-   "Le bail est au nom de mon ex, qui est parti, puis-je rester ?": "b4d34ddb59dc"
+   "Le bail est au nom de mon ex, qui est parti, puis-je rester ?": "b4d34ddb59dc",
+   "Qui paie la taxe des poubelles, le locataire ou le propriétaire ?": "133d4a015a32"
   },
   "chomage": {
    "corps": "4db5e95c91fe",
@@ -819,7 +839,8 @@
    "J'ai perdu mon emploi, vais-je perdre mon titre de séjour ?": "f86fcde14c5a",
    "Au chômage, puis-je partir en vacances ?": "94215472161a",
    "Je tombe malade pendant mon chômage, que faire ?": "31c96c3ea75e",
-   "Mon entreprise met tout le monde au chômage partiel, combien vais-je toucher ?": "52dce9c122de"
+   "Mon entreprise met tout le monde au chômage partiel, combien vais-je toucher ?": "52dce9c122de",
+   "Au chômage, puis-je refuser un emploi proposé par l'ADEM ?": "a4607a785227"
   },
   "allocations": {
    "corps": "866b6e725801",
@@ -828,7 +849,8 @@
    "Mon enfant a 18 ans, les allocations continuent-elles ?": "46516eb2f0ae",
    "Je suis frontalier, quel pays paie les allocations familiales ?": "5a631be9143a",
    "En garde alternée, quel parent touche les allocations familiales ?": "772ae39c7f43",
-   "Existe-t-il une aide pour les fournitures scolaires ?": "d4f34e2cc686"
+   "Existe-t-il une aide pour les fournitures scolaires ?": "d4f34e2cc686",
+   "Je n'ai pas reçu mes allocations familiales, que faire ?": "12f202e03990"
   },
   "garde": {
    "corps": "f689bb139d06",
@@ -906,7 +928,9 @@
    "Je travaille pour une institution européenne, dans quelle école va mon enfant ?": "70a6185c934d",
    "Les cours de musique ou de danse sont-ils gratuits pour les enfants ?": "7cdea1d7ef86",
    "Mon enfant a du mal à l'école, qui peut l'aider ?": "ae9d900dab74",
-   "Mon enfant va-t-il apprendre à lire en français ou en allemand ?": "87a5fc9541f2"
+   "Mon enfant va-t-il apprendre à lire en français ou en allemand ?": "87a5fc9541f2",
+   "Mon enfant a une maladie, comment l'école peut-elle s'en occuper ?": "eed8888c5a24",
+   "Mon enfant est handicapé ou autiste, dans quelle école ira-t-il ?": "475a54f4b04c"
   },
   "impots_classes": {
    "corps": "b7128ff7443e",
@@ -918,7 +942,8 @@
    "Qui relève de la classe 1a ?": "ea66ed73e088",
    "Comment l'impôt est-il prélevé quand on est deux à travailler ?": "3fd2f44393e1",
    "Existe-t-il une classe d'impôt 1b ?": "f0448478719d",
-   "Quelle différence entre classe 1 et classe 2 ?": "767dbcca697b"
+   "Quelle différence entre classe 1 et classe 2 ?": "767dbcca697b",
+   "J'ai un deuxième emploi, combien d'impôt sur ce salaire ?": "8312ebefbb81"
   },
   "nationalite": {
    "corps": "a863b0f46ea7",
@@ -940,7 +965,8 @@
    "Mon chef me crie dessus ou m'humilie, est-ce du harcèlement ?": "1e65e0dd593d",
    "J'ai reçu un avertissement au travail, que faire ?": "21886ec140d8",
    "Mon patron peut-il me filmer ou me surveiller au travail ?": "9262e12cbc13",
-   "Comment aller au tribunal contre mon employeur ?": "e12cb9bfd8e7"
+   "Comment aller au tribunal contre mon employeur ?": "e12cb9bfd8e7",
+   "Je suis convoqué à un entretien préalable, que faire ?": "c6cc00ad5cda"
   },
   "maladie": {
    "corps": "d1f9901755e6",
@@ -1019,7 +1045,10 @@
    "Comment aller à l'aéroport ?": "b1a13ec7a0cf",
    "Mon train est en retard, puis-je être remboursé ?": "a83e35601526",
    "Mon vélo électrique doit-il avoir une plaque ou une assurance ?": "f3ff6fc1e0ba",
-   "Y a-t-il des bus la nuit pour rentrer ?": "00ad38b8b8b4"
+   "Y a-t-il des bus la nuit pour rentrer ?": "00ad38b8b8b4",
+   "J'ai oublié un objet dans le bus, que faire ?": "e19c2582a71f",
+   "Combien coûte le parking près de la gare de Luxembourg ?": "e2ec230c0ebb",
+   "Le bus scolaire est-il gratuit ?": "3140c0d04100"
   },
   "permis": {
    "corps": "3964c9b3c54c",
@@ -1110,7 +1139,8 @@
    "J'ai travaillé en France puis au Luxembourg, est-ce que mes années françaises comptent ?": "887309b0dc68",
    "Où voir mon relevé de carrière pour la pension ?": "a6243143db7d",
    "Puis-je toucher ma pension luxembourgeoise à l'étranger ?": "4ee62ec3932c",
-   "Je vis à l'étranger avec une pension luxembourgeoise, dois-je envoyer un certificat de vie ?": "7dcbca42aa0b"
+   "Je vis à l'étranger avec une pension luxembourgeoise, dois-je envoyer un certificat de vie ?": "7dcbca42aa0b",
+   "Puis-je récupérer mes cotisations de retraite avant 65 ans ?": "9a3716c0d1b8"
   },
   "sante_pratique": {
    "corps": "9c3e15276e63",
@@ -1153,7 +1183,8 @@
    "Quand vais-je recevoir mon remboursement d'impôt ?": "f762d15a4a6b",
    "Faut-il payer un impôt sur les intérêts de mon épargne ?": "c168592a19c0",
    "Je ne peux pas payer mes impôts d'un coup, que faire ?": "0f5e526f15c2",
-   "Je vends mes affaires sur Vinted ou Facebook, dois-je payer un impôt ?": "362ba09090b7"
+   "Je vends mes affaires sur Vinted ou Facebook, dois-je payer un impôt ?": "362ba09090b7",
+   "Les impôts me demandent des avances, pourquoi ?": "f608b3262a8c"
   },
   "deductions": {
    "corps": "9fb149ce3cf6",
@@ -1282,7 +1313,8 @@
    "Qui garde le logement en cas de divorce ?": "2e63e51a2dbe",
    "Comment divorcer au Luxembourg ?": "d84c752498ea",
    "Mon ex veut déménager avec les enfants, en a-t-il le droit ?": "5c2df03b51d1",
-   "Comment se calcule la pension alimentaire pour un enfant ?": "94d224c8f5fb"
+   "Comment se calcule la pension alimentaire pour un enfant ?": "94d224c8f5fb",
+   "Qui a la garde des enfants après une séparation ?": "a88e601eb3b6"
   },
   "deces": {
    "corps": "6e55d8ac6096",
@@ -1294,7 +1326,8 @@
    "Une donation, combien ça coûte et qui s'en occupe ?": "f0ebe9d35389",
    "Combien coûte une donation de sa maison à ses enfants ?": "61a2a7243fa6",
    "Mon conjoint est décédé, ai-je droit à une pension ?": "9b5a1a7bb5cd",
-   "Puis-je refuser un héritage, par exemple s'il y a des dettes ?": "28b692fcb6c8"
+   "Puis-je refuser un héritage, par exemple s'il y a des dettes ?": "28b692fcb6c8",
+   "Puis-je donner de l'argent à mon enfant sans passer chez le notaire ?": "c53a96e9711e"
   },
   "handicap": {
    "corps": "b4e74b802751",
@@ -1304,7 +1337,8 @@
    "Comment demander l'assurance dépendance ?": "59f9c651a17d",
    "Mon enfant a un handicap, quelle aide financière ?": "2e638d16d300",
    "Comment mettre un parent sous tutelle ?": "6c61489c5357",
-   "Je suis adulte et handicapé, à quelles aides ai-je droit ?": "c51da52fe9cd"
+   "Je suis adulte et handicapé, à quelles aides ai-je droit ?": "c51da52fe9cd",
+   "Ma mère ou mon père perd la mémoire, vers qui me tourner ?": "f8efcd271a01"
   },
   "langues": {
    "corps": "6ca2027f382b",
@@ -1338,7 +1372,8 @@
    "J'ai reçu une convocation au tribunal, que faire ?": "bd5e6fbd1d49",
    "J'ai changé d'avis, le magasin doit-il me rembourser ?": "55b229c48cc0",
    "Comment porter plainte à la police ?": "de1f5f874858",
-   "Ma voiture d'occasion a un défaut, le garage doit-il réparer ?": "9dbd96c3fcf8"
+   "Ma voiture d'occasion a un défaut, le garage doit-il réparer ?": "9dbd96c3fcf8",
+   "Un artisan me facture trop cher, que faire ?": "ab4970893fa7"
   },
   "assurance_habitation": {
    "corps": "911fb5251bc3",
@@ -1346,7 +1381,9 @@
    "On m'a volé mon vélo ou mon téléphone, que faire ?": "f70047f4b893",
    "À quel moment souscrire l'assurance habitation ?": "9f800933b8eb",
    "Comment comparer deux contrats d'assurance ?": "296175d87db6",
-   "On a cambriolé mon logement, que faire ?": "21fe86568566"
+   "On a cambriolé mon logement, que faire ?": "21fe86568566",
+   "Mon enfant a cassé quelque chose, dois-je payer ?": "fe280420a7d3",
+   "Mon voisin a abîmé quelque chose chez moi, qui paie ?": "b716793c9d94"
   },
   "assurance_auto": {
    "corps": "74af756afb39",
@@ -1409,7 +1446,8 @@
    "Combien coûte la taxe sur les chiens ?": "2803e3b10731",
    "Un chien a mordu quelqu'un, que faire ?": "dced21dbb482",
    "Mon chien peut-il prendre le bus, le tram ou le train ?": "e11127c71fa8",
-   "Je veux adopter un chien, par où commencer ?": "4582e4845c1b"
+   "Je veux adopter un chien, par où commencer ?": "4582e4845c1b",
+   "J'arrive d'un pays de l'Union avec mon chien ou mon chat, que faut-il ?": "022aa98b65ed"
   },
   "dechets": {
    "corps": "07744034348e",
@@ -1535,7 +1573,8 @@
    "Comment saisir la commission des loyers ?": "1f425fffc9ec",
    "Je veux quitter une colocation, comment faire ?": "9c1c1551bca9",
    "Mes charges ont beaucoup augmenté, puis-je les contester ?": "8732785ff446",
-   "Le bail est au nom de mon ex, qui est parti, puis-je rester ?": "b4d34ddb59dc"
+   "Le bail est au nom de mon ex, qui est parti, puis-je rester ?": "b4d34ddb59dc",
+   "Qui paie la taxe des poubelles, le locataire ou le propriétaire ?": "133d4a015a32"
   },
   "chomage": {
    "corps": "4db5e95c91fe",
@@ -1550,7 +1589,8 @@
    "J'ai perdu mon emploi, vais-je perdre mon titre de séjour ?": "f86fcde14c5a",
    "Au chômage, puis-je partir en vacances ?": "94215472161a",
    "Je tombe malade pendant mon chômage, que faire ?": "31c96c3ea75e",
-   "Mon entreprise met tout le monde au chômage partiel, combien vais-je toucher ?": "52dce9c122de"
+   "Mon entreprise met tout le monde au chômage partiel, combien vais-je toucher ?": "52dce9c122de",
+   "Au chômage, puis-je refuser un emploi proposé par l'ADEM ?": "a4607a785227"
   },
   "allocations": {
    "corps": "866b6e725801",
@@ -1559,7 +1599,8 @@
    "Mon enfant a 18 ans, les allocations continuent-elles ?": "46516eb2f0ae",
    "Je suis frontalier, quel pays paie les allocations familiales ?": "5a631be9143a",
    "En garde alternée, quel parent touche les allocations familiales ?": "772ae39c7f43",
-   "Existe-t-il une aide pour les fournitures scolaires ?": "d4f34e2cc686"
+   "Existe-t-il une aide pour les fournitures scolaires ?": "d4f34e2cc686",
+   "Je n'ai pas reçu mes allocations familiales, que faire ?": "12f202e03990"
   },
   "garde": {
    "corps": "f689bb139d06",
@@ -1637,7 +1678,9 @@
    "Je travaille pour une institution européenne, dans quelle école va mon enfant ?": "70a6185c934d",
    "Les cours de musique ou de danse sont-ils gratuits pour les enfants ?": "7cdea1d7ef86",
    "Mon enfant a du mal à l'école, qui peut l'aider ?": "ae9d900dab74",
-   "Mon enfant va-t-il apprendre à lire en français ou en allemand ?": "87a5fc9541f2"
+   "Mon enfant va-t-il apprendre à lire en français ou en allemand ?": "87a5fc9541f2",
+   "Mon enfant a une maladie, comment l'école peut-elle s'en occuper ?": "eed8888c5a24",
+   "Mon enfant est handicapé ou autiste, dans quelle école ira-t-il ?": "475a54f4b04c"
   },
   "impots_classes": {
    "corps": "b7128ff7443e",
@@ -1649,7 +1692,8 @@
    "Qui relève de la classe 1a ?": "ea66ed73e088",
    "Comment l'impôt est-il prélevé quand on est deux à travailler ?": "3fd2f44393e1",
    "Existe-t-il une classe d'impôt 1b ?": "f0448478719d",
-   "Quelle différence entre classe 1 et classe 2 ?": "767dbcca697b"
+   "Quelle différence entre classe 1 et classe 2 ?": "767dbcca697b",
+   "J'ai un deuxième emploi, combien d'impôt sur ce salaire ?": "8312ebefbb81"
   },
   "nationalite": {
    "corps": "a863b0f46ea7",
@@ -1671,7 +1715,8 @@
    "Mon chef me crie dessus ou m'humilie, est-ce du harcèlement ?": "1e65e0dd593d",
    "J'ai reçu un avertissement au travail, que faire ?": "21886ec140d8",
    "Mon patron peut-il me filmer ou me surveiller au travail ?": "9262e12cbc13",
-   "Comment aller au tribunal contre mon employeur ?": "e12cb9bfd8e7"
+   "Comment aller au tribunal contre mon employeur ?": "e12cb9bfd8e7",
+   "Je suis convoqué à un entretien préalable, que faire ?": "c6cc00ad5cda"
   },
   "maladie": {
    "corps": "d1f9901755e6",
@@ -1750,7 +1795,10 @@
    "Mon train est en retard, puis-je être remboursé ?": "a83e35601526",
    "Le train est-il gratuit depuis Thionville, Arlon ou Trèves ?": "7f14023f1799",
    "Mon vélo électrique doit-il avoir une plaque ou une assurance ?": "f3ff6fc1e0ba",
-   "Y a-t-il des bus la nuit pour rentrer ?": "00ad38b8b8b4"
+   "Y a-t-il des bus la nuit pour rentrer ?": "00ad38b8b8b4",
+   "J'ai oublié un objet dans le bus, que faire ?": "e19c2582a71f",
+   "Combien coûte le parking près de la gare de Luxembourg ?": "e2ec230c0ebb",
+   "Le bus scolaire est-il gratuit ?": "3140c0d04100"
   },
   "permis": {
    "corps": "3964c9b3c54c",
@@ -1841,7 +1889,8 @@
    "J'ai travaillé en France puis au Luxembourg, est-ce que mes années françaises comptent ?": "887309b0dc68",
    "Je vis au Luxembourg avec une pension française, belge ou allemande : où payer l'impôt ?": "ee9c4007276f",
    "Où voir mon relevé de carrière pour la pension ?": "a6243143db7d",
-   "Je vis à l'étranger avec une pension luxembourgeoise, dois-je envoyer un certificat de vie ?": "7dcbca42aa0b"
+   "Je vis à l'étranger avec une pension luxembourgeoise, dois-je envoyer un certificat de vie ?": "7dcbca42aa0b",
+   "Puis-je récupérer mes cotisations de retraite avant 65 ans ?": "9a3716c0d1b8"
   },
   "sante_pratique": {
    "corps": "9c3e15276e63",
@@ -1884,7 +1933,8 @@
    "Quand vais-je recevoir mon remboursement d'impôt ?": "f762d15a4a6b",
    "Faut-il payer un impôt sur les intérêts de mon épargne ?": "c168592a19c0",
    "Je ne peux pas payer mes impôts d'un coup, que faire ?": "0f5e526f15c2",
-   "Je vends mes affaires sur Vinted ou Facebook, dois-je payer un impôt ?": "362ba09090b7"
+   "Je vends mes affaires sur Vinted ou Facebook, dois-je payer un impôt ?": "362ba09090b7",
+   "Les impôts me demandent des avances, pourquoi ?": "f608b3262a8c"
   },
   "deductions": {
    "corps": "9fb149ce3cf6",
@@ -2013,7 +2063,8 @@
    "Qui garde le logement en cas de divorce ?": "2e63e51a2dbe",
    "Comment divorcer au Luxembourg ?": "d84c752498ea",
    "Mon ex veut déménager avec les enfants, en a-t-il le droit ?": "5c2df03b51d1",
-   "Comment se calcule la pension alimentaire pour un enfant ?": "94d224c8f5fb"
+   "Comment se calcule la pension alimentaire pour un enfant ?": "94d224c8f5fb",
+   "Qui a la garde des enfants après une séparation ?": "a88e601eb3b6"
   },
   "deces": {
    "corps": "6e55d8ac6096",
@@ -2025,7 +2076,8 @@
    "Une donation, combien ça coûte et qui s'en occupe ?": "f0ebe9d35389",
    "Combien coûte une donation de sa maison à ses enfants ?": "61a2a7243fa6",
    "Mon conjoint est décédé, ai-je droit à une pension ?": "9b5a1a7bb5cd",
-   "Puis-je refuser un héritage, par exemple s'il y a des dettes ?": "28b692fcb6c8"
+   "Puis-je refuser un héritage, par exemple s'il y a des dettes ?": "28b692fcb6c8",
+   "Puis-je donner de l'argent à mon enfant sans passer chez le notaire ?": "c53a96e9711e"
   },
   "handicap": {
    "corps": "b4e74b802751",
@@ -2035,7 +2087,8 @@
    "Comment demander l'assurance dépendance ?": "59f9c651a17d",
    "Mon enfant a un handicap, quelle aide financière ?": "2e638d16d300",
    "Comment mettre un parent sous tutelle ?": "6c61489c5357",
-   "Je suis adulte et handicapé, à quelles aides ai-je droit ?": "c51da52fe9cd"
+   "Je suis adulte et handicapé, à quelles aides ai-je droit ?": "c51da52fe9cd",
+   "Ma mère ou mon père perd la mémoire, vers qui me tourner ?": "f8efcd271a01"
   },
   "langues": {
    "corps": "6ca2027f382b",
@@ -2069,7 +2122,8 @@
    "J'ai reçu une convocation au tribunal, que faire ?": "bd5e6fbd1d49",
    "J'ai changé d'avis, le magasin doit-il me rembourser ?": "55b229c48cc0",
    "Comment porter plainte à la police ?": "de1f5f874858",
-   "Ma voiture d'occasion a un défaut, le garage doit-il réparer ?": "9dbd96c3fcf8"
+   "Ma voiture d'occasion a un défaut, le garage doit-il réparer ?": "9dbd96c3fcf8",
+   "Un artisan me facture trop cher, que faire ?": "ab4970893fa7"
   },
   "assurance_habitation": {
    "corps": "911fb5251bc3",
@@ -2077,7 +2131,9 @@
    "On m'a volé mon vélo ou mon téléphone, que faire ?": "f70047f4b893",
    "À quel moment souscrire l'assurance habitation ?": "9f800933b8eb",
    "Comment comparer deux contrats d'assurance ?": "296175d87db6",
-   "On a cambriolé mon logement, que faire ?": "21fe86568566"
+   "On a cambriolé mon logement, que faire ?": "21fe86568566",
+   "Mon enfant a cassé quelque chose, dois-je payer ?": "fe280420a7d3",
+   "Mon voisin a abîmé quelque chose chez moi, qui paie ?": "b716793c9d94"
   },
   "assurance_auto": {
    "corps": "74af756afb39",
@@ -2140,7 +2196,8 @@
    "Combien coûte la taxe sur les chiens ?": "2803e3b10731",
    "Un chien a mordu quelqu'un, que faire ?": "dced21dbb482",
    "Mon chien peut-il prendre le bus, le tram ou le train ?": "e11127c71fa8",
-   "Je veux adopter un chien, par où commencer ?": "4582e4845c1b"
+   "Je veux adopter un chien, par où commencer ?": "4582e4845c1b",
+   "J'arrive d'un pays de l'Union avec mon chien ou mon chat, que faut-il ?": "022aa98b65ed"
   },
   "dechets": {
    "corps": "07744034348e",
@@ -2265,7 +2322,8 @@
    "Comment saisir la commission des loyers ?": "1f425fffc9ec",
    "Je veux quitter une colocation, comment faire ?": "9c1c1551bca9",
    "Mes charges ont beaucoup augmenté, puis-je les contester ?": "8732785ff446",
-   "Le bail est au nom de mon ex, qui est parti, puis-je rester ?": "b4d34ddb59dc"
+   "Le bail est au nom de mon ex, qui est parti, puis-je rester ?": "b4d34ddb59dc",
+   "Qui paie la taxe des poubelles, le locataire ou le propriétaire ?": "133d4a015a32"
   },
   "contrat_travail": {
    "corps": "da455144cbe4",
@@ -2327,7 +2385,8 @@
    "J'ai perdu mon emploi, vais-je perdre mon titre de séjour ?": "f86fcde14c5a",
    "Au chômage, puis-je partir en vacances ?": "94215472161a",
    "Je tombe malade pendant mon chômage, que faire ?": "31c96c3ea75e",
-   "Mon entreprise met tout le monde au chômage partiel, combien vais-je toucher ?": "52dce9c122de"
+   "Mon entreprise met tout le monde au chômage partiel, combien vais-je toucher ?": "52dce9c122de",
+   "Au chômage, puis-je refuser un emploi proposé par l'ADEM ?": "a4607a785227"
   },
   "sante_pratique": {
    "corps": "9c3e15276e63",
@@ -2376,7 +2435,9 @@
    "Je travaille pour une institution européenne, dans quelle école va mon enfant ?": "70a6185c934d",
    "Les cours de musique ou de danse sont-ils gratuits pour les enfants ?": "7cdea1d7ef86",
    "Mon enfant a du mal à l'école, qui peut l'aider ?": "ae9d900dab74",
-   "Mon enfant va-t-il apprendre à lire en français ou en allemand ?": "87a5fc9541f2"
+   "Mon enfant va-t-il apprendre à lire en français ou en allemand ?": "87a5fc9541f2",
+   "Mon enfant a une maladie, comment l'école peut-elle s'en occuper ?": "eed8888c5a24",
+   "Mon enfant est handicapé ou autiste, dans quelle école ira-t-il ?": "475a54f4b04c"
   },
   "impots_classes": {
    "corps": "b7128ff7443e",
@@ -2388,7 +2449,8 @@
    "Qui relève de la classe 1a ?": "ea66ed73e088",
    "Comment l'impôt est-il prélevé quand on est deux à travailler ?": "3fd2f44393e1",
    "Existe-t-il une classe d'impôt 1b ?": "f0448478719d",
-   "Quelle différence entre classe 1 et classe 2 ?": "767dbcca697b"
+   "Quelle différence entre classe 1 et classe 2 ?": "767dbcca697b",
+   "J'ai un deuxième emploi, combien d'impôt sur ce salaire ?": "8312ebefbb81"
   },
   "vehicule": {
    "corps": "f6cb06fe922b",
@@ -2430,7 +2492,8 @@
    "Mon enfant a 18 ans, les allocations continuent-elles ?": "46516eb2f0ae",
    "Je suis frontalier, quel pays paie les allocations familiales ?": "5a631be9143a",
    "En garde alternée, quel parent touche les allocations familiales ?": "772ae39c7f43",
-   "Existe-t-il une aide pour les fournitures scolaires ?": "d4f34e2cc686"
+   "Existe-t-il une aide pour les fournitures scolaires ?": "d4f34e2cc686",
+   "Je n'ai pas reçu mes allocations familiales, que faire ?": "12f202e03990"
   },
   "violences": {
    "corps": "c91e3299a1fd",
@@ -2545,7 +2608,8 @@
    "Quand vais-je recevoir mon remboursement d'impôt ?": "f762d15a4a6b",
    "Faut-il payer un impôt sur les intérêts de mon épargne ?": "c168592a19c0",
    "Je ne peux pas payer mes impôts d'un coup, que faire ?": "0f5e526f15c2",
-   "Je vends mes affaires sur Vinted ou Facebook, dois-je payer un impôt ?": "362ba09090b7"
+   "Je vends mes affaires sur Vinted ou Facebook, dois-je payer un impôt ?": "362ba09090b7",
+   "Les impôts me demandent des avances, pourquoi ?": "f608b3262a8c"
   },
   "nationalite": {
    "corps": "a863b0f46ea7",
@@ -2566,7 +2630,10 @@
    "Mon train est en retard, puis-je être remboursé ?": "a83e35601526",
    "Le train est-il gratuit depuis Thionville, Arlon ou Trèves ?": "7f14023f1799",
    "Mon vélo électrique doit-il avoir une plaque ou une assurance ?": "f3ff6fc1e0ba",
-   "Y a-t-il des bus la nuit pour rentrer ?": "00ad38b8b8b4"
+   "Y a-t-il des bus la nuit pour rentrer ?": "00ad38b8b8b4",
+   "J'ai oublié un objet dans le bus, que faire ?": "e19c2582a71f",
+   "Combien coûte le parking près de la gare de Luxembourg ?": "e2ec230c0ebb",
+   "Le bus scolaire est-il gratuit ?": "3140c0d04100"
   },
   "pension": {
    "corps": "49c619c98413",
@@ -2578,7 +2645,8 @@
    "J'ai travaillé en France puis au Luxembourg, est-ce que mes années françaises comptent ?": "887309b0dc68",
    "Je vis au Luxembourg avec une pension française, belge ou allemande : où payer l'impôt ?": "ee9c4007276f",
    "Où voir mon relevé de carrière pour la pension ?": "a6243143db7d",
-   "Je vis à l'étranger avec une pension luxembourgeoise, dois-je envoyer un certificat de vie ?": "7dcbca42aa0b"
+   "Je vis à l'étranger avec une pension luxembourgeoise, dois-je envoyer un certificat de vie ?": "7dcbca42aa0b",
+   "Puis-je récupérer mes cotisations de retraite avant 65 ans ?": "9a3716c0d1b8"
   },
   "deductions": {
    "corps": "9fb149ce3cf6",
@@ -2613,7 +2681,8 @@
    "Mon chef me crie dessus ou m'humilie, est-ce du harcèlement ?": "1e65e0dd593d",
    "J'ai reçu un avertissement au travail, que faire ?": "21886ec140d8",
    "Mon patron peut-il me filmer ou me surveiller au travail ?": "9262e12cbc13",
-   "Comment aller au tribunal contre mon employeur ?": "e12cb9bfd8e7"
+   "Comment aller au tribunal contre mon employeur ?": "e12cb9bfd8e7",
+   "Je suis convoqué à un entretien préalable, que faire ?": "c6cc00ad5cda"
   },
   "probleme_logement": {
    "corps": "9cabe761e72c",
@@ -2768,7 +2837,8 @@
    "Qui garde le logement en cas de divorce ?": "2e63e51a2dbe",
    "Comment divorcer au Luxembourg ?": "d84c752498ea",
    "Mon ex veut déménager avec les enfants, en a-t-il le droit ?": "5c2df03b51d1",
-   "Comment se calcule la pension alimentaire pour un enfant ?": "94d224c8f5fb"
+   "Comment se calcule la pension alimentaire pour un enfant ?": "94d224c8f5fb",
+   "Qui a la garde des enfants après une séparation ?": "a88e601eb3b6"
   },
   "deces": {
    "corps": "6e55d8ac6096",
@@ -2780,7 +2850,8 @@
    "Une donation, combien ça coûte et qui s'en occupe ?": "f0ebe9d35389",
    "Combien coûte une donation de sa maison à ses enfants ?": "61a2a7243fa6",
    "Mon conjoint est décédé, ai-je droit à une pension ?": "9b5a1a7bb5cd",
-   "Puis-je refuser un héritage, par exemple s'il y a des dettes ?": "28b692fcb6c8"
+   "Puis-je refuser un héritage, par exemple s'il y a des dettes ?": "28b692fcb6c8",
+   "Puis-je donner de l'argent à mon enfant sans passer chez le notaire ?": "c53a96e9711e"
   },
   "handicap": {
    "corps": "b4e74b802751",
@@ -2790,7 +2861,8 @@
    "Comment demander l'assurance dépendance ?": "59f9c651a17d",
    "Mon enfant a un handicap, quelle aide financière ?": "2e638d16d300",
    "Comment mettre un parent sous tutelle ?": "6c61489c5357",
-   "Je suis adulte et handicapé, à quelles aides ai-je droit ?": "c51da52fe9cd"
+   "Je suis adulte et handicapé, à quelles aides ai-je droit ?": "c51da52fe9cd",
+   "Ma mère ou mon père perd la mémoire, vers qui me tourner ?": "f8efcd271a01"
   },
   "langues": {
    "corps": "6ca2027f382b",
@@ -2824,7 +2896,8 @@
    "J'ai reçu une convocation au tribunal, que faire ?": "bd5e6fbd1d49",
    "J'ai changé d'avis, le magasin doit-il me rembourser ?": "55b229c48cc0",
    "Comment porter plainte à la police ?": "de1f5f874858",
-   "Ma voiture d'occasion a un défaut, le garage doit-il réparer ?": "9dbd96c3fcf8"
+   "Ma voiture d'occasion a un défaut, le garage doit-il réparer ?": "9dbd96c3fcf8",
+   "Un artisan me facture trop cher, que faire ?": "ab4970893fa7"
   },
   "assurance_habitation": {
    "corps": "911fb5251bc3",
@@ -2832,7 +2905,9 @@
    "On m'a volé mon vélo ou mon téléphone, que faire ?": "f70047f4b893",
    "À quel moment souscrire l'assurance habitation ?": "9f800933b8eb",
    "Comment comparer deux contrats d'assurance ?": "296175d87db6",
-   "On a cambriolé mon logement, que faire ?": "21fe86568566"
+   "On a cambriolé mon logement, que faire ?": "21fe86568566",
+   "Mon enfant a cassé quelque chose, dois-je payer ?": "fe280420a7d3",
+   "Mon voisin a abîmé quelque chose chez moi, qui paie ?": "b716793c9d94"
   },
   "assurance_auto": {
    "corps": "74af756afb39",
@@ -2895,7 +2970,8 @@
    "Combien coûte la taxe sur les chiens ?": "2803e3b10731",
    "Un chien a mordu quelqu'un, que faire ?": "dced21dbb482",
    "Mon chien peut-il prendre le bus, le tram ou le train ?": "e11127c71fa8",
-   "Je veux adopter un chien, par où commencer ?": "4582e4845c1b"
+   "Je veux adopter un chien, par où commencer ?": "4582e4845c1b",
+   "J'arrive d'un pays de l'Union avec mon chien ou mon chat, que faut-il ?": "022aa98b65ed"
   },
   "dechets": {
    "corps": "07744034348e",

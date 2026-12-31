@@ -8,6 +8,15 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "school for an autistic child": "ecole",
+    "my father has dementia": "handicap", "the plumber charged me too much": "reclamation", "give money to my son": "deces",
+    "pension if I only worked 5 years here": "pension", "I live in Trier and work in Luxembourg which taxes": "frontalier", "can I drive with my American licence": "permis", "open a small business": "independant",
+    "my husband is leaving me": "separation", "my wife is leaving me": "separation", "which town is good for families": "choisir_commune", "I got hurt on my way to work": "probleme_travail", "my parents want to move in with me": "couple", "I had a small crash in a car park": "assurance_auto", "my car won't start": "assurance_auto", "how do I become a citizen": "nationalite",
+    "what are tax advances": "declaration_impot", "my boss called me to a meeting with HR": "probleme_travail", "school bus": "transport",
+    "can I bring my cat": "animaux", "how much does a dentist cost": "assurance_sante",
+    "my son broke a window at school": "assurance_habitation", "my neighbour broke my fence who pays": "assurance_habitation", "I refused a job do I lose my unemployment benefit": "chomage",
+    "who gets the kids if we divorce": "separation", "parking at the train station price": "transport",
+    "my son has asthma what should the school know": "ecole", "I lost my bag on the bus": "transport", "my family allowance has not arrived": "allocations", "who pays for the bins tenant or landlord": "bail", "my boss changed my schedule overnight": "contrat_travail", "how do I bring my wife from india": "titre_sejour", "tax on a second job": "impots_classes",
     "will my son learn to read in french at school": "ecole", "is childcare getting cheaper in april 2027": "garde", "can the dealer deduct the electric car grant": "vehicule",
     "how much is a custom license plate": "vehicule", "can I change my health insurance fund": "assurance_sante",
     "second hand car warranty": "reclamation",
@@ -87,6 +96,15 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "escola para criança autista": "ecole",
+    "o meu pai tem Alzheimer": "handicap", "o canalizador cobrou-me demais": "reclamation", "dar dinheiro ao meu filho": "deces",
+    "reforma trabalhei em Portugal e no Luxemburgo": "pension", "posso conduzir com a carta brasileira": "permis", "seguro de saúde para a minha mulher": "assurance_sante",
+    "o meu marido vai deixar-me": "separation", "a minha mulher vai deixar-me": "separation", "que comuna é boa para famílias": "choisir_commune", "como obter a nacionalidade": "nationalite",
+    "porque tenho de pagar impostos adiantados": "declaration_impot", "o patrão convocou-me para uma reunião com os recursos humanos": "probleme_travail", "autocarro da escola": "transport",
+    "posso trazer o meu cão": "animaux", "quanto custa um dentista": "assurance_sante",
+    "o meu filho partiu um vidro na escola": "assurance_habitation", "o vizinho partiu a minha vedação quem paga": "assurance_habitation", "recusei um emprego perco o subsídio de desemprego": "chomage",
+    "quem fica com os filhos no divórcio": "separation", "estacionamento na estação preço": "transport",
+    "o meu filho é alérgico a quem digo na escola": "ecole", "perdi a mochila no autocarro": "transport", "o abono de família não chegou": "allocations", "apanhei uma multa de velocidade": "permis", "farmácia de serviço no dia 1 de janeiro": "sante_pratique", "imposto do segundo emprego": "impots_classes",
     "o meu filho pode aprender a ler em francês na escola": "ecole", "a creche vai ser mais barata em abril de 2027": "garde",
     "quero mudar de caixa de doença": "assurance_sante",
     "garantia carro usado": "reclamation",
@@ -167,6 +185,15 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "Schule für autistisches Kind": "ecole",
+    "mein Vater hat Demenz": "handicap", "Handwerkerrechnung zu hoch": "reclamation", "meinem Sohn Geld geben": "deces",
+    "ich wohne in Trier wo zahle ich Steuern": "frontalier", "Rente ab wann": "pension",
+    "mein Mann verlässt mich": "separation", "meine Frau verlässt mich": "separation", "welche Gemeinde ist gut für Familien": "choisir_commune",
+    "Steuervorauszahlung warum": "declaration_impot", "Vorladung zum Gespräch mit der Personalabteilung": "probleme_travail", "Schulbus": "transport",
+    "Katze mitbringen": "animaux",
+    "mein Sohn hat in der Schule eine Scheibe eingeschlagen": "assurance_habitation", "Nachbar hat meinen Zaun beschädigt wer zahlt": "assurance_habitation", "Job abgelehnt verliere ich mein Arbeitslosengeld": "chomage",
+    "Scheidung wer bekommt die Kinder": "separation", "Parken am Bahnhof Preis": "transport",
+    "mein Kind hat eine Allergie wer sagt es der Schule": "ecole", "Tasche im Bus vergessen": "transport", "Kindergeld nicht angekommen": "allocations", "Apotheke offen am 1. Januar": "sante_pratique", "Steuer auf den zweiten Job": "impots_classes",
     "kann mein Kind auf Französisch lesen lernen": "ecole", "wird die Krippe billiger": "garde",
     "Wunschkennzeichen Kosten": "vehicule", "Krankenkasse wechseln": "assurance_sante",
     "Garantie Gebrauchtwagen Händler": "reclamation",
@@ -247,6 +274,15 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "scuola per bambino autistico": "ecole",
+    "mio padre ha l'Alzheimer": "handicap", "l'idraulico mi ha fatto pagare troppo": "reclamation", "dare soldi a mio figlio": "deces",
+    "pensione ho lavorato in Italia e in Lussemburgo": "pension", "aprire una piccola impresa": "independant",
+    "mio marito mi lascia": "separation", "mia moglie mi lascia": "separation", "quale comune è adatto alle famiglie": "choisir_commune", "incidente andando al lavoro": "probleme_travail", "dove vivere spendendo poco": "choisir_commune",
+    "perché devo pagare un acconto sulle tasse": "declaration_impot", "il capo mi ha convocato per un colloquio con le risorse umane": "probleme_travail", "scuolabus": "transport",
+    "posso portare il gatto": "animaux",
+    "mio figlio ha rotto un vetro a scuola": "assurance_habitation", "il vicino ha rotto la mia recinzione chi paga": "assurance_habitation", "ho rifiutato un lavoro perdo la disoccupazione": "chomage",
+    "divorzio chi tiene i figli": "separation", "parcheggio stazione prezzo": "transport",
+    "mio figlio è allergico a scuola cosa faccio": "ecole", "ho perso la borsa sull'autobus": "transport", "assegni familiari non arrivati": "allocations", "tasse sul secondo lavoro": "impots_classes",
     "mio figlio può imparare a leggere in francese a scuola": "ecole", "il nido costerà meno ad aprile 2027": "garde",
     "ogni quanto la revisione dell'auto": "vehicule",
     "garanzia auto usata": "reclamation",
@@ -327,6 +363,15 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "escuela para niño autista": "ecole",
+    "mi padre tiene Alzheimer": "handicap", "el fontanero me ha cobrado demasiado": "reclamation", "dar dinero a mi hijo": "deces",
+    "jubilación trabajé en España y en Luxemburgo": "pension", "abrir un negocio pequeño": "independant",
+    "mi marido me deja": "separation", "mi mujer me deja": "separation", "qué municipio es bueno para familias": "choisir_commune",
+    "anticipos trimestrales de impuestos": "declaration_impot", "mi jefe me ha convocado a una reunión con recursos humanos": "probleme_travail", "autobús del colegio": "transport",
+    "puedo llevar a mi gato": "animaux",
+    "mi hijo ha roto un cristal en el colegio": "assurance_habitation", "el vecino ha roto mi valla quién paga": "assurance_habitation", "he rechazado un trabajo pierdo el paro": "chomage",
+    "divorcio quién se queda con los niños": "separation", "aparcar en la estación precio": "transport",
+    "mi hija es alérgica qué hago en la escuela": "ecole", "perdí el bolso en el autobús": "transport", "no me han pagado la prestación familiar": "allocations", "impuesto del segundo empleo": "impots_classes",
     "mi hijo puede aprender a leer en francés en la escuela": "ecole", "la guardería será más barata en abril de 2027": "garde",
     "cada cuánto la inspección del coche": "vehicule",
     "garantía coche de segunda mano": "reclamation", "no me funciona internet": "telecom",
