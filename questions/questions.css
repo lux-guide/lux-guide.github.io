@@ -5,19 +5,14 @@
 .qu-suite { margin-top: -4px; font-size: 15px; }
 .qu-page section > .hint { margin-top: 22px; }
 .qu-page .hint a { text-decoration: underline; text-underline-offset: 3px; }
-/* La barre est sous le nom du thème : le nombre exact reste écrit à côté, elle n'ajoute que la comparaison. */
-.qu-stats { width: 100%; margin: 18px 0; border-collapse: collapse; }
-.qu-stats th, .qu-stats td { padding: 9px 0; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; font-size: 16px; font-weight: 500; letter-spacing: normal; text-transform: none; background: none; }
-.qu-stats thead th { font-size: 14px; color: var(--text-2); }
-.qu-stats .num { padding-left: 18px; text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
-.qu-stats i { display: block; height: 6px; margin-top: 7px; border-radius: 0 4px 4px 0; background: var(--accent); }
 .qu-page details { margin: 12px 0 0; }
 .qu-page summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; color: var(--accent); font-weight: 550; }
-.qu-stats .num b { margin-right: 6px; }
 /* Les questions en plus sont repliées : la page reste courte, tout reste lisible par un moteur de recherche. */
 .qu-page .qu-plus { margin: 0; border-bottom: 1px solid var(--border); }
-.detail-texte.qu-page .qu-titre { margin: 30px 0 6px; font-size: 18px; }
-.detail-texte.qu-page .qu-titre + .qu-plus { border-top: 1px solid var(--border); }
+.detail-texte.qu-page h2 + .qu-plus { border-top: 1px solid var(--border); }
+.detail-texte.qu-page .qu-plus h3 { margin: 0; font: inherit; letter-spacing: normal; }
+.qu-page .qu-plus p { scroll-margin-top: 150px; }
+@media print { .qu-plus::details-content { content-visibility: visible; } }
 .qu-plus summary { padding: 8px 0; color: var(--text); }
 .qu-plus summary::before { content: "+"; flex: none; width: 24px; color: var(--accent); font-weight: 600; }
 .qu-plus[open] summary::before { content: "\2212"; }
@@ -28,3 +23,124 @@
 .qu-docs li { margin: 0; padding: 10px 0; border-top: 1px solid var(--border); }
 .qu-docs li a { display: inline-block; font-weight: 550; }
 .qu-docs li span { display: block; color: var(--text-2); font-size: 15px; }
+
+/* ============================================================
+   Tableaux de chiffres : un seul système, préfixe .st-
+   Une ligne = un nom, une barre fine dans SA colonne, le nombre exact
+   au bout. Un petit trait vertical sert de repère (l'année d'avant,
+   ou « autant d'inscrits que de postes »). Rien sous le nom.
+   ============================================================ */
+.st {
+  /* la barre : le bleu du site, adouci. Le nombre exact est à côté : elle n'a pas à crier. */
+  --st-mark: color-mix(in srgb, var(--accent) 58%, var(--surface));
+  --st-ref: var(--text);
+  --st-piste: 176px;   /* longueur de la barre la plus longue */
+  --st-nb: 3em;        /* largeur réservée au nombre au bout de la barre */
+  width: 100%; margin: 16px 0 22px; border-collapse: collapse;
+  border-top: 2px solid var(--text); border-bottom: 1px solid var(--border-fort);
+  font-size: 16px; line-height: 1.4;
+}
+.st caption {
+  caption-side: top; padding: 0 0 11px; text-align: left;
+  font-size: 13.5px; line-height: 1.5; color: var(--text-2);
+}
+.st :is(th, td) {
+  padding: 11px 0 11px 20px; border-bottom: 1px solid var(--border);
+  background: none; vertical-align: baseline; text-align: left;
+  font-size: inherit; font-weight: 400; letter-spacing: normal; text-transform: none; color: var(--text);
+}
+.st :is(th, td):first-child { padding-left: 0; }
+.st tbody tr:last-child > * { border-bottom: 0; }
+.st tbody tr:hover { background: none; }
+
+/* Intitulés de colonnes : petites capitales, discrètes */
+.st thead th {
+  padding-top: 9px; padding-bottom: 8px; vertical-align: bottom;
+  border-bottom: 1px solid var(--border-fort);
+  font-size: 11.5px; font-weight: 600; line-height: 1.35; letter-spacing: .06em; text-transform: uppercase; color: var(--muted);
+}
+
+/* Le nom de la ligne */
+.st tbody th[scope="row"] { font-weight: 500; text-wrap: pretty; overflow-wrap: break-word; }
+/* le lien reste en ligne : la barre s'aligne sur la première ligne du nom ; 3 px de marge intérieure = 28 px à toucher */
+.st tbody th a { padding: 3px 0; color: var(--text); text-decoration: none; }
+.st tbody th a::after { content: "\00a0\203A"; color: var(--accent); }
+.st tbody th a:hover, .st tbody th a:focus-visible { color: var(--accent); }
+
+/* Les nombres */
+.st .st-n, .st .st-v { width: 1%; text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.st :is(.st-n, .st-v) b { font-weight: 620; }
+.st td.st-n:not(:has(b)), .st .st-s { color: var(--text-2); }
+.st .st-s { display: inline-block; min-width: 3.1em; font-size: .92em; }
+.st .st-v b { display: inline-block; min-width: var(--st-nb); }
+
+.st-q { --st-nb: 1.4em; }
+.st-d { --st-nb: 1.9em; }
+
+/* La barre : 8 px, bout arrondi, départ droit. Le trait : le repère. */
+.st-b { position: relative; display: inline-block; width: var(--st-piste); height: 16px; margin-right: 12px; vertical-align: -2.5px; }
+.st-b::before {
+  content: ""; position: absolute; left: 0; top: 4px; height: 8px;
+  width: calc(var(--v) * 1%); min-width: 2px;
+  border-radius: 0 2px 2px 0; background: var(--st-mark);
+}
+.st-b[style*="--p"]::after {
+  content: ""; position: absolute; top: 0; bottom: 0; left: calc(var(--p) * 1% - 1px); width: 2px;
+  background: var(--st-ref);
+}
+
+/* La légende, dans le caption */
+.st-cle { display: inline-block; margin-right: 6px; vertical-align: -1px; }
+.st-cle-b { width: 22px; height: 8px; vertical-align: 0; border-radius: 0 2px 2px 0; background: var(--st-mark); }
+.st-cle-t { width: 2px; height: 14px; vertical-align: -3px; margin-left: 14px; background: var(--st-ref); }
+
+/* « en pénurie » : un losange et deux mots, en petites capitales */
+.st-tag {
+  display: inline-block; margin-left: 6px; white-space: nowrap;
+  font-size: 11px; font-weight: 650; letter-spacing: .06em; text-transform: uppercase; color: var(--warn);
+}
+.st-tag::before {
+  content: ""; display: inline-block; width: 6px; height: 6px; margin-right: 6px;
+  vertical-align: 1px; background: currentColor; transform: rotate(45deg);
+}
+
+/* Le rang, quand le tableau est un classement */
+.st-rang tbody { counter-reset: st var(--st-de, 0); }
+.st-rang tbody th[scope="row"] { position: relative; padding-left: 30px; counter-increment: st; }
+.st-rang tbody th[scope="row"]::before {
+  content: counter(st); position: absolute; left: 0; width: 20px; text-align: right;
+  font-size: 13px; line-height: 22.4px; font-weight: 500; font-variant-numeric: tabular-nums; color: var(--muted);
+}
+.st-rang thead th:first-child { padding-left: 30px; }
+
+/* Un titre de groupe à l'intérieur du tableau */
+.st .st-g th {
+  padding: 22px 0 7px; border-bottom: 1px solid var(--border-fort);
+  font-family: var(--serif); font-size: 20px; font-weight: 400; line-height: 1.2; color: var(--text);
+}
+.st tbody:first-of-type .st-g th { padding-top: 14px; }
+.st tbody:has(+ tbody) tr:last-child > * { border-bottom: 0; }
+
+/* Le calendrier : le mois d'abord, en serif */
+.st .st-mois { width: 1%; padding-right: 8px; white-space: nowrap; font-family: var(--serif); font-size: 20px; line-height: 1.1; }
+.st .st-note { width: 1%; white-space: nowrap; color: var(--text-2); font-size: .94em; }
+
+@media (max-width: 620px) {
+  .st { --st-piste: 56px; font-size: 15px; }
+  .st-b { margin-right: 8px; }
+  .st :is(th, td) { padding-left: 10px; }
+  .st thead th { font-size: 11px; letter-spacing: .03em; }
+  .st thead th.st-n, .st thead th.st-v { white-space: normal; }
+  /* Trop court pour deux repères : la barre seule, l'évolution est écrite à côté. */
+  .st-b::after, .st-cle-t, .st-cle-t + span { display: none; }
+  /* Trois nombres par ligne : la barre céderait la place au nom. */
+  .st-d .st-b, .st-d caption { display: none; }
+  .st .st-s { display: block; min-width: 0; }
+  .st-tag { display: block; margin: 2px 0 0; }
+  .st-rang tbody th[scope="row"], .st-rang thead th:first-child { padding-left: 0; }
+  .st-rang tbody th[scope="row"]::before { content: none; }
+  .st .st-mois { font-size: 18px; }
+  .st .st-note { width: 30%; white-space: normal; }
+}
+@media print { .st-b::before, .st-b::after, .st-cle, .st-tag::before { print-color-adjust: exact; -webkit-print-color-adjust: exact; } }
+@media (forced-colors: active) { .st-b::before, .st-cle-b { background: CanvasText; } .st-b[style*="--p"]::after, .st-cle-t { background: Highlight; } }

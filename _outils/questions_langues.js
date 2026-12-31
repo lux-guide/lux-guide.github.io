@@ -8,6 +8,37 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "will my son learn to read in french at school": "ecole", "is childcare getting cheaper in april 2027": "garde", "can the dealer deduct the electric car grant": "vehicule",
+    "how much is a custom license plate": "vehicule", "can I change my health insurance fund": "assurance_sante",
+    "second hand car warranty": "reclamation",
+    "shipping my furniture from the US": "emmenagement", "my wifi is down": "telecom", "flu vaccine": "sante_pratique", "where to get a flu shot": "sante_pratique",
+    "report a crime to the police": "reclamation", "adopt a dog from a shelter": "animaux", "sleep in a tent in the forest": "sorties",
+    "my passport expired": "papiers", "renew my passport": "papiers", "heating broken for a week": "probleme_logement", "no hot water in my flat": "probleme_logement", "driving with no car insurance": "assurance_auto", "sue my boss": "probleme_travail", "what do I put in the blue bin bag": "dechets",
+    "is my dog allowed on the bus": "animaux", "can my wife pick up my passport": "papiers", "money for school bags and books": "allocations", "construction noise at 6am": "probleme_logement",
+    "I lost my job what now": "chomage", "can my mother come and live with me": "couple", "my washing machine broke in the rental": "probleme_logement", "where can I leave old furniture": "dechets", "my boss does not pay overtime": "contrat_travail", "I got a speeding ticket": "permis", "can I sell things on my own website": "independant", "proof of life for my pension": "pension", "black spots of damp on the wall": "probleme_logement",
+    "social housing": "logement_abordable", "I need a cheap flat from the state": "logement_abordable", "they didn't collect my rubbish": "dechets", "do I have to pay a TV licence": "telecom", "we just got married what tax class": "couple", "summer camp for my kids": "garde",
+    "where do I throw away an old mattress": "dechets", "get rid of an old mattress": "dechets", "how do I change doctor": "sante_pratique", "I want to change my family doctor": "sante_pratique", "I want to work part time": "contrat_travail", "can I work on a student visa": "etudes", "can I rent my flat on airbnb": "achat", "I'm pregnant when do I tell my boss": "conge_parental", "my rent went up a lot": "bail", "I need a dentist": "assurance_sante",
+    "CNS won't reimburse me": "assurance_sante", "health insurance refused my claim": "assurance_sante", "I want to work as a childminder": "garde", "how much can I earn on top of my pension": "pension",
+    "heating is broken": "probleme_logement", "the heating does not work": "probleme_logement", "resident parking permit": "dechets", "I want to start a business": "independant",
+    "my son is sick and I have to work": "maladie", "my daughter is ill can I miss work": "maladie", "can I get money back from the doctor": "assurance_sante", "how do I get refunded for the doctor": "assurance_sante", "my contract ends next month": "contrat_travail", "cheap place to live near luxembourg city": "choisir_commune", "where is rent cheaper": "choisir_commune", "how many holidays do I have": "conges",
+    "I just moved here what do I do first": "arrivee", "just arrived in Luxembourg first steps": "arrivee", "what tax class am I": "impots_classes", "which tax class do I have": "impots_classes", "school for my 5 year old": "ecole", "when does my child start school": "ecole", "do I need to exchange my driving licence": "permis", "how to get the nationality": "nationalite", "how to become Luxembourgish": "nationalite", "how to register my car from Germany": "vehicule", "I need a doctor who speaks English": "sante_pratique", "I am pregnant what am I entitled to": "conge_parental", "my boss didn't pay me this month": "contrat_travail", "I haven't received my salary": "contrat_travail", "how to find a flat": "recherche_logement", "looking for an apartment to rent": "recherche_logement", "I want to quit my job": "contrat_travail", "am I allowed to work from home in France": "frontalier", "home office days cross-border": "frontalier", "how much does daycare cost": "garde", "my card was stolen": "papiers", "I lost my wallet": "papiers", "I am moving to another commune": "demenager",
+    "shared custody who gets child benefit": "allocations", "how much child maintenance": "separation", "cracks in my new house": "achat", "rats in the cellar": "probleme_logement", "wasp nest in the roof": "probleme_logement",
+    "child car seat until what age": "assurance_auto", "I rent out my parking space do I pay tax": "achat",
+    "cross-border worker child benefit which country": "allocations", "severance pay after 10 years": "contrat_travail", "is night work paid more": "contrat_travail", "camera at work is it legal": "probleme_travail", "how many holidays in my first year": "conges", "short-time work pay": "chomage",
+    "car broke down on the motorway": "assurance_auto", "I lost my driving licence": "permis", "can I return something to the shop": "reclamation",
+    "do I have to work on 1 May": "conges", "can my boss force me to do overtime": "contrat_travail", "my father had debts do I inherit them": "deces", "how far can I plant a hedge": "probleme_logement", "my dog bit someone": "animaux", "where to throw an old fridge": "dechets", "I got a bill from the hospital": "assurance_sante",
+    "work during parental leave": "conge_parental",
+    "my visa expires soon": "titre_sejour", "tap water safe to drink": "sante_pratique", "electricity bill too high": "probleme_logement", "help with homework": "ecole", "help to pay my rent": "bail",
+    "rubbish collection days": "dechets", "when is bin day": "dechets",
+    "neighbour's dog barks": "probleme_logement", "can I break my lease early": "demenager", "13th month salary": "contrat_travail",
+    "where can I meet people": "langues", "is public transport really free": "transport", "cheap place to live": "choisir_commune", "internet contract cancel": "telecom",
+    "where are my blood test results": "sante_pratique", "surgery in Germany reimbursed": "assurance_sante", "apprenticeship at 30": "emploi", "sick while unemployed": "chomage",
+    "my baby drank bleach": "sante_pratique", "my son is missing": "sante_pratique", "someone keeps calling me": "violences", "hearing aid price": "assurance_sante", "physiotherapist reimbursed": "assurance_sante",
+    "smell of gas": "sante_pratique", "my kitchen is on fire": "sante_pratique",
+    "fired during probation": "contrat_travail", "summoned to court": "reclamation", "buying a second hand car": "vehicule",
+    "lost my job residence permit": "chomage", "unemployed can I go on holiday": "chomage", "burglars broke into my house": "assurance_habitation", "someone hit me in the street": "violences",
+    "do I pay tax on Vinted sales": "declaration_impot", "my child travels abroad with grandparents": "papiers", "how long to keep payslips": "reclamation", "do I have to repaint when moving out": "probleme_logement",
+    "the lease is in my ex's name": "bail", "how much is a speeding ticket": "permis", "my sick leave is over but I'm still ill": "maladie", "water leak from my neighbour": "probleme_logement",
     "are shops open on 1 January": "sorties", "can I set off fireworks": "sorties", "I got sick during my holiday": "conges",
     "I can't pay my taxes": "declaration_impot", "my service charges doubled": "bail",
     "the commune refuses to register me": "arrivee", "free trial day before hiring": "contrat_travail", "is the ambulance refunded": "sante_pratique",
@@ -46,16 +77,47 @@ var ATTENDU = {
     "I need a template to resign": "lettres|contrat_travail", "How do I write to my landlord?": "lettres", "My landlord asks too much rent, is there a legal maximum?": "loyer", "What is the legal limit for my rent?": "loyer", "Which deadlines should I not miss?": "echeances", "How many days can I work from home if I live in Germany?": "frontalier|frontaliers",
     "how do I get a doctor": "sante_pratique", "how much tax will I pay": "impots_classes", "I want to quit my job": "contrat_travail", "where do I register as a new resident": "arrivee", "my car broke down on the motorway": "assurance_auto", "what benefits do I get for a new baby": "allocations|conge_parental", "I got a parking fine": "permis", "my kid only speaks english which school": "ecole",
     "What is my net salary if I earn 5000 gross?": "salaire", "Net salary calculator": "salaire", "Which commune is the cheapest for rent?": "communes",
-    "Where should I live in Luxembourg?": "choisir_commune", "Is this address in a flood zone?": "lire_adresse", "Can I deduct my mortgage interest?": "interets", "I am a nurse, can I work in Luxembourg?": "metiers_sante", "My tax class is wrong": "conseil_fiscal|impots_classes", "What is the impatriate regime?": "impatries", "How do I register my dog?": "animaux", "Where do I throw away my old sofa?": "dechets", "What is LuxTrust?": "luxtrust", "Where can I park near my home?": "dechets", "I lost my passport": "papiers", "I am moving back home, what do I need to do?": "quitter|demenager", "I had a car accident": "assurance_auto", "My bike was stolen": "assurance_habitation", "My phone bill is wrong, who can help?": "reclamation", "Do I need home insurance?": "assurance_habitation", "Can I vote as a foreigner?": "vote", "Where can I learn Luxembourgish?": "langues", "My mother needs a care home": "handicap", "How do I get a disabled parking card?": "handicap", "I am looking for a job": "emploi", "Is my degree recognised here?": "emploi", "I want a divorce": "separation", "My father died, what do I do?": "deces", "How much is the student grant?": "etudes", "How do we get married here?": "couple", "Is my internship paid?": "etudes", "I want to move out, how much notice?": "demenager|bail", "When do I get my deposit back?": "demenager|bail|probleme_logement", "How do I get internet at home?": "telecom", "Can I keep my mobile number?": "telecom", "How do I start my own company?": "independant", "Can I freelance on the side of my job?": "independant", "Can I see a specialist directly?": "sante_pratique", "When is the tax return due?": "declaration_impot", "How much deposit do I need to buy a house?": "achat", "How do I declare my cleaning lady?": "deductions", "Which pharmacy is open tonight?": "sante_pratique", "How much notice must I give to leave my flat?": "bail|probleme_logement|demenager", "What is the 705 sticker?": "vehicule", "Can my landlord come in without telling me?": "probleme_logement", "Is Good Friday a public holiday?": "conges", "How do I resign?": "contrat_travail", "When do I get my first salary?": "contrat_travail|impots_classes", "My boss does not pay me": "probleme_travail",
+    "Where should I live in Luxembourg?": "choisir_commune", "Is this address in a flood zone?": "lire_adresse", "Can I deduct my mortgage interest?": "interets", "I am a nurse, can I work in Luxembourg?": "metiers_sante", "My tax class is wrong": "conseil_fiscal|impots_classes", "What is the impatriate regime?": "impatries", "How do I register my dog?": "animaux", "Where do I throw away my old sofa?": "dechets", "What is LuxTrust?": "luxtrust", "Where can I park near my home?": "dechets", "I lost my passport": "papiers", "I am moving back home, what do I need to do?": "quitter|demenager", "I had a car accident": "assurance_auto", "My bike was stolen": "assurance_habitation", "My phone bill is wrong, who can help?": "reclamation", "Do I need home insurance?": "assurance_habitation", "Can I vote as a foreigner?": "vote", "Where can I learn Luxembourgish?": "langues", "My mother needs a care home": "handicap", "How do I get a disabled parking card?": "handicap", "I am looking for a job": "emploi", "Is my degree recognised here?": "emploi", "I want a divorce": "separation", "My father died, what do I do?": "deces", "How much is the student grant?": "etudes", "How do we get married here?": "couple", "Is my internship paid?": "etudes", "I want to move out, how much notice?": "demenager|bail", "When do I get my deposit back?": "demenager|bail|probleme_logement", "How do I get internet at home?": "telecom", "Can I keep my mobile number?": "telecom", "How do I start my own company?": "independant", "Can I freelance on the side of my job?": "independant", "Can I see a specialist directly?": "sante_pratique", "When is the tax return due?": "declaration_impot", "How much deposit do I need to buy a house?": "achat", "How do I declare my cleaning lady?": "deductions", "Which pharmacy is open tonight?": "sante_pratique", "How much notice must I give to leave my flat?": "bail|probleme_logement|demenager", "What is the 705 sticker?": "vehicule", "Can my landlord come in without telling me?": "probleme_logement", "Is Good Friday a public holiday?": "conges", "How do I resign?": "contrat_travail", "When do I get my first salary?": "contrat_travail|impots_classes", "My boss does not pay me": "contrat_travail",
     "How do I register my car?": "vehicule", "What do I have to do when I arrive in Luxembourg?": "arrivee", "How many days of holiday do I get?": "conges",
     "My landlord won't give my deposit back": "bail", "Can my boss fire me while I am sick?": "maladie", "How long is parental leave?": "conge_parental",
     "I lost my job, how much benefit will I get?": "chomage", "How do I find a flat?": "recherche_logement", "Is the bus free?": "transport",
     "Can I use my foreign driving licence?": "permis", "How many days can I work from home if I live in France?": "frontalier", "How do I become a Luxembourg citizen?": "nationalite",
-    "What tax class am I in if I am married?": "impots_classes", "How do I open a bank account?": "banque", "When can I retire?": "pension", "My husband hits me": "violences",
+    "What tax class am I in if I am married?": "couple", "How do I open a bank account?": "banque", "When can I retire?": "pension", "My husband hits me": "violences",
     "How do I enrol my child in school?": "ecole", "How much does a nursery cost?": "garde", "There is mould in my flat, who pays?": "probleme_logement", "I cannot pay my rent": "coup_dur",
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "o meu filho pode aprender a ler em francês na escola": "ecole", "a creche vai ser mais barata em abril de 2027": "garde",
+    "quero mudar de caixa de doença": "assurance_sante",
+    "garantia carro usado": "reclamation",
+    "trazer os móveis do Brasil": "emmenagement", "a internet não funciona": "telecom", "vacina da gripe": "sante_pratique", "posso ter dois trabalhos": "contrat_travail", "farmácia de serviço": "sante_pratique",
+    "quero apresentar queixa": "reclamation", "adotar um cão num abrigo": "animaux", "campismo selvagem": "sorties",
+    "andar de carro sem seguro": "assurance_auto", "pôr o patrão em tribunal": "probleme_travail", "o que vai no saco azul": "dechets",
+    "levar o cão no autocarro": "animaux", "ajuda para a mochila e os livros da escola": "allocations", "barulho das obras de manhã": "probleme_logement",
+    "perdi o meu emprego o que faço": "chomage", "o patrão não paga as horas extra": "contrat_travail", "quanto tempo antes tenho de avisar para sair da casa": "demenager", "vender coisas na internet": "independant", "prova de vida para a pensão": "pension", "manchas de humidade na parede": "probleme_logement",
+    "quero uma casa social": "logement_abordable", "não recolheram o meu lixo": "dechets", "pagar taxa de televisão": "telecom", "classe de imposto depois de casar": "couple", "campo de férias para crianças": "garde",
+    "onde deitar um colchão velho": "dechets", "quero mudar de médico": "sante_pratique", "posso trabalhar com visto de estudante": "etudes", "posso alugar a minha casa no airbnb": "achat", "a minha mãe idosa não pode viver sozinha": "handicap", "a renda subiu muito": "bail",
+    "a CNS não me reembolsa": "assurance_sante", "quero trabalhar como ama": "garde", "quanto posso ganhar além da reforma": "pension",
+    "o aquecimento está avariado": "probleme_logement", "fuga de água em casa": "probleme_logement", "cartão de estacionamento para residentes": "dechets", "abrir uma empresa": "independant",
+    "reembolso de uma consulta médica": "assurance_sante", "o meu contrato acaba no próximo mês": "contrat_travail", "onde é mais barato viver": "choisir_commune", "onde são as rendas mais baixas": "choisir_commune", "quantas férias tenho": "conges",
+    "acabei de chegar o que faço primeiro": "arrivee", "cheguei ao Luxemburgo primeiros passos": "arrivee", "que classe de imposto tenho": "impots_classes", "qual é a minha classe de imposto": "impots_classes", "o meu filho tem 3 anos escola": "ecole", "com que idade começa a escola": "ecole", "preciso de trocar a carta de condução": "permis", "como pedir a nacionalidade": "nationalite", "como ficar luxemburguês": "nationalite", "como legalizar o meu carro português": "vehicule", "matricular o meu carro no Luxemburgo": "vehicule", "preciso de um médico que fale português": "sante_pratique", "estou grávida o que tenho direito": "conge_parental", "não recebi o salário": "contrat_travail", "como arranjar casa": "recherche_logement", "procuro um apartamento para arrendar": "recherche_logement", "teletrabalho a partir de França quantos dias": "frontalier", "quanto custa a creche": "garde", "roubaram-me a carteira": "papiers", "roubaram o meu cartão": "papiers", "quero mudar de casa": "demenager",
+    "guarda partilhada quem recebe o abono": "allocations", "quanto é a pensão de alimentos": "separation", "fissuras na casa nova": "achat", "ratos na cave": "probleme_logement", "ninho de vespas": "probleme_logement",
+    "cadeira auto criança até que idade": "assurance_auto", "arrendo o meu lugar de estacionamento": "achat",
+    "fronteiriço abono de família que país paga": "allocations", "indemnização por despedimento 10 anos": "contrat_travail", "trabalho noturno pagamento": "contrat_travail", "câmara no trabalho é legal": "probleme_travail", "férias no primeiro ano": "conges", "desemprego parcial quanto recebo": "chomage",
+    "carro avariado na autoestrada": "assurance_auto", "perdi a carta de condução": "permis", "posso devolver uma compra na loja": "reclamation",
+    "trabalhar no feriado quanto pagam": "conges", "sou obrigado a fazer horas extraordinárias": "contrat_travail", "recusar uma herança com dívidas": "deces", "um cão mordeu o meu filho": "animaux", "onde deitar um frigorífico velho": "dechets", "recebi uma fatura do hospital": "assurance_sante",
+    "trabalhar na licença parental": "conge_parental",
+    "fatura da luz muito alta": "probleme_logement", "explicações de matemática": "ecole", "ajuda para pagar a renda": "bail", "beber água da torneira": "sante_pratique",
+    "dias de recolha do lixo": "dechets",
+    "o cão do vizinho ladra": "probleme_logement", "rescindir o arrendamento antes do prazo": "demenager", "subsídio de Natal": "contrat_travail",
+    "abono de família": "allocations", "perdi a carteira": "papiers", "receber a reforma em Portugal": "pension", "a minha casa tem bolor": "probleme_logement",
+    "resultados das análises de sangue": "sante_pratique", "ser operado na Alemanha": "assurance_sante", "aprendizagem aos 30 anos": "emploi", "doente no desemprego": "chomage",
+    "o bebé bebeu lixívia": "sante_pratique", "a minha filha desapareceu": "sante_pratique", "alguém me segue na rua": "violences", "aparelho auditivo": "assurance_sante", "fisioterapeuta reembolso": "assurance_sante",
+    "cheira a gás": "sante_pratique", "há fogo na cozinha": "sante_pratique",
+    "despedido no período experimental": "contrat_travail", "convocatória do tribunal": "reclamation", "comprar carro usado": "vehicule",
+    "perdi o emprego e a residência": "chomage", "desempregado posso ir de férias": "chomage", "assaltaram a minha casa": "assurance_habitation", "fui agredido na rua": "violences",
+    "pagar imposto das vendas na Vinted": "declaration_impot", "o meu filho viaja com os avós": "papiers", "quanto tempo guardar recibos": "reclamation", "tenho de pintar as paredes ao sair": "probleme_logement",
+    "o contrato está em nome do meu ex": "bail", "multa por excesso de velocidade": "permis", "a minha baixa acabou e ainda estou doente": "maladie", "fuga de água do vizinho": "probleme_logement",
     "lojas abertas ao domingo": "sorties", "fogo de artifício no ano novo": "sorties", "fiquei doente nas férias": "conges",
     "não consigo pagar os impostos": "declaration_impot", "as despesas do condomínio duplicaram": "bail",
     "a comuna recusa a minha inscrição": "arrivee", "dia de teste gratuito": "contrat_travail", "preço da ambulância": "sante_pratique",
@@ -105,6 +167,37 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "kann mein Kind auf Französisch lesen lernen": "ecole", "wird die Krippe billiger": "garde",
+    "Wunschkennzeichen Kosten": "vehicule", "Krankenkasse wechseln": "assurance_sante",
+    "Garantie Gebrauchtwagen Händler": "reclamation",
+    "Möbel aus der Schweiz mitbringen Zoll": "emmenagement", "Internet funktioniert nicht": "telecom", "Grippeimpfung": "sante_pratique", "Notapotheke": "sante_pratique", "Unterhalt nicht gezahlt": "coup_dur",
+    "Anzeige erstatten": "reclamation", "Hund aus dem Tierheim": "animaux", "im Wald zelten": "sorties",
+    "Auto fahren ohne Versicherung Strafe": "assurance_auto", "Chef verklagen": "probleme_travail", "blauer Sack was darf rein": "dechets", "altes Sofa entsorgen": "dechets",
+    "Hund im Bus mitnehmen": "animaux", "Pass für jemand anderen abholen": "papiers", "Geld für den Schulranzen": "allocations", "Baulärm am Morgen": "probleme_logement",
+    "ich habe meine Arbeit verloren": "chomage", "Waschmaschine in der Mietwohnung kaputt": "probleme_logement", "wo entsorge ich alte Möbel": "dechets", "mein Chef zahlt keine Überstunden": "contrat_travail", "Strafzettel zu schnell gefahren": "permis", "Onlineshop eröffnen": "independant", "Lebensbescheinigung für die Rente": "pension", "schwarze Flecken an der Wand": "probleme_logement",
+    "Sozialwohnung beantragen": "logement_abordable", "der Müll wurde nicht abgeholt": "dechets", "Rundfunkbeitrag zahlen": "telecom", "Steuerklasse nach der Heirat": "couple", "Ferienlager für Kinder": "garde",
+    "wohin mit einer alten Matratze": "dechets", "ich will den Hausarzt wechseln": "sante_pratique", "ich will Teilzeit arbeiten": "contrat_travail", "darf ich mit Studentenvisum arbeiten": "etudes", "darf ich meine Wohnung auf Airbnb vermieten": "achat", "ich bin schwanger wann sage ich es dem Chef": "conge_parental", "meine Miete wurde stark erhöht": "bail", "mein Lohn kommt zu spät": "contrat_travail", "ich brauche einen Zahnarzt": "assurance_sante",
+    "Krankenkasse zahlt nicht": "assurance_sante", "ich möchte als Tagesmutter arbeiten": "garde", "wie viel darf ich neben der Rente verdienen": "pension",
+    "Heizung kaputt": "probleme_logement", "Heizung geht nicht": "probleme_logement", "Flug annulliert": "reclamation", "Flug verspätet": "reclamation", "Parkausweis": "dechets", "Anwohnerparken": "dechets", "Kindergeld Höhe": "allocations", "wie hoch ist das Kindergeld": "allocations",
+    "mein Kind ist krank und ich muss arbeiten": "maladie", "Kind krank zu Hause bleiben": "maladie", "Geld zurück vom Arztbesuch": "assurance_sante", "mein Vertrag läuft nächsten Monat aus": "contrat_travail", "wo ist es günstiger zu wohnen": "choisir_commune", "wo sind die Mieten niedriger": "choisir_commune", "wie viel Urlaub habe ich": "conges",
+    "ich bin gerade angekommen was zuerst": "arrivee", "neu in Luxemburg was muss ich tun": "arrivee", "welche Steuerklasse habe ich": "impots_classes", "in welcher Steuerklasse bin ich": "impots_classes", "mein Kind ist 4 muss es in die Schule": "ecole", "wann beginnt die Schule für mein Kind": "ecole", "Führerschein umtauschen": "permis", "muss ich meinen Führerschein umschreiben": "permis", "Staatsangehörigkeit beantragen": "nationalite", "Luxemburger werden": "nationalite", "Einbürgerung": "nationalite", "Auto ummelden aus Deutschland": "vehicule", "Auto in Luxemburg anmelden": "vehicule", "Arzt der Deutsch spricht": "sante_pratique", "ich bin schwanger was steht mir zu": "conge_parental", "Gehalt nicht bekommen": "contrat_travail", "wie finde ich eine Wohnung": "recherche_logement", "Wohnung zur Miete gesucht": "recherche_logement", "Homeoffice Grenzgänger Deutschland": "frontalier", "Kita Kosten": "garde", "meine Karte wurde gestohlen": "papiers", "Geldbeutel verloren": "papiers", "ich ziehe in eine andere Gemeinde um": "demenager",
+    "Wechselmodell Kindergeld wer bekommt es": "allocations", "wie viel Unterhalt für ein Kind": "separation", "Risse im neuen Haus": "achat", "Ratten im Keller": "probleme_logement", "Wespennest am Haus": "probleme_logement",
+    "Kindersitz bis wann": "assurance_auto", "Stellplatz vermieten Steuer": "achat",
+    "Grenzgänger Kindergeld welches Land": "allocations", "Abfindung nach 10 Jahren": "contrat_travail", "Nachtarbeit Zuschlag": "contrat_travail", "Kamera am Arbeitsplatz erlaubt": "probleme_travail", "Urlaub im ersten Jahr": "conges", "Kurzarbeit wie viel Geld": "chomage",
+    "Panne auf der Autobahn": "assurance_auto", "Führerschein verloren": "permis", "kann ich etwas im Geschäft zurückgeben": "reclamation",
+    "muss ich am Feiertag arbeiten": "conges", "muss ich Überstunden machen": "contrat_travail", "Erbe ausschlagen wegen Schulden": "deces", "Hecke Abstand zum Nachbarn": "probleme_logement", "mein Hund hat jemanden gebissen": "animaux", "wohin mit dem alten Fernseher": "dechets", "Rechnung vom Krankenhaus bekommen": "assurance_sante",
+    "in der Elternzeit arbeiten": "conge_parental",
+    "Stromrechnung zu hoch": "probleme_logement", "Leitungswasser trinken": "sante_pratique", "Hausarzt finden": "sante_pratique", "Nachhilfe": "ecole", "Mietzuschuss": "bail", "ich bin neu hier": "arrivee",
+    "Müllabfuhr Termine": "dechets",
+    "der Hund des Nachbarn bellt": "probleme_logement", "Mietvertrag vorzeitig kündigen": "demenager", "13. Gehalt": "contrat_travail",
+    "Mieterhöhung erlaubt": "bail", "Steuererklärung Frist": "declaration_impot", "Homeoffice als Grenzgänger": "frontaliers", "Einbürgerung Sprachtest": "nationalite", "Hund anmelden": "animaux", "Sonntagsarbeit Zuschlag": "probleme_travail", "Krankengeld wie lange": "maladie", "Führerschein umtauschen": "permis", "Schimmel in der Wohnung": "probleme_logement",
+    "Laborergebnisse online sehen": "sante_pratique", "Operation im Ausland": "assurance_sante", "Lehre mit 30 Jahren": "emploi", "krank während der Arbeitslosigkeit": "chomage",
+    "Kind hat Putzmittel getrunken": "sante_pratique", "mein Sohn ist verschwunden": "sante_pratique", "ich werde gestalkt": "violences", "Hörgerät Kosten": "assurance_sante", "Physiotherapie Krankenkasse": "assurance_sante",
+    "es riecht nach Gas": "sante_pratique", "es brennt in der Küche": "sante_pratique",
+    "Kündigung in der Probezeit": "contrat_travail", "Ladung vom Gericht": "reclamation", "Gebrauchtwagen kaufen": "vehicule",
+    "Arbeit verloren Aufenthaltstitel": "chomage", "arbeitslos und Urlaub": "chomage", "Einbruch in meiner Wohnung": "assurance_habitation", "auf der Straße angegriffen": "violences",
+    "Vinted Steuern zahlen": "declaration_impot", "Kind reist mit Großeltern": "papiers", "wie lange Lohnzettel aufbewahren": "reclamation", "Wohnung streichen beim Auszug": "probleme_logement",
+    "Mietvertrag auf den Namen meines Ex": "bail", "geblitzt wie viel kostet das": "permis", "Krankschreibung verlängern": "maladie", "Wasserschaden in der Wohnung": "probleme_logement",
     "Supermarkt am Sonntag offen": "sorties", "Silvester Feuerwerk erlaubt": "sorties", "krank im Urlaub": "conges",
     "ich kann meine Steuern nicht zahlen": "declaration_impot", "Nebenkosten zu hoch": "bail",
     "Gemeinde will mich nicht anmelden": "arrivee", "umsonst probearbeiten": "contrat_travail", "was kostet der Krankenwagen": "sante_pratique",
@@ -154,6 +247,37 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "mio figlio può imparare a leggere in francese a scuola": "ecole", "il nido costerà meno ad aprile 2027": "garde",
+    "ogni quanto la revisione dell'auto": "vehicule",
+    "garanzia auto usata": "reclamation",
+    "portare i mobili dalla Svizzera dogana": "emmenagement", "internet non funziona": "telecom", "vaccino influenza": "sante_pratique", "farmacia di turno": "sante_pratique", "assegno di mantenimento non pagato": "coup_dur",
+    "sporgere denuncia": "reclamation", "adottare un cane dal canile": "animaux", "campeggio libero": "sorties",
+    "guidare senza assicurazione multa": "assurance_auto", "fare causa al datore di lavoro": "probleme_travail", "sacco blu cosa mettere": "dechets",
+    "portare il cane sul treno": "animaux", "soldi per lo zaino e i libri di scuola": "allocations", "rumore del cantiere": "probleme_logement",
+    "il capo non paga gli straordinari": "contrat_travail", "aprire un negozio online": "independant", "certificato di esistenza in vita pensione": "pension", "macchie nere di umidità sul muro": "probleme_logement",
+    "casa popolare": "logement_abordable", "non hanno ritirato la spazzatura": "dechets", "devo pagare il canone tv": "telecom", "classe d'imposta dopo il matrimonio": "couple", "campo estivo per bambini": "garde",
+    "dove butto un vecchio materasso": "dechets", "voglio cambiare medico": "sante_pratique", "voglio lavorare part time": "contrat_travail", "posso lavorare con il visto da studente": "etudes", "posso affittare casa su airbnb": "achat", "sono incinta quando lo dico al capo": "conge_parental", "l'affitto è aumentato troppo": "bail", "il mio stipendio è in ritardo": "contrat_travail", "comprare casa senza anticipo": "achat", "come registro il cane": "animaux", "mi serve un dentista": "assurance_sante",
+    "la CNS non mi rimborsa": "assurance_sante", "voglio lavorare come babysitter a casa mia": "garde", "quanto posso guadagnare oltre alla pensione": "pension",
+    "il riscaldamento non funziona": "probleme_logement", "caldaia rotta": "probleme_logement", "parcheggio residenti": "dechets", "aprire un'azienda": "independant", "aprire un'attività": "independant",
+    "rimborso della visita medica": "assurance_sante", "il mio contratto finisce il mese prossimo": "contrat_travail", "dove costa meno vivere": "choisir_commune", "dove gli affitti costano meno": "choisir_commune", "quante ferie ho": "conges", "mi hanno rubato la bici": "assurance_habitation",
+    "sono appena arrivato cosa faccio": "arrivee", "appena arrivata in Lussemburgo primi passi": "arrivee", "che classe fiscale ho": "impots_classes", "qual è la mia classe d'imposta": "impots_classes", "mio figlio ha 4 anni scuola": "ecole", "a che età inizia la scuola": "ecole", "devo cambiare la patente": "permis", "convertire la patente": "permis", "come chiedere la cittadinanza": "nationalite", "diventare lussemburghese": "nationalite", "immatricolare la mia auto italiana": "vehicule", "targa lussemburghese per la mia auto": "vehicule", "medico che parla italiano": "sante_pratique", "sono incinta che diritti ho": "conge_parental", "non ho ricevuto lo stipendio": "contrat_travail", "come trovo casa": "recherche_logement", "cerco un appartamento in affitto": "recherche_logement", "telelavoro dalla Francia quanti giorni": "frontalier", "quanto costa l'asilo nido": "garde", "mi hanno rubato il portafoglio": "papiers", "mi hanno rubato la carta": "papiers", "mi trasferisco in un altro comune": "demenager",
+    "affidamento condiviso chi riceve gli assegni": "allocations", "quanto è l'assegno di mantenimento": "separation", "crepe nella casa nuova": "achat", "topi in cantina": "probleme_logement", "nido di vespe": "probleme_logement",
+    "seggiolino auto fino a che età": "assurance_auto", "affitto il mio posto auto tasse": "achat",
+    "frontaliere assegni familiari quale paese": "allocations", "indennità di licenziamento dopo 10 anni": "contrat_travail", "lavoro notturno supplemento": "contrat_travail", "telecamera al lavoro è legale": "probleme_travail", "ferie il primo anno": "conges", "cassa integrazione quanto ricevo": "chomage",
+    "auto in panne in autostrada": "assurance_auto", "ho perso la patente": "permis", "posso restituire un acquisto in negozio": "reclamation",
+    "lavorare in un giorno festivo quanto pagano": "conges", "sono obbligato a fare gli straordinari": "contrat_travail", "rifiutare un'eredità con debiti": "deces", "il cane ha morso mio figlio": "animaux", "dove buttare un vecchio frigorifero": "dechets", "ho ricevuto una fattura dall'ospedale": "assurance_sante",
+    "lavorare in congedo parentale": "conge_parental",
+    "bolletta della luce": "probleme_logement", "acqua del rubinetto": "sante_pratique", "aiuto per pagare l'affitto": "bail", "il contratto scade": "contrat_travail", "sono appena arrivato": "arrivee",
+    "raccolta rifiuti giorni": "dechets",
+    "il cane del vicino abbaia": "probleme_logement", "disdire l'affitto in anticipo": "demenager", "tredicesima obbligatoria": "contrat_travail",
+    "aumento dell'affitto": "bail", "muffa in casa": "probleme_logement", "patente italiana valida": "permis", "pensione dall'Italia": "pension", "congedo di maternità": "conge_parental",
+    "risultati degli esami del sangue": "sante_pratique", "farmi operare in Germania": "assurance_sante", "apprendistato a 30 anni": "emploi", "malato durante la disoccupazione": "chomage",
+    "il bambino ha bevuto candeggina": "sante_pratique", "mia figlia è scomparsa": "sante_pratique", "qualcuno mi segue per strada": "violences", "apparecchio acustico": "assurance_sante", "fisioterapista rimborso": "assurance_sante",
+    "odore di gas": "sante_pratique", "incendio in cucina": "sante_pratique",
+    "licenziato durante il periodo di prova": "contrat_travail", "convocazione in tribunale": "reclamation", "comprare auto usata": "vehicule",
+    "perso il lavoro permesso di soggiorno": "chomage", "disoccupato posso andare in vacanza": "chomage", "ladri in casa mia": "assurance_habitation", "aggredito per strada": "violences",
+    "tasse sulle vendite Vinted": "declaration_impot", "mio figlio viaggia con i nonni": "papiers", "quanto tempo conservare le bollette": "reclamation", "ridipingere casa quando vado via": "probleme_logement",
+    "il contratto d'affitto è a nome del mio ex": "bail", "multa per eccesso di velocità": "permis", "prolungare la malattia": "maladie", "perdita d'acqua dal vicino": "probleme_logement",
     "negozi aperti la domenica": "sorties", "fuochi d'artificio a capodanno": "sorties", "mi sono ammalato in ferie": "conges",
     "non riesco a pagare le tasse": "declaration_impot", "spese condominiali troppo alte": "bail",
     "il comune rifiuta la mia iscrizione": "arrivee", "giorno di prova gratis al lavoro": "contrat_travail", "quanto costa l'ambulanza": "sante_pratique",
@@ -203,6 +327,37 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "mi hijo puede aprender a leer en francés en la escuela": "ecole", "la guardería será más barata en abril de 2027": "garde",
+    "cada cuánto la inspección del coche": "vehicule",
+    "garantía coche de segunda mano": "reclamation", "no me funciona internet": "telecom",
+    "traer mis muebles desde Argentina": "emmenagement", "internet no funciona": "telecom", "vacuna de la gripe": "sante_pratique", "farmacia de guardia": "sante_pratique",
+    "poner una denuncia": "reclamation", "adoptar un perro de un refugio": "animaux", "acampada libre": "sorties",
+    "conducir sin seguro multa": "assurance_auto", "denunciar a mi jefe en el tribunal": "probleme_travail", "bolsa azul qué poner": "dechets",
+    "llevar al perro en el autobús": "animaux", "dinero para los libros del colegio": "allocations", "ruido de las obras": "probleme_logement",
+    "dónde tiro muebles viejos": "dechets", "mi jefe no paga las horas extra": "contrat_travail", "con cuánto tiempo aviso para dejar el piso": "demenager", "abrir una tienda online": "independant", "fe de vida para la pensión": "pension", "manchas de humedad en la pared": "probleme_logement",
+    "pedir vivienda social": "logement_abordable", "no han recogido la basura": "dechets", "pagar el canon de la tele": "telecom", "clase de impuesto después de casarse": "couple", "campamento de verano para niños": "garde",
+    "dónde tiro un colchón viejo": "dechets", "quiero cambiar de médico": "sante_pratique", "quiero trabajar a tiempo parcial": "contrat_travail", "puedo trabajar con visado de estudiante": "etudes", "puedo alquilar mi piso en airbnb": "achat", "estoy embarazada cuándo se lo digo al jefe": "conge_parental", "me han subido mucho el alquiler": "bail", "comprar casa sin entrada": "achat", "necesito un dentista": "assurance_sante",
+    "la CNS no me reembolsa": "assurance_sante", "quiero trabajar cuidando niños en casa": "garde", "cuánto puedo ganar además de la pensión": "pension",
+    "la calefacción no funciona": "probleme_logement", "caldera averiada": "probleme_logement", "aparcamiento para residentes": "dechets", "abrir una empresa": "independant", "montar un negocio": "independant",
+    "reembolso de la consulta médica": "assurance_sante", "mi contrato termina el mes que viene": "contrat_travail", "dónde es más barato vivir": "choisir_commune", "dónde son más baratos los alquileres": "choisir_commune", "cuántas vacaciones tengo": "conges",
+    "acabo de llegar qué hago primero": "arrivee", "recién llegado a Luxemburgo primeros pasos": "arrivee", "qué clase de impuestos tengo": "impots_classes", "cuál es mi clase de impuesto": "impots_classes", "mi hijo tiene 4 años colegio": "ecole", "a qué edad empieza el colegio": "ecole", "tengo que cambiar el carné de conducir": "permis", "canjear el carné de conducir": "permis", "cómo pedir la nacionalidad": "nationalite", "hacerme luxemburgués": "nationalite", "matricular mi coche español": "vehicule", "matricular el coche en Luxemburgo": "vehicule", "médico que hable español": "sante_pratique", "estoy embarazada qué derechos tengo": "conge_parental", "no me han pagado el sueldo": "contrat_travail", "cómo encontrar piso": "recherche_logement", "busco un piso de alquiler": "recherche_logement", "teletrabajo desde Francia cuántos días": "frontalier", "cuánto cuesta la guardería": "garde", "me han robado la cartera": "papiers", "me han robado la tarjeta": "papiers", "me mudo a otro municipio": "demenager",
+    "custodia compartida quién cobra la ayuda": "allocations", "cuánto es la pensión de alimentos": "separation", "grietas en la casa nueva": "achat", "ratas en el sótano": "probleme_logement", "nido de avispas": "probleme_logement",
+    "silla de coche niño hasta qué edad": "assurance_auto", "alquilo mi plaza de garaje impuestos": "achat",
+    "fronterizo ayuda por hijos qué país paga": "allocations", "indemnización por despido 10 años": "contrat_travail", "trabajo nocturno suplemento": "contrat_travail", "cámara en el trabajo es legal": "probleme_travail", "vacaciones el primer año": "conges", "paro parcial cuánto cobro": "chomage",
+    "coche averiado en la autopista": "assurance_auto", "he perdido el carné de conducir": "permis", "puedo devolver una compra en la tienda": "reclamation",
+    "trabajar en festivo cuánto pagan": "conges", "me obligan a hacer horas extra": "contrat_travail", "rechazar una herencia con deudas": "deces", "un perro ha mordido a mi hijo": "animaux", "dónde tirar una nevera vieja": "dechets", "he recibido una factura del hospital": "assurance_sante",
+    "trabajar en permiso parental": "conge_parental",
+    "factura de la luz": "probleme_logement", "agua del grifo": "sante_pratique", "ayuda para el alquiler": "bail", "ayuda con los deberes": "ecole",
+    "recogida de basura días": "dechets",
+    "el perro del vecino ladra": "probleme_logement", "dejar el piso antes de acabar el contrato": "demenager", "paga extra de navidad": "contrat_travail",
+    "subida del alquiler": "bail", "moho en casa": "probleme_logement", "clases de francés gratis": "langues", "traer a mis padres": "couple|titre_sejour", "baja por maternidad": "conge_parental",
+    "resultados de mis análisis de sangre": "sante_pratique", "operarme en Alemania": "assurance_sante", "aprendizaje a los 30 años": "emploi", "enfermo estando en paro": "chomage",
+    "mi hijo bebió lejía": "sante_pratique", "mi hija ha desaparecido": "sante_pratique", "alguien me sigue por la calle": "violences", "audífono precio": "assurance_sante", "reembolso de la fisioterapia": "assurance_sante",
+    "huele a gas": "sante_pratique", "fuego en la cocina": "sante_pratique",
+    "despedido en el período de prueba": "contrat_travail", "citación del tribunal": "reclamation", "comprar coche usado": "vehicule",
+    "perdí el trabajo permiso de residencia": "chomage", "en paro puedo ir de vacaciones": "chomage", "robo en mi casa": "assurance_habitation", "me agredieron en la calle": "violences",
+    "impuestos por vender en Vinted": "declaration_impot", "mi hijo viaja con los abuelos": "papiers", "cuánto tiempo guardar facturas": "reclamation", "pintar el piso al irme": "probleme_logement",
+    "el contrato está a nombre de mi ex": "bail", "multa por exceso de velocidad": "permis", "prolongar la baja médica": "maladie", "fuga de agua del vecino": "probleme_logement",
     "tiendas abiertas el domingo": "sorties", "petardos en nochevieja": "sorties", "me puse enfermo en vacaciones": "conges",
     "no puedo pagar los impuestos": "declaration_impot", "gastos de comunidad muy altos": "bail",
     "el municipio no quiere inscribirme": "arrivee", "día de prueba gratis en el trabajo": "contrat_travail", "cuánto cuesta la ambulancia": "sante_pratique",
@@ -275,8 +430,37 @@ Object.keys(BRUTS).forEach(function (l) { Object.keys(BRUTS[l]).forEach(function
   if (L.brutDemande(l, q) === BRUTS[l][q] && (!/3500.*(net|fico)/.test(q) || L.detecter(q) === l)) bons++;
   else console.log(l + " « " + q + " » : brut attendu " + BRUTS[l][q] + ", lu " + L.brutDemande(l, q) + ", langue lue : " + L.detecter(q));
 }); });
+// Un mot tout seul ouvre le guide prévu dans app/langues.js, qui doit exister.
+Object.keys(L.SEULS).forEach(function (l) {
+  var I = L.indexer(l, JSON.parse(fs.readFileSync(path.join(__dirname, "..", l, "guide.json"), "utf8")));
+  Object.keys(L.SEULS[l]).forEach(function (m) {
+    var r = L.chercher(l, I, m); total++;
+    if (r.sure && r.fiche.f === L.SEULS[l][m]) bons++; else console.log(l + " « " + m + " » : " + L.SEULS[l][m] + " n'existe pas.");
+  });
+});
+// Un village ou un quartier : sa commune, son loyer, son trajet. null : la question a un autre sujet.
+require("vm").runInThisContext("window = globalThis;" + fs.readFileSync(path.join(__dirname, "../app/carte_accueil.js"), "utf8"));
+var LIEUX = {
+  en: { "where is Bereldange": "Walferdange", "living in Bonnevoie": "Luxembourg City", "rent in Howald": "Hesperange", "is Esch safe": "Esch-sur-Alzette", "which commune is Belair in": "Luxembourg City", "should I live in Junglinster or Mersch": "Junglinster|Mersch", "living in Luxembourg": null, "school in Bonnevoie": null, "how to get to Findel": null },
+  pt: { "onde fica Bereldange": "Walferdange", "viver em Differdange": "Differdange", "renda em Bonnevoie": "Cidade do Luxemburgo", "escola em Esch": null, "viver no Luxemburgo": null },
+  de: { "wo liegt Bereldange": "Walferdange", "wohnen in Howald": "Hesperange", "wohnen in Strassen": "Strassen", "Miete in Bonnevoie": "Luxemburg-Stadt", "zu welcher Gemeinde gehört Rodange": "Pétange", "Lärm auf den Straßen": null, "Straßen": null },
+  it: { "dove si trova Belval": "Esch-sur-Alzette|Sanem", "vivere a Limpertsberg": "Lussemburgo città", "affitto a Dudelange": "Dudelange", "scuola a Strassen": null },
+  es: { "dónde está Bereldange": "Walferdange", "vivir en Kirchberg": "Ciudad de Luxemburgo", "alquiler en Differdange": "Differdange", "colegio en Mersch": null }
+};
+Object.keys(LIEUX).forEach(function (l) {
+  var I = L.indexer(l, JSON.parse(fs.readFileSync(path.join(__dirname, "..", l, "guide.json"), "utf8")));
+  Object.keys(LIEUX[l]).forEach(function (q) {
+    total++;
+    var r = L.lieu(l, I, q), eu = r && r.points.map(function (p) { return p.split(": ")[0]; }).join("|"), dite = L.detecter(q);
+    if (process.env.VOIR && r) console.log(l, q, "=>", r.question, "/", r.texte, "/", r.points.join(" "));
+    if (eu === LIEUX[l][q] && (!r || dite === l)) bons++;
+    else console.log(l + " « " + q + " » : lieu attendu " + LIEUX[l][q] + ", lu " + eu + ", langue lue : " + dite);
+  });
+});
 // Les questions françaises de _outils/questions.js et de la base restent françaises.
 var fr = (fs.readFileSync(path.join(__dirname, "questions.js"), "utf8").match(/^  "(?:[^"\\]|\\.)*"/gm) || []).map(function (x) { return JSON.parse(x.trim()); });
+// Des recherches en deux ou trois mots, sans petit mot français pour les reconnaître.
+fr = fr.concat(["job étudiant", "baby sitting", "carte grise", "freelance visa", "home office frontalier", "pass navigo", "black friday", "leasing voiture électrique", "salaire net", "salaire ingénieur débutant", "coworking", "burn out", "bail étudiant colocation", "crèche prix", "meilleur quartier", "appartement deux chambres", "divorce amiable", "chômage frontalier belge", "permis poids lourd", "allocation familiale", "luxtrust token perdu", "contrat CDD renouvellement", "mutuelle santé", "tram horaire", "parking résidentiel vignette", "piscine enfants", "prix immobilier Esch", "prime vélo", "passeport urgent", "bulletin scolaire", "apostille diplôme", "cours luxembourgeois", "sport club", "visa schengen", "rendez-vous bierger-center", "dentiste urgence dimanche", "location meublée", "trottinette assurance", "animaux avion", "déménagement camion", "machine à laver", "smartphone cassé", "wifi appartement", "facture gaz", "soldes hiver", "marché noël", "noel boutiques", "cinéma", "médiateur", "naturalisation", "bourse Cedies", "tutelle parents", "procuration vote", "chasse", "pêche permis", "barbecue parc", "drone", "airbnb", "startup"]);
 var perdues = fr.filter(function (q) { return L.detecter(q); });
 perdues.forEach(function (q) { console.log("fr « " + q + " » : prise pour " + L.detecter(q)); });
 console.log(bons + "/" + total + " questions en cinq langues, " + (fr.length - perdues.length) + "/" + fr.length + " questions françaises reconnues.");

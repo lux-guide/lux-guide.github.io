@@ -32,11 +32,12 @@
 
   // Les mêmes adresses que les modules qui chargent déjà ces fichiers, pour
   // que le cache du navigateur serve aux deux.
+  var URL_LIEUX = "app/carte_accueil.js?v=3";
   var URL_COMMUNES = "cartes/communes_kb.js?v=6";
   // Les 906 communes de l'autre côté de la frontière : 120 Ko une fois
   // compressées, donc jamais demandées d'avance (voir frontaliersVoulus).
   var URL_FRONTALIERS = "cartes/frontaliers_kb.js?v=1";
-  var URL_GUIDE = ["app/fiches/vehicule.js?v=9", "app/kb.js?v=94", "app/avantages.js?v=11"];
+  var URL_GUIDE = ["app/fiches/vehicule.js?v=10", "app/kb.js?v=95", "app/avantages.js?v=11"];
 
   var entete = document.getElementById("entete");
   var racine = entete ? (entete.getAttribute("data-racine") || "") : "";
@@ -401,7 +402,7 @@
   function indexer() {
     var kb = window.KB, co = window.COMMUNES, av = window.AVANTAGES;
     var sig = [kb && kb.fiches ? kb.fiches.length : 0, kb && kb.faq ? kb.faq.length : 0,
-      co && co.communes ? co.communes.length : 0, av && av.liste ? av.liste.length : 0,
+      co && co.communes ? co.communes.length : 0, window.CARTE_ACCUEIL ? 1 : 0, av && av.liste ? av.liste.length : 0,
       window.Entete && window.Entete.familles ? window.Entete.familles.length : 0].join("/");
     // Les fiches peuvent changer sans changer de nombre : elles sont relues à
     // chaque ouverture, c'est quelques millisecondes.
@@ -431,6 +432,16 @@
         var de = /^[AEIOUYH]/i.test(normaliser(c.canton)) ? "Canton d'" : "Canton de ";
         return { g: "commune", id: c.nom, titre: c.nom, sous: c.canton ? de + c.canton : "", meta: "",
           champs: [champ(c.nom, 10), champ(c.canton, 3)] };
+      });
+      // Un village ou un quartier ouvre sa commune : « Bereldange » mène à Walferdange.
+      var parNom = {}, L = (window.CARTE_ACCUEIL && window.CARTE_ACCUEIL.lieux) || {};
+      index.commune.forEach(function (c) { parNom[c.id] = c; });
+      Object.keys(L).forEach(function (nom) {
+        if (!parNom[nom]) return;
+        L[nom].split("|").forEach(function (x) {
+          index.commune.push({ g: "commune", id: nom, titre: x, lieu: true, meta: "",
+            sous: nom === "Luxembourg" ? "Quartier de Luxembourg-Ville" : "Commune " + (/^[AEIOUÉ]/.test(nom) ? "d'" : "de ") + nom, champs: [champ(x, 9)] });
+        });
       });
       var moments = {};
       (av && av.moments ? av.moments : []).forEach(function (m) { moments[m[0]] = m[1]; });
@@ -487,6 +498,7 @@
       return !(u.indexOf("avantages") !== -1 && window.AVANTAGES);
     }));
     else if (!window.AVANTAGES) file.push(URL_GUIDE[2]);
+    if (!window.CARTE_ACCUEIL) file.push(URL_LIEUX);
     if (!window.COMMUNES) file.push(URL_COMMUNES);
     function suite() {
       if (ouvert) { indexer(); rendre(); }

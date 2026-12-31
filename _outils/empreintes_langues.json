@@ -53,7 +53,8 @@
    "Un logement meublé peut-il coûter beaucoup plus cher ?": "3dbe76919ec5",
    "Comment saisir la commission des loyers ?": "1f425fffc9ec",
    "Je veux quitter une colocation, comment faire ?": "9c1c1551bca9",
-   "Mes charges ont beaucoup augmenté, puis-je les contester ?": "8732785ff446"
+   "Mes charges ont beaucoup augmenté, puis-je les contester ?": "8732785ff446",
+   "Le bail est au nom de mon ex, qui est parti, puis-je rester ?": "b4d34ddb59dc"
   },
   "chomage": {
    "corps": "4db5e95c91fe",
@@ -64,13 +65,20 @@
    "Au chômage, puis-je créer mon entreprise et garder mes indemnités ?": "02978affe614",
    "Mon nouveau travail est moins bien payé que l'ancien, existe-t-il une aide ?": "1a5cc6a74bff",
    "Mon entreprise annonce un plan social, quels sont mes droits ?": "6a64995ac103",
-   "Combien de temps dure le chômage ?": "e7ed27fb4f52"
+   "Combien de temps dure le chômage ?": "e7ed27fb4f52",
+   "J'ai perdu mon emploi, vais-je perdre mon titre de séjour ?": "f86fcde14c5a",
+   "Au chômage, puis-je partir en vacances ?": "94215472161a",
+   "Je tombe malade pendant mon chômage, que faire ?": "31c96c3ea75e",
+   "Mon entreprise met tout le monde au chômage partiel, combien vais-je toucher ?": "52dce9c122de"
   },
   "allocations": {
    "corps": "866b6e725801",
    "Combien touche-t-on à la naissance d'un enfant ?": "142d4576f3f6",
    "Quel est le montant des allocations familiales ?": "a2c6881215fc",
-   "Mon enfant a 18 ans, les allocations continuent-elles ?": "46516eb2f0ae"
+   "Mon enfant a 18 ans, les allocations continuent-elles ?": "46516eb2f0ae",
+   "Je suis frontalier, quel pays paie les allocations familiales ?": "5a631be9143a",
+   "En garde alternée, quel parent touche les allocations familiales ?": "772ae39c7f43",
+   "Existe-t-il une aide pour les fournitures scolaires ?": "d4f34e2cc686"
   },
   "garde": {
    "corps": "f689bb139d06",
@@ -80,7 +88,10 @@
    "Comment employer une nounou ou une baby-sitter à la maison ?": "2f35d00658bc",
    "Existe-t-il une aide pour la crèche ?": "2f5ccae02d44",
    "Qui peut garder mon enfant avant et après l'école ?": "16ac0f08879e",
-   "Mes parents peuvent-ils garder mon enfant et être payés ?": "37ea8537c631"
+   "Mes parents peuvent-ils garder mon enfant et être payés ?": "37ea8537c631",
+   "Comment devenir assistant parental ?": "9cd93d6d458c",
+   "Où trouver une colonie de vacances pour mon enfant ?": "99dad412c363",
+   "La crèche va-t-elle coûter moins cher en 2027 ?": "cc0c4b0f25cf"
   },
   "contrat_travail": {
    "corps": "da455144cbe4",
@@ -123,7 +134,11 @@
    "Le trajet jusqu'au travail est-il payé ?": "c246aee3dd9e",
    "Mon patron peut-il me faire travailler le samedi ?": "36a6d82c4335",
    "Je travaille sans contrat écrit, est-ce que j'ai des droits ?": "8fa8dd55a6d7",
-   "Un patron me demande un essai gratuit avant de m'embaucher, est-ce légal ?": "1c529fc55238"
+   "Un patron me demande un essai gratuit avant de m'embaucher, est-ce légal ?": "1c529fc55238",
+   "On me renvoie pendant ma période d'essai, quels sont mes droits ?": "20c0a9da714c",
+   "La prime de Noël ou le 13e mois est-il obligatoire ?": "eb773e4c6b12",
+   "Puis-je refuser les heures supplémentaires ?": "43c852be41fa",
+   "Combien touche-t-on quand on est licencié, selon l'ancienneté ?": "984694bda758"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -139,7 +154,9 @@
    "Est-il facile d'avoir une place en école européenne publique ?": "6d5da2f132e0",
    "Quel lycée choisir pour mon enfant ?": "67b06b77e67e",
    "Je travaille pour une institution européenne, dans quelle école va mon enfant ?": "70a6185c934d",
-   "Les cours de musique ou de danse sont-ils gratuits pour les enfants ?": "7cdea1d7ef86"
+   "Les cours de musique ou de danse sont-ils gratuits pour les enfants ?": "7cdea1d7ef86",
+   "Mon enfant a du mal à l'école, qui peut l'aider ?": "ae9d900dab74",
+   "Mon enfant va-t-il apprendre à lire en français ou en allemand ?": "87a5fc9541f2"
   },
   "impots_classes": {
    "corps": "b7128ff7443e",
@@ -171,7 +188,9 @@
    "Mon employeur ne me donne pas de fiche de salaire": "e10372f3738b",
    "Je suis enceinte et en CDD, que se passe-t-il ?": "bed042b05eb4",
    "Mon chef me crie dessus ou m'humilie, est-ce du harcèlement ?": "1e65e0dd593d",
-   "J'ai reçu un avertissement au travail, que faire ?": "21886ec140d8"
+   "J'ai reçu un avertissement au travail, que faire ?": "21886ec140d8",
+   "Mon patron peut-il me filmer ou me surveiller au travail ?": "9262e12cbc13",
+   "Comment aller au tribunal contre mon employeur ?": "e12cb9bfd8e7"
   },
   "titre_sejour": {
    "corps": "a9d4ecab39a8",
@@ -201,7 +220,8 @@
    "Combien de temps puis-je rester en arrêt maladie ?": "9d252a6e3ee9",
    "Faut-il un certificat médical pour un seul jour de maladie ?": "3291a04bf0be",
    "Après un long arrêt, puis-je reprendre le travail petit à petit ?": "6820d90b3684",
-   "Je suis frontalier et malade, à qui envoyer mon arrêt ?": "4e7a909fa9c8"
+   "Je suis frontalier et malade, à qui envoyer mon arrêt ?": "4e7a909fa9c8",
+   "Mon arrêt maladie se termine et je ne vais pas mieux, que faire ?": "12b36fd25625"
   },
   "frontalier": {
    "corps": "be9038450d3c",
@@ -235,7 +255,13 @@
    "Une complémentaire santé est-elle utile ?": "49758887f0ab",
    "J'habite au Luxembourg mais je travaille dans un pays voisin, où suis-je assuré ?": "0616c154a969",
    "Les séances d'orthophonie sont-elles remboursées ?": "249f9aa9d482",
-   "J'ai du diabète, le lecteur et les capteurs sont-ils remboursés ?": "10d8e5e7d549"
+   "J'ai du diabète, le lecteur et les capteurs sont-ils remboursés ?": "10d8e5e7d549",
+   "Un appareil auditif est-il remboursé ?": "230d87616a23",
+   "Les séances de kiné sont-elles remboursées ?": "e19f17255a06",
+   "Puis-je me faire opérer dans un autre pays et être remboursé ?": "1d8692051e0d",
+   "J'ai reçu une facture après l'hôpital, est-ce normal ?": "95ed3a107e85",
+   "La CNS refuse de me rembourser, comment contester ?": "e1efed0974d7",
+   "Puis-je choisir ou changer de caisse de maladie ?": "593c4277ee71"
   },
   "banque": {
    "corps": "018bb76126ed",
@@ -275,7 +301,9 @@
    "Comment passer le permis de conduire, et à quel prix ?": "1a8c31c9addc",
    "Un permis de conduire européen reste-t-il valable ?": "9289e7838520",
    "Comment contester une amende de la route ?": "5dfefe0d2d28",
-   "La police m'a retiré mon permis, que faire ?": "533761e651ad"
+   "La police m'a retiré mon permis, que faire ?": "533761e651ad",
+   "Combien coûte un excès de vitesse au Luxembourg ?": "ce77c2855089",
+   "J'ai perdu mon permis de conduire, ou on me l'a volé, que faire ?": "9433ef26376e"
   },
   "probleme_logement": {
    "corps": "9cabe761e72c",
@@ -295,11 +323,20 @@
    "Mon voisin construit trop près de chez moi, que faire ?": "4faa71c46866",
    "Serrure, vitre ou frigo du logement en panne : qui paie ?": "3ee23bdadd82",
    "Rats, souris ou punaises de lit dans mon logement, que faire ?": "92750005f2e3",
-   "Ma facture d'eau est trop élevée, que faire ?": "2e5bf869a873"
+   "Ma facture d'eau est trop élevée, que faire ?": "2e5bf869a873",
+   "Il y a un dégât des eaux chez moi, que faire ?": "b203cc9f27a6",
+   "Dois-je repeindre l'appartement avant de partir ?": "95bdfa429a3d",
+   "Ma facture d'électricité est trop élevée, que faire ?": "701d88068e3e",
+   "À quelle distance du voisin planter une haie ou un arbre ?": "9843897cbd07",
+   "J'ai un nid de frelons ou de guêpes chez moi, que faire ?": "76ba83bb3ef0",
+   "Il y a de la moisissure dans mon logement, que faire ?": "f0a6adb78ac7",
+   "Un chantier fait du bruit tôt le matin, est-ce permis ?": "c098d20d2736"
   },
   "violences": {
    "corps": "c91e3299a1fd",
-   "Je subis des violences à la maison, qui appeler ?": "d69db71ab058"
+   "Je subis des violences à la maison, qui appeler ?": "d69db71ab058",
+   "J'ai été agressé dans la rue, que faire ?": "ae6ad0f26ea5",
+   "Quelqu'un me suit ou me harcèle, au téléphone ou sur internet, que faire ?": "14dde3caa2d3"
   },
   "conges": {
    "corps": "ccb7c24b7cab",
@@ -312,7 +349,9 @@
    "Qu'est-ce qu'une convention collective, et comment savoir si j'en ai une ?": "f23d3e082a8d",
    "Puis-je prendre un congé sans solde ?": "58b5971b894a",
    "Puis-je avoir un congé pour suivre une formation ?": "99e5fe1d2241",
-   "Je tombe malade pendant mes congés, est-ce que je perds mes jours ?": "407b142cfc13"
+   "Je tombe malade pendant mes congés, est-ce que je perds mes jours ?": "407b142cfc13",
+   "Mon patron peut-il me faire travailler un jour férié ?": "b623ac92dffe",
+   "Je viens de commencer, quand puis-je prendre des congés ?": "0f554c564141"
   },
   "conge_parental": {
    "corps": "840e32dcb4bc",
@@ -327,18 +366,20 @@
    "Comment adopter un enfant ?": "5b3ffc077e93",
    "Quel nom de famille donner à notre bébé ?": "094c9ffe1946",
    "Comment reconnaître mon enfant si nous ne sommes pas mariés ?": "a31535507083",
-   "Puis-je allaiter ou tirer mon lait pendant le travail ?": "5cadfbde4afb"
+   "Puis-je allaiter ou tirer mon lait pendant le travail ?": "5cadfbde4afb",
+   "Puis-je travailler pendant mon congé parental ?": "132656de6063"
   },
   "pension": {
    "corps": "49c619c98413",
    "Puis-je toucher ma pension luxembourgeoise à l'étranger ?": "4ee62ec3932c",
    "Je pars bientôt à la retraite, quelles démarches faire ?": "365963f3ca7a",
-   "Puis-je travailler en touchant ma pension ?": "5247888c17a6",
+   "Puis-je travailler en touchant ma pension ?": "83c5f762d36b",
    "Combien vais-je toucher de pension ?": "1a38a930a0cc",
    "À quel âge peut-on partir à la retraite au Luxembourg ?": "f0f7c6905760",
    "J'ai travaillé en France puis au Luxembourg, est-ce que mes années françaises comptent ?": "887309b0dc68",
    "Je vis au Luxembourg avec une pension française, belge ou allemande : où payer l'impôt ?": "ee9c4007276f",
-   "Où voir mon relevé de carrière pour la pension ?": "a6243143db7d"
+   "Où voir mon relevé de carrière pour la pension ?": "a6243143db7d",
+   "Je vis à l'étranger avec une pension luxembourgeoise, dois-je envoyer un certificat de vie ?": "7dcbca42aa0b"
   },
   "sante_pratique": {
    "corps": "9c3e15276e63",
@@ -352,7 +393,7 @@
    "À quel âge peut-on acheter de l'alcool ou des cigarettes ?": "4babd3f74938",
    "Je ne vais pas bien, à qui parler tout de suite ?": "2bca8b68e708",
    "Comment trouver un médecin ou un pédiatre ?": "8ea52c03a636",
-   "Quel numéro d'urgence appeler ?": "fa53773b6e81",
+   "Quel numéro d'urgence appeler ?": "d919458c1fea",
    "J'ai mal aux dents la nuit ou le week-end, qui appeler ?": "0f100c87ca6b",
    "Où se faire vacciner, et est-ce remboursé ?": "d64b0c136b3a",
    "C'est quoi un médecin référent ou médecin traitant ?": "2ae632328004",
@@ -364,18 +405,24 @@
    "Suis-je donneur d'organes au Luxembourg ?": "2bf6c3f62e77",
    "Où faire un test du VIH gratuit et anonyme ?": "6d1a17370e81",
    "Alcool, drogue, jeux : où trouver de l'aide ?": "1db016ba94e0",
-   "L'ambulance est-elle remboursée ?": "c89f0f402f39"
+   "L'ambulance est-elle remboursée ?": "c89f0f402f39",
+   "Il y a le feu ou une odeur de gaz, que faire ?": "40f629453649",
+   "Mon enfant a avalé un produit dangereux, que faire ?": "bca52ce66adb",
+   "Mon enfant ou un proche a disparu, que faire ?": "78a38d98eba7",
+   "Où voir mes résultats d'analyses et mon dossier médical en ligne ?": "cdff55428f36",
+   "Peut-on boire l'eau du robinet au Luxembourg ?": "3ee2c4a70dc9"
   },
   "declaration_impot": {
    "corps": "129d527d6c44",
    "Comment récupérer un trop-payé d'impôt sur mon salaire ?": "b6866f1cc48b",
    "Suis-je obligé de faire une déclaration d'impôt au Luxembourg ?": "7e000bce8895",
    "Je ne suis pas d'accord avec mon bulletin d'impôt, que faire ?": "8f7955b8b6b7",
-   "Mes gains en crypto ou en bourse sont-ils imposés ?": "f32b74cb8aae",
+   "Mes gains en crypto ou en bourse sont-ils imposés ?": "817db79c1e93",
    "Quelle est la date limite pour la déclaration d'impôt ?": "41cac951b318",
    "Quand vais-je recevoir mon remboursement d'impôt ?": "f762d15a4a6b",
    "Faut-il payer un impôt sur les intérêts de mon épargne ?": "c168592a19c0",
-   "Je ne peux pas payer mes impôts d'un coup, que faire ?": "0f5e526f15c2"
+   "Je ne peux pas payer mes impôts d'un coup, que faire ?": "0f5e526f15c2",
+   "Je vends mes affaires sur Vinted ou Facebook, dois-je payer un impôt ?": "362ba09090b7"
   },
   "deductions": {
    "corps": "9fb149ce3cf6",
@@ -402,7 +449,9 @@
    "Comment sont partagées les charges de copropriété ?": "f8a2ec963cd6",
    "La TVA sur un logement neuf est-elle toujours de 3 % ?": "9d4da8b3db72",
    "Pouvons-nous acheter un logement à deux sans être mariés ?": "028e5fac6f37",
-   "Acheter sur plan (VEFA) : quand dois-je payer ?": "f10b83ef6990"
+   "Acheter sur plan (VEFA) : quand dois-je payer ?": "f10b83ef6990",
+   "Je loue mon garage, mon parking ou mon logement : dois-je le déclarer ?": "2e21134e7a48",
+   "Ma maison neuve a des fissures ou des défauts, qui doit réparer ?": "fab995df8420"
   },
   "vehicule": {
    "corps": "f6cb06fe922b",
@@ -416,7 +465,11 @@
    "La carte grise n'est pas au nom du vendeur, est-ce bloquant ?": "edff403545be",
    "Comment s'immatricule un véhicule importé ?": "b0a88f786dc4",
    "Ma voiture est refusée au contrôle technique, que faire ?": "fe2a6d2d9c00",
-   "Où passer le contrôle technique et combien ça coûte ?": "1d8916ab48a4"
+   "Où passer le contrôle technique et combien ça coûte ?": "1d8916ab48a4",
+   "Que vérifier quand j'achète une voiture d'occasion au Luxembourg ?": "99c4b653c1de",
+   "Tous les combien faut-il passer le contrôle technique ?": "31658b7bf56c",
+   "Combien coûte une plaque personnalisée ?": "d5e2a2b94173",
+   "Dois-je avancer la prime pour une voiture électrique ?": "7ff97497d9c2"
   },
   "demenager": {
    "corps": "abb2cdcfee58",
@@ -432,7 +485,9 @@
    "Puis-je garder mon numéro de téléphone si je change d'opérateur ?": "410d3ce13b8e",
    "Comment comparer les offres d'internet et de téléphone ?": "c68b01cad8ab",
    "Combien de temps pour avoir internet ?": "fb3b5db316b8",
-   "Comment résilier mon contrat internet ou de téléphone ?": "22dc95c3e424"
+   "Comment résilier mon contrat internet ou de téléphone ?": "22dc95c3e424",
+   "Faut-il payer une redevance télé au Luxembourg ?": "cf03b643af03",
+   "Internet ne marche plus chez moi, que faire ?": "bd07c2b49a54"
   },
   "independant": {
    "corps": "e7d1dbb4ec4e",
@@ -441,7 +496,8 @@
    "Combien coûtent les cotisations sociales quand on est indépendant ?": "4f0adb52caca",
    "Comment un indépendant paie-t-il ses impôts ?": "192807a5a4de",
    "Comment ouvrir un restaurant ou un café ?": "474cab035200",
-   "Peut-on exercer une activité indépendante en plus d'un emploi salarié ?": "16d433df8b96"
+   "Peut-on exercer une activité indépendante en plus d'un emploi salarié ?": "16d433df8b96",
+   "Faut-il une autorisation pour vendre en ligne ?": "e249de432e96"
   },
   "etudes": {
    "corps": "0653a7f266e7",
@@ -471,7 +527,8 @@
    "Peut-on se marier seulement à l'église ?": "9940f2063e44",
    "Combien de temps à l'avance faut-il déposer un dossier de mariage à la commune ?": "580338fb678c",
    "On vient de se pacser, est-ce qu'on passe tout de suite en classe 2 ?": "c336770f67b5",
-   "Mon PACS français ou ma cohabitation légale belge est-il reconnu au Luxembourg ?": "e9753d0929bd"
+   "Mon PACS français ou ma cohabitation légale belge est-il reconnu au Luxembourg ?": "e9753d0929bd",
+   "Quand passe-t-on en classe d'impôt 2 après un mariage ?": "e47d741dd6a0"
   },
   "emploi": {
    "corps": "8a7fa8a01ee4",
@@ -486,13 +543,15 @@
    "Comment se passe le recrutement dans la fonction publique ?": "2361812b747c",
    "Adulte, puis-je reprendre des études ou passer mon diplôme ?": "d1339e20d6e0",
    "Comment devenir chauffeur de bus au Luxembourg ?": "58dfc384140e",
-   "Comment devenir chauffeur de taxi ?": "1c2ff74dfc80"
+   "Comment devenir chauffeur de taxi ?": "1c2ff74dfc80",
+   "Puis-je faire un apprentissage à l'âge adulte ?": "55b41829e8e0"
   },
   "separation": {
    "corps": "48a27db631b6",
    "Qui garde le logement en cas de divorce ?": "2e63e51a2dbe",
    "Comment divorcer au Luxembourg ?": "d84c752498ea",
-   "Mon ex veut déménager avec les enfants, en a-t-il le droit ?": "5c2df03b51d1"
+   "Mon ex veut déménager avec les enfants, en a-t-il le droit ?": "5c2df03b51d1",
+   "Comment se calcule la pension alimentaire pour un enfant ?": "94d224c8f5fb"
   },
   "deces": {
    "corps": "6e55d8ac6096",
@@ -503,7 +562,8 @@
    "Comment faire un testament ?": "ac059e4bb53c",
    "Une donation, combien ça coûte et qui s'en occupe ?": "f0ebe9d35389",
    "Combien coûte une donation de sa maison à ses enfants ?": "61a2a7243fa6",
-   "Mon conjoint est décédé, ai-je droit à une pension ?": "9b5a1a7bb5cd"
+   "Mon conjoint est décédé, ai-je droit à une pension ?": "9b5a1a7bb5cd",
+   "Puis-je refuser un héritage, par exemple s'il y a des dettes ?": "28b692fcb6c8"
   },
   "handicap": {
    "corps": "b4e74b802751",
@@ -542,14 +602,20 @@
    "Mon vol est annulé ou en retard, à quoi ai-je droit ?": "41f8ff23dd30",
    "Mon assurance refuse de me payer, que faire ?": "735a765ee6f8",
    "J'ai commandé sur internet et rien n'est arrivé, que faire ?": "44c64c441e95",
-   "Mon achat est cassé ou défectueux, que puis-je demander ?": "38bf797958b7"
+   "Mon achat est cassé ou défectueux, que puis-je demander ?": "38bf797958b7",
+   "Combien de temps faut-il garder ses papiers ?": "7079253f787f",
+   "J'ai reçu une convocation au tribunal, que faire ?": "bd5e6fbd1d49",
+   "J'ai changé d'avis, le magasin doit-il me rembourser ?": "55b229c48cc0",
+   "Comment porter plainte à la police ?": "de1f5f874858",
+   "Ma voiture d'occasion a un défaut, le garage doit-il réparer ?": "9dbd96c3fcf8"
   },
   "assurance_habitation": {
    "corps": "911fb5251bc3",
    "Faut-il une assurance pour louer un logement ?": "d2fdf10d7ac0",
    "On m'a volé mon vélo ou mon téléphone, que faire ?": "f70047f4b893",
    "À quel moment souscrire l'assurance habitation ?": "9f800933b8eb",
-   "Comment comparer deux contrats d'assurance ?": "296175d87db6"
+   "Comment comparer deux contrats d'assurance ?": "296175d87db6",
+   "On a cambriolé mon logement, que faire ?": "21fe86568566"
   },
   "assurance_auto": {
    "corps": "74af756afb39",
@@ -560,7 +626,10 @@
    "Comment résilier mon assurance auto ou habitation ?": "c603015fd008",
    "Quand faut-il changer ses pneus ?": "f7f8f907373c",
    "Faut-il un relevé d'information pour assurer sa voiture au Luxembourg ?": "498d4814c276",
-   "J'ai conduit la voiture d'un proche sans être inscrit au contrat, est-ce que ça compte ?": "f0a2fee88d04"
+   "J'ai conduit la voiture d'un proche sans être inscrit au contrat, est-ce que ça compte ?": "f0a2fee88d04",
+   "Ma voiture tombe en panne sur l'autoroute, que faire ?": "7bbb258a4e11",
+   "Jusqu'à quel âge faut-il un siège auto pour un enfant ?": "7507d4ab3d4b",
+   "Que risque-t-on à conduire sans assurance ?": "2eb8a4bd20b8"
   },
   "quitter": {
    "corps": "77c00c9ee5be",
@@ -581,7 +650,8 @@
    "Comment obtenir ou renouveler une carte d'identité ?": "cd0f0bf72f1c",
    "Peut-on changer de nom ou de prénom ?": "4f7b3f413572",
    "J'ai trouvé un portefeuille ou un téléphone, que faire ?": "793a7b899c28",
-   "Puis-je voyager seul avec mon enfant ?": "a060b9e7c6e6"
+   "Puis-je voyager seul avec mon enfant ?": "a060b9e7c6e6",
+   "Quelqu'un peut-il retirer ma carte d'identité ou mon passeport à ma place ?": "da022496e4bc"
   },
   "administration": {
    "corps": "2fcedf1de262",
@@ -595,7 +665,8 @@
   },
   "emmenagement": {
    "corps": "51beeab3b2ab",
-   "Faut-il un permis pour un abri de jardin ou de petits travaux ?": "48970064b523"
+   "Faut-il un permis pour un abri de jardin ou de petits travaux ?": "48970064b523",
+   "Je viens d'un pays hors de l'Union : dois-je payer la douane sur mes meubles ?": "8cadc3930f7c"
   },
   "animaux": {
    "corps": "8c466a4d1e65",
@@ -604,7 +675,10 @@
    "Mon chien ou mon chat vient d'un pays hors de l'Union européenne, que faut-il ?": "dc10805ad315",
    "J'ai trouvé ou perdu un chat ou un chien, que faire ?": "77b3e564a752",
    "Mon chien doit-il être tenu en laisse au Luxembourg ?": "8093ab45174f",
-   "Combien coûte la taxe sur les chiens ?": "2803e3b10731"
+   "Combien coûte la taxe sur les chiens ?": "2803e3b10731",
+   "Un chien a mordu quelqu'un, que faire ?": "dced21dbb482",
+   "Mon chien peut-il prendre le bus, le tram ou le train ?": "e11127c71fa8",
+   "Je veux adopter un chien, par où commencer ?": "4582e4845c1b"
   },
   "dechets": {
    "corps": "07744034348e",
@@ -612,7 +686,11 @@
    "Où jeter un vieux canapé ou un meuble ?": "a64d3d35ad62",
    "Que faire des vieux médicaments ?": "685bb84d0609",
    "Que faire de mon sapin de Noël après les fêtes ?": "b89f3c780f34",
-   "Comment fonctionne le tri des déchets ?": "6d8074ea284e"
+   "Comment fonctionne le tri des déchets ?": "6d8074ea284e",
+   "Quel jour passe le camion des poubelles ?": "75ef043e5996",
+   "Où jeter une vieille télé, un frigo ou un petit appareil électrique ?": "f00f34ac3717",
+   "Ma poubelle n'a pas été vidée, qui appeler ?": "46449be368cf",
+   "Que mettre dans le sac bleu ?": "c4cf939bffbf"
   },
   "choisir_commune": {
    "corps": "681b8f746416",
@@ -627,7 +705,9 @@
   },
   "logement_abordable": {
    "corps": "c7141f6ebbd6",
-   "Qui peut prétendre à un logement à coût modéré ?": "0bbd5e1837a4"
+   "Qui peut prétendre à un logement à coût modéré ?": "0bbd5e1837a4",
+   "Comment demander un logement social ou abordable à louer ?": "6ce72cb4b181",
+   "Quel est le loyer d'un logement social ?": "33a521782c05"
   },
   "conseil_fiscal": {
    "corps": "7d332d4e699c",
@@ -665,7 +745,8 @@
    "Quelles fêtes ont lieu chaque année au Luxembourg ?": "c9a9db4b1294",
    "Combien coûte la visite des casemates et du château de Vianden ?": "f9a2b19cd895",
    "Quand les magasins sont-ils ouverts au Luxembourg ?": "a87d683779c7",
-   "Puis-je tirer un feu d'artifice ou des pétards au Nouvel An ?": "23128f9796e6"
+   "Puis-je tirer un feu d'artifice ou des pétards au Nouvel An ?": "23128f9796e6",
+   "Peut-on faire du camping sauvage ?": "384189587414"
   }
  },
  "de": {
@@ -722,7 +803,8 @@
    "Un logement meublé peut-il coûter beaucoup plus cher ?": "3dbe76919ec5",
    "Comment saisir la commission des loyers ?": "1f425fffc9ec",
    "Je veux quitter une colocation, comment faire ?": "9c1c1551bca9",
-   "Mes charges ont beaucoup augmenté, puis-je les contester ?": "8732785ff446"
+   "Mes charges ont beaucoup augmenté, puis-je les contester ?": "8732785ff446",
+   "Le bail est au nom de mon ex, qui est parti, puis-je rester ?": "b4d34ddb59dc"
   },
   "chomage": {
    "corps": "4db5e95c91fe",
@@ -733,13 +815,20 @@
    "Au chômage, puis-je créer mon entreprise et garder mes indemnités ?": "02978affe614",
    "Mon nouveau travail est moins bien payé que l'ancien, existe-t-il une aide ?": "1a5cc6a74bff",
    "Mon entreprise annonce un plan social, quels sont mes droits ?": "6a64995ac103",
-   "Combien de temps dure le chômage ?": "e7ed27fb4f52"
+   "Combien de temps dure le chômage ?": "e7ed27fb4f52",
+   "J'ai perdu mon emploi, vais-je perdre mon titre de séjour ?": "f86fcde14c5a",
+   "Au chômage, puis-je partir en vacances ?": "94215472161a",
+   "Je tombe malade pendant mon chômage, que faire ?": "31c96c3ea75e",
+   "Mon entreprise met tout le monde au chômage partiel, combien vais-je toucher ?": "52dce9c122de"
   },
   "allocations": {
    "corps": "866b6e725801",
    "Combien touche-t-on à la naissance d'un enfant ?": "142d4576f3f6",
    "Quel est le montant des allocations familiales ?": "a2c6881215fc",
-   "Mon enfant a 18 ans, les allocations continuent-elles ?": "46516eb2f0ae"
+   "Mon enfant a 18 ans, les allocations continuent-elles ?": "46516eb2f0ae",
+   "Je suis frontalier, quel pays paie les allocations familiales ?": "5a631be9143a",
+   "En garde alternée, quel parent touche les allocations familiales ?": "772ae39c7f43",
+   "Existe-t-il une aide pour les fournitures scolaires ?": "d4f34e2cc686"
   },
   "garde": {
    "corps": "f689bb139d06",
@@ -749,7 +838,10 @@
    "Comment employer une nounou ou une baby-sitter à la maison ?": "2f35d00658bc",
    "Existe-t-il une aide pour la crèche ?": "2f5ccae02d44",
    "Qui peut garder mon enfant avant et après l'école ?": "16ac0f08879e",
-   "Mes parents peuvent-ils garder mon enfant et être payés ?": "37ea8537c631"
+   "Mes parents peuvent-ils garder mon enfant et être payés ?": "37ea8537c631",
+   "Comment devenir assistant parental ?": "9cd93d6d458c",
+   "Où trouver une colonie de vacances pour mon enfant ?": "99dad412c363",
+   "La crèche va-t-elle coûter moins cher en 2027 ?": "cc0c4b0f25cf"
   },
   "contrat_travail": {
    "corps": "da455144cbe4",
@@ -792,7 +884,11 @@
    "Le trajet jusqu'au travail est-il payé ?": "c246aee3dd9e",
    "Mon patron peut-il me faire travailler le samedi ?": "36a6d82c4335",
    "Je travaille sans contrat écrit, est-ce que j'ai des droits ?": "8fa8dd55a6d7",
-   "Un patron me demande un essai gratuit avant de m'embaucher, est-ce légal ?": "1c529fc55238"
+   "Un patron me demande un essai gratuit avant de m'embaucher, est-ce légal ?": "1c529fc55238",
+   "On me renvoie pendant ma période d'essai, quels sont mes droits ?": "20c0a9da714c",
+   "La prime de Noël ou le 13e mois est-il obligatoire ?": "eb773e4c6b12",
+   "Puis-je refuser les heures supplémentaires ?": "43c852be41fa",
+   "Combien touche-t-on quand on est licencié, selon l'ancienneté ?": "984694bda758"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -808,7 +904,9 @@
    "Quel lycée choisir pour mon enfant ?": "67b06b77e67e",
    "Je ne comprends pas l'enseignant de mon enfant, qui peut traduire ?": "9239baee56cd",
    "Je travaille pour une institution européenne, dans quelle école va mon enfant ?": "70a6185c934d",
-   "Les cours de musique ou de danse sont-ils gratuits pour les enfants ?": "7cdea1d7ef86"
+   "Les cours de musique ou de danse sont-ils gratuits pour les enfants ?": "7cdea1d7ef86",
+   "Mon enfant a du mal à l'école, qui peut l'aider ?": "ae9d900dab74",
+   "Mon enfant va-t-il apprendre à lire en français ou en allemand ?": "87a5fc9541f2"
   },
   "impots_classes": {
    "corps": "b7128ff7443e",
@@ -840,7 +938,9 @@
    "Mon employeur ne me donne pas de fiche de salaire": "e10372f3738b",
    "Je suis enceinte et en CDD, que se passe-t-il ?": "bed042b05eb4",
    "Mon chef me crie dessus ou m'humilie, est-ce du harcèlement ?": "1e65e0dd593d",
-   "J'ai reçu un avertissement au travail, que faire ?": "21886ec140d8"
+   "J'ai reçu un avertissement au travail, que faire ?": "21886ec140d8",
+   "Mon patron peut-il me filmer ou me surveiller au travail ?": "9262e12cbc13",
+   "Comment aller au tribunal contre mon employeur ?": "e12cb9bfd8e7"
   },
   "maladie": {
    "corps": "d1f9901755e6",
@@ -851,7 +951,8 @@
    "Combien de temps puis-je rester en arrêt maladie ?": "9d252a6e3ee9",
    "Faut-il un certificat médical pour un seul jour de maladie ?": "3291a04bf0be",
    "Je suis épuisé par mon travail, je pense au burn-out : que faire ?": "0c2cb7d6be19",
-   "Je suis frontalier et malade, à qui envoyer mon arrêt ?": "4e7a909fa9c8"
+   "Je suis frontalier et malade, à qui envoyer mon arrêt ?": "4e7a909fa9c8",
+   "Mon arrêt maladie se termine et je ne vais pas mieux, que faire ?": "12b36fd25625"
   },
   "frontalier": {
    "corps": "be9038450d3c",
@@ -885,7 +986,13 @@
    "Une complémentaire santé est-elle utile ?": "49758887f0ab",
    "Suis-je couvert si je tombe malade en vacances à l'étranger ?": "bd3f354c7dc2",
    "Les séances d'orthophonie sont-elles remboursées ?": "249f9aa9d482",
-   "J'ai du diabète, le lecteur et les capteurs sont-ils remboursés ?": "10d8e5e7d549"
+   "J'ai du diabète, le lecteur et les capteurs sont-ils remboursés ?": "10d8e5e7d549",
+   "Un appareil auditif est-il remboursé ?": "230d87616a23",
+   "Les séances de kiné sont-elles remboursées ?": "e19f17255a06",
+   "Puis-je me faire opérer dans un autre pays et être remboursé ?": "1d8692051e0d",
+   "J'ai reçu une facture après l'hôpital, est-ce normal ?": "95ed3a107e85",
+   "La CNS refuse de me rembourser, comment contester ?": "e1efed0974d7",
+   "Puis-je choisir ou changer de caisse de maladie ?": "593c4277ee71"
   },
   "banque": {
    "corps": "018bb76126ed",
@@ -925,7 +1032,9 @@
    "Comment contester une amende de la route ?": "5dfefe0d2d28",
    "Mon permis vient d'un pays hors d'Europe, est-il valable ?": "6d962b7a0af6",
    "Un permis de conduire européen reste-t-il valable ?": "9289e7838520",
-   "La police m'a retiré mon permis, que faire ?": "533761e651ad"
+   "La police m'a retiré mon permis, que faire ?": "533761e651ad",
+   "Combien coûte un excès de vitesse au Luxembourg ?": "ce77c2855089",
+   "J'ai perdu mon permis de conduire, ou on me l'a volé, que faire ?": "9433ef26376e"
   },
   "probleme_logement": {
    "corps": "9cabe761e72c",
@@ -945,11 +1054,20 @@
    "Mon voisin construit trop près de chez moi, que faire ?": "4faa71c46866",
    "Serrure, vitre ou frigo du logement en panne : qui paie ?": "3ee23bdadd82",
    "Rats, souris ou punaises de lit dans mon logement, que faire ?": "92750005f2e3",
-   "Ma facture d'eau est trop élevée, que faire ?": "2e5bf869a873"
+   "Ma facture d'eau est trop élevée, que faire ?": "2e5bf869a873",
+   "Il y a un dégât des eaux chez moi, que faire ?": "b203cc9f27a6",
+   "Dois-je repeindre l'appartement avant de partir ?": "95bdfa429a3d",
+   "Ma facture d'électricité est trop élevée, que faire ?": "701d88068e3e",
+   "À quelle distance du voisin planter une haie ou un arbre ?": "9843897cbd07",
+   "J'ai un nid de frelons ou de guêpes chez moi, que faire ?": "76ba83bb3ef0",
+   "Il y a de la moisissure dans mon logement, que faire ?": "f0a6adb78ac7",
+   "Un chantier fait du bruit tôt le matin, est-ce permis ?": "c098d20d2736"
   },
   "violences": {
    "corps": "c91e3299a1fd",
-   "Je subis des violences à la maison, qui appeler ?": "d69db71ab058"
+   "Je subis des violences à la maison, qui appeler ?": "d69db71ab058",
+   "J'ai été agressé dans la rue, que faire ?": "ae6ad0f26ea5",
+   "Quelqu'un me suit ou me harcèle, au téléphone ou sur internet, que faire ?": "14dde3caa2d3"
   },
   "conges": {
    "corps": "ccb7c24b7cab",
@@ -962,7 +1080,9 @@
    "Qu'est-ce qu'une convention collective, et comment savoir si j'en ai une ?": "f23d3e082a8d",
    "Puis-je prendre un congé sans solde ?": "58b5971b894a",
    "Puis-je avoir un congé pour suivre une formation ?": "99e5fe1d2241",
-   "Je tombe malade pendant mes congés, est-ce que je perds mes jours ?": "407b142cfc13"
+   "Je tombe malade pendant mes congés, est-ce que je perds mes jours ?": "407b142cfc13",
+   "Mon patron peut-il me faire travailler un jour férié ?": "b623ac92dffe",
+   "Je viens de commencer, quand puis-je prendre des congés ?": "0f554c564141"
   },
   "conge_parental": {
    "corps": "840e32dcb4bc",
@@ -977,18 +1097,20 @@
    "Comment adopter un enfant ?": "5b3ffc077e93",
    "Quel nom de famille donner à notre bébé ?": "094c9ffe1946",
    "Comment reconnaître mon enfant si nous ne sommes pas mariés ?": "a31535507083",
-   "Puis-je allaiter ou tirer mon lait pendant le travail ?": "5cadfbde4afb"
+   "Puis-je allaiter ou tirer mon lait pendant le travail ?": "5cadfbde4afb",
+   "Puis-je travailler pendant mon congé parental ?": "132656de6063"
   },
   "pension": {
    "corps": "49c619c98413",
    "Je vis au Luxembourg avec une pension française, belge ou allemande : où payer l'impôt ?": "ee9c4007276f",
    "Je pars bientôt à la retraite, quelles démarches faire ?": "365963f3ca7a",
-   "Puis-je travailler en touchant ma pension ?": "5247888c17a6",
+   "Puis-je travailler en touchant ma pension ?": "83c5f762d36b",
    "Combien vais-je toucher de pension ?": "1a38a930a0cc",
    "À quel âge peut-on partir à la retraite au Luxembourg ?": "f0f7c6905760",
    "J'ai travaillé en France puis au Luxembourg, est-ce que mes années françaises comptent ?": "887309b0dc68",
    "Où voir mon relevé de carrière pour la pension ?": "a6243143db7d",
-   "Puis-je toucher ma pension luxembourgeoise à l'étranger ?": "4ee62ec3932c"
+   "Puis-je toucher ma pension luxembourgeoise à l'étranger ?": "4ee62ec3932c",
+   "Je vis à l'étranger avec une pension luxembourgeoise, dois-je envoyer un certificat de vie ?": "7dcbca42aa0b"
   },
   "sante_pratique": {
    "corps": "9c3e15276e63",
@@ -1002,7 +1124,7 @@
    "À quel âge peut-on acheter de l'alcool ou des cigarettes ?": "4babd3f74938",
    "Je ne vais pas bien, à qui parler tout de suite ?": "2bca8b68e708",
    "Comment trouver un médecin ou un pédiatre ?": "8ea52c03a636",
-   "Quel numéro d'urgence appeler ?": "fa53773b6e81",
+   "Quel numéro d'urgence appeler ?": "d919458c1fea",
    "J'ai mal aux dents la nuit ou le week-end, qui appeler ?": "0f100c87ca6b",
    "Où se faire vacciner, et est-ce remboursé ?": "d64b0c136b3a",
    "C'est quoi un médecin référent ou médecin traitant ?": "2ae632328004",
@@ -1014,18 +1136,24 @@
    "Suis-je donneur d'organes au Luxembourg ?": "2bf6c3f62e77",
    "Où faire un test du VIH gratuit et anonyme ?": "6d1a17370e81",
    "Alcool, drogue, jeux : où trouver de l'aide ?": "1db016ba94e0",
-   "L'ambulance est-elle remboursée ?": "c89f0f402f39"
+   "L'ambulance est-elle remboursée ?": "c89f0f402f39",
+   "Il y a le feu ou une odeur de gaz, que faire ?": "40f629453649",
+   "Mon enfant a avalé un produit dangereux, que faire ?": "bca52ce66adb",
+   "Mon enfant ou un proche a disparu, que faire ?": "78a38d98eba7",
+   "Où voir mes résultats d'analyses et mon dossier médical en ligne ?": "cdff55428f36",
+   "Peut-on boire l'eau du robinet au Luxembourg ?": "3ee2c4a70dc9"
   },
   "declaration_impot": {
    "corps": "129d527d6c44",
    "Comment récupérer un trop-payé d'impôt sur mon salaire ?": "b6866f1cc48b",
    "Suis-je obligé de faire une déclaration d'impôt au Luxembourg ?": "7e000bce8895",
    "Je ne suis pas d'accord avec mon bulletin d'impôt, que faire ?": "8f7955b8b6b7",
-   "Mes gains en crypto ou en bourse sont-ils imposés ?": "f32b74cb8aae",
+   "Mes gains en crypto ou en bourse sont-ils imposés ?": "817db79c1e93",
    "Quelle est la date limite pour la déclaration d'impôt ?": "41cac951b318",
    "Quand vais-je recevoir mon remboursement d'impôt ?": "f762d15a4a6b",
    "Faut-il payer un impôt sur les intérêts de mon épargne ?": "c168592a19c0",
-   "Je ne peux pas payer mes impôts d'un coup, que faire ?": "0f5e526f15c2"
+   "Je ne peux pas payer mes impôts d'un coup, que faire ?": "0f5e526f15c2",
+   "Je vends mes affaires sur Vinted ou Facebook, dois-je payer un impôt ?": "362ba09090b7"
   },
   "deductions": {
    "corps": "9fb149ce3cf6",
@@ -1052,7 +1180,9 @@
    "Existe-t-il une prime de l'État pour acheter son logement ?": "d21f5bd41dba",
    "Acheter un logement à deux sans être mariés, à quoi faire attention ?": "eee0763d1109",
    "Pouvons-nous acheter un logement à deux sans être mariés ?": "028e5fac6f37",
-   "Acheter sur plan (VEFA) : quand dois-je payer ?": "f10b83ef6990"
+   "Acheter sur plan (VEFA) : quand dois-je payer ?": "f10b83ef6990",
+   "Je loue mon garage, mon parking ou mon logement : dois-je le déclarer ?": "2e21134e7a48",
+   "Ma maison neuve a des fissures ou des défauts, qui doit réparer ?": "fab995df8420"
   },
   "vehicule": {
    "corps": "f6cb06fe922b",
@@ -1066,7 +1196,11 @@
    "La carte grise n'est pas au nom du vendeur, est-ce bloquant ?": "edff403545be",
    "Comment s'immatricule un véhicule importé ?": "b0a88f786dc4",
    "Ma voiture est refusée au contrôle technique, que faire ?": "fe2a6d2d9c00",
-   "Où passer le contrôle technique et combien ça coûte ?": "1d8916ab48a4"
+   "Où passer le contrôle technique et combien ça coûte ?": "1d8916ab48a4",
+   "Que vérifier quand j'achète une voiture d'occasion au Luxembourg ?": "99c4b653c1de",
+   "Tous les combien faut-il passer le contrôle technique ?": "31658b7bf56c",
+   "Combien coûte une plaque personnalisée ?": "d5e2a2b94173",
+   "Dois-je avancer la prime pour une voiture électrique ?": "7ff97497d9c2"
   },
   "demenager": {
    "corps": "abb2cdcfee58",
@@ -1082,7 +1216,9 @@
    "Puis-je garder mon numéro de téléphone si je change d'opérateur ?": "410d3ce13b8e",
    "Comment comparer les offres d'internet et de téléphone ?": "c68b01cad8ab",
    "Combien de temps pour avoir internet ?": "fb3b5db316b8",
-   "Comment résilier mon contrat internet ou de téléphone ?": "22dc95c3e424"
+   "Comment résilier mon contrat internet ou de téléphone ?": "22dc95c3e424",
+   "Faut-il payer une redevance télé au Luxembourg ?": "cf03b643af03",
+   "Internet ne marche plus chez moi, que faire ?": "bd07c2b49a54"
   },
   "independant": {
    "corps": "e7d1dbb4ec4e",
@@ -1091,7 +1227,8 @@
    "Combien coûtent les cotisations sociales quand on est indépendant ?": "4f0adb52caca",
    "Comment un indépendant paie-t-il ses impôts ?": "192807a5a4de",
    "Comment ouvrir un restaurant ou un café ?": "474cab035200",
-   "Peut-on exercer une activité indépendante en plus d'un emploi salarié ?": "16d433df8b96"
+   "Peut-on exercer une activité indépendante en plus d'un emploi salarié ?": "16d433df8b96",
+   "Faut-il une autorisation pour vendre en ligne ?": "e249de432e96"
   },
   "etudes": {
    "corps": "0653a7f266e7",
@@ -1121,7 +1258,8 @@
    "Peut-on se marier seulement à l'église ?": "9940f2063e44",
    "Combien de temps à l'avance faut-il déposer un dossier de mariage à la commune ?": "580338fb678c",
    "On vient de se pacser, est-ce qu'on passe tout de suite en classe 2 ?": "c336770f67b5",
-   "Mon PACS français ou ma cohabitation légale belge est-il reconnu au Luxembourg ?": "e9753d0929bd"
+   "Mon PACS français ou ma cohabitation légale belge est-il reconnu au Luxembourg ?": "e9753d0929bd",
+   "Quand passe-t-on en classe d'impôt 2 après un mariage ?": "e47d741dd6a0"
   },
   "emploi": {
    "corps": "8a7fa8a01ee4",
@@ -1136,13 +1274,15 @@
    "Comment se passe le recrutement dans la fonction publique ?": "2361812b747c",
    "Adulte, puis-je reprendre des études ou passer mon diplôme ?": "d1339e20d6e0",
    "Comment devenir chauffeur de bus au Luxembourg ?": "58dfc384140e",
-   "Comment devenir chauffeur de taxi ?": "1c2ff74dfc80"
+   "Comment devenir chauffeur de taxi ?": "1c2ff74dfc80",
+   "Puis-je faire un apprentissage à l'âge adulte ?": "55b41829e8e0"
   },
   "separation": {
    "corps": "48a27db631b6",
    "Qui garde le logement en cas de divorce ?": "2e63e51a2dbe",
    "Comment divorcer au Luxembourg ?": "d84c752498ea",
-   "Mon ex veut déménager avec les enfants, en a-t-il le droit ?": "5c2df03b51d1"
+   "Mon ex veut déménager avec les enfants, en a-t-il le droit ?": "5c2df03b51d1",
+   "Comment se calcule la pension alimentaire pour un enfant ?": "94d224c8f5fb"
   },
   "deces": {
    "corps": "6e55d8ac6096",
@@ -1153,7 +1293,8 @@
    "Comment faire un testament ?": "ac059e4bb53c",
    "Une donation, combien ça coûte et qui s'en occupe ?": "f0ebe9d35389",
    "Combien coûte une donation de sa maison à ses enfants ?": "61a2a7243fa6",
-   "Mon conjoint est décédé, ai-je droit à une pension ?": "9b5a1a7bb5cd"
+   "Mon conjoint est décédé, ai-je droit à une pension ?": "9b5a1a7bb5cd",
+   "Puis-je refuser un héritage, par exemple s'il y a des dettes ?": "28b692fcb6c8"
   },
   "handicap": {
    "corps": "b4e74b802751",
@@ -1192,14 +1333,20 @@
    "Mon vol est annulé ou en retard, à quoi ai-je droit ?": "41f8ff23dd30",
    "Mon assurance refuse de me payer, que faire ?": "735a765ee6f8",
    "J'ai commandé sur internet et rien n'est arrivé, que faire ?": "44c64c441e95",
-   "Mon achat est cassé ou défectueux, que puis-je demander ?": "38bf797958b7"
+   "Mon achat est cassé ou défectueux, que puis-je demander ?": "38bf797958b7",
+   "Combien de temps faut-il garder ses papiers ?": "7079253f787f",
+   "J'ai reçu une convocation au tribunal, que faire ?": "bd5e6fbd1d49",
+   "J'ai changé d'avis, le magasin doit-il me rembourser ?": "55b229c48cc0",
+   "Comment porter plainte à la police ?": "de1f5f874858",
+   "Ma voiture d'occasion a un défaut, le garage doit-il réparer ?": "9dbd96c3fcf8"
   },
   "assurance_habitation": {
    "corps": "911fb5251bc3",
    "Faut-il une assurance pour louer un logement ?": "d2fdf10d7ac0",
    "On m'a volé mon vélo ou mon téléphone, que faire ?": "f70047f4b893",
    "À quel moment souscrire l'assurance habitation ?": "9f800933b8eb",
-   "Comment comparer deux contrats d'assurance ?": "296175d87db6"
+   "Comment comparer deux contrats d'assurance ?": "296175d87db6",
+   "On a cambriolé mon logement, que faire ?": "21fe86568566"
   },
   "assurance_auto": {
    "corps": "74af756afb39",
@@ -1210,7 +1357,10 @@
    "Comment résilier mon assurance auto ou habitation ?": "c603015fd008",
    "Quand faut-il changer ses pneus ?": "f7f8f907373c",
    "Faut-il un relevé d'information pour assurer sa voiture au Luxembourg ?": "498d4814c276",
-   "J'ai conduit la voiture d'un proche sans être inscrit au contrat, est-ce que ça compte ?": "f0a2fee88d04"
+   "J'ai conduit la voiture d'un proche sans être inscrit au contrat, est-ce que ça compte ?": "f0a2fee88d04",
+   "Ma voiture tombe en panne sur l'autoroute, que faire ?": "7bbb258a4e11",
+   "Jusqu'à quel âge faut-il un siège auto pour un enfant ?": "7507d4ab3d4b",
+   "Que risque-t-on à conduire sans assurance ?": "2eb8a4bd20b8"
   },
   "quitter": {
    "corps": "77c00c9ee5be",
@@ -1231,7 +1381,8 @@
    "Comment obtenir ou renouveler une carte d'identité ?": "cd0f0bf72f1c",
    "Peut-on changer de nom ou de prénom ?": "4f7b3f413572",
    "J'ai trouvé un portefeuille ou un téléphone, que faire ?": "793a7b899c28",
-   "Puis-je voyager seul avec mon enfant ?": "a060b9e7c6e6"
+   "Puis-je voyager seul avec mon enfant ?": "a060b9e7c6e6",
+   "Quelqu'un peut-il retirer ma carte d'identité ou mon passeport à ma place ?": "da022496e4bc"
   },
   "administration": {
    "corps": "2fcedf1de262",
@@ -1245,7 +1396,8 @@
   },
   "emmenagement": {
    "corps": "51beeab3b2ab",
-   "Faut-il un permis pour un abri de jardin ou de petits travaux ?": "48970064b523"
+   "Faut-il un permis pour un abri de jardin ou de petits travaux ?": "48970064b523",
+   "Je viens d'un pays hors de l'Union : dois-je payer la douane sur mes meubles ?": "8cadc3930f7c"
   },
   "animaux": {
    "corps": "8c466a4d1e65",
@@ -1254,7 +1406,10 @@
    "Mon chien ou mon chat vient d'un pays hors de l'Union européenne, que faut-il ?": "dc10805ad315",
    "J'ai trouvé ou perdu un chat ou un chien, que faire ?": "77b3e564a752",
    "Mon chien doit-il être tenu en laisse au Luxembourg ?": "8093ab45174f",
-   "Combien coûte la taxe sur les chiens ?": "2803e3b10731"
+   "Combien coûte la taxe sur les chiens ?": "2803e3b10731",
+   "Un chien a mordu quelqu'un, que faire ?": "dced21dbb482",
+   "Mon chien peut-il prendre le bus, le tram ou le train ?": "e11127c71fa8",
+   "Je veux adopter un chien, par où commencer ?": "4582e4845c1b"
   },
   "dechets": {
    "corps": "07744034348e",
@@ -1262,7 +1417,11 @@
    "Où jeter un vieux canapé ou un meuble ?": "a64d3d35ad62",
    "Que faire des vieux médicaments ?": "685bb84d0609",
    "Que faire de mon sapin de Noël après les fêtes ?": "b89f3c780f34",
-   "Comment fonctionne le tri des déchets ?": "6d8074ea284e"
+   "Comment fonctionne le tri des déchets ?": "6d8074ea284e",
+   "Quel jour passe le camion des poubelles ?": "75ef043e5996",
+   "Où jeter une vieille télé, un frigo ou un petit appareil électrique ?": "f00f34ac3717",
+   "Ma poubelle n'a pas été vidée, qui appeler ?": "46449be368cf",
+   "Que mettre dans le sac bleu ?": "c4cf939bffbf"
   },
   "choisir_commune": {
    "corps": "681b8f746416",
@@ -1277,7 +1436,9 @@
   },
   "logement_abordable": {
    "corps": "c7141f6ebbd6",
-   "Qui peut prétendre à un logement à coût modéré ?": "0bbd5e1837a4"
+   "Qui peut prétendre à un logement à coût modéré ?": "0bbd5e1837a4",
+   "Comment demander un logement social ou abordable à louer ?": "6ce72cb4b181",
+   "Quel est le loyer d'un logement social ?": "33a521782c05"
   },
   "conseil_fiscal": {
    "corps": "7d332d4e699c",
@@ -1315,7 +1476,8 @@
    "Quelles fêtes ont lieu chaque année au Luxembourg ?": "c9a9db4b1294",
    "Combien coûte la visite des casemates et du château de Vianden ?": "f9a2b19cd895",
    "Quand les magasins sont-ils ouverts au Luxembourg ?": "a87d683779c7",
-   "Puis-je tirer un feu d'artifice ou des pétards au Nouvel An ?": "23128f9796e6"
+   "Puis-je tirer un feu d'artifice ou des pétards au Nouvel An ?": "23128f9796e6",
+   "Peut-on faire du camping sauvage ?": "384189587414"
   }
  },
  "it": {
@@ -1372,7 +1534,8 @@
    "Un logement meublé peut-il coûter beaucoup plus cher ?": "3dbe76919ec5",
    "Comment saisir la commission des loyers ?": "1f425fffc9ec",
    "Je veux quitter une colocation, comment faire ?": "9c1c1551bca9",
-   "Mes charges ont beaucoup augmenté, puis-je les contester ?": "8732785ff446"
+   "Mes charges ont beaucoup augmenté, puis-je les contester ?": "8732785ff446",
+   "Le bail est au nom de mon ex, qui est parti, puis-je rester ?": "b4d34ddb59dc"
   },
   "chomage": {
    "corps": "4db5e95c91fe",
@@ -1383,13 +1546,20 @@
    "Au chômage, puis-je créer mon entreprise et garder mes indemnités ?": "02978affe614",
    "Mon nouveau travail est moins bien payé que l'ancien, existe-t-il une aide ?": "1a5cc6a74bff",
    "Mon entreprise annonce un plan social, quels sont mes droits ?": "6a64995ac103",
-   "Combien de temps dure le chômage ?": "e7ed27fb4f52"
+   "Combien de temps dure le chômage ?": "e7ed27fb4f52",
+   "J'ai perdu mon emploi, vais-je perdre mon titre de séjour ?": "f86fcde14c5a",
+   "Au chômage, puis-je partir en vacances ?": "94215472161a",
+   "Je tombe malade pendant mon chômage, que faire ?": "31c96c3ea75e",
+   "Mon entreprise met tout le monde au chômage partiel, combien vais-je toucher ?": "52dce9c122de"
   },
   "allocations": {
    "corps": "866b6e725801",
    "Combien touche-t-on à la naissance d'un enfant ?": "142d4576f3f6",
    "Quel est le montant des allocations familiales ?": "a2c6881215fc",
-   "Mon enfant a 18 ans, les allocations continuent-elles ?": "46516eb2f0ae"
+   "Mon enfant a 18 ans, les allocations continuent-elles ?": "46516eb2f0ae",
+   "Je suis frontalier, quel pays paie les allocations familiales ?": "5a631be9143a",
+   "En garde alternée, quel parent touche les allocations familiales ?": "772ae39c7f43",
+   "Existe-t-il une aide pour les fournitures scolaires ?": "d4f34e2cc686"
   },
   "garde": {
    "corps": "f689bb139d06",
@@ -1399,7 +1569,10 @@
    "Comment employer une nounou ou une baby-sitter à la maison ?": "2f35d00658bc",
    "Existe-t-il une aide pour la crèche ?": "2f5ccae02d44",
    "Qui peut garder mon enfant avant et après l'école ?": "16ac0f08879e",
-   "Mes parents peuvent-ils garder mon enfant et être payés ?": "37ea8537c631"
+   "Mes parents peuvent-ils garder mon enfant et être payés ?": "37ea8537c631",
+   "Comment devenir assistant parental ?": "9cd93d6d458c",
+   "Où trouver une colonie de vacances pour mon enfant ?": "99dad412c363",
+   "La crèche va-t-elle coûter moins cher en 2027 ?": "cc0c4b0f25cf"
   },
   "contrat_travail": {
    "corps": "da455144cbe4",
@@ -1442,7 +1615,11 @@
    "Le trajet jusqu'au travail est-il payé ?": "c246aee3dd9e",
    "Mon patron peut-il me faire travailler le samedi ?": "36a6d82c4335",
    "Je travaille sans contrat écrit, est-ce que j'ai des droits ?": "8fa8dd55a6d7",
-   "Un patron me demande un essai gratuit avant de m'embaucher, est-ce légal ?": "1c529fc55238"
+   "Un patron me demande un essai gratuit avant de m'embaucher, est-ce légal ?": "1c529fc55238",
+   "On me renvoie pendant ma période d'essai, quels sont mes droits ?": "20c0a9da714c",
+   "La prime de Noël ou le 13e mois est-il obligatoire ?": "eb773e4c6b12",
+   "Puis-je refuser les heures supplémentaires ?": "43c852be41fa",
+   "Combien touche-t-on quand on est licencié, selon l'ancienneté ?": "984694bda758"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -1458,7 +1635,9 @@
    "Quel lycée choisir pour mon enfant ?": "67b06b77e67e",
    "Je ne comprends pas l'enseignant de mon enfant, qui peut traduire ?": "9239baee56cd",
    "Je travaille pour une institution européenne, dans quelle école va mon enfant ?": "70a6185c934d",
-   "Les cours de musique ou de danse sont-ils gratuits pour les enfants ?": "7cdea1d7ef86"
+   "Les cours de musique ou de danse sont-ils gratuits pour les enfants ?": "7cdea1d7ef86",
+   "Mon enfant a du mal à l'école, qui peut l'aider ?": "ae9d900dab74",
+   "Mon enfant va-t-il apprendre à lire en français ou en allemand ?": "87a5fc9541f2"
   },
   "impots_classes": {
    "corps": "b7128ff7443e",
@@ -1490,7 +1669,9 @@
    "Mon employeur ne me donne pas de fiche de salaire": "e10372f3738b",
    "Je suis enceinte et en CDD, que se passe-t-il ?": "bed042b05eb4",
    "Mon chef me crie dessus ou m'humilie, est-ce du harcèlement ?": "1e65e0dd593d",
-   "J'ai reçu un avertissement au travail, que faire ?": "21886ec140d8"
+   "J'ai reçu un avertissement au travail, que faire ?": "21886ec140d8",
+   "Mon patron peut-il me filmer ou me surveiller au travail ?": "9262e12cbc13",
+   "Comment aller au tribunal contre mon employeur ?": "e12cb9bfd8e7"
   },
   "maladie": {
    "corps": "d1f9901755e6",
@@ -1501,7 +1682,8 @@
    "Combien de temps puis-je rester en arrêt maladie ?": "9d252a6e3ee9",
    "Faut-il un certificat médical pour un seul jour de maladie ?": "3291a04bf0be",
    "Après un long arrêt, puis-je reprendre le travail petit à petit ?": "6820d90b3684",
-   "Je suis frontalier et malade, à qui envoyer mon arrêt ?": "4e7a909fa9c8"
+   "Je suis frontalier et malade, à qui envoyer mon arrêt ?": "4e7a909fa9c8",
+   "Mon arrêt maladie se termine et je ne vais pas mieux, que faire ?": "12b36fd25625"
   },
   "frontalier": {
    "corps": "be9038450d3c",
@@ -1535,7 +1717,13 @@
    "Une complémentaire santé est-elle utile ?": "49758887f0ab",
    "J'habite au Luxembourg mais je travaille dans un pays voisin, où suis-je assuré ?": "0616c154a969",
    "Les séances d'orthophonie sont-elles remboursées ?": "249f9aa9d482",
-   "J'ai du diabète, le lecteur et les capteurs sont-ils remboursés ?": "10d8e5e7d549"
+   "J'ai du diabète, le lecteur et les capteurs sont-ils remboursés ?": "10d8e5e7d549",
+   "Un appareil auditif est-il remboursé ?": "230d87616a23",
+   "Les séances de kiné sont-elles remboursées ?": "e19f17255a06",
+   "Puis-je me faire opérer dans un autre pays et être remboursé ?": "1d8692051e0d",
+   "J'ai reçu une facture après l'hôpital, est-ce normal ?": "95ed3a107e85",
+   "La CNS refuse de me rembourser, comment contester ?": "e1efed0974d7",
+   "Puis-je choisir ou changer de caisse de maladie ?": "593c4277ee71"
   },
   "banque": {
    "corps": "018bb76126ed",
@@ -1575,7 +1763,9 @@
    "Un permis de conduire européen reste-t-il valable ?": "9289e7838520",
    "Comment contester une amende de la route ?": "5dfefe0d2d28",
    "Mon permis vient d'un pays hors d'Europe, est-il valable ?": "6d962b7a0af6",
-   "La police m'a retiré mon permis, que faire ?": "533761e651ad"
+   "La police m'a retiré mon permis, que faire ?": "533761e651ad",
+   "Combien coûte un excès de vitesse au Luxembourg ?": "ce77c2855089",
+   "J'ai perdu mon permis de conduire, ou on me l'a volé, que faire ?": "9433ef26376e"
   },
   "probleme_logement": {
    "corps": "9cabe761e72c",
@@ -1595,11 +1785,20 @@
    "Mon voisin construit trop près de chez moi, que faire ?": "4faa71c46866",
    "Serrure, vitre ou frigo du logement en panne : qui paie ?": "3ee23bdadd82",
    "Rats, souris ou punaises de lit dans mon logement, que faire ?": "92750005f2e3",
-   "Ma facture d'eau est trop élevée, que faire ?": "2e5bf869a873"
+   "Ma facture d'eau est trop élevée, que faire ?": "2e5bf869a873",
+   "Il y a un dégât des eaux chez moi, que faire ?": "b203cc9f27a6",
+   "Dois-je repeindre l'appartement avant de partir ?": "95bdfa429a3d",
+   "Ma facture d'électricité est trop élevée, que faire ?": "701d88068e3e",
+   "À quelle distance du voisin planter une haie ou un arbre ?": "9843897cbd07",
+   "J'ai un nid de frelons ou de guêpes chez moi, que faire ?": "76ba83bb3ef0",
+   "Il y a de la moisissure dans mon logement, que faire ?": "f0a6adb78ac7",
+   "Un chantier fait du bruit tôt le matin, est-ce permis ?": "c098d20d2736"
   },
   "violences": {
    "corps": "c91e3299a1fd",
-   "Je subis des violences à la maison, qui appeler ?": "d69db71ab058"
+   "Je subis des violences à la maison, qui appeler ?": "d69db71ab058",
+   "J'ai été agressé dans la rue, que faire ?": "ae6ad0f26ea5",
+   "Quelqu'un me suit ou me harcèle, au téléphone ou sur internet, que faire ?": "14dde3caa2d3"
   },
   "conges": {
    "corps": "ccb7c24b7cab",
@@ -1612,7 +1811,9 @@
    "Qu'est-ce qu'une convention collective, et comment savoir si j'en ai une ?": "f23d3e082a8d",
    "Puis-je prendre un congé sans solde ?": "58b5971b894a",
    "Puis-je avoir un congé pour suivre une formation ?": "99e5fe1d2241",
-   "Je tombe malade pendant mes congés, est-ce que je perds mes jours ?": "407b142cfc13"
+   "Je tombe malade pendant mes congés, est-ce que je perds mes jours ?": "407b142cfc13",
+   "Mon patron peut-il me faire travailler un jour férié ?": "b623ac92dffe",
+   "Je viens de commencer, quand puis-je prendre des congés ?": "0f554c564141"
   },
   "conge_parental": {
    "corps": "840e32dcb4bc",
@@ -1627,18 +1828,20 @@
    "Comment adopter un enfant ?": "5b3ffc077e93",
    "Quel nom de famille donner à notre bébé ?": "094c9ffe1946",
    "Comment reconnaître mon enfant si nous ne sommes pas mariés ?": "a31535507083",
-   "Puis-je allaiter ou tirer mon lait pendant le travail ?": "5cadfbde4afb"
+   "Puis-je allaiter ou tirer mon lait pendant le travail ?": "5cadfbde4afb",
+   "Puis-je travailler pendant mon congé parental ?": "132656de6063"
   },
   "pension": {
    "corps": "49c619c98413",
    "Puis-je toucher ma pension luxembourgeoise à l'étranger ?": "4ee62ec3932c",
    "Je pars bientôt à la retraite, quelles démarches faire ?": "365963f3ca7a",
-   "Puis-je travailler en touchant ma pension ?": "5247888c17a6",
+   "Puis-je travailler en touchant ma pension ?": "83c5f762d36b",
    "Combien vais-je toucher de pension ?": "1a38a930a0cc",
    "À quel âge peut-on partir à la retraite au Luxembourg ?": "f0f7c6905760",
    "J'ai travaillé en France puis au Luxembourg, est-ce que mes années françaises comptent ?": "887309b0dc68",
    "Je vis au Luxembourg avec une pension française, belge ou allemande : où payer l'impôt ?": "ee9c4007276f",
-   "Où voir mon relevé de carrière pour la pension ?": "a6243143db7d"
+   "Où voir mon relevé de carrière pour la pension ?": "a6243143db7d",
+   "Je vis à l'étranger avec une pension luxembourgeoise, dois-je envoyer un certificat de vie ?": "7dcbca42aa0b"
   },
   "sante_pratique": {
    "corps": "9c3e15276e63",
@@ -1652,7 +1855,7 @@
    "À quel âge peut-on acheter de l'alcool ou des cigarettes ?": "4babd3f74938",
    "Je ne vais pas bien, à qui parler tout de suite ?": "2bca8b68e708",
    "Comment trouver un médecin ou un pédiatre ?": "8ea52c03a636",
-   "Quel numéro d'urgence appeler ?": "fa53773b6e81",
+   "Quel numéro d'urgence appeler ?": "d919458c1fea",
    "J'ai mal aux dents la nuit ou le week-end, qui appeler ?": "0f100c87ca6b",
    "Où se faire vacciner, et est-ce remboursé ?": "d64b0c136b3a",
    "C'est quoi un médecin référent ou médecin traitant ?": "2ae632328004",
@@ -1664,18 +1867,24 @@
    "Suis-je donneur d'organes au Luxembourg ?": "2bf6c3f62e77",
    "Où faire un test du VIH gratuit et anonyme ?": "6d1a17370e81",
    "Alcool, drogue, jeux : où trouver de l'aide ?": "1db016ba94e0",
-   "L'ambulance est-elle remboursée ?": "c89f0f402f39"
+   "L'ambulance est-elle remboursée ?": "c89f0f402f39",
+   "Il y a le feu ou une odeur de gaz, que faire ?": "40f629453649",
+   "Mon enfant a avalé un produit dangereux, que faire ?": "bca52ce66adb",
+   "Mon enfant ou un proche a disparu, que faire ?": "78a38d98eba7",
+   "Où voir mes résultats d'analyses et mon dossier médical en ligne ?": "cdff55428f36",
+   "Peut-on boire l'eau du robinet au Luxembourg ?": "3ee2c4a70dc9"
   },
   "declaration_impot": {
    "corps": "129d527d6c44",
    "Comment récupérer un trop-payé d'impôt sur mon salaire ?": "b6866f1cc48b",
    "Suis-je obligé de faire une déclaration d'impôt au Luxembourg ?": "7e000bce8895",
    "Je ne suis pas d'accord avec mon bulletin d'impôt, que faire ?": "8f7955b8b6b7",
-   "Mes gains en crypto ou en bourse sont-ils imposés ?": "f32b74cb8aae",
+   "Mes gains en crypto ou en bourse sont-ils imposés ?": "817db79c1e93",
    "Quelle est la date limite pour la déclaration d'impôt ?": "41cac951b318",
    "Quand vais-je recevoir mon remboursement d'impôt ?": "f762d15a4a6b",
    "Faut-il payer un impôt sur les intérêts de mon épargne ?": "c168592a19c0",
-   "Je ne peux pas payer mes impôts d'un coup, que faire ?": "0f5e526f15c2"
+   "Je ne peux pas payer mes impôts d'un coup, que faire ?": "0f5e526f15c2",
+   "Je vends mes affaires sur Vinted ou Facebook, dois-je payer un impôt ?": "362ba09090b7"
   },
   "deductions": {
    "corps": "9fb149ce3cf6",
@@ -1702,7 +1911,9 @@
    "La TVA sur un logement neuf est-elle toujours de 3 % ?": "9d4da8b3db72",
    "Acheter un logement à deux sans être mariés, à quoi faire attention ?": "eee0763d1109",
    "Pouvons-nous acheter un logement à deux sans être mariés ?": "028e5fac6f37",
-   "Acheter sur plan (VEFA) : quand dois-je payer ?": "f10b83ef6990"
+   "Acheter sur plan (VEFA) : quand dois-je payer ?": "f10b83ef6990",
+   "Je loue mon garage, mon parking ou mon logement : dois-je le déclarer ?": "2e21134e7a48",
+   "Ma maison neuve a des fissures ou des défauts, qui doit réparer ?": "fab995df8420"
   },
   "vehicule": {
    "corps": "f6cb06fe922b",
@@ -1716,7 +1927,11 @@
    "La carte grise n'est pas au nom du vendeur, est-ce bloquant ?": "edff403545be",
    "Comment s'immatricule un véhicule importé ?": "b0a88f786dc4",
    "Ma voiture est refusée au contrôle technique, que faire ?": "fe2a6d2d9c00",
-   "Où passer le contrôle technique et combien ça coûte ?": "1d8916ab48a4"
+   "Où passer le contrôle technique et combien ça coûte ?": "1d8916ab48a4",
+   "Que vérifier quand j'achète une voiture d'occasion au Luxembourg ?": "99c4b653c1de",
+   "Tous les combien faut-il passer le contrôle technique ?": "31658b7bf56c",
+   "Combien coûte une plaque personnalisée ?": "d5e2a2b94173",
+   "Dois-je avancer la prime pour une voiture électrique ?": "7ff97497d9c2"
   },
   "demenager": {
    "corps": "abb2cdcfee58",
@@ -1732,7 +1947,9 @@
    "Puis-je garder mon numéro de téléphone si je change d'opérateur ?": "410d3ce13b8e",
    "Comment comparer les offres d'internet et de téléphone ?": "c68b01cad8ab",
    "Combien de temps pour avoir internet ?": "fb3b5db316b8",
-   "Comment résilier mon contrat internet ou de téléphone ?": "22dc95c3e424"
+   "Comment résilier mon contrat internet ou de téléphone ?": "22dc95c3e424",
+   "Faut-il payer une redevance télé au Luxembourg ?": "cf03b643af03",
+   "Internet ne marche plus chez moi, que faire ?": "bd07c2b49a54"
   },
   "independant": {
    "corps": "e7d1dbb4ec4e",
@@ -1741,7 +1958,8 @@
    "Combien coûtent les cotisations sociales quand on est indépendant ?": "4f0adb52caca",
    "Comment un indépendant paie-t-il ses impôts ?": "192807a5a4de",
    "Comment ouvrir un restaurant ou un café ?": "474cab035200",
-   "Peut-on exercer une activité indépendante en plus d'un emploi salarié ?": "16d433df8b96"
+   "Peut-on exercer une activité indépendante en plus d'un emploi salarié ?": "16d433df8b96",
+   "Faut-il une autorisation pour vendre en ligne ?": "e249de432e96"
   },
   "etudes": {
    "corps": "0653a7f266e7",
@@ -1771,7 +1989,8 @@
    "Peut-on se marier seulement à l'église ?": "9940f2063e44",
    "Combien de temps à l'avance faut-il déposer un dossier de mariage à la commune ?": "580338fb678c",
    "On vient de se pacser, est-ce qu'on passe tout de suite en classe 2 ?": "c336770f67b5",
-   "Mon PACS français ou ma cohabitation légale belge est-il reconnu au Luxembourg ?": "e9753d0929bd"
+   "Mon PACS français ou ma cohabitation légale belge est-il reconnu au Luxembourg ?": "e9753d0929bd",
+   "Quand passe-t-on en classe d'impôt 2 après un mariage ?": "e47d741dd6a0"
   },
   "emploi": {
    "corps": "8a7fa8a01ee4",
@@ -1786,13 +2005,15 @@
    "Comment se passe le recrutement dans la fonction publique ?": "2361812b747c",
    "Adulte, puis-je reprendre des études ou passer mon diplôme ?": "d1339e20d6e0",
    "Comment devenir chauffeur de bus au Luxembourg ?": "58dfc384140e",
-   "Comment devenir chauffeur de taxi ?": "1c2ff74dfc80"
+   "Comment devenir chauffeur de taxi ?": "1c2ff74dfc80",
+   "Puis-je faire un apprentissage à l'âge adulte ?": "55b41829e8e0"
   },
   "separation": {
    "corps": "48a27db631b6",
    "Qui garde le logement en cas de divorce ?": "2e63e51a2dbe",
    "Comment divorcer au Luxembourg ?": "d84c752498ea",
-   "Mon ex veut déménager avec les enfants, en a-t-il le droit ?": "5c2df03b51d1"
+   "Mon ex veut déménager avec les enfants, en a-t-il le droit ?": "5c2df03b51d1",
+   "Comment se calcule la pension alimentaire pour un enfant ?": "94d224c8f5fb"
   },
   "deces": {
    "corps": "6e55d8ac6096",
@@ -1803,7 +2024,8 @@
    "Comment faire un testament ?": "ac059e4bb53c",
    "Une donation, combien ça coûte et qui s'en occupe ?": "f0ebe9d35389",
    "Combien coûte une donation de sa maison à ses enfants ?": "61a2a7243fa6",
-   "Mon conjoint est décédé, ai-je droit à une pension ?": "9b5a1a7bb5cd"
+   "Mon conjoint est décédé, ai-je droit à une pension ?": "9b5a1a7bb5cd",
+   "Puis-je refuser un héritage, par exemple s'il y a des dettes ?": "28b692fcb6c8"
   },
   "handicap": {
    "corps": "b4e74b802751",
@@ -1842,14 +2064,20 @@
    "Mon vol est annulé ou en retard, à quoi ai-je droit ?": "41f8ff23dd30",
    "Mon assurance refuse de me payer, que faire ?": "735a765ee6f8",
    "J'ai commandé sur internet et rien n'est arrivé, que faire ?": "44c64c441e95",
-   "Mon achat est cassé ou défectueux, que puis-je demander ?": "38bf797958b7"
+   "Mon achat est cassé ou défectueux, que puis-je demander ?": "38bf797958b7",
+   "Combien de temps faut-il garder ses papiers ?": "7079253f787f",
+   "J'ai reçu une convocation au tribunal, que faire ?": "bd5e6fbd1d49",
+   "J'ai changé d'avis, le magasin doit-il me rembourser ?": "55b229c48cc0",
+   "Comment porter plainte à la police ?": "de1f5f874858",
+   "Ma voiture d'occasion a un défaut, le garage doit-il réparer ?": "9dbd96c3fcf8"
   },
   "assurance_habitation": {
    "corps": "911fb5251bc3",
    "Faut-il une assurance pour louer un logement ?": "d2fdf10d7ac0",
    "On m'a volé mon vélo ou mon téléphone, que faire ?": "f70047f4b893",
    "À quel moment souscrire l'assurance habitation ?": "9f800933b8eb",
-   "Comment comparer deux contrats d'assurance ?": "296175d87db6"
+   "Comment comparer deux contrats d'assurance ?": "296175d87db6",
+   "On a cambriolé mon logement, que faire ?": "21fe86568566"
   },
   "assurance_auto": {
    "corps": "74af756afb39",
@@ -1860,7 +2088,10 @@
    "Comment résilier mon assurance auto ou habitation ?": "c603015fd008",
    "Quand faut-il changer ses pneus ?": "f7f8f907373c",
    "Faut-il un relevé d'information pour assurer sa voiture au Luxembourg ?": "498d4814c276",
-   "J'ai conduit la voiture d'un proche sans être inscrit au contrat, est-ce que ça compte ?": "f0a2fee88d04"
+   "J'ai conduit la voiture d'un proche sans être inscrit au contrat, est-ce que ça compte ?": "f0a2fee88d04",
+   "Ma voiture tombe en panne sur l'autoroute, que faire ?": "7bbb258a4e11",
+   "Jusqu'à quel âge faut-il un siège auto pour un enfant ?": "7507d4ab3d4b",
+   "Que risque-t-on à conduire sans assurance ?": "2eb8a4bd20b8"
   },
   "quitter": {
    "corps": "77c00c9ee5be",
@@ -1881,7 +2112,8 @@
    "Comment obtenir ou renouveler une carte d'identité ?": "cd0f0bf72f1c",
    "Peut-on changer de nom ou de prénom ?": "4f7b3f413572",
    "J'ai trouvé un portefeuille ou un téléphone, que faire ?": "793a7b899c28",
-   "Puis-je voyager seul avec mon enfant ?": "a060b9e7c6e6"
+   "Puis-je voyager seul avec mon enfant ?": "a060b9e7c6e6",
+   "Quelqu'un peut-il retirer ma carte d'identité ou mon passeport à ma place ?": "da022496e4bc"
   },
   "administration": {
    "corps": "2fcedf1de262",
@@ -1895,7 +2127,8 @@
   },
   "emmenagement": {
    "corps": "51beeab3b2ab",
-   "Faut-il un permis pour un abri de jardin ou de petits travaux ?": "48970064b523"
+   "Faut-il un permis pour un abri de jardin ou de petits travaux ?": "48970064b523",
+   "Je viens d'un pays hors de l'Union : dois-je payer la douane sur mes meubles ?": "8cadc3930f7c"
   },
   "animaux": {
    "corps": "8c466a4d1e65",
@@ -1904,7 +2137,10 @@
    "Mon chien ou mon chat vient d'un pays hors de l'Union européenne, que faut-il ?": "dc10805ad315",
    "J'ai trouvé ou perdu un chat ou un chien, que faire ?": "77b3e564a752",
    "Mon chien doit-il être tenu en laisse au Luxembourg ?": "8093ab45174f",
-   "Combien coûte la taxe sur les chiens ?": "2803e3b10731"
+   "Combien coûte la taxe sur les chiens ?": "2803e3b10731",
+   "Un chien a mordu quelqu'un, que faire ?": "dced21dbb482",
+   "Mon chien peut-il prendre le bus, le tram ou le train ?": "e11127c71fa8",
+   "Je veux adopter un chien, par où commencer ?": "4582e4845c1b"
   },
   "dechets": {
    "corps": "07744034348e",
@@ -1912,7 +2148,11 @@
    "Où jeter un vieux canapé ou un meuble ?": "a64d3d35ad62",
    "Que faire des vieux médicaments ?": "685bb84d0609",
    "Que faire de mon sapin de Noël après les fêtes ?": "b89f3c780f34",
-   "Comment fonctionne le tri des déchets ?": "6d8074ea284e"
+   "Comment fonctionne le tri des déchets ?": "6d8074ea284e",
+   "Quel jour passe le camion des poubelles ?": "75ef043e5996",
+   "Où jeter une vieille télé, un frigo ou un petit appareil électrique ?": "f00f34ac3717",
+   "Ma poubelle n'a pas été vidée, qui appeler ?": "46449be368cf",
+   "Que mettre dans le sac bleu ?": "c4cf939bffbf"
   },
   "choisir_commune": {
    "corps": "681b8f746416",
@@ -1927,7 +2167,9 @@
   },
   "logement_abordable": {
    "corps": "c7141f6ebbd6",
-   "Qui peut prétendre à un logement à coût modéré ?": "0bbd5e1837a4"
+   "Qui peut prétendre à un logement à coût modéré ?": "0bbd5e1837a4",
+   "Comment demander un logement social ou abordable à louer ?": "6ce72cb4b181",
+   "Quel est le loyer d'un logement social ?": "33a521782c05"
   },
   "conseil_fiscal": {
    "corps": "7d332d4e699c",
@@ -1965,7 +2207,8 @@
    "Quelles fêtes ont lieu chaque année au Luxembourg ?": "c9a9db4b1294",
    "Combien coûte la visite des casemates et du château de Vianden ?": "f9a2b19cd895",
    "Quand les magasins sont-ils ouverts au Luxembourg ?": "a87d683779c7",
-   "Puis-je tirer un feu d'artifice ou des pétards au Nouvel An ?": "23128f9796e6"
+   "Puis-je tirer un feu d'artifice ou des pétards au Nouvel An ?": "23128f9796e6",
+   "Peut-on faire du camping sauvage ?": "384189587414"
   }
  },
  "es": {
@@ -2021,7 +2264,8 @@
    "Un logement meublé peut-il coûter beaucoup plus cher ?": "3dbe76919ec5",
    "Comment saisir la commission des loyers ?": "1f425fffc9ec",
    "Je veux quitter une colocation, comment faire ?": "9c1c1551bca9",
-   "Mes charges ont beaucoup augmenté, puis-je les contester ?": "8732785ff446"
+   "Mes charges ont beaucoup augmenté, puis-je les contester ?": "8732785ff446",
+   "Le bail est au nom de mon ex, qui est parti, puis-je rester ?": "b4d34ddb59dc"
   },
   "contrat_travail": {
    "corps": "da455144cbe4",
@@ -2064,7 +2308,11 @@
    "Le trajet jusqu'au travail est-il payé ?": "c246aee3dd9e",
    "Mon patron peut-il me faire travailler le samedi ?": "36a6d82c4335",
    "Je travaille sans contrat écrit, est-ce que j'ai des droits ?": "8fa8dd55a6d7",
-   "Un patron me demande un essai gratuit avant de m'embaucher, est-ce légal ?": "1c529fc55238"
+   "Un patron me demande un essai gratuit avant de m'embaucher, est-ce légal ?": "1c529fc55238",
+   "On me renvoie pendant ma période d'essai, quels sont mes droits ?": "20c0a9da714c",
+   "La prime de Noël ou le 13e mois est-il obligatoire ?": "eb773e4c6b12",
+   "Puis-je refuser les heures supplémentaires ?": "43c852be41fa",
+   "Combien touche-t-on quand on est licencié, selon l'ancienneté ?": "984694bda758"
   },
   "chomage": {
    "corps": "4db5e95c91fe",
@@ -2075,7 +2323,11 @@
    "Au chômage, puis-je créer mon entreprise et garder mes indemnités ?": "02978affe614",
    "Mon nouveau travail est moins bien payé que l'ancien, existe-t-il une aide ?": "1a5cc6a74bff",
    "Mon entreprise annonce un plan social, quels sont mes droits ?": "6a64995ac103",
-   "Combien de temps dure le chômage ?": "e7ed27fb4f52"
+   "Combien de temps dure le chômage ?": "e7ed27fb4f52",
+   "J'ai perdu mon emploi, vais-je perdre mon titre de séjour ?": "f86fcde14c5a",
+   "Au chômage, puis-je partir en vacances ?": "94215472161a",
+   "Je tombe malade pendant mon chômage, que faire ?": "31c96c3ea75e",
+   "Mon entreprise met tout le monde au chômage partiel, combien vais-je toucher ?": "52dce9c122de"
   },
   "sante_pratique": {
    "corps": "9c3e15276e63",
@@ -2089,7 +2341,7 @@
    "À quel âge peut-on acheter de l'alcool ou des cigarettes ?": "4babd3f74938",
    "Je ne vais pas bien, à qui parler tout de suite ?": "2bca8b68e708",
    "Comment trouver un médecin ou un pédiatre ?": "8ea52c03a636",
-   "Quel numéro d'urgence appeler ?": "fa53773b6e81",
+   "Quel numéro d'urgence appeler ?": "d919458c1fea",
    "J'ai mal aux dents la nuit ou le week-end, qui appeler ?": "0f100c87ca6b",
    "Où se faire vacciner, et est-ce remboursé ?": "d64b0c136b3a",
    "C'est quoi un médecin référent ou médecin traitant ?": "2ae632328004",
@@ -2101,7 +2353,12 @@
    "Suis-je donneur d'organes au Luxembourg ?": "2bf6c3f62e77",
    "Où faire un test du VIH gratuit et anonyme ?": "6d1a17370e81",
    "Alcool, drogue, jeux : où trouver de l'aide ?": "1db016ba94e0",
-   "L'ambulance est-elle remboursée ?": "c89f0f402f39"
+   "L'ambulance est-elle remboursée ?": "c89f0f402f39",
+   "Il y a le feu ou une odeur de gaz, que faire ?": "40f629453649",
+   "Mon enfant a avalé un produit dangereux, que faire ?": "bca52ce66adb",
+   "Mon enfant ou un proche a disparu, que faire ?": "78a38d98eba7",
+   "Où voir mes résultats d'analyses et mon dossier médical en ligne ?": "cdff55428f36",
+   "Peut-on boire l'eau du robinet au Luxembourg ?": "3ee2c4a70dc9"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -2117,7 +2374,9 @@
    "Est-il facile d'avoir une place en école européenne publique ?": "6d5da2f132e0",
    "Quel lycée choisir pour mon enfant ?": "67b06b77e67e",
    "Je travaille pour une institution européenne, dans quelle école va mon enfant ?": "70a6185c934d",
-   "Les cours de musique ou de danse sont-ils gratuits pour les enfants ?": "7cdea1d7ef86"
+   "Les cours de musique ou de danse sont-ils gratuits pour les enfants ?": "7cdea1d7ef86",
+   "Mon enfant a du mal à l'école, qui peut l'aider ?": "ae9d900dab74",
+   "Mon enfant va-t-il apprendre à lire en français ou en allemand ?": "87a5fc9541f2"
   },
   "impots_classes": {
    "corps": "b7128ff7443e",
@@ -2143,7 +2402,11 @@
    "La carte grise n'est pas au nom du vendeur, est-ce bloquant ?": "edff403545be",
    "Comment s'immatricule un véhicule importé ?": "b0a88f786dc4",
    "Ma voiture est refusée au contrôle technique, que faire ?": "fe2a6d2d9c00",
-   "Où passer le contrôle technique et combien ça coûte ?": "1d8916ab48a4"
+   "Où passer le contrôle technique et combien ça coûte ?": "1d8916ab48a4",
+   "Que vérifier quand j'achète une voiture d'occasion au Luxembourg ?": "99c4b653c1de",
+   "Tous les combien faut-il passer le contrôle technique ?": "31658b7bf56c",
+   "Combien coûte une plaque personnalisée ?": "d5e2a2b94173",
+   "Dois-je avancer la prime pour une voiture électrique ?": "7ff97497d9c2"
   },
   "permis": {
    "corps": "3964c9b3c54c",
@@ -2156,17 +2419,24 @@
    "Comment passer le permis de conduire, et à quel prix ?": "1a8c31c9addc",
    "Un permis de conduire européen reste-t-il valable ?": "9289e7838520",
    "Comment contester une amende de la route ?": "5dfefe0d2d28",
-   "La police m'a retiré mon permis, que faire ?": "533761e651ad"
+   "La police m'a retiré mon permis, que faire ?": "533761e651ad",
+   "Combien coûte un excès de vitesse au Luxembourg ?": "ce77c2855089",
+   "J'ai perdu mon permis de conduire, ou on me l'a volé, que faire ?": "9433ef26376e"
   },
   "allocations": {
    "corps": "866b6e725801",
    "Combien touche-t-on à la naissance d'un enfant ?": "142d4576f3f6",
    "Quel est le montant des allocations familiales ?": "a2c6881215fc",
-   "Mon enfant a 18 ans, les allocations continuent-elles ?": "46516eb2f0ae"
+   "Mon enfant a 18 ans, les allocations continuent-elles ?": "46516eb2f0ae",
+   "Je suis frontalier, quel pays paie les allocations familiales ?": "5a631be9143a",
+   "En garde alternée, quel parent touche les allocations familiales ?": "772ae39c7f43",
+   "Existe-t-il une aide pour les fournitures scolaires ?": "d4f34e2cc686"
   },
   "violences": {
    "corps": "c91e3299a1fd",
-   "Je subis des violences à la maison, qui appeler ?": "d69db71ab058"
+   "Je subis des violences à la maison, qui appeler ?": "d69db71ab058",
+   "J'ai été agressé dans la rue, que faire ?": "ae6ad0f26ea5",
+   "Quelqu'un me suit ou me harcèle, au téléphone ou sur internet, que faire ?": "14dde3caa2d3"
   },
   "conges": {
    "corps": "ccb7c24b7cab",
@@ -2179,7 +2449,9 @@
    "Qu'est-ce qu'une convention collective, et comment savoir si j'en ai une ?": "f23d3e082a8d",
    "Puis-je prendre un congé sans solde ?": "58b5971b894a",
    "Puis-je avoir un congé pour suivre une formation ?": "99e5fe1d2241",
-   "Je tombe malade pendant mes congés, est-ce que je perds mes jours ?": "407b142cfc13"
+   "Je tombe malade pendant mes congés, est-ce que je perds mes jours ?": "407b142cfc13",
+   "Mon patron peut-il me faire travailler un jour férié ?": "b623ac92dffe",
+   "Je viens de commencer, quand puis-je prendre des congés ?": "0f554c564141"
   },
   "titre_sejour": {
    "corps": "a9d4ecab39a8",
@@ -2226,7 +2498,8 @@
    "Combien de temps puis-je rester en arrêt maladie ?": "9d252a6e3ee9",
    "Faut-il un certificat médical pour un seul jour de maladie ?": "3291a04bf0be",
    "Après un long arrêt, puis-je reprendre le travail petit à petit ?": "6820d90b3684",
-   "Je suis frontalier et malade, à qui envoyer mon arrêt ?": "4e7a909fa9c8"
+   "Je suis frontalier et malade, à qui envoyer mon arrêt ?": "4e7a909fa9c8",
+   "Mon arrêt maladie se termine et je ne vais pas mieux, que faire ?": "12b36fd25625"
   },
   "garde": {
    "corps": "f689bb139d06",
@@ -2236,7 +2509,10 @@
    "Comment employer une nounou ou une baby-sitter à la maison ?": "2f35d00658bc",
    "Existe-t-il une aide pour la crèche ?": "2f5ccae02d44",
    "Qui peut garder mon enfant avant et après l'école ?": "16ac0f08879e",
-   "Mes parents peuvent-ils garder mon enfant et être payés ?": "37ea8537c631"
+   "Mes parents peuvent-ils garder mon enfant et être payés ?": "37ea8537c631",
+   "Comment devenir assistant parental ?": "9cd93d6d458c",
+   "Où trouver une colonie de vacances pour mon enfant ?": "99dad412c363",
+   "La crèche va-t-elle coûter moins cher en 2027 ?": "cc0c4b0f25cf"
   },
   "conge_parental": {
    "corps": "840e32dcb4bc",
@@ -2251,7 +2527,8 @@
    "Comment adopter un enfant ?": "5b3ffc077e93",
    "Quel nom de famille donner à notre bébé ?": "094c9ffe1946",
    "Comment reconnaître mon enfant si nous ne sommes pas mariés ?": "a31535507083",
-   "Puis-je allaiter ou tirer mon lait pendant le travail ?": "5cadfbde4afb"
+   "Puis-je allaiter ou tirer mon lait pendant le travail ?": "5cadfbde4afb",
+   "Puis-je travailler pendant mon congé parental ?": "132656de6063"
   },
   "choisir_commune": {
    "corps": "681b8f746416",
@@ -2263,11 +2540,12 @@
    "Comment récupérer un trop-payé d'impôt sur mon salaire ?": "b6866f1cc48b",
    "Suis-je obligé de faire une déclaration d'impôt au Luxembourg ?": "7e000bce8895",
    "Je ne suis pas d'accord avec mon bulletin d'impôt, que faire ?": "8f7955b8b6b7",
-   "Mes gains en crypto ou en bourse sont-ils imposés ?": "f32b74cb8aae",
+   "Mes gains en crypto ou en bourse sont-ils imposés ?": "817db79c1e93",
    "Quelle est la date limite pour la déclaration d'impôt ?": "41cac951b318",
    "Quand vais-je recevoir mon remboursement d'impôt ?": "f762d15a4a6b",
    "Faut-il payer un impôt sur les intérêts de mon épargne ?": "c168592a19c0",
-   "Je ne peux pas payer mes impôts d'un coup, que faire ?": "0f5e526f15c2"
+   "Je ne peux pas payer mes impôts d'un coup, que faire ?": "0f5e526f15c2",
+   "Je vends mes affaires sur Vinted ou Facebook, dois-je payer un impôt ?": "362ba09090b7"
   },
   "nationalite": {
    "corps": "a863b0f46ea7",
@@ -2294,12 +2572,13 @@
    "corps": "49c619c98413",
    "Puis-je toucher ma pension luxembourgeoise à l'étranger ?": "4ee62ec3932c",
    "Je pars bientôt à la retraite, quelles démarches faire ?": "365963f3ca7a",
-   "Puis-je travailler en touchant ma pension ?": "5247888c17a6",
+   "Puis-je travailler en touchant ma pension ?": "83c5f762d36b",
    "Combien vais-je toucher de pension ?": "1a38a930a0cc",
    "À quel âge peut-on partir à la retraite au Luxembourg ?": "f0f7c6905760",
    "J'ai travaillé en France puis au Luxembourg, est-ce que mes années françaises comptent ?": "887309b0dc68",
    "Je vis au Luxembourg avec une pension française, belge ou allemande : où payer l'impôt ?": "ee9c4007276f",
-   "Où voir mon relevé de carrière pour la pension ?": "a6243143db7d"
+   "Où voir mon relevé de carrière pour la pension ?": "a6243143db7d",
+   "Je vis à l'étranger avec une pension luxembourgeoise, dois-je envoyer un certificat de vie ?": "7dcbca42aa0b"
   },
   "deductions": {
    "corps": "9fb149ce3cf6",
@@ -2332,7 +2611,9 @@
    "Mon employeur ne me donne pas de fiche de salaire": "e10372f3738b",
    "Je suis enceinte et en CDD, que se passe-t-il ?": "bed042b05eb4",
    "Mon chef me crie dessus ou m'humilie, est-ce du harcèlement ?": "1e65e0dd593d",
-   "J'ai reçu un avertissement au travail, que faire ?": "21886ec140d8"
+   "J'ai reçu un avertissement au travail, que faire ?": "21886ec140d8",
+   "Mon patron peut-il me filmer ou me surveiller au travail ?": "9262e12cbc13",
+   "Comment aller au tribunal contre mon employeur ?": "e12cb9bfd8e7"
   },
   "probleme_logement": {
    "corps": "9cabe761e72c",
@@ -2352,7 +2633,14 @@
    "Mon voisin construit trop près de chez moi, que faire ?": "4faa71c46866",
    "Serrure, vitre ou frigo du logement en panne : qui paie ?": "3ee23bdadd82",
    "Rats, souris ou punaises de lit dans mon logement, que faire ?": "92750005f2e3",
-   "Ma facture d'eau est trop élevée, que faire ?": "2e5bf869a873"
+   "Ma facture d'eau est trop élevée, que faire ?": "2e5bf869a873",
+   "Il y a un dégât des eaux chez moi, que faire ?": "b203cc9f27a6",
+   "Dois-je repeindre l'appartement avant de partir ?": "95bdfa429a3d",
+   "Ma facture d'électricité est trop élevée, que faire ?": "701d88068e3e",
+   "À quelle distance du voisin planter une haie ou un arbre ?": "9843897cbd07",
+   "J'ai un nid de frelons ou de guêpes chez moi, que faire ?": "76ba83bb3ef0",
+   "Il y a de la moisissure dans mon logement, que faire ?": "f0a6adb78ac7",
+   "Un chantier fait du bruit tôt le matin, est-ce permis ?": "c098d20d2736"
   },
   "emploi": {
    "corps": "8a7fa8a01ee4",
@@ -2367,7 +2655,8 @@
    "Comment se passe le recrutement dans la fonction publique ?": "2361812b747c",
    "Adulte, puis-je reprendre des études ou passer mon diplôme ?": "d1339e20d6e0",
    "Comment devenir chauffeur de bus au Luxembourg ?": "58dfc384140e",
-   "Comment devenir chauffeur de taxi ?": "1c2ff74dfc80"
+   "Comment devenir chauffeur de taxi ?": "1c2ff74dfc80",
+   "Puis-je faire un apprentissage à l'âge adulte ?": "55b41829e8e0"
   },
   "demenager": {
    "corps": "abb2cdcfee58",
@@ -2393,7 +2682,13 @@
    "Une complémentaire santé est-elle utile ?": "49758887f0ab",
    "J'habite au Luxembourg mais je travaille dans un pays voisin, où suis-je assuré ?": "0616c154a969",
    "Les séances d'orthophonie sont-elles remboursées ?": "249f9aa9d482",
-   "J'ai du diabète, le lecteur et les capteurs sont-ils remboursés ?": "10d8e5e7d549"
+   "J'ai du diabète, le lecteur et les capteurs sont-ils remboursés ?": "10d8e5e7d549",
+   "Un appareil auditif est-il remboursé ?": "230d87616a23",
+   "Les séances de kiné sont-elles remboursées ?": "e19f17255a06",
+   "Puis-je me faire opérer dans un autre pays et être remboursé ?": "1d8692051e0d",
+   "J'ai reçu une facture après l'hôpital, est-ce normal ?": "95ed3a107e85",
+   "La CNS refuse de me rembourser, comment contester ?": "e1efed0974d7",
+   "Puis-je choisir ou changer de caisse de maladie ?": "593c4277ee71"
   },
   "achat": {
    "corps": "64be16e8e6a0",
@@ -2414,14 +2709,18 @@
    "Comment sont partagées les charges de copropriété ?": "f8a2ec963cd6",
    "La TVA sur un logement neuf est-elle toujours de 3 % ?": "9d4da8b3db72",
    "Pouvons-nous acheter un logement à deux sans être mariés ?": "028e5fac6f37",
-   "Acheter sur plan (VEFA) : quand dois-je payer ?": "f10b83ef6990"
+   "Acheter sur plan (VEFA) : quand dois-je payer ?": "f10b83ef6990",
+   "Je loue mon garage, mon parking ou mon logement : dois-je le déclarer ?": "2e21134e7a48",
+   "Ma maison neuve a des fissures ou des défauts, qui doit réparer ?": "fab995df8420"
   },
   "telecom": {
    "corps": "ac4d81bd6a3a",
    "Puis-je garder mon numéro de téléphone si je change d'opérateur ?": "410d3ce13b8e",
    "Comment comparer les offres d'internet et de téléphone ?": "c68b01cad8ab",
    "Combien de temps pour avoir internet ?": "fb3b5db316b8",
-   "Comment résilier mon contrat internet ou de téléphone ?": "22dc95c3e424"
+   "Comment résilier mon contrat internet ou de téléphone ?": "22dc95c3e424",
+   "Faut-il payer une redevance télé au Luxembourg ?": "cf03b643af03",
+   "Internet ne marche plus chez moi, que faire ?": "bd07c2b49a54"
   },
   "independant": {
    "corps": "e7d1dbb4ec4e",
@@ -2430,7 +2729,8 @@
    "Combien coûtent les cotisations sociales quand on est indépendant ?": "4f0adb52caca",
    "Comment un indépendant paie-t-il ses impôts ?": "192807a5a4de",
    "Comment ouvrir un restaurant ou un café ?": "474cab035200",
-   "Peut-on exercer une activité indépendante en plus d'un emploi salarié ?": "16d433df8b96"
+   "Peut-on exercer une activité indépendante en plus d'un emploi salarié ?": "16d433df8b96",
+   "Faut-il une autorisation pour vendre en ligne ?": "e249de432e96"
   },
   "etudes": {
    "corps": "0653a7f266e7",
@@ -2460,13 +2760,15 @@
    "Peut-on se marier seulement à l'église ?": "9940f2063e44",
    "Combien de temps à l'avance faut-il déposer un dossier de mariage à la commune ?": "580338fb678c",
    "On vient de se pacser, est-ce qu'on passe tout de suite en classe 2 ?": "c336770f67b5",
-   "Mon PACS français ou ma cohabitation légale belge est-il reconnu au Luxembourg ?": "e9753d0929bd"
+   "Mon PACS français ou ma cohabitation légale belge est-il reconnu au Luxembourg ?": "e9753d0929bd",
+   "Quand passe-t-on en classe d'impôt 2 après un mariage ?": "e47d741dd6a0"
   },
   "separation": {
    "corps": "48a27db631b6",
    "Qui garde le logement en cas de divorce ?": "2e63e51a2dbe",
    "Comment divorcer au Luxembourg ?": "d84c752498ea",
-   "Mon ex veut déménager avec les enfants, en a-t-il le droit ?": "5c2df03b51d1"
+   "Mon ex veut déménager avec les enfants, en a-t-il le droit ?": "5c2df03b51d1",
+   "Comment se calcule la pension alimentaire pour un enfant ?": "94d224c8f5fb"
   },
   "deces": {
    "corps": "6e55d8ac6096",
@@ -2477,7 +2779,8 @@
    "Comment faire un testament ?": "ac059e4bb53c",
    "Une donation, combien ça coûte et qui s'en occupe ?": "f0ebe9d35389",
    "Combien coûte une donation de sa maison à ses enfants ?": "61a2a7243fa6",
-   "Mon conjoint est décédé, ai-je droit à une pension ?": "9b5a1a7bb5cd"
+   "Mon conjoint est décédé, ai-je droit à une pension ?": "9b5a1a7bb5cd",
+   "Puis-je refuser un héritage, par exemple s'il y a des dettes ?": "28b692fcb6c8"
   },
   "handicap": {
    "corps": "b4e74b802751",
@@ -2516,14 +2819,20 @@
    "Mon vol est annulé ou en retard, à quoi ai-je droit ?": "41f8ff23dd30",
    "Mon assurance refuse de me payer, que faire ?": "735a765ee6f8",
    "J'ai commandé sur internet et rien n'est arrivé, que faire ?": "44c64c441e95",
-   "Mon achat est cassé ou défectueux, que puis-je demander ?": "38bf797958b7"
+   "Mon achat est cassé ou défectueux, que puis-je demander ?": "38bf797958b7",
+   "Combien de temps faut-il garder ses papiers ?": "7079253f787f",
+   "J'ai reçu une convocation au tribunal, que faire ?": "bd5e6fbd1d49",
+   "J'ai changé d'avis, le magasin doit-il me rembourser ?": "55b229c48cc0",
+   "Comment porter plainte à la police ?": "de1f5f874858",
+   "Ma voiture d'occasion a un défaut, le garage doit-il réparer ?": "9dbd96c3fcf8"
   },
   "assurance_habitation": {
    "corps": "911fb5251bc3",
    "Faut-il une assurance pour louer un logement ?": "d2fdf10d7ac0",
    "On m'a volé mon vélo ou mon téléphone, que faire ?": "f70047f4b893",
    "À quel moment souscrire l'assurance habitation ?": "9f800933b8eb",
-   "Comment comparer deux contrats d'assurance ?": "296175d87db6"
+   "Comment comparer deux contrats d'assurance ?": "296175d87db6",
+   "On a cambriolé mon logement, que faire ?": "21fe86568566"
   },
   "assurance_auto": {
    "corps": "74af756afb39",
@@ -2534,7 +2843,10 @@
    "Comment résilier mon assurance auto ou habitation ?": "c603015fd008",
    "Quand faut-il changer ses pneus ?": "f7f8f907373c",
    "Faut-il un relevé d'information pour assurer sa voiture au Luxembourg ?": "498d4814c276",
-   "J'ai conduit la voiture d'un proche sans être inscrit au contrat, est-ce que ça compte ?": "f0a2fee88d04"
+   "J'ai conduit la voiture d'un proche sans être inscrit au contrat, est-ce que ça compte ?": "f0a2fee88d04",
+   "Ma voiture tombe en panne sur l'autoroute, que faire ?": "7bbb258a4e11",
+   "Jusqu'à quel âge faut-il un siège auto pour un enfant ?": "7507d4ab3d4b",
+   "Que risque-t-on à conduire sans assurance ?": "2eb8a4bd20b8"
   },
   "quitter": {
    "corps": "77c00c9ee5be",
@@ -2555,7 +2867,8 @@
    "Comment obtenir ou renouveler une carte d'identité ?": "cd0f0bf72f1c",
    "Peut-on changer de nom ou de prénom ?": "4f7b3f413572",
    "J'ai trouvé un portefeuille ou un téléphone, que faire ?": "793a7b899c28",
-   "Puis-je voyager seul avec mon enfant ?": "a060b9e7c6e6"
+   "Puis-je voyager seul avec mon enfant ?": "a060b9e7c6e6",
+   "Quelqu'un peut-il retirer ma carte d'identité ou mon passeport à ma place ?": "da022496e4bc"
   },
   "administration": {
    "corps": "2fcedf1de262",
@@ -2569,7 +2882,8 @@
   },
   "emmenagement": {
    "corps": "51beeab3b2ab",
-   "Faut-il un permis pour un abri de jardin ou de petits travaux ?": "48970064b523"
+   "Faut-il un permis pour un abri de jardin ou de petits travaux ?": "48970064b523",
+   "Je viens d'un pays hors de l'Union : dois-je payer la douane sur mes meubles ?": "8cadc3930f7c"
   },
   "animaux": {
    "corps": "8c466a4d1e65",
@@ -2578,7 +2892,10 @@
    "Mon chien ou mon chat vient d'un pays hors de l'Union européenne, que faut-il ?": "dc10805ad315",
    "J'ai trouvé ou perdu un chat ou un chien, que faire ?": "77b3e564a752",
    "Mon chien doit-il être tenu en laisse au Luxembourg ?": "8093ab45174f",
-   "Combien coûte la taxe sur les chiens ?": "2803e3b10731"
+   "Combien coûte la taxe sur les chiens ?": "2803e3b10731",
+   "Un chien a mordu quelqu'un, que faire ?": "dced21dbb482",
+   "Mon chien peut-il prendre le bus, le tram ou le train ?": "e11127c71fa8",
+   "Je veux adopter un chien, par où commencer ?": "4582e4845c1b"
   },
   "dechets": {
    "corps": "07744034348e",
@@ -2586,7 +2903,11 @@
    "Où jeter un vieux canapé ou un meuble ?": "a64d3d35ad62",
    "Que faire des vieux médicaments ?": "685bb84d0609",
    "Que faire de mon sapin de Noël après les fêtes ?": "b89f3c780f34",
-   "Comment fonctionne le tri des déchets ?": "6d8074ea284e"
+   "Comment fonctionne le tri des déchets ?": "6d8074ea284e",
+   "Quel jour passe le camion des poubelles ?": "75ef043e5996",
+   "Où jeter une vieille télé, un frigo ou un petit appareil électrique ?": "f00f34ac3717",
+   "Ma poubelle n'a pas été vidée, qui appeler ?": "46449be368cf",
+   "Que mettre dans le sac bleu ?": "c4cf939bffbf"
   },
   "lire_adresse": {
    "corps": "932a0c40dbf2",
@@ -2596,7 +2917,9 @@
   },
   "logement_abordable": {
    "corps": "c7141f6ebbd6",
-   "Qui peut prétendre à un logement à coût modéré ?": "0bbd5e1837a4"
+   "Qui peut prétendre à un logement à coût modéré ?": "0bbd5e1837a4",
+   "Comment demander un logement social ou abordable à louer ?": "6ce72cb4b181",
+   "Quel est le loyer d'un logement social ?": "33a521782c05"
   },
   "conseil_fiscal": {
    "corps": "7d332d4e699c",
@@ -2634,7 +2957,8 @@
    "Quelles fêtes ont lieu chaque année au Luxembourg ?": "c9a9db4b1294",
    "Combien coûte la visite des casemates et du château de Vianden ?": "f9a2b19cd895",
    "Quand les magasins sont-ils ouverts au Luxembourg ?": "a87d683779c7",
-   "Puis-je tirer un feu d'artifice ou des pétards au Nouvel An ?": "23128f9796e6"
+   "Puis-je tirer un feu d'artifice ou des pétards au Nouvel An ?": "23128f9796e6",
+   "Peut-on faire du camping sauvage ?": "384189587414"
   }
  },
  "lettres": "ebfce713763c",

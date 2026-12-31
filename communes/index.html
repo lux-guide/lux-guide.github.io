@@ -24,9 +24,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="../assets/polices/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/polices/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../app/styles.css?v=56">
+<link rel="stylesheet" href="../app/styles.css?v=57">
 <link rel="stylesheet" href="../app/entete.css?v=10">
-<link rel="stylesheet" href="../fiches/page.css?v=11">
+<link rel="stylesheet" href="../fiches/page.css?v=12">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://lux-guide.github.io/"},{"@type":"ListItem","position":2,"name":"Communes","item":"https://lux-guide.github.io/communes/"}]}]}</script>
 <script src="../app/mesure.js?v=6" defer></script>
 </head>
@@ -38,148 +38,152 @@
 <main id="contenu" class="fp">
 <nav class="fp-fil" aria-label="Fil d'Ariane"><a href="../">Accueil</a></nav>
 <h1>Les cent communes du Luxembourg</h1>
-<p class="lead">Habitants, loyers, écoles et trajets : un portrait par commune. Pour les classer selon votre budget et votre lieu de travail, passez par <a href="../#trouver">Trouver ma commune</a>. Pour les comparer d'un coup d'œil, ouvrez <a href="loyers-et-trajets.html">le tableau des loyers et des trajets</a>.</p>
+<p class="lead">Habitants, loyers, écoles et trajets : un portrait par commune. Pour les classer selon votre budget et votre lieu de travail, passez par <a href="../#trouver">Trouver ma commune</a>. Pour les comparer d'un coup d'œil, ouvrez <a href="loyers-et-trajets.html">le tableau des loyers et des trajets</a>.</p>
+<form id="com-cherche" class="com-cherche" role="search" hidden><label for="com-q">Commune, village ou quartier</label><input id="com-q" name="q" type="search" autocomplete="off" placeholder="Bereldange, Belair, Wiltz…"></form>
+<p id="com-dit" class="hint" role="status"></p>
+<p class="hint com-legende">Trajet en transport public jusqu'au centre de la capitale. Loyer moyen annoncé d'un appartement, par mois. Prix annoncé d'un appartement.</p>
 <section><h2>Canton de Capellen</h2>
-<ul class="fp-liste">
-<li><a href="dippach.html">Dippach</a><p>4 721 habitants, appartement annoncé à 7 931 € le m², 25 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="garnich.html">Garnich</a><p>2 421 habitants, 32 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="habscht.html">Habscht</a><p>5 337 habitants, appartement annoncé à 7 061 € le m², 40 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="kaerjeng.html">Käerjeng</a><p>11 343 habitants, loyer moyen annoncé de 925 € pour un appartement, appartement annoncé à 8 897 € le m², 31 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="kehlen.html">Kehlen</a><p>7 449 habitants, loyer moyen annoncé de 2 144 € pour un appartement, appartement annoncé à 8 773 € le m², 25 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="koerich.html">Koerich</a><p>2 814 habitants, appartement annoncé à 7 127 € le m², 29 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="kopstal.html">Kopstal</a><p>4 740 habitants, loyer moyen annoncé de 2 339 € pour un appartement, appartement annoncé à 8 997 € le m², 16 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="mamer.html">Mamer</a><p>11 583 habitants, loyer moyen annoncé de 1 277 € pour un appartement, appartement annoncé à 9 475 € le m², 22 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="steinfort.html">Steinfort</a><p>6 154 habitants, loyer moyen annoncé de 1 946 € pour un appartement, appartement annoncé à 8 548 € le m², 35 min en transport public jusqu'au centre de la capitale.</p></li>
-</ul></section>
+<table class="com-t"><thead><tr><th scope="col">Commune</th><th scope="col">Trajet</th><th scope="col">Loyer</th><th scope="col">Prix au m²</th><th scope="col" class="com-l">Habitants</th></tr></thead><tbody>
+<tr data-l="Bettange-sur-Mess|Schouweiler|Sprinkange"><th scope="row"><a href="dippach.html">Dippach</a></th><td>25 min</td><td><span class="com-vide">non publié</span></td><td>7 931 €</td><td class="com-l">4 721</td></tr>
+<tr data-l="Dahlem|Hivange|Kahler"><th scope="row"><a href="garnich.html">Garnich</a></th><td>32 min</td><td><span class="com-vide">non publié</span></td><td><span class="com-vide">non publié</span></td><td class="com-l">2 421</td></tr>
+<tr data-l="Eischen|Greisch|Hobscheid|Leesbach|Roodt/Eisch|Septfontaines|Simmerfarm|Simmerschmelz"><th scope="row"><a href="habscht.html">Habscht</a></th><td>40 min</td><td><span class="com-vide">non publié</span></td><td>7 061 €</td><td class="com-l">5 337</td></tr>
+<tr data-l="Bascharage|Clemency|Fingig|Hautcharage|Linger"><th scope="row"><a href="kaerjeng.html">Käerjeng</a></th><td>31 min</td><td>925 €</td><td>8 897 €</td><td class="com-l">11 343</td></tr>
+<tr data-l="Direndall|Dondelange|Keispelt|Meispelt|Nospelt|Olm|Weidendall"><th scope="row"><a href="kehlen.html">Kehlen</a></th><td>25 min</td><td>2 144 €</td><td>8 773 €</td><td class="com-l">7 449</td></tr>
+<tr data-l="Goeblange|Goetzingen|Windhof (Koerich)|Giewel|Getzen|Kaerch|Wandhaff|Windhof"><th scope="row"><a href="koerich.html">Koerich</a></th><td>29 min</td><td><span class="com-vide">non publié</span></td><td>7 127 €</td><td class="com-l">2 814</td></tr>
+<tr data-l="Bridel"><th scope="row"><a href="kopstal.html">Kopstal</a></th><td>16 min</td><td>2 339 €</td><td>8 997 €</td><td class="com-l">4 740</td></tr>
+<tr data-l="Capellen|Holzem|Cap"><th scope="row"><a href="mamer.html">Mamer</a></th><td>22 min</td><td>1 277 €</td><td>9 475 €</td><td class="com-l">11 583</td></tr>
+<tr data-l="Grass|Hagen|Kleinbettingen"><th scope="row"><a href="steinfort.html">Steinfort</a></th><td>35 min</td><td>1 946 €</td><td>8 548 €</td><td class="com-l">6 154</td></tr>
+</tbody></table></section>
 <section><h2>Canton de Clervaux</h2>
-<ul class="fp-liste">
-<li><a href="clervaux.html">Clervaux</a><p>6 327 habitants, loyer moyen annoncé de 1 402 € pour un appartement, appartement annoncé à 5 797 € le m², 1 h 22 en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="parc-hosingen.html">Parc Hosingen</a><p>4 407 habitants, 1 h 11 en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="troisvierges.html">Troisvierges</a><p>3 708 habitants, 1 h 18 en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="weiswampach.html">Weiswampach</a><p>2 699 habitants, loyer moyen annoncé de 1 361 € pour un appartement, appartement annoncé à 6 480 € le m², 1 h 37 en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="wincrange.html">Wincrange</a><p>5 038 habitants, 1 h 38 en transport public jusqu'au centre de la capitale.</p></li>
-</ul></section>
+<table class="com-t"><thead><tr><th scope="col">Commune</th><th scope="col">Trajet</th><th scope="col">Loyer</th><th scope="col">Prix au m²</th><th scope="col" class="com-l">Habitants</th></tr></thead><tbody>
+<tr data-l="Drauffelt|Eselborn|Fischbach|Fossenhof|Grindhausen|Heinerscheid|Hupperdange|Kaaspelterhof|Kaesfurt|Kalborn|Kalborn-Moulin|Kirelshof|Lausdorn|Lieler|Marnach|Mecher|Munshausen|Reuler|Roder|Siebenaler|Tintesmühle|Urspelt|Weicherdange|Wirtgensmühle|Fëschbich|Granzen|Hengischt|Héinescht|Hëpperdang|Kisfurt|Kaalber|Lausdouaren|Léiler|Moulin De Kalborn"><th scope="row"><a href="clervaux.html">Clervaux</a></th><td>1 h 22</td><td>1 402 €</td><td>5 797 €</td><td class="com-l">6 327</td></tr>
+<tr data-l="Bockholtz|Consthum|Dorscheid|Eisenbach|Holzthum|Hoscheid|Hoscheid-Dickt|Hosingen|Neidhausen|Oberschlinder|Rodershausen|Unterschlinder|Wahlhausen"><th scope="row"><a href="parc-hosingen.html">Parc Hosingen</a></th><td>1 h 11</td><td><span class="com-vide">non publié</span></td><td><span class="com-vide">non publié</span></td><td class="com-l">4 407</td></tr>
+<tr data-l="Basbellain|Biwisch|Drinklange|Goedange|Hautbellain|Huldange|Wilwerdange"><th scope="row"><a href="troisvierges.html">Troisvierges</a></th><td>1 h 18</td><td><span class="com-vide">non publié</span></td><td><span class="com-vide">non publié</span></td><td class="com-l">3 708</td></tr>
+<tr data-l="Beiler|Binsfeld|Breidfeld|Holler|Hollermühle|Kaesfurt|Kleemühle|Lausdorn|Leithum|Maulusmühle|Rossmühle|Wemperhardt"><th scope="row"><a href="weiswampach.html">Weiswampach</a></th><td>1 h 37</td><td>1 361 €</td><td>6 480 €</td><td class="com-l">2 699</td></tr>
+<tr data-l="Allerborn|Asselborn|Boevange|Boxhorn|Brachtenbach|Cinqfontaines|Crendal|Deiffelt|Derenbach|Doennange|Hachiville|Hamiville|Hinterhassel|Hoffelt|Lentzweiler|Lullange|Maulusmuehle|Niederwampach|Oberwampach|Rumlange|Sassel|Schimpach|Stockem|Troine|Troine-Route|Weiler|Hinter-Hassel"><th scope="row"><a href="wincrange.html">Wincrange</a></th><td>1 h 38</td><td><span class="com-vide">non publié</span></td><td><span class="com-vide">non publié</span></td><td class="com-l">5 038</td></tr>
+</tbody></table></section>
 <section><h2>Canton de Diekirch</h2>
-<ul class="fp-liste">
-<li><a href="bettendorf.html">Bettendorf</a><p>3 051 habitants, 59 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="bourscheid.html">Bourscheid</a><p>1 784 habitants, 47 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="diekirch.html">Diekirch</a><p>7 398 habitants, loyer moyen annoncé de 1 625 € pour un appartement, appartement annoncé à 8 503 € le m², 52 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="erpeldange-sur-sure.html">Erpeldange-sur-Sûre</a><p>2 662 habitants, 47 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="ettelbruck.html">Ettelbruck</a><p>10 212 habitants, loyer moyen annoncé de 1 547 € pour un appartement, appartement annoncé à 6 861 € le m², 41 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="feulen.html">Feulen</a><p>2 431 habitants, 1 h en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="mertzig.html">Mertzig</a><p>2 435 habitants, 53 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="reisdorf.html">Reisdorf</a><p>1 422 habitants, 1 h 05 en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="schieren.html">Schieren</a><p>2 172 habitants, appartement annoncé à 8 015 € le m², 46 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="vallee-de-l-ernz.html">Vallée de l'Ernz</a><p>2 963 habitants, 59 min en transport public jusqu'au centre de la capitale.</p></li>
-</ul></section>
+<table class="com-t"><thead><tr><th scope="col">Commune</th><th scope="col">Trajet</th><th scope="col">Loyer</th><th scope="col">Prix au m²</th><th scope="col" class="com-l">Habitants</th></tr></thead><tbody>
+<tr data-l="Gilsdorf|Moestroff"><th scope="row"><a href="bettendorf.html">Bettendorf</a></th><td>59 min</td><td><span class="com-vide">non publié</span></td><td><span class="com-vide">non publié</span></td><td class="com-l">3 051</td></tr>
+<tr data-l="Bourscheid-Moulin|Bourscheid-Plage|Closdelt|Dirbach|Enteschbach|Flebour|Friedbusch|Goebelsmühle|Kehmen|Lipperscheid|Michelau|Scheidel|Schlindermanderscheid|Welscheid"><th scope="row"><a href="bourscheid.html">Bourscheid</a></th><td>47 min</td><td><span class="com-vide">non publié</span></td><td><span class="com-vide">non publié</span></td><td class="com-l">1 784</td></tr>
+<tr data-l=""><th scope="row"><a href="diekirch.html">Diekirch</a></th><td>52 min</td><td>1 625 €</td><td>8 503 €</td><td class="com-l">7 398</td></tr>
+<tr data-l="Burden|Ingeldorf|Biirden|Ierpeldeng|Angelduerf"><th scope="row"><a href="erpeldange-sur-sure.html">Erpeldange-sur-Sûre</a></th><td>47 min</td><td><span class="com-vide">non publié</span></td><td><span class="com-vide">non publié</span></td><td class="com-l">2 662</td></tr>
+<tr data-l="Grentzingen|Warken"><th scope="row"><a href="ettelbruck.html">Ettelbruck</a></th><td>41 min</td><td>1 547 €</td><td>6 861 €</td><td class="com-l">10 212</td></tr>
+<tr data-l="Niederfeulen|Oberfeulen"><th scope="row"><a href="feulen.html">Feulen</a></th><td>1 h</td><td><span class="com-vide">non publié</span></td><td><span class="com-vide">non publié</span></td><td class="com-l">2 431</td></tr>
+<tr data-l=""><th scope="row"><a href="mertzig.html">Mertzig</a></th><td>53 min</td><td><span class="com-vide">non publié</span></td><td><span class="com-vide">non publié</span></td><td class="com-l">2 435</td></tr>
+<tr data-l="Bigelbach|Hoesdorf|Wallendorf-Pont"><th scope="row"><a href="reisdorf.html">Reisdorf</a></th><td>1 h 05</td><td><span class="com-vide">non publié</span></td><td><span class="com-vide">non publié</span></td><td class="com-l">1 422</td></tr>
+<tr data-l="Birtrange|Colmar-Pont"><th scope="row"><a href="schieren.html">Schieren</a></th><td>46 min</td><td><span class="com-vide">non publié</span></td><td>8 015 €</td><td class="com-l">2 172</td></tr>
+<tr data-l="Eppeldorf|Ermsdorf|Folkendange|Keiwelbach|Medernach|Savelborn|Stegen"><th scope="row"><a href="vallee-de-l-ernz.html">Vallée de l'Ernz</a></th><td>59 min</td><td><span class="com-vide">non publié</span></td><td><span class="com-vide">non publié</span></td><td class="com-l">2 963</td></tr>
+</tbody></table></section>
 <section><h2>Canton d'Echternach</h2>
-<ul class="fp-liste">
-<li><a href="beaufort.html">Beaufort</a><p>3 102 habitants, 1 h 15 en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="bech.html">Bech</a><p>1 370 habitants, 53 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="berdorf.html">Berdorf</a><p>2 293 habitants, 1 h en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="consdorf.html">Consdorf</a><p>2 093 habitants, 53 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="echternach.html">Echternach</a><p>6 031 habitants, appartement annoncé à 6 570 € le m², 52 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="rosport-mompach.html">Rosport-Mompach</a><p>3 795 habitants, 1 h 11 en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="waldbillig.html">Waldbillig</a><p>1 999 habitants, 1 h en transport public jusqu'au centre de la capitale.</p></li>
-</ul></section>
+<table class="com-t"><thead><tr><th scope="col">Commune</th><th scope="col">Trajet</th><th scope="col">Loyer</th><th scope="col">Prix au m²</th><th scope="col" class="com-l">Habitants</th></tr></thead><tbody>
+<tr data-l="Dillingen|Grundhof|Befort"><th scope="row"><a href="beaufort.html">Beaufort</a></th><td>1 h 15</td><td><span class="com-vide">non publié</span></td><td><span class="com-vide">non publié</span></td><td class="com-l">3 102</td></tr>
+<tr data-l="Altrier|Blumenthal|Geyershof|Graulinster|Hemstal|Hersberg|Kobenbour|Rippig|Zittig"><th scope="row"><a href="bech.html">Bech</a></th><td>53 min</td><td><span class="com-vide">non publié</span></td><td><span class="com-vide">non publié</span></td><td class="com-l">1 370</td></tr>
+<tr data-l="Bollendorf-Pont|Grundhof (Berdorf)|Kalkesbach|Weilerbach"><th scope="row"><a href="berdorf.html">Berdorf</a></th><td>1 h</td><td><span class="com-vide">non publié</span></td><td><span class="com-vide">non publié</span></td><td class="com-l">2 293</td></tr>
+<tr data-l="Breidweiler|Colbette|Marscherwald|Michelshof|Scheidgen|Wolper"><th scope="row"><a href="consdorf.html">Consdorf</a></th><td>53 min</td><td><span class="com-vide">non publié</span></td><td><span class="com-vide">non publié</span></td><td class="com-l">2 093</td></tr>
+<tr data-l=""><th scope="row"><a href="echternach.html">Echternach</a></th><td>52 min</td><td><span class="com-vide">non publié</span></td><td>6 570 €</td><td class="com-l">6 031</td></tr>
+<tr data-l="Born|Boursdorf|Dickweiler|Girst|Girsterklaus|Givenich|Herborn|Hinkel|Lilien|Moersdorf|Mompach|Osweiler|Rosport|Steinheim"><th scope="row"><a href="rosport-mompach.html">Rosport-Mompach</a></th><td>1 h 11</td><td><span class="com-vide">non publié</span></td><td><span class="com-vide">non publié</span></td><td class="com-l">3 795</td></tr>
+<tr data-l="Christnach|Freckeisen|Grundhof|Haller|Mullerthal|Niesenthal|Savelborn (Waldbillig)"><th scope="row"><a href="waldbillig.html">Waldbillig</a></th><td>1 h</td><td><span class="com-vide">non publié</span></td><td><span class="com-vide">non publié</span></td><td class="com-l">1 999</td></tr>
+</tbody></table></section>
 <section><h2>Canton d'Esch-sur-Alzette</h2>
-<ul class="fp-liste">
-<li><a href="bettembourg.html">Bettembourg</a><p>11 651 habitants, loyer moyen annoncé de 1 625 € pour un appartement, appartement annoncé à 7 406 € le m², 28 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="differdange.html">Differdange</a><p>31 421 habitants, loyer moyen annoncé de 1 473 € pour un appartement, appartement annoncé à 7 217 € le m², 41 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="dudelange.html">Dudelange</a><p>22 379 habitants, loyer moyen annoncé de 1 656 € pour un appartement, appartement annoncé à 6 950 € le m², 42 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="esch-sur-alzette.html">Esch-sur-Alzette</a><p>38 275 habitants, loyer moyen annoncé de 1 115 € pour un appartement, appartement annoncé à 7 402 € le m², 40 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="frisange.html">Frisange</a><p>5 039 habitants, loyer moyen annoncé de 1 759 € pour un appartement, appartement annoncé à 8 124 € le m², 30 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="kayl.html">Kayl</a><p>9 989 habitants, loyer moyen annoncé de 1 516 € pour un appartement, appartement annoncé à 7 663 € le m², 38 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="leudelange.html">Leudelange</a><p>2 765 habitants, loyer moyen annoncé de 1 155 € pour un appartement, appartement annoncé à 8 511 € le m², 23 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="mondercange.html">Mondercange</a><p>7 312 habitants, loyer moyen annoncé de 978 € pour un appartement, appartement annoncé à 7 249 € le m², 33 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="petange.html">Pétange</a><p>21 290 habitants, loyer moyen annoncé de 1 692 € pour un appartement, appartement annoncé à 6 900 € le m², 32 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="reckange-sur-mess.html">Reckange-sur-Mess</a><p>2 957 habitants, loyer moyen annoncé de 1 354 € pour un appartement, appartement annoncé à 8 886 € le m², 33 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="roeser.html">Roeser</a><p>7 184 habitants, loyer moyen annoncé de 1 570 € pour un appartement, appartement annoncé à 8 302 € le m², 28 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="rumelange.html">Rumelange</a><p>5 767 habitants, appartement annoncé à 6 494 € le m², 47 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="sanem.html">Sanem</a><p>19 611 habitants, loyer moyen annoncé de 1 732 € pour un appartement, appartement annoncé à 7 333 € le m², 49 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="schifflange.html">Schifflange</a><p>11 674 habitants, loyer moyen annoncé de 1 541 € pour un appartement, appartement annoncé à 7 744 € le m², 37 min en transport public jusqu'au centre de la capitale.</p></li>
-</ul></section>
+<table class="com-t"><thead><tr><th scope="col">Commune</th><th scope="col">Trajet</th><th scope="col">Loyer</th><th scope="col">Prix au m²</th><th scope="col" class="com-l">Habitants</th></tr></thead><tbody>
+<tr data-l="Abweiler|Fennange|Huncherange|Noertzange|Obeler|Beetebuerg|Fenneng|Hunchereng|Naertzeng"><th scope="row"><a href="bettembourg.html">Bettembourg</a></th><td>28 min</td><td>1 625 €</td><td>7 406 €</td><td class="com-l">11 651</td></tr>
+<tr data-l="Lasauvage|Niederkorn|Oberkorn"><th scope="row"><a href="differdange.html">Differdange</a></th><td>41 min</td><td>1 473 €</td><td>7 217 €</td><td class="com-l">31 421</td></tr>
+<tr data-l=""><th scope="row"><a href="dudelange.html">Dudelange</a></th><td>42 min</td><td>1 656 €</td><td>6 950 €</td><td class="com-l">22 379</td></tr>
+<tr data-l="Belval"><th scope="row"><a href="esch-sur-alzette.html">Esch-sur-Alzette</a></th><td>40 min</td><td>1 115 €</td><td>7 402 €</td><td class="com-l">38 275</td></tr>
+<tr data-l="Aspelt|Hellange"><th scope="row"><a href="frisange.html">Frisange</a></th><td>30 min</td><td>1 759 €</td><td>8 124 €</td><td class="com-l">5 039</td></tr>
+<tr data-l="Tétange"><th scope="row"><a href="kayl.html">Kayl</a></th><td>38 min</td><td>1 516 €</td><td>7 663 €</td><td class="com-l">9 989</td></tr>
+<tr data-l="Leideleng"><th scope="row"><a href="leudelange.html">Leudelange</a></th><td>23 min</td><td>1 155 €</td><td>8 511 €</td><td class="com-l">2 765</td></tr>
+<tr data-l="Bergem|Foetz|Pontpierre"><th scope="row"><a href="mondercange.html">Mondercange</a></th><td>33 min</td><td>978 €</td><td>7 249 €</td><td class="com-l">7 312</td></tr>
+<tr data-l="Lamadelaine|Rodange"><th scope="row"><a href="petange.html">Pétange</a></th><td>32 min</td><td>1 692 €</td><td>6 900 €</td><td class="com-l">21 290</td></tr>
+<tr data-l="Ehlange|Limpach|Pissange|Roedgen|Wickrange"><th scope="row"><a href="reckange-sur-mess.html">Reckange-sur-Mess</a></th><td>33 min</td><td>1 354 €</td><td>8 886 €</td><td class="com-l">2 957</td></tr>
+<tr data-l="Berchem|Bivange|Crauthem|Kockelscheuer|Livange|Peppange"><th scope="row"><a href="roeser.html">Roeser</a></th><td>28 min</td><td>1 570 €</td><td>8 302 €</td><td class="com-l">7 184</td></tr>
+<tr data-l=""><th scope="row"><a href="rumelange.html">Rumelange</a></th><td>47 min</td><td><span class="com-vide">non publié</span></td><td>6 494 €</td><td class="com-l">5 767</td></tr>
+<tr data-l="Belval|Belvaux|Ehlerange|Soleuvre|Bieles|Éileréng|Suessem|Zolver"><th scope="row"><a href="sanem.html">Sanem</a></th><td>49 min</td><td>1 732 €</td><td>7 333 €</td><td class="com-l">19 611</td></tr>
+<tr data-l=""><th scope="row"><a href="schifflange.html">Schifflange</a></th><td>37 min</td><td>1 541 €</td><td>7 744 €</td><td class="com-l">11 674</td></tr>
+</tbody></table></section>
 <section><h2>Canton de Grevenmacher</h2>
-<ul class="fp-liste">
-<li><a href="betzdorf.html">Betzdorf</a><p>4 127 habitants, 37 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="biwer.html">Biwer</a><p>1 902 habitants, 45 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="flaxweiler.html">Flaxweiler</a><p>2 268 habitants, 55 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="grevenmacher.html">Grevenmacher</a><p>5 297 habitants, appartement annoncé à 8 674 € le m², 47 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="junglinster.html">Junglinster</a><p>9 139 habitants, loyer moyen annoncé de 1 809 € pour un appartement, appartement annoncé à 8 635 € le m², 33 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="manternach.html">Manternach</a><p>2 340 habitants, 56 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="mertert.html">Mertert</a><p>5 685 habitants, appartement annoncé à 7 068 € le m², 46 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="wormeldange.html">Wormeldange</a><p>3 249 habitants, appartement annoncé à 8 538 € le m², 56 min en transport public jusqu'au centre de la capitale.</p></li>
-</ul></section>
+<table class="com-t"><thead><tr><th scope="col">Commune</th><th scope="col">Trajet</th><th scope="col">Loyer</th><th scope="col">Prix au m²</th><th scope="col" class="com-l">Habitants</th></tr></thead><tbody>
+<tr data-l="Berg|Mensdorf|Olingen|Roodt-sur-Syre|Betzder|Menster|Ruedt"><th scope="row"><a href="betzdorf.html">Betzdorf</a></th><td>37 min</td><td><span class="com-vide">non publié</span></td><td><span class="com-vide">non publié</span></td><td class="com-l">4 127</td></tr>
+<tr data-l="Biwerbach|Boudler|Boudlerbach|Breinert|Brouch|Hagelsdorf|Wecker|Wecker-Gare|Weydig"><th scope="row"><a href="biwer.html">Biwer</a></th><td>45 min</td><td><span class="com-vide">non publié</span></td><td><span class="com-vide">non publié</span></td><td class="com-l">1 902</td></tr>
+<tr data-l="Beyren|Gostingen|Niederdonven|Oberdonven"><th scope="row"><a href="flaxweiler.html">Flaxweiler</a></th><td>55 min</td><td><span class="com-vide">non publié</span></td><td><span class="com-vide">non publié</span></td><td class="com-l">2 268</td></tr>
+<tr data-l=""><th scope="row"><a href="grevenmacher.html">Grevenmacher</a></th><td>47 min</td><td><span class="com-vide">non publié</span></td><td>8 674 €</td><td class="com-l">5 297</td></tr>
+<tr data-l="Altlinster|Beidweiler|Blumenthal|Bourglinster|Eisenborn|Eschweiler|Godbrange|Gonderange|Graulinster|Imbringen|Rodenbourg"><th scope="row"><a href="junglinster.html">Junglinster</a></th><td>33 min</td><td>1 809 €</td><td>8 635 €</td><td class="com-l">9 139</td></tr>
+<tr data-l="Berbourg|Lellig|Münschecker"><th scope="row"><a href="manternach.html">Manternach</a></th><td>56 min</td><td><span class="com-vide">non publié</span></td><td><span class="com-vide">non publié</span></td><td class="com-l">2 340</td></tr>
+<tr data-l="Wasserbillig"><th scope="row"><a href="mertert.html">Mertert</a></th><td>46 min</td><td><span class="com-vide">non publié</span></td><td>7 068 €</td><td class="com-l">5 685</td></tr>
+<tr data-l="Ahn|Dreiborn|Ehnen|Kapenacker|Machtum|Wormeldange-Haut|Ohn|Dräibur|Éinen|Meechtem|Wormer|Wormerberreg|Kapenaker"><th scope="row"><a href="wormeldange.html">Wormeldange</a></th><td>56 min</td><td><span class="com-vide">non publié</span></td><td>8 538 €</td><td class="com-l">3 249</td></tr>
+</tbody></table></section>
 <section><h2>Canton de Luxembourg</h2>
-<ul class="fp-liste">
-<li><a href="bertrange.html">Bertrange</a><p>9 489 habitants, loyer moyen annoncé de 1 933 € pour un appartement, appartement annoncé à 11 226 € le m², 19 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="contern.html">Contern</a><p>5 006 habitants, appartement annoncé à 8 925 € le m², 33 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="hesperange.html">Hesperange</a><p>17 264 habitants, loyer moyen annoncé de 2 020 € pour un appartement, appartement annoncé à 10 136 € le m², 20 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="luxembourg.html">Luxembourg</a><p>137 678 habitants, loyer moyen annoncé de 1 988 € pour un appartement, appartement annoncé à 11 884 € le m².</p></li>
-<li><a href="niederanven.html">Niederanven</a><p>7 161 habitants, loyer moyen annoncé de 1 546 € pour un appartement, appartement annoncé à 9 476 € le m², 27 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="sandweiler.html">Sandweiler</a><p>3 872 habitants, appartement annoncé à 8 680 € le m², 20 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="schuttrange.html">Schuttrange</a><p>4 500 habitants, appartement annoncé à 9 048 € le m², 32 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="steinsel.html">Steinsel</a><p>6 186 habitants, loyer moyen annoncé de 2 111 € pour un appartement, appartement annoncé à 9 918 € le m², 22 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="strassen.html">Strassen</a><p>10 831 habitants, loyer moyen annoncé de 2 076 € pour un appartement, appartement annoncé à 10 572 € le m², 15 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="walferdange.html">Walferdange</a><p>9 256 habitants, loyer moyen annoncé de 1 784 € pour un appartement, appartement annoncé à 9 743 € le m², 19 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="weiler-la-tour.html">Weiler-la-Tour</a><p>2 523 habitants, appartement annoncé à 6 728 € le m², 26 min en transport public jusqu'au centre de la capitale.</p></li>
-</ul></section>
+<table class="com-t"><thead><tr><th scope="col">Commune</th><th scope="col">Trajet</th><th scope="col">Loyer</th><th scope="col">Prix au m²</th><th scope="col" class="com-l">Habitants</th></tr></thead><tbody>
+<tr data-l="Bartreng"><th scope="row"><a href="bertrange.html">Bertrange</a></th><td>19 min</td><td>1 933 €</td><td>11 226 €</td><td class="com-l">9 489</td></tr>
+<tr data-l="Medingen|Moutfort|Oetrange"><th scope="row"><a href="contern.html">Contern</a></th><td>33 min</td><td><span class="com-vide">non publié</span></td><td>8 925 €</td><td class="com-l">5 006</td></tr>
+<tr data-l="Alzingen|Fentange|Howald|Itzig"><th scope="row"><a href="hesperange.html">Hesperange</a></th><td>20 min</td><td>2 020 €</td><td>10 136 €</td><td class="com-l">17 264</td></tr>
+<tr data-l="Beggen|Belair|Bonnevoie-Nord / Verlorenkost|Bonnevoie-Sud|Cents|Cessange|Clausen|Cloche d'Or|Dommeldange|Eich|Gare|Gasperich|Grund|Hamm|Hollerich|Kirchberg|Limpertsberg|Merl|Muhlenbach|Neudorf / Weimershof|Pfaffenthal|Pulvermühl|Rollingergrund / Belair-Nord|Ville Haute|Weimerskirch"><th scope="row"><a href="luxembourg.html">Luxembourg</a></th><td>sur place</td><td>1 988 €</td><td>11 884 €</td><td class="com-l">137 678</td></tr>
+<tr data-l="Ernster|Hostert|Oberanven|Rameldange|Senningen|Senningerberg|Staffelstein|Waldhof"><th scope="row"><a href="niederanven.html">Niederanven</a></th><td>27 min</td><td>1 546 €</td><td>9 476 €</td><td class="com-l">7 161</td></tr>
+<tr data-l="Findel"><th scope="row"><a href="sandweiler.html">Sandweiler</a></th><td>20 min</td><td><span class="com-vide">non publié</span></td><td>8 680 €</td><td class="com-l">3 872</td></tr>
+<tr data-l="Munsbach|Neuhaeusgen|Schrassig|Uebersyren"><th scope="row"><a href="schuttrange.html">Schuttrange</a></th><td>32 min</td><td><span class="com-vide">non publié</span></td><td>9 048 €</td><td class="com-l">4 500</td></tr>
+<tr data-l="Heisdorf|Mullendorf"><th scope="row"><a href="steinsel.html">Steinsel</a></th><td>22 min</td><td>2 111 €</td><td>9 918 €</td><td class="com-l">6 186</td></tr>
+<tr data-l="Stroossen"><th scope="row"><a href="strassen.html">Strassen</a></th><td>15 min</td><td>2 076 €</td><td>10 572 €</td><td class="com-l">10 831</td></tr>
+<tr data-l="Bereldange|Helmsange"><th scope="row"><a href="walferdange.html">Walferdange</a></th><td>19 min</td><td>1 784 €</td><td>9 743 €</td><td class="com-l">9 256</td></tr>
+<tr data-l="Hassel|Syren"><th scope="row"><a href="weiler-la-tour.html">Weiler-la-Tour</a></th><td>26 min</td><td><span class="com-vide">non publié</span></td><td>6 728 €</td><td class="com-l">2 523</td></tr>
+</tbody></table></section>
 <section><h2>Canton de Mersch</h2>
-<ul class="fp-liste">
-<li><a href="bissen.html">Bissen</a><p>3 564 habitants, appartement annoncé à 7 986 € le m², 41 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="colmar-berg.html">Colmar-Berg</a><p>2 471 habitants, appartement annoncé à 7 384 € le m², 45 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="fischbach.html">Fischbach</a><p>1 344 habitants, 37 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="heffingen.html">Heffingen</a><p>1 597 habitants, appartement annoncé à 8 256 € le m², 53 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="helperknapp.html">Helperknapp</a><p>5 326 habitants, appartement annoncé à 6 818 € le m², 31 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="larochette.html">Larochette</a><p>2 241 habitants, appartement annoncé à 6 723 € le m², 45 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="lintgen.html">Lintgen</a><p>3 484 habitants, appartement annoncé à 9 107 € le m², 28 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="lorentzweiler.html">Lorentzweiler</a><p>4 760 habitants, loyer moyen annoncé de 2 321 € pour un appartement, appartement annoncé à 8 857 € le m², 29 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="mersch.html">Mersch</a><p>10 888 habitants, loyer moyen annoncé de 1 720 € pour un appartement, appartement annoncé à 9 373 € le m², 28 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="nommern.html">Nommern</a><p>1 516 habitants, 39 min en transport public jusqu'au centre de la capitale.</p></li>
-</ul></section>
+<table class="com-t"><thead><tr><th scope="col">Commune</th><th scope="col">Trajet</th><th scope="col">Loyer</th><th scope="col">Prix au m²</th><th scope="col" class="com-l">Habitants</th></tr></thead><tbody>
+<tr data-l="Roost (Bissen)"><th scope="row"><a href="bissen.html">Bissen</a></th><td>41 min</td><td><span class="com-vide">non publié</span></td><td>7 986 €</td><td class="com-l">3 564</td></tr>
+<tr data-l="Welsdorf"><th scope="row"><a href="colmar-berg.html">Colmar-Berg</a></th><td>45 min</td><td><span class="com-vide">non publié</span></td><td>7 384 €</td><td class="com-l">2 471</td></tr>
+<tr data-l="Angelsberg|Koedange|Schiltzberg|Schoos|Stuppicht|Weyer"><th scope="row"><a href="fischbach.html">Fischbach</a></th><td>37 min</td><td><span class="com-vide">non publié</span></td><td><span class="com-vide">non publié</span></td><td class="com-l">1 344</td></tr>
+<tr data-l="Reuland|Scherbach"><th scope="row"><a href="heffingen.html">Heffingen</a></th><td>53 min</td><td><span class="com-vide">non publié</span></td><td>8 256 €</td><td class="com-l">1 597</td></tr>
+<tr data-l="Ansembourg|Bill|Boevange-sur-Attert|Bour|Brouch|Buschdorf|Claushof|Finsterthal|Grevenknapp|Hollenfels|Kuelbecherhaff|Marienthal|Openthalt|Tuntange|Aansebuerg|Ansemburg|Bur|Huelmes|Märjendall|Téinten|Tüntingen"><th scope="row"><a href="helperknapp.html">Helperknapp</a></th><td>31 min</td><td><span class="com-vide">non publié</span></td><td>6 818 €</td><td class="com-l">5 326</td></tr>
+<tr data-l="Ernzen|Meysembourg"><th scope="row"><a href="larochette.html">Larochette</a></th><td>45 min</td><td><span class="com-vide">non publié</span></td><td>6 723 €</td><td class="com-l">2 241</td></tr>
+<tr data-l="Gosseldange|Prettingen"><th scope="row"><a href="lintgen.html">Lintgen</a></th><td>28 min</td><td><span class="com-vide">non publié</span></td><td>9 107 €</td><td class="com-l">3 484</td></tr>
+<tr data-l="Asselscheuer|Blaschette|Bofferdange|Helmdange|Hunsdorf|Klingelscheuer"><th scope="row"><a href="lorentzweiler.html">Lorentzweiler</a></th><td>29 min</td><td>2 321 €</td><td>8 857 €</td><td class="com-l">4 760</td></tr>
+<tr data-l="Beringen|Essingen|Moesdorf|Pettingen|Reckange|Rollingen|Schoenfels"><th scope="row"><a href="mersch.html">Mersch</a></th><td>28 min</td><td>1 720 €</td><td>9 373 €</td><td class="com-l">10 888</td></tr>
+<tr data-l="Cruchten|Niederglabach|Oberglabach|Schrondweiler"><th scope="row"><a href="nommern.html">Nommern</a></th><td>39 min</td><td><span class="com-vide">non publié</span></td><td><span class="com-vide">non publié</span></td><td class="com-l">1 516</td></tr>
+</tbody></table></section>
 <section><h2>Canton de Redange</h2>
-<ul class="fp-liste">
-<li><a href="beckerich.html">Beckerich</a><p>2 913 habitants, 43 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="ell.html">Ell</a><p>1 668 habitants, 53 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="groussbus-wal.html">Groussbus-Wal</a><p>2 390 habitants, 49 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="preizerdaul.html">Préizerdaul</a><p>1 802 habitants, 45 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="rambrouch.html">Rambrouch</a><p>5 064 habitants, appartement annoncé à 6 997 € le m², 1 h 04 en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="redange-attert.html">Redange/Attert</a><p>3 149 habitants, appartement annoncé à 6 991 € le m², 46 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="saeul.html">Saeul</a><p>1 081 habitants, 40 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="useldange.html">Useldange</a><p>2 181 habitants, 41 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="vichten.html">Vichten</a><p>1 453 habitants, 50 min en transport public jusqu'au centre de la capitale.</p></li>
-</ul></section>
+<table class="com-t"><thead><tr><th scope="col">Commune</th><th scope="col">Trajet</th><th scope="col">Loyer</th><th scope="col">Prix au m²</th><th scope="col" class="com-l">Habitants</th></tr></thead><tbody>
+<tr data-l="Elvange|Hovelange|Huttange|Levelange|Noerdange|Oberpallen|Schweich|Biekerech|Ielwen|Huewel|Hitten|Leewel|Näerden|Uewerpallen|Schweech"><th scope="row"><a href="beckerich.html">Beckerich</a></th><td>43 min</td><td><span class="com-vide">non publié</span></td><td><span class="com-vide">non publié</span></td><td class="com-l">2 913</td></tr>
+<tr data-l="Colpach-Bas|Colpach-Haut|Petit-Nobressart|Roodt (Ell)"><th scope="row"><a href="ell.html">Ell</a></th><td>53 min</td><td><span class="com-vide">non publié</span></td><td><span class="com-vide">non publié</span></td><td class="com-l">1 668</td></tr>
+<tr data-l="Brattert|Buschrodt|Dellen|Grevels|Grosbous|Heispelt|Kuborn|Lehrhof|Rindschleiden|Wahl"><th scope="row"><a href="groussbus-wal.html">Groussbus-Wal</a></th><td>49 min</td><td><span class="com-vide">non publié</span></td><td><span class="com-vide">non publié</span></td><td class="com-l">2 390</td></tr>
+<tr data-l="Bettborn|Platen|Pratz|Reimberg|Bieberich|Proz|Remmereg"><th scope="row"><a href="preizerdaul.html">Préizerdaul</a></th><td>45 min</td><td><span class="com-vide">non publié</span></td><td><span class="com-vide">non publié</span></td><td class="com-l">1 802</td></tr>
+<tr data-l="Arsdorf|Bigonville|Bigonville-Poteau|Bilsdorf|Eschette|Flatzbour|Folschette|Haut-Martelange|Holtz|Hostert|Koetschette|Perlé|Riesenhof|Rombach-Martelange|Schwiedelbrouch|Wolwelange|Martelange-Haut|Riesenhaff"><th scope="row"><a href="rambrouch.html">Rambrouch</a></th><td>1 h 04</td><td><span class="com-vide">non publié</span></td><td>6 997 €</td><td class="com-l">5 064</td></tr>
+<tr data-l="Eltz|Lannen|Nagem|Niederpallen|Ospern|Reichlange|Redange-Sur-Attert"><th scope="row"><a href="redange-attert.html">Redange/Attert</a></th><td>46 min</td><td><span class="com-vide">non publié</span></td><td>6 991 €</td><td class="com-l">3 149</td></tr>
+<tr data-l="Calmus|Ehner|Kapweiler|Schwebach|Kaalmes|Iener|Kapweller|Sell|Schwebech"><th scope="row"><a href="saeul.html">Saeul</a></th><td>40 min</td><td><span class="com-vide">non publié</span></td><td><span class="com-vide">non publié</span></td><td class="com-l">1 081</td></tr>
+<tr data-l="Everlange|Rippweiler|Schandel"><th scope="row"><a href="useldange.html">Useldange</a></th><td>41 min</td><td><span class="com-vide">non publié</span></td><td><span class="com-vide">non publié</span></td><td class="com-l">2 181</td></tr>
+<tr data-l="Michelbouch|Méchelbuch|Viichten"><th scope="row"><a href="vichten.html">Vichten</a></th><td>50 min</td><td><span class="com-vide">non publié</span></td><td><span class="com-vide">non publié</span></td><td class="com-l">1 453</td></tr>
+</tbody></table></section>
 <section><h2>Canton de Remich</h2>
-<ul class="fp-liste">
-<li><a href="bous-waldbredimus.html">Bous-Waldbredimus</a><p>3 368 habitants, appartement annoncé à 7 985 € le m², 41 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="dalheim.html">Dalheim</a><p>2 377 habitants, appartement annoncé à 7 115 € le m², 36 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="lenningen.html">Lenningen</a><p>2 114 habitants, 41 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="mondorf-les-bains.html">Mondorf-les-Bains</a><p>5 524 habitants, loyer moyen annoncé de 1 597 € pour un appartement, appartement annoncé à 8 222 € le m², 43 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="remich.html">Remich</a><p>4 156 habitants, loyer moyen annoncé de 1 688 € pour un appartement, appartement annoncé à 7 161 € le m², 53 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="schengen.html">Schengen</a><p>5 265 habitants, appartement annoncé à 7 061 € le m², 53 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="stadtbredimus.html">Stadtbredimus</a><p>2 023 habitants, 52 min en transport public jusqu'au centre de la capitale.</p></li>
-</ul></section>
+<table class="com-t"><thead><tr><th scope="col">Commune</th><th scope="col">Trajet</th><th scope="col">Loyer</th><th scope="col">Prix au m²</th><th scope="col" class="com-l">Habitants</th></tr></thead><tbody>
+<tr data-l="Assel|Bous|Erpeldange|Ersange|Roedt|Rolling|Trintange|Waldbredimus"><th scope="row"><a href="bous-waldbredimus.html">Bous-Waldbredimus</a></th><td>41 min</td><td><span class="com-vide">non publié</span></td><td>7 985 €</td><td class="com-l">3 368</td></tr>
+<tr data-l="Filsdorf|Welfrange"><th scope="row"><a href="dalheim.html">Dalheim</a></th><td>36 min</td><td><span class="com-vide">non publié</span></td><td>7 115 €</td><td class="com-l">2 377</td></tr>
+<tr data-l="Canach"><th scope="row"><a href="lenningen.html">Lenningen</a></th><td>41 min</td><td><span class="com-vide">non publié</span></td><td><span class="com-vide">non publié</span></td><td class="com-l">2 114</td></tr>
+<tr data-l="Altwies|Ellange"><th scope="row"><a href="mondorf-les-bains.html">Mondorf-les-Bains</a></th><td>43 min</td><td>1 597 €</td><td>8 222 €</td><td class="com-l">5 524</td></tr>
+<tr data-l=""><th scope="row"><a href="remich.html">Remich</a></th><td>53 min</td><td>1 688 €</td><td>7 161 €</td><td class="com-l">4 156</td></tr>
+<tr data-l="Bech-Kleinmacher|Burmerange|Elvange|Emerange|Remerschen|Schwebsingen|Wellenstein|Wintrange"><th scope="row"><a href="schengen.html">Schengen</a></th><td>53 min</td><td><span class="com-vide">non publié</span></td><td>7 061 €</td><td class="com-l">5 265</td></tr>
+<tr data-l="Greiveldange|Huettermuehle"><th scope="row"><a href="stadtbredimus.html">Stadtbredimus</a></th><td>52 min</td><td><span class="com-vide">non publié</span></td><td><span class="com-vide">non publié</span></td><td class="com-l">2 023</td></tr>
+</tbody></table></section>
 <section><h2>Canton de Vianden</h2>
-<ul class="fp-liste">
-<li><a href="putscheid.html">Putscheid</a><p>1 191 habitants, 1 h 24 en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="tandel.html">Tandel</a><p>2 374 habitants, 1 h 04 en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="vianden.html">Vianden</a><p>2 243 habitants, 1 h 10 en transport public jusqu'au centre de la capitale.</p></li>
-</ul></section>
+<table class="com-t"><thead><tr><th scope="col">Commune</th><th scope="col">Trajet</th><th scope="col">Loyer</th><th scope="col">Prix au m²</th><th scope="col" class="com-l">Habitants</th></tr></thead><tbody>
+<tr data-l="Bivels|Gralingen|Merscheid|Nachtmanderscheid|Stolzembourg|Weiler"><th scope="row"><a href="putscheid.html">Putscheid</a></th><td>1 h 24</td><td><span class="com-vide">non publié</span></td><td><span class="com-vide">non publié</span></td><td class="com-l">1 191</td></tr>
+<tr data-l="Bastendorf|Bettel|Brandenbourg|Fouhren|Hoscheidterhof|Këppenhaff|Landscheid|Longsdorf|Seltz|Walsdorf|Furen|Longsduerf|Walsduerf|Selz|Houschterhaff"><th scope="row"><a href="tandel.html">Tandel</a></th><td>1 h 04</td><td><span class="com-vide">non publié</span></td><td><span class="com-vide">non publié</span></td><td class="com-l">2 374</td></tr>
+<tr data-l=""><th scope="row"><a href="vianden.html">Vianden</a></th><td>1 h 10</td><td><span class="com-vide">non publié</span></td><td><span class="com-vide">non publié</span></td><td class="com-l">2 243</td></tr>
+</tbody></table></section>
 <section><h2>Canton de Wiltz</h2>
-<ul class="fp-liste">
-<li><a href="boulaide.html">Boulaide</a><p>1 579 habitants, 1 h 18 en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="esch-sur-sure.html">Esch-sur-Sûre</a><p>3 373 habitants, 58 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="goesdorf.html">Goesdorf</a><p>1 682 habitants, appartement annoncé à 6 006 € le m², 1 h 13 en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="kiischpelt.html">Kiischpelt</a><p>1 309 habitants, 52 min en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="lac-de-la-haute-sure.html">Lac de la Haute-Sûre</a><p>2 320 habitants, 1 h 18 en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="wiltz.html">Wiltz</a><p>8 538 habitants, appartement annoncé à 6 043 € le m², 1 h 11 en transport public jusqu'au centre de la capitale.</p></li>
-<li><a href="winseler.html">Winseler</a><p>1 590 habitants, 1 h 18 en transport public jusqu'au centre de la capitale.</p></li>
-</ul></section>
+<table class="com-t"><thead><tr><th scope="col">Commune</th><th scope="col">Trajet</th><th scope="col">Loyer</th><th scope="col">Prix au m²</th><th scope="col" class="com-l">Habitants</th></tr></thead><tbody>
+<tr data-l="Baschleiden|Surré|Baschelt|Bauschelt|Sir"><th scope="row"><a href="boulaide.html">Boulaide</a></th><td>1 h 18</td><td><span class="com-vide">non publié</span></td><td><span class="com-vide">non publié</span></td><td class="com-l">1 579</td></tr>
+<tr data-l="Bonnal|Dirbach|Eschdorf|Heiderscheid|Heiderscheidergrund|Hierheck|Insenborn|Lultzhausen|Merscheid|Neunhausen|Ringel|Tadler|Mëtscheed"><th scope="row"><a href="esch-sur-sure.html">Esch-sur-Sûre</a></th><td>58 min</td><td><span class="com-vide">non publié</span></td><td><span class="com-vide">non publié</span></td><td class="com-l">3 373</td></tr>
+<tr data-l="Bockholtz (Goesdorf)|Buederscheid|Dahl|Dirbach (Goesdorf)|Goebelsmuehle|Heiderscheidergrund (Goesdorf)|Masseler|Nocher|Nocher-Route|Tadler"><th scope="row"><a href="goesdorf.html">Goesdorf</a></th><td>1 h 13</td><td><span class="com-vide">non publié</span></td><td>6 006 €</td><td class="com-l">1 682</td></tr>
+<tr data-l="Alscheid|Enscherange|Kautenbach|Lellingen|Merkholtz|Pintsch|Wilwerwiltz|Äischer|Lellgen|Pënsch|Wëlwerwolz"><th scope="row"><a href="kiischpelt.html">Kiischpelt</a></th><td>52 min</td><td><span class="com-vide">non publié</span></td><td><span class="com-vide">non publié</span></td><td class="com-l">1 309</td></tr>
+<tr data-l="Bavigne|Harlange|Kaundorf|Liefrange|Mecher|Nothum|Tarchamps|Watrange"><th scope="row"><a href="lac-de-la-haute-sure.html">Lac de la Haute-Sûre</a></th><td>1 h 18</td><td><span class="com-vide">non publié</span></td><td><span class="com-vide">non publié</span></td><td class="com-l">2 320</td></tr>
+<tr data-l="Erpeldange|Eschweiler|Knaphoscheid|Roullingen|Selscheid|Weidingen|Ruljen|Wegdichen|Wooltz"><th scope="row"><a href="wiltz.html">Wiltz</a></th><td>1 h 11</td><td><span class="com-vide">non publié</span></td><td>6 043 €</td><td class="com-l">8 538</td></tr>
+<tr data-l="Berlé|Doncols|Gruemelscheid|Noertrange|Pommerloch|Schleif|Sonlez"><th scope="row"><a href="winseler.html">Winseler</a></th><td>1 h 18</td><td><span class="com-vide">non publié</span></td><td><span class="com-vide">non publié</span></td><td class="com-l">1 590</td></tr>
+</tbody></table></section>
 </main>
+<script src="chercher.js?v=1" defer></script>
 
 <footer class="fp-pied"><p>Guide indépendant, sans lien avec l'État luxembourgeois. Seules les pages officielles citées en source font foi.</p>
 <p><a href="../">Accueil</a> <a href="../questions/">Questions</a> <a href="../travail/">Travail</a> <a href="../restaurants/">Restaurants</a> <a href="../ecoles/">Écoles</a> <a href="../fiches/">Toutes les fiches</a> <a href="../communes/">Toutes les communes</a> <a href="../salaire-net/">Du brut au net</a> <a href="../lettres/">Lettres prêtes</a> <a href="../echeances/">Mes échéances</a> <a href="../loyer-maximal/">Loyer maximal</a> <a href="../lois/">Les lois</a> <a href="../frontaliers/">Frontaliers</a> <a href="../assurance-vie/">Assurance vie</a> <a href="../actualites/">Ce qui change</a> <a href="../#donnees">Données publiques</a> <a href="#" data-cookies>Cookies</a></p></footer>
 
-<script src="../app/palette.js?v=53"></script>
+<script src="../app/palette.js?v=54"></script>
 </body>
 </html>

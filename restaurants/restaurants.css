@@ -26,3 +26,12 @@
 .re-mots .fait { color: var(--text); font-weight: 600; }
 .re-liens a, .re-ailleurs a { display: inline-block; padding: 4px 0; margin-right: 12px; font-weight: 600; }
 @media (max-width: 560px) { .re-champs { grid-template-columns: 1fr; } .re-criteres > div { flex-wrap: nowrap; overflow-x: auto; margin-right: -18px; padding: 1px 18px 1px 1px; scrollbar-width: none; } .re-criteres span { flex-basis: auto; } .re-criteres button { flex: none; } }
+
+/* Les listes d'adresses : le nom ouvre le site, le lieu suit, le nombre de places se lit en colonne. */
+.re-page .re-liste { list-style: none; margin: 14px 0 20px; padding: 0; border-top: 1px solid var(--border-fort); }
+.re-page .re-liste li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 12px; margin: 0; padding: 11px 0; border-bottom: 1px solid var(--border); }
+.re-page .re-liste b, .re-liste a { font-weight: 600; color: var(--text); text-decoration: none; }
+.re-page .re-liste a::after { content: "\00a0\2197"; font-weight: 400; color: var(--accent); }
+.re-page .re-liste a:hover, .re-liste a:focus-visible { color: var(--accent); }
+.re-page .re-liste span { color: var(--muted); }
+.re-page .re-liste span + span { margin-left: auto; font-variant-numeric: tabular-nums; color: var(--text-2); }

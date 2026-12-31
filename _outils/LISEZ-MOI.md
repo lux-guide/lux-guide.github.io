@@ -42,6 +42,8 @@ change, le script échoue et la nomme : relire le français, corriger l'anglais,
 Le guide répond aussi en anglais, portugais, allemand, italien et espagnol : `app/langues.js` reconnaît la langue de la
 question et cherche dans `<langue>/guide.json`, fabriqué par `pages.js`. Une fiche traduite a besoin de ses mots
 courants dans `_outils/mots_langues.js`, sinon `pages.js` s'arrête.
+Après avoir ajouté des questions traduites : `node _outils/signes.js`, puis `node _outils/pages.js`. Il tire des fiches les mots propres à chaque langue, pour que « Kindergeld Grenzgänger » soit lu comme de l'allemand sur l'accueil français.
+
 Une question que les gens disent autrement : ajouter leur phrase dans `_outils/autres_mots.js`, sous la question qui y répond. `node _outils/questions_langues.js` pose de
 vraies questions dans chaque langue ; en ajouter une par fiche traduite.
 
@@ -218,3 +220,7 @@ Dans `_outils/forums.js`, `plus` donne les questions repliées d'un thème et `d
 - `python3 _outils/restaurants.py` : une fois par mois. Réunit la base nationale du tourisme (Luxembourg for Tourism, CC BY) et OpenStreetMap (ODbL) dans `restaurants/restaurants.json`. Refuse d'écrire si une des deux bases est incomplète. Puis `node _outils/pages.js`.
 - Un plat ou un critère de plus : une ligne dans `ETIQUETTES` (ce fichier) et les mots des gens dans `PROCHE` ou `CRITERES` (`app/restaurants.js`), sous le même nom.
 - Aucun avis n'est copié. Voir le ticket 059.
+
+## Les villages et les quartiers des communes
+
+`_outils/localites.json` dit dans quelle commune est chaque village ou quartier : la recherche de `communes/` et la ligne « Dans la commune » des portraits s'en servent. Il vient du registre national des localités (CC0), qui change peu : le refaire une fois par an, ou après une fusion de communes, comme écrit en tête de `_outils/localites.py`.

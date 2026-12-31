@@ -87,7 +87,18 @@ function texte(h) {
   if (i >= 0 && j > i) h = h.slice(i, j);
   // Guichet.lu écrit « Fermé ⋅ Ouvre à 8h30 » selon l'heure de la visite : ce n'est
   // pas un changement de la page (treize fausses alertes le 28 décembre 2026).
-  return h.replace(/<[^>]+>/g, " ").replace(/&nbsp;|&#160;/g, " ").replace(/\s+/g, " ")
+  h = h.replace(/<[^>]+>/g, " ").replace(/&nbsp;|&#160;/g, " ").replace(/\s+/g, " ");
+  // Guichet.lu ouvre par l'avis de panne du jour et finit par les bureaux, dont les
+  // horaires commencent toujours par le jour de la visite (trente fausses alertes le
+  // 31 décembre 2026). La démarche elle-même est entre les deux.
+  var d = h.indexOf("Partage Partager par e-mail");
+  if (d >= 0 && d < 1500) h = h.slice(d);
+  var c = h.lastIndexOf("Organismes de contact"), fin = c > h.length * 0.2 ? h.slice(c).search(/Démarches et liens associés|Références légales|Donnez un avis/) : -1;
+  if (fin > 0) h = h.slice(0, c) + h.slice(c + fin);
+  return h
+    // Les horaires de la semaine à venir, avec leurs dates (Visit Luxembourg).
+    .replace(/(Lundi|Mardi|Mercredi|Jeudi|Vendredi|Samedi|Dimanche) (\d\d\.\d\d\.\d{4} : [\d:]+ - [\d:]+|Fermé)/g, " ")
+    .replace(/Current disruptions/g, " ")
     .replace(/(Fermé|Ouvert)( aujourd'hui)? ⋅ (Ouvre|Ferme)( [a-zé]+)?( à)? ?(\d{1,2}h\d{0,2})?/g, " ")
     // La page des frontaliers de mobiliteit.lu finit par les perturbations du moment.
     .replace(/En cas de perturbation Travaux et déviations[\s\S]*$/, " ").replace(/\s+/g, " ").trim();
@@ -117,7 +128,7 @@ function ouvrir(u, fini) {
 // ---------- 3. Comparer et écrire ----------
 // Ces pages affichent un compteur de visites ou les nouvelles du jour : leur texte bouge
 // sans que l'information change. On ne les juge que sur la date qu'elles affichent.
-var MOUVANTES = /^https:\/\/data\.public\.lu\/fr\/datasets\/|^https:\/\/www\.mobiliteit\.lu\/$/;
+var MOUVANTES = /^https:\/\/data\.public\.lu\/fr\/datasets\/|^https:\/\/www\.mobiliteit\.lu\/$|^https:\/\/cns\.public\.lu\/fr\.html$/;
 function lireJSON(f, d) { return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, "utf8")) : d; }
 var R = lireJSON(REG, { pages: {} }), evenements = [];
 function noterEvt(type, u, detail) { evenements.push(JSON.stringify(Object.assign({ le: JOUR, type: type, u: u }, detail || {}))); }

@@ -15,6 +15,61 @@
   "fiche": "changements_2027"
  },
  {
+  "id": "prefinancement-2027",
+  "date": "2026-12-29",
+  "theme": "Argent",
+  "etat": "Publié",
+  "titre": "Voiture électrique, pompe à chaleur : l'aide peut venir en moins sur la facture",
+  "resume": "Dès le 1er janvier 2027, l'entreprise peut déduire la prime Klimabonus de votre facture, et l'État la rembourse. Cela vaut pour une voiture électrique neuve, une pompe à chaleur et l'isolation d'un logement.",
+  "change": "Vous n'avez plus à avancer tout l'argent. Mais seules les entreprises inscrites le font : posez la question avant de signer.",
+  "source": [
+   "Gouvernement, nouveautés 2027",
+   "https://gouvernement.lu/fr/actualites/toutes_actualites/articles/2026/12-decembre/30-nouveautes-2027.html"
+  ],
+  "fiche": "energie"
+ },
+ {
+  "id": "bourse-2027",
+  "date": "2026-12-29",
+  "theme": "Impôts",
+  "titre": "Actions, crypto : il faudra attendre 12 mois au lieu de 6",
+  "resume": "Un gain sur des titres achetés à partir du 1er janvier 2027 est imposé si vous revendez dans les 12 mois. Pour un achat fait avant, le délai reste de 6 mois.",
+  "change": "Notez la date de chaque achat : c'est elle qui dit quelle règle s'applique.",
+  "source": [
+   "Gouvernement, nouveautés 2027",
+   "https://gouvernement.lu/fr/actualites/toutes_actualites/articles/2026/12-decembre/30-nouveautes-2027.html"
+  ],
+  "fiche": "declaration_impot"
+ },
+ {
+  "id": "creche-2027",
+  "date": "2026-12-29",
+  "theme": "Argent",
+  "etat": "En projet",
+  "titre": "Crèche : de nouveaux tarifs prévus le 5 avril 2027",
+  "resume": "Les parents paieraient les heures d'inscription de l'enfant, et non plus un forfait, au même tarif partout. La Chambre doit encore voter la loi.",
+  "change": "Rien ne change avant le vote. Si vous signez un contrat de crèche maintenant, demandez ce qu'il deviendra en avril.",
+  "source": [
+   "Gouvernement, nouveautés 2027",
+   "https://gouvernement.lu/fr/actualites/toutes_actualites/articles/2026/12-decembre/30-nouveautes-2027.html"
+  ],
+  "fiche": "garde"
+ },
+ {
+  "id": "alpha-2027",
+  "date": "2026-12-29",
+  "theme": "Services publics",
+  "etat": "Voté",
+  "titre": "École : lire en français ou en allemand, au choix des parents",
+  "resume": "À la rentrée de septembre 2027, les enfants du cycle 2.1 apprendront à lire, écrire et compter en allemand ou en français. La classe reste la même, avec deux groupes pour les langues et les maths.",
+  "change": "Votre enfant est au cycle 1.2 ? Vous choisissez au deuxième trimestre, avec le conseil de son enseignant.",
+  "source": [
+   "Ministère de l'Éducation, réforme ALPHA",
+   "https://men.public.lu/fr/actualites/communiques-conference-presse/2026/07/13-alpha-rapport.html"
+  ],
+  "fiche": "ecole"
+ },
+ {
   "id": "walletz",
   "date": "2026-12-29",
   "theme": "Services publics",
@@ -92,6 +147,18 @@
    "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/22-augmentation-pensions.html"
   ],
   "fiche": "pension"
+ },
+ {
+  "id": "depistage-naissance-2027",
+  "date": "2026-12-23",
+  "theme": "Santé",
+  "titre": "Nouveau-nés : 19 maladies rares dépistées au lieu de 7",
+  "resume": "Quelques gouttes de sang sont prises au talon du bébé dans ses trois premiers jours. Le test est gratuit pour tous les enfants nés au Luxembourg, et la liste s'allonge le 1er janvier 2027.",
+  "change": "Le test n'est pas obligatoire, mais il est fortement recommandé. On vous appelle vite si un résultat demande un autre examen.",
+  "source": [
+   "Gouvernement, dépistage néonatal",
+   "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/23-depistage-neontal.html"
+  ]
  },
  {
   "id": "urgences-fetes",
