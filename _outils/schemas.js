@@ -223,5 +223,18 @@ module.exports = {
       de: { t: "Sind Sie sich in allem einig?", i: [["Ja", "Die einvernehmliche Scheidung", "Ein Anwalt oder Notar schreibt die Vereinbarung"], ["Nein", "Die unheilbare Zerrüttung", "Ein Anwalt ruft das Familiengericht an"]] },
       it: { t: "Siete d'accordo su tutto?", i: [["Sì", "Il divorzio consensuale", "Un avvocato o un notaio scrive l'accordo"], ["No", "La rottura irrimediabile", "Un avvocato si rivolge al giudice della famiglia"]] },
       es: { t: "¿Están de acuerdo en todo?", i: [["Sí", "El divorcio de mutuo acuerdo", "Un abogado o un notario redacta el convenio"], ["No", "La ruptura irremediable", "Un abogado acude al juez de familia"]] } }
+  ],
+  assurance_sante: [
+    { h: 0, type: "etapes", ic: ["avion", "montre", "soin", "globe"],
+      fr: { t: "Quatre choses à vérifier avant de signer", i: [["Quand signer", "Dès l'arrivée", "Avant d'en avoir besoin"], ["Le délai de carence", "Souvent plusieurs mois", "Certaines garanties ne jouent pas encore"], ["Le plafond par poste", "Dents, lunettes, chambre seule", "Il compte plus que la cotisation"], ["À l'étranger", "Êtes-vous couvert ?", "Utile si vous consultez encore dans votre pays"]] },
+      en: { t: "Four things to check before you sign", i: [["When to sign", "As soon as you arrive", "Before you need it"], ["The waiting period", "Often several months", "Some cover does not apply yet"], ["The limit per item", "Teeth, glasses, single room", "It matters more than the premium"], ["Abroad", "Are you covered?", "Useful if you still see doctors back home"]] },
+      pt: { t: "Quatro coisas a verificar antes de assinar", i: [["Quando assinar", "Logo à chegada", "Antes de precisar"], ["O período de carência", "Muitas vezes vários meses", "Algumas garantias ainda não valem"], ["O limite por despesa", "Dentes, óculos, quarto individual", "Conta mais do que o preço mensal"], ["No estrangeiro", "Está coberto?", "Útil se ainda vai ao médico no seu país"]] },
+      de: { t: "Vier Punkte vor der Unterschrift", i: [["Wann abschließen", "Gleich nach der Ankunft", "Bevor Sie sie brauchen"], ["Die Wartezeit", "Oft mehrere Monate", "Manche Leistungen gelten noch nicht"], ["Die Grenze pro Posten", "Zähne, Brille, Einzelzimmer", "Sie zählt mehr als der Beitrag"], ["Im Ausland", "Sind Sie versichert?", "Nützlich, wenn Sie noch in Ihrem Land zum Arzt gehen"]] },
+      it: { t: "Quattro cose da verificare prima di firmare", i: [["Quando firmare", "Appena arrivati", "Prima di averne bisogno"], ["Il periodo di carenza", "Spesso più mesi", "Alcune garanzie non valgono ancora"], ["Il massimale per voce", "Denti, occhiali, camera singola", "Conta più del premio"], ["All'estero", "Siete coperti?", "Utile se andate ancora dal medico nel vostro Paese"]] },
+      es: { t: "Cuatro cosas que comprobar antes de firmar", i: [["Cuándo firmar", "Nada más llegar", "Antes de necesitarlo"], ["El periodo de carencia", "A menudo varios meses", "Algunas garantías aún no valen"], ["El límite por concepto", "Dientes, gafas, habitación individual", "Cuenta más que la cuota"], ["En el extranjero", "¿Está cubierto?", "Útil si aún va al médico en su país"]] } }
+  ],
+  energie: [
+    { h: 1, type: "choix", ic: ["outil", "euro"],
+      fr: { t: "Qui appeler ?", i: [["Une panne, le compteur", "Le gestionnaire de réseau", "Il dépend de votre adresse, vous ne le choisissez pas"], ["Un prix, une facture", "Le fournisseur", "Vous le choisissez, et en changer est gratuit"]] } }
   ]
 };

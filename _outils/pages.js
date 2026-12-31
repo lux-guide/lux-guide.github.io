@@ -224,7 +224,21 @@ function corpsFiche(id, l, corps, rendu) {
     return rendu(p) + (i === 0 ? poser() : "");
   }).join("");
   if (poses !== S.length) throw new Error("Schéma sans place : " + l + "/" + id);
-  return h;
+  return h + tableauFiche(id, l);
+}
+// Le tableau comparatif d'une fiche (_outils/tableaux.js), quand elle en a un.
+var TABLEAUX = require("./tableaux.js");
+function tableauFiche(id, l) {
+  var X = TABLEAUX[id], T = X && X[l];
+  if (!X) return "";
+  function mots(t) { return [t.titre, t.note].concat([].concat.apply([], t.cols), [].concat.apply([], t.lignes.map(function (r) { return [r[0]].concat(r[1].map(function (c) { return c.rien || (c.v ? c.v + " " + c.t : c); })); }))); }
+  if (l !== "fr") memesNombres(l + "/" + id + " (tableau)", mots(X.fr), mots(T));
+  return "<h2>" + esc(T.titre) + "</h2>\n" + comparatif({ cle: "fiche-" + id, comparer: T.comparer, cols: T.cols.map(function (c) { return { nom: esc(c[0]), sous: "<span>" + esc(c[1]) + "</span>" }; }),
+    lignes: T.lignes.map(function (r, i) { return { nom: esc(r[0]), ic: X.ic[i], cases: r[1].map(function (c) {
+      if (c.rien) return { rien: 1, h: esc(c.rien) };
+      if (c.v) return { brut: 1, h: '<b class="tc-v">' + esc(insecable(c.v)) + "</b>" + esc(c.t) };
+      return { h: insecable(esc(c)).replace("{tel}", '<a href="tel:+352' + X.tel.replace(/ /g, "") + '">' + X.tel.replace(/ /g, "\u00a0") + "</a>") };
+    }) }; }) }) + '<p class="hint">' + esc(T.note) + "</p>\n";
 }
 function fiche(f) {
   var url = SITE + "fiches/" + page(f), outil = OUTILS[f.cat] || DEFAUT, h = [];
@@ -255,7 +269,7 @@ function fiche(f) {
   if (L.length) h.push('<div class="bloc"><h2>Lettres prêtes</h2>' + L.map(function (l) { return '<a href="../lettres/#' + l.id + '">' + esc(l.titre) + "</a>"; }).join("\n") + "</div>\n");
   h.push("</aside>\n</div>\n</main>\n");
   return { fichier: "fiches/" + page(f), corps: h.join(""), rendre: function (date) {
-    return tete({ sujet: f.id, titre: titreSeo(f), desc: f.resume, url: url, type: "article", langues: versions(f.id), ld: { "@context": "https://schema.org", "@graph": [
+    return tete({ sujet: f.id, tableau: !!TABLEAUX[f.id], titre: titreSeo(f), desc: f.resume, url: url, type: "article", langues: versions(f.id), ld: { "@context": "https://schema.org", "@graph": [
       { "@type": "Article", headline: titreSeo(f), description: f.resume, inLanguage: "fr", url: url, dateModified: date,
         citation: f.sources.map(function (s) { return s.u; }).filter(Boolean), publisher: { "@type": "Organization", name: "Vivre au Luxembourg", url: SITE } },
       fil([["Accueil", ""], ["Fiches", "fiches/"], [f.titre, "fiches/" + page(f)]])
@@ -686,7 +700,7 @@ function ficheTrad(l, id) {
   h.push('<div class="bloc">' + outilsTrad(l) + "</div>\n</aside>\n</div>\n</main>\n");
   var corps = h.join("");
   return { fichier: fich, corps: corps, rendre: function (date) {
-    return tete({ la: l, sujet: id, titre: t.seo, desc: t.resume, url: url, type: "article", langues: versions(id), ld: { "@context": "https://schema.org", "@graph": [
+    return tete({ la: l, sujet: id, tableau: !!TABLEAUX[id], titre: t.seo, desc: t.resume, url: url, type: "article", langues: versions(id), ld: { "@context": "https://schema.org", "@graph": [
       { "@type": "Article", headline: t.seo, description: t.resume, inLanguage: l, url: url, dateModified: date, citation: f.sources.map(function (s) { return s.u; }), publisher: { "@type": "Organization", name: "Vivre au Luxembourg", url: SITE } },
       fil([[L.index.ariane, l + "/"], [t.titre, fich]])] } }) + corps + piedTrad(l);
   } };
