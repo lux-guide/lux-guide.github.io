@@ -8,6 +8,8 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "second hand car warranty": "reclamation",
+    "shipping my furniture from the US": "emmenagement", "my wifi is down": "telecom", "flu vaccine": "sante_pratique", "where to get a flu shot": "sante_pratique",
     "report a crime to the police": "reclamation", "adopt a dog from a shelter": "animaux", "sleep in a tent in the forest": "sorties",
     "my passport expired": "papiers", "renew my passport": "papiers", "heating broken for a week": "probleme_logement", "no hot water in my flat": "probleme_logement", "driving with no car insurance": "assurance_auto", "sue my boss": "probleme_travail", "what do I put in the blue bin bag": "dechets",
     "is my dog allowed on the bus": "animaux", "can my wife pick up my passport": "papiers", "money for school bags and books": "allocations", "construction noise at 6am": "probleme_logement",
@@ -83,6 +85,8 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "garantia carro usado": "reclamation",
+    "trazer os móveis do Brasil": "emmenagement", "a internet não funciona": "telecom", "vacina da gripe": "sante_pratique", "posso ter dois trabalhos": "contrat_travail", "farmácia de serviço": "sante_pratique",
     "quero apresentar queixa": "reclamation", "adotar um cão num abrigo": "animaux", "campismo selvagem": "sorties",
     "andar de carro sem seguro": "assurance_auto", "pôr o patrão em tribunal": "probleme_travail", "o que vai no saco azul": "dechets",
     "levar o cão no autocarro": "animaux", "ajuda para a mochila e os livros da escola": "allocations", "barulho das obras de manhã": "probleme_logement",
@@ -159,6 +163,8 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "Garantie Gebrauchtwagen Händler": "reclamation",
+    "Möbel aus der Schweiz mitbringen Zoll": "emmenagement", "Internet funktioniert nicht": "telecom", "Grippeimpfung": "sante_pratique", "Notapotheke": "sante_pratique", "Unterhalt nicht gezahlt": "coup_dur",
     "Anzeige erstatten": "reclamation", "Hund aus dem Tierheim": "animaux", "im Wald zelten": "sorties",
     "Auto fahren ohne Versicherung Strafe": "assurance_auto", "Chef verklagen": "probleme_travail", "blauer Sack was darf rein": "dechets", "altes Sofa entsorgen": "dechets",
     "Hund im Bus mitnehmen": "animaux", "Pass für jemand anderen abholen": "papiers", "Geld für den Schulranzen": "allocations", "Baulärm am Morgen": "probleme_logement",
@@ -235,6 +241,8 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "garanzia auto usata": "reclamation",
+    "portare i mobili dalla Svizzera dogana": "emmenagement", "internet non funziona": "telecom", "vaccino influenza": "sante_pratique", "farmacia di turno": "sante_pratique", "assegno di mantenimento non pagato": "coup_dur",
     "sporgere denuncia": "reclamation", "adottare un cane dal canile": "animaux", "campeggio libero": "sorties",
     "guidare senza assicurazione multa": "assurance_auto", "fare causa al datore di lavoro": "probleme_travail", "sacco blu cosa mettere": "dechets",
     "portare il cane sul treno": "animaux", "soldi per lo zaino e i libri di scuola": "allocations", "rumore del cantiere": "probleme_logement",
@@ -311,6 +319,8 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "garantía coche de segunda mano": "reclamation", "no me funciona internet": "telecom",
+    "traer mis muebles desde Argentina": "emmenagement", "internet no funciona": "telecom", "vacuna de la gripe": "sante_pratique", "farmacia de guardia": "sante_pratique",
     "poner una denuncia": "reclamation", "adoptar un perro de un refugio": "animaux", "acampada libre": "sorties",
     "conducir sin seguro multa": "assurance_auto", "denunciar a mi jefe en el tribunal": "probleme_travail", "bolsa azul qué poner": "dechets",
     "llevar al perro en el autobús": "animaux", "dinero para los libros del colegio": "allocations", "ruido de las obras": "probleme_logement",

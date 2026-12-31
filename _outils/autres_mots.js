@@ -5,6 +5,10 @@
 "use strict";
 module.exports = {
   en: {
+    "My used car has a fault, must the garage repair it?": ["second hand car warranty"],
+    "Where can I get vaccinated, and is it refunded?": ["flu vaccine", "where to get a flu shot"],
+    "My home internet has stopped working, what do I do?": ["my wifi is down"],
+    "I come from outside the EU: do I pay customs on my furniture?": ["shipping my furniture from the US"],
     "Is wild camping allowed?": ["sleep in a tent in the forest"],
     "I want to adopt a dog, where do I start?": ["adopt a dog from a shelter"],
     "How do I file a complaint with the police?": ["report a crime to the police"],
@@ -175,6 +179,12 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "O meu carro usado tem um defeito, a oficina tem de o reparar?": ["garantia carro usado"],
+    "Que farmácia está aberta à noite?": ["farmácia de serviço"],
+    "Posso ter dois empregos ao mesmo tempo?": ["posso ter dois trabalhos"],
+    "Onde me posso vacinar, e é reembolsado?": ["vacina da gripe"],
+    "A internet deixou de funcionar em casa, o que faço?": ["a internet não funciona"],
+    "Venho de fora da União Europeia: pago alfândega pelos meus móveis?": ["trazer os móveis do Brasil"],
     "É permitido fazer campismo selvagem?": ["campismo selvagem"],
     "Quero adotar um cão, por onde começo?": ["adotar um cão num abrigo"],
     "Como apresentar queixa à polícia?": ["quero apresentar queixa"],
@@ -328,6 +338,12 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche", "quanto custa a creche"]
   },
   de: {
+    "Mein Gebrauchtwagen hat einen Mangel: Muss der Händler ihn reparieren?": ["Garantie Gebrauchtwagen Händler"],
+    "Der andere Elternteil zahlt keinen Unterhalt. Was tun?": ["Unterhalt nicht gezahlt"],
+    "Welche Apotheke hat nachts geöffnet?": ["Notapotheke"],
+    "Wo kann ich mich impfen lassen, und wird das bezahlt?": ["Grippeimpfung"],
+    "Mein Internet zu Hause geht nicht mehr, was tun?": ["Internet funktioniert nicht"],
+    "Ich komme aus einem Land außerhalb der EU: Zahle ich Zoll auf meine Möbel?": ["Möbel aus der Schweiz mitbringen Zoll"],
     "Ist Wildcampen erlaubt?": ["im Wald zelten"],
     "Ich möchte einen Hund adoptieren, wo fange ich an?": ["Hund aus dem Tierheim"],
     "Wie erstatte ich Anzeige bei der Polizei?": ["Anzeige erstatten"],
@@ -499,6 +515,12 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["Kita Kosten", "was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "La mia auto usata ha un difetto, il venditore deve ripararla?": ["garanzia auto usata"],
+    "Come si calcola l'assegno di mantenimento per un figlio?": ["quanto è l'assegno di mantenimento", "importo dell'assegno di mantenimento"],
+    "Quale farmacia è aperta di notte?": ["farmacia di turno"],
+    "Dove mi posso vaccinare, ed è rimborsato?": ["vaccino influenza"],
+    "Internet a casa non funziona più, cosa faccio?": ["internet non funziona"],
+    "Vengo da fuori dell'Unione: pago la dogana sui miei mobili?": ["portare i mobili dalla Svizzera dogana"],
     "Si può fare campeggio libero?": ["campeggio libero"],
     "Voglio adottare un cane, da dove comincio?": ["adottare un cane dal canile"],
     "Come si sporge denuncia alla polizia?": ["sporgere denuncia"],
@@ -601,7 +623,7 @@ module.exports = {
     "Il mio affitto è troppo caro secondo la legge?": ["Il mio affitto è troppo alto"],
     "Che cosa posso detrarre dalle tasse?": ["Che cosa posso scaricare dalle tasse"],
     "Il proprietario può vietare gli animali?": ["Posso tenere un cane o un gatto in appartamento"],
-    "L'altro genitore non paga il mantenimento, che cosa faccio?": ["Il padre di mio figlio non paga il mantenimento"],
+    "L'altro genitore non paga il mantenimento, che cosa faccio?": ["assegno di mantenimento non pagato", "Il padre di mio figlio non paga il mantenimento"],
     "Come sposarsi in Lussemburgo?": ["Vorrei sposarmi"],
     "Quanto è il salario minimo in Lussemburgo?": ["Quanto è il salario minimo"],
     "Ho mal di denti di notte o nel fine settimana, chi chiamo?": ["Ho mal di denti"],
@@ -654,6 +676,11 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido", "quanto costa l'asilo nido"]
   },
   es: {
+    "Mi coche de segunda mano tiene un defecto, ¿debe repararlo el vendedor?": ["garantía coche de segunda mano"],
+    "¿Qué farmacia está abierta por la noche?": ["farmacia de guardia"],
+    "¿Dónde me puedo vacunar, y me lo reembolsan?": ["vacuna de la gripe"],
+    "Internet ha dejado de funcionar en casa, ¿qué hago?": ["no me funciona internet", "internet no funciona"],
+    "Vengo de fuera de la Unión Europea: ¿pago aduana por mis muebles?": ["traer mis muebles desde Argentina"],
     "¿Se puede hacer acampada libre?": ["acampada libre"],
     "Quiero adoptar un perro, ¿por dónde empiezo?": ["adoptar un perro de un refugio"],
     "¿Cómo pongo una denuncia en la policía?": ["poner una denuncia"],
