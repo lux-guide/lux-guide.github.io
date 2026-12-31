@@ -90,7 +90,8 @@
    "Qui peut garder mon enfant avant et après l'école ?": "16ac0f08879e",
    "Mes parents peuvent-ils garder mon enfant et être payés ?": "37ea8537c631",
    "Comment devenir assistant parental ?": "9cd93d6d458c",
-   "Où trouver une colonie de vacances pour mon enfant ?": "99dad412c363"
+   "Où trouver une colonie de vacances pour mon enfant ?": "99dad412c363",
+   "La crèche va-t-elle coûter moins cher en 2027 ?": "cc0c4b0f25cf"
   },
   "contrat_travail": {
    "corps": "da455144cbe4",
@@ -154,7 +155,8 @@
    "Quel lycée choisir pour mon enfant ?": "67b06b77e67e",
    "Je travaille pour une institution européenne, dans quelle école va mon enfant ?": "70a6185c934d",
    "Les cours de musique ou de danse sont-ils gratuits pour les enfants ?": "7cdea1d7ef86",
-   "Mon enfant a du mal à l'école, qui peut l'aider ?": "ae9d900dab74"
+   "Mon enfant a du mal à l'école, qui peut l'aider ?": "ae9d900dab74",
+   "Mon enfant va-t-il apprendre à lire en français ou en allemand ?": "87a5fc9541f2"
   },
   "impots_classes": {
    "corps": "b7128ff7443e",
@@ -415,7 +417,7 @@
    "Comment récupérer un trop-payé d'impôt sur mon salaire ?": "b6866f1cc48b",
    "Suis-je obligé de faire une déclaration d'impôt au Luxembourg ?": "7e000bce8895",
    "Je ne suis pas d'accord avec mon bulletin d'impôt, que faire ?": "8f7955b8b6b7",
-   "Mes gains en crypto ou en bourse sont-ils imposés ?": "f32b74cb8aae",
+   "Mes gains en crypto ou en bourse sont-ils imposés ?": "817db79c1e93",
    "Quelle est la date limite pour la déclaration d'impôt ?": "41cac951b318",
    "Quand vais-je recevoir mon remboursement d'impôt ?": "f762d15a4a6b",
    "Faut-il payer un impôt sur les intérêts de mon épargne ?": "c168592a19c0",
@@ -466,7 +468,8 @@
    "Où passer le contrôle technique et combien ça coûte ?": "1d8916ab48a4",
    "Que vérifier quand j'achète une voiture d'occasion au Luxembourg ?": "99c4b653c1de",
    "Tous les combien faut-il passer le contrôle technique ?": "31658b7bf56c",
-   "Combien coûte une plaque personnalisée ?": "d5e2a2b94173"
+   "Combien coûte une plaque personnalisée ?": "d5e2a2b94173",
+   "Dois-je avancer la prime pour une voiture électrique ?": "7ff97497d9c2"
   },
   "demenager": {
    "corps": "abb2cdcfee58",
@@ -837,7 +840,8 @@
    "Qui peut garder mon enfant avant et après l'école ?": "16ac0f08879e",
    "Mes parents peuvent-ils garder mon enfant et être payés ?": "37ea8537c631",
    "Comment devenir assistant parental ?": "9cd93d6d458c",
-   "Où trouver une colonie de vacances pour mon enfant ?": "99dad412c363"
+   "Où trouver une colonie de vacances pour mon enfant ?": "99dad412c363",
+   "La crèche va-t-elle coûter moins cher en 2027 ?": "cc0c4b0f25cf"
   },
   "contrat_travail": {
    "corps": "da455144cbe4",
@@ -901,7 +905,8 @@
    "Je ne comprends pas l'enseignant de mon enfant, qui peut traduire ?": "9239baee56cd",
    "Je travaille pour une institution européenne, dans quelle école va mon enfant ?": "70a6185c934d",
    "Les cours de musique ou de danse sont-ils gratuits pour les enfants ?": "7cdea1d7ef86",
-   "Mon enfant a du mal à l'école, qui peut l'aider ?": "ae9d900dab74"
+   "Mon enfant a du mal à l'école, qui peut l'aider ?": "ae9d900dab74",
+   "Mon enfant va-t-il apprendre à lire en français ou en allemand ?": "87a5fc9541f2"
   },
   "impots_classes": {
    "corps": "b7128ff7443e",
@@ -1143,7 +1148,7 @@
    "Comment récupérer un trop-payé d'impôt sur mon salaire ?": "b6866f1cc48b",
    "Suis-je obligé de faire une déclaration d'impôt au Luxembourg ?": "7e000bce8895",
    "Je ne suis pas d'accord avec mon bulletin d'impôt, que faire ?": "8f7955b8b6b7",
-   "Mes gains en crypto ou en bourse sont-ils imposés ?": "f32b74cb8aae",
+   "Mes gains en crypto ou en bourse sont-ils imposés ?": "817db79c1e93",
    "Quelle est la date limite pour la déclaration d'impôt ?": "41cac951b318",
    "Quand vais-je recevoir mon remboursement d'impôt ?": "f762d15a4a6b",
    "Faut-il payer un impôt sur les intérêts de mon épargne ?": "c168592a19c0",
@@ -1194,7 +1199,8 @@
    "Où passer le contrôle technique et combien ça coûte ?": "1d8916ab48a4",
    "Que vérifier quand j'achète une voiture d'occasion au Luxembourg ?": "99c4b653c1de",
    "Tous les combien faut-il passer le contrôle technique ?": "31658b7bf56c",
-   "Combien coûte une plaque personnalisée ?": "d5e2a2b94173"
+   "Combien coûte une plaque personnalisée ?": "d5e2a2b94173",
+   "Dois-je avancer la prime pour une voiture électrique ?": "7ff97497d9c2"
   },
   "demenager": {
    "corps": "abb2cdcfee58",
@@ -1565,7 +1571,8 @@
    "Qui peut garder mon enfant avant et après l'école ?": "16ac0f08879e",
    "Mes parents peuvent-ils garder mon enfant et être payés ?": "37ea8537c631",
    "Comment devenir assistant parental ?": "9cd93d6d458c",
-   "Où trouver une colonie de vacances pour mon enfant ?": "99dad412c363"
+   "Où trouver une colonie de vacances pour mon enfant ?": "99dad412c363",
+   "La crèche va-t-elle coûter moins cher en 2027 ?": "cc0c4b0f25cf"
   },
   "contrat_travail": {
    "corps": "da455144cbe4",
@@ -1629,7 +1636,8 @@
    "Je ne comprends pas l'enseignant de mon enfant, qui peut traduire ?": "9239baee56cd",
    "Je travaille pour une institution européenne, dans quelle école va mon enfant ?": "70a6185c934d",
    "Les cours de musique ou de danse sont-ils gratuits pour les enfants ?": "7cdea1d7ef86",
-   "Mon enfant a du mal à l'école, qui peut l'aider ?": "ae9d900dab74"
+   "Mon enfant a du mal à l'école, qui peut l'aider ?": "ae9d900dab74",
+   "Mon enfant va-t-il apprendre à lire en français ou en allemand ?": "87a5fc9541f2"
   },
   "impots_classes": {
    "corps": "b7128ff7443e",
@@ -1871,7 +1879,7 @@
    "Comment récupérer un trop-payé d'impôt sur mon salaire ?": "b6866f1cc48b",
    "Suis-je obligé de faire une déclaration d'impôt au Luxembourg ?": "7e000bce8895",
    "Je ne suis pas d'accord avec mon bulletin d'impôt, que faire ?": "8f7955b8b6b7",
-   "Mes gains en crypto ou en bourse sont-ils imposés ?": "f32b74cb8aae",
+   "Mes gains en crypto ou en bourse sont-ils imposés ?": "817db79c1e93",
    "Quelle est la date limite pour la déclaration d'impôt ?": "41cac951b318",
    "Quand vais-je recevoir mon remboursement d'impôt ?": "f762d15a4a6b",
    "Faut-il payer un impôt sur les intérêts de mon épargne ?": "c168592a19c0",
@@ -1922,7 +1930,8 @@
    "Où passer le contrôle technique et combien ça coûte ?": "1d8916ab48a4",
    "Que vérifier quand j'achète une voiture d'occasion au Luxembourg ?": "99c4b653c1de",
    "Tous les combien faut-il passer le contrôle technique ?": "31658b7bf56c",
-   "Combien coûte une plaque personnalisée ?": "d5e2a2b94173"
+   "Combien coûte une plaque personnalisée ?": "d5e2a2b94173",
+   "Dois-je avancer la prime pour une voiture électrique ?": "7ff97497d9c2"
   },
   "demenager": {
    "corps": "abb2cdcfee58",
@@ -2366,7 +2375,8 @@
    "Quel lycée choisir pour mon enfant ?": "67b06b77e67e",
    "Je travaille pour une institution européenne, dans quelle école va mon enfant ?": "70a6185c934d",
    "Les cours de musique ou de danse sont-ils gratuits pour les enfants ?": "7cdea1d7ef86",
-   "Mon enfant a du mal à l'école, qui peut l'aider ?": "ae9d900dab74"
+   "Mon enfant a du mal à l'école, qui peut l'aider ?": "ae9d900dab74",
+   "Mon enfant va-t-il apprendre à lire en français ou en allemand ?": "87a5fc9541f2"
   },
   "impots_classes": {
    "corps": "b7128ff7443e",
@@ -2395,7 +2405,8 @@
    "Où passer le contrôle technique et combien ça coûte ?": "1d8916ab48a4",
    "Que vérifier quand j'achète une voiture d'occasion au Luxembourg ?": "99c4b653c1de",
    "Tous les combien faut-il passer le contrôle technique ?": "31658b7bf56c",
-   "Combien coûte une plaque personnalisée ?": "d5e2a2b94173"
+   "Combien coûte une plaque personnalisée ?": "d5e2a2b94173",
+   "Dois-je avancer la prime pour une voiture électrique ?": "7ff97497d9c2"
   },
   "permis": {
    "corps": "3964c9b3c54c",
@@ -2500,7 +2511,8 @@
    "Qui peut garder mon enfant avant et après l'école ?": "16ac0f08879e",
    "Mes parents peuvent-ils garder mon enfant et être payés ?": "37ea8537c631",
    "Comment devenir assistant parental ?": "9cd93d6d458c",
-   "Où trouver une colonie de vacances pour mon enfant ?": "99dad412c363"
+   "Où trouver une colonie de vacances pour mon enfant ?": "99dad412c363",
+   "La crèche va-t-elle coûter moins cher en 2027 ?": "cc0c4b0f25cf"
   },
   "conge_parental": {
    "corps": "840e32dcb4bc",
@@ -2528,7 +2540,7 @@
    "Comment récupérer un trop-payé d'impôt sur mon salaire ?": "b6866f1cc48b",
    "Suis-je obligé de faire une déclaration d'impôt au Luxembourg ?": "7e000bce8895",
    "Je ne suis pas d'accord avec mon bulletin d'impôt, que faire ?": "8f7955b8b6b7",
-   "Mes gains en crypto ou en bourse sont-ils imposés ?": "f32b74cb8aae",
+   "Mes gains en crypto ou en bourse sont-ils imposés ?": "817db79c1e93",
    "Quelle est la date limite pour la déclaration d'impôt ?": "41cac951b318",
    "Quand vais-je recevoir mon remboursement d'impôt ?": "f762d15a4a6b",
    "Faut-il payer un impôt sur les intérêts de mon épargne ?": "c168592a19c0",

@@ -123,6 +123,9 @@ window.CHAT = (function () {
   // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
+    [/\bapprenne(nt)? a lire\b/g, "apprendre a lire"],
+    [/\b(enlever|deduire|deduise|retirer|avancer) (la |ma |une )?prime\b.*\b(voiture|auto)( electrique)?\b/g, "avancer la prime pour une voiture electrique concessionnaire"],
+    [/\bavancer (l argent|le prix|la somme)( \w+)? .*\b(pompe a chaleur|isolation|travaux|fenetres)\b/g, "aide pour isoler ma maison"],
     [/\b(donner|don de|don du) (mon |du )?sang\b/g, "hemodonation"],
     [/\b(proprio|proprietaire|bailleur)( \w+)? (recuperer|reprendre|recupere|reprend) .*\b(fils|fille|enfant|mere|pere|parents?|lui)\b/g, "bailleur peut il me demander de partir besoin personnel"],
     [/\bbail (finit|se termine|se finit|s arrete|prend fin|arrive a sa fin)\b.*/g, "bail echeance reconduction"],

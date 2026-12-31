@@ -1,6 +1,6 @@
 # Sources à relire
 
-Écrit par `node _outils/sources.js`, passage du 2026-12-30. Ne pas modifier à la main.
+Écrit par `node _outils/sources.js`, passage du 2026-12-31. Ne pas modifier à la main.
 
 Marche à suivre : ouvrir la page, comparer avec chaque fiche citée, corriger la fiche et sa mention « page lue le », relancer `node _outils/pages.js`, puis `node _outils/sources.js --lu <morceau de l'adresse>`.
 

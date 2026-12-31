@@ -5,6 +5,7 @@
 "use strict";
 module.exports = {
   en: {
+    "Will childcare get cheaper in 2027?": ["childcare getting cheaper april 2027"],
     "How much does a personalised number plate cost?": ["custom license plate price"],
     "My used car has a fault, must the garage repair it?": ["second hand car warranty"],
     "Where can I get vaccinated, and is it refunded?": ["flu vaccine", "where to get a flu shot"],
