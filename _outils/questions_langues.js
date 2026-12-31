@@ -8,6 +8,8 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "pension if I only worked 5 years here": "pension", "I live in Trier and work in Luxembourg which taxes": "frontalier", "can I drive with my American licence": "permis", "open a small business": "independant",
+    "my husband is leaving me": "separation", "my wife is leaving me": "separation", "which town is good for families": "choisir_commune", "I got hurt on my way to work": "probleme_travail", "my parents want to move in with me": "couple", "I had a small crash in a car park": "assurance_auto", "my car won't start": "assurance_auto", "how do I become a citizen": "nationalite",
     "what are tax advances": "declaration_impot", "my boss called me to a meeting with HR": "probleme_travail", "school bus": "transport",
     "can I bring my cat": "animaux", "how much does a dentist cost": "assurance_sante",
     "my son broke a window at school": "assurance_habitation", "my neighbour broke my fence who pays": "assurance_habitation", "I refused a job do I lose my unemployment benefit": "chomage",
@@ -92,6 +94,8 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "reforma trabalhei em Portugal e no Luxemburgo": "pension", "posso conduzir com a carta brasileira": "permis", "seguro de saúde para a minha mulher": "assurance_sante",
+    "o meu marido vai deixar-me": "separation", "a minha mulher vai deixar-me": "separation", "que comuna é boa para famílias": "choisir_commune", "como obter a nacionalidade": "nationalite",
     "porque tenho de pagar impostos adiantados": "declaration_impot", "o patrão convocou-me para uma reunião com os recursos humanos": "probleme_travail", "autocarro da escola": "transport",
     "posso trazer o meu cão": "animaux", "quanto custa um dentista": "assurance_sante",
     "o meu filho partiu um vidro na escola": "assurance_habitation", "o vizinho partiu a minha vedação quem paga": "assurance_habitation", "recusei um emprego perco o subsídio de desemprego": "chomage",
@@ -177,6 +181,8 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "ich wohne in Trier wo zahle ich Steuern": "frontalier", "Rente ab wann": "pension",
+    "mein Mann verlässt mich": "separation", "meine Frau verlässt mich": "separation", "welche Gemeinde ist gut für Familien": "choisir_commune",
     "Steuervorauszahlung warum": "declaration_impot", "Vorladung zum Gespräch mit der Personalabteilung": "probleme_travail", "Schulbus": "transport",
     "Katze mitbringen": "animaux",
     "mein Sohn hat in der Schule eine Scheibe eingeschlagen": "assurance_habitation", "Nachbar hat meinen Zaun beschädigt wer zahlt": "assurance_habitation", "Job abgelehnt verliere ich mein Arbeitslosengeld": "chomage",
@@ -262,6 +268,8 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "pensione ho lavorato in Italia e in Lussemburgo": "pension", "aprire una piccola impresa": "independant",
+    "mio marito mi lascia": "separation", "mia moglie mi lascia": "separation", "quale comune è adatto alle famiglie": "choisir_commune", "incidente andando al lavoro": "probleme_travail", "dove vivere spendendo poco": "choisir_commune",
     "perché devo pagare un acconto sulle tasse": "declaration_impot", "il capo mi ha convocato per un colloquio con le risorse umane": "probleme_travail", "scuolabus": "transport",
     "posso portare il gatto": "animaux",
     "mio figlio ha rotto un vetro a scuola": "assurance_habitation", "il vicino ha rotto la mia recinzione chi paga": "assurance_habitation", "ho rifiutato un lavoro perdo la disoccupazione": "chomage",
@@ -347,6 +355,8 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "jubilación trabajé en España y en Luxemburgo": "pension", "abrir un negocio pequeño": "independant",
+    "mi marido me deja": "separation", "mi mujer me deja": "separation", "qué municipio es bueno para familias": "choisir_commune",
     "anticipos trimestrales de impuestos": "declaration_impot", "mi jefe me ha convocado a una reunión con recursos humanos": "probleme_travail", "autobús del colegio": "transport",
     "puedo llevar a mi gato": "animaux",
     "mi hijo ha roto un cristal en el colegio": "assurance_habitation", "el vecino ha roto mi valla quién paga": "assurance_habitation", "he rechazado un trabajo pierdo el paro": "chomage",
