@@ -5,6 +5,8 @@
 "use strict";
 module.exports = {
   en: {
+    "How much is parking near Luxembourg station?": ["parking at the train station price"],
+    "Who gets custody of the children after a separation?": ["who gets the kids if we divorce"],
     "Can my employer change my hours without my agreement?": ["my boss changed my schedule overnight", "employer changed my shifts"],
     "I left something on the bus, what should I do?": ["I lost my bag on the bus tram train", "lost property bus"],
     "My child has a medical condition, how can the school deal with it?": ["my child has asthma allergy school should know", "my kid is allergic what about the school canteen"],
@@ -184,6 +186,8 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "Quanto custa estacionar perto da estação do Luxemburgo?": ["estacionamento na estação preço"],
+    "Quem fica com a guarda dos filhos depois de uma separação?": ["quem fica com os filhos no divórcio"],
     "Esqueci-me de um objeto no autocarro, o que faço?": ["perdi a mochila mala no autocarro comboio"],
     "O meu filho tem uma doença, como é que a escola pode ajudar?": ["o meu filho é alérgico asma escola avisar cantina"],
     "O meu carro usado tem um defeito, a oficina tem de o reparar?": ["garantia carro usado"],
@@ -345,6 +349,8 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche", "quanto custa a creche"]
   },
   de: {
+    "Was kostet das Parken am Bahnhof Luxemburg?": ["Parken Parkplatz Bahnhof Preis"],
+    "Wer bekommt nach einer Trennung das Sorgerecht?": ["Scheidung wer bekommt die Kinder"],
     "Ich habe mein Kindergeld nicht bekommen, was tun?": ["Kindergeld nicht angekommen", "Kindergeld kommt nicht wann"],
     "Ich habe etwas im Bus vergessen, was tun?": ["Tasche Rucksack im Bus Zug verloren vergessen"],
     "Mein Kind hat eine Krankheit, wie kann die Schule damit umgehen?": ["Kind Allergie Asthma Schule Bescheid sagen"],
@@ -525,6 +531,8 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["Kita Kosten", "was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Quanto costa parcheggiare vicino alla stazione di Lussemburgo?": ["parcheggio stazione prezzo"],
+    "Chi ha l'affidamento dei figli dopo una separazione?": ["divorzio chi tiene i figli"],
     "Ho dimenticato un oggetto sull'autobus, cosa faccio?": ["ho perso la borsa lo zaino sull'autobus treno"],
     "Mio figlio ha una malattia, come può occuparsene la scuola?": ["figlio allergico asma scuola mensa avvisare"],
     "La mia auto usata ha un difetto, il venditore deve ripararla?": ["garanzia auto usata"],
@@ -688,6 +696,8 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido", "quanto costa l'asilo nido"]
   },
   es: {
+    "¿Cuánto cuesta aparcar cerca de la estación de Luxemburgo?": ["aparcar aparcamiento estación precio"],
+    "¿Quién se queda con la custodia de los hijos tras una separación?": ["divorcio quién se queda con los niños"],
     "He olvidado algo en el autobús, ¿qué hago?": ["perdí el bolso la mochila en el autobús tren"],
     "Mi hijo tiene una enfermedad, ¿cómo puede atenderlo la escuela?": ["hija alérgica asma escuela comedor avisar"],
     "Mi coche de segunda mano tiene un defecto, ¿debe repararlo el vendedor?": ["garantía coche de segunda mano"],

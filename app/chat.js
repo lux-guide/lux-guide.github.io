@@ -123,6 +123,12 @@ window.CHAT = (function () {
   // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
+    [/\b(qui garde|chez qui vont|avec qui restent) (les|mes|nos) enfants\b/g, "garde des enfants separation"],
+    [/\bp ?r (gratuits?|prix|tarif|ou)\b|\b(ou sont les )p ?r\b/g, "garer ma voiture sans payer cher parking relais"],
+    [/\b(vendre|vends) (ma|une) voiture( a un particulier)?\b/g, "comment vendre ma voiture"],
+    [/\b(combien coute|prix) (un |le |chez le )?dentiste\b/g, "soins chez le dentiste rembourses"],
+    [/\b(quand|comment) (prevenir|dire a|annoncer a) (mon |ma )?(employeur|patronne?|chef|cheffe)( que)?( je suis)? enceinte\b|\bgrossesse quand prevenir\b.*/g, "je suis enceinte que dois je faire"],
+    [/\bnotaire (combien|prix|cout)\b.*|\bfrais de notaire\b/g, "frais s ajoutent au prix d achat honoraires du notaire"],
     [/\b(deuxieme|second|2e|2eme) (emploi|travail|boulot|job|salaire)\b.*\b(impots?|taxe|retien\w*|taux)\b.*|\b(impots?|retien\w*|taux)\b.*\b(deuxieme|second|2e|2eme) (emploi|travail|boulot|job|salaire)\b.*/g, "deuxieme emploi combien impot sur ce salaire"],
     [/\b(allergique|asthmatique|epileptique|diabetique|allergie|asthme|diabete|epilepsie)\b.*\b(ecole|creche|cantine|maison relais|instituteur|institutrice)\b.*/g, "enfant maladie ecole s en occuper pai"],
     [/\b(pere|mere|papa|maman|frere|soeur|fils|fille|mari|femme|grand pere|grand mere) (est |vient de )?(mort|morte|mourir|decede|decedee|deceder)\b.*\bcombien de jours\b.*/g, "combien de jours de conge pour un deces"],
