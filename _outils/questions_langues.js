@@ -8,6 +8,7 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "what is Wero": "banque", "send money to my family in Brazil": "banque", "how do I cancel a direct debit from my account": "banque",
     "which bank should I choose": "banque", "cheapest bank account Luxembourg": "banque",
     "carpool lane fine driving alone": "transport", "what is CMCM insurance": "assurance_sante",
     "is my medicine reimbursed": "assurance_sante", "can I get fibre internet at my address": "telecom", "learn to swim lessons price": "sorties",
@@ -118,6 +119,7 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "enviar dinheiro para Cabo Verde": "banque", "quero fechar a minha conta do banco": "banque",
     "que banco escolher no Luxemburgo": "banque",
     "o que é a CMCM": "assurance_sante",
     "reembolso de medicamentos na farmácia": "assurance_sante", "preço da piscina": "sorties",
@@ -229,7 +231,8 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
-    "welche Bank soll ich wählen in Luxemburg": "banque",
+    "Geld nach Brasilien schicken": "banque", "was ist der Nachfolger von Payconiq": "banque",
+    "welche Bank soll ich für mein Konto wählen": "banque",
     "darf ich allein auf der Spur für Fahrgemeinschaften fahren": "transport", "was ist die CMCM": "assurance_sante",
     "Werden Medikamente erstattet": "assurance_sante", "was wird aus meiner Betriebsrente wenn ich die Firma verlasse": "pension", "Gibt es Glasfaser an meiner Adresse": "telecom", "Was kostet der Eintritt ins Schwimmbad": "sorties",
     "Nummernschild gestohlen": "vehicule", "Ehevertrag beim Notar": "couple", "wo gibt es Radwege in Luxemburg": "sorties",
@@ -339,6 +342,7 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "voglio mandare soldi alla mia famiglia in Brasile": "banque",
     "quale banca scegliere in Lussemburgo": "banque",
     "che cosa è la CMCM": "assurance_sante",
     "rimborso dei medicinali in farmacia": "assurance_sante", "quanto costa la piscina": "sorties",
@@ -450,6 +454,7 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "enviar dinero a mi familia en Brasil": "banque",
     "qué banco elegir en Luxemburgo": "banque",
     "qué es la CMCM": "assurance_sante",
     "reembolso de los medicamentos en la farmacia": "assurance_sante", "cuánto cuesta la piscina": "sorties",

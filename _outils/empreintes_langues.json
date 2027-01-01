@@ -304,7 +304,15 @@
    "Mon compte est à découvert, que peut faire la banque ?": "f43ba6508513",
    "Je veux changer de banque, est-ce compliqué ?": "d50b8fd52b9a",
    "J'ai perdu ma carte bancaire, ou on me l'a volée, que faire ?": "11d011c34040",
-   "Quelle banque est la moins chère au Luxembourg ?": "8a3bbad24d6b"
+   "Quelle banque est la moins chère au Luxembourg ?": "8a3bbad24d6b",
+   "Payconiq ne marche plus, par quoi le remplacer ?": "a1ffa6c3f523",
+   "Combien coûte l'envoi d'argent à l'étranger ?": "db9a398d8e0b",
+   "Retirer de l'argent au distributeur est-il payant ?": "2b725134f9a5",
+   "Une société a pris de l'argent sur mon compte, puis-je annuler le prélèvement ?": "ab231ff41f48",
+   "Combien d'argent liquide puis-je transporter en voyage ?": "f13b5d28df96",
+   "Comment fermer mon compte bancaire ?": "a30cc6f781c2",
+   "La banque me demande d'où vient mon argent, est-ce normal ?": "5d66ff141636",
+   "Quelle banque pour un étudiant ou un enfant ?": "b45408cdb79d"
   },
   "transport": {
    "corps": "ac618b6fa728",
@@ -329,7 +337,7 @@
    "corps": "3964c9b3c54c",
    "Mon permis vient d'un pays hors d'Europe, est-il valable ?": "6d962b7a0af6",
    "Combien de points sur mon permis, et comment en récupérer ?": "e3d8262ee92e",
-   "Comment payer une amende de radar ?": "73d4da7a2c80",
+   "Comment payer une amende de radar ?": "3916ab256680",
    "À quel âge peut-on conduire un scooter ou une moto ?": "ebe8d31ab2f0",
    "Mon permis est périmé, comment le renouveler ?": "f74ac4a6a46c",
    "Puis-je utiliser mon téléphone en conduisant ?": "9a03dc6c211d",
@@ -1140,7 +1148,15 @@
    "Mon compte est à découvert, que peut faire la banque ?": "f43ba6508513",
    "Je veux changer de banque, est-ce compliqué ?": "d50b8fd52b9a",
    "J'ai perdu ma carte bancaire, ou on me l'a volée, que faire ?": "11d011c34040",
-   "Quelle banque est la moins chère au Luxembourg ?": "8a3bbad24d6b"
+   "Quelle banque est la moins chère au Luxembourg ?": "8a3bbad24d6b",
+   "Payconiq ne marche plus, par quoi le remplacer ?": "a1ffa6c3f523",
+   "Combien coûte l'envoi d'argent à l'étranger ?": "db9a398d8e0b",
+   "Retirer de l'argent au distributeur est-il payant ?": "2b725134f9a5",
+   "Une société a pris de l'argent sur mon compte, puis-je annuler le prélèvement ?": "ab231ff41f48",
+   "Combien d'argent liquide puis-je transporter en voyage ?": "f13b5d28df96",
+   "Comment fermer mon compte bancaire ?": "a30cc6f781c2",
+   "La banque me demande d'où vient mon argent, est-ce normal ?": "5d66ff141636",
+   "Quelle banque pour un étudiant ou un enfant ?": "b45408cdb79d"
   },
   "transport": {
    "corps": "ac618b6fa728",
@@ -1164,7 +1180,7 @@
   "permis": {
    "corps": "3964c9b3c54c",
    "Combien de points sur mon permis, et comment en récupérer ?": "e3d8262ee92e",
-   "Comment payer une amende de radar ?": "73d4da7a2c80",
+   "Comment payer une amende de radar ?": "3916ab256680",
    "Comment passer le permis de conduire, et à quel prix ?": "1a8c31c9addc",
    "À quel âge peut-on conduire un scooter ou une moto ?": "ebe8d31ab2f0",
    "Mon permis est périmé, comment le renouveler ?": "f74ac4a6a46c",
@@ -1976,7 +1992,15 @@
    "Mon compte est à découvert, que peut faire la banque ?": "f43ba6508513",
    "Je veux changer de banque, est-ce compliqué ?": "d50b8fd52b9a",
    "J'ai perdu ma carte bancaire, ou on me l'a volée, que faire ?": "11d011c34040",
-   "Quelle banque est la moins chère au Luxembourg ?": "8a3bbad24d6b"
+   "Quelle banque est la moins chère au Luxembourg ?": "8a3bbad24d6b",
+   "Payconiq ne marche plus, par quoi le remplacer ?": "a1ffa6c3f523",
+   "Combien coûte l'envoi d'argent à l'étranger ?": "db9a398d8e0b",
+   "Retirer de l'argent au distributeur est-il payant ?": "2b725134f9a5",
+   "Une société a pris de l'argent sur mon compte, puis-je annuler le prélèvement ?": "ab231ff41f48",
+   "Combien d'argent liquide puis-je transporter en voyage ?": "f13b5d28df96",
+   "Comment fermer mon compte bancaire ?": "a30cc6f781c2",
+   "La banque me demande d'où vient mon argent, est-ce normal ?": "5d66ff141636",
+   "Quelle banque pour un étudiant ou un enfant ?": "b45408cdb79d"
   },
   "transport": {
    "corps": "ac618b6fa728",
@@ -2000,7 +2024,7 @@
   "permis": {
    "corps": "3964c9b3c54c",
    "Combien de points sur mon permis, et comment en récupérer ?": "e3d8262ee92e",
-   "Comment payer une amende de radar ?": "73d4da7a2c80",
+   "Comment payer une amende de radar ?": "3916ab256680",
    "À quel âge peut-on conduire un scooter ou une moto ?": "ebe8d31ab2f0",
    "Mon permis est périmé, comment le renouveler ?": "f74ac4a6a46c",
    "Puis-je utiliser mon téléphone en conduisant ?": "9a03dc6c211d",
@@ -2556,7 +2580,15 @@
    "Mon compte est à découvert, que peut faire la banque ?": "f43ba6508513",
    "Je veux changer de banque, est-ce compliqué ?": "d50b8fd52b9a",
    "J'ai perdu ma carte bancaire, ou on me l'a volée, que faire ?": "11d011c34040",
-   "Quelle banque est la moins chère au Luxembourg ?": "8a3bbad24d6b"
+   "Quelle banque est la moins chère au Luxembourg ?": "8a3bbad24d6b",
+   "Payconiq ne marche plus, par quoi le remplacer ?": "a1ffa6c3f523",
+   "Combien coûte l'envoi d'argent à l'étranger ?": "db9a398d8e0b",
+   "Retirer de l'argent au distributeur est-il payant ?": "2b725134f9a5",
+   "Une société a pris de l'argent sur mon compte, puis-je annuler le prélèvement ?": "ab231ff41f48",
+   "Combien d'argent liquide puis-je transporter en voyage ?": "f13b5d28df96",
+   "Comment fermer mon compte bancaire ?": "a30cc6f781c2",
+   "La banque me demande d'où vient mon argent, est-ce normal ?": "5d66ff141636",
+   "Quelle banque pour un étudiant ou un enfant ?": "b45408cdb79d"
   },
   "recherche_logement": {
    "corps": "65df36f09ffb",
@@ -2747,7 +2779,7 @@
    "corps": "3964c9b3c54c",
    "Mon permis vient d'un pays hors d'Europe, est-il valable ?": "6d962b7a0af6",
    "Combien de points sur mon permis, et comment en récupérer ?": "e3d8262ee92e",
-   "Comment payer une amende de radar ?": "73d4da7a2c80",
+   "Comment payer une amende de radar ?": "3916ab256680",
    "À quel âge peut-on conduire un scooter ou une moto ?": "ebe8d31ab2f0",
    "Mon permis est périmé, comment le renouveler ?": "f74ac4a6a46c",
    "Puis-je utiliser mon téléphone en conduisant ?": "9a03dc6c211d",
