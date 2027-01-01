@@ -67,3 +67,9 @@ Tenu par : Lux guide (foyer), 1er janvier 2027.
 **Pas vérifié** : le rythme exact des invitations suivantes selon que l'on participe ou non (partie de la page non reprise) ; le montant qui reste à payer pour l'anesthésie.
 
 **Fait le 01-01-2027** : « Comment m'abonner à l'électricité ? » et « Comment avoir l'électricité dans mon nouveau logement ? » ouvrent la réponse existante sur le compteur et le contrat au déménagement (deux essais, vérifiés dans l'assistant).
+
+**Fait le 01-01-2027, série « parents et école » (25 questions, réponse ouverte contrôlée une à une)** : « Comment l'école fondamentale est-elle organisée, et à qui parler en cas de souci ? » en six langues, d'après la page « organisation de l'enseignement fondamental » du ministère de l'Éducation nationale : 3 à 11 ans, quatre cycles, éducation précoce facultative dès 3 ans, inscription d'office par la commune, horaire fixé par la commune, titulaire de classe, comité d'école, 15 directions de région. Trois essais en français, un par autre langue.
+
+**Pas vérifié** : la page ne porte pas de date ; les horaires eux-mêmes ne sont pas donnés (ils dépendent de la commune, la réponse le dit).
+
+**Manques notés, sans réponse** : cantine scolaire, gratuité de l'école publique dite en une phrase, cours de langue maternelle, aide financière pour un lycéen, apprentissage d'un adolescent, bulletin scolaire venu de l'étranger, âge pour rester seul à la maison, logement sans CDI (aucune source officielle trouvée).

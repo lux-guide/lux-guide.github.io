@@ -698,7 +698,9 @@
     "it": "https://lux-guide.github.io/it/scuola.html",
     "es": "https://lux-guide.github.io/es/escuela.html"
    },
-   "organismes": []
+   "organismes": [
+    "commune"
+   ]
   },
   {
    "id": "garde",
