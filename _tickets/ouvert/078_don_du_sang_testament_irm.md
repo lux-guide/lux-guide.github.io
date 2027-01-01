@@ -37,3 +37,7 @@ Tenu par : Lux guide (foyer), 1er janvier 2027.
 **Fait le 01-01-2027, contrôle « réponse ouverte, une à une » sur les 110 questions des séries précédentes** : douze tournures ajoutées vers des réponses qui existaient déjà (perte d'emploi, jours de congé par an, conjoint qui veut travailler, assurance habitation, internet à la maison, carte d'impôt, déclaration la première année, permis non européen, déclarer son départ, durée de la période d'essai, salaire non payé, frais de garde et impôts). Douze essais, chacun vérifié dans l'assistant.
 
 **Écarts laissés, faute de réponse existante ou de source lue** : « Comment trouver un logement sans CDI ? », « Comment toucher les allocations familiales ? » (la demande elle-même), « Comment fonctionne l'épargne-logement ? », « Quel est le taux de TVA ? », « Comment placer mon épargne ? », « Comment voter par correspondance ? » (texte de la fiche seulement).
+
+**Fait le 01-01-2027** : « Comment demander les allocations familiales ? » sur la fiche Allocations, en six langues, d'après trois pages de la CAE lues (démarches, conditions générales, versement) : formulaire, acte de naissance, relevé d'identité bancaire, preuve de séjour hors Union, certificat de résidence et demande dans le pays de résidence pour un non-résident, due du mois de naissance à 18 ans. Trois essais en français, un par autre langue.
+
+**Pas vérifié** : délai de traitement (la réponse le dit) ; l'envoi en ligne renvoie à une autre rubrique non lue.

@@ -10,6 +10,7 @@ var ATTENDU = {
   en: {
     "parental leave for cross-border workers in Luxembourg": "conge_parental",
     "am I entitled to préretraite": "pension",
+    "how do I apply for family allowance": "allocations",
     "is my money protected if my bank fails": "banque",
     "I am retired and live in another country, who pays for my health care": "pension",
     "how do I give blood": "sante_pratique",
@@ -155,6 +156,7 @@ var ATTENDU = {
   pt: {
     "licença parental para trabalhador fronteiriço": "conge_parental",
     "tenho direito à pré-reforma": "pension",
+    "como peço o abono de família": "allocations",
     "o meu dinheiro está protegido se o meu banco falir": "banque",
     "sou reformado e vivo noutro país, quem paga os meus cuidados de saúde": "pension",
     "como posso dar sangue": "sante_pratique",
@@ -300,6 +302,7 @@ var ATTENDU = {
   de: {
     "Elternurlaub für Grenzgänger in Luxemburg": "conge_parental",
     "habe ich Anspruch auf den Vorruhestand": "pension",
+    "wie beantrage ich das Kindergeld": "allocations",
     "ist mein Geld geschützt, wenn meine Bank pleitegeht": "banque",
     "ich bin Rentner und wohne in einem anderen Land, wer bezahlt meine Gesundheitskosten": "pension",
     "wie kann ich Blut spenden": "sante_pratique",
@@ -445,6 +448,7 @@ var ATTENDU = {
   it: {
     "congedo parentale per un frontaliere": "conge_parental",
     "ho diritto al prepensionamento": "pension",
+    "come chiedo gli assegni familiari": "allocations",
     "il mio denaro è protetto se la mia banca fallisce": "banque",
     "sono pensionato e vivo in un altro paese, chi paga le mie cure sanitarie": "pension",
     "come posso donare il sangue": "sante_pratique",
@@ -589,6 +593,7 @@ var ATTENDU = {
   es: {
     "permiso parental para trabajador fronterizo": "conge_parental",
     "tengo derecho a la prejubilación": "pension",
+    "¿cómo solicito las prestaciones familiares?": "allocations",
     "¿está protegido mi dinero si mi banco quiebra?": "banque",
     "estoy jubilado y vivo en otro país, ¿quién paga mi atención sanitaria?": "pension",
     "¿cómo puedo donar sangre?": "sante_pratique",
