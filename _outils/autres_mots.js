@@ -5,6 +5,7 @@
 "use strict";
 module.exports = {
   en: {
+    "I cannot find a crèche place, what can I do?": ["no crèche place", "daycare waiting list", "when to register baby for daycare"],
     "How many days of paternity leave are there in Luxembourg?": ["I am going to be a father"],
     "I do not earn much, what help can I get?": ["help for low income", "benefits for low income"],
     "I have lost my social security card, how do I get another one?": ["I lost my health insurance card"],
@@ -263,6 +264,7 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "Não encontro lugar na creche, o que fazer?": ["lista de espera creche"],
     "Recusaram-me a autorização de residência, o que posso fazer?": ["recusaram o meu título de residência"],
     "Quantos dias de licença de paternidade tenho?": ["vou ser pai"],
     "Ganho pouco, a que ajudas tenho direito?": ["ganho pouco ajudas", "ajudas para quem ganha pouco"],
@@ -497,6 +499,7 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche", "quanto custa a creche"]
   },
   de: {
+    "Ich finde keinen Krippenplatz: Was tun?": ["Krippe Warteliste", "Kita Platz finden"],
     "Wie viele Tage Vaterschaftsurlaub gibt es?": ["ich werde Vater"],
     "Ich verdiene wenig: Welche Hilfen bekomme ich?": ["Hilfe bei niedrigem Einkommen"],
     "Ich habe meine Sozialversicherungskarte verloren: Wie bekomme ich eine neue?": ["Sozialversicherungskarte verloren"],
@@ -751,6 +754,7 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["Kita Kosten", "was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Non trovo posto all'asilo nido, che cosa faccio?": ["lista d'attesa asilo nido"],
     "Quanti giorni di congedo di paternità ho?": ["sto per diventare papà"],
     "Guadagno poco, a quali aiuti ho diritto?": ["aiuti per chi guadagna poco"],
     "Ho perso la tessera di sicurezza sociale, come ne ottengo un'altra?": ["ho perso la tessera sanitaria"],
@@ -988,6 +992,7 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido", "quanto costa l'asilo nido"]
   },
   es: {
+    "No encuentro plaza en la guardería, ¿qué hago?": ["lista de espera guardería"],
     "Me han denegado el permiso de residencia, ¿qué puedo hacer?": ["me denegaron la residencia"],
     "¿Cuántos días de permiso de paternidad tengo?": ["voy a ser padre"],
     "Gano poco, ¿a qué ayudas tengo derecho?": ["ayudas para bajos ingresos"],

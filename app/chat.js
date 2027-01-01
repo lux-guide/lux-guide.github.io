@@ -123,6 +123,7 @@ window.CHAT = (function () {
   // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
+    [/^.{0,25}(pas|plus|trouve|trouver|cherche|liste).{0,15}(place|attente).{0,15}creche.{0,15}$|^.{0,10}creche.{0,15}(pas de place|plus de place|complete?|pleine|liste d attente).{0,10}$|^.{0,35}creche.{0,10}quand.{0,15}$/, "je ne trouve pas de place en creche que faire"],
     [/^.{0,35}frontaliere? .{0,25}(paye|payer|paie) .{0,10}impots?.{0,15}$/, "ou un frontalier paie t il ses impots"],
     [/^.{0,15}enfants? malade.{0,10}(combien|conge|jours).{0,15}$/, "mon enfant est malade puis je rester a la maison"],
     [/^.{0,12}(vais etre|deviens|futur|bientot) (papa|pere).{0,15}$/, "combien de jours de conge de paternite au luxembourg"],

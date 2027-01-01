@@ -212,7 +212,7 @@ function table(t) {
 
 // Un numéro de téléphone se touche du doigt : en urgence, personne ne recopie un numéro. On n'écrit
 // que dans le texte, jamais dans une balise, et un montant comme « 112 euros » n'est pas un numéro.
-var TEL = /(?<![\d+.,\/-]|\d[ \u00a0])(11[23]|116[ \u00a0](?:111|000)|8002[ \u00a0]\d\d[ \u00a0]?\d\d|247[- \u00a0]\d{5}|6[0-9]1[ \u00a0]\d{3}[ \u00a0]\d{3}|\d\d(?:[ \u00a0]\d\d){2,3})(?![\d]|[ \u00a0.,\/-]\d|[ \u00a0]?(?:€|%|m²|km|euros?|communes?|habitants?|questions?|jours?|days|Tage))/g;
+var TEL = /(?<![\d+.,\/-]|\d[ \u00a0])(11[23]|116[ \u00a0](?:111|000)|8002[ \u00a0]\d\d[ \u00a0]?\d\d|247[- \u00a0]\d{5}|6[0-9]1[ \u00a0]\d{3}[ \u00a0]\d{3}|\d\d(?:[ \u00a0]\d\d){2,3}(?:[ \u00a0]\d(?![ \u00a0]?\d))?)(?![\d]|[ \u00a0.,\/-]\d|[ \u00a0]?(?:€|%|m²|km|euros?|communes?|habitants?|questions?|jours?|days|Tage))/g;
 function tels(h) {
   return h.split(/(<a [^>]*>.*?<\/a>|<[^>]+>)/).map(function (m, i) {
     return i % 2 ? m : m.replace(TEL, function (n) { var c = n.replace(/\D/g, ""); return '<a href="tel:' + (c.length === 3 || /^116/.test(c) ? c : "+352" + c) + '">' + n.replace(/ /g, "\u00a0") + "</a>"; });
