@@ -1533,6 +1533,7 @@ var ATTENDU = {
   "Comment obtenir mon certificat de salaire annuel ?": "impots_classes", "Frontalier : comment obtenir un certificat de salaire ?": "impots_classes", "Frontalier : puis-je ouvrir un compte bancaire au Luxembourg ?": "banque",
   "Frontalier : dois-je payer l'assurance dépendance ?": "impots_classes",
   "Où faire une prise de sang, et est-elle remboursée ?": "sante_pratique", "Où faire une prise de sang ?": "sante_pratique", "Les analyses de laboratoire sont-elles remboursées ?": "sante_pratique",
+  "Comment obtenir un passeport pour mon bébé ?": "papiers", "Combien coûte un passeport pour un enfant de 3 ans ?": "papiers",
   "Ai-je droit à la préretraite ?": "pension", "Comment partir en préretraite à 57 ans ?": "pension", "préretraite travail de nuit": "pension",
   "Frontalier : ai-je droit au congé parental ?": "conge_parental",
   "Frontalier : ai-je droit au chômage luxembourgeois ?": "chomage",

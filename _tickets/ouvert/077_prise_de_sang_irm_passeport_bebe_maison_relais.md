@@ -14,3 +14,9 @@ Tenu par : Lux guide (foyer), 1er janvier 2027.
 **Pas vérifié** : horaires et rendez-vous des laboratoires ; la fin de la page (analyses à l'étranger, génétique) n'est pas reprise.
 
 **Reste** : IRM, passeport d'un bébé, maison relais.
+
+**Fait le 01-01-2027, suite** : « Comment obtenir un passeport pour mon bébé ou mon enfant ? » sur la fiche Papiers, en six langues, d'après la page Guichet.lu « passeport d'un résident » (modifiée le 11-05-2026) lue : 2 ans et 30 euros avant 4 ans, 5 ans et 50 euros de 4 à 18 ans, qui demande, empreintes dès 12 ans, signature dès 6 ans, retrait dans les 6 mois. Deux essais en français, un par autre langue.
+
+**Pas vérifié** : la présence de l'enfant au guichet (la réponse le dit) ; les pièces pour un nouveau-né ne sont pas détaillées par la source.
+
+**Reste** : IRM, maison relais.
