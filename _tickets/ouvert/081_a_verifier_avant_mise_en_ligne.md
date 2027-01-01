@@ -17,6 +17,12 @@ Liste courte pour la relecture de l'auteur : une ligne par point, avec la source
 
 - Achats : 14 jours pour se rétracter d'un achat à distance (art. L. 222-9) et garantie de 2 ans contre les défauts (art. L. 212-5) : relus dans le Code de la consommation, version consolidée au 20 novembre 2026 (`lois/textes/consommation.json`). Les dates des soldes de 2027 ne sont pas dans le Code.
 
+- Partenariat (pacs) : déclaration à deux, en personne, à la commune du domicile commun, attestation remise à chacun, ni marié ni déjà pacsé (art. 3 et 4) : relus dans la loi du 9 juillet 2004 (`lois/textes/partenariat.json`). Nuance lue à l'article 4 : la condition de résidence légale ne vise que les personnes venues d'un pays hors Union européenne ; la réponse du site la dit pour tous, ce qui reste prudent.
+
+- Copropriété : charges selon la valeur du lot (art. 7), fonds de travaux annuel (art. 11bis), syndic nommé pour 3 ans au plus (art. 14), majorité des voix de tous (art. 16), mise en demeure de 15 jours puis président du tribunal (art. 22), 2 mois pour contester un vote (art. 34) : relus dans la loi du 16 mai 1975, version consolidée au 1er mars 2024 (`lois/textes/copropriete.json`).
+
+- REVIS : 25 ans, inscription à l'ADEM, pas de droit pendant les 3 premiers mois pour un citoyen de l'Union, 5 ans de résidence sur les 20 dernières années pour les autres (art. 2) : relus dans la loi du 28 juillet 2018, version consolidée au 1er janvier 2027 (`lois/textes/revis.json`). Le montant de 2 018,22 euros : la loi donne 101,70 + 101,70 euros à l'indice 100 (art. 5) ; le produit par l'indice 992,24 donne bien 2 018,22 (calcul fait par moi) ; l'indice lui-même n'est pas dans la loi, il vient de la page du Fonds national de solidarité citée par la fiche.
+
 ## Source ancienne, chiffre non relu dans la loi
 
 - Aide financière pour un lycéen : page Guichet.lu du 05-08-2024 ; ni montant ni seuil donnés.
