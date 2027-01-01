@@ -123,6 +123,8 @@ window.CHAT = (function () {
   // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
+    [/^(?:mon |ma |notre )?(?:bebe|enfant|fille|fils).{0,20}premature.{0,30}$/, "combien dure le conge de maternite"],
+    [/^organiser une fete dans (?:la|ma) rue$/, "comment organiser une fete dans ma rue"],
     [/^(mes |les |mon |un )?dons? .{0,15}(deductibles?|deduire|impots?)$/, "un don a une association reduit il mes impots"],
     [/^(j ai )?(recu|eu|pris) (une|un) (amende|pv|contravention)$/, "comment payer une amende de radar"],
     [/^.{0,25}refaire (ma|la) (fiche|carte) d impots?.{0,20}$/, "comment obtient on sa fiche de retenue d impot"],
