@@ -23,3 +23,7 @@ Tenu par : Lux guide (foyer), 1er janvier 2027.
 - Congé parental : la page de la CAE ne dit pas quel pourcentage du revenu est versé entre le plancher et le plafond ; l'exemple ne montre donc que le cas plafonné. Les limites pour 30, 20 et 10 heures ne sont pas reprises.
 - Maladie : 14 383 euros est mon calcul (cinq fois 2 876,60) ; l'exemple de la page CNS utilise encore le salaire minimum de 2023.
 - Indépendant : 719 euros est un ordre de grandeur (25 % du salaire minimum) ; l'assiette exacte de la dépendance et le facteur du taux d'accident (astérisque du tableau) ne sont pas vérifiés.
+
+**Fait le 01-01-2027, déductions** : « Comment fonctionne l'épargne-logement, et combien puis-je déduire ? » en six langues, d'après la page « cotisations d'épargne-logement » des Contributions directes : 1 344 euros par an de 18 à 40 ans, 672 euros sinon, plafond majoré pour le conjoint et par enfant, usages admis, reprise en cas de résiliation dans les 10 ans. Deux essais en français, un par autre langue.
+
+**Pas vérifié** : la page ne porte pas de date ; le plafond exact d'un ménage (âge de chaque personne) n'est pas calculé, la réponse donne seulement la règle ; les exceptions à la résiliation ne sont pas détaillées.
