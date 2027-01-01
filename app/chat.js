@@ -157,6 +157,7 @@ window.CHAT = (function () {
     [/^.{0,15}rendre (l |mon |un )?(appartement|logement|maison).{0,10}(nettoyer|menage|propre).{0,10}$/, "dois je repeindre l appartement avant de partir"],
     [/^.{0,25}touch\w*( je)? (ma |la |une )?(retraite|pension).{0,70}(france|belgique|allemagne|pays).{0,30}$/, "j ai travaille dans plusieurs pays qui paie ma pension"],
     [/^.{0,6}arrive.{0,25}par quoi.{0,20}commenc.{0,6}$/, "dans quel ordre faire les demarches en arrivant"],
+    [/^.{0,40}\b(perd\w*|vol\w*)\b.{0,20}\b(carte d identite|passeport)\b.{0,30}$/, "j ai perdu mon portefeuille ou mes papiers que faire"],
     [/^.{0,40}\b(conduire|rouler|circuler|garder)\b.{0,30}\bplaques? (d immatriculation )?(francaises?|belges?|allemandes?|etrangeres?|portugaises?|italiennes?|espagnoles?|d origine)\b.{0,40}$/, "dans quel delai immatriculer un vehicule qu on amene avec soi"],
     [/^.{0,50}\b(creche|garderie|maison relais)\b.{0,40}\b(j habite|on habite|nous habitons|je vis|en habitant) en (france|belgique|allemagne)\b.{0,20}$/, "je suis frontalier ai je droit au cheque service pour la creche"],
     [/^(?!.*\b(mariee?|conjointe?|epoux|epouse|mari|femme|copain|copine|partenaire|famille|mere|pere|enfants?|titre de sejour)\b).{0,50}\b(francaise?|belge|allemande?|portugaise?|italien(ne)?|espagnole?|neerlandaise?|polonaise?|roumaine?|europeen(ne)?|citoyen(ne)? de l union)\b.{0,40}\b(visa|permis de travail|autorisation de travail)\b.{0,20}$/, "je suis citoyen de l union europeenne ai je besoin d une autorisation pour venir travailler"],

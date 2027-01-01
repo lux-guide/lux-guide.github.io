@@ -1521,6 +1521,7 @@ var ATTENDU = {
   "Puis-je conduire avec mes plaques françaises ?": "vehicule", "Combien de temps puis-je rouler avec mes plaques étrangères ?": "vehicule", "Mon enfant peut-il aller à la crèche au Luxembourg si j'habite en France ?": "garde", "Frontalier français : qui paie mes indemnités maladie ?": "maladie",
   "Je suis frontalier, puis-je rouler chez moi avec une voiture de société luxembourgeoise ?": "contrat_travail", "Puis-je avoir une voiture de société en habitant en Belgique ?": "contrat_travail",
   "Peut-on acheter une carte SIM prépayée sans montrer ses papiers ?": "telecom", "Où acheter une carte SIM prépayée ?": "telecom", "carte sim prépayée": "telecom",
+  "Que faire si je perds ma carte d'identité ?": "papiers", "On m'a volé mon passeport": "papiers", "Puis-je avoir une voiture de société en habitant en France ?": "contrat_travail",
   "Ai-je droit à la préretraite ?": "pension", "Comment partir en préretraite à 57 ans ?": "pension", "préretraite travail de nuit": "pension",
   "Frontalier : ai-je droit au congé parental ?": "conge_parental",
   "Frontalier : ai-je droit au chômage luxembourgeois ?": "chomage",
