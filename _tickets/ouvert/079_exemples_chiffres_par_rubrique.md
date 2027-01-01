@@ -8,11 +8,11 @@ Tenu par : Lux guide (foyer), 1er janvier 2027.
 
 - Chômage, « Combien touche-t-on au chômage au Luxembourg ? » : exemple à 4 000 euros de salaire brut moyen (3 200 euros, ou 3 400 euros avec un enfant à charge) et plafonds en euros (7 191,50 puis 5 753,20 euros, soit 2,5 fois puis 2 fois le salaire social minimum de 2 876,60 euros), en six langues. Règle relue sur Guichet.lu, page du 7 décembre 2026 ; titre de la source mis à jour.
 - Allocations familiales, « Quel est le montant des allocations familiales ? » : une famille avec un enfant de 4 ans et un de 13 ans reçoit 797,17 euros par mois (361,18 plus 435,99), en six langues. Montants déjà sourcés sur la fiche (barème au 1er janvier 2027) ; la source n'a pas été relue pour ce lot.
+- Congé parental, « Combien de temps dure le congé parental et combien est-il payé ? » : plafond de 4 794,34 euros et plancher de 2 876,60 euros pour un plein temps de 40 heures, 1 438,30 et 2 397,17 euros à mi-temps, calcul sur les 12 mois précédents, en six langues. Source lue le 1er janvier 2027 : Caisse pour l'avenir des enfants, page « montants » (tableau des limites), ajoutée aux sources de la fiche.
 
 ## À faire, du plus utile au moins utile
 
 - Maladie : ce que verse la CNS après le 77e jour, sur un salaire donné.
-- Congé parental : le revenu de remplacement sur un salaire donné, selon la formule.
 - Garde : ce que paie une famille avec le chèque-service, sur un revenu donné (barème à lire).
 - Indépendant : les cotisations sur un revenu donné.
 - Déductions : l'effet d'une déduction sur l'impôt, sur un cas.
@@ -20,3 +20,4 @@ Tenu par : Lux guide (foyer), 1er janvier 2027.
 ## Pas vérifié
 
 - Les exemples à 4 000 euros sont bruts : le net n'est pas calculé.
+- Congé parental : la page de la CAE ne dit pas quel pourcentage du revenu est versé entre le plancher et le plafond ; l'exemple ne montre donc que le cas plafonné. Les limites pour 30, 20 et 10 heures ne sont pas reprises.
