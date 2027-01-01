@@ -197,6 +197,8 @@ window.CHAT = (function () {
     [/^.{0,15}rendre (l |mon |un )?(appartement|logement|maison).{0,10}(nettoyer|menage|propre).{0,10}$/, "dois je repeindre l appartement avant de partir"],
     [/^.{0,25}touch\w*( je)? (ma |la |une )?(retraite|pension).{0,70}(france|belgique|allemagne|pays).{0,30}$/, "j ai travaille dans plusieurs pays qui paie ma pension"],
     [/^.{0,6}arrive.{0,25}par quoi.{0,20}commenc.{0,6}$/, "dans quel ordre faire les demarches en arrivant"],
+    [/(travailler|me mettre|m installer|une activite) (comme |en |a mon compte|d )?(independant|freelance|auto entrepreneur)?.{0,12}(a cote de|en plus de|en parallele de|en gardant) (mon|un) (emploi|travail|cdi|salaire|poste)/, "peut on exercer une activite independante en plus d un emploi salarie"],
+    [/^(je suis|nous sommes|on est) (surendette|surendettee|surendettes|crible de dettes|criblee de dettes)/, "j ai trop de dettes existe t il une procedure"],
     [/^(comment |ou |faut il |dois je )?(inscrire|declarer|assurer|affilier|ajouter) (mon|notre|un) (bebe|nouveau ne|enfant qui vient de naitre) (a|aupres de|sur) (la cns|la caisse de maladie|ma carte cns|mon assurance maladie)/, "mon bebe vient de naitre quelles demarches"],
     [/^(qui (me )?paie|suis je (encore )?paye|qui paie mon salaire).{0,25}malad.{0,25}(plus de|depuis|pendant) (\d+|deux|trois|quatre|six|plusieurs) (mois|semaines)/, "combien suis je paye quand je suis en arret maladie"],
     [/^(?!.*dividende).{0,20}(mes |les |des )?(actions|cryptomonnaies?|cryptos?|bitcoins?|etf)\b.{0,35}(impose|imposes|imposees|imposition|impots?|taxe|taxes|taxees)\b.{0,25}$/, "mes gains en crypto ou en bourse sont ils imposes"],
