@@ -53,3 +53,7 @@ Tenu par : Lux guide (foyer), 1er janvier 2027.
 **Fait le 01-01-2027, série « habitant de longue date » (30 questions, réponse ouverte contrôlée une à une)** : 23 ouvraient la bonne réponse. Cinq tournures ajoutées vers des réponses existantes (cambriolage, garde pendant les vacances scolaires, dentiste remboursé, se faire rembourser une facture de médecin, obtenir un arrêt maladie), cinq essais.
 
 **Manques notés, sans réponse** : rendez-vous pour une mammographie (programme de dépistage), jardin communautaire, clés perdues, sport à petit prix, où envoyer une facture à la CNS (adresse non lue).
+
+**Fait le 01-01-2027** : « Comment envoyer une facture de médecin à la CNS pour être remboursé ? » sur la fiche Assurance santé, en six langues, d'après la page CNS « être remboursé en pratique » (mise à jour le 01-12-2026) : original et preuve de paiement, adresse L-2980, lettre sans timbre depuis le Luxembourg, matricule sur la facture, compte bancaire par MyGuichet.lu, 2 ans, envoi numérique si la facture est électronique. Deux essais en français, un par autre langue.
+
+**Pas vérifié** : le fonctionnement de la GesondheetsApp n'a pas été lu ; la page dit seulement que le remboursement numérique « deviendra la norme en 2027 », sans date.
