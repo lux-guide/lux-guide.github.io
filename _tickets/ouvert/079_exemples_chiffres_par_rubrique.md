@@ -10,11 +10,11 @@ Tenu par : Lux guide (foyer), 1er janvier 2027.
 - Allocations familiales, « Quel est le montant des allocations familiales ? » : une famille avec un enfant de 4 ans et un de 13 ans reçoit 797,17 euros par mois (361,18 plus 435,99), en six langues. Montants déjà sourcés sur la fiche (barème au 1er janvier 2027) ; la source n'a pas été relue pour ce lot.
 - Congé parental, « Combien de temps dure le congé parental et combien est-il payé ? » : plafond de 4 794,34 euros et plancher de 2 876,60 euros pour un plein temps de 40 heures, 1 438,30 et 2 397,17 euros à mi-temps, calcul sur les 12 mois précédents, en six langues. Source lue le 1er janvier 2027 : Caisse pour l'avenir des enfants, page « montants » (tableau des limites), ajoutée aux sources de la fiche.
 - Maladie, « Combien suis-je payé quand je suis en arrêt maladie ? » : les limites de l'indemnité de la CNS en euros au 1er janvier 2027 (au moins 2 876,60 euros, au plus 14 383 euros brut par mois à plein temps), en six langues. Règle relue sur la page CNS « indemnité de maladie des salariés » (14 juillet 2026) : pas moins que le salaire social minimum, pas plus que son quintuple. Titre de la source daté.
+- Indépendant, « Combien coûtent les cotisations sociales quand on est indépendant ? » : « sur cette base, environ 719 euros par mois » (25 % de 2 876,60 euros), en six langues. Taux de 2027 relus sur la page des paramètres sociaux du CCSS (30 décembre 2026) : pension 17, maladie 5,85 et 0,50, dépendance 1,40, accident 0,60, soit 25,35 % hors mutualité.
 
 ## À faire, du plus utile au moins utile
 
 - Garde : ce que paie une famille avec le chèque-service, sur un revenu donné (barème à lire).
-- Indépendant : les cotisations sur un revenu donné.
 - Déductions : l'effet d'une déduction sur l'impôt, sur un cas.
 
 ## Pas vérifié
@@ -22,3 +22,4 @@ Tenu par : Lux guide (foyer), 1er janvier 2027.
 - Les exemples à 4 000 euros sont bruts : le net n'est pas calculé.
 - Congé parental : la page de la CAE ne dit pas quel pourcentage du revenu est versé entre le plancher et le plafond ; l'exemple ne montre donc que le cas plafonné. Les limites pour 30, 20 et 10 heures ne sont pas reprises.
 - Maladie : 14 383 euros est mon calcul (cinq fois 2 876,60) ; l'exemple de la page CNS utilise encore le salaire minimum de 2023.
+- Indépendant : 719 euros est un ordre de grandeur (25 % du salaire minimum) ; l'assiette exacte de la dépendance et le facteur du taux d'accident (astérisque du tableau) ne sont pas vérifiés.
