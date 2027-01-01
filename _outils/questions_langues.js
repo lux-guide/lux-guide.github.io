@@ -8,6 +8,7 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "stolen number plate": "vehicule", "do we need a prenuptial contract": "couple", "how can I visit the grand ducal palace": "sorties", "where are the cycle paths in Luxembourg": "sorties",
     "can I drive a van with a B licence": "permis", "street party permission": "sorties", "does my boss pay for equipment when working from home": "contrat_travail",
     "what is the minimum pension": "pension",
     "can I drive with a UK licence": "permis", "buy a flat as a foreigner": "achat", "is my diploma recognised": "emploi",
@@ -114,6 +115,7 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "roubaram a matrícula": "vehicule", "contrato de casamento": "couple",
     "conduzir uma carrinha com carta B": "permis",
     "pensão mínima": "pension",
     "trabalho na construção quantas férias": "conges",
@@ -221,6 +223,7 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "Nummernschild gestohlen": "vehicule", "Ehevertrag beim Notar": "couple", "wo gibt es Radwege in Luxemburg": "sorties",
     "Transporter fahren mit Führerschein B": "permis", "Straßenfest mit den Nachbarn organisieren": "sorties",
     "wie hoch ist die Mindestrente": "pension",
     "mein Sohn muss die Klasse wiederholen": "ecole", "Fitnessstudio kündigen": "cout_vie", "kann ich Spenden von der Steuer absetzen": "deductions",
@@ -327,6 +330,7 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "targa rubata": "vehicule", "dove sono le piste ciclabili in Lussemburgo": "sorties",
     "guidare un furgone con la patente B": "permis",
     "quanto è la pensione minima": "pension",
     "quanto costa il medico": "assurance_sante", "quanto si guadagna in Lussemburgo": "cout_vie",
@@ -434,6 +438,7 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "me robaron la matrícula del coche": "vehicule", "necesitamos un contrato de matrimonio ante notario": "couple",
     "conducir una furgoneta con permiso B": "permis",
     "cuánto es la pensión mínima en Luxemburgo": "pension",
     "mi hijo tiene que repetir curso": "ecole", "darme de baja del gimnasio": "cout_vie", "las donaciones desgravan en la declaración": "deductions",
