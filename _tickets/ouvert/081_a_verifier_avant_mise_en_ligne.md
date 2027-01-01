@@ -15,6 +15,8 @@ Liste courte pour la relecture de l'auteur : une ligne par point, avec la source
 
 - Travail : 26 jours de congé et droit après 3 mois (art. L. 233-4 et L. 233-6), 11 jours fériés (art. L. 232-2), congés extraordinaires de mariage, partenariat, déménagement, décès et paternité (art. L. 233-16), préavis de démission de 1, 2 ou 3 mois, double pour l'employeur, départ au 15 ou au 1er (art. L. 124-3 et L. 124-4), heures supplémentaires en repos à une heure et demie ou payées 40 % de plus sans impôt (art. L. 211-27), période d'essai de 2 semaines à 6 mois, 3 ou 12 mois selon le cas, non renouvelable (art. L. 121-5) : relus dans le Code du travail, version consolidée au 1er janvier 2027 (`lois/textes/travail.json`). Le taux de 50 % des banques et assurances vient des conventions collectives, pas du Code.
 
+- Achats : 14 jours pour se rétracter d'un achat à distance (art. L. 222-9) et garantie de 2 ans contre les défauts (art. L. 212-5) : relus dans le Code de la consommation, version consolidée au 20 novembre 2026 (`lois/textes/consommation.json`). Les dates des soldes de 2027 ne sont pas dans le Code.
+
 ## Source ancienne, chiffre non relu dans la loi
 
 - Aide financière pour un lycéen : page Guichet.lu du 05-08-2024 ; ni montant ni seuil donnés.
