@@ -1,0 +1,41 @@
+# 081 · À vérifier avant la mise en ligne (branche claude/lux-guide-foyer)
+
+Liste courte pour la relecture de l'auteur : une ligne par point, avec la source, sa date et ce qui est de ma main. Le détail est dans chaque ticket cité. Tenu par : Lux guide (foyer), 1er janvier 2027.
+
+## Confirmé depuis par la loi en vigueur
+
+- Héritage sans testament (071) : relu dans le Code civil, articles 731 à 768 et 913 à 916, version consolidée au 1er décembre 2026 (texte du dépôt, `lois/textes/civil.json`). La réponse cite maintenant ces articles.
+- Pension versée à l'étranger (065) : Belgique (article 18, paragraphe 2) et Allemagne (article 17, paragraphe 2) relus dans les conventions publiées par l'ACD. La réponse ne dit plus rien de la France ni du Portugal.
+
+## Source ancienne, chiffre non relu dans la loi
+
+- Préretraite (taux de 85, 80 et 75 %) : page de calcul de 2021 ; Code du travail, art. L. 584-1 et suivants, non relu.
+- Congé parental du frontalier : page Guichet.lu du 06-03-2023.
+- Aide financière pour un lycéen : page Guichet.lu du 05-08-2024 ; ni montant ni seuil donnés.
+- Place en maison de retraite : guide de 2019, avant la loi du 23 août 2023, non lue.
+- Carte SIM prépayée et pièce d'identité : communiqué de neuf ans ; loi en vigueur non relue.
+- Devenir bénévole : page des secours de sept ans ; benevolat.lu non ouvert.
+
+## Convention ou règle d'un autre pays non lue
+
+- Pension versée en France ou au Portugal : convention non lue (portail Legilux illisible d'ici, PDF portugais scanné). La réponse renvoie au bureau RTS Non-résidents.
+- Voiture de société du frontalier : règles propres à la France et à l'Allemagne, taxe belge d'aujourd'hui.
+- Retraité soigné dans un autre pays : liste des six pays (annexe V du règlement 883/2004) non relue.
+
+## Calcul ou formulation de ma main
+
+- Frais de garde et de ménage : les deux exemples (3 600 et 5 400 euros) sont mon calcul à partir des plafonds lus (5 400 euros par an, 450 par mois).
+- Citoyen de l'Union : « sans visa ni autorisation de travail » est ma phrase ; la page dit le droit de travailler et de séjourner.
+- Maison relais : « surtout les enfants scolarisés, avant et après la classe » est ma formulation.
+- Certificat de salaire : son usage dans la déclaration du pays de résidence est une déduction, pas une phrase de la source.
+
+## Page sans date, ou source non étatique
+
+- TVA (17, 14, 8 et 3 %) : page du portail de la fiscalité indirecte sans date ; liste des produits par taux non reprise.
+- Garantie des dépôts : page du fonds sans date.
+- Épargne-logement (1 344 et 672 euros) : page sans date.
+- Don du sang : source Croix-Rouge, qui tient le centre de transfusion.
+
+## Fusionné sans relecture à la source
+
+- Les textes de l'autre session (urgences, carte de sécu perdue, place en crèche, titre de séjour refusé, violences et détresse, enfant malade la nuit) sont fusionnés depuis pre-prod, pas relus par moi.

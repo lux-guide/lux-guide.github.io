@@ -10,6 +10,7 @@ var ATTENDU = {
   en: {
     "parental leave for cross-border workers in Luxembourg": "conge_parental",
     "am I entitled to préretraite": "pension",
+    "can I work while drawing my old-age pension": "pension",
     "is there financial help for a secondary school pupil": "ecole",
     "how is primary school organised in Luxembourg": "ecole",
     "I am a cross-border worker, do I have to file a tax return in Luxembourg": "frontalier",
@@ -171,6 +172,7 @@ var ATTENDU = {
   pt: {
     "licença parental para trabalhador fronteiriço": "conge_parental",
     "tenho direito à pré-reforma": "pension",
+    "posso trabalhar enquanto recebo a pensão de velhice": "pension",
     "existe uma ajuda financeira para um aluno do liceu": "ecole",
     "como está organizada a escola fundamental": "ecole",
     "sou trabalhador fronteiriço, tenho de fazer uma declaração de impostos no Luxemburgo": "frontalier",
@@ -332,6 +334,7 @@ var ATTENDU = {
   de: {
     "Elternurlaub für Grenzgänger in Luxemburg": "conge_parental",
     "habe ich Anspruch auf den Vorruhestand": "pension",
+    "darf ich arbeiten, während ich meine Altersrente beziehe": "pension",
     "gibt es eine finanzielle Hilfe für einen Schüler der Sekundarschule": "ecole",
     "wie ist die Grundschule aufgebaut": "ecole",
     "ich bin Grenzgänger, muss ich in Luxemburg eine Steuererklärung abgeben": "frontalier",
@@ -493,6 +496,7 @@ var ATTENDU = {
   it: {
     "congedo parentale per un frontaliere": "conge_parental",
     "ho diritto al prepensionamento": "pension",
+    "posso lavorare mentre ricevo la pensione di vecchiaia": "pension",
     "esiste un aiuto economico per uno studente del liceo": "ecole",
     "com'è organizzata la scuola fondamentale": "ecole",
     "sono frontaliere, devo fare una dichiarazione dei redditi in Lussemburgo": "frontalier",
@@ -653,6 +657,7 @@ var ATTENDU = {
   es: {
     "permiso parental para trabajador fronterizo": "conge_parental",
     "tengo derecho a la prejubilación": "pension",
+    "¿puedo trabajar mientras cobro mi pensión de vejez?": "pension",
     "¿existe una ayuda económica para un alumno de secundaria?": "ecole",
     "¿cómo está organizada la escuela fundamental?": "ecole",
     "soy trabajador fronterizo, ¿tengo que presentar una declaración de la renta en Luxemburgo?": "frontalier",
