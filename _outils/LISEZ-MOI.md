@@ -36,6 +36,10 @@ Les lettres, les échéances, le loyer maximal et la page des frontaliers ont le
 `echeances_langues.js`, `loyer_langues.js`, `frontaliers_langues.js`), et leur propre relecture : `--relu-lettres`,
 `--relu-echeances`, `--relu-loyer`, `--relu-frontaliers`.
 
+Les jours de paiement de la page des échéances (allocations, pension, Revis) sont dans `_outils/versements.js`, en six langues.
+Ils changent une fois par an : en décembre, lire les calendriers de la CAE, de la CNAP et du FNS, puis changer `ANNEE` et `JOURS`.
+Les réponses « Quel jour … » de `app/kb.js` et les cinq langues portent les mêmes dates.
+
 Les fiches en anglais (`en/`) viennent de `_outils/traductions_en.js`. Si le français d'une fiche traduite
 change, le script échoue et la nomme : relire le français, corriger l'anglais, reporter l'empreinte donnée par
 `node _outils/pages.js --empreintes`.

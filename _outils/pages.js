@@ -912,11 +912,12 @@ function blocAccueil() {
 
 // ---------- Mes échéances ----------
 // Le catalogue vit dans app/echeances.js. Sans script, la page donne tous les délais.
+var VERSEMENTS = require("./versements.js");
 function pageEcheances() {
   var E = w.ECHEANCES, titre = "Mes échéances", h = [];
   var desc = "Arrivée, bail, naissance, permis, voiture, emploi : donnez vos dates, la page calcule les délais à ne pas manquer au Luxembourg et les met dans votre agenda.";
   h.push('<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> Mes échéances</nav>\n<h1>' + titre + '</h1>\n<p class="chapo">Donnez les dates qui vous concernent : la page calcule ce qu\'il faut faire, et jusqu\'à quand.</p>\n' +
-    '<div id="ec" hidden><form aria-label="Vos dates"></form><div class="ec-barre" role="status" hidden><b></b><button type="button">Voir la liste</button></div><section class="ec-res" aria-label="Vos échéances"></section></div>\n<div class="ec-regles"><h2>Tous les délais</h2>');
+    '<div id="ec" hidden><form aria-label="Vos dates"></form><div class="ec-barre" role="status" hidden><b></b><button type="button">Voir la liste</button></div><section class="ec-res" aria-label="Vos échéances"></section></div>\n' + VERSEMENTS.versements("fr", esc, function (id) { return "../fiches/" + page(ficheDe(id)); }) + '<div class="ec-regles"><h2>Tous les délais</h2>');
   E.evenements.concat([["", "Pour tous"]]).forEach(function (e) {
     h.push("<h3>" + esc(e[1]) + "</h3><ul>" + E.regles.filter(function (r) { return r.e === e[0]; }).map(function (r) {
       return "<li><b>" + esc(typeof r.t === "function" ? r.t(null) : r.t) + " :</b> " + esc(r.quand.charAt(0).toLowerCase() + r.quand.slice(1)) + ". " + lien(r.s[1], r.s[0]) + "</li>";
@@ -925,7 +926,7 @@ function pageEcheances() {
   h.push('<p class="hint">Pages lues le 27 décembre 2026. Les dates calculées sont une aide : en cas de doute, l\'administration fait foi.</p></div>\n</main>\n<script src="../app/echeances.js?v=4"></script>\n');
   var corps = h.join("");
   return { fichier: "echeances/index.html", corps: corps, rendre: function () {
-    return tete({ titre: "Mes échéances au Luxembourg : tous les délais à respecter", desc: desc, url: SITE + "echeances/", type: "website", css: "echeances.css?v=1", langues: versionsOutil("echeances"), ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Mes échéances", "echeances/"]])] } }) + corps + PIED;
+    return tete({ titre: "Mes échéances au Luxembourg : tous les délais à respecter", desc: desc, url: SITE + "echeances/", type: "website", css: "echeances.css?v=2", langues: versionsOutil("echeances"), ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Mes échéances", "echeances/"]])] } }) + corps + PIED;
   } };
 }
 
@@ -937,7 +938,7 @@ function echeancesTrad(l) {
     var m = X.ev[e[0]], o = e[2] || [];
     if (!m || m.length !== o.length + 1 || o.some(function (x, i) { return x[2] && m[i + 1].length !== x[2].length + 1; })) throw new Error(l + "/echeances : questions de " + e[0]);
   });
-  h.push(debutOutil(l, U.h1, "../echeances/") + '<p class="chapo">' + U.chapo + '</p>\n<div id="ec" hidden><form aria-label="' + esc(U.vos) + '"></form><div class="ec-barre" role="status" hidden><b></b><button type="button">' + U.voir + '</button></div><section class="ec-res" aria-label="' + esc(U.vosEch) + '"></section></div>\n<div class="ec-regles"><h2>' + U.tous + "</h2>");
+  h.push(debutOutil(l, U.h1, "../echeances/") + '<p class="chapo">' + U.chapo + '</p>\n<div id="ec" hidden><form aria-label="' + esc(U.vos) + '"></form><div class="ec-barre" role="status" hidden><b></b><button type="button">' + U.voir + '</button></div><section class="ec-res" aria-label="' + esc(U.vosEch) + '"></section></div>\n' + VERSEMENTS.versements(l, esc, function (id) { return TRAD[l][id].fichier + ".html"; }) + '<div class="ec-regles"><h2>' + U.tous + "</h2>");
   E.evenements.map(function (e) { return e[0]; }).concat("").forEach(function (e) {
     h.push("<h3>" + esc(e ? X.ev[e][0] : U.pour) + "</h3><ul>" + E.regles.filter(function (r) { return r.e === e; }).map(function (r) {
       var m = X.r[r.id], f = TRAD[l][r.f[0]];
@@ -950,7 +951,7 @@ function echeancesTrad(l) {
   });
   Object.keys(U).forEach(function (k) { if (["fichier", "h1", "titre", "desc", "chapo", "court", "question", "mots", "tous", "pour", "avis", "vos", "vosEch", "voir"].indexOf(k) === -1) mots.ui[k] = U[k]; });
   h.push('<p class="hint">' + U.avis + '</p></div>\n</main>\n<script type="application/json" id="ec-l">' + JSON.stringify(mots).replace(/</g, "\\u003c") + '</script>\n<script src="../app/echeances.js?v=4"></script>\n');
-  return pageOutil(l, "echeances", U.titre, U.desc, h.join(""), "../echeances/echeances.css?v=1");
+  return pageOutil(l, "echeances", U.titre, U.desc, h.join(""), "../echeances/echeances.css?v=2");
 }
 
 // ---------- Le loyer maximal ----------

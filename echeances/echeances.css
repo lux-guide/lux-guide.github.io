@@ -37,6 +37,15 @@
 .ec-barre b { color: var(--accent); }
 .ec-barre button { flex: none; min-height: 44px; padding: 0 16px; border: 0; border-radius: 10px; background: var(--accent); color: var(--surface); font: inherit; font-weight: 600; cursor: pointer; }
 @media (min-width: 900px) { .ec-barre { display: none; } }
+.ec-pay { margin-top: 60px; scroll-margin-top: calc(var(--h-top, 70px) + 16px); }
+.ec-pay th a { color: inherit; text-decoration: underline; text-decoration-color: var(--border-fort); text-underline-offset: 3px; }
+.ec-pay .table-wrap { max-width: 680px; }
+.ec-pay td { font-variant-numeric: tabular-nums; }
+@media (min-width: 560px) { .ec-pay td { white-space: nowrap; } }
+.ec-pay small { display: block; color: var(--muted); font-size: 12.5px; }
+.ec-pay .ec-rien, .ec-pay .ec-vu { color: var(--muted); }
+.ec-pay .ec-suiv { display: inline-block; padding: 2px 10px; margin: -2px 0; border-radius: 99px; background: var(--accent); color: var(--surface); font-weight: 650; }
+.ec-pay ul { margin-top: 18px; }
 .ec-regles { margin-top: 60px; }
 .ec-regles h3 { margin: 26px 0 4px; }
 .ec-regles li { margin: 0 0 7px; line-height: 1.55; }

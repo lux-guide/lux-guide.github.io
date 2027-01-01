@@ -99,7 +99,7 @@ var ORGANISMES = [
 // Les outils du site et les textes de loi qui servent à une fiche.
 var OUTILS = {
   salaire: "impots_classes contrat_travail emploi", communes: "choisir_commune recherche_logement demenager transport", loyer: "bail probleme_logement",
-  echeances: "arrivee demenager conge_parental chomage etudes declaration_impot", frontaliers: "frontalier", epargne: "pension deductions", vie: "deductions", acte: "vehicule"
+  echeances: "arrivee demenager conge_parental chomage etudes declaration_impot allocations pension coup_dur", frontaliers: "frontalier", epargne: "pension deductions", vie: "deductions", acte: "vehicule"
 };
 var LOIS = {
   bail: "bail demenager probleme_logement", travail: "contrat_travail conges probleme_travail conge_parental maladie", nationalite: "nationalite", civil: "couple separation deces", partenariat: "couple",
