@@ -39,3 +39,7 @@ Liste courte pour la relecture de l'auteur : une ligne par point, avec la source
 ## Fusionné sans relecture à la source
 
 - Les textes de l'autre session (urgences, carte de sécu perdue, place en crèche, titre de séjour refusé, violences et détresse, enfant malade la nuit) sont fusionnés depuis pre-prod, pas relus par moi.
+
+## Ajouté le soir du 1er janvier 2027
+
+- Citoyen de l'Union sans emploi : réponse tirée de la loi du 29 août 2008, articles 5, 6, 8 et 9, version consolidée au 5 décembre 2026 (`lois/textes/immigration.json`). Le règlement qui chiffre les « ressources suffisantes » n'a pas été lu ; la réponse le dit.
