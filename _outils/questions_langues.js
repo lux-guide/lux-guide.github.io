@@ -8,6 +8,8 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "mould in my bedroom": "probleme_logement", "the lift is broken": "probleme_logement", "I want to do a training course": "conges", "who pays notary fees": "achat",
+    "How do I open a hair salon?": "independant", "tax on empty apartment": "achat",
     "how much is rent": "recherche_logement", "my landlord sold the apartment": "probleme_logement", "how to register my baby": "conge_parental", "English school": "ecole",
     "there is a fire": "sante_pratique", "chest pain": "sante_pratique", "my baby swallowed a battery": "sante_pratique", "I have nothing to eat": "coup_dur", "I am being evicted": "probleme_logement", "my employer took my passport": "violences", "arrested by the police": "coup_dur", "I can't afford a doctor": "assurance_sante",
     "I want to die": "sante_pratique", "I do not want to live any more": "sante_pratique", "my father hits me": "violences", "my child is being beaten": "violences",
@@ -137,6 +139,8 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "bolor no quarto": "probleme_logement",
+    "quero abrir um salão de cabeleireiro": "independant", "imposto sobre casa vazia": "achat",
     "quero mudar de emprego": "contrat_travail",
     "há um incêndio na minha casa": "sante_pratique", "dor no peito": "sante_pratique", "vou ser despejado": "probleme_logement", "cliquei num link falso, o que fazer": "banque", "o patrão ficou com o meu passaporte": "violences",
     "não quero viver mais": "sante_pratique", "o meu pai bate-me": "violences",
@@ -266,6 +270,8 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "Nebenkosten zu hoch": "bail", "Firmenwagen Steuer": "contrat_travail",
+    "ich möchte einen Friseursalon eröffnen": "independant", "Steuer auf leer stehende Wohnung": "achat",
     "brauche ich ein Auto": "transport",
     "Schmerzen in der Brust": "sante_pratique", "ich schlafe im Auto": "coup_dur", "ich werde geräumt": "probleme_logement", "mein Chef hat meinen Pass": "violences",
     "ich will sterben": "sante_pratique", "mein Vater schlägt mich": "violences",
@@ -395,6 +401,8 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "muffa in camera": "probleme_logement",
+    "voglio aprire un salone di parrucchiere": "independant", "tassa sulla casa vuota": "achat",
     "quanto costa un affitto": "recherche_logement",
     "dolore al petto": "sante_pratique", "non ho niente da mangiare": "coup_dur", "mi sfrattano dalla mia casa": "probleme_logement", "il capo ha il mio passaporto": "violences",
     "non voglio più vivere": "sante_pratique", "mio padre mi picchia": "violences",
@@ -523,6 +531,8 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "moho en la habitación": "probleme_logement", "trabajar después de jubilarse": "pension",
+    "quiero abrir una peluquería": "independant", "impuesto sobre la vivienda vacía": "achat",
     "cuánto cuesta un alquiler": "recherche_logement", "me han despedido": "chomage",
     "dolor en el pecho": "sante_pratique", "hay un incendio en mi casa": "sante_pratique", "me van a desahuciar": "probleme_logement", "mi jefe tiene mi pasaporte": "violences",
     "no quiero vivir más": "sante_pratique", "mi padre me pega": "violences",

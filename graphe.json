@@ -381,7 +381,9 @@
     "it": "https://lux-guide.github.io/it/comprare-casa.html",
     "es": "https://lux-guide.github.io/es/comprar-vivienda.html"
    },
-   "organismes": []
+   "organismes": [
+    "commune"
+   ]
   },
   {
    "id": "logement_abordable",

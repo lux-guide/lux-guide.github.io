@@ -123,6 +123,10 @@ window.CHAT = (function () {
   // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
+    [/^.{0,20}(barbier|coiffeur|coiffeuse|estheticienne) (a|en|dans) (mon compte|independant|independante)$/, "comment ouvrir un salon de coiffure ou un institut de beaute"],
+    [/^.{0,20}charges (locatives )?(trop |tres )?(elevees|cheres|abusives).{0,15}$/, "mes charges ont beaucoup augmente puis je les contester"],
+    [/^(je veux|je voudrais|j aimerais)? ?(faire|suivre|reprendre) (une|des) (formation|formations|etudes en travaillant)$/, "puis je avoir un conge pour suivre une formation"],
+    [/^(payer|je dois payer|frontalier)? ?(travail|travailler|je travaille) (le )?(1er mai|un jour ferie).{0,15}$/, "mon patron peut il me faire travailler un jour ferie"],
     [/^.{0,20}ecoles? (en |internationales? |qui parlent? |ou on parle )?(anglais|anglaise|anglophone|internationale)s?.{0,12}$/, "quelle ecole choisir publique europeenne ou privee"],
     [/^(prix|loyer|cout|combien coute)( de location)? (d un|pour un|un) (studio|appartement a louer|petit appartement|studio a louer)$/, "combien paient vraiment les locataires"],
     [/^.{0,25}(pas|plus|trouve|trouver|cherche|liste).{0,15}(place|attente).{0,15}creche.{0,15}$|^.{0,10}creche.{0,15}(pas de place|plus de place|complete?|pleine|liste d attente).{0,10}$|^.{0,35}creche.{0,10}quand.{0,15}$/, "je ne trouve pas de place en creche que faire"],
