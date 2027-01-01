@@ -18,3 +18,7 @@ Tenu par : Lux guide (foyer), 1er janvier 2027.
 **Pas vérifié** : la date limite de remise du certificat ; l'usage du certificat dans la déclaration du pays de résidence est une déduction de bon sens, pas une phrase de la source.
 
 **Reste** : l'achat d'un logement par un frontalier ; la cotisation à l'assurance dépendance du frontalier.
+
+**Fait le 01-01-2027, suite** : « Frontalier : dois-je payer l'assurance dépendance ? » mène à la réponse sur les retenues du salaire, qui nomme la dépendance (tournure, un essai).
+
+**Reste, sans source lue** : l'achat d'un logement par un frontalier. Aucune page officielle lue ne parle de l'acheteur non-résident ; les aides demandent d'habiter le logement, à vérifier sur Guichet.lu avant d'écrire.

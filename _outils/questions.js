@@ -1531,6 +1531,7 @@ var ATTENDU = {
   "Frontalier : ai-je droit aux chèques-repas ?": "contrat_travail", "Frontalier : ai-je droit au congé de maternité luxembourgeois ?": "conge_parental", "Ma voiture doit passer le contrôle technique quand ?": "vehicule",
   "Comment obtenir l'aide juridictionnelle ?": "coup_dur", "Comment demander l'assistance judiciaire ?": "coup_dur", "Je n'ai pas les moyens de payer un avocat": "coup_dur",
   "Comment obtenir mon certificat de salaire annuel ?": "impots_classes", "Frontalier : comment obtenir un certificat de salaire ?": "impots_classes", "Frontalier : puis-je ouvrir un compte bancaire au Luxembourg ?": "banque",
+  "Frontalier : dois-je payer l'assurance dépendance ?": "impots_classes",
   "Ai-je droit à la préretraite ?": "pension", "Comment partir en préretraite à 57 ans ?": "pension", "préretraite travail de nuit": "pension",
   "Frontalier : ai-je droit au congé parental ?": "conge_parental",
   "Frontalier : ai-je droit au chômage luxembourgeois ?": "chomage",
