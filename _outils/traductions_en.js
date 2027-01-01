@@ -509,11 +509,11 @@ module.exports = {
       "If you cannot afford a lawyer, legal aid (assistance judiciaire) can pay for one. When the case is against your spouse, their income is not counted."
     ],
     aRetenir: ["Immediate danger: 113.", "Helpline, day and night: 20 60 10 60.", "Support centre, day and night: Centre national pour victimes de violences, in Luxembourg City."],
-    faq: [["I am facing violence at home. Who can I call?", "In danger, the police on 113. To talk and get guidance, 20 60 10 60 answers day and night, for victims and the people around them. The national centre for victims of violence, in Luxembourg City, is also open day and night."],
+    faq: [["I am facing violence at home. Who can I call?", "In danger, the police on 113. To talk and get guidance, 20 60 10 60 answers day and night, for victims and the people around them. The national centre for victims of violence, in Luxembourg City, is also open day and night. A child or teenager can also call 116 111, without giving their name."],
       ["I was attacked in the street, what should I do?", "If you are in danger or hurt, call 113 for the police, 112 for an ambulance. See a doctor quickly and ask for a certificate describing your injuries. Keep damaged clothes, unwashed. File a complaint with the police: they must inform you of your rights and direct you to free help for victims. If the attacker stays unknown or cannot pay, the State may pay compensation for a serious injury. Apply to the Ministry of Justice within two years."],
       ["Someone is following or harassing me, by phone or online, what should I do?", "If you are scared right now, go into a place with other people and call 113. Harassing someone is against the law, also by messages or calls. Do not reply, and block the person, but first keep everything: messages, screenshots, dates and times of calls. File a complaint with the police: telling them what happened is enough to start. For the internet, the BEE SECURE line gives free, anonymous advice: 8002 1234. A child can call 116 111."]],
     sources: ["Police, harassment and stalking", "Guichet.lu, State compensation for victims", "Police, victims of violence", "Government, national centre for victims of violence, 4 May 2026", "Government, domestic violence: phone numbers, 2020", "Government, 2025 report on violence (PDF)", "Guichet.lu, legal aid"],
-    empreinte: "0f76019ec541"
+    empreinte: "1103735f3b1e"
   },
   probleme_travail: {
     fichier: "problem-at-work", titre: "A problem at work", seo: "Harassment, pregnancy, accident, Sunday work: your rights at work in Luxembourg", theme: "When things go wrong",

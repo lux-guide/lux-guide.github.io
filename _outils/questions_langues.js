@@ -8,6 +8,8 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "I want to die": "sante_pratique", "I do not want to live any more": "sante_pratique", "my father hits me": "violences", "my child is being beaten": "violences",
+    "my husband hits me": "violences", "I am scared of my husband": "violences", "I lost my keys": "papiers",
     "child sick at night": "sante_pratique", "is it safe to live in Luxembourg": "choisir_commune", "my luggage is lost": "reclamation",
     "wrong bank transfer": "banque", "leave school at 16": "ecole",
     "how much does a dental implant cost": "assurance_sante", "driving without a licence fine": "permis", "build my own house": "achat",
@@ -133,6 +135,8 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "não quero viver mais": "sante_pratique", "o meu pai bate-me": "violences",
+    "tenho medo do meu marido": "violences", "o meu marido bate-me": "violences",
     "perdi a minha mala no aeroporto": "reclamation", "perdi a receita do médico, o que fazer": "sante_pratique",
     "transferência para a conta errada": "banque",
     "herança do meu pai em Portugal": "deces", "o implante dentário é reembolsado": "assurance_sante",
@@ -258,6 +262,8 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "ich will sterben": "sante_pratique", "mein Vater schlägt mich": "violences",
+    "ich habe Angst vor meinem Mann": "violences", "mein Mann schlägt mich": "violences",
     "Koffer verloren am Flughafen": "reclamation", "mein Kind hat nachts Fieber": "sante_pratique",
     "falsche Überweisung zurückholen": "banque",
     "Haus bauen Genehmigung": "achat", "Zahnkrone Erstattung": "assurance_sante",
@@ -383,6 +389,8 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "non voglio più vivere": "sante_pratique", "mio padre mi picchia": "violences",
+    "ho paura di mio marito": "violences", "mio marito mi picchia": "violences",
     "ho perso la ricetta medica": "sante_pratique",
     "ho fatto un bonifico sbagliato, posso recuperare i soldi": "banque",
     "eredità di mio padre in Italia": "deces",
@@ -507,6 +515,8 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "no quiero vivir más": "sante_pratique", "mi padre me pega": "violences",
+    "tengo miedo de mi marido": "violences", "mi marido me pega": "violences",
     "me equivoqué en la declaración de impuestos": "declaration_impot",
     "dejar la escuela a los 16": "ecole",
     "conducir sin carnet multa": "permis",
