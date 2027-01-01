@@ -33,3 +33,7 @@ Tenu par : Lux guide (foyer), 1er janvier 2027.
 **Fait le 01-01-2027, relecture « travail et famille » (30 questions posées, la réponse ouverte contrôlée une à une)** : 27 ouvraient la bonne réponse. Deux tournures ajoutées : « Comment démissionner ? » et « Je suis enceinte, quand prévenir mon employeur ? » mènent aux réponses existantes (deux essais, vérifiés dans l'assistant).
 
 **Manque noté, sans réponse** : « Puis-je démissionner pendant un arrêt maladie ? » ouvre la période d'essai ; aucune source lue sur ce point.
+
+**Fait le 01-01-2027, contrôle « réponse ouverte, une à une » sur les 110 questions des séries précédentes** : douze tournures ajoutées vers des réponses qui existaient déjà (perte d'emploi, jours de congé par an, conjoint qui veut travailler, assurance habitation, internet à la maison, carte d'impôt, déclaration la première année, permis non européen, déclarer son départ, durée de la période d'essai, salaire non payé, frais de garde et impôts). Douze essais, chacun vérifié dans l'assistant.
+
+**Écarts laissés, faute de réponse existante ou de source lue** : « Comment trouver un logement sans CDI ? », « Comment toucher les allocations familiales ? » (la demande elle-même), « Comment fonctionne l'épargne-logement ? », « Quel est le taux de TVA ? », « Comment placer mon épargne ? », « Comment voter par correspondance ? » (texte de la fiche seulement).
