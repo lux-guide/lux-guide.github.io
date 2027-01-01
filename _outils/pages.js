@@ -402,7 +402,7 @@ function graphe(titre, desc, url, date, chemin) {
 var BRUTS = []; for (var bn = 3000; bn < 6000; bn += 250) BRUTS.push(bn); for (; bn <= 12000; bn += 500) BRUTS.push(bn);
 function loisSalaire() {
   return w.AVANTAGES.liste.filter(function (a) { return a.id === "cis"; })[0].sources.concat(KB.fiches.filter(function (f) { return f.id === "cout_vie"; })[0].sources).filter(function (s, i, l) {
-    return /legilux/.test(s.u) && !/tabac|soldes/.test(s.t) && l.map(function (x) { return x.u; }).indexOf(s.u) === i; });
+    return /legilux/.test(s.u) && !/tabac|soldes|consommation/.test(s.t) && l.map(function (x) { return x.u; }).indexOf(s.u) === i; });
 }
 // Ce qu'il reste d'un brut, en part : un petit chiffre gris à côté du net.
 function part(n, brut, l) { return ' <span class="part">' + Math.round(n / brut * 100) + (l === "en" ? "%" : "\u00a0%") + "</span>"; }

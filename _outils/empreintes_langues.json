@@ -172,7 +172,8 @@
    "Mon enfant va-t-il apprendre à lire en français ou en allemand ?": "87a5fc9541f2",
    "Mon enfant a une maladie, comment l'école peut-elle s'en occuper ?": "eed8888c5a24",
    "Mon enfant est handicapé ou autiste, dans quelle école ira-t-il ?": "475a54f4b04c",
-   "Puis-je faire l'école à la maison à mon enfant ?": "5cccccb8d52e"
+   "Puis-je faire l'école à la maison à mon enfant ?": "5cccccb8d52e",
+   "Mon enfant doit-il redoubler, et qui décide ?": "7b1266fb603d"
   },
   "impots_classes": {
    "corps": "3cd43f39e2fa",
@@ -468,7 +469,8 @@
    "Comment déclarer une femme de ménage ?": "5f1e00394d1c",
    "Quelle assurance vie choisir au Luxembourg ?": "1738bea1a48f",
    "Qu'est-ce qui se déduit des impôts ?": "2621f6b07d83",
-   "Mon trajet pour aller au travail réduit-il mes impôts ?": "d088c3e02fb8"
+   "Mon trajet pour aller au travail réduit-il mes impôts ?": "d088c3e02fb8",
+   "Un don à une association réduit-il mes impôts ?": "921ded52781a"
   },
   "achat": {
    "corps": "64be16e8e6a0",
@@ -821,7 +823,8 @@
    "Le salaire luxembourgeois compense-t-il le coût de la vie ?": "85aa4efa92c5",
    "Qu'est-ce que l'indexation des salaires ?": "b779f37c021a",
    "Quand sont les soldes en 2027 ?": "015d43b014e0",
-   "Quand aura lieu la prochaine indexation des salaires ?": "7405a197b3a1"
+   "Quand aura lieu la prochaine indexation des salaires ?": "7405a197b3a1",
+   "Comment résilier la salle de sport ou un autre abonnement ?": "88a64d183a9e"
   },
   "energie": {
    "corps": "d60bd856bebc",
@@ -1009,7 +1012,8 @@
    "Mon enfant va-t-il apprendre à lire en français ou en allemand ?": "87a5fc9541f2",
    "Mon enfant a une maladie, comment l'école peut-elle s'en occuper ?": "eed8888c5a24",
    "Mon enfant est handicapé ou autiste, dans quelle école ira-t-il ?": "475a54f4b04c",
-   "Puis-je faire l'école à la maison à mon enfant ?": "5cccccb8d52e"
+   "Puis-je faire l'école à la maison à mon enfant ?": "5cccccb8d52e",
+   "Mon enfant doit-il redoubler, et qui décide ?": "7b1266fb603d"
   },
   "impots_classes": {
    "corps": "3cd43f39e2fa",
@@ -1286,7 +1290,8 @@
    "Comment déclarer une femme de ménage ?": "5f1e00394d1c",
    "Quelle assurance vie choisir au Luxembourg ?": "1738bea1a48f",
    "Qu'est-ce qui se déduit des impôts ?": "2621f6b07d83",
-   "Mon trajet pour aller au travail réduit-il mes impôts ?": "d088c3e02fb8"
+   "Mon trajet pour aller au travail réduit-il mes impôts ?": "d088c3e02fb8",
+   "Un don à une association réduit-il mes impôts ?": "921ded52781a"
   },
   "achat": {
    "corps": "64be16e8e6a0",
@@ -1639,7 +1644,8 @@
    "Le salaire luxembourgeois compense-t-il le coût de la vie ?": "85aa4efa92c5",
    "Qu'est-ce que l'indexation des salaires ?": "b779f37c021a",
    "Quand sont les soldes en 2027 ?": "015d43b014e0",
-   "Quand aura lieu la prochaine indexation des salaires ?": "7405a197b3a1"
+   "Quand aura lieu la prochaine indexation des salaires ?": "7405a197b3a1",
+   "Comment résilier la salle de sport ou un autre abonnement ?": "88a64d183a9e"
   },
   "energie": {
    "corps": "d60bd856bebc",
@@ -1827,7 +1833,8 @@
    "Mon enfant va-t-il apprendre à lire en français ou en allemand ?": "87a5fc9541f2",
    "Mon enfant a une maladie, comment l'école peut-elle s'en occuper ?": "eed8888c5a24",
    "Mon enfant est handicapé ou autiste, dans quelle école ira-t-il ?": "475a54f4b04c",
-   "Puis-je faire l'école à la maison à mon enfant ?": "5cccccb8d52e"
+   "Puis-je faire l'école à la maison à mon enfant ?": "5cccccb8d52e",
+   "Mon enfant doit-il redoubler, et qui décide ?": "7b1266fb603d"
   },
   "impots_classes": {
    "corps": "3cd43f39e2fa",
@@ -2104,7 +2111,8 @@
    "Comment déclarer une femme de ménage ?": "5f1e00394d1c",
    "Quelle assurance vie choisir au Luxembourg ?": "1738bea1a48f",
    "Qu'est-ce qui se déduit des impôts ?": "2621f6b07d83",
-   "Mon trajet pour aller au travail réduit-il mes impôts ?": "d088c3e02fb8"
+   "Mon trajet pour aller au travail réduit-il mes impôts ?": "d088c3e02fb8",
+   "Un don à une association réduit-il mes impôts ?": "921ded52781a"
   },
   "achat": {
    "corps": "64be16e8e6a0",
@@ -2457,7 +2465,8 @@
    "Le salaire luxembourgeois compense-t-il le coût de la vie ?": "85aa4efa92c5",
    "Qu'est-ce que l'indexation des salaires ?": "b779f37c021a",
    "Quand sont les soldes en 2027 ?": "015d43b014e0",
-   "Quand aura lieu la prochaine indexation des salaires ?": "7405a197b3a1"
+   "Quand aura lieu la prochaine indexation des salaires ?": "7405a197b3a1",
+   "Comment résilier la salle de sport ou un autre abonnement ?": "88a64d183a9e"
   },
   "energie": {
    "corps": "d60bd856bebc",
@@ -2649,7 +2658,8 @@
    "Mon enfant va-t-il apprendre à lire en français ou en allemand ?": "87a5fc9541f2",
    "Mon enfant a une maladie, comment l'école peut-elle s'en occuper ?": "eed8888c5a24",
    "Mon enfant est handicapé ou autiste, dans quelle école ira-t-il ?": "475a54f4b04c",
-   "Puis-je faire l'école à la maison à mon enfant ?": "5cccccb8d52e"
+   "Puis-je faire l'école à la maison à mon enfant ?": "5cccccb8d52e",
+   "Mon enfant doit-il redoubler, et qui décide ?": "7b1266fb603d"
   },
   "impots_classes": {
    "corps": "3cd43f39e2fa",
@@ -2882,7 +2892,8 @@
    "Comment déclarer une femme de ménage ?": "5f1e00394d1c",
    "Quelle assurance vie choisir au Luxembourg ?": "1738bea1a48f",
    "Qu'est-ce qui se déduit des impôts ?": "2621f6b07d83",
-   "Mon trajet pour aller au travail réduit-il mes impôts ?": "d088c3e02fb8"
+   "Mon trajet pour aller au travail réduit-il mes impôts ?": "d088c3e02fb8",
+   "Un don à une association réduit-il mes impôts ?": "921ded52781a"
   },
   "coup_dur": {
    "corps": "09948adf1730",
@@ -3294,7 +3305,8 @@
    "Le salaire luxembourgeois compense-t-il le coût de la vie ?": "85aa4efa92c5",
    "Qu'est-ce que l'indexation des salaires ?": "b779f37c021a",
    "Quand sont les soldes en 2027 ?": "015d43b014e0",
-   "Quand aura lieu la prochaine indexation des salaires ?": "7405a197b3a1"
+   "Quand aura lieu la prochaine indexation des salaires ?": "7405a197b3a1",
+   "Comment résilier la salle de sport ou un autre abonnement ?": "88a64d183a9e"
   },
   "energie": {
    "corps": "d60bd856bebc",
