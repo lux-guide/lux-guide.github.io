@@ -1601,6 +1601,8 @@ var ATTENDU = {
   "virement envoyé au mauvais compte": "banque",
   "mon fils veut arrêter l'école à 16 ans": "ecole",
   "mon père me frappe": "violences",
+  "école en anglais": "ecole",
+  "combien coûte un studio à louer": "recherche_logement",
   "mon copain me tape": "violences",
   "mon enfant est battu par son père": "violences",
   "je ne veux plus vivre": "sante_pratique",

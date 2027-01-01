@@ -5,6 +5,10 @@
 "use strict";
 module.exports = {
   en: {
+    "My bike or my phone has been stolen, what do I do?": ["bike theft", "My bike was stolen"],
+    "Which school should I choose: state, European or private?": ["school for English speaking kids", "English school"],
+    "How much do tenants really pay?": ["how much is rent", "average rent", "how much rent can I afford"],
+    "Can you live in Luxembourg without a car?": ["do I need a car"],
     "I cannot find a crèche place, what can I do?": ["no crèche place", "daycare waiting list", "when to register baby for daycare"],
     "How many days of paternity leave are there in Luxembourg?": ["I am going to be a father"],
     "I do not earn much, what help can I get?": ["help for low income", "benefits for low income"],
@@ -31,7 +35,7 @@ module.exports = {
     "I am moving, how do I have my mail forwarded?": ["forward my post", "forward my mail"],
     "How much does it cost to send a letter or a parcel?": ["send parcel to Poland", "send a registered letter", "how much is a stamp", "how much is a stamp in Luxembourg", "price of a stamp"],
     "I missed the postman, how long does the post office keep my letter or parcel?": ["I missed a parcel delivery", "I missed a delivery", "I was not home when the parcel came"],
-    "The landlord will not return my deposit. What can I do?": ["my landlord kept my deposit"],
+    "The landlord will not return my deposit. What can I do?": ["how to get my deposit back", "my landlord kept my deposit"],
     "Are winter tyres compulsory?": ["do I need snow tires"],
     "How do I apply for the cost-of-living supplement?": ["help with the cost of living", "energy bonus 2027 Luxembourg"],
     "Can I homeschool my child?": ["homeschooling my kids in Luxembourg"],
@@ -252,10 +256,10 @@ module.exports = {
     "What do I do with old medicines?": ["what to do with expired medicine", "throw away medication"],
     "I hear a siren or my phone rings very loudly. What should I do?": ["why is there a siren", "emergency alert on my phone"],
     "Another country asks me for an apostille. Where do I get it?": ["I need an apostille"],
-    "My home has been sold. Do I have to leave?": ["my landlord wants to sell the flat, do I have to leave"],
+    "My home has been sold. Do I have to leave?": ["my landlord sold the apartment", "my landlord wants to sell the flat, do I have to leave"],
     "The landlord refuses to do repairs. What can I do?": ["there is mould in the bathroom", "mould damp in my flat"],
     "Where can I park near my home?": ["resident parking permit", "how do I get a resident parking permit"],
-    "The baby is here, what should I do first?": ["how do I register my newborn", "register a birth"],
+    "The baby is here, what should I do first?": ["how to register my baby", "how do I register my newborn", "register a birth"],
     "Is public transport really free?": ["do I need a ticket for the bus or tram"],
     "My licence comes from outside Europe. Is it valid?": ["can I drive with my American licence", "Do I need to change my foreign driving licence", "Do I need to change my driving licence from India, China or Brazil", "exchange licence India USA Brazil Morocco Turkey"],
     "Am I protected against dismissal if I am pregnant?": ["I have been fired while pregnant", "my boss dismissed me because I am pregnant"],
@@ -264,6 +268,8 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "Quero mudar de trabalho. Como me demito?": ["quero mudar de emprego"],
+    "Quanto pagam mesmo os inquilinos?": ["quanto custa uma renda", "renda média"],
     "Não encontro lugar na creche, o que fazer?": ["lista de espera creche"],
     "Recusaram-me a autorização de residência, o que posso fazer?": ["recusaram o meu título de residência"],
     "Quantos dias de licença de paternidade tenho?": ["vou ser pai"],
@@ -499,6 +505,8 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche", "quanto custa a creche"]
   },
   de: {
+    "Wie viel zahlen Mieter wirklich?": ["wie hoch ist die Miete", "Durchschnittsmiete"],
+    "Kann man in Luxemburg ohne Auto leben?": ["brauche ich ein Auto"],
     "Ich finde keinen Krippenplatz: Was tun?": ["Krippe Warteliste", "Kita Platz finden"],
     "Wie viele Tage Vaterschaftsurlaub gibt es?": ["ich werde Vater"],
     "Ich verdiene wenig: Welche Hilfen bekomme ich?": ["Hilfe bei niedrigem Einkommen"],
@@ -754,6 +762,7 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["Kita Kosten", "was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Quanto pagano davvero gli inquilini?": ["quanto costa un affitto", "affitto medio"],
     "Non trovo posto all'asilo nido, che cosa faccio?": ["lista d'attesa asilo nido"],
     "Quanti giorni di congedo di paternità ho?": ["sto per diventare papà"],
     "Guadagno poco, a quali aiuti ho diritto?": ["aiuti per chi guadagna poco"],
@@ -992,6 +1001,8 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido", "quanto costa l'asilo nido"]
   },
   es: {
+    "Me han robado la bicicleta o el móvil: ¿qué hago?": ["me robaron la bici"],
+    "¿Cuánto pagan de verdad los inquilinos?": ["cuánto cuesta un alquiler", "alquiler medio"],
     "No encuentro plaza en la guardería, ¿qué hago?": ["lista de espera guardería"],
     "Me han denegado el permiso de residencia, ¿qué puedo hacer?": ["me denegaron la residencia"],
     "¿Cuántos días de permiso de paternidad tengo?": ["voy a ser padre"],
@@ -1225,7 +1236,7 @@ module.exports = {
     "La empresa no me paga el salario. ¿Qué hago?": ["no me han pagado el sueldo", "No he recibido mi sueldo", "Mi sueldo llega tarde", "mi jefe no me ha pagado el sueldo", "no he cobrado este mes", "me deben el sueldo"],
     "El propietario no me devuelve la fianza. ¿Qué hago?": ["cómo recupero la fianza"],
     "¿Cómo traer a mis padres a Luxemburgo?": ["traer a mi madre a vivir conmigo"],
-    "Me han despedido. ¿Qué hago primero?": ["cómo me apunto al paro", "inscribirme en el paro", "he perdido el trabajo"],
+    "Me han despedido. ¿Qué hago primero?": ["me han despedido", "cómo me apunto al paro", "inscribirme en el paro", "he perdido el trabajo"],
     "¿Cuánto paga el Estado por la guardería?": ["cuánto cuesta la guardería", "cuánto cuesta la guardería"]
   }
 };

@@ -1320,7 +1320,7 @@ function pageQuestions() {
   function nb(x) { return String(x).replace(/\B(?=(\d{3})+$)/g, "\u202f"); }
   h.push('<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> Questions</nav>\n<h1>' + titre + '</h1>\n' +
     '<p class="chapo">' + n + " questions que l'on se pose avant de venir, ou une fois sur place. Chaque réponse tient en quelques lignes et mène à la fiche, avec ses sources officielles.</p>\n" +
-    '<p><a class="btn" href="../#faq">Poser une autre question</a></p>\n<div class="detail-corps">\n<div class="detail-texte qu-page">\n');
+    '<p><a class="btn" href="../#faq">Chercher une autre question</a></p>\n<div class="detail-corps">\n<div class="detail-texte qu-page">\n');
   h.push('<section id="chiffres"><h2>Ce que les gens demandent le plus</h2>\n<p>Sur les forums Luxembourg d\'Expat.com, près d\'un sujet sur deux parle de travail, de visa ou de métiers de la santé.</p>\n' +
     '<table class="st st-q"><caption><span class="st-cle st-cle-b"></span>Nombre de sujets sur ce thème, parmi ' + total + ' sujets classés</caption><thead><tr><th scope="col">Thème</th><th scope="col" class="st-v">Sujets, part du total</th><th scope="col" class="st-n">Vues</th></tr></thead><tbody>\n' +
     Q.THEMES.map(function (t) {
