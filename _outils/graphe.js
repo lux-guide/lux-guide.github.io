@@ -56,7 +56,7 @@ var LETTRES = {
   "conge-bail": "demenager bail", "depart-accord": "demenager bail probleme_logement", "quitter-colocation": "demenager bail", garantie: "bail demenager probleme_logement",
   "hausse-loyer": "bail probleme_logement", "contester-loyer": "bail probleme_logement", "salaire-impaye": "contrat_travail probleme_travail coup_dur", demission: "contrat_travail emploi",
   "motifs-licenciement": "chomage probleme_travail contrat_travail", "certificat-travail": "chomage contrat_travail", "conge-parental": "conge_parental",
-  "contester-facture": "reclamation telecom energie", "resilier-assurance": "assurance_auto assurance_habitation"
+  "contester-facture": "reclamation telecom energie", "resilier-assurance": "assurance_auto assurance_habitation", "resilier-abonnement": "cout_vie reclamation"
 };
 // Un délai (app/echeances.js) porte sa fiche ; ici, les autres fiches où il compte.
 var DELAIS = { conge: "demenager", garantie: "demenager", resilier: "assurance_auto", chomage: "emploi", declarer: "conge_parental", voiture: "arrivee" };

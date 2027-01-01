@@ -49,3 +49,5 @@ exports.versements = function (l, esc, lien) {
     X.col.map(function (c, i) { return "<th" + (i ? ' class="num"' : "") + ">" + (i ? '<a href="' + lien(FICHES[i - 1]) + '">' + esc(c) + "</a>" : esc(c)) + "</th>"; }).join("") + "</tr></thead><tbody>\n" + lignes + "\n</tbody></table></div>\n<ul>" +
     X.notes.map(function (n) { return "<li>" + esc(n) + "</li>"; }).join("") + '</ul>\n<p class="hint">' + esc(X.src) + " " + SOURCES.map(function (s) { return '<a href="' + s[1] + '" target="_blank" rel="noopener"' + (l === "fr" ? "" : ' hreflang="fr"') + ">" + esc(s[0]) + "</a>"; }).join(", ") + ".</p></section>\n<script>" + script + "</script>\n";
 };
+// Le lien vers ce tableau, en haut de la page : il est loin sous le formulaire.
+exports.saut = function (l, esc) { return '<p class="ec-saut"><a href="#versements">' + esc(L[l].h) + "</a></p>\n"; };

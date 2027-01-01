@@ -1701,7 +1701,8 @@
       contrat_travail: [["demission", "Démissionner"], ["motifs-licenciement", "Demander les motifs d'un licenciement"], ["certificat-travail", "Demander un certificat de travail"]],
       conge_parental: [["conge-parental", "Demander un congé parental"]],
       reclamation: [["contester-facture", "Contester une facture"]],
-      assurance_auto: [["resilier-assurance", "Résilier une assurance"]]
+      assurance_auto: [["resilier-assurance", "Résilier une assurance"]],
+      cout_vie: [["resilier-abonnement", "Résilier un abonnement"]]
     }[f.id];
     if (lettres) {
       var bl = el("div", "bloc");

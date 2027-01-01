@@ -28,7 +28,8 @@
     parental: { t: "Guichet.lu, congé parental (page lue le 27 décembre 2026)", u: G + "travail/conges-jours-feries/situation-personnelle/conge-parental.html" },
     ilr: { t: "ILR, service de médiation (page lue le 27 décembre 2026)", u: "https://www.ilr.lu/mediation/" },
     caa: { t: "Commissariat aux assurances, résolution des litiges (page lue le 27 décembre 2026)", u: "https://www.caa.lu/fr/consommateurs/resolution-extrajudiciaire-des-litiges" },
-    assurance: { t: "Loi modifiée du 27 juillet 1997 sur le contrat d'assurance, articles 38 et 39 (texte lu le 27 décembre 2026)", u: "https://www.caa.lu/uploads/documents/files/Loi_ContratAssurance_1997-07-27_coord_2025-11-25.pdf" }
+    assurance: { t: "Loi modifiée du 27 juillet 1997 sur le contrat d'assurance, articles 38 et 39 (texte lu le 27 décembre 2026)", u: "https://www.caa.lu/uploads/documents/files/Loi_ContratAssurance_1997-07-27_coord_2025-11-25.pdf" },
+    conso: { t: "Code de la consommation, article L. 211-3 (texte lu le 1er janvier 2027)", u: "https://legilux.public.lu/eli/etat/leg/code/consommation/20251125" }
   };
 
   // ---------- Dates ----------
@@ -283,7 +284,23 @@
           "Merci de me confirmer par écrit la date de fin du contrat, et de m'envoyer mon relevé de sinistres s'il s'agit d'une assurance automobile."];
       },
       regles: ["Le contrat se résilie chaque année, trente jours avant l'échéance de la prime.", "Pour une voiture, signez le nouveau contrat avant de quitter l'ancien : l'assurance est obligatoire.", "Une assurance vie ou maladie suit d'autres règles."],
-      envoi: "En recommandé, ou remise contre récépissé.", sources: [S.assurance], fiche: ["assurance_auto", "Assurer sa voiture"] }
+      envoi: "En recommandé, ou remise contre récépissé.", sources: [S.assurance], fiche: ["assurance_auto", "Assurer sa voiture"] },
+
+    { id: "resilier-abonnement", groupe: "Quotidien", titre: "Résilier un abonnement", court: "Salle de sport, magazine, service en ligne",
+      a: "Le club ou l'entreprise", quand: "Vous ne voulez pas que l'abonnement continue après la période en cours.",
+      champs: [["service", "Abonnement concerné", "texte"], ["numero", "Numéro de membre ou de contrat", "texte"], ["fin", "Fin de la période en cours", "date"], ["preavis", "Préavis écrit dans le contrat", "choix", [["1", "1 mois"], ["2", "2 mois"], ["3", "3 mois"]]]],
+      delai: function (g, auj) {
+        var e = lire(g("fin")); if (!e) return null; var l = mois(e, -g("preavis"));
+        return l < auj ? { k: "tard", p: [l], alerte: true, t: "Le préavis est dépassé depuis le " + dit(l) + " : l'abonnement peut repartir, mais pas pour plus d'un an." } : { k: "ok", p: [l], t: "À envoyer pour que la lettre arrive avant le " + dit(l) + "." };
+      },
+      objet: function (g) { return "Résiliation de mon abonnement" + (g("numero") ? " n° " + g("numero") : ""); },
+      corps: function (v) {
+        return ["Je résilie mon abonnement " + v("service") + ", numéro " + v("numero") + ", pour la fin de la période en cours, le " + v("fin") + ".",
+          "Je vous demande de ne pas le renouveler et de ne plus rien prélever pour la période qui suit cette date.",
+          "Merci de me confirmer par écrit la date de fin de l'abonnement."];
+      },
+      regles: ["Le contrat dit jusqu'à quand vous êtes engagé et combien de temps avant il faut prévenir.", "Une clause qui renouvelle le contrat pour plus d'un an est abusive : elle ne compte pas.", "Pour internet ou le téléphone, d'autres règles s'appliquent."],
+      envoi: "En recommandé avec avis de réception, sauf si le contrat prévoit plus simple.", sources: [S.conso], fiche: ["cout_vie", "Salaire, coût de la vie et indexation"] }
   ];
 
   function preavis(g) {

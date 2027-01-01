@@ -809,7 +809,7 @@ LANGUES.forEach(function (l) { if (lire("app/mesure.js").indexOf(TRAD[l].violenc
 
 // ---------- Les lettres ----------
 // Une icône par lettre, dans la couleur de sa famille : on la reconnaît avant de lire.
-var LETTRES_ICONES = { "conge-bail": "cle", "depart-accord": "contrat", "quitter-colocation": "carton", garantie: "euro", "hausse-loyer": "hausse", "contester-loyer": "balance", "salaire-impaye": "portefeuille",
+var LETTRES_ICONES = { "resilier-abonnement": "calendrier", "conge-bail": "cle", "depart-accord": "contrat", "quitter-colocation": "carton", garantie: "euro", "hausse-loyer": "hausse", "contester-loyer": "balance", "salaire-impaye": "portefeuille",
   demission: "sortie", "motifs-licenciement": "question", "certificat-travail": "dossier", "conge-parental": "bebe", "contester-facture": "eclair", "resilier-assurance": "parapluie" };
 function choixLettre(x, t, c) {
   var th = { Logement: "logement", Travail: "travail", Quotidien: "vivre" }[x.groupe];
@@ -829,7 +829,7 @@ function pageLettres() {
     h.push('<section class="lt" id="' + l.id + '"><h2 tabindex="-1">' + esc(l.titre) + "</h2><p>" + esc(l.quand) + '</p>\n<div class="lt-grille"><div class="lt-form"></div>\n<article class="lt-papier" aria-label="La lettre">' + L.papier(l, {}) + '</article>\n<div class="lt-regles"><h3>À savoir</h3><ul>' +
       l.regles.map(function (r) { return "<li>" + esc(r) + "</li>"; }).join("") + "</ul><h3>Comment l'envoyer</h3><p>" + esc(l.envoi) + '</p><p class="lt-sources">' + l.sources.map(function (s) { return lien(s.u, s.t); }).join("\n") + '<a href="../fiches/' + l.fiche[0].replace(/_/g, "-") + '.html">La fiche : ' + esc(l.fiche[1]) + "</a></p></div></div></section>\n");
   });
-  h.push('</div>\n<p class="hint" style="margin-top:34px">Ce sont des modèles, pas un conseil juridique. En cas de litige, relisez votre contrat et demandez conseil avant d\'envoyer.</p>\n</main>\n<script src="../app/lettres.js?v=4"></script>\n');
+  h.push('</div>\n<p class="hint" style="margin-top:34px">Ce sont des modèles, pas un conseil juridique. En cas de litige, relisez votre contrat et demandez conseil avant d\'envoyer.</p>\n</main>\n<script src="../app/lettres.js?v=5"></script>\n');
   var corps = h.join("");
   return { fichier: "lettres/index.html", corps: corps, rendre: function () {
     return tete({ titre: "Lettres types au Luxembourg : bail, garantie, démission", desc: desc, url: SITE + "lettres/", type: "website", css: "lettres.css?v=2", langues: versionsOutil("lettres"), ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Lettres", "lettres/"]])] } }) + corps + PIED;
@@ -859,7 +859,7 @@ function lettresTrad(l) {
   var mots = { ui: {}, l: {} };
   ["qui", "nom", "adresse", "ville", "dest", "destAdresse", "copier", "imprimer", "word", "garde", "copiee", "telecharge", "echec", "reste", "logement", "envoi"].forEach(function (k) { mots.ui[k] = U[k]; });
   L.liste.forEach(function (x) { var t = X.l[x.id]; mots.l[x.id] = { a: t.a, ch: t.ch, dl: t.dl }; });
-  h.push('</div>\n<p class="hint" style="margin-top:34px">' + U.avis + '</p>\n</main>\n<script type="application/json" id="lettres-l">' + JSON.stringify(mots).replace(/</g, "\\u003c") + '</script>\n<script src="../app/lettres.js?v=4"></script>\n');
+  h.push('</div>\n<p class="hint" style="margin-top:34px">' + U.avis + '</p>\n</main>\n<script type="application/json" id="lettres-l">' + JSON.stringify(mots).replace(/</g, "\\u003c") + '</script>\n<script src="../app/lettres.js?v=5"></script>\n');
   return pageOutil(l, "lettres", U.titre, U.desc, h.join(""), "../lettres/lettres.css?v=2");
 }
 
@@ -916,7 +916,7 @@ var VERSEMENTS = require("./versements.js");
 function pageEcheances() {
   var E = w.ECHEANCES, titre = "Mes échéances", h = [];
   var desc = "Arrivée, bail, naissance, permis, voiture, emploi : donnez vos dates, la page calcule les délais à ne pas manquer au Luxembourg et les met dans votre agenda.";
-  h.push('<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> Mes échéances</nav>\n<h1>' + titre + '</h1>\n<p class="chapo">Donnez les dates qui vous concernent : la page calcule ce qu\'il faut faire, et jusqu\'à quand.</p>\n' +
+  h.push('<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> Mes échéances</nav>\n<h1>' + titre + '</h1>\n<p class="chapo">Donnez les dates qui vous concernent : la page calcule ce qu\'il faut faire, et jusqu\'à quand.</p>\n' + VERSEMENTS.saut("fr", esc) +
     '<div id="ec" hidden><form aria-label="Vos dates"></form><div class="ec-barre" role="status" hidden><b></b><button type="button">Voir la liste</button></div><section class="ec-res" aria-label="Vos échéances"></section></div>\n' + VERSEMENTS.versements("fr", esc, function (id) { return "../fiches/" + page(ficheDe(id)); }) + '<div class="ec-regles"><h2>Tous les délais</h2>');
   E.evenements.concat([["", "Pour tous"]]).forEach(function (e) {
     h.push("<h3>" + esc(e[1]) + "</h3><ul>" + E.regles.filter(function (r) { return r.e === e[0]; }).map(function (r) {
@@ -938,7 +938,7 @@ function echeancesTrad(l) {
     var m = X.ev[e[0]], o = e[2] || [];
     if (!m || m.length !== o.length + 1 || o.some(function (x, i) { return x[2] && m[i + 1].length !== x[2].length + 1; })) throw new Error(l + "/echeances : questions de " + e[0]);
   });
-  h.push(debutOutil(l, U.h1, "../echeances/") + '<p class="chapo">' + U.chapo + '</p>\n<div id="ec" hidden><form aria-label="' + esc(U.vos) + '"></form><div class="ec-barre" role="status" hidden><b></b><button type="button">' + U.voir + '</button></div><section class="ec-res" aria-label="' + esc(U.vosEch) + '"></section></div>\n' + VERSEMENTS.versements(l, esc, function (id) { return TRAD[l][id].fichier + ".html"; }) + '<div class="ec-regles"><h2>' + U.tous + "</h2>");
+  h.push(debutOutil(l, U.h1, "../echeances/") + '<p class="chapo">' + U.chapo + '</p>\n' + VERSEMENTS.saut(l, esc) + '<div id="ec" hidden><form aria-label="' + esc(U.vos) + '"></form><div class="ec-barre" role="status" hidden><b></b><button type="button">' + U.voir + '</button></div><section class="ec-res" aria-label="' + esc(U.vosEch) + '"></section></div>\n' + VERSEMENTS.versements(l, esc, function (id) { return TRAD[l][id].fichier + ".html"; }) + '<div class="ec-regles"><h2>' + U.tous + "</h2>");
   E.evenements.map(function (e) { return e[0]; }).concat("").forEach(function (e) {
     h.push("<h3>" + esc(e ? X.ev[e][0] : U.pour) + "</h3><ul>" + E.regles.filter(function (r) { return r.e === e; }).map(function (r) {
       var m = X.r[r.id], f = TRAD[l][r.f[0]];

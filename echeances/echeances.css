@@ -1,3 +1,6 @@
+.ec-saut { margin: 14px 0 0; }
+.ec-saut a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border: 1px solid var(--border-fort); border-radius: 99px; color: var(--accent); font-size: 15px; font-weight: 600; text-decoration: none; }
+.ec-saut a:hover { border-color: var(--accent); background: var(--accent-soft); }
 #ec { display: grid; gap: 30px clamp(30px, 5vw, 70px); margin: 26px 0 0; }
 #ec[hidden], .ec-opt[hidden], .ec-barre[hidden] { display: none; }
 #ec > * { min-width: 0; }
