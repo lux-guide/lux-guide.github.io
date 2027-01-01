@@ -77,3 +77,5 @@ Tenu par : Lux guide (foyer), 1er janvier 2027.
 **Fait le 01-01-2027** : « Existe-t-il une aide financière pour un élève du lycée ? » sur la fiche École, en six langues, d'après la page Guichet.lu (mise à jour le 05-08-2024) : subvention pour ménages à faible revenu du CePAS, conditions, formulaire au SePAS, demande au plus tard le 31 octobre, versement en avril. Deux essais en français, un par autre langue. Une tournure anglaise ajoutée à `_outils/autres_mots.js` (« my son has to repeat the year »), qui devenait incertaine.
 
 **Pas vérifié** : la page date de 2024 ; le montant et le seuil de revenu (document « indice social » non lu) ne sont pas donnés, la réponse le dit.
+
+**Fait le 01-01-2027** : deux tournures de parent mènent à la bonne réponse (« Mon fils de 15 ans veut faire un apprentissage », « Mon ado ne veut plus aller au lycée »), sans contenu nouveau. La page Guichet.lu tentée pour l'apprentissage initial répond 404 : rien ajouté au texte.

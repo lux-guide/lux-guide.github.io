@@ -174,6 +174,8 @@ window.CHAT = (function () {
     [/^.{0,15}rendre (l |mon |un )?(appartement|logement|maison).{0,10}(nettoyer|menage|propre).{0,10}$/, "dois je repeindre l appartement avant de partir"],
     [/^.{0,25}touch\w*( je)? (ma |la |une )?(retraite|pension).{0,70}(france|belgique|allemagne|pays).{0,30}$/, "j ai travaille dans plusieurs pays qui paie ma pension"],
     [/^.{0,6}arrive.{0,25}par quoi.{0,20}commenc.{0,6}$/, "dans quel ordre faire les demarches en arrivant"],
+    [/^.{0,10}(fils|fille|enfant|ado|adolescente?).{0,25}(veut|voudrait|souhaite|aimerait) (faire|commencer|suivre) un apprentissage.{0,25}$/, "comment faire un apprentissage au luxembourg"],
+    [/^.{0,10}(fils|fille|enfant|ado|adolescente?).{0,12}ne veut plus (aller|retourner) (a l ecole|au lycee|en cours).{0,15}$/, "mon ado peut il quitter l ecole a 16 ans"],
     [/^.{0,25}\b(m abonner|abonnement|souscrire|ouvrir|avoir|mettre)\b.{0,25}\b(electricite|courant|compteur( electrique)?|contrat d electricite)\b.{0,30}$/, "que faire avec le compteur d electricite quand on demenage"],
     [/^.{0,25}\b(frontaliere?|non resident|non residente)\b.{0,30}\b(declaration d impots?|modele 100|declarer mes revenus au luxembourg)\b(?!.{0,15}\ben france\b).{0,25}$/, "frontalier ou non resident la declaration d impot au luxembourg est elle obligatoire"],
     [/^.{0,6}comment (faire|remplir|envoyer) (ma|la|une|sa) declaration d impots?.{0,12}$/, "comment remplir et envoyer ma declaration d impot"],

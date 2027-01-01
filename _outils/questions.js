@@ -1560,6 +1560,7 @@ var ATTENDU = {
   "Comment m'abonner à l'électricité ?": "energie", "Comment avoir l'électricité dans mon nouveau logement ?": "energie",
   "Qu'est-ce que l'éducation précoce ?": "ecole", "Comment contacter l'instituteur ?": "ecole", "Quels sont les cycles de l'école fondamentale ?": "ecole",
   "Comment obtenir une bourse pour le lycée ?": "ecole", "Existe-t-il une aide pour payer le matériel scolaire au lycée ?": "ecole",
+  "Mon fils de 15 ans veut faire un apprentissage, comment faire ?": "etudes", "Mon ado ne veut plus aller au lycée, que faire ?": "ecole",
   "Ai-je droit à la préretraite ?": "pension", "Comment partir en préretraite à 57 ans ?": "pension", "préretraite travail de nuit": "pension",
   "Frontalier : ai-je droit au congé parental ?": "conge_parental",
   "Frontalier : ai-je droit au chômage luxembourgeois ?": "chomage",
