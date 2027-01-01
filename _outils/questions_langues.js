@@ -274,6 +274,8 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "meine Mutter aus Serbien einladen": "titre_sejour", "unbefristeter Aufenthalt nach 5 Jahren": "titre_sejour",
+    "brauche ich ein Visum für Luxemburg": "titre_sejour", "ich habe einen deutschen Aufenthaltstitel und will in Luxemburg arbeiten": "titre_sejour", "Blaue Karte Luxemburg": "titre_sejour", "meine Frau aus der Türkei nachholen": "titre_sejour|couple", "Aufenthaltstitel verlängern": "titre_sejour",
     "laute Nachbarn": "probleme_logement", "ich ziehe um was muss ich tun": "demenager",
     "Fußballverein für mein Kind": "sorties", "arbeiten mit 16 Jahren": "etudes",
     "Nebenkosten zu hoch": "bail", "Firmenwagen Steuer": "contrat_travail",
@@ -407,6 +409,8 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "invitare mia madre dall Albania": "titre_sejour", "soggiorno permanente dopo 5 anni": "titre_sejour",
+    "ho un permesso di soggiorno italiano, posso lavorare in Lussemburgo": "titre_sejour", "mi serve il visto per il Lussemburgo": "titre_sejour", "che cosa è la carta blu europea": "titre_sejour", "rinnovare il permesso di soggiorno": "titre_sejour", "far venire mia moglie dal Marocco": "titre_sejour|couple",
     "devo traslocare cosa fare": "demenager",
     "iscrivere mio figlio a calcio": "sorties", "lavorare a 16 anni": "etudes",
     "muffa in camera": "probleme_logement",

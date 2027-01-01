@@ -1366,12 +1366,16 @@
     "fr": "Venir d'un pays hors de l'Union",
     "en": "Coming from outside the EU",
     "pt": "Vir de um país fora da União Europeia",
+    "de": "Aus einem Land außerhalb der EU kommen",
+    "it": "Venire da un Paese fuori dall'Unione europea",
     "es": "Venir de un país de fuera de la Unión Europea"
    },
    "page": {
     "fr": "https://lux-guide.github.io/fiches/titre-sejour.html",
     "en": "https://lux-guide.github.io/en/residence-permit.html",
     "pt": "https://lux-guide.github.io/pt/autorizacao-de-residencia.html",
+    "de": "https://lux-guide.github.io/de/aufenthaltstitel.html",
+    "it": "https://lux-guide.github.io/it/permesso-di-soggiorno.html",
     "es": "https://lux-guide.github.io/es/permiso-de-residencia.html"
    },
    "organismes": [

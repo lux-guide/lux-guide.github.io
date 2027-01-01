@@ -1807,6 +1807,26 @@
    "Y a-t-il encore une prime pour acheter une voiture électrique ?": "f6a3f8832113",
    "Que faire avec le compteur d'électricité quand on déménage ?": "98bad577572a",
    "Une panne de courant, qui appeler ?": "4a4b848c3f6b"
+  },
+  "titre_sejour": {
+   "corps": "a9d4ecab39a8",
+   "Venu avec un visa de touriste, puis-je chercher du travail et rester ?": "61773d29e989",
+   "Avec un titre de séjour d'un autre pays de l'Union, puis-je travailler au Luxembourg ?": "15db8f561192",
+   "Mon partenaire n'est pas européen et nous ne sommes pas mariés, peut-il venir ?": "01e775711ea8",
+   "Mon conjoint peut-il travailler avec un titre de séjour « membre de famille » ?": "f85b90e2430a",
+   "Comment inviter un proche qui a besoin d'un visa ?": "e21ca3481596",
+   "Comment faire venir ma famille au Luxembourg ?": "dc97c61a02f0",
+   "Mon visa est refusé, comment faire un recours ?": "04a931a0608a",
+   "Je ne suis pas européen, comment obtenir un titre de séjour ?": "65d94bdc03d4",
+   "Combien de temps faut-il pour obtenir un titre de séjour ?": "5747ec8dbb76",
+   "Quand renouveler mon titre de séjour ?": "7cf45626e909",
+   "Puis-je changer d'employeur avec un titre de séjour ?": "327f6ca10b5f",
+   "Qu'est-ce que la carte bleue européenne ?": "6d01e3d39398",
+   "Peut-on immigrer au Luxembourg sans contrat de travail ?": "3d7c72babda4",
+   "Quels examens médicaux pour obtenir mon titre de séjour ?": "0b1d3465943c",
+   "Je viens d'Ukraine, comment être protégé au Luxembourg ?": "664360fc4dfb",
+   "Après cinq ans ici, comment obtenir un titre de séjour de longue durée ?": "24e6e42ce4b4",
+   "On me refuse mon titre de séjour, que puis-je faire ?": "7e957b8d1682"
   }
  },
  "it": {
@@ -2702,6 +2722,26 @@
    "Y a-t-il encore une prime pour acheter une voiture électrique ?": "f6a3f8832113",
    "Que faire avec le compteur d'électricité quand on déménage ?": "98bad577572a",
    "Une panne de courant, qui appeler ?": "4a4b848c3f6b"
+  },
+  "titre_sejour": {
+   "corps": "a9d4ecab39a8",
+   "Venu avec un visa de touriste, puis-je chercher du travail et rester ?": "61773d29e989",
+   "Avec un titre de séjour d'un autre pays de l'Union, puis-je travailler au Luxembourg ?": "15db8f561192",
+   "Mon partenaire n'est pas européen et nous ne sommes pas mariés, peut-il venir ?": "01e775711ea8",
+   "Mon conjoint peut-il travailler avec un titre de séjour « membre de famille » ?": "f85b90e2430a",
+   "Comment inviter un proche qui a besoin d'un visa ?": "e21ca3481596",
+   "Comment faire venir ma famille au Luxembourg ?": "dc97c61a02f0",
+   "Mon visa est refusé, comment faire un recours ?": "04a931a0608a",
+   "Je ne suis pas européen, comment obtenir un titre de séjour ?": "65d94bdc03d4",
+   "Combien de temps faut-il pour obtenir un titre de séjour ?": "5747ec8dbb76",
+   "Quand renouveler mon titre de séjour ?": "7cf45626e909",
+   "Puis-je changer d'employeur avec un titre de séjour ?": "327f6ca10b5f",
+   "Qu'est-ce que la carte bleue européenne ?": "6d01e3d39398",
+   "Peut-on immigrer au Luxembourg sans contrat de travail ?": "3d7c72babda4",
+   "Quels examens médicaux pour obtenir mon titre de séjour ?": "0b1d3465943c",
+   "Je viens d'Ukraine, comment être protégé au Luxembourg ?": "664360fc4dfb",
+   "Après cinq ans ici, comment obtenir un titre de séjour de longue durée ?": "24e6e42ce4b4",
+   "On me refuse mon titre de séjour, que puis-je faire ?": "7e957b8d1682"
   }
  },
  "es": {

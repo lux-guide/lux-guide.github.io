@@ -520,6 +520,13 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche", "quanto custa a creche"]
   },
   de: {
+    "Ich lebe seit fünf Jahren hier: Wie bekomme ich den langfristigen Aufenthalt?": ["unbefristeter Aufenthalt nach 5 Jahren", "Daueraufenthalt"],
+    "Mein Partner kommt nicht aus der EU und wir sind nicht verheiratet: Kann er kommen?": ["meine Freundin kommt aus Brasilien"],
+    "Wie lade ich einen Angehörigen ein, der ein Visum braucht?": ["Mutter aus Serbien einladen", "Einladung für Visum"],
+    "Wann muss ich meinen Aufenthaltstitel verlängern?": ["mein Aufenthaltstitel läuft ab"],
+    "Ich habe einen deutschen Aufenthaltstitel: Darf ich in Luxemburg arbeiten?": ["ich bin Türke und lebe in Trier, darf ich in Luxemburg arbeiten", "Niederlassungserlaubnis aus Deutschland in Luxemburg arbeiten"],
+    "Ich komme nicht aus der EU: Wie bekomme ich einen Aufenthaltstitel?": ["Visum für Luxemburg beantragen", "Arbeitserlaubnis beantragen"],
+    "Wie hole ich meine Familie nach Luxemburg?": ["meine Frau aus der Türkei nachholen", "meinen Mann nach Luxemburg holen", "Familiennachzug"],
     "Mein Arbeitgeber gibt mir kein Arbeitszeugnis. Was tun?": ["keine Lohnabrechnung bekommen"],
     "Wie hole ich meine Eltern nach Luxemburg?": ["meine Mutter nachholen"],
     "Ich bin schwanger und habe einen befristeten Vertrag. Was passiert?": ["schwanger in der Probezeit"],
@@ -740,7 +747,7 @@ module.exports = {
     "Ich wurde ohne Begründung entlassen. Ist das erlaubt?": ["Ich wurde ohne Grund entlassen"],
     "Mein Nachbar macht nachts Lärm. Was tun?": ["laute Nachbarn", "der Hund des Nachbarn bellt", "Mein Nachbar ist zu laut"],
     "Kann ich in Luxemburg arbeiten und in Frankreich, Belgien oder Deutschland wohnen?": ["Ich wohne in Deutschland und arbeite in Luxemburg"],
-    "Wie finde ich einen Arzt oder Kinderarzt?": ["Arzt der Deutsch spricht", "Hausarzt finden", "Ich brauche einen Arzt"],
+    "Wie finde ich einen Arzt oder Kinderarzt?": ["Termin beim Arzt", "Arzt der Deutsch spricht", "Hausarzt finden", "Ich brauche einen Arzt"],
     "Welche Notrufnummer soll ich wählen?": ["Krankenwagen oder Feuerwehr rufen"],
     "Ich möchte kündigen. Welche Frist gilt?": ["Ich will meinen Job kündigen", "Ich will kündigen"],
     "Wie schnell muss ich mich bei der Gemeinde anmelden?": ["Wo melde ich mich in der Gemeinde an"],
@@ -785,6 +792,14 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["Kita Kosten", "was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Sono qui da cinque anni: come ottengo il permesso di lungo periodo?": ["soggiorno permanente dopo 5 anni"],
+    "Il mio partner non è europeo e non siamo sposati: può venire?": ["la mia ragazza è brasiliana"],
+    "Come invito un parente che ha bisogno del visto?": ["invitare mia madre dall'Albania", "lettera di invito per il visto"],
+    "Il mio visto è stato rifiutato: come faccio ricorso?": ["il mio visto è stato respinto"],
+    "Quando rinnovo il mio permesso di soggiorno?": ["il mio permesso di soggiorno scade"],
+    "Ho un permesso di soggiorno italiano: posso lavorare in Lussemburgo?": ["sono albanese e vivo in Italia, posso lavorare in Lussemburgo", "ho la carta di soggiorno italiana e voglio lavorare in Lussemburgo"],
+    "Non sono europeo: come ottengo un permesso di soggiorno?": ["visto per il Lussemburgo", "permesso di lavoro per extracomunitari"],
+    "Come far venire la mia famiglia in Lussemburgo?": ["far venire mia moglie dal Marocco", "ricongiungimento familiare"],
     "Quanto riceverò?": ["quanto sarà la mia pensione"],
     "Sono incinta e ho un contratto a termine, cosa succede?": ["incinta in periodo di prova"],
     "Dove può fare sport mio figlio, e che cosa chiede il club?": ["iscrivere mio figlio a calcio", "corso di nuoto per bambini"],
