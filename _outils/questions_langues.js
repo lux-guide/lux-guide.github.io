@@ -10,6 +10,7 @@ var ATTENDU = {
   en: {
     "parental leave for cross-border workers in Luxembourg": "conge_parental",
     "am I entitled to préretraite": "pension",
+    "cross-border worker, can I get medical care in Luxembourg": "frontalier",
     "who inherits when there is no will": "deces",
     "how do I get an invalidity pension": "pension",
     "can I buy a prepaid SIM card without ID": "telecom",
@@ -142,6 +143,7 @@ var ATTENDU = {
   pt: {
     "licença parental para trabalhador fronteiriço": "conge_parental",
     "tenho direito à pré-reforma": "pension",
+    "sou fronteiriço, posso ser tratado no Luxemburgo": "frontalier",
     "quem herda quando não há testamento": "deces",
     "como obter uma pensão de invalidez": "pension",
     "comprar um cartão SIM pré-pago sem documentos": "telecom",
@@ -274,6 +276,7 @@ var ATTENDU = {
   de: {
     "Elternurlaub für Grenzgänger in Luxemburg": "conge_parental",
     "habe ich Anspruch auf den Vorruhestand": "pension",
+    "Grenzgänger: kann ich mich in Luxemburg behandeln lassen": "frontalier",
     "wer erbt, wenn es kein Testament gibt": "deces",
     "wie bekomme ich eine Invalidenrente": "pension",
     "Prepaid-SIM-Karte kaufen ohne Ausweis": "telecom",
@@ -406,6 +409,7 @@ var ATTENDU = {
   it: {
     "congedo parentale per un frontaliere": "conge_parental",
     "ho diritto al prepensionamento": "pension",
+    "sono frontaliere, posso farmi curare in Lussemburgo": "frontalier",
     "chi eredita quando non c'è testamento": "deces",
     "come ottenere una pensione d'invalidità": "pension",
     "comprare una SIM prepagata senza documento": "telecom",
@@ -537,6 +541,7 @@ var ATTENDU = {
   es: {
     "permiso parental para trabajador fronterizo": "conge_parental",
     "tengo derecho a la prejubilación": "pension",
+    "soy fronterizo, puedo recibir atención médica en Luxemburgo": "frontalier",
     "quién hereda cuando no hay testamento": "deces",
     "cómo obtener una pensión de invalidez": "pension",
     "comprar una tarjeta SIM de prepago sin documentación": "telecom",
