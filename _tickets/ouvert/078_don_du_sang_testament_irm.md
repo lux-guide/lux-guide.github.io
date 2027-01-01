@@ -49,3 +49,7 @@ Tenu par : Lux guide (foyer), 1er janvier 2027.
 **Fait le 01-01-2027** : « Comment voter par correspondance, et peut-on donner une procuration ? » sur la fiche Voter, en six langues, d'après la page Guichet.lu « voter par correspondance aux élections communales » (mise à jour le 30-11-2026) : pas de procuration, demande à la commune entre 12 semaines et 25 jours avant le scrutin (40 jours pour l'étranger), lettre de convocation en recommandé, enveloppe au bureau de vote avant 14 heures. Trois essais en français, un par autre langue. « Comment faire une procuration ? » seule continue d'ouvrir « Un proche peut-il faire mes démarches à ma place ? ».
 
 **Pas vérifié** : les pages du vote par correspondance aux législatives et aux européennes n'ont pas été lues, la réponse ne parle que des communales.
+
+**Fait le 01-01-2027, série « habitant de longue date » (30 questions, réponse ouverte contrôlée une à une)** : 23 ouvraient la bonne réponse. Cinq tournures ajoutées vers des réponses existantes (cambriolage, garde pendant les vacances scolaires, dentiste remboursé, se faire rembourser une facture de médecin, obtenir un arrêt maladie), cinq essais.
+
+**Manques notés, sans réponse** : rendez-vous pour une mammographie (programme de dépistage), jardin communautaire, clés perdues, sport à petit prix, où envoyer une facture à la CNS (adresse non lue).
