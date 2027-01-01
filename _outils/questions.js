@@ -1557,6 +1557,7 @@ var ATTENDU = {
   "Je suis frontalier, où suis-je imposé ?": "frontalier", "Je suis frontalier belge, où payer mes impôts ?": "frontalier", "Je suis frontalier, puis-je avoir une bourse pour mon enfant étudiant ?": "etudes", "Je suis frontalier, où vais-je toucher ma retraite ?": "pension", "Je suis frontalier, puis-je demander la nationalité luxembourgeoise ?": "nationalite", "Quelle banque pour mon fils étudiant ?": "banque",
   "Je suis frontalier, dois-je faire une déclaration d'impôt au Luxembourg ?": "frontalier", "Un non-résident doit-il remplir le modèle 100 ?": "frontalier",
   "Comment faire ma déclaration d'impôt ?": "declaration_impot",
+  "Comment m'abonner à l'électricité ?": "energie", "Comment avoir l'électricité dans mon nouveau logement ?": "energie",
   "Ai-je droit à la préretraite ?": "pension", "Comment partir en préretraite à 57 ans ?": "pension", "préretraite travail de nuit": "pension",
   "Frontalier : ai-je droit au congé parental ?": "conge_parental",
   "Frontalier : ai-je droit au chômage luxembourgeois ?": "chomage",
