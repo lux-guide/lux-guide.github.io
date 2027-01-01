@@ -1523,6 +1523,7 @@ var ATTENDU = {
   "Peut-on acheter une carte SIM prépayée sans montrer ses papiers ?": "telecom", "Où acheter une carte SIM prépayée ?": "telecom", "carte sim prépayée": "telecom",
   "Que faire si je perds ma carte d'identité ?": "papiers", "On m'a volé mon passeport": "papiers", "Puis-je avoir une voiture de société en habitant en France ?": "contrat_travail",
   "Comment obtenir une pension d'invalidité ?": "pension", "Frontalier : comment fonctionne l'invalidité ?": "pension", "Je ne peux plus travailler à cause de ma santé, ai-je droit à une pension ?": "pension",
+  "Qui hérite quand il n'y a pas de testament ?": "deces", "Qui hérite si je n'ai pas d'enfant ?": "deces", "Mon mari est décédé sans testament, quelle est ma part ?": "deces",
   "Ai-je droit à la préretraite ?": "pension", "Comment partir en préretraite à 57 ans ?": "pension", "préretraite travail de nuit": "pension",
   "Frontalier : ai-je droit au congé parental ?": "conge_parental",
   "Frontalier : ai-je droit au chômage luxembourgeois ?": "chomage",

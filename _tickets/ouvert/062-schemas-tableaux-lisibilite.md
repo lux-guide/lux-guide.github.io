@@ -20,6 +20,7 @@ Demandé le 31 décembre 2026 : faciliter la lecture et la compréhension, fiche
 - ING a quitté le tableau le 1er janvier 2027 : elle ferme les comptes des particuliers.
 - Relire les tarifs de BIL, Raiffeisen et Spuerkeess au plus tard en novembre : `_outils/tableaux.js`, clé `banque`.
 - Relire les chiffres des schémas à chaque changement de barème : `_outils/schemas.js`.
+- Schéma à faire : l'ordre légal des héritiers (fiche Décès), après avoir mis cet ordre dans le texte de la fiche en six langues ; source au ticket 071 (noté le 01-01-2027 par Lux guide, foyer).
 
 
 ## Règle

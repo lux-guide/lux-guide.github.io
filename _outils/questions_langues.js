@@ -10,6 +10,7 @@ var ATTENDU = {
   en: {
     "parental leave for cross-border workers in Luxembourg": "conge_parental",
     "am I entitled to préretraite": "pension",
+    "who inherits when there is no will": "deces",
     "how do I get an invalidity pension": "pension",
     "can I buy a prepaid SIM card without ID": "telecom",
     "cross-border worker driving a Luxembourg company car at home": "contrat_travail",
@@ -141,6 +142,7 @@ var ATTENDU = {
   pt: {
     "licença parental para trabalhador fronteiriço": "conge_parental",
     "tenho direito à pré-reforma": "pension",
+    "quem herda quando não há testamento": "deces",
     "como obter uma pensão de invalidez": "pension",
     "comprar um cartão SIM pré-pago sem documentos": "telecom",
     "trabalhador fronteiriço com carro de empresa luxemburguês": "contrat_travail",
@@ -272,6 +274,7 @@ var ATTENDU = {
   de: {
     "Elternurlaub für Grenzgänger in Luxemburg": "conge_parental",
     "habe ich Anspruch auf den Vorruhestand": "pension",
+    "wer erbt, wenn es kein Testament gibt": "deces",
     "wie bekomme ich eine Invalidenrente": "pension",
     "Prepaid-SIM-Karte kaufen ohne Ausweis": "telecom",
     "Grenzgänger mit luxemburgischem Firmenwagen zu Hause fahren": "contrat_travail",
@@ -403,6 +406,7 @@ var ATTENDU = {
   it: {
     "congedo parentale per un frontaliere": "conge_parental",
     "ho diritto al prepensionamento": "pension",
+    "chi eredita quando non c'è testamento": "deces",
     "come ottenere una pensione d'invalidità": "pension",
     "comprare una SIM prepagata senza documento": "telecom",
     "frontaliere con auto aziendale lussemburghese": "contrat_travail",
@@ -533,6 +537,7 @@ var ATTENDU = {
   es: {
     "permiso parental para trabajador fronterizo": "conge_parental",
     "tengo derecho a la prejubilación": "pension",
+    "quién hereda cuando no hay testamento": "deces",
     "cómo obtener una pensión de invalidez": "pension",
     "comprar una tarjeta SIM de prepago sin documentación": "telecom",
     "trabajador fronterizo con coche de empresa luxemburgués": "contrat_travail",
