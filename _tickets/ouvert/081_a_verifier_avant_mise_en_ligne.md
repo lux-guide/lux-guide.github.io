@@ -11,6 +11,8 @@ Liste courte pour la relecture de l'auteur : une ligne par point, avec la source
 
 - Bail : garantie de 2 mois au plus, frais d'agence par moitié, moitié de la garantie rendue dans le mois, 10 % du loyer par mois de retard après mise en demeure, hausse de 10 % au plus et tous les 2 ans au plus, commission des loyers après un mois sans accord et pas avant six mois de bail : relus dans la loi du 21 septembre 2006, articles 3, 5, 8 et 11, version consolidée au 2 octobre 2026 (`lois/textes/bail.json`). La réponse sur la hausse de loyer est précisée d'après l'article 3.
 
+- Nationalité : 5 ans de résidence dont la dernière année sans interruption (art. 14), niveaux A2 et B1 et moitié des points (art. 15), 20 ans de résidence et cours de 24 heures (art. 28), enfant né ici (art. 4 et 6 : 5 années avant la majorité, 12 mois du parent avant la naissance), mariage avec un Luxembourgeois (art. 25) : relus dans la loi du 8 mars 2017, version consolidée au 24 décembre 2024 (`lois/textes/nationalite.json`). Le prix de 75 euros et la gratuité du cours « Vivre ensemble » ne sont pas dans la loi : ils viennent des pages déjà citées par la fiche.
+
 ## Source ancienne, chiffre non relu dans la loi
 
 - Aide financière pour un lycéen : page Guichet.lu du 05-08-2024 ; ni montant ni seuil donnés.
