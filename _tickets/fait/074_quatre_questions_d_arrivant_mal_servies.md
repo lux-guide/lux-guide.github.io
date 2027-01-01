@@ -18,3 +18,11 @@ Tenu par : Lux guide (foyer), 1er janvier 2027.
 **Pas vérifié** : la page de la CNS dit, selon un résultat de recherche non ouvert, que la carte européenne n'est pas toujours renouvelée d'office ; la réponse suit la page du CCSS, lue.
 
 **Reste** : l'assurance de la voiture en arrivant, l'inscription à la commune sans logement, le médecin qui parle anglais.
+
+**Fait le 01-01-2027, suite** :
+- « Puis-je me déclarer à la commune sans avoir encore de logement ? » sur la fiche des premiers jours, en six langues, d'après la page de Guichet.lu sur la déclaration d'arrivée, relue (résidence habituelle, pièce qui la prouve).
+- « Dois-je changer mon assurance voiture en arrivant ? » mène à la réponse existante sur l'immatriculation dans les six mois, qui demande une assurance luxembourgeoise (tournure dans `app/chat.js`, un essai).
+
+**Pas fait, et pourquoi** : « Comment trouver un médecin qui parle anglais ? ». Aucune source officielle lue ne donne un annuaire des médecins avec un tri par langue ; seuls des sites privés le proposent. La réponse générale reste donc en place, sans invention. À reprendre si le Collège médical ou eSanté publie un tel annuaire.
+
+**Pas vérifié** : ce que chaque commune accepte pour un logement de passage ; la page officielle n'en dit rien, et la réponse le dit.

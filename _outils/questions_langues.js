@@ -10,6 +10,7 @@ var ATTENDU = {
   en: {
     "parental leave for cross-border workers in Luxembourg": "conge_parental",
     "am I entitled to préretraite": "pension",
+    "can I register with the commune before I have a home": "arrivee",
     "how do I get my social security card": "matricule",
     "how do I get a place in a care home": "handicap",
     "cross-border worker, can I get medical care in Luxembourg": "frontalier",
@@ -145,6 +146,7 @@ var ATTENDU = {
   pt: {
     "licença parental para trabalhador fronteiriço": "conge_parental",
     "tenho direito à pré-reforma": "pension",
+    "posso registar-me na comuna antes de ter casa": "arrivee",
     "como obtenho o meu cartão de segurança social": "matricule",
     "como conseguir um lugar num lar de idosos para a minha mãe": "handicap",
     "sou fronteiriço, posso ser tratado no Luxemburgo": "frontalier",
@@ -280,6 +282,7 @@ var ATTENDU = {
   de: {
     "Elternurlaub für Grenzgänger in Luxemburg": "conge_parental",
     "habe ich Anspruch auf den Vorruhestand": "pension",
+    "kann ich mich bei der Gemeinde anmelden, bevor ich eine Wohnung habe": "arrivee",
     "wie bekomme ich meine Sozialversicherungskarte": "matricule",
     "wie bekomme ich einen Platz im Altenheim": "handicap",
     "Grenzgänger: kann ich mich in Luxemburg behandeln lassen": "frontalier",
@@ -415,6 +418,7 @@ var ATTENDU = {
   it: {
     "congedo parentale per un frontaliere": "conge_parental",
     "ho diritto al prepensionamento": "pension",
+    "posso registrarmi al comune prima di avere un alloggio": "arrivee",
     "come ottengo la mia tessera di sicurezza sociale": "matricule",
     "come ottenere un posto in casa di riposo": "handicap",
     "sono frontaliere, posso farmi curare in Lussemburgo": "frontalier",
@@ -549,6 +553,7 @@ var ATTENDU = {
   es: {
     "permiso parental para trabajador fronterizo": "conge_parental",
     "tengo derecho a la prejubilación": "pension",
+    "puedo registrarme en el municipio antes de tener vivienda": "arrivee",
     "cómo consigo mi tarjeta de seguridad social": "matricule",
     "cómo conseguir una plaza en una residencia de mayores": "handicap",
     "soy fronterizo, puedo recibir atención médica en Luxemburgo": "frontalier",

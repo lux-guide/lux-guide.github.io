@@ -1527,6 +1527,7 @@ var ATTENDU = {
   "Je suis frontalier, puis-je me faire soigner au Luxembourg ?": "frontalier", "Frontalier belge : puis-je me faire soigner au Luxembourg ?": "frontalier", "Ma femme peut-elle aller chez le médecin au Luxembourg si je suis frontalier ?": "frontalier",
   "Comment obtenir une place en maison de retraite ?": "handicap", "Comment inscrire ma mère dans une maison de soins ?": "handicap",
   "Comment obtenir ma carte de sécurité sociale ?": "matricule", "Je n'ai pas reçu ma carte CNS": "matricule", "J'ai perdu ma carte de sécurité sociale": "matricule",
+  "Puis-je me déclarer à la commune sans avoir encore de logement ?": "arrivee", "Je n'ai pas encore de logement, puis-je m'inscrire à la commune ?": "arrivee", "Dois-je changer mon assurance voiture en arrivant ?": "vehicule",
   "Ai-je droit à la préretraite ?": "pension", "Comment partir en préretraite à 57 ans ?": "pension", "préretraite travail de nuit": "pension",
   "Frontalier : ai-je droit au congé parental ?": "conge_parental",
   "Frontalier : ai-je droit au chômage luxembourgeois ?": "chomage",
