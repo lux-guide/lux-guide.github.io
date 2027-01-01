@@ -36,7 +36,8 @@
    "Quelles aides pour un parent qui élève seul ses enfants ?": "69290306b1e4",
    "Je ne peux pas payer mon électricité, peut-on me couper le courant ?": "ef57cf2b898b",
    "Je n'ai pas de domicile fixe, puis-je avoir une adresse officielle ?": "73dbb3293ad5",
-   "Comment demander le complément de vie chère ?": "a32a626c994d"
+   "Comment demander le complément de vie chère ?": "a32a626c994d",
+   "Quel jour le Revis est-il versé ?": "965f2eea5c11"
   },
   "bail": {
    "corps": "81b6da98f612",
@@ -74,7 +75,8 @@
    "Je tombe malade pendant mon chômage, que faire ?": "31c96c3ea75e",
    "Mon entreprise met tout le monde au chômage partiel, combien vais-je toucher ?": "52dce9c122de",
    "Au chômage, puis-je refuser un emploi proposé par l'ADEM ?": "a4607a785227",
-   "Mon CDD se termine, ai-je droit au chômage ?": "efd403a0b0e1"
+   "Mon CDD se termine, ai-je droit au chômage ?": "efd403a0b0e1",
+   "Quel jour le chômage est-il versé ?": "00b541300d5b"
   },
   "allocations": {
    "corps": "92eedb73537f",
@@ -84,7 +86,8 @@
    "Je suis frontalier, quel pays paie les allocations familiales ?": "5a631be9143a",
    "En garde alternée, quel parent touche les allocations familiales ?": "772ae39c7f43",
    "Existe-t-il une aide pour les fournitures scolaires ?": "d4f34e2cc686",
-   "Je n'ai pas reçu mes allocations familiales, que faire ?": "12f202e03990"
+   "Je n'ai pas reçu mes allocations familiales, que faire ?": "12f202e03990",
+   "Quel jour les allocations familiales sont-elles versées ?": "e14ca230a8b9"
   },
   "garde": {
    "corps": "f689bb139d06",
@@ -411,7 +414,8 @@
    "Où voir mon relevé de carrière pour la pension ?": "a6243143db7d",
    "Je vis à l'étranger avec une pension luxembourgeoise, dois-je envoyer un certificat de vie ?": "7dcbca42aa0b",
    "Puis-je récupérer mes cotisations de retraite avant 65 ans ?": "9a3716c0d1b8",
-   "Puis-je racheter des années de retraite ?": "0bec7d360020"
+   "Puis-je racheter des années de retraite ?": "0bec7d360020",
+   "Quel jour la pension est-elle versée ?": "7821f526e11e"
   },
   "sante_pratique": {
    "corps": "9c3e15276e63",
@@ -812,7 +816,9 @@
    "Que puis-je rapporter de Suisse ou d'un pays hors de l'Union ?": "462b2ad689ef",
    "Quel salaire faut-il pour vivre au Luxembourg ?": "6b528966a71a",
    "Le salaire luxembourgeois compense-t-il le coût de la vie ?": "85aa4efa92c5",
-   "Qu'est-ce que l'indexation des salaires ?": "b779f37c021a"
+   "Qu'est-ce que l'indexation des salaires ?": "b779f37c021a",
+   "Quand sont les soldes en 2027 ?": "015d43b014e0",
+   "Quand aura lieu la prochaine indexation des salaires ?": "7405a197b3a1"
   },
   "energie": {
    "corps": "d60bd856bebc",
@@ -823,7 +829,8 @@
    "L'essence, le mazout et le gaz en bouteille vont-ils augmenter en 2027 ?": "58ee70346c0a",
    "Peut-on changer de fournisseur d'électricité, et est-ce payant ?": "7c787e7cb44c",
    "Y a-t-il encore une prime pour acheter une voiture électrique ?": "f6a3f8832113",
-   "Que faire avec le compteur d'électricité quand on déménage ?": "98bad577572a"
+   "Que faire avec le compteur d'électricité quand on déménage ?": "98bad577572a",
+   "Une panne de courant, qui appeler ?": "4a4b848c3f6b"
   }
  },
  "de": {
@@ -863,7 +870,8 @@
    "Quelles aides pour un parent qui élève seul ses enfants ?": "69290306b1e4",
    "Je ne peux pas payer mon électricité, peut-on me couper le courant ?": "ef57cf2b898b",
    "Je n'ai pas de domicile fixe, puis-je avoir une adresse officielle ?": "73dbb3293ad5",
-   "Comment demander le complément de vie chère ?": "a32a626c994d"
+   "Comment demander le complément de vie chère ?": "a32a626c994d",
+   "Quel jour le Revis est-il versé ?": "965f2eea5c11"
   },
   "bail": {
    "corps": "81b6da98f612",
@@ -901,7 +909,8 @@
    "Je tombe malade pendant mon chômage, que faire ?": "31c96c3ea75e",
    "Mon entreprise met tout le monde au chômage partiel, combien vais-je toucher ?": "52dce9c122de",
    "Au chômage, puis-je refuser un emploi proposé par l'ADEM ?": "a4607a785227",
-   "Mon CDD se termine, ai-je droit au chômage ?": "efd403a0b0e1"
+   "Mon CDD se termine, ai-je droit au chômage ?": "efd403a0b0e1",
+   "Quel jour le chômage est-il versé ?": "00b541300d5b"
   },
   "allocations": {
    "corps": "92eedb73537f",
@@ -911,7 +920,8 @@
    "Je suis frontalier, quel pays paie les allocations familiales ?": "5a631be9143a",
    "En garde alternée, quel parent touche les allocations familiales ?": "772ae39c7f43",
    "Existe-t-il une aide pour les fournitures scolaires ?": "d4f34e2cc686",
-   "Je n'ai pas reçu mes allocations familiales, que faire ?": "12f202e03990"
+   "Je n'ai pas reçu mes allocations familiales, que faire ?": "12f202e03990",
+   "Quel jour les allocations familiales sont-elles versées ?": "e14ca230a8b9"
   },
   "garde": {
    "corps": "f689bb139d06",
@@ -1219,7 +1229,8 @@
    "Puis-je toucher ma pension luxembourgeoise à l'étranger ?": "4ee62ec3932c",
    "Je vis à l'étranger avec une pension luxembourgeoise, dois-je envoyer un certificat de vie ?": "7dcbca42aa0b",
    "Puis-je récupérer mes cotisations de retraite avant 65 ans ?": "9a3716c0d1b8",
-   "Puis-je racheter des années de retraite ?": "0bec7d360020"
+   "Puis-je racheter des années de retraite ?": "0bec7d360020",
+   "Quel jour la pension est-elle versée ?": "7821f526e11e"
   },
   "sante_pratique": {
    "corps": "9c3e15276e63",
@@ -1620,7 +1631,9 @@
    "Que puis-je rapporter de Suisse ou d'un pays hors de l'Union ?": "462b2ad689ef",
    "Quel salaire faut-il pour vivre au Luxembourg ?": "6b528966a71a",
    "Le salaire luxembourgeois compense-t-il le coût de la vie ?": "85aa4efa92c5",
-   "Qu'est-ce que l'indexation des salaires ?": "b779f37c021a"
+   "Qu'est-ce que l'indexation des salaires ?": "b779f37c021a",
+   "Quand sont les soldes en 2027 ?": "015d43b014e0",
+   "Quand aura lieu la prochaine indexation des salaires ?": "7405a197b3a1"
   },
   "energie": {
    "corps": "d60bd856bebc",
@@ -1631,7 +1644,8 @@
    "L'essence, le mazout et le gaz en bouteille vont-ils augmenter en 2027 ?": "58ee70346c0a",
    "Peut-on changer de fournisseur d'électricité, et est-ce payant ?": "7c787e7cb44c",
    "Y a-t-il encore une prime pour acheter une voiture électrique ?": "f6a3f8832113",
-   "Que faire avec le compteur d'électricité quand on déménage ?": "98bad577572a"
+   "Que faire avec le compteur d'électricité quand on déménage ?": "98bad577572a",
+   "Une panne de courant, qui appeler ?": "4a4b848c3f6b"
   }
  },
  "it": {
@@ -1671,7 +1685,8 @@
    "Quelles aides pour un parent qui élève seul ses enfants ?": "69290306b1e4",
    "Je ne peux pas payer mon électricité, peut-on me couper le courant ?": "ef57cf2b898b",
    "Je n'ai pas de domicile fixe, puis-je avoir une adresse officielle ?": "73dbb3293ad5",
-   "Comment demander le complément de vie chère ?": "a32a626c994d"
+   "Comment demander le complément de vie chère ?": "a32a626c994d",
+   "Quel jour le Revis est-il versé ?": "965f2eea5c11"
   },
   "bail": {
    "corps": "81b6da98f612",
@@ -1709,7 +1724,8 @@
    "Je tombe malade pendant mon chômage, que faire ?": "31c96c3ea75e",
    "Mon entreprise met tout le monde au chômage partiel, combien vais-je toucher ?": "52dce9c122de",
    "Au chômage, puis-je refuser un emploi proposé par l'ADEM ?": "a4607a785227",
-   "Mon CDD se termine, ai-je droit au chômage ?": "efd403a0b0e1"
+   "Mon CDD se termine, ai-je droit au chômage ?": "efd403a0b0e1",
+   "Quel jour le chômage est-il versé ?": "00b541300d5b"
   },
   "allocations": {
    "corps": "92eedb73537f",
@@ -1719,7 +1735,8 @@
    "Je suis frontalier, quel pays paie les allocations familiales ?": "5a631be9143a",
    "En garde alternée, quel parent touche les allocations familiales ?": "772ae39c7f43",
    "Existe-t-il une aide pour les fournitures scolaires ?": "d4f34e2cc686",
-   "Je n'ai pas reçu mes allocations familiales, que faire ?": "12f202e03990"
+   "Je n'ai pas reçu mes allocations familiales, que faire ?": "12f202e03990",
+   "Quel jour les allocations familiales sont-elles versées ?": "e14ca230a8b9"
   },
   "garde": {
    "corps": "f689bb139d06",
@@ -2027,7 +2044,8 @@
    "Où voir mon relevé de carrière pour la pension ?": "a6243143db7d",
    "Je vis à l'étranger avec une pension luxembourgeoise, dois-je envoyer un certificat de vie ?": "7dcbca42aa0b",
    "Puis-je récupérer mes cotisations de retraite avant 65 ans ?": "9a3716c0d1b8",
-   "Puis-je racheter des années de retraite ?": "0bec7d360020"
+   "Puis-je racheter des années de retraite ?": "0bec7d360020",
+   "Quel jour la pension est-elle versée ?": "7821f526e11e"
   },
   "sante_pratique": {
    "corps": "9c3e15276e63",
@@ -2428,7 +2446,9 @@
    "Que puis-je rapporter de Suisse ou d'un pays hors de l'Union ?": "462b2ad689ef",
    "Quel salaire faut-il pour vivre au Luxembourg ?": "6b528966a71a",
    "Le salaire luxembourgeois compense-t-il le coût de la vie ?": "85aa4efa92c5",
-   "Qu'est-ce que l'indexation des salaires ?": "b779f37c021a"
+   "Qu'est-ce que l'indexation des salaires ?": "b779f37c021a",
+   "Quand sont les soldes en 2027 ?": "015d43b014e0",
+   "Quand aura lieu la prochaine indexation des salaires ?": "7405a197b3a1"
   },
   "energie": {
    "corps": "d60bd856bebc",
@@ -2439,7 +2459,8 @@
    "L'essence, le mazout et le gaz en bouteille vont-ils augmenter en 2027 ?": "58ee70346c0a",
    "Peut-on changer de fournisseur d'électricité, et est-ce payant ?": "7c787e7cb44c",
    "Y a-t-il encore une prime pour acheter une voiture électrique ?": "f6a3f8832113",
-   "Que faire avec le compteur d'électricité quand on déménage ?": "98bad577572a"
+   "Que faire avec le compteur d'électricité quand on déménage ?": "98bad577572a",
+   "Une panne de courant, qui appeler ?": "4a4b848c3f6b"
   }
  },
  "es": {
@@ -2566,7 +2587,8 @@
    "Je tombe malade pendant mon chômage, que faire ?": "31c96c3ea75e",
    "Mon entreprise met tout le monde au chômage partiel, combien vais-je toucher ?": "52dce9c122de",
    "Au chômage, puis-je refuser un emploi proposé par l'ADEM ?": "a4607a785227",
-   "Mon CDD se termine, ai-je droit au chômage ?": "efd403a0b0e1"
+   "Mon CDD se termine, ai-je droit au chômage ?": "efd403a0b0e1",
+   "Quel jour le chômage est-il versé ?": "00b541300d5b"
   },
   "sante_pratique": {
    "corps": "9c3e15276e63",
@@ -2677,7 +2699,8 @@
    "Je suis frontalier, quel pays paie les allocations familiales ?": "5a631be9143a",
    "En garde alternée, quel parent touche les allocations familiales ?": "772ae39c7f43",
    "Existe-t-il une aide pour les fournitures scolaires ?": "d4f34e2cc686",
-   "Je n'ai pas reçu mes allocations familiales, que faire ?": "12f202e03990"
+   "Je n'ai pas reçu mes allocations familiales, que faire ?": "12f202e03990",
+   "Quel jour les allocations familiales sont-elles versées ?": "e14ca230a8b9"
   },
   "violences": {
    "corps": "c91e3299a1fd",
@@ -2840,7 +2863,8 @@
    "Où voir mon relevé de carrière pour la pension ?": "a6243143db7d",
    "Je vis à l'étranger avec une pension luxembourgeoise, dois-je envoyer un certificat de vie ?": "7dcbca42aa0b",
    "Puis-je récupérer mes cotisations de retraite avant 65 ans ?": "9a3716c0d1b8",
-   "Puis-je racheter des années de retraite ?": "0bec7d360020"
+   "Puis-je racheter des années de retraite ?": "0bec7d360020",
+   "Quel jour la pension est-elle versée ?": "7821f526e11e"
   },
   "deductions": {
    "corps": "9fb149ce3cf6",
@@ -2863,7 +2887,8 @@
    "Quelles aides pour un parent qui élève seul ses enfants ?": "69290306b1e4",
    "Je ne peux pas payer mon électricité, peut-on me couper le courant ?": "ef57cf2b898b",
    "Je n'ai pas de domicile fixe, puis-je avoir une adresse officielle ?": "73dbb3293ad5",
-   "Comment demander le complément de vie chère ?": "a32a626c994d"
+   "Comment demander le complément de vie chère ?": "a32a626c994d",
+   "Quel jour le Revis est-il versé ?": "965f2eea5c11"
   },
   "probleme_travail": {
    "corps": "022a06615a9c",
@@ -3255,7 +3280,9 @@
    "Que puis-je rapporter de Suisse ou d'un pays hors de l'Union ?": "462b2ad689ef",
    "Quel salaire faut-il pour vivre au Luxembourg ?": "6b528966a71a",
    "Le salaire luxembourgeois compense-t-il le coût de la vie ?": "85aa4efa92c5",
-   "Qu'est-ce que l'indexation des salaires ?": "b779f37c021a"
+   "Qu'est-ce que l'indexation des salaires ?": "b779f37c021a",
+   "Quand sont les soldes en 2027 ?": "015d43b014e0",
+   "Quand aura lieu la prochaine indexation des salaires ?": "7405a197b3a1"
   },
   "energie": {
    "corps": "d60bd856bebc",
@@ -3266,7 +3293,8 @@
    "L'essence, le mazout et le gaz en bouteille vont-ils augmenter en 2027 ?": "58ee70346c0a",
    "Peut-on changer de fournisseur d'électricité, et est-ce payant ?": "7c787e7cb44c",
    "Y a-t-il encore une prime pour acheter une voiture électrique ?": "f6a3f8832113",
-   "Que faire avec le compteur d'électricité quand on déménage ?": "98bad577572a"
+   "Que faire avec le compteur d'électricité quand on déménage ?": "98bad577572a",
+   "Une panne de courant, qui appeler ?": "4a4b848c3f6b"
   }
  },
  "lettres": "ebfce713763c",

@@ -8,6 +8,7 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "when do the sales start": "cout_vie", "when is the next wage index": "cout_vie", "what day is child benefit paid": "allocations", "when is unemployment paid": "chomage", "what date is my pension paid": "pension", "the power is out who do I call": "energie", "when is revis paid": "coup_dur",
     "what changed in January 2027": "changements_2027", "what is a good salary in Luxembourg": "cout_vie", "what is wage indexation": "cout_vie", "is there a public library": "cout_vie", "can I go fishing here": "cout_vie", "how much can I bring back from Switzerland": "cout_vie", "how much does electricity cost": "energie", "change electricity supplier": "energie", "bonus for an electric car": "energie", "solar panels subsidy": "energie", "who do I call for a power cut": "energie",
     "help with the cost of living": "coup_dur", "how do I get the energy bonus in 2027": "coup_dur",
     "my boss has not declared me": "contrat_travail", "homeschooling my kids in Luxembourg": "ecole",
@@ -108,6 +109,7 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "quando começam os saldos": "cout_vie", "quando é o próximo índex": "cout_vie", "em que dia pagam o abono de família": "allocations", "em que dia pagam o desemprego": "chomage", "quando é paga a pensão": "pension", "faltou a luz em casa a quem ligo": "energie",
     "o que mudou em janeiro de 2027": "changements_2027", "qual é um bom salário no Luxemburgo": "cout_vie", "o que é o index dos salários": "cout_vie", "há uma biblioteca gratuita": "cout_vie", "licença para pescar": "cout_vie", "quanto custa a eletricidade": "energie", "mudar de fornecedor de eletricidade": "energie", "ajuda para comprar um carro elétrico": "energie", "ajuda para painéis solares": "energie", "mudar as janelas da casa ajuda": "energie",
     "ajuda para o custo de vida": "coup_dur", "subsídio de vida cara": "coup_dur",
     "o patrão não me declarou à segurança social": "contrat_travail", "ensino em casa para o meu filho": "ecole",
@@ -209,6 +211,7 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "wann beginnt der Schlussverkauf": "cout_vie", "wann kommt der nächste Index": "cout_vie", "wann wird das Kindergeld gezahlt": "allocations", "wann kommt das Arbeitslosengeld": "chomage", "wann wird die Rente gezahlt": "pension", "der Strom ist ausgefallen wen rufe ich an": "energie",
     "was hat sich im Januar 2027 geändert": "changements_2027", "was ist ein gutes Gehalt in Luxemburg": "cout_vie", "was ist der Index bei den Löhnen": "cout_vie", "gibt es eine kostenlose Bibliothek": "cout_vie", "brauche ich einen Angelschein": "cout_vie", "was kostet der Strom": "energie", "Stromanbieter wechseln": "energie", "Prämie für ein Elektroauto": "energie", "Förderung für eine Solaranlage": "energie", "neue Fenster Förderung": "energie",
     "Hilfe für Haushalte mit wenig Einkommen": "coup_dur", "Energieprämie 2027 beantragen": "coup_dur",
     "mein Chef hat mich nicht angemeldet": "contrat_travail", "Hausunterricht für mein Kind": "ecole",
@@ -310,6 +313,7 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "quando cominciano i saldi": "cout_vie", "quando arriva il prossimo indice": "cout_vie", "in che giorno pagano gli assegni familiari": "allocations", "quando pagano la disoccupazione": "chomage", "quando pagano la pensione": "pension", "è andata via la corrente chi chiamo": "energie",
     "che cosa è cambiato a gennaio 2027": "changements_2027", "qual è un buono stipendio in Lussemburgo": "cout_vie", "che cos'è l'indicizzazione degli stipendi": "cout_vie", "c'è una biblioteca gratuita": "cout_vie", "permesso per pescare": "cout_vie", "quanto costa l'elettricità": "energie", "cambiare fornitore di elettricità": "energie", "bonus per un'auto elettrica": "energie", "aiuto per i pannelli solari": "energie", "cambiare le finestre di casa aiuto": "energie",
     "aiuto per il costo della vita": "coup_dur", "come posso chiedere il premio energia nel 2027": "coup_dur",
     "il capo non mi ha messo in regola": "contrat_travail", "istruzione a casa per mio figlio": "ecole",
@@ -411,6 +415,7 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "cuándo empiezan las rebajas": "cout_vie", "cuándo será el próximo índex": "cout_vie", "qué día pagan las prestaciones familiares": "allocations", "cuándo pagan el paro": "chomage", "cuándo se paga la pensión": "pension", "se ha ido la luz en casa a quién llamo": "energie",
     "qué cambió en enero de 2027": "changements_2027", "cuál es un buen salario en Luxemburgo": "cout_vie", "qué es la indexación de los salarios": "cout_vie", "hay una biblioteca gratuita": "cout_vie", "permiso para pescar": "cout_vie", "cuánto cuesta la electricidad": "energie", "cambiar de proveedor de electricidad": "energie", "ayuda para comprar un coche eléctrico": "energie", "ayuda para paneles solares": "energie", "cambiar las ventanas de casa ayuda": "energie",
     "ayuda por el coste de la vida": "coup_dur", "cómo pedir la prima de energía en 2027": "coup_dur",
     "mi jefe no me ha dado de alta": "contrat_travail", "educar a los niños en casa": "ecole",

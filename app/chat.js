@@ -123,6 +123,14 @@ window.CHAT = (function () {
   // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
+    [/^(mon )?(contrat|contrat de travail) (est )?en (anglais|allemand|francais).{0,30}$/, "dans quelle langue doit etre mon contrat de travail"],
+    [/^.{0,25}\bavenant\b.{0,30}$/, "mon employeur peut il me changer de lieu de travail ou baisser mon salaire"],
+    [/^.{0,25}(coupure|panne) (de|du) (courant|lumiere).{0,25}$/, "une panne de courant qui appeler"],
+    [/^(mon )?salaire (de )?janvier .{0,25}(plus bas|moins|baisse).{0,20}$/, "pourquoi mon salaire net est il plus bas que le brut"],
+    [/^(je veux |je voudrais )?changer de (boulot|travail|job) en 20\d\d$/, "comment trouver un travail"],
+    [/^.{0,15}ferie.{0,6} (le )?\d{1,2}(er)? \w+( 20\d\d)?$/, "quels sont les jours feries au luxembourg"],
+    [/^(quand|a quelle date|quel jour).{0,20}(recoi|verse|vers\w+|paye|pay\w+|tombe).{0,25}allocations?( familiales?)?.{0,15}$/, "quel jour les allocations familiales sont elles versees"],
+    [/^.{0,20}(acheter ou louer|louer ou acheter).{0,20}$/, "acheter un logement"],
     [/^(une |des |quelles? )?aides? .{0,12}(petits|bas|faibles) (revenus|salaires)( 2027)?$/, "comment demander le complement de vie chere"],
     [/^(je veux |puis je |comment )?donner (ma|notre) maison a (mes|nos|mon|ma) (enfants?|fils|fille)$/, "combien coute une donation de sa maison a ses enfants"],
     [/^(j ai )?(deux|2|plusieurs) (employeurs|patrons|salaires) .{0,20}impots?$/, "j ai un deuxieme emploi combien d impot sur ce salaire"],
