@@ -4,7 +4,7 @@ Type : contenu. Demandé par l'utilisateur le 28-12-2026.
 
 Tenu par : Lux guide (foyer), 1er janvier 2027.
 
-**Fait** : `lois/conventions.html` résume dix-huit conventions obligatoires pour tout un secteur (congé, prime de fin d'année, un point utile). Contenu : `_outils/conventions.js`.
+**Fait** : `lois/conventions.html` résume vingt et une conventions obligatoires pour tout un secteur (congé, prime de fin d'année, un point utile). Contenu : `_outils/conventions.js`.
 
 **Méthode**, à refaire quand un règlement change :
 
@@ -17,7 +17,9 @@ La page range seule dans « La date est passée » une convention dont le champ 
 
 **À faire** :
 
-- Sept métiers n'ont au Journal officiel récent que des avenants (électriciens, sanitaire et chauffage, machines agricoles, menuisiers, peintres, plafonneurs, toiture). Le texte de base date de 1993 à 2007 : ne pas le résumer sans savoir s'il s'applique encore.
+- Fait le 01-01-2027 : menuisiers, peintres, plafonneurs et façadiers (textes de 2005 à 2008, lus en entier dans le Pdf du Mémorial, qui a une couche de texte : `https://data.legilux.public.lu/filestore/eli/etat/leg/memorial/2007/a82/fr/pdf/eli-etat-leg-memorial-2007-a82-fr-pdf.pdf`, a83, a84). Chacun dit rester en vigueur jusqu'au texte suivant ; la page le dit avec l'article L. 162-10. Aucune complémentaire santé dans ces trois textes.
+- Restent quatre métiers, non résumés : électriciens (texte de 1993 en allemand, Mémorial 1993 A 45, avenants 4 à 9 scannés dans A 144 de 2016), sanitaire et chauffage (texte de 1996 en Html, dix avenants dont quatre au moins en Pdf), machines agricoles (texte de 2000 en allemand), toiture (1996, A 35, avenants de 1997 et 2001). Il faut relire toute la suite des avenants avant de donner une prime ou un taux : le texte de base seul tromperait. Sans reconnaissance de texte installée dans cette session, le Pdf de 2016 n'a pas été lu.
+- L'avenant de 2015 des plafonneurs (congé collectif d'été) est une image dans le Pdf : pas lu.
 - Les majorations de nuit et les salaires de départ de neuf secteurs sont faits. Le préavis a été cherché : les textes reprennent la loi, rien à ajouter. À la prochaine indexation, changer `salaires.indice` dans `_outils/conventions.js`. Aux hôpitaux, la valeur du point peut monter chaque année par un protocole (`POINT_FHL`). Manque la grille de l'escale, de peu d'intérêt.
-- Quatre textes finissent le 31-12-2026 (assurances, autobus, banques, transports) et celui du bâtiment le 31-12-2025 : chercher la suite au Journal officiel. Cherché le 28-12-2026 : rien de paru pour ces cinq textes. Revoir fin janvier 2027.
+- Quatre textes finissent le 31-12-2026 (assurances, autobus, banques, transports) et celui du bâtiment le 31-12-2025 : chercher la suite au Journal officiel. Cherché le 28-12-2026 puis le 01-01-2027 : rien de paru pour ces cinq textes (dernier règlement d'obligation générale : 6 juillet 2026, hôpitaux). Revoir fin janvier 2027.
 - Les conventions d'une seule entreprise ne sont pas au Journal officiel. Elles sont déposées à l'Inspection du travail et des mines : voir si une liste est publique.

@@ -15,7 +15,7 @@ var R = "https://legilux.public.lu/eli/etat/leg/rgd/", RIEN = "Pas dans le texte
 var POINT_FHL = 2.4173333 * 1.015 * 1.0069;
 
 module.exports = {
-  lu: "28 décembre 2026",
+  lu: "28 décembre 2026 et le 1er janvier 2027",
   secteurs: [
     { nom: "Aide, soins et secteur social", fin: "2027-12-31", dates: "2025 à 2027", u: R + "2025/06/27/a273/jo", cases: [
       ["34 jours", "36 à partir de l'année de vos 50 ans, 37 à partir de celle de vos 55 ans."],
@@ -88,7 +88,23 @@ module.exports = {
     { nom: "Intérim : le personnel des agences", fin: "2021-06-30", dates: "juillet 2018 à juin 2021", u: R + "2018/11/09/a1063/jo", cases: [
       ["26 jours", "27 après 5 ans d'ancienneté, 28 après 10 ans, 29 après 15 ans."],
       ["30 à 100 %", "D'un mois de salaire, selon l'ancienneté."],
-      ["Deux après-midis", "Libres : le 24 et le 31 décembre."]] }
+      ["Deux après-midis", "Libres : le 24 et le 31 décembre."]] },
+    // Trois textes de 2005 à 2008, lus en entier dans le Pdf du Mémorial. Chacun dit
+    // rester en vigueur tant qu'un nouveau n'est pas signé (menuisiers article 22,
+    // peintres article 27, plafonneurs article 21). Le congé écrit est de 25 jours
+    // chez les menuisiers et les plafonneurs : la loi en donne 26 (article L. 233-4).
+    { nom: "Menuisiers", fin: "2007-12-31", dates: "octobre 2005 à décembre 2007", u: R + "2007/04/16/n3/jo", cases: [
+      ["26 jours", "Le texte en écrit 25 : la loi, plus récente, en donne 26."],
+      ["1 à 3 %", "Du salaire brut des heures travaillées dans l'année : 1 % après 1 an dans l'entreprise, 2 % après 3 ans, 3 % après 5 ans. Les absences pour maladie peuvent la réduire."],
+      ["Dimanche : + 100 %", "Comme un jour férié. Les suppléments se cumulent."]] },
+    { nom: "Peintres", fin: "2008-07-31", dates: "août 2005 à juillet 2008", u: R + "2007/04/16/n1/jo", cases: [
+      ["26 jours", "C'est aussi le minimum de la loi."],
+      ["5 % au plus", "Du salaire brut des heures travaillées dans l'année. Elle baisse avec les heures d'absence, et se paie en décembre."],
+      ["Dimanche : + 70 %", "Pour chaque heure travaillée ce jour-là."]] },
+    { nom: "Plafonneurs et façadiers", fin: "2008-12-31", dates: "2006 à 2008", u: R + "2007/04/16/n2/jo", cases: [
+      ["26 jours", "Le texte en écrit 25 : la loi, plus récente, en donne 26."],
+      [RIEN, "Votre contrat peut en prévoir une."],
+      ["Dimanche : + 100 %", "Comme un jour férié. Les suppléments se cumulent."]] }
   ],
   // Ce qui s'ajoute au salaire pour une heure de nuit, dans les textes ci-dessus.
   // Par défaut, de 22 h à 6 h ; sinon c'est écrit.
@@ -102,13 +118,16 @@ module.exports = {
     ["Restauration collective", "+ 25 %, de 1 h à 6 h, en argent ou en temps libre"],
     ["Bâtiment", "+ 20 % pour le travail régulier, + 50 % s'il dure cinq jours au plus"],
     ["Hôpitaux", "+ 20 %"],
+    ["Menuisiers", "+ 20 %"],
     ["Nettoyage de bâtiments", "+ 20 %, de 23 h à 6 h, pour le travail de nuit régulier"],
+    ["Plafonneurs et façadiers", "+ 20 %"],
     ["Sécurité et gardiennage", "+ 20 %"],
     ["Autobus et autocars privés", "+ 15 %"],
     ["Carreleurs, marbriers et tailleurs de pierres", "+ 15 %, pour le travail de nuit régulier"],
     ["Cinémas", "+ 15 %"],
     ["Garages et carrosseries", "+ 50 %, ou + 15 % en travail posté"],
     ["Intérim : le personnel des agences", "+ 15 %"],
+    ["Peintres", "+ 15 % pour le travail régulier, + 20 % dès la cinquième nuit de suite, + 50 % s'il est occasionnel"],
     ["Transports et logistique", "+ 15 %"]
   ],
   // Le salaire de départ garanti, à temps plein. Les textes le donnent à des
@@ -145,14 +164,16 @@ module.exports = {
     ["Hôpitaux, protocole 2025", R + "2025/12/10/a544/jo"],
     ["Hôpitaux, protocole 2026", R + "2026/07/06/a332/jo"]
   ],
+  // Quatre métiers dont le texte de base a été changé par des avenants que nous
+  // n'avons pas tous lus (plusieurs sont des pages scannées) : [métier, ce qui
+  // existe, dernier règlement, texte de base]. Pas de résumé tant que la suite
+  // complète des avenants n'est pas relue.
   autres: [
-    ["Électriciens", "avenants de 2016", R + "2016/07/23/n7/jo"],
-    ["Installateurs sanitaires, chauffage et climatisation", "avenant de 2017", R + "2017/03/22/a413/jo"],
-    ["Mécaniciens de machines agricoles", "avenants de 2022", R + "2022/04/01/a177/jo"],
-    ["Menuisiers", "règlement de 2007", R + "2007/04/16/n3/jo"],
-    ["Peintres", "règlement de 2007", R + "2007/04/16/n1/jo"],
-    ["Plafonneurs et façadiers", "avenant de 2015", R + "2015/06/25/n7/jo"],
-    ["Toiture : couvreurs, charpentiers, ferblantiers", "avenant de 2001", R + "2001/02/05/n3/jo"],
+    ["Électriciens", "texte de 1993, avenants jusqu'en 2016", R + "2016/07/23/n7/jo"],
+    ["Installateurs sanitaires, chauffage, climatisation et froid", "texte de 1996, dix avenants jusqu'en 2017", R + "2017/03/22/a413/jo"],
+    ["Mécaniciens de machines agricoles", "texte de 2000 en allemand, avenants publiés en 2022", R + "2022/04/01/a177/jo"],
+    ["Toiture : couvreurs, charpentiers, ferblantiers", "texte de 1996, avenants jusqu'en 2001", R + "2001/02/05/n3/jo"],
+    ["Plafonneurs et façadiers, congé collectif d'été", "avenant de 2015 au texte résumé plus haut", R + "2015/06/25/n7/jo"],
     ["Télétravail, pour tous les secteurs", "accord du 20 octobre 2020", R + "2021/01/22/a76/jo"]
   ]
 };
