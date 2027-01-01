@@ -123,6 +123,15 @@ window.CHAT = (function () {
   // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
+    [/^.{0,20}independant (a cote|en plus).{0,25}(travail|emploi|salaire|boulot).{0,5}$/, "peut on exercer une activite independante en plus d un emploi salarie"],
+    [/^(mon|ma|mes) (mari|femme|conjoint|conjointe|pere|mere|parent) (est|vient de) (mort|morte|mourir|decede|decedee).{0,10}que (faire|faut il faire).{0,15}$/, "un proche est decede que faut il faire"],
+    [/^.{0,25}(tombe|tombee|glisse|glissee|chute).{0,15}(verglas|trottoir|neige).{0,15}$/, "qui doit enlever la neige du trottoir"],
+    [/^.{0,8}(patron|chef|employeur|boss).{0,20}teletravail.{0,10}$/, "mon employeur peut il refuser le teletravail"],
+    [/^.{0,10}(enfant|bebe|fils|fille).{0,15}fievre.{0,30}(creche|ecole).{0,15}$/, "mon enfant est malade puis je rester a la maison"],
+    [/^.{0,25}contrat (d |en )?interim.{0,10}$/, "je travaille en interim quels sont mes droits"],
+    [/^.{0,4}travaille le soir.{0,20}prime.{0,10}$/, "le travail de nuit est il paye plus cher"],
+    [/^(j |je )?attends un (bebe|enfant).{0,15}cdd.{0,10}$/, "je suis enceinte et en cdd que se passe t il"],
+    [/^.{0,6}passeport( luxembourgeois)? (est |a )?(perime|expire).{0,10}$/, "comment faire un passeport"],
     [/^.{0,12}facture d ?eau.{0,25}(enorme|elevee|trop|explose|double).{0,15}$/, "ma facture d eau est trop elevee que faire"],
     [/^.{0,10}diplome etranger.{0,40}$/, "mon diplome etranger est il reconnu au luxembourg"],
     [/^.{0,35}(un|de) garant.{0,15}$/, "je n ai pas l argent pour la garantie locative que faire"],

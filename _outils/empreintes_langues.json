@@ -154,7 +154,8 @@
    "Je suis en période d'essai et je veux partir, comment faire ?": "85c09862267a",
    "Puis-je démissionner sans faire mon préavis ?": "c9a6f27d4f70",
    "Comment savoir si mon employeur m'a déclaré ?": "433f73ab9bd3",
-   "Mon employeur doit-il payer mes frais de télétravail ?": "bca43c3e3b71"
+   "Mon employeur doit-il payer mes frais de télétravail ?": "bca43c3e3b71",
+   "Mon employeur peut-il refuser le télétravail ?": "be95a525540e"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -176,7 +177,9 @@
    "Mon enfant a une maladie, comment l'école peut-elle s'en occuper ?": "eed8888c5a24",
    "Mon enfant est handicapé ou autiste, dans quelle école ira-t-il ?": "475a54f4b04c",
    "Puis-je faire l'école à la maison à mon enfant ?": "5cccccb8d52e",
-   "Mon enfant doit-il redoubler, et qui décide ?": "7b1266fb603d"
+   "Mon enfant doit-il redoubler, et qui décide ?": "7b1266fb603d",
+   "Les livres scolaires du lycée sont-ils gratuits ?": "e6d54fc7afdd",
+   "Qui décide dans quel lycée ou quelle section mon enfant ira ?": "6b92813c8697"
   },
   "impots_classes": {
    "corps": "3cd43f39e2fa",
@@ -355,7 +358,9 @@
    "Combien coûte un excès de vitesse au Luxembourg ?": "ce77c2855089",
    "J'ai perdu mon permis de conduire, ou on me l'a volé, que faire ?": "9433ef26376e",
    "Mon enfant peut-il conduire à 17 ans ?": "1a66fbae8fc6",
-   "Puis-je conduire une camionnette avec le permis B ?": "04e0223410b7"
+   "Puis-je conduire une camionnette avec le permis B ?": "04e0223410b7",
+   "Ma voiture est à la fourrière, comment la récupérer ?": "11723b8ab21f",
+   "J'ai reçu une amende de stationnement, comment la payer ?": "35e27f71937a"
   },
   "probleme_logement": {
    "corps": "9cabe761e72c",
@@ -517,7 +522,8 @@
    "Acheter sur plan (VEFA) : quand dois-je payer ?": "f10b83ef6990",
    "Je loue mon garage, mon parking ou mon logement : dois-je le déclarer ?": "2e21134e7a48",
    "Ma maison neuve a des fissures ou des défauts, qui doit réparer ?": "fab995df8420",
-   "Je veux louer mon appartement, quelles sont mes obligations ?": "c62118c848ac"
+   "Je veux louer mon appartement, quelles sont mes obligations ?": "c62118c848ac",
+   "J'ai acheté un logement et je découvre un défaut caché, que faire ?": "d9c6f496fa78"
   },
   "vehicule": {
    "corps": "f6cb06fe922b",
@@ -568,7 +574,8 @@
    "Comment ouvrir un restaurant ou un café ?": "474cab035200",
    "Peut-on exercer une activité indépendante en plus d'un emploi salarié ?": "16d433df8b96",
    "Faut-il une autorisation pour vendre en ligne ?": "e249de432e96",
-   "Puis-je vendre des gâteaux ou des confitures faits maison ?": "c94b83eeada3"
+   "Puis-je vendre des gâteaux ou des confitures faits maison ?": "c94b83eeada3",
+   "Mon client ne paie pas ma facture, que faire ?": "f3757fcc6432"
   },
   "etudes": {
    "corps": "0653a7f266e7",
@@ -1025,7 +1032,8 @@
    "Je suis en période d'essai et je veux partir, comment faire ?": "85c09862267a",
    "Puis-je démissionner sans faire mon préavis ?": "c9a6f27d4f70",
    "Comment savoir si mon employeur m'a déclaré ?": "433f73ab9bd3",
-   "Mon employeur doit-il payer mes frais de télétravail ?": "bca43c3e3b71"
+   "Mon employeur doit-il payer mes frais de télétravail ?": "bca43c3e3b71",
+   "Mon employeur peut-il refuser le télétravail ?": "be95a525540e"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -1047,7 +1055,9 @@
    "Mon enfant a une maladie, comment l'école peut-elle s'en occuper ?": "eed8888c5a24",
    "Mon enfant est handicapé ou autiste, dans quelle école ira-t-il ?": "475a54f4b04c",
    "Puis-je faire l'école à la maison à mon enfant ?": "5cccccb8d52e",
-   "Mon enfant doit-il redoubler, et qui décide ?": "7b1266fb603d"
+   "Mon enfant doit-il redoubler, et qui décide ?": "7b1266fb603d",
+   "Les livres scolaires du lycée sont-ils gratuits ?": "e6d54fc7afdd",
+   "Qui décide dans quel lycée ou quelle section mon enfant ira ?": "6b92813c8697"
   },
   "impots_classes": {
    "corps": "3cd43f39e2fa",
@@ -1207,7 +1217,9 @@
    "Combien coûte un excès de vitesse au Luxembourg ?": "ce77c2855089",
    "J'ai perdu mon permis de conduire, ou on me l'a volé, que faire ?": "9433ef26376e",
    "Mon enfant peut-il conduire à 17 ans ?": "1a66fbae8fc6",
-   "Puis-je conduire une camionnette avec le permis B ?": "04e0223410b7"
+   "Puis-je conduire une camionnette avec le permis B ?": "04e0223410b7",
+   "Ma voiture est à la fourrière, comment la récupérer ?": "11723b8ab21f",
+   "J'ai reçu une amende de stationnement, comment la payer ?": "35e27f71937a"
   },
   "probleme_logement": {
    "corps": "9cabe761e72c",
@@ -1369,7 +1381,8 @@
    "Acheter sur plan (VEFA) : quand dois-je payer ?": "f10b83ef6990",
    "Je loue mon garage, mon parking ou mon logement : dois-je le déclarer ?": "2e21134e7a48",
    "Ma maison neuve a des fissures ou des défauts, qui doit réparer ?": "fab995df8420",
-   "Je veux louer mon appartement, quelles sont mes obligations ?": "c62118c848ac"
+   "Je veux louer mon appartement, quelles sont mes obligations ?": "c62118c848ac",
+   "J'ai acheté un logement et je découvre un défaut caché, que faire ?": "d9c6f496fa78"
   },
   "vehicule": {
    "corps": "f6cb06fe922b",
@@ -1420,7 +1433,8 @@
    "Comment ouvrir un restaurant ou un café ?": "474cab035200",
    "Peut-on exercer une activité indépendante en plus d'un emploi salarié ?": "16d433df8b96",
    "Faut-il une autorisation pour vendre en ligne ?": "e249de432e96",
-   "Puis-je vendre des gâteaux ou des confitures faits maison ?": "c94b83eeada3"
+   "Puis-je vendre des gâteaux ou des confitures faits maison ?": "c94b83eeada3",
+   "Mon client ne paie pas ma facture, que faire ?": "f3757fcc6432"
   },
   "etudes": {
    "corps": "0653a7f266e7",
@@ -1877,7 +1891,8 @@
    "Je suis en période d'essai et je veux partir, comment faire ?": "85c09862267a",
    "Puis-je démissionner sans faire mon préavis ?": "c9a6f27d4f70",
    "Comment savoir si mon employeur m'a déclaré ?": "433f73ab9bd3",
-   "Mon employeur doit-il payer mes frais de télétravail ?": "bca43c3e3b71"
+   "Mon employeur doit-il payer mes frais de télétravail ?": "bca43c3e3b71",
+   "Mon employeur peut-il refuser le télétravail ?": "be95a525540e"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -1899,7 +1914,9 @@
    "Mon enfant a une maladie, comment l'école peut-elle s'en occuper ?": "eed8888c5a24",
    "Mon enfant est handicapé ou autiste, dans quelle école ira-t-il ?": "475a54f4b04c",
    "Puis-je faire l'école à la maison à mon enfant ?": "5cccccb8d52e",
-   "Mon enfant doit-il redoubler, et qui décide ?": "7b1266fb603d"
+   "Mon enfant doit-il redoubler, et qui décide ?": "7b1266fb603d",
+   "Les livres scolaires du lycée sont-ils gratuits ?": "e6d54fc7afdd",
+   "Qui décide dans quel lycée ou quelle section mon enfant ira ?": "6b92813c8697"
   },
   "impots_classes": {
    "corps": "3cd43f39e2fa",
@@ -2059,7 +2076,9 @@
    "Combien coûte un excès de vitesse au Luxembourg ?": "ce77c2855089",
    "J'ai perdu mon permis de conduire, ou on me l'a volé, que faire ?": "9433ef26376e",
    "Mon enfant peut-il conduire à 17 ans ?": "1a66fbae8fc6",
-   "Puis-je conduire une camionnette avec le permis B ?": "04e0223410b7"
+   "Puis-je conduire une camionnette avec le permis B ?": "04e0223410b7",
+   "Ma voiture est à la fourrière, comment la récupérer ?": "11723b8ab21f",
+   "J'ai reçu une amende de stationnement, comment la payer ?": "35e27f71937a"
   },
   "probleme_logement": {
    "corps": "9cabe761e72c",
@@ -2221,7 +2240,8 @@
    "Acheter sur plan (VEFA) : quand dois-je payer ?": "f10b83ef6990",
    "Je loue mon garage, mon parking ou mon logement : dois-je le déclarer ?": "2e21134e7a48",
    "Ma maison neuve a des fissures ou des défauts, qui doit réparer ?": "fab995df8420",
-   "Je veux louer mon appartement, quelles sont mes obligations ?": "c62118c848ac"
+   "Je veux louer mon appartement, quelles sont mes obligations ?": "c62118c848ac",
+   "J'ai acheté un logement et je découvre un défaut caché, que faire ?": "d9c6f496fa78"
   },
   "vehicule": {
    "corps": "f6cb06fe922b",
@@ -2272,7 +2292,8 @@
    "Comment ouvrir un restaurant ou un café ?": "474cab035200",
    "Peut-on exercer une activité indépendante en plus d'un emploi salarié ?": "16d433df8b96",
    "Faut-il une autorisation pour vendre en ligne ?": "e249de432e96",
-   "Puis-je vendre des gâteaux ou des confitures faits maison ?": "c94b83eeada3"
+   "Puis-je vendre des gâteaux ou des confitures faits maison ?": "c94b83eeada3",
+   "Mon client ne paie pas ma facture, que faire ?": "f3757fcc6432"
   },
   "etudes": {
    "corps": "0653a7f266e7",
@@ -2695,7 +2716,8 @@
    "Je suis en période d'essai et je veux partir, comment faire ?": "85c09862267a",
    "Puis-je démissionner sans faire mon préavis ?": "c9a6f27d4f70",
    "Comment savoir si mon employeur m'a déclaré ?": "433f73ab9bd3",
-   "Mon employeur doit-il payer mes frais de télétravail ?": "bca43c3e3b71"
+   "Mon employeur doit-il payer mes frais de télétravail ?": "bca43c3e3b71",
+   "Mon employeur peut-il refuser le télétravail ?": "be95a525540e"
   },
   "chomage": {
    "corps": "4db5e95c91fe",
@@ -2766,7 +2788,9 @@
    "Mon enfant a une maladie, comment l'école peut-elle s'en occuper ?": "eed8888c5a24",
    "Mon enfant est handicapé ou autiste, dans quelle école ira-t-il ?": "475a54f4b04c",
    "Puis-je faire l'école à la maison à mon enfant ?": "5cccccb8d52e",
-   "Mon enfant doit-il redoubler, et qui décide ?": "7b1266fb603d"
+   "Mon enfant doit-il redoubler, et qui décide ?": "7b1266fb603d",
+   "Les livres scolaires du lycée sont-ils gratuits ?": "e6d54fc7afdd",
+   "Qui décide dans quel lycée ou quelle section mon enfant ira ?": "6b92813c8697"
   },
   "impots_classes": {
    "corps": "3cd43f39e2fa",
@@ -2819,7 +2843,9 @@
    "Combien coûte un excès de vitesse au Luxembourg ?": "ce77c2855089",
    "J'ai perdu mon permis de conduire, ou on me l'a volé, que faire ?": "9433ef26376e",
    "Mon enfant peut-il conduire à 17 ans ?": "1a66fbae8fc6",
-   "Puis-je conduire une camionnette avec le permis B ?": "04e0223410b7"
+   "Puis-je conduire une camionnette avec le permis B ?": "04e0223410b7",
+   "Ma voiture est à la fourrière, comment la récupérer ?": "11723b8ab21f",
+   "J'ai reçu une amende de stationnement, comment la payer ?": "35e27f71937a"
   },
   "allocations": {
    "corps": "92eedb73537f",
@@ -3144,7 +3170,8 @@
    "Acheter sur plan (VEFA) : quand dois-je payer ?": "f10b83ef6990",
    "Je loue mon garage, mon parking ou mon logement : dois-je le déclarer ?": "2e21134e7a48",
    "Ma maison neuve a des fissures ou des défauts, qui doit réparer ?": "fab995df8420",
-   "Je veux louer mon appartement, quelles sont mes obligations ?": "c62118c848ac"
+   "Je veux louer mon appartement, quelles sont mes obligations ?": "c62118c848ac",
+   "J'ai acheté un logement et je découvre un défaut caché, que faire ?": "d9c6f496fa78"
   },
   "telecom": {
    "corps": "ac4d81bd6a3a",
@@ -3165,7 +3192,8 @@
    "Comment ouvrir un restaurant ou un café ?": "474cab035200",
    "Peut-on exercer une activité indépendante en plus d'un emploi salarié ?": "16d433df8b96",
    "Faut-il une autorisation pour vendre en ligne ?": "e249de432e96",
-   "Puis-je vendre des gâteaux ou des confitures faits maison ?": "c94b83eeada3"
+   "Puis-je vendre des gâteaux ou des confitures faits maison ?": "c94b83eeada3",
+   "Mon client ne paie pas ma facture, que faire ?": "f3757fcc6432"
   },
   "etudes": {
    "corps": "0653a7f266e7",
