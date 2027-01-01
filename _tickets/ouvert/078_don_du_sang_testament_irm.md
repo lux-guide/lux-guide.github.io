@@ -45,3 +45,7 @@ Tenu par : Lux guide (foyer), 1er janvier 2027.
 **Fait le 01-01-2027** : « Quel est le taux de TVA au Luxembourg ? » sur la fiche Coût de la vie, en six langues, d'après la page « taux de TVA » de l'administration (pfi.public.lu) : 17 %, 14 %, 8 % et 3 %. « Quand sont les soldes ? » ouvrait le congé sans solde : corrigé. Quatre essais en français, un par autre langue.
 
 **Pas vérifié** : la liste des produits de chaque taux (annexes A, B et C de la loi du 12 février 1979), la réponse le dit ; la page lue ne porte pas de date. « Solde de tout compte » ouvre le certificat de travail : pas de réponse dédiée, pas de source lue.
+
+**Fait le 01-01-2027** : « Comment voter par correspondance, et peut-on donner une procuration ? » sur la fiche Voter, en six langues, d'après la page Guichet.lu « voter par correspondance aux élections communales » (mise à jour le 30-11-2026) : pas de procuration, demande à la commune entre 12 semaines et 25 jours avant le scrutin (40 jours pour l'étranger), lettre de convocation en recommandé, enveloppe au bureau de vote avant 14 heures. Trois essais en français, un par autre langue. « Comment faire une procuration ? » seule continue d'ouvrir « Un proche peut-il faire mes démarches à ma place ? ».
+
+**Pas vérifié** : les pages du vote par correspondance aux législatives et aux européennes n'ont pas été lues, la réponse ne parle que des communales.

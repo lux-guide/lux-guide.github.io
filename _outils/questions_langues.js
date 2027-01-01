@@ -10,6 +10,7 @@ var ATTENDU = {
   en: {
     "parental leave for cross-border workers in Luxembourg": "conge_parental",
     "am I entitled to préretraite": "pension",
+    "how do I vote by post in the local elections": "vote",
     "what is the VAT rate in Luxembourg": "cout_vie",
     "how do I apply for family allowance": "allocations",
     "is my money protected if my bank fails": "banque",
@@ -157,6 +158,7 @@ var ATTENDU = {
   pt: {
     "licença parental para trabalhador fronteiriço": "conge_parental",
     "tenho direito à pré-reforma": "pension",
+    "como votar por correspondência nas eleições": "vote",
     "qual é a taxa de IVA no Luxemburgo": "cout_vie",
     "como peço o abono de família": "allocations",
     "o meu dinheiro está protegido se o meu banco falir": "banque",
@@ -304,6 +306,7 @@ var ATTENDU = {
   de: {
     "Elternurlaub für Grenzgänger in Luxemburg": "conge_parental",
     "habe ich Anspruch auf den Vorruhestand": "pension",
+    "wie wähle ich per Briefwahl": "vote",
     "wie hoch ist die Mehrwertsteuer in Luxemburg": "cout_vie",
     "wie beantrage ich das Kindergeld": "allocations",
     "ist mein Geld geschützt, wenn meine Bank pleitegeht": "banque",
@@ -451,6 +454,7 @@ var ATTENDU = {
   it: {
     "congedo parentale per un frontaliere": "conge_parental",
     "ho diritto al prepensionamento": "pension",
+    "come voto per corrispondenza alle elezioni comunali": "vote",
     "qual è l'aliquota IVA in Lussemburgo": "cout_vie",
     "come chiedo gli assegni familiari": "allocations",
     "il mio denaro è protetto se la mia banca fallisce": "banque",
@@ -597,6 +601,7 @@ var ATTENDU = {
   es: {
     "permiso parental para trabajador fronterizo": "conge_parental",
     "tengo derecho a la prejubilación": "pension",
+    "¿cómo voto por correo en las elecciones municipales?": "vote",
     "¿cuál es el tipo de IVA en Luxemburgo?": "cout_vie",
     "¿cómo solicito las prestaciones familiares?": "allocations",
     "¿está protegido mi dinero si mi banco quiebra?": "banque",

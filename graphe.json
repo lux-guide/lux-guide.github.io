@@ -1438,7 +1438,10 @@
     "it": "https://lux-guide.github.io/it/votare.html",
     "es": "https://lux-guide.github.io/es/votar.html"
    },
-   "organismes": []
+   "organismes": [
+    "commune",
+    "guichet"
+   ]
   },
   {
    "id": "energie",

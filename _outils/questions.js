@@ -1547,6 +1547,7 @@ var ATTENDU = {
   "Comment demander les allocations familiales ?": "allocations", "Comment toucher les allocations familiales ?": "allocations", "Quels documents pour la demande d'allocations familiales ?": "allocations",
   "Quel est le taux de TVA ?": "cout_vie", "Combien est la TVA au Luxembourg ?": "cout_vie",
   "Quand sont les soldes ?": "cout_vie", "C'est quand les soldes d'été ?": "cout_vie",
+  "Comment voter par correspondance ?": "vote", "Comment faire une procuration pour voter ?": "vote", "Je serai absent le jour des élections, que faire ?": "vote",
   "Ai-je droit à la préretraite ?": "pension", "Comment partir en préretraite à 57 ans ?": "pension", "préretraite travail de nuit": "pension",
   "Frontalier : ai-je droit au congé parental ?": "conge_parental",
   "Frontalier : ai-je droit au chômage luxembourgeois ?": "chomage",
