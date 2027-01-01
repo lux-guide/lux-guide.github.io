@@ -1518,6 +1518,8 @@ var ATTENDU = {
   "Je suis citoyen de l'Union européenne, ai-je besoin d'une autorisation pour venir travailler ?": "arrivee", "Faut-il un visa quand on est français ?": "arrivee", "Je suis portugais, ai-je besoin d'un permis de travail ?": "arrivee",
   "Comment devenir bénévole au Luxembourg ?": "langues", "Comment devenir bénévole ?": "langues", "Je veux faire du bénévolat": "langues", "Comment devenir pompier volontaire ?": "langues",
   "Je pars vivre à l'étranger à la retraite, où ma pension luxembourgeoise est-elle imposée ?": "pension", "Je pars à la retraite à l'étranger, ma pension est-elle imposée ?": "pension", "Je touche une pension luxembourgeoise en France, où payer l'impôt ?": "pension",
+  "Puis-je conduire avec mes plaques françaises ?": "vehicule", "Combien de temps puis-je rouler avec mes plaques étrangères ?": "vehicule", "Mon enfant peut-il aller à la crèche au Luxembourg si j'habite en France ?": "garde", "Frontalier français : qui paie mes indemnités maladie ?": "maladie",
+  "Je suis frontalier, puis-je rouler chez moi avec une voiture de société luxembourgeoise ?": "contrat_travail", "Puis-je avoir une voiture de société en habitant en Belgique ?": "contrat_travail",
   "Ai-je droit à la préretraite ?": "pension", "Comment partir en préretraite à 57 ans ?": "pension", "préretraite travail de nuit": "pension",
   "Frontalier : ai-je droit au congé parental ?": "conge_parental",
   "Frontalier : ai-je droit au chômage luxembourgeois ?": "chomage",

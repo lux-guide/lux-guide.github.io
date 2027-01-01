@@ -10,6 +10,7 @@ var ATTENDU = {
   en: {
     "parental leave for cross-border workers in Luxembourg": "conge_parental",
     "am I entitled to préretraite": "pension",
+    "cross-border worker driving a Luxembourg company car at home": "contrat_travail",
     "where is my Luxembourg pension taxed if I retire abroad": "pension",
     "how do I become a volunteer": "langues",
     "I am an EU citizen, do I need a work permit": "arrivee",
@@ -138,6 +139,7 @@ var ATTENDU = {
   pt: {
     "licença parental para trabalhador fronteiriço": "conge_parental",
     "tenho direito à pré-reforma": "pension",
+    "trabalhador fronteiriço com carro de empresa luxemburguês": "contrat_travail",
     "onde é tributada a minha pensão luxemburguesa se for viver para o estrangeiro": "pension",
     "como posso ser voluntário": "langues",
     "sou cidadão da União Europeia, preciso de visto": "arrivee",
@@ -266,6 +268,7 @@ var ATTENDU = {
   de: {
     "Elternurlaub für Grenzgänger in Luxemburg": "conge_parental",
     "habe ich Anspruch auf den Vorruhestand": "pension",
+    "Grenzgänger mit luxemburgischem Firmenwagen zu Hause fahren": "contrat_travail",
     "wo wird meine luxemburgische Rente besteuert, wenn ich ins Ausland ziehe": "pension",
     "wie kann ich mich ehrenamtlich engagieren": "langues",
     "ich bin EU-Bürger, brauche ich eine Arbeitserlaubnis": "arrivee",
@@ -394,6 +397,7 @@ var ATTENDU = {
   it: {
     "congedo parentale per un frontaliere": "conge_parental",
     "ho diritto al prepensionamento": "pension",
+    "frontaliere con auto aziendale lussemburghese": "contrat_travail",
     "dove è tassata la mia pensione lussemburghese se vado all'estero": "pension",
     "come posso fare volontariato": "langues",
     "sono cittadino dell'Unione europea, mi serve un visto": "arrivee",
@@ -521,6 +525,7 @@ var ATTENDU = {
   es: {
     "permiso parental para trabajador fronterizo": "conge_parental",
     "tengo derecho a la prejubilación": "pension",
+    "trabajador fronterizo con coche de empresa luxemburgués": "contrat_travail",
     "dónde tributa mi pensión luxemburguesa si me voy al extranjero": "pension",
     "cómo puedo ser voluntario": "langues",
     "soy ciudadano de la Unión Europea, necesito visado": "arrivee",
