@@ -45,18 +45,41 @@
   "fiche": "allocations"
  },
  {
-  "id": "vie-chere-2026",
-  "date": "2026-12-28",
-  "fin": "2026-12-31",
-  "theme": "Argent",
-  "titre": "Allocation de vie chère 2026 : à demander avant le 31 décembre",
-  "resume": "Elle va de 1 817 à 3 637 euros selon la taille du ménage, pour les revenus modestes, et la prime énergie se demande avec. La demande complète part au plus tard le jeudi 31 décembre 2026 au Fonds national de solidarité.",
-  "change": "Le cachet de la poste fait foi. Après cette date, la demande est refusée. Il faut habiter le Luxembourg depuis au moins trois mois.",
+  "id": "lu-alert-janvier",
+  "date": "2026-12-31",
+  "fin": "2027-01-04",
+  "theme": "Services publics",
+  "titre": "Lundi 4 janvier, un SMS d'alerte arrivera : c'est un test",
+  "resume": "À partir de 11 heures, l'État teste les sirènes, le SMS LU-Alert et un nouveau moyen, les panneaux des autoroutes. Tous les téléphones reliés à un réseau luxembourgeois sont visés, ceux des frontaliers aussi.",
+  "change": "Il n'y a rien à faire. En cas de vraie alerte, le message dit comment se protéger.",
   "source": [
-   "Guichet.lu, allocation de vie chère et prime énergie",
-   "https://guichet.public.lu/fr/citoyens/aides/famille-education/revenus-modestes/allocation-vie-chere.html"
-  ],
-  "fiche": "changements_2027"
+   "Gouvernement, communiqué du 31 décembre 2026",
+   "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/31-lu-alert.html"
+  ]
+ },
+ {
+  "id": "grippe-aviaire-2026",
+  "date": "2026-12-31",
+  "theme": "Animaux",
+  "titre": "Grippe aviaire : poules et volailles doivent rester enfermées",
+  "resume": "Un cas a été trouvé le 30 décembre sur une oie sauvage à Wintrange, dans la commune de Schengen. Les volailles restent dans un local fermé, ou dehors sous un filet, jusqu'à nouvel ordre.",
+  "change": "Cela vaut pour toute détention de volailles. Nourrissez-les à l'intérieur et signalez à un vétérinaire toute mort anormale. Les marchés et expositions d'oiseaux sont interdits.",
+  "source": [
+   "Administration vétérinaire, communiqué du 31 décembre 2026",
+   "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/31-grippe-aviaire.html"
+  ]
+ },
+ {
+  "id": "data-public-coupe",
+  "date": "2026-12-31",
+  "theme": "Services publics",
+  "titre": "Le portail des données publiques est coupé à son tour",
+  "resume": "Après une cyberattaque, l'État a mis data.public.lu hors ligne par précaution. Aucune date de retour n'est donnée.",
+  "change": "Nos chiffres restent affichés : ils sont enregistrés dans ce site. Seuls les liens vers ce portail peuvent ne pas s'ouvrir.",
+  "source": [
+   "Gouvernement, communiqué du 31 décembre 2026",
+   "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/31-data-public.html"
+  ]
  },
  {
   "id": "prefinancement-2027",

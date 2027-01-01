@@ -8,6 +8,7 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "what is the minimum pension": "pension",
     "can I drive with a UK licence": "permis", "buy a flat as a foreigner": "achat", "is my diploma recognised": "emploi",
     "my son has to repeat the year": "ecole", "cancel my gym membership": "cout_vie", "are donations tax deductible": "deductions",
     "I lost my car papers": "vehicule", "my vehicle registration was stolen": "vehicule", "I worked in Germany and Luxembourg who pays my pension": "pension", "asbestos in my roof": "emmenagement",
@@ -112,6 +113,7 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "pensão mínima": "pension",
     "trabalho na construção quantas férias": "conges",
     "o meu filho vai repetir o ano": "ecole", "quero cancelar o ginásio": "cout_vie", "os donativos descontam nos impostos": "deductions",
     "perdi o livrete do carro": "vehicule", "trabalhei em Portugal e no Luxemburgo quem paga a pensão": "pension", "tenho amianto no telhado": "emmenagement",
@@ -217,6 +219,7 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "wie hoch ist die Mindestrente": "pension",
     "mein Sohn muss die Klasse wiederholen": "ecole", "Fitnessstudio kündigen": "cout_vie", "kann ich Spenden von der Steuer absetzen": "deductions",
     "Fahrzeugschein verloren": "vehicule", "ich habe in Deutschland und Luxemburg gearbeitet wer zahlt die Rente": "pension", "gibt es Asbest in meinem Dach": "emmenagement",
     "wann beginnt der Schlussverkauf": "cout_vie", "wann kommt der nächste Index": "cout_vie", "wann wird das Kindergeld gezahlt": "allocations", "wann kommt das Arbeitslosengeld": "chomage", "wann wird die Rente gezahlt": "pension", "der Strom ist ausgefallen wen rufe ich an": "energie",
@@ -321,7 +324,8 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
-    "quanto costa andare dal medico": "assurance_sante", "quanto si guadagna in Lussemburgo": "cout_vie",
+    "quanto è la pensione minima": "pension",
+    "quanto costa il medico": "assurance_sante", "quanto si guadagna in Lussemburgo": "cout_vie",
     "mio figlio deve ripetere l'anno": "ecole", "disdire la palestra": "cout_vie", "le donazioni si possono dedurre dalle tasse": "deductions",
     "ho perso il libretto della macchina": "vehicule", "ho lavorato in Italia e in Lussemburgo chi paga la pensione": "pension", "ho dell'amianto sul tetto di casa": "emmenagement",
     "quando cominciano i saldi": "cout_vie", "quando arriva il prossimo indice": "cout_vie", "in che giorno pagano gli assegni familiari": "allocations", "quando pagano la disoccupazione": "chomage", "quando pagano la pensione": "pension", "è andata via la corrente chi chiamo": "energie",
@@ -426,6 +430,7 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "cuánto es la pensión mínima en Luxemburgo": "pension",
     "mi hijo tiene que repetir curso": "ecole", "darme de baja del gimnasio": "cout_vie", "las donaciones desgravan en la declaración": "deductions",
     "he perdido los papeles del coche": "vehicule", "trabajé en España y en Luxemburgo quién paga la pensión": "pension", "amianto en el tejado": "emmenagement",
     "cuándo empiezan las rebajas": "cout_vie", "cuándo será el próximo índex": "cout_vie", "qué día pagan las prestaciones familiares": "allocations", "cuándo pagan el paro": "chomage", "cuándo se paga la pensión": "pension", "se ha ido la luz en casa a quién llamo": "energie",

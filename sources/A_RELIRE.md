@@ -1,6 +1,6 @@
 # Sources à relire
 
-Écrit par `node _outils/sources.js`, passage du 2026-12-31. Ne pas modifier à la main.
+Écrit par `node _outils/sources.js`, passage du 2027-01-01. Ne pas modifier à la main.
 
 Marche à suivre : ouvrir la page, comparer avec chaque fiche citée, corriger la fiche et sa mention « page lue le », relancer `node _outils/pages.js`, puis `node _outils/sources.js --lu <morceau de l'adresse>`.
 
@@ -8,9 +8,18 @@ Marche à suivre : ouvrir la page, comparer avec chaque fiche citée, corriger l
 
 Rien.
 
-## Liens cassés (0)
+## Liens cassés (2)
 
-Rien.
+Chercher la nouvelle adresse sur le même site officiel, ou retirer l'affirmation.
+
+- [ ] Guichet.lu, allocation de vie chère et prime énergie
+  https://guichet.public.lu/fr/citoyens/aides/famille-education/revenus-modestes/allocation-vie-chere.html
+  Cité par : actualites/vie-chere-2026
+  Ne répond plus depuis le 2027-01-01 (code 404)
+- [ ] Baloise, assurance auto Drive
+  https://www.baloise.lu/fr/particuliers/mon-assurance-luxembourg/assurance-auto.html
+  Cité par : fiche/assurance_auto
+  Ne répond plus depuis le 2027-01-01 (code 406)
 
 ## Impossibles à vérifier d'ici (17)
 

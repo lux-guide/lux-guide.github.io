@@ -29,7 +29,7 @@
    "Je n'arrive plus à payer mon loyer, qui peut m'aider ?": "b82eb5235822",
    "Comment avoir un avocat gratuit ?": "02a4573756e5",
    "J'ai trop de dettes, existe-t-il une procédure ?": "86e6d238110c",
-   "Qu'est-ce que le REVIS et qui y a droit ?": "a3830d0e7067",
+   "Qu'est-ce que le REVIS et qui y a droit ?": "5a4c1db8ef9d",
    "J'ai reçu une ordonnance de paiement ou un huissier, que faire ?": "c4aa978dd894",
    "Je n'arrive plus à payer mes factures, qui peut m'aider ?": "647a17853090",
    "L'autre parent ne paie pas la pension alimentaire, que faire ?": "ec7bd94f72bc",
@@ -268,7 +268,7 @@
    "Combien est remboursé un rendez-vous chez le médecin ?": "d769b842192e",
    "Les soins chez le dentiste sont-ils remboursés ?": "77d8b5987fe5",
    "Mon conjoint ne travaille pas, a-t-il l'assurance maladie avec moi ?": "c219b5d09c0b",
-   "Je n'ai pas de travail, comment avoir une assurance maladie ?": "2c5423bed025",
+   "Je n'ai pas de travail, comment avoir une assurance maladie ?": "3f476f0bfd33",
    "Combien coûte un séjour à l'hôpital ?": "b0b52002f99f",
    "Suis-je couvert si je tombe malade en vacances à l'étranger ?": "bd3f354c7dc2",
    "Les lunettes sont-elles remboursées ?": "5eb32729857c",
@@ -417,7 +417,8 @@
    "Puis-je récupérer mes cotisations de retraite avant 65 ans ?": "9a3716c0d1b8",
    "Puis-je racheter des années de retraite ?": "0bec7d360020",
    "Quel jour la pension est-elle versée ?": "7821f526e11e",
-   "J'ai travaillé dans plusieurs pays, qui paie ma pension ?": "7370989366e9"
+   "J'ai travaillé dans plusieurs pays, qui paie ma pension ?": "7370989366e9",
+   "Quelle est la pension minimum au Luxembourg ?": "555e512f6352"
   },
   "sante_pratique": {
    "corps": "9c3e15276e63",
@@ -621,7 +622,7 @@
    "Comment demander l'assurance dépendance ?": "59f9c651a17d",
    "Mon enfant a un handicap, quelle aide financière ?": "ec5816cff4e6",
    "Comment mettre un parent sous tutelle ?": "6c61489c5357",
-   "Je suis adulte et handicapé, à quelles aides ai-je droit ?": "c51da52fe9cd",
+   "Je suis adulte et handicapé, à quelles aides ai-je droit ?": "4547324c4c84",
    "Ma mère ou mon père perd la mémoire, vers qui me tourner ?": "f8efcd271a01"
   },
   "langues": {
@@ -798,7 +799,7 @@
    "Que visiter au Luxembourg ?": "9ec467db664a",
    "Où sortir avec des enfants ?": "eaaa488e5f9a",
    "Quels musées sont gratuits au Luxembourg ?": "cb2dd6e2f831",
-   "Comment aller au concert ou au théâtre avec un petit revenu ?": "73b457839dac",
+   "Comment aller au concert ou au théâtre avec un petit revenu ?": "072f62817d2b",
    "Où se promener ou randonner au Luxembourg ?": "3459643e73f1",
    "Quelles fêtes ont lieu chaque année au Luxembourg ?": "c9a9db4b1294",
    "Combien coûte la visite des casemates et du château de Vianden ?": "f9a2b19cd895",
@@ -869,7 +870,7 @@
    "Je n'arrive plus à payer mon loyer, qui peut m'aider ?": "b82eb5235822",
    "Comment avoir un avocat gratuit ?": "02a4573756e5",
    "J'ai trop de dettes, existe-t-il une procédure ?": "86e6d238110c",
-   "Qu'est-ce que le REVIS et qui y a droit ?": "a3830d0e7067",
+   "Qu'est-ce que le REVIS et qui y a droit ?": "5a4c1db8ef9d",
    "J'ai reçu une ordonnance de paiement ou un huissier, que faire ?": "c4aa978dd894",
    "Je n'arrive plus à payer mes factures, qui peut m'aider ?": "647a17853090",
    "L'autre parent ne paie pas la pension alimentaire, que faire ?": "ec7bd94f72bc",
@@ -1089,7 +1090,7 @@
    "Combien est remboursé un rendez-vous chez le médecin ?": "d769b842192e",
    "Les soins chez le dentiste sont-ils remboursés ?": "77d8b5987fe5",
    "Mon conjoint ne travaille pas, a-t-il l'assurance maladie avec moi ?": "c219b5d09c0b",
-   "Je n'ai pas de travail, comment avoir une assurance maladie ?": "2c5423bed025",
+   "Je n'ai pas de travail, comment avoir une assurance maladie ?": "3f476f0bfd33",
    "Combien coûte un séjour à l'hôpital ?": "b0b52002f99f",
    "J'habite au Luxembourg mais je travaille dans un pays voisin, où suis-je assuré ?": "0616c154a969",
    "Les lunettes sont-elles remboursées ?": "5eb32729857c",
@@ -1238,7 +1239,8 @@
    "Puis-je récupérer mes cotisations de retraite avant 65 ans ?": "9a3716c0d1b8",
    "Puis-je racheter des années de retraite ?": "0bec7d360020",
    "Quel jour la pension est-elle versée ?": "7821f526e11e",
-   "J'ai travaillé dans plusieurs pays, qui paie ma pension ?": "7370989366e9"
+   "J'ai travaillé dans plusieurs pays, qui paie ma pension ?": "7370989366e9",
+   "Quelle est la pension minimum au Luxembourg ?": "555e512f6352"
   },
   "sante_pratique": {
    "corps": "9c3e15276e63",
@@ -1442,7 +1444,7 @@
    "Comment demander l'assurance dépendance ?": "59f9c651a17d",
    "Mon enfant a un handicap, quelle aide financière ?": "ec5816cff4e6",
    "Comment mettre un parent sous tutelle ?": "6c61489c5357",
-   "Je suis adulte et handicapé, à quelles aides ai-je droit ?": "c51da52fe9cd",
+   "Je suis adulte et handicapé, à quelles aides ai-je droit ?": "4547324c4c84",
    "Ma mère ou mon père perd la mémoire, vers qui me tourner ?": "f8efcd271a01"
   },
   "langues": {
@@ -1619,7 +1621,7 @@
    "Que visiter au Luxembourg ?": "9ec467db664a",
    "Où sortir avec des enfants ?": "eaaa488e5f9a",
    "Quels musées sont gratuits au Luxembourg ?": "cb2dd6e2f831",
-   "Comment aller au concert ou au théâtre avec un petit revenu ?": "73b457839dac",
+   "Comment aller au concert ou au théâtre avec un petit revenu ?": "072f62817d2b",
    "Où se promener ou randonner au Luxembourg ?": "3459643e73f1",
    "Quelles fêtes ont lieu chaque année au Luxembourg ?": "c9a9db4b1294",
    "Combien coûte la visite des casemates et du château de Vianden ?": "f9a2b19cd895",
@@ -1690,7 +1692,7 @@
    "Je n'arrive plus à payer mon loyer, qui peut m'aider ?": "b82eb5235822",
    "Comment avoir un avocat gratuit ?": "02a4573756e5",
    "J'ai trop de dettes, existe-t-il une procédure ?": "86e6d238110c",
-   "Qu'est-ce que le REVIS et qui y a droit ?": "a3830d0e7067",
+   "Qu'est-ce que le REVIS et qui y a droit ?": "5a4c1db8ef9d",
    "J'ai reçu une ordonnance de paiement ou un huissier, que faire ?": "c4aa978dd894",
    "Je n'arrive plus à payer mes factures, qui peut m'aider ?": "647a17853090",
    "L'autre parent ne paie pas la pension alimentaire, que faire ?": "ec7bd94f72bc",
@@ -1910,7 +1912,7 @@
    "Combien est remboursé un rendez-vous chez le médecin ?": "d769b842192e",
    "Les soins chez le dentiste sont-ils remboursés ?": "77d8b5987fe5",
    "Mon conjoint ne travaille pas, a-t-il l'assurance maladie avec moi ?": "c219b5d09c0b",
-   "Je n'ai pas de travail, comment avoir une assurance maladie ?": "2c5423bed025",
+   "Je n'ai pas de travail, comment avoir une assurance maladie ?": "3f476f0bfd33",
    "Combien coûte un séjour à l'hôpital ?": "b0b52002f99f",
    "Suis-je couvert si je tombe malade en vacances à l'étranger ?": "bd3f354c7dc2",
    "Les lunettes sont-elles remboursées ?": "5eb32729857c",
@@ -2059,7 +2061,8 @@
    "Puis-je récupérer mes cotisations de retraite avant 65 ans ?": "9a3716c0d1b8",
    "Puis-je racheter des années de retraite ?": "0bec7d360020",
    "Quel jour la pension est-elle versée ?": "7821f526e11e",
-   "J'ai travaillé dans plusieurs pays, qui paie ma pension ?": "7370989366e9"
+   "J'ai travaillé dans plusieurs pays, qui paie ma pension ?": "7370989366e9",
+   "Quelle est la pension minimum au Luxembourg ?": "555e512f6352"
   },
   "sante_pratique": {
    "corps": "9c3e15276e63",
@@ -2263,7 +2266,7 @@
    "Comment demander l'assurance dépendance ?": "59f9c651a17d",
    "Mon enfant a un handicap, quelle aide financière ?": "ec5816cff4e6",
    "Comment mettre un parent sous tutelle ?": "6c61489c5357",
-   "Je suis adulte et handicapé, à quelles aides ai-je droit ?": "c51da52fe9cd",
+   "Je suis adulte et handicapé, à quelles aides ai-je droit ?": "4547324c4c84",
    "Ma mère ou mon père perd la mémoire, vers qui me tourner ?": "f8efcd271a01"
   },
   "langues": {
@@ -2440,7 +2443,7 @@
    "Que visiter au Luxembourg ?": "9ec467db664a",
    "Où sortir avec des enfants ?": "eaaa488e5f9a",
    "Quels musées sont gratuits au Luxembourg ?": "cb2dd6e2f831",
-   "Comment aller au concert ou au théâtre avec un petit revenu ?": "73b457839dac",
+   "Comment aller au concert ou au théâtre avec un petit revenu ?": "072f62817d2b",
    "Où se promener ou randonner au Luxembourg ?": "3459643e73f1",
    "Quelles fêtes ont lieu chaque année au Luxembourg ?": "c9a9db4b1294",
    "Combien coûte la visite des casemates et du château de Vianden ?": "f9a2b19cd895",
@@ -2885,7 +2888,8 @@
    "Puis-je récupérer mes cotisations de retraite avant 65 ans ?": "9a3716c0d1b8",
    "Puis-je racheter des années de retraite ?": "0bec7d360020",
    "Quel jour la pension est-elle versée ?": "7821f526e11e",
-   "J'ai travaillé dans plusieurs pays, qui paie ma pension ?": "7370989366e9"
+   "J'ai travaillé dans plusieurs pays, qui paie ma pension ?": "7370989366e9",
+   "Quelle est la pension minimum au Luxembourg ?": "555e512f6352"
   },
   "deductions": {
    "corps": "9fb149ce3cf6",
@@ -2902,7 +2906,7 @@
    "Je n'arrive plus à payer mon loyer, qui peut m'aider ?": "b82eb5235822",
    "Comment avoir un avocat gratuit ?": "02a4573756e5",
    "J'ai trop de dettes, existe-t-il une procédure ?": "86e6d238110c",
-   "Qu'est-ce que le REVIS et qui y a droit ?": "a3830d0e7067",
+   "Qu'est-ce que le REVIS et qui y a droit ?": "5a4c1db8ef9d",
    "J'ai reçu une ordonnance de paiement ou un huissier, que faire ?": "c4aa978dd894",
    "Je n'arrive plus à payer mes factures, qui peut m'aider ?": "647a17853090",
    "L'autre parent ne paie pas la pension alimentaire, que faire ?": "ec7bd94f72bc",
@@ -2986,7 +2990,7 @@
    "Combien est remboursé un rendez-vous chez le médecin ?": "d769b842192e",
    "Les soins chez le dentiste sont-ils remboursés ?": "77d8b5987fe5",
    "Mon conjoint ne travaille pas, a-t-il l'assurance maladie avec moi ?": "c219b5d09c0b",
-   "Je n'ai pas de travail, comment avoir une assurance maladie ?": "2c5423bed025",
+   "Je n'ai pas de travail, comment avoir une assurance maladie ?": "3f476f0bfd33",
    "Combien coûte un séjour à l'hôpital ?": "b0b52002f99f",
    "Suis-je couvert si je tombe malade en vacances à l'étranger ?": "bd3f354c7dc2",
    "Les lunettes sont-elles remboursées ?": "5eb32729857c",
@@ -3108,7 +3112,7 @@
    "Comment demander l'assurance dépendance ?": "59f9c651a17d",
    "Mon enfant a un handicap, quelle aide financière ?": "ec5816cff4e6",
    "Comment mettre un parent sous tutelle ?": "6c61489c5357",
-   "Je suis adulte et handicapé, à quelles aides ai-je droit ?": "c51da52fe9cd",
+   "Je suis adulte et handicapé, à quelles aides ai-je droit ?": "4547324c4c84",
    "Ma mère ou mon père perd la mémoire, vers qui me tourner ?": "f8efcd271a01"
   },
   "langues": {
@@ -3280,7 +3284,7 @@
    "Que visiter au Luxembourg ?": "9ec467db664a",
    "Où sortir avec des enfants ?": "eaaa488e5f9a",
    "Quels musées sont gratuits au Luxembourg ?": "cb2dd6e2f831",
-   "Comment aller au concert ou au théâtre avec un petit revenu ?": "73b457839dac",
+   "Comment aller au concert ou au théâtre avec un petit revenu ?": "072f62817d2b",
    "Où se promener ou randonner au Luxembourg ?": "3459643e73f1",
    "Quelles fêtes ont lieu chaque année au Luxembourg ?": "c9a9db4b1294",
    "Combien coûte la visite des casemates et du château de Vianden ?": "f9a2b19cd895",
