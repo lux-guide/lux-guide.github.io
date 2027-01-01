@@ -103,9 +103,10 @@ module.exports = {
       "Compulsory cover leaves part of the bill to you for a private hospital room, major dental work and glasses. Private top-up insurance is therefore common, sold by local insurers and by some mutual societies. Compare the yearly limits rather than the premiums alone: that is where policies really differ."
     ],
     aRetenir: ["Employee: nothing to do, your employer takes care of it.", "Self-employed: declare to the CCSS within eight days.", "Keep some cash aside: you pay first."],
-    faq: [["Who registers me with social security?", "Your employer, if you are an employee: they declare you to the Joint Social Security Centre and you have nothing to do. Your card then arrives by post. Self-employed people declare their activity themselves, within eight days."]],
-    sources: ["Joint Social Security Centre (CCSS)", "CNS, refund of medical care"],
-    empreinte: "79e37551cb66"
+    faq: [["Who registers me with social security?", "Your employer, if you are an employee: they declare you to the Joint Social Security Centre and you have nothing to do. Your card then arrives by post. Self-employed people declare their activity themselves, within eight days."],
+      ["How do I get my social security card?", "You have nothing to request the first time. The Joint Social Security Centre, the CCSS, issues the card automatically when you are first registered and posts it to your official address, within 3 weeks. Your co-insured spouse or children receive theirs after a request made to the health fund; for a baby born in Luxembourg, everything is automatic. If you need to see a doctor before then, ask your health fund, on MyGuichet.lu, for a provisional certificate, valid for 3 months at most. Card lost or stolen: order a new one on the CCSS website, free of charge. The back of the card is the European Health Insurance Card; it is renewed automatically 2 months before it expires. If nothing arrives, first check your address with the CNS."]],
+    sources: ["Joint Social Security Centre (CCSS)", "CCSS, social security card", "CNS, refund of medical care"],
+    empreinte: "8cb51f43eb1e"
   },
   banque: {
     fichier: "bank-account", titre: "Bank account and payments", seo: "Opening a bank account in Luxembourg", theme: "Settling in",

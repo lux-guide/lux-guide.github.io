@@ -10,6 +10,7 @@ var ATTENDU = {
   en: {
     "parental leave for cross-border workers in Luxembourg": "conge_parental",
     "am I entitled to préretraite": "pension",
+    "how do I get my social security card": "matricule",
     "how do I get a place in a care home": "handicap",
     "cross-border worker, can I get medical care in Luxembourg": "frontalier",
     "who inherits when there is no will": "deces",
@@ -144,6 +145,7 @@ var ATTENDU = {
   pt: {
     "licença parental para trabalhador fronteiriço": "conge_parental",
     "tenho direito à pré-reforma": "pension",
+    "como obtenho o meu cartão de segurança social": "matricule",
     "como conseguir um lugar num lar de idosos para a minha mãe": "handicap",
     "sou fronteiriço, posso ser tratado no Luxemburgo": "frontalier",
     "quem herda quando não há testamento": "deces",
@@ -278,6 +280,7 @@ var ATTENDU = {
   de: {
     "Elternurlaub für Grenzgänger in Luxemburg": "conge_parental",
     "habe ich Anspruch auf den Vorruhestand": "pension",
+    "wie bekomme ich meine Sozialversicherungskarte": "matricule",
     "wie bekomme ich einen Platz im Altenheim": "handicap",
     "Grenzgänger: kann ich mich in Luxemburg behandeln lassen": "frontalier",
     "wer erbt, wenn es kein Testament gibt": "deces",
@@ -412,6 +415,7 @@ var ATTENDU = {
   it: {
     "congedo parentale per un frontaliere": "conge_parental",
     "ho diritto al prepensionamento": "pension",
+    "come ottengo la mia tessera di sicurezza sociale": "matricule",
     "come ottenere un posto in casa di riposo": "handicap",
     "sono frontaliere, posso farmi curare in Lussemburgo": "frontalier",
     "chi eredita quando non c'è testamento": "deces",
@@ -545,6 +549,7 @@ var ATTENDU = {
   es: {
     "permiso parental para trabajador fronterizo": "conge_parental",
     "tengo derecho a la prejubilación": "pension",
+    "cómo consigo mi tarjeta de seguridad social": "matricule",
     "cómo conseguir una plaza en una residencia de mayores": "handicap",
     "soy fronterizo, puedo recibir atención médica en Luxemburgo": "frontalier",
     "quién hereda cuando no hay testamento": "deces",
