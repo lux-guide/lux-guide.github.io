@@ -123,6 +123,10 @@ window.CHAT = (function () {
   // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
+    [/^.{0,12}facture d ?eau.{0,25}(enorme|elevee|trop|explose|double).{0,15}$/, "ma facture d eau est trop elevee que faire"],
+    [/^.{0,10}diplome etranger.{0,40}$/, "mon diplome etranger est il reconnu au luxembourg"],
+    [/^.{0,35}(un|de) garant.{0,15}$/, "je n ai pas l argent pour la garantie locative que faire"],
+    [/^.{0,15}rendre (l |mon |un )?(appartement|logement|maison).{0,10}(nettoyer|menage|propre).{0,10}$/, "dois je repeindre l appartement avant de partir"],
     [/^.{0,20}(vacances|voyage|partir|voyager).{0,25}(arret|conge) (de )?maladie.{0,15}$/, "ai je le droit de sortir ou de partir a l etranger pendant un arret maladie"],
     [/^.{0,15}vendre (ma|sa|une) voiture (en|a l) ?(france|belgique|allemagne|etranger).{0,10}$/, "comment vendre ma voiture au luxembourg"],
     [/^(mon |ma )?(enfant|bebe|fils|fille) (est )?malade.{0,30}$/, "mon enfant est malade puis je rester a la maison"],

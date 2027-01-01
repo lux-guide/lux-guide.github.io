@@ -8,6 +8,7 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "can I sell homemade cakes at the market": "independant", "no inventory was done when I moved in": "bail",
     "how does a joint account with my husband work": "banque", "can I go to the gym while on sick leave": "maladie", "which language do they speak at the nursery": "garde",
     "ING is closing my account, what now": "banque", "what welcome offers do the banks have in Luxembourg": "banque",
     "why is my net salary lower in January": "impots_classes",
@@ -237,6 +238,7 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "kein Übergabeprotokoll beim Einzug gemacht": "bail",
     "darf ich krankgeschrieben Sport treiben": "maladie",
     "ING schließt mein Konto, was nun": "banque",
     "warum ist mein Nettogehalt im Januar niedriger": "impots_classes",
@@ -465,6 +467,7 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "vender pasteles caseros en el mercado": "independant",
     "abrir una cuenta conjunta con mi pareja": "banque",
     "ofertas de bienvenida de los bancos en Luxemburgo": "banque",
     "enviar dinero a mi familia en Brasil": "banque",
