@@ -1555,6 +1555,7 @@ var ATTENDU = {
   "Comment prendre rendez-vous pour une mammographie ?": "sante_pratique", "Le dépistage du cancer du sein est-il gratuit ?": "sante_pratique",
   "J'ai reçu une invitation pour le dépistage du cancer colorectal": "sante_pratique", "Comment commander le kit de dépistage du cancer du côlon ?": "sante_pratique",
   "Je suis frontalier, où suis-je imposé ?": "frontalier", "Je suis frontalier belge, où payer mes impôts ?": "frontalier", "Je suis frontalier, puis-je avoir une bourse pour mon enfant étudiant ?": "etudes", "Je suis frontalier, où vais-je toucher ma retraite ?": "pension", "Je suis frontalier, puis-je demander la nationalité luxembourgeoise ?": "nationalite", "Quelle banque pour mon fils étudiant ?": "banque",
+  "Je suis frontalier, dois-je faire une déclaration d'impôt au Luxembourg ?": "frontalier", "Un non-résident doit-il remplir le modèle 100 ?": "frontalier",
   "Ai-je droit à la préretraite ?": "pension", "Comment partir en préretraite à 57 ans ?": "pension", "préretraite travail de nuit": "pension",
   "Frontalier : ai-je droit au congé parental ?": "conge_parental",
   "Frontalier : ai-je droit au chômage luxembourgeois ?": "chomage",
