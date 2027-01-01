@@ -8,6 +8,7 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "I feel so depressed, what can I do": "sante_pratique", "my father can't live alone anymore": "handicap", "nursing home cost": "handicap",
     "my ex does not pay child support": "coup_dur", "I cannot pay my tax bill": "declaration_impot",
     "are school meals free": "garde", "I need my birth certificate": "papiers",
     "my boss refuses my holidays": "conges",
@@ -143,6 +144,7 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "o meu filho tem febre": "sante_pratique",
     "o meu ex não paga a pensão": "coup_dur",
     "preciso da certidão de nascimento": "papiers", "quanto custa a cantina da escola": "garde",
     "quanto vou receber de reforma": "pension",
@@ -278,6 +280,7 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "ich suche einen Frauenarzt": "sante_pratique", "ich habe mich ausgesperrt": "probleme_logement",
     "wählen bei Kommunalwahlen": "vote", "Erbschaftssteuer zahlen": "deces",
     "ich brauche meine Geburtsurkunde": "papiers", "Schulessen kostenlos": "garde",
     "meine Mutter aus Serbien einladen": "titre_sejour", "unbefristeter Aufenthalt nach 5 Jahren": "titre_sejour",
@@ -415,6 +418,7 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "mio figlio ha la febbre": "sante_pratique", "sono depresso da mesi": "sante_pratique",
     "il mio ex non paga gli alimenti": "coup_dur",
     "mi serve il certificato di nascita": "papiers", "quanto costa la mensa della scuola": "garde",
     "invitare mia madre dall Albania": "titre_sejour", "soggiorno permanente dopo 5 anni": "titre_sejour",
@@ -551,6 +555,7 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "mi hijo tiene fiebre": "sante_pratique", "busco un ginecólogo": "sante_pratique",
     "mi ex no paga la pensión": "coup_dur",
     "necesito mi partida de nacimiento": "papiers", "cuánto cuesta el comedor del colegio": "garde",
     "cuánto será mi pensión": "pension",
