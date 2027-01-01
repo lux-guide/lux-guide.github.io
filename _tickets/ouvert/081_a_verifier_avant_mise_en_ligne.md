@@ -6,10 +6,10 @@ Liste courte pour la relecture de l'auteur : une ligne par point, avec la source
 
 - Héritage sans testament (071) : relu dans le Code civil, articles 731 à 768 et 913 à 916, version consolidée au 1er décembre 2026 (texte du dépôt, `lois/textes/civil.json`). La réponse cite maintenant ces articles.
 - Pension versée à l'étranger (065) : Belgique (article 18, paragraphe 2) et Allemagne (article 17, paragraphe 2) relus dans les conventions publiées par l'ACD. La réponse ne dit plus rien de la France ni du Portugal.
+- Préretraite : âge de 57 ans, 5 ans dans l'entreprise, 20 ans de travail posté, 3 années au plus, taux de 85, 80 puis 75 % et plafond cotisable relus dans le Code du travail, articles L. 582-2, L. 583-1, L. 584-2 et L. 585-1, version consolidée au 1er janvier 2027 (`lois/textes/travail.json`). L'exemple à 4 000 euros (3 400, 3 200, 3 000) est mon calcul.
 
 ## Source ancienne, chiffre non relu dans la loi
 
-- Préretraite (taux de 85, 80 et 75 %) : page de calcul de 2021 ; Code du travail, art. L. 584-1 et suivants, non relu.
 - Congé parental du frontalier : page Guichet.lu du 06-03-2023.
 - Aide financière pour un lycéen : page Guichet.lu du 05-08-2024 ; ni montant ni seuil donnés.
 - Place en maison de retraite : guide de 2019, avant la loi du 23 août 2023, non lue.
