@@ -1221,7 +1221,8 @@ module.exports = {
       { h: "Cosa bisogna chiedere" },
       "L'indennità funeraria (indemnité funéraire) è di 1.289,91 euro all'indice attuale, nel limite delle spese pagate. Mandi le fatture pagate alla cassa malattia della persona, con un estratto dell'atto di morte. La pensione di reversibilità del coniuge o del partner non è automatica: si chiede alla cassa nazionale delle pensioni, a certe condizioni.",
       { h: "La successione" },
-      "La dichiarazione di successione si presenta all'Administration de l'enregistrement entro 6 mesi da un decesso in Lussemburgo. Il termine è di 8 mesi se il decesso è avvenuto in un altro Paese d'Europa, e più lungo oltre. Per le tasse, un vedovo o una vedova tiene la classe 2 per tre anni, poi passa in classe 1a."
+      "La dichiarazione di successione si presenta all'Administration de l'enregistrement entro 6 mesi da un decesso in Lussemburgo. Il termine è di 8 mesi se il decesso è avvenuto in un altro Paese d'Europa, e più lungo oltre. Per le tasse, un vedovo o una vedova tiene la classe 2 per tre anni, poi passa in classe 1a.",
+      "Senza testamento, la legge fissa l'ordine degli eredi: prima i figli e i nipoti, poi il coniuge, poi il padre e la madre insieme ai fratelli e alle sorelle, poi gli altri ascendenti, poi gli zii, le zie e i cugini, infine lo Stato. Il partner di pacs e il convivente non sono in questo elenco."
     ],
     aRetenir: ["Dichiarare nel comune del decesso, con il certificato del medico.", "Pensione di reversibilità e indennità funeraria: bisogna chiederle.", "Dichiarazione di successione: 6 mesi per un decesso in Lussemburgo."],
     faq: [["Un proche est décédé, que faut-il faire ?", "È morto un familiare: cosa devo fare?", "Dichiari il decesso nel comune in cui è avvenuto, con il certificato del medico. Le pompe funebri possono farlo per Lei. Chieda più copie dell'atto, poi avvisi la cassa malattia, la cassa pensioni, il datore di lavoro e la banca."],

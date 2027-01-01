@@ -1386,7 +1386,8 @@ module.exports = {
       { h: "What you must ask for" },
       "The funeral allowance (indemnité funéraire) is 1,289.91 euros at the current index, up to the costs paid. Send the paid invoices to the deceased person's health insurance fund, with an extract of the death certificate. The survivor's pension for the spouse or partner is not automatic: you apply for it to the national pension fund (Caisse nationale d'assurance pension), under conditions.",
       { h: "The inheritance" },
-      "The inheritance declaration is filed with the Administration de l'enregistrement within 6 months of a death in Luxembourg. The time limit is 8 months if the death took place in another European country, and longer beyond. For tax, a widow or widower keeps class 2 for three years, then moves to class 1a."
+      "The inheritance declaration is filed with the Administration de l'enregistrement within 6 months of a death in Luxembourg. The time limit is 8 months if the death took place in another European country, and longer beyond. For tax, a widow or widower keeps class 2 for three years, then moves to class 1a.",
+      "Without a will, the law sets the order of heirs: first the children and grandchildren, then the spouse, then the father and mother together with the brothers and sisters, then the other ascendants, then the uncles, aunts and cousins, and lastly the State. A civil partner (pacs) and an unmarried partner are not on this list."
     ],
     aRetenir: ["Declare at the commune where the death took place, with the doctor's certificate.", "Survivor's pension and funeral allowance: you must ask for them.", "Inheritance declaration: 6 months for a death in Luxembourg."],
     faq: [["How much does a gift of property or money cost, and who handles it?", "A gift made before a Luxembourg notary is subject to duties, which are higher when the family link is more distant: 4.8% between spouses, for example. For a house or land in Luxembourg, the notary is compulsory, and 1% is added. Ask them for the calculation before you sign."],
@@ -1402,7 +1403,7 @@ module.exports = {
       ["A relative has died, what do I need to do?", "Declare the death at the commune where it took place, with the doctor's certificate. The funeral director can do it for you. Ask for several copies of the certificate, then tell the health insurance fund, the pension fund, the employer and the bank."],
       ["How many days off do I get for a death?", "Three days for a spouse, a partner, a parent, a parent-in-law or a child. Five days for a child under 18. One day for a grandparent, a grandchild, a brother or a sister. These days are not taken from your ordinary leave."]],
     sources: ["Indirect tax portal, inheritance", "Guichet.lu, succession without a will", "Guichet.lu, accepting or refusing an inheritance", "Guichet.lu, funeral allowance", "Guichet.lu, gifts and rates", "Guichet.lu, inheritance tax rates", "Guichet.lu, inheritance declaration", "Guichet.lu, wills", "Guichet.lu, declaring a death", "Guichet.lu, special leave", "Guichet.lu, funeral allowance", "Guichet.lu, survivor's pension", "Guichet.lu, tax after the death of a spouse"],
-    empreinte: "477412dd048c"
+    empreinte: "9d26efa44667"
   },
   handicap: {
     fichier: "disability-and-care", titre: "Disability and long-term care", seo: "Disability in Luxembourg: cards, parking, Adapto, long-term care", theme: "Health",

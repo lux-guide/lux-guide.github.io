@@ -1267,7 +1267,8 @@ module.exports = {
       { h: "O que é preciso pedir" },
       "O subsídio de funeral (indemnité funéraire) é de 1 289,91 euros no índice atual, até ao valor das despesas pagas. Envie as faturas pagas à caixa de doença da pessoa, com um extrato da certidão de óbito. A pensão de sobrevivência do cônjuge ou do parceiro não é automática: pede-se à caixa nacional de pensões, com condições.",
       { h: "A herança" },
-      "A declaração de sucessão entrega-se à Administration de l'enregistrement nos 6 meses a seguir a uma morte no Luxemburgo. São 8 meses se a morte aconteceu noutro país da Europa, e mais para além dela. No imposto, um viúvo ou uma viúva fica na classe 2 durante três anos, e passa depois à classe 1a."
+      "A declaração de sucessão entrega-se à Administration de l'enregistrement nos 6 meses a seguir a uma morte no Luxemburgo. São 8 meses se a morte aconteceu noutro país da Europa, e mais para além dela. No imposto, um viúvo ou uma viúva fica na classe 2 durante três anos, e passa depois à classe 1a.",
+      "Sem testamento, a lei fixa a ordem dos herdeiros: primeiro os filhos e netos, depois o cônjuge, depois o pai e a mãe juntamente com os irmãos, depois os outros ascendentes, depois os tios, tias e primos, e por fim o Estado. O parceiro de pacs e o companheiro em união de facto não estão nesta lista."
     ],
     aRetenir: ["Declarar na comuna onde a morte aconteceu, com o atestado do médico.", "Pensão de sobrevivência e subsídio de funeral: é preciso pedi-los.", "Declaração de sucessão: 6 meses para uma morte no Luxemburgo."],
     faq: [["Un proche est décédé, que faut-il faire ?", "Morreu um familiar: que devo fazer?", "Declare a morte na comuna onde aconteceu, com o atestado do médico. A agência funerária pode fazê-lo por si. Peça vários exemplares da certidão, e avise depois a caixa de doença, a caixa de pensões, o patrão e o banco."],

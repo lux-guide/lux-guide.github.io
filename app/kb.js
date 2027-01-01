@@ -1639,7 +1639,8 @@ window.KB = {
         { h: "Ce qu'il faut demander" },
         "L'indemnité funéraire est de 1 289,91 euros à l'indice actuel, dans la limite des frais payés. Envoyez les factures acquittées à la caisse de maladie du défunt, avec un extrait de l'acte de décès. La pension de survie du conjoint ou du partenaire n'est pas automatique : elle se demande à la Caisse nationale d'assurance pension, sous conditions.",
         { h: "La succession" },
-        "La déclaration de succession se dépose à l'Administration de l'enregistrement dans les 6 mois d'un décès au Luxembourg. Le délai est de 8 mois si le décès a eu lieu dans un autre pays d'Europe, et plus long au-delà. Côté impôt, un veuf ou une veuve garde la classe 2 pendant trois ans, puis passe en classe 1a."
+        "La déclaration de succession se dépose à l'Administration de l'enregistrement dans les 6 mois d'un décès au Luxembourg. Le délai est de 8 mois si le décès a eu lieu dans un autre pays d'Europe, et plus long au-delà. Côté impôt, un veuf ou une veuve garde la classe 2 pendant trois ans, puis passe en classe 1a.",
+        "Sans testament, la loi fixe l'ordre des héritiers : d'abord les enfants et petits-enfants, puis le conjoint, puis les père et mère avec les frères et sœurs, puis les autres ascendants, puis les oncles, tantes et cousins, enfin l'État. Le partenaire de pacs et le concubin ne sont pas dans cette liste."
       ],
       aRetenir: [
         "Déclarer à la commune du lieu du décès, avec l'attestation du médecin.",
