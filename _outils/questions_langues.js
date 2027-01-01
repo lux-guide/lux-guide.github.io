@@ -8,6 +8,7 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "wrong bank transfer": "banque", "leave school at 16": "ecole",
     "how much does a dental implant cost": "assurance_sante", "driving without a licence fine": "permis", "build my own house": "achat",
     "fired by text message": "probleme_travail", "affordable housing for cross-border workers": "logement_abordable",
     "forward my mail to my new address": "demenager", "how much is a stamp in Luxembourg": "administration", "I missed a parcel delivery": "administration", "skiing accident abroad who pays": "assurance_sante",
@@ -131,6 +132,7 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "transferência para a conta errada": "banque",
     "herança do meu pai em Portugal": "deces", "o implante dentário é reembolsado": "assurance_sante",
     "despedido por SMS": "probleme_travail",
     "enviar uma encomenda para Portugal": "administration", "reenviar o correio para a nova morada": "demenager",
@@ -254,6 +256,7 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "falsche Überweisung zurückholen": "banque",
     "Haus bauen Genehmigung": "achat", "Zahnkrone Erstattung": "assurance_sante",
     "Ist eine Kündigung per WhatsApp gültig": "probleme_travail",
     "Post nachsenden beim Umzug": "demenager", "Paket verschicken Preis": "administration",
@@ -377,6 +380,7 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "ho fatto un bonifico sbagliato, posso recuperare i soldi": "banque",
     "eredità di mio padre in Italia": "deces",
     "licenziato con un messaggio": "probleme_travail",
     "quanto costa spedire un pacco": "administration",
@@ -499,6 +503,7 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "dejar la escuela a los 16": "ecole",
     "conducir sin carnet multa": "permis",
     "me han despedido por WhatsApp": "probleme_travail",
     "cuánto cuesta enviar un paquete": "administration",
