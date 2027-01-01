@@ -186,7 +186,8 @@
    "Puis-je faire l'école à la maison à mon enfant ?": "5cccccb8d52e",
    "Mon enfant doit-il redoubler, et qui décide ?": "7b1266fb603d",
    "Les livres scolaires du lycée sont-ils gratuits ?": "e6d54fc7afdd",
-   "Qui décide dans quel lycée ou quelle section mon enfant ira ?": "6b92813c8697"
+   "Qui décide dans quel lycée ou quelle section mon enfant ira ?": "6b92813c8697",
+   "Mon ado peut-il quitter l'école à 16 ans ?": "cf1f5f6084d2"
   },
   "impots_classes": {
    "corps": "3cd43f39e2fa",
@@ -306,7 +307,9 @@
    "Puis-je choisir ou changer de caisse de maladie ?": "593c4277ee71",
    "Combien de temps la CNS met-elle à me rembourser ?": "96f34a16476b",
    "Combien sont remboursés les médicaments ?": "cb1ccac40b73",
-   "C'est quoi la CMCM ?": "810ea9cd2cc5"
+   "C'est quoi la CMCM ?": "810ea9cd2cc5",
+   "Une couronne, un bridge ou un implant dentaire, que paie la CNS ?": "d67c9fd4c01a",
+   "Combien d'échographies sont remboursées pendant la grossesse ?": "1007762c8f01"
   },
   "banque": {
    "corps": "a22754196a34",
@@ -333,7 +336,8 @@
    "Quelle banque pour un étudiant ou un enfant ?": "b6b3b42038d7",
    "Que faire si ING ferme mon compte ?": "f4b72e2ea147",
    "Quelles offres de bienvenue les banques font-elles en ce moment ?": "9fd9bf8ea4e6",
-   "Comment marche un compte commun avec mon conjoint ?": "fdc78d2affa3"
+   "Comment marche un compte commun avec mon conjoint ?": "fdc78d2affa3",
+   "Je me suis trompé de compte en faisant un virement, que faire ?": "7de69bb65479"
   },
   "transport": {
    "corps": "ac618b6fa728",
@@ -372,7 +376,8 @@
    "Mon enfant peut-il conduire à 17 ans ?": "1a66fbae8fc6",
    "Puis-je conduire une camionnette avec le permis B ?": "04e0223410b7",
    "Ma voiture est à la fourrière, comment la récupérer ?": "11723b8ab21f",
-   "J'ai reçu une amende de stationnement, comment la payer ?": "35e27f71937a"
+   "J'ai reçu une amende de stationnement, comment la payer ?": "35e27f71937a",
+   "Que risque-t-on si on conduit sans permis ?": "26b96b1cb2da"
   },
   "probleme_logement": {
    "corps": "9cabe761e72c",
@@ -543,7 +548,8 @@
    "Je loue mon garage, mon parking ou mon logement : dois-je le déclarer ?": "2e21134e7a48",
    "Ma maison neuve a des fissures ou des défauts, qui doit réparer ?": "fab995df8420",
    "Je veux louer mon appartement, quelles sont mes obligations ?": "c62118c848ac",
-   "J'ai acheté un logement et je découvre un défaut caché, que faire ?": "d9c6f496fa78"
+   "J'ai acheté un logement et je découvre un défaut caché, que faire ?": "d9c6f496fa78",
+   "Je veux faire bâtir ma maison, par où commencer ?": "f2db07f7da1e"
   },
   "vehicule": {
    "corps": "f6cb06fe922b",
@@ -668,7 +674,8 @@
    "Combien coûte une donation de sa maison à ses enfants ?": "61a2a7243fa6",
    "Mon conjoint est décédé, ai-je droit à une pension ?": "9b5a1a7bb5cd",
    "Puis-je refuser un héritage, par exemple s'il y a des dettes ?": "28b692fcb6c8",
-   "Puis-je donner de l'argent à mon enfant sans passer chez le notaire ?": "c53a96e9711e"
+   "Puis-je donner de l'argent à mon enfant sans passer chez le notaire ?": "c53a96e9711e",
+   "J'hérite d'un parent qui vivait dans un autre pays, dois-je payer ici ?": "af0242163334"
   },
   "handicap": {
    "corps": "b4e74b802751",
@@ -1093,7 +1100,8 @@
    "Puis-je faire l'école à la maison à mon enfant ?": "5cccccb8d52e",
    "Mon enfant doit-il redoubler, et qui décide ?": "7b1266fb603d",
    "Les livres scolaires du lycée sont-ils gratuits ?": "e6d54fc7afdd",
-   "Qui décide dans quel lycée ou quelle section mon enfant ira ?": "6b92813c8697"
+   "Qui décide dans quel lycée ou quelle section mon enfant ira ?": "6b92813c8697",
+   "Mon ado peut-il quitter l'école à 16 ans ?": "cf1f5f6084d2"
   },
   "impots_classes": {
    "corps": "3cd43f39e2fa",
@@ -1194,7 +1202,9 @@
    "Puis-je choisir ou changer de caisse de maladie ?": "593c4277ee71",
    "Combien de temps la CNS met-elle à me rembourser ?": "96f34a16476b",
    "Combien sont remboursés les médicaments ?": "cb1ccac40b73",
-   "C'est quoi la CMCM ?": "810ea9cd2cc5"
+   "C'est quoi la CMCM ?": "810ea9cd2cc5",
+   "Une couronne, un bridge ou un implant dentaire, que paie la CNS ?": "d67c9fd4c01a",
+   "Combien d'échographies sont remboursées pendant la grossesse ?": "1007762c8f01"
   },
   "banque": {
    "corps": "a22754196a34",
@@ -1221,7 +1231,8 @@
    "Quelle banque pour un étudiant ou un enfant ?": "b6b3b42038d7",
    "Que faire si ING ferme mon compte ?": "f4b72e2ea147",
    "Quelles offres de bienvenue les banques font-elles en ce moment ?": "9fd9bf8ea4e6",
-   "Comment marche un compte commun avec mon conjoint ?": "fdc78d2affa3"
+   "Comment marche un compte commun avec mon conjoint ?": "fdc78d2affa3",
+   "Je me suis trompé de compte en faisant un virement, que faire ?": "7de69bb65479"
   },
   "transport": {
    "corps": "ac618b6fa728",
@@ -1260,7 +1271,8 @@
    "Mon enfant peut-il conduire à 17 ans ?": "1a66fbae8fc6",
    "Puis-je conduire une camionnette avec le permis B ?": "04e0223410b7",
    "Ma voiture est à la fourrière, comment la récupérer ?": "11723b8ab21f",
-   "J'ai reçu une amende de stationnement, comment la payer ?": "35e27f71937a"
+   "J'ai reçu une amende de stationnement, comment la payer ?": "35e27f71937a",
+   "Que risque-t-on si on conduit sans permis ?": "26b96b1cb2da"
   },
   "probleme_logement": {
    "corps": "9cabe761e72c",
@@ -1431,7 +1443,8 @@
    "Je loue mon garage, mon parking ou mon logement : dois-je le déclarer ?": "2e21134e7a48",
    "Ma maison neuve a des fissures ou des défauts, qui doit réparer ?": "fab995df8420",
    "Je veux louer mon appartement, quelles sont mes obligations ?": "c62118c848ac",
-   "J'ai acheté un logement et je découvre un défaut caché, que faire ?": "d9c6f496fa78"
+   "J'ai acheté un logement et je découvre un défaut caché, que faire ?": "d9c6f496fa78",
+   "Je veux faire bâtir ma maison, par où commencer ?": "f2db07f7da1e"
   },
   "vehicule": {
    "corps": "f6cb06fe922b",
@@ -1556,7 +1569,8 @@
    "Combien coûte une donation de sa maison à ses enfants ?": "61a2a7243fa6",
    "Mon conjoint est décédé, ai-je droit à une pension ?": "9b5a1a7bb5cd",
    "Puis-je refuser un héritage, par exemple s'il y a des dettes ?": "28b692fcb6c8",
-   "Puis-je donner de l'argent à mon enfant sans passer chez le notaire ?": "c53a96e9711e"
+   "Puis-je donner de l'argent à mon enfant sans passer chez le notaire ?": "c53a96e9711e",
+   "J'hérite d'un parent qui vivait dans un autre pays, dois-je payer ici ?": "af0242163334"
   },
   "handicap": {
    "corps": "b4e74b802751",
@@ -1981,7 +1995,8 @@
    "Puis-je faire l'école à la maison à mon enfant ?": "5cccccb8d52e",
    "Mon enfant doit-il redoubler, et qui décide ?": "7b1266fb603d",
    "Les livres scolaires du lycée sont-ils gratuits ?": "e6d54fc7afdd",
-   "Qui décide dans quel lycée ou quelle section mon enfant ira ?": "6b92813c8697"
+   "Qui décide dans quel lycée ou quelle section mon enfant ira ?": "6b92813c8697",
+   "Mon ado peut-il quitter l'école à 16 ans ?": "cf1f5f6084d2"
   },
   "impots_classes": {
    "corps": "3cd43f39e2fa",
@@ -2082,7 +2097,9 @@
    "Puis-je choisir ou changer de caisse de maladie ?": "593c4277ee71",
    "Combien de temps la CNS met-elle à me rembourser ?": "96f34a16476b",
    "Combien sont remboursés les médicaments ?": "cb1ccac40b73",
-   "C'est quoi la CMCM ?": "810ea9cd2cc5"
+   "C'est quoi la CMCM ?": "810ea9cd2cc5",
+   "Une couronne, un bridge ou un implant dentaire, que paie la CNS ?": "d67c9fd4c01a",
+   "Combien d'échographies sont remboursées pendant la grossesse ?": "1007762c8f01"
   },
   "banque": {
    "corps": "a22754196a34",
@@ -2109,7 +2126,8 @@
    "Quelle banque pour un étudiant ou un enfant ?": "b6b3b42038d7",
    "Que faire si ING ferme mon compte ?": "f4b72e2ea147",
    "Quelles offres de bienvenue les banques font-elles en ce moment ?": "9fd9bf8ea4e6",
-   "Comment marche un compte commun avec mon conjoint ?": "fdc78d2affa3"
+   "Comment marche un compte commun avec mon conjoint ?": "fdc78d2affa3",
+   "Je me suis trompé de compte en faisant un virement, que faire ?": "7de69bb65479"
   },
   "transport": {
    "corps": "ac618b6fa728",
@@ -2148,7 +2166,8 @@
    "Mon enfant peut-il conduire à 17 ans ?": "1a66fbae8fc6",
    "Puis-je conduire une camionnette avec le permis B ?": "04e0223410b7",
    "Ma voiture est à la fourrière, comment la récupérer ?": "11723b8ab21f",
-   "J'ai reçu une amende de stationnement, comment la payer ?": "35e27f71937a"
+   "J'ai reçu une amende de stationnement, comment la payer ?": "35e27f71937a",
+   "Que risque-t-on si on conduit sans permis ?": "26b96b1cb2da"
   },
   "probleme_logement": {
    "corps": "9cabe761e72c",
@@ -2319,7 +2338,8 @@
    "Je loue mon garage, mon parking ou mon logement : dois-je le déclarer ?": "2e21134e7a48",
    "Ma maison neuve a des fissures ou des défauts, qui doit réparer ?": "fab995df8420",
    "Je veux louer mon appartement, quelles sont mes obligations ?": "c62118c848ac",
-   "J'ai acheté un logement et je découvre un défaut caché, que faire ?": "d9c6f496fa78"
+   "J'ai acheté un logement et je découvre un défaut caché, que faire ?": "d9c6f496fa78",
+   "Je veux faire bâtir ma maison, par où commencer ?": "f2db07f7da1e"
   },
   "vehicule": {
    "corps": "f6cb06fe922b",
@@ -2444,7 +2464,8 @@
    "Combien coûte une donation de sa maison à ses enfants ?": "61a2a7243fa6",
    "Mon conjoint est décédé, ai-je droit à une pension ?": "9b5a1a7bb5cd",
    "Puis-je refuser un héritage, par exemple s'il y a des dettes ?": "28b692fcb6c8",
-   "Puis-je donner de l'argent à mon enfant sans passer chez le notaire ?": "c53a96e9711e"
+   "Puis-je donner de l'argent à mon enfant sans passer chez le notaire ?": "c53a96e9711e",
+   "J'hérite d'un parent qui vivait dans un autre pays, dois-je payer ici ?": "af0242163334"
   },
   "handicap": {
    "corps": "b4e74b802751",
@@ -2726,7 +2747,8 @@
    "Quelle banque pour un étudiant ou un enfant ?": "b6b3b42038d7",
    "Que faire si ING ferme mon compte ?": "f4b72e2ea147",
    "Quelles offres de bienvenue les banques font-elles en ce moment ?": "9fd9bf8ea4e6",
-   "Comment marche un compte commun avec mon conjoint ?": "fdc78d2affa3"
+   "Comment marche un compte commun avec mon conjoint ?": "fdc78d2affa3",
+   "Je me suis trompé de compte en faisant un virement, que faire ?": "7de69bb65479"
   },
   "recherche_logement": {
    "corps": "65df36f09ffb",
@@ -2885,7 +2907,8 @@
    "Puis-je faire l'école à la maison à mon enfant ?": "5cccccb8d52e",
    "Mon enfant doit-il redoubler, et qui décide ?": "7b1266fb603d",
    "Les livres scolaires du lycée sont-ils gratuits ?": "e6d54fc7afdd",
-   "Qui décide dans quel lycée ou quelle section mon enfant ira ?": "6b92813c8697"
+   "Qui décide dans quel lycée ou quelle section mon enfant ira ?": "6b92813c8697",
+   "Mon ado peut-il quitter l'école à 16 ans ?": "cf1f5f6084d2"
   },
   "impots_classes": {
    "corps": "3cd43f39e2fa",
@@ -2941,7 +2964,8 @@
    "Mon enfant peut-il conduire à 17 ans ?": "1a66fbae8fc6",
    "Puis-je conduire une camionnette avec le permis B ?": "04e0223410b7",
    "Ma voiture est à la fourrière, comment la récupérer ?": "11723b8ab21f",
-   "J'ai reçu une amende de stationnement, comment la payer ?": "35e27f71937a"
+   "J'ai reçu une amende de stationnement, comment la payer ?": "35e27f71937a",
+   "Que risque-t-on si on conduit sans permis ?": "26b96b1cb2da"
   },
   "allocations": {
    "corps": "92eedb73537f",
@@ -3254,7 +3278,9 @@
    "Puis-je choisir ou changer de caisse de maladie ?": "593c4277ee71",
    "Combien de temps la CNS met-elle à me rembourser ?": "96f34a16476b",
    "Combien sont remboursés les médicaments ?": "cb1ccac40b73",
-   "C'est quoi la CMCM ?": "810ea9cd2cc5"
+   "C'est quoi la CMCM ?": "810ea9cd2cc5",
+   "Une couronne, un bridge ou un implant dentaire, que paie la CNS ?": "d67c9fd4c01a",
+   "Combien d'échographies sont remboursées pendant la grossesse ?": "1007762c8f01"
   },
   "achat": {
    "corps": "64be16e8e6a0",
@@ -3279,7 +3305,8 @@
    "Je loue mon garage, mon parking ou mon logement : dois-je le déclarer ?": "2e21134e7a48",
    "Ma maison neuve a des fissures ou des défauts, qui doit réparer ?": "fab995df8420",
    "Je veux louer mon appartement, quelles sont mes obligations ?": "c62118c848ac",
-   "J'ai acheté un logement et je découvre un défaut caché, que faire ?": "d9c6f496fa78"
+   "J'ai acheté un logement et je découvre un défaut caché, que faire ?": "d9c6f496fa78",
+   "Je veux faire bâtir ma maison, par où commencer ?": "f2db07f7da1e"
   },
   "telecom": {
    "corps": "ac4d81bd6a3a",
@@ -3356,7 +3383,8 @@
    "Combien coûte une donation de sa maison à ses enfants ?": "61a2a7243fa6",
    "Mon conjoint est décédé, ai-je droit à une pension ?": "9b5a1a7bb5cd",
    "Puis-je refuser un héritage, par exemple s'il y a des dettes ?": "28b692fcb6c8",
-   "Puis-je donner de l'argent à mon enfant sans passer chez le notaire ?": "c53a96e9711e"
+   "Puis-je donner de l'argent à mon enfant sans passer chez le notaire ?": "c53a96e9711e",
+   "J'hérite d'un parent qui vivait dans un autre pays, dois-je payer ici ?": "af0242163334"
   },
   "handicap": {
    "corps": "b4e74b802751",

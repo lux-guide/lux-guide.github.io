@@ -123,6 +123,15 @@ window.CHAT = (function () {
   // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
+    [/^.{0,12}a (15|16|17) ans.{0,12}(peut il|peut elle|peut on|a t il le droit de) travailler$/, "quel est le salaire d un job d ete"],
+    [/^.{0,12}(nouveau|nouvelle|nouveaux) (au|a|ici).{0,30}(commencer|faire)$|^.{0,10}arriver? au luxembourg par ou commencer$/, "dans quel ordre faire les demarches en arrivant"],
+    [/^.{0,20}(enfant|bebe|fils|fille) (est )?malade (la|cette|en pleine) nuit.{0,15}$/, "comment trouver un medecin ou un pediatre"],
+    [/^.{0,10}(enfant|fils|fille|gamin).{0,15}(embete|embeter|insulte|frappe|moque|tape).{0,15} (ecole|lycee|classe).{0,15}$/, "mon enfant est harcele a l ecole que faire"],
+    [/^.{0,25}pension (de |du |d )?(france|belgique|allemagne|francaise|belge|allemande).{0,10}impots?.{0,10}$/, "je vis au luxembourg avec une pension francaise belge ou allemande ou payer l impot"],
+    [/^.{0,15}(fermer|cloturer|supprimer) mon compte( en banque| bancaire)?$/, "comment fermer mon compte bancaire"],
+    [/^.{0,10}voisins? (fait|font) (trop |beaucoup )?(de |du )bruit.{0,25}$/, "mon voisin fait du bruit la nuit que faire"],
+    [/^.{0,12}changer de medecin( traitant| referent)?$/, "comment trouver un medecin ou un pediatre"],
+    [/^.{0,20}passeport.{0,20}(combien de temps|delai|prix|cout).{0,15}$/, "comment faire un passeport"],
     [/^.{0,20}(proprietaire|proprio|bailleur) (veut|peut|peut il|voudrait) (visiter|entrer|venir).{0,40}$/, "mon proprietaire peut il entrer chez moi sans prevenir"],
     [/^.{0,10}chauffage (est )?(en panne|casse|ne marche (pas|plus)).{0,20}$/, "le chauffage ou une fuite d eau qui paie la reparation"],
     [/^.{0,25}(garder|garde de|suspendre) (mon|le|du) courrier.{0,25}$/, "j ai rate le facteur combien de temps la poste garde t elle ma lettre ou mon colis"],

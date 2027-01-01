@@ -5,6 +5,7 @@
 "use strict";
 module.exports = {
   en: {
+    "A crown, a bridge or a dental implant, what does the CNS pay?": ["dental crown cost"],
     "My boss fired me by text message or verbally, is it valid?": ["fired by text", "fired by WhatsApp"],
     "Am I covered if I fall ill on holiday abroad?": ["I got sick on holiday in Spain", "European health card", "skiing accident abroad who pays"],
     "I am moving, how do I have my mail forwarded?": ["forward my post", "forward my mail"],
@@ -243,6 +244,8 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "Uma coroa, uma ponte ou um implante dentário, quanto paga a CNS?": ["implante dentário reembolso", "o implante dentário é reembolsado"],
+    "Herdo de um familiar que vivia noutro país, tenho de pagar aqui?": ["herança do meu pai em Portugal", "herança em Portugal"],
     "O meu patrão despediu-me por SMS ou de viva voz, é válido?": ["despedido por WhatsApp"],
     "Estou coberto se ficar doente em férias no meu país?": ["cartão europeu de saúde", "fiquei doente de férias em Portugal quem paga"],
     "Quanto custa enviar uma carta ou uma encomenda?": ["quanto custa um selo"],
@@ -455,6 +458,7 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche", "quanto custa a creche"]
   },
   de: {
+    "Krone, Brücke oder Zahnimplantat: Was zahlt die CNS?": ["Zahnkrone Erstattung", "Zahnersatz Kosten"],
     "Mein Chef hat mir per SMS oder mündlich gekündigt: Gilt das?": ["Kündigung per WhatsApp gültig", "Ist eine Kündigung per WhatsApp gültig", "mündliche Kündigung"],
     "Bin ich versichert, wenn ich im Urlaub im Ausland krank werde?": ["europäische Krankenversicherungskarte"],
     "Ich habe den Briefträger verpasst: Wie lange hebt die Post meinen Brief oder mein Paket auf?": ["Einschreiben nicht abgeholt", "Paket verpasst"],
@@ -690,6 +694,8 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["Kita Kosten", "was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Ho sbagliato conto facendo un bonifico, che cosa faccio?": ["ho fatto un bonifico sbagliato, posso recuperare i soldi", "bonifico sbagliato"],
+    "Eredito da un genitore che viveva in un altro Paese, devo pagare qui?": ["eredità in Italia"],
     "Il capo mi ha licenziato con un SMS o a voce, è valido?": ["licenziato con un messaggio", "licenziato su WhatsApp"],
     "Sono coperto se mi ammalo in vacanza in Italia?": ["tessera sanitaria europea", "malato in vacanza all'estero chi paga"],
     "Non ero in casa quando è passato il postino, per quanto tempo tengono la mia lettera o il pacco?": ["raccomandata non ritirata"],
@@ -906,6 +912,7 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido", "quanto costa l'asilo nido"]
   },
   es: {
+    "Heredo de un familiar que vivía en otro país, ¿tengo que pagar aquí?": ["herencia en España"],
     "Mi jefe me ha despedido por SMS o de palabra, ¿es válido?": ["me han despedido por WhatsApp", "despido verbal"],
     "¿Estoy cubierto si me pongo enfermo de vacaciones en mi país?": ["tarjeta sanitaria europea"],
     "Me mudo, ¿cómo hago para recibir el correo en la nueva dirección?": ["reenviar el correo"],
