@@ -1567,6 +1567,7 @@ var ATTENDU = {
   "Je viens d'arriver, comment trouver un logement rapidement ?": "recherche_logement", "Frontalier, puis-je inscrire mon enfant dans une crèche au Luxembourg ?": "garde",
   "Comment trouver un emploi au Luxembourg depuis l'étranger ?": "emploi", "Comment trouver un emploi au Luxembourg ?": "emploi", "Où chercher du travail ?": "emploi",
   "Mes actions sont-elles imposées à la vente ?": "declaration_impot", "Comment fonctionne l'imposition des cryptomonnaies ?": "declaration_impot", "Quand dois-je rendre ma déclaration d'impôt ?": "declaration_impot", "Que se passe-t-il si je rends ma déclaration en retard ?": "declaration_impot", "Que faire si je ne peux pas payer mon impôt ?": "declaration_impot",
+  "Combien d'impôt vais-je payer ?": "impots_classes", "Combien vais-je payer d'impôts sur mon salaire ?": "impots_classes",
   "Puis-je venir vivre au Luxembourg sans emploi ?": "arrivee", "Citoyen européen sans travail, puis-je rester plus de trois mois ?": "arrivee",
   "Quels papiers pour m'inscrire à la commune ?": "arrivee", "Comment m'inscrire à la commune ?": "arrivee", "Comment trouver un logement ?": "recherche_logement", "Quels documents apporter à la commune en arrivant ?": "arrivee",
   "Frontalier, comment obtenir ma pension luxembourgeoise ?": "pension", "Comment préparer ma retraite ?": "pension", "Je vis ici depuis 20 ans, puis-je devenir luxembourgeois ?": "nationalite",

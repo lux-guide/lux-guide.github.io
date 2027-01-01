@@ -201,6 +201,7 @@ window.CHAT = (function () {
     [/^.{0,15}rendre (l |mon |un )?(appartement|logement|maison).{0,10}(nettoyer|menage|propre).{0,10}$/, "dois je repeindre l appartement avant de partir"],
     [/^.{0,25}touch\w*( je)? (ma |la |une )?(retraite|pension).{0,70}(france|belgique|allemagne|pays).{0,30}$/, "j ai travaille dans plusieurs pays qui paie ma pension"],
     [/^.{0,6}arrive.{0,25}par quoi.{0,20}commenc.{0,6}$/, "dans quel ordre faire les demarches en arrivant"],
+    [/^combien (d impots?|vais je payer d impots?|je vais payer d impots?)( vais je| dois je| je vais| sur mon salaire)?( payer)?( sur mon salaire)?$/, "pourquoi mon salaire net est il plus bas que le brut"],
     [/(lettre recommandee|recommande|colis).{0,20}(pas|non|jamais) (recuperee?|retiree?|reclamee?|alle chercher)/, "j ai rate le facteur combien de temps la poste garde t elle ma lettre ou mon colis"],
     [/^(comment|ou) (m inscrire|me declarer|s inscrire|se declarer|m enregistrer|faire ma declaration d arrivee) (a|aupres de) (la|ma) commune$/, "dans quel delai faut il se declarer a la commune"],
     [/^(quels|quel) (papiers|documents|pieces|papier|document).{0,25}(m inscrire|me declarer|s inscrire|inscription|declaration d arrivee).{0,12}commune/, "quels papiers apporter pour se declarer a la commune"],
