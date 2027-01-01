@@ -10,6 +10,7 @@ var ATTENDU = {
   en: {
     "parental leave for cross-border workers in Luxembourg": "conge_parental",
     "am I entitled to préretraite": "pension",
+    "how do I get my annual salary certificate": "impots_classes",
     "can I register with the commune before I have a home": "arrivee",
     "how do I get my social security card": "matricule",
     "how do I get a place in a care home": "handicap",
@@ -146,6 +147,7 @@ var ATTENDU = {
   pt: {
     "licença parental para trabalhador fronteiriço": "conge_parental",
     "tenho direito à pré-reforma": "pension",
+    "como obtenho o meu certificado anual de salário": "impots_classes",
     "posso registar-me na comuna antes de ter casa": "arrivee",
     "como obtenho o meu cartão de segurança social": "matricule",
     "como conseguir um lugar num lar de idosos para a minha mãe": "handicap",
@@ -282,6 +284,7 @@ var ATTENDU = {
   de: {
     "Elternurlaub für Grenzgänger in Luxemburg": "conge_parental",
     "habe ich Anspruch auf den Vorruhestand": "pension",
+    "wie bekomme ich meine jährliche Lohnbescheinigung": "impots_classes",
     "kann ich mich bei der Gemeinde anmelden, bevor ich eine Wohnung habe": "arrivee",
     "wie bekomme ich meine Sozialversicherungskarte": "matricule",
     "wie bekomme ich einen Platz im Altenheim": "handicap",
@@ -418,6 +421,7 @@ var ATTENDU = {
   it: {
     "congedo parentale per un frontaliere": "conge_parental",
     "ho diritto al prepensionamento": "pension",
+    "come ottengo il mio certificato annuale di retribuzione": "impots_classes",
     "posso registrarmi al comune prima di avere un alloggio": "arrivee",
     "come ottengo la mia tessera di sicurezza sociale": "matricule",
     "come ottenere un posto in casa di riposo": "handicap",
@@ -553,6 +557,7 @@ var ATTENDU = {
   es: {
     "permiso parental para trabajador fronterizo": "conge_parental",
     "tengo derecho a la prejubilación": "pension",
+    "¿dónde consigo mi certificado anual de salario de la empresa?": "impots_classes",
     "puedo registrarme en el municipio antes de tener vivienda": "arrivee",
     "cómo consigo mi tarjeta de seguridad social": "matricule",
     "cómo conseguir una plaza en una residencia de mayores": "handicap",

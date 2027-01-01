@@ -8,3 +8,13 @@ Type : exactitude de l'assistant. Trouvé le 01-01-2027, troisième relecture (f
 - « Frontalier : dois-je payer l'assurance dépendance ? » ouvre la demande de prestations. La cotisation est-elle dite quelque part ? À vérifier au CCSS.
 
 Fait le même jour, sans ticket à part : « chèques-repas », « congé de maternité » dit par un frontalier et « contrôle technique quand » mènent aux réponses existantes (tournures dans `app/chat.js`, trois essais).
+
+Tenu par : Lux guide (foyer), 1er janvier 2027.
+
+**Fait le 01-01-2027** :
+- Certificat de salaire : question « Comment obtenir mon certificat de salaire annuel ? » sur la fiche des classes d'impôt, en six langues, d'après deux pages de l'ACD lues (modèles 160 et 170 ; certificat annuel sur papier remis par l'employeur). Deux essais en français, un par autre langue.
+- Compte bancaire : « Frontalier : puis-je ouvrir un compte bancaire ? » mène à la réponse existante sur les pièces à fournir (tournure dans `app/chat.js`, un essai).
+
+**Pas vérifié** : la date limite de remise du certificat ; l'usage du certificat dans la déclaration du pays de résidence est une déduction de bon sens, pas une phrase de la source.
+
+**Reste** : l'achat d'un logement par un frontalier ; la cotisation à l'assurance dépendance du frontalier.
