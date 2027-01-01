@@ -1,11 +1,10 @@
 // Les offres ponctuelles des banques, posées sur la fiche « banque » par _outils/pages.js.
 // Une offre n'entre ici que si sa page a été lue, avec son début et sa fin. Passé `fin`, elle
 // disparaît seule de la page ; `node _outils/pages.js` rappelle alors de l'enlever d'ici.
-// `debut` et `fin` absents : la banque n'annonce pas de date, et la page le dit.
+// `debut` absent : la banque ne donne que la fin. Les deux absents : la banque n'annonce pas de date, et la page le dit.
 // `vu` : dernier passage sur les sites des banques, à refaire chaque semaine (voir LISEZ-MOI).
 // Aucune banque ne paie pour y être ; si cela changeait, la page devrait le dire.
-// Le 1er janvier 2027 : le concours de fin d'année de BIL n'avait pas de date lisible, et le
-// site de BGL refuse la lecture automatique. Ils n'y sont donc pas.
+// Le site de BGL refuse la lecture automatique : ses offres n'y sont donc pas.
 module.exports = {
   vu: "2027-01-01",
   mots: {
@@ -17,6 +16,13 @@ module.exports = {
     es: { titre: "Ofertas del momento", intro: "Leídas en el sitio de cada banco el {vu}. Una oferta terminada desaparece de aquí. Ningún banco paga por estar aquí.", debut: "Inicio", fin: "Fin", sans: "Sin fecha de fin anunciada", lien: "Leer la oferta, en francés", dans: ["Empieza mañana", "Empieza en # días"], reste: ["Último día", "Queda 1 día", "Quedan # días"] }
   },
   offres: [
+    { debut: "2026-12-18", fin: "2027-01-03", lien: "https://survey.bil.com/grand-concours-fin-dannee-bil",
+      fr: ["BIL", "Concours de fin d'année", "Plus de 5 000 € de cadeaux, dont un voyage et un téléphone. Il faut être déjà client et majeur, et remplir un formulaire. Il y a 7 gagnants."],
+      en: ["BIL", "Year-end contest", "More than €5,000 in gifts, including a trip and a phone. You must already be a customer, be an adult, and fill in a form. There are 7 winners."],
+      pt: ["BIL", "Concurso de fim de ano", "Mais de 5 000 € em presentes, entre eles uma viagem e um telefone. É preciso já ser cliente e maior de idade, e preencher um formulário. Há 7 vencedores."],
+      de: ["BIL", "Gewinnspiel zum Jahresende", "Geschenke für mehr als 5.000 €, darunter eine Reise und ein Telefon. Sie müssen schon Kunde und volljährig sein und ein Formular ausfüllen. Es gibt 7 Gewinne."],
+      it: ["BIL", "Concorso di fine anno", "Più di 5.000 € di regali, tra cui un viaggio e un telefono. Bisogna essere già clienti e maggiorenni, e compilare un modulo. I vincitori sono 7."],
+      es: ["BIL", "Concurso de fin de año", "Más de 5.000 € en regalos, entre ellos un viaje y un teléfono. Hay que ser ya cliente y mayor de edad, y rellenar un formulario. Hay 7 ganadores."] },
     { debut: "2026-12-01", fin: "2027-01-31", lien: "https://www.spuerkeess.lu/fr/axxess/",
       fr: ["Spuerkeess", "200 € à gagner", "Un tirage au sort entre les personnes de 18 à 29 ans qui ouvrent un compte d'épargne Axxess. Il y a 5 gagnants : ne choisissez pas votre banque pour cela."],
       en: ["Spuerkeess", "€200 to win", "A prize draw among people aged 18 to 29 who open an Axxess savings account. There are 5 winners: do not choose your bank for this."],
@@ -31,6 +37,13 @@ module.exports = {
       de: ["Staat, über die Banken", "Housing Bond", "Dem Staat für 3 Jahre Geld leihen, ab 1.000 €. Der Zinssatz wird am ersten Tag um 14 Uhr bekannt gegeben. Der Verkauf endet früher, wenn alles verkauft ist."],
       it: ["Stato, tramite le banche", "Housing Bond", "Prestare allo Stato per 3 anni, a partire da 1.000 €. Il tasso è annunciato il primo giorno, alle 14. La vendita finisce prima se tutto è venduto."],
       es: ["Estado, en los bancos", "Housing Bond", "Prestar al Estado durante 3 años, a partir de 1.000 €. El tipo se anuncia el primer día, a las 14 horas. La venta acaba antes si se vende todo."] },
+    { fin: "2027-12-31", lien: "https://www.post.lu/fr/particuliers/promos",
+      fr: ["POST Finance", "Gratuit avant 26 ans", "Le pack eboo S, avec un compte et une carte Visa Debit, est gratuit jusqu'à la veille de vos 26 ans. Ensuite, il coûte 5 € par mois."],
+      en: ["POST Finance", "Free before age 26", "The eboo S pack, with an account and a Visa Debit card, is free until the day before you turn 26. After that, it costs €5 a month."],
+      pt: ["POST Finance", "Grátis antes dos 26 anos", "O pack eboo S, com uma conta e um cartão Visa Debit, é grátis até à véspera dos seus 26 anos. Depois, custa 5 € por mês."],
+      de: ["POST Finance", "Kostenlos unter 26", "Das Paket eboo S mit Konto und Visa Debit ist bis zum Tag vor Ihrem 26. Geburtstag kostenlos. Danach kostet es 5 € im Monat."],
+      it: ["POST Finance", "Gratis prima dei 26 anni", "Il pacchetto eboo S, con un conto e una carta Visa Debit, è gratis fino al giorno prima dei Suoi 26 anni. Poi costa 5 € al mese."],
+      es: ["POST Finance", "Gratis antes de los 26 años", "El paquete eboo S, con una cuenta y una tarjeta Visa Debit, es gratis hasta la víspera de sus 26 años. Después, cuesta 5 € al mes."] },
     { lien: "https://www.raiffeisen.lu/fr/welcome-offer",
       fr: ["Raiffeisen", "12 mois gratuits", "Pour les nouveaux clients qui achètent une part de 25 € : le compte, une Visa Debit et une Visa Gold. Après un an, la formule Opera Plus coûte 10,75 € par mois."],
       en: ["Raiffeisen", "12 months free", "For new customers who buy a €25 share: the account, a Visa Debit and a Visa Gold. After a year, the Opera Plus package costs €10.75 a month."],

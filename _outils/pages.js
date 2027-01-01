@@ -243,8 +243,8 @@ function offresBanques(l) {
   var fin = O.every(function (o) { return o.fin; }) ? O.map(function (o) { return o.fin; }).sort().pop() : "";
   return '<section class="of"' + (fin ? ' data-fin="' + fin + '"' : "") + " data-dans='" + esc(JSON.stringify(X.dans)).replace(/'/g, "&#39;") + "' data-reste='" + esc(JSON.stringify(X.reste)).replace(/'/g, "&#39;") + "'><h2 id=\"offres\">" + esc(X.titre) + "</h2>\n<ul>" + O.map(function (o) {
     var t = o[l];
-    return "<li" + (o.fin ? ' data-debut="' + o.debut + '" data-fin="' + o.fin + '"' : "") + "><small>" + esc(t[0]) + "</small><b>" + esc(insecable(t[1])) + "</b><p>" + esc(insecable(t[2])) + "</p>" +
-      (o.fin ? "<dl><div><dt>" + X.debut + "</dt><dd>" + esc(dite(o.debut)) + "</dd></div><div><dt>" + X.fin + "</dt><dd>" + esc(dite(o.fin)) + "</dd></div></dl><em hidden></em>" : '<p class="of-sans">' + esc(X.sans) + "</p>") +
+    return "<li" + (o.fin ? (o.debut ? ' data-debut="' + o.debut + '"' : "") + ' data-fin="' + o.fin + '"' : "") + "><small>" + esc(t[0]) + "</small><b>" + esc(insecable(t[1])) + "</b><p>" + esc(insecable(t[2])) + "</p>" +
+      (o.fin ? "<dl>" + (o.debut ? "<div><dt>" + X.debut + "</dt><dd>" + esc(dite(o.debut)) + "</dd></div>" : "") + "<div><dt>" + X.fin + "</dt><dd>" + esc(dite(o.fin)) + "</dd></div></dl><em hidden></em>" : '<p class="of-sans">' + esc(X.sans) + "</p>") +
       '<a href="' + o.lien + '" hreflang="fr" rel="noopener">' + esc(X.lien) + "</a></li>";
   }).join("\n") + '</ul>\n<p class="hint">' + esc(X.intro.replace("{vu}", dite(OFFRES_B.vu))) + "</p></section>\n" + PASSE + COMPTE;
 }

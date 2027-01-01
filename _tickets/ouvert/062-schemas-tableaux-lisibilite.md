@@ -15,7 +15,7 @@ Demandé le 31 décembre 2026 : faciliter la lecture et la compréhension, fiche
 
 ## Reste
 
-- Banques : ajouter BGL BNP Paribas et POST Finance au tableau. Le 1er janvier 2027, le site de BGL refusait la lecture automatique, celui de POST n'était pas joignable, et le comparateur de la CSSF (frais-compte-paiement.lu, fichier `data/banks.json`) donnait encore les tarifs de janvier 2025. Regarder sa date, puis reprendre ses montants si elle a changé.
+- Banques : ajouter BGL BNP Paribas au tableau. Son site refuse la lecture automatique, et le comparateur de la CSSF (frais-compte-paiement.lu, fichier `data/banks.json`) donnait encore, le 1er janvier 2027, les tarifs de janvier 2025. Regarder sa date, puis reprendre ses montants si elle a changé. POST est au tableau depuis le 1er janvier 2027.
 - Offres ponctuelles des banques (`_outils/offres_banques.js`) : repasser chaque lundi, et fin janvier pour les prêts auto de l'Autofestival.
 - ING a quitté le tableau le 1er janvier 2027 : elle ferme les comptes des particuliers.
 - Relire les tarifs de BIL, Raiffeisen et Spuerkeess au plus tard en novembre : `_outils/tableaux.js`, clé `banque`.
