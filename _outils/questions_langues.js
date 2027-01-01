@@ -10,6 +10,7 @@ var ATTENDU = {
   en: {
     "parental leave for cross-border workers in Luxembourg": "conge_parental",
     "am I entitled to préretraite": "pension",
+    "I received an invitation to colorectal cancer screening": "sante_pratique",
     "how do I get a screening mammogram and is it free": "sante_pratique",
     "how do I send a doctor's invoice to the CNS to be refunded": "assurance_sante",
     "do crèche or cleaner costs lower my taxes": "deductions",
@@ -162,6 +163,7 @@ var ATTENDU = {
   pt: {
     "licença parental para trabalhador fronteiriço": "conge_parental",
     "tenho direito à pré-reforma": "pension",
+    "recebi um convite para o rastreio do cancro colorretal": "sante_pratique",
     "como fazer uma mamografia de rastreio": "sante_pratique",
     "como envio uma fatura do médico à CNS para ser reembolsado": "assurance_sante",
     "as despesas de creche reduzem os meus impostos": "deductions",
@@ -314,6 +316,7 @@ var ATTENDU = {
   de: {
     "Elternurlaub für Grenzgänger in Luxemburg": "conge_parental",
     "habe ich Anspruch auf den Vorruhestand": "pension",
+    "ich habe eine Einladung zur Darmkrebs-Früherkennung bekommen": "sante_pratique",
     "wie mache ich eine Mammographie zur Früherkennung": "sante_pratique",
     "wie schicke ich eine Arztrechnung an die CNS": "assurance_sante",
     "senken Kosten für die Kinderkrippe meine Steuern": "deductions",
@@ -466,6 +469,7 @@ var ATTENDU = {
   it: {
     "congedo parentale per un frontaliere": "conge_parental",
     "ho diritto al prepensionamento": "pension",
+    "ho ricevuto un invito allo screening del tumore del colon-retto": "sante_pratique",
     "come faccio una mammografia di screening": "sante_pratique",
     "come invio una fattura del medico alla CNS per il rimborso": "assurance_sante",
     "le spese di asilo nido riducono le mie tasse": "deductions",
@@ -617,6 +621,7 @@ var ATTENDU = {
   es: {
     "permiso parental para trabajador fronterizo": "conge_parental",
     "tengo derecho a la prejubilación": "pension",
+    "he recibido una invitación al cribado del cáncer colorrectal": "sante_pratique",
     "¿cómo hago una mamografía de cribado y es gratuita?": "sante_pratique",
     "¿cómo envío una factura del médico a la CNS para el reembolso?": "assurance_sante",
     "¿los gastos de guardería reducen mis impuestos?": "deductions",

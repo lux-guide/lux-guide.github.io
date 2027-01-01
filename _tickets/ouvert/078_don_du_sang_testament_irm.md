@@ -61,3 +61,7 @@ Tenu par : Lux guide (foyer), 1er janvier 2027.
 **Fait le 01-01-2027** : « Comment faire une mammographie de dépistage, et est-elle gratuite ? » sur la fiche Santé pratique, en six langues, d'après la page « Programme Mammographie » du Portail Santé (mise à jour le 30-09-2026) : femmes de 45 à 74 ans affiliées à la CNS, tous les 2 ans, gratuit dans le programme, un seul rendez-vous dans un centre agréé, pièces à apporter, double lecture, résultat par courrier, téléphone du centre de coordination. Deux essais en français, un par autre langue.
 
 **Pas vérifié** : la liste des centres agréés n'est pas reprise ; la façon dont une non-résidente obtient son invitation n'est pas décrite sur la page lue ; le dépistage hors de la tranche d'âge n'est pas traité.
+
+**Fait le 01-01-2027** : « J'ai reçu une invitation au dépistage du cancer colorectal, que faire ? » sur la fiche Santé pratique, en six langues, d'après la page Guichet.lu (mise à jour le 14-10-2026) : 45 à 74 ans, tous les 2 ans, numéro valable 23 mois, kit par MyGuichet.lu, téléphone ou pharmacie, tout pris en charge, coloscopie de contrôle prise en charge sauf anesthésie et préparation. Deux essais en français, un par autre langue.
+
+**Pas vérifié** : le rythme exact des invitations suivantes selon que l'on participe ou non (partie de la page non reprise) ; le montant qui reste à payer pour l'anesthésie.
