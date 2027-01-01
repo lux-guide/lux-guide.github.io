@@ -123,9 +123,17 @@ window.CHAT = (function () {
   // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
+    [/^.{0,8}(ne veux plus vivre|n en peux plus|veux en finir|envie d en finir|pense au suicide|pensees suicidaires)( .{0,15})?$|^.{0,6}(fils|fille|enfant|ado) (se fait du mal|se scarifie|parle de suicide|veut mourir)$/, "je ne vais pas bien a qui parler tout de suite"],
+    [/^.{0,8}(enfant|enfants|fils|fille|bebe) (est|sont|se fait) (battue?s?|frappee?s?|battre|frapper|maltraitee?s?)( .{0,30})?$|^.{0,15}violee?$/, "je subis des violences a la maison qui appeler"],
+    [/^.{0,8}(mon|ma|mes) (mari|femme|copain|copine|conjoint|conjointe|compagnon|compagne|ex|pere|mere|parents|beau pere|belle mere|frere) m?.{0,3}(frappe|frappent|tape|tapent|bat|battent|cogne|gifle|violente).{0,15}$/, "je subis des violences a la maison qui appeler"],
+    [/^.{0,25}luxembourg (est il )?(est |un pays )*(dangereux|sur|tranquille).{0,10}$|^.{0,15}quartiers? (surs?|dangereux|tranquilles?).{0,20}$|^.{0,25}(est on|se sent on) en securite.{0,20}$/, "le luxembourg est il dangereux y a t il beaucoup de vols"],
+    [/^.{0,20}(deux|2) (jobs|emplois|boulots|travails|salaires) impots?$/, "j ai un deuxieme emploi combien d impot sur ce salaire"],
+    [/^.{0,20}(chauffeur|conducteur|travailler|rouler) (uber|bolt|vtc|pour uber|chez uber)$/, "comment devenir chauffeur de taxi"],
+    [/^.{0,10}peur de mon (mari|conjoint|copain|ex|compagnon|pere)$|^.{0,10}peur de ma (femme|compagne|copine|mere)$/, "je subis des violences a la maison qui appeler"],
+    [/^.{0,20}(attends|attendre|attente).{0,10}(aux |les |des )?urgences.{0,25}$|^urgences attente.{0,15}$/, "quel medecin voir le soir ou le dimanche"],
     [/^.{0,12}a (15|16|17) ans.{0,12}(peut il|peut elle|peut on|a t il le droit de) travailler$/, "quel est le salaire d un job d ete"],
     [/^.{0,12}(nouveau|nouvelle|nouveaux) (au|a|ici).{0,30}(commencer|faire)$|^.{0,10}arriver? au luxembourg par ou commencer$/, "dans quel ordre faire les demarches en arrivant"],
-    [/^.{0,20}(enfant|bebe|fils|fille) (est )?malade (la|cette|en pleine) nuit.{0,15}$/, "comment trouver un medecin ou un pediatre"],
+    [/^.{0,20}(enfant|bebe|fils|fille) (est )?malade (la|cette|en pleine) nuit.{0,15}$/, "mon bebe ou mon enfant est malade en pleine nuit ou aller"],
     [/^.{0,10}(enfant|fils|fille|gamin).{0,15}(embete|embeter|insulte|frappe|moque|tape).{0,15} (ecole|lycee|classe).{0,15}$/, "mon enfant est harcele a l ecole que faire"],
     [/^.{0,25}pension (de |du |d )?(france|belgique|allemagne|francaise|belge|allemande).{0,10}impots?.{0,10}$/, "je vis au luxembourg avec une pension francaise belge ou allemande ou payer l impot"],
     [/^.{0,15}(fermer|cloturer|supprimer) mon compte( en banque| bancaire)?$/, "comment fermer mon compte bancaire"],
@@ -136,7 +144,7 @@ window.CHAT = (function () {
     [/^.{0,10}chauffage (est )?(en panne|casse|ne marche (pas|plus)).{0,20}$/, "le chauffage ou une fuite d eau qui paie la reparation"],
     [/^.{0,25}(garder|garde de|suspendre) (mon|le|du) courrier.{0,25}$/, "j ai rate le facteur combien de temps la poste garde t elle ma lettre ou mon colis"],
     [/^.{0,20}mordre par un chien$|^un chien m a mordue?$/, "un chien a mordu quelqu un que faire"],
-    [/^.{0,12}(perdu|perdue|oublie) (mes|mon trousseau de|les) cles?.{0,20}$/, "j ai perdu mon portefeuille ou mes papiers que faire"],
+    [/^.{0,12}(perdu|perdue|oublie) (mes|mon trousseau de|les) cles?.{0,20}$/, "j ai trouve un portefeuille ou un telephone que faire"],
     [/^.{0,10}enfermee? dehors.{0,15}$/, "serrure vitre ou frigo du logement en panne qui paie"],
     [/^.{0,10}carte europeenne (de |d )(sante|assurance maladie|maladie)$/, "suis je couvert si je tombe malade en vacances a l etranger"],
     [/^.{0,20}(recois|touche|percois|ai) (un |des |mes )?loyers? (en|au) (france|belgique|allemagne|portugal|italie|espagne).{0,10}$/, "je loue mon logement de france a quelqu un ou declarer le loyer"],
