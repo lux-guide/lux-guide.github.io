@@ -10,6 +10,7 @@ var ATTENDU = {
   en: {
     "parental leave for cross-border workers in Luxembourg": "conge_parental",
     "am I entitled to préretraite": "pension",
+    "what is a maison relais and how do I enrol my child": "garde",
     "how do I get a passport for my baby": "papiers",
     "where can I have a blood test": "sante_pratique",
     "how do I get my annual salary certificate": "impots_classes",
@@ -149,6 +150,7 @@ var ATTENDU = {
   pt: {
     "licença parental para trabalhador fronteiriço": "conge_parental",
     "tenho direito à pré-reforma": "pension",
+    "o que é uma maison relais e como inscrevo o meu filho": "garde",
     "como obtenho um passaporte para o meu bebé": "papiers",
     "onde posso fazer análises ao sangue": "sante_pratique",
     "como obtenho o meu certificado anual de salário": "impots_classes",
@@ -288,6 +290,7 @@ var ATTENDU = {
   de: {
     "Elternurlaub für Grenzgänger in Luxemburg": "conge_parental",
     "habe ich Anspruch auf den Vorruhestand": "pension",
+    "was ist eine Maison relais und wie melde ich mein Kind an": "garde",
     "wie bekomme ich einen Reisepass für mein Baby": "papiers",
     "wo kann ich Blut abnehmen lassen": "sante_pratique",
     "wie bekomme ich meine jährliche Lohnbescheinigung": "impots_classes",
@@ -427,6 +430,7 @@ var ATTENDU = {
   it: {
     "congedo parentale per un frontaliere": "conge_parental",
     "ho diritto al prepensionamento": "pension",
+    "che cos'è una maison relais e come iscrivo mio figlio": "garde",
     "come ottengo un passaporto per il mio neonato": "papiers",
     "dove posso fare un prelievo del sangue": "sante_pratique",
     "come ottengo il mio certificato annuale di retribuzione": "impots_classes",
@@ -565,6 +569,7 @@ var ATTENDU = {
   es: {
     "permiso parental para trabajador fronterizo": "conge_parental",
     "tengo derecho a la prejubilación": "pension",
+    "¿qué es una maison relais y cómo inscribo a mi hijo?": "garde",
     "¿cómo consigo un pasaporte para mi bebé?": "papiers",
     "¿dónde puedo hacerme un análisis de sangre?": "sante_pratique",
     "¿dónde consigo mi certificado anual de salario de la empresa?": "impots_classes",

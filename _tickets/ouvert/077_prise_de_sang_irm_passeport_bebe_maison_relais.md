@@ -20,3 +20,9 @@ Tenu par : Lux guide (foyer), 1er janvier 2027.
 **Pas vérifié** : la présence de l'enfant au guichet (la réponse le dit) ; les pièces pour un nouveau-né ne sont pas détaillées par la source.
 
 **Reste** : IRM, maison relais.
+
+**Fait le 01-01-2027, suite** : « Qu'est-ce qu'une maison relais, et comment y inscrire mon enfant ? » sur la fiche Garde, en six langues, d'après deux pages du ministère de l'Éducation lues (structures d'éducation et d'accueil ; aide aux devoirs) : agrément, enfants jusqu'à 12 ans, inscription directe et contrat, critère de commune, aide aux devoirs des cycles 2 à 4, gratuité de 7 h à 19 h en semaine d'école. « C'est quoi une maison relais ? » y mène (tournure). Deux essais en français, un par autre langue.
+
+**Pas vérifié** : « surtout les enfants scolarisés, avant et après la classe » est ma formulation, la page parle des services en général ; places libres et délais.
+
+**Reste** : IRM (aucune source lue).
