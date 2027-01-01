@@ -72,3 +72,22 @@ Liste courte pour la relecture de l'auteur : une ligne par point, avec la source
   > Source d'alors : https://guichet.public.lu/fr/citoyens/fiscalite/declaration-impot-decompte/capitaux-mobiliers/banque-dividende-interets/identifier-declarer-dividendes.html
 
 - Règle posée le même soir : toute réponse fiscale dont la source a plus de deux ans se relit dans la loi ou sur une page récente de l'administration, sinon elle n'est pas mise en ligne. « Combien d'impôt vais-je payer ? » : pas de réponse écrite tant qu'un barème en vigueur n'a pas été lu.
+
+## Réponses fiscales : dates des sources relevées le 1er janvier 2027 au soir
+
+Toutes les sources des rubriques impôt (classes, conseil fiscal, déclaration) ont été rouvertes et leur date officielle relevée. Trois réponses reposaient sur une page de plus de deux ans ; elles sont réduites à ce qu'une page récente confirme, en six langues.
+
+- « Je ne peux pas payer mes impôts d'un coup » : source Guichet.lu de 2013 remplacée par la page de l'Administration des contributions directes « Prélèvements supplémentaires » (4 juillet 2025) et sa foire aux questions des résidents (22 décembre 2026). Confirmé : 0,1 % ou 0,2 % par mois avec délai accordé, 0,6 % sans, échéance à la fin du mois qui suit le bulletin, le délai est une faveur. Retiré, non confirmé : « les quatre premiers mois sans intérêts », « jusqu'à un an », « jusqu'à trois ans ».
+- « Faut-il payer un impôt sur les intérêts de mon épargne ? » : source Guichet.lu de 2023 remplacée par la page RELIBI de l'administration (4 août 2026). Confirmé : retenue de 20 % libératoire, option de 20 % pour des intérêts versés depuis l'étranger (modèle 931, au plus tard le 31 décembre de l'année suivante). Retiré, non confirmé : le seuil de 250 euros par banque, la précision « banque de l'Union européenne ».
+- « Mes gains en crypto ou en bourse sont-ils imposés ? » : confirmé par la page du gouvernement « Nouveautés 2027 » (29 décembre 2026) : 6 mois pour un achat avant le 1er janvier 2027, 12 mois depuis. Retiré, non confirmé par une page récente (sources de 2023 et circulaire de 2018) : le seuil de 500 euros, le seuil de 10 % de participation, l'échange d'une crypto contre une autre compté comme une vente.
+- Relu et conforme sans changement : taux de 33 %, 21 % et 15 % de la fiche additionnelle (foire aux questions de l'administration, 22 décembre 2026).
+- Restent sur une page de plus de deux ans, non traitées : délais de recours (page de l'administration du 18 novembre 2024, mais la page Guichet.lu « contester une décision » est du 16 décembre 2026) ; prévoyance-vieillesse (page Guichet.lu de 2021, doublée par une page de l'administration du 27 janvier 2026). Les sources en PDF (convention avec la France, circulaire loto de 2024, questions DAC7) n'ont pas de date relevée.
+
+Anciens textes, pour mémoire, NON vérifiés :
+
+  > « Je ne peux pas payer mes impôts d'un coup, que faire ? » : Demandez un délai de paiement. Écrivez à votre bureau d'imposition, à l'adresse du bulletin, en expliquant votre situation, avant la date limite : un mois après la réception du bulletin. S'il accepte, vous payez en plusieurs fois. Les quatre premiers mois sont sans intérêts, puis c'est 0,1 % par mois jusqu'à un an, et 0,2 % jusqu'à trois ans. Sans demande, ou si vous ratez une échéance, c'est 0,6 % par mois. Le délai est refusé à qui peut payer sans difficulté.
+
+  > « Faut-il payer un impôt sur les intérêts de mon épargne ? » : Si vous habitez au Luxembourg et que l'argent est dans une banque luxembourgeoise, la banque prend 20 % des intérêts et c'est fini : vous n'avez rien à déclarer. Pour un compte d'épargne, elle ne prend rien tant que les intérêts ne dépassent pas 250 euros par an dans cette banque. Si l'argent est dans une banque à l'étranger, vous devez déclarer les intérêts. Pour une banque de l'Union européenne, vous pouvez alors choisir le taux de 20 %. Un frontalier déclare ses intérêts dans son pays.
+
+  > « Mes gains en crypto ou en bourse sont-ils imposés ? » : Oui, si vous revendez trop tôt et gagnez 500 euros ou plus dans l'année. Trop tôt, c'est dans les 6 mois pour un achat fait avant le 1er janvier 2027, et dans les 12 mois pour un achat fait depuis. Échanger une crypto contre une autre, ou payer avec, compte comme une vente. Passé ce délai, un particulier ne paie rien, sauf pour les actions s'il détient plus de 10 % de la société. Gardez la preuve de vos dates d'achat : c'est à vous de la montrer. Depuis 2026, les plateformes déclarent les opérations au fisc.
+
