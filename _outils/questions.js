@@ -1569,6 +1569,8 @@ var ATTENDU = {
   "Mes actions sont-elles imposées à la vente ?": "declaration_impot", "Comment fonctionne l'imposition des cryptomonnaies ?": "declaration_impot", "Quand dois-je rendre ma déclaration d'impôt ?": "declaration_impot", "Que se passe-t-il si je rends ma déclaration en retard ?": "declaration_impot", "Que faire si je ne peux pas payer mon impôt ?": "declaration_impot",
   "Les dividendes sont-ils imposés ?": "declaration_impot", "Comment déclarer mes dividendes ?": "declaration_impot",
   "Puis-je venir vivre au Luxembourg sans emploi ?": "arrivee", "Citoyen européen sans travail, puis-je rester plus de trois mois ?": "arrivee",
+  "Comment inscrire mon bébé à la CNS ?": "conge_parental", "Faut-il déclarer mon nouveau-né à la caisse de maladie ?": "conge_parental",
+  "Qui paie si je suis malade plus de trois mois ?": "maladie", "Suis-je encore payé si je suis malade depuis 4 mois ?": "maladie",
   "Ai-je droit à la préretraite ?": "pension", "Comment partir en préretraite à 57 ans ?": "pension", "préretraite travail de nuit": "pension",
   "Frontalier : ai-je droit au congé parental ?": "conge_parental",
   "Frontalier : ai-je droit au chômage luxembourgeois ?": "chomage",
