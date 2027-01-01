@@ -73,3 +73,7 @@ Tenu par : Lux guide (foyer), 1er janvier 2027.
 **Pas vérifié** : la page ne porte pas de date ; les horaires eux-mêmes ne sont pas donnés (ils dépendent de la commune, la réponse le dit).
 
 **Manques notés, sans réponse** : cantine scolaire, gratuité de l'école publique dite en une phrase, cours de langue maternelle, aide financière pour un lycéen, apprentissage d'un adolescent, bulletin scolaire venu de l'étranger, âge pour rester seul à la maison, logement sans CDI (aucune source officielle trouvée).
+
+**Fait le 01-01-2027** : « Existe-t-il une aide financière pour un élève du lycée ? » sur la fiche École, en six langues, d'après la page Guichet.lu (mise à jour le 05-08-2024) : subvention pour ménages à faible revenu du CePAS, conditions, formulaire au SePAS, demande au plus tard le 31 octobre, versement en avril. Deux essais en français, un par autre langue. Une tournure anglaise ajoutée à `_outils/autres_mots.js` (« my son has to repeat the year »), qui devenait incertaine.
+
+**Pas vérifié** : la page date de 2024 ; le montant et le seuil de revenu (document « indice social » non lu) ne sont pas donnés, la réponse le dit.

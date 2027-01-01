@@ -13,6 +13,7 @@ module.exports = {
     "I missed the postman, how long does the post office keep my letter or parcel?": ["I missed a parcel delivery", "I missed a delivery", "I was not home when the parcel came"],
     "The landlord will not return my deposit. What can I do?": ["my landlord kept my deposit"],
     "Are winter tyres compulsory?": ["do I need snow tires"],
+    "Does my child have to repeat a year, and who decides?": ["my son has to repeat the year", "my daughter has to repeat the year"],
     "How do I apply for the cost-of-living supplement?": ["help with the cost of living", "energy bonus 2027 Luxembourg"],
     "Can I homeschool my child?": ["homeschooling my kids in Luxembourg"],
     "How do I know if my employer has declared me?": ["my boss has not declared me"],

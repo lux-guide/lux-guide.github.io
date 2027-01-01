@@ -10,6 +10,7 @@ var ATTENDU = {
   en: {
     "parental leave for cross-border workers in Luxembourg": "conge_parental",
     "am I entitled to préretraite": "pension",
+    "is there financial help for a secondary school pupil": "ecole",
     "how is primary school organised in Luxembourg": "ecole",
     "I am a cross-border worker, do I have to file a tax return in Luxembourg": "frontalier",
     "I received an invitation to colorectal cancer screening": "sante_pratique",
@@ -165,6 +166,7 @@ var ATTENDU = {
   pt: {
     "licença parental para trabalhador fronteiriço": "conge_parental",
     "tenho direito à pré-reforma": "pension",
+    "existe uma ajuda financeira para um aluno do liceu": "ecole",
     "como está organizada a escola fundamental": "ecole",
     "sou trabalhador fronteiriço, tenho de fazer uma declaração de impostos no Luxemburgo": "frontalier",
     "recebi um convite para o rastreio do cancro colorretal": "sante_pratique",
@@ -320,6 +322,7 @@ var ATTENDU = {
   de: {
     "Elternurlaub für Grenzgänger in Luxemburg": "conge_parental",
     "habe ich Anspruch auf den Vorruhestand": "pension",
+    "gibt es eine finanzielle Hilfe für einen Schüler der Sekundarschule": "ecole",
     "wie ist die Grundschule aufgebaut": "ecole",
     "ich bin Grenzgänger, muss ich in Luxemburg eine Steuererklärung abgeben": "frontalier",
     "ich habe eine Einladung zur Darmkrebs-Früherkennung bekommen": "sante_pratique",
@@ -475,6 +478,7 @@ var ATTENDU = {
   it: {
     "congedo parentale per un frontaliere": "conge_parental",
     "ho diritto al prepensionamento": "pension",
+    "esiste un aiuto economico per uno studente del liceo": "ecole",
     "com'è organizzata la scuola fondamentale": "ecole",
     "sono frontaliere, devo fare una dichiarazione dei redditi in Lussemburgo": "frontalier",
     "ho ricevuto un invito allo screening del tumore del colon-retto": "sante_pratique",
@@ -629,6 +633,7 @@ var ATTENDU = {
   es: {
     "permiso parental para trabajador fronterizo": "conge_parental",
     "tengo derecho a la prejubilación": "pension",
+    "¿existe una ayuda económica para un alumno de secundaria?": "ecole",
     "¿cómo está organizada la escuela fundamental?": "ecole",
     "soy trabajador fronterizo, ¿tengo que presentar una declaración de la renta en Luxemburgo?": "frontalier",
     "he recibido una invitación al cribado del cáncer colorrectal": "sante_pratique",
