@@ -197,7 +197,7 @@ window.CHAT = (function () {
     [/^.{0,15}rendre (l |mon |un )?(appartement|logement|maison).{0,10}(nettoyer|menage|propre).{0,10}$/, "dois je repeindre l appartement avant de partir"],
     [/^.{0,25}touch\w*( je)? (ma |la |une )?(retraite|pension).{0,70}(france|belgique|allemagne|pays).{0,30}$/, "j ai travaille dans plusieurs pays qui paie ma pension"],
     [/^.{0,6}arrive.{0,25}par quoi.{0,20}commenc.{0,6}$/, "dans quel ordre faire les demarches en arrivant"],
-    [/^.{0,20}(mes |les |des )?(actions|cryptomonnaies?|cryptos?|bitcoins?|etf)\b.{0,35}(impose|imposes|imposees|imposition|impots?|taxe|taxes|taxees)\b.{0,25}$/, "mes gains en crypto ou en bourse sont ils imposes"],
+    [/^(?!.*dividende).{0,20}(mes |les |des )?(actions|cryptomonnaies?|cryptos?|bitcoins?|etf)\b.{0,35}(impose|imposes|imposees|imposition|impots?|taxe|taxes|taxees)\b.{0,25}$/, "mes gains en crypto ou en bourse sont ils imposes"],
     [/^.{0,25}imposition des (actions|cryptomonnaies?|cryptos?|plus values).{0,10}$/, "mes gains en crypto ou en bourse sont ils imposes"],
     [/^(quand|jusqu a quand|avant quand) (dois je|faut il|doit on|puis je) (rendre|remettre|envoyer|deposer|faire|remplir) (ma|sa|la|une) declaration( d impots?| fiscale)?$/, "quelle est la date limite pour la declaration d impot"],
     [/^.{0,30}(rends|rendre|remets|envoie|depose|deposer) (ma|sa|la) declaration( d impots?| fiscale)? en retard.{0,6}$/, "quelle est la date limite pour la declaration d impot"],

@@ -10,6 +10,7 @@ var ATTENDU = {
   en: {
     "parental leave for cross-border workers in Luxembourg": "conge_parental",
     "am I entitled to préretraite": "pension",
+    "are the dividends from my shares taxed": "declaration_impot",
     "as an EU citizen can I settle in Luxembourg without a job": "arrivee",
     "can I work while drawing my old-age pension": "pension",
     "is there financial help for a secondary school pupil": "ecole",
@@ -173,6 +174,7 @@ var ATTENDU = {
   pt: {
     "licença parental para trabalhador fronteiriço": "conge_parental",
     "tenho direito à pré-reforma": "pension",
+    "os dividendos das minhas ações são tributados": "declaration_impot",
     "sou cidadão da União Europeia, posso instalar-me no Luxemburgo sem emprego": "arrivee",
     "posso trabalhar enquanto recebo a pensão de velhice": "pension",
     "existe uma ajuda financeira para um aluno do liceu": "ecole",
@@ -336,6 +338,7 @@ var ATTENDU = {
   de: {
     "Elternurlaub für Grenzgänger in Luxemburg": "conge_parental",
     "habe ich Anspruch auf den Vorruhestand": "pension",
+    "werden die Dividenden meiner Aktien besteuert": "declaration_impot",
     "kann ich als EU-Bürger ohne Arbeit nach Luxemburg ziehen": "arrivee",
     "darf ich arbeiten, während ich meine Altersrente beziehe": "pension",
     "gibt es eine finanzielle Hilfe für einen Schüler der Sekundarschule": "ecole",
@@ -499,6 +502,7 @@ var ATTENDU = {
   it: {
     "congedo parentale per un frontaliere": "conge_parental",
     "ho diritto al prepensionamento": "pension",
+    "i dividendi delle mie azioni sono tassati": "declaration_impot",
     "sono cittadino dell'Unione europea, posso stabilirmi in Lussemburgo senza lavoro": "arrivee",
     "posso lavorare mentre ricevo la pensione di vecchiaia": "pension",
     "esiste un aiuto economico per uno studente del liceo": "ecole",
@@ -661,6 +665,7 @@ var ATTENDU = {
   es: {
     "permiso parental para trabajador fronterizo": "conge_parental",
     "tengo derecho a la prejubilación": "pension",
+    "¿tributan los dividendos de mis acciones?": "declaration_impot",
     "soy ciudadano de la Unión Europea, ¿puedo instalarme en Luxemburgo sin empleo?": "arrivee",
     "¿puedo trabajar mientras cobro mi pensión de vejez?": "pension",
     "¿existe una ayuda económica para un alumno de secundaria?": "ecole",

@@ -1567,6 +1567,7 @@ var ATTENDU = {
   "Je viens d'arriver, comment trouver un logement rapidement ?": "recherche_logement", "Frontalier, puis-je inscrire mon enfant dans une crèche au Luxembourg ?": "garde",
   "Comment trouver un emploi au Luxembourg depuis l'étranger ?": "emploi", "Comment trouver un emploi au Luxembourg ?": "emploi", "Où chercher du travail ?": "emploi",
   "Mes actions sont-elles imposées à la vente ?": "declaration_impot", "Comment fonctionne l'imposition des cryptomonnaies ?": "declaration_impot", "Quand dois-je rendre ma déclaration d'impôt ?": "declaration_impot", "Que se passe-t-il si je rends ma déclaration en retard ?": "declaration_impot", "Que faire si je ne peux pas payer mon impôt ?": "declaration_impot",
+  "Les dividendes sont-ils imposés ?": "declaration_impot", "Comment déclarer mes dividendes ?": "declaration_impot",
   "Puis-je venir vivre au Luxembourg sans emploi ?": "arrivee", "Citoyen européen sans travail, puis-je rester plus de trois mois ?": "arrivee",
   "Ai-je droit à la préretraite ?": "pension", "Comment partir en préretraite à 57 ans ?": "pension", "préretraite travail de nuit": "pension",
   "Frontalier : ai-je droit au congé parental ?": "conge_parental",

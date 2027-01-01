@@ -79,3 +79,5 @@ Tenu par : Lux guide (foyer), 1er janvier 2027.
 **Pas vérifié** : la page date de 2024 ; le montant et le seuil de revenu (document « indice social » non lu) ne sont pas donnés, la réponse le dit.
 
 **Fait le 01-01-2027** : deux tournures de parent mènent à la bonne réponse (« Mon fils de 15 ans veut faire un apprentissage », « Mon ado ne veut plus aller au lycée »), sans contenu nouveau. La page Guichet.lu tentée pour l'apprentissage initial répond 404 : rien ajouté au texte.
+
+**Fait le 01-01-2027 (soir)** : « Les dividendes de mes actions sont-ils imposés ? » sur la fiche Déclaration d'impôt, en six langues, d'après Guichet.lu (page datée du 21-01-2013). Deux essais en français, un par autre langue. **Pas vérifié** : loi de l'impôt sur le revenu non relue ; la réponse donne la date de la page. Manques notés sans réponse : impôt sur la fortune, enfant étudiant et impôt, taxe sur les résidences secondaires (aucune source lue).
