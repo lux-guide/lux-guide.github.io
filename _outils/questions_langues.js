@@ -8,6 +8,7 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "parental leave for cross-border workers in Luxembourg": "conge_parental",
     "I signed a job contract but want to cancel before starting": "contrat_travail",
     "fired by text message": "probleme_travail", "affordable housing for cross-border workers": "logement_abordable",
     "forward my mail to my new address": "demenager", "how much is a stamp in Luxembourg": "administration", "I missed a parcel delivery": "administration", "skiing accident abroad who pays": "assurance_sante",
@@ -131,6 +132,7 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "licença parental para trabalhador fronteiriço": "conge_parental",
     "assinei um contrato de trabalho mas quero desistir antes de começar": "contrat_travail",
     "despedido por SMS": "probleme_travail",
     "enviar uma encomenda para Portugal": "administration", "reenviar o correio para a nova morada": "demenager",
@@ -254,6 +256,7 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "Elternurlaub für Grenzgänger in Luxemburg": "conge_parental",
     "kann ich einen unterschriebenen Arbeitsvertrag vor dem ersten Tag rückgängig machen": "contrat_travail",
     "Ist eine Kündigung per WhatsApp gültig": "probleme_travail",
     "Post nachsenden beim Umzug": "demenager", "Paket verschicken Preis": "administration",
@@ -377,6 +380,7 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "congedo parentale per un frontaliere": "conge_parental",
     "ho firmato un contratto di lavoro ma voglio rinunciare prima di cominciare": "contrat_travail",
     "licenziato con un messaggio": "probleme_travail",
     "quanto costa spedire un pacco": "administration",
@@ -499,6 +503,7 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "permiso parental para trabajador fronterizo": "conge_parental",
     "firmé un contrato de trabajo pero quiero renunciar antes de empezar": "contrat_travail",
     "me han despedido por WhatsApp": "probleme_travail",
     "cuánto cuesta enviar un paquete": "administration",

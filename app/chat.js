@@ -155,6 +155,8 @@ window.CHAT = (function () {
     [/^.{0,10}diplome etranger.{0,40}$/, "mon diplome etranger est il reconnu au luxembourg"],
     [/^.{0,35}(un|de) garant.{0,15}$/, "je n ai pas l argent pour la garantie locative que faire"],
     [/^.{0,15}rendre (l |mon |un )?(appartement|logement|maison).{0,10}(nettoyer|menage|propre).{0,10}$/, "dois je repeindre l appartement avant de partir"],
+    [/^.{0,25}touch\w*( je)? (ma |la |une )?(retraite|pension).{0,70}(france|belgique|allemagne|pays).{0,30}$/, "j ai travaille dans plusieurs pays qui paie ma pension"],
+    [/^.{0,6}arrive.{0,25}par quoi.{0,20}commenc.{0,6}$/, "dans quel ordre faire les demarches en arrivant"],
     [/^.{0,20}(vacances|voyage|partir|voyager).{0,25}(arret|conge) (de )?maladie.{0,15}$/, "ai je le droit de sortir ou de partir a l etranger pendant un arret maladie"],
     [/^.{0,15}vendre (ma|sa|une) voiture (en|a l) ?(france|belgique|allemagne|etranger).{0,10}$/, "comment vendre ma voiture au luxembourg"],
     [/^(mon |ma )?(enfant|bebe|fils|fille) (est )?malade.{0,30}$/, "mon enfant est malade puis je rester a la maison"],
