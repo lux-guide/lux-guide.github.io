@@ -1540,6 +1540,8 @@ var ATTENDU = {
   "Puis-je garder mon médecin dans mon pays d'origine ?": "assurance_sante", "Puis-je consulter un médecin à l'étranger et être remboursé ?": "assurance_sante",
   "Frontalier : mon conjoint est-il couvert par la CNS ?": "assurance_sante", "Ma femme est-elle assurée à la caisse de maladie avec moi ?": "assurance_sante",
   "Frontalier retraité : où suis-je soigné ?": "pension", "Je suis retraité et j'habite en France, qui paie mes soins ?": "pension", "À quoi sert le formulaire S1 pour un retraité ?": "pension",
+  "Mes économies sont-elles garanties si la banque fait faillite ?": "banque", "Mon argent est-il protégé si ma banque fait faillite ?": "banque", "C'est quoi la garantie des dépôts ?": "banque",
+  "Comment récupérer mon dépôt de garantie ?": "bail",
   "Ai-je droit à la préretraite ?": "pension", "Comment partir en préretraite à 57 ans ?": "pension", "préretraite travail de nuit": "pension",
   "Frontalier : ai-je droit au congé parental ?": "conge_parental",
   "Frontalier : ai-je droit au chômage luxembourgeois ?": "chomage",

@@ -25,3 +25,7 @@ Tenu par : Lux guide (foyer), 1er janvier 2027.
 - « Frontalier : mon conjoint est-il couvert par la CNS ? » mène à la réponse existante.
 
 **Pas vérifié** : le quatrième cas de la page (plusieurs pensions, aucune du pays de résidence) n'est pas repris ; la liste des six pays peut changer (annexe V du règlement 883/2004, non relue).
+
+**Fait le 01-01-2027, relecture « habitant », argent et logement (30 questions posées)** : « Mon argent est-il protégé si ma banque fait faillite ? » sur la fiche Banque, en six langues, d'après la page « La garantie » du Fonds de garantie des dépôts Luxembourg lue : 100 000 euros par personne et par banque, compte joint, 7 jours ouvrables, 2 500 000 euros pour une somme reçue depuis moins de 12 mois. « Garantie des dépôts » ne se confond plus avec le dépôt de garantie du bail, et « récupérer mon dépôt de garantie » mène à la bonne réponse. Quatre essais en français, un par autre langue.
+
+**Pas vérifié** : la page du fonds ne porte pas de date ; elle dit que le calcul des soldes temporairement élevés attend encore un règlement grand-ducal.

@@ -10,6 +10,7 @@ var ATTENDU = {
   en: {
     "parental leave for cross-border workers in Luxembourg": "conge_parental",
     "am I entitled to préretraite": "pension",
+    "is my money protected if my bank fails": "banque",
     "I am retired and live in another country, who pays for my health care": "pension",
     "how do I give blood": "sante_pratique",
     "what is a maison relais and how do I enrol my child": "garde",
@@ -154,6 +155,7 @@ var ATTENDU = {
   pt: {
     "licença parental para trabalhador fronteiriço": "conge_parental",
     "tenho direito à pré-reforma": "pension",
+    "o meu dinheiro está protegido se o meu banco falir": "banque",
     "sou reformado e vivo noutro país, quem paga os meus cuidados de saúde": "pension",
     "como posso dar sangue": "sante_pratique",
     "o que é uma maison relais e como inscrevo o meu filho": "garde",
@@ -298,6 +300,7 @@ var ATTENDU = {
   de: {
     "Elternurlaub für Grenzgänger in Luxemburg": "conge_parental",
     "habe ich Anspruch auf den Vorruhestand": "pension",
+    "ist mein Geld geschützt, wenn meine Bank pleitegeht": "banque",
     "ich bin Rentner und wohne in einem anderen Land, wer bezahlt meine Gesundheitskosten": "pension",
     "wie kann ich Blut spenden": "sante_pratique",
     "was ist eine Maison relais und wie melde ich mein Kind an": "garde",
@@ -442,6 +445,7 @@ var ATTENDU = {
   it: {
     "congedo parentale per un frontaliere": "conge_parental",
     "ho diritto al prepensionamento": "pension",
+    "il mio denaro è protetto se la mia banca fallisce": "banque",
     "sono pensionato e vivo in un altro paese, chi paga le mie cure sanitarie": "pension",
     "come posso donare il sangue": "sante_pratique",
     "che cos'è una maison relais e come iscrivo mio figlio": "garde",
@@ -585,6 +589,7 @@ var ATTENDU = {
   es: {
     "permiso parental para trabajador fronterizo": "conge_parental",
     "tengo derecho a la prejubilación": "pension",
+    "¿está protegido mi dinero si mi banco quiebra?": "banque",
     "estoy jubilado y vivo en otro país, ¿quién paga mi atención sanitaria?": "pension",
     "¿cómo puedo donar sangre?": "sante_pratique",
     "¿qué es una maison relais y cómo inscribo a mi hijo?": "garde",
