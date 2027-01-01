@@ -94,10 +94,12 @@ Anciens textes, pour mémoire, NON vérifiés :
 
 ## Sources de plus de deux ans : relevé complet du 1er janvier 2027 au soir
 
-Les 275 pages Guichet.lu et Administration des contributions directes citées par le site ont été rouvertes, et leur date officielle de dernière modification relevée par programme. 114 ont plus de deux ans (avant le 1er janvier 2025), 12 n'affichent pas de date ou ne répondent plus. Une page ancienne n'est pas forcément fausse, mais ses chiffres ne sont pas garantis en vigueur.
+Les 275 pages Guichet.lu et Administration des contributions directes citées par le site ont été rouvertes, et leur date officielle de dernière modification relevée par programme. 116 ont plus de deux ans (avant le 1er janvier 2025), 6 n'affichent pas de date. Une page ancienne n'est pas forcément fausse, mais ses chiffres ne sont pas garantis en vigueur.
 
-### Pages fiscales de plus de deux ans (18), à relire en premier
+### Pages fiscales de plus de deux ans (20), à relire en premier
 
+- 02/12/2021, rubrique pension : https://impotsdirects.public.lu/fr/az/r/reven_sourc_etrang.html
+- 23/08/2022, rubrique deductions : https://impotsdirects.public.lu/fr/az/f/frais_salar.html
 - 10/01/2014, rubrique pension : https://guichet.public.lu/fr/citoyens/fiscalite/declaration-impot-decompte/pension/perception-pension/identifier-declarer-pension-legale.html
 - 04/09/2014, rubrique deces : https://guichet.public.lu/fr/citoyens/fiscalite/heritage-donation/testament/succession-sans-testament.html
 - 02/11/2015, rubrique achat : https://guichet.public.lu/fr/citoyens/fiscalite/immobilier/impots-taxes-plus-value/payer-taxe-inoccupation.html
@@ -218,14 +220,8 @@ Déjà traitées ce soir : fiche additionnelle (confirmée par une page du 22 d�
 - 06/11/2024, sante_pratique : https://guichet.public.lu/fr/citoyens/sante/services-urgence/appel-urgence.html
 - 20/11/2024, violences,probleme_travail,probleme_logement : https://guichet.public.lu/fr/citoyens/justice/voies-recours-reglement-litiges/frais-avocat-justice/demander-assistance-judiciaire.html
 
-### Pages sans date lisible ou qui ne répondent plus (12)
+### Pages sans date lisible (6)
 
-- réponse 000, papiers : https://guichet.public.lu/fr/citoyens/citoyennete/certificats-copies-actes-casier-judiciaire/legalisation/legalisation-actes.html
-- réponse 000, couple : https://guichet.public.lu/fr/citoyens/famille-education/vie-conjugale/mariage/regime-matrimonial.html
-- réponse 000, titre_sejour : https://guichet.public.lu/fr/citoyens/immigration/vivre/non-luxembourg/immigration/pays-tiers/salarie/salarie-pays-tiers.html
-- réponse 000, handicap : https://guichet.public.lu/fr/leichte-sprache/transport/paiement-taxe-vehicule-automoteur.html
-- réponse 000, deductions : https://impotsdirects.public.lu/fr/az/f/frais_salar.html
-- réponse 000, pension : https://impotsdirects.public.lu/fr/az/r/reven_sourc_etrang.html
 - réponse 200, assurance_sante : https://guichet.public.lu/en/citoyens/sante/droits-devoirs-patient/resolution-litiges/juridiction-recours-securite-sociale.html
 - réponse 200, emmenagement : https://guichet.public.lu/fr/citoyens/logement/location.html
 - réponse 200, sante_pratique : https://guichet.public.lu/fr/citoyens/sante/services-urgence.html
