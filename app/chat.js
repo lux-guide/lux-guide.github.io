@@ -123,6 +123,10 @@ window.CHAT = (function () {
   // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
+    [/^(je |ma femme |mon mari )(gagne|touche) plus que (ma femme|mon mari|moi|mon conjoint).{0,20}classe.{0,15}$/, "quelle difference entre classe 1 et classe 2"],
+    [/^mes impots .{0,15}pas (encore )?(calcules|faits|arrives).{0,15}$/, "quand vais je recevoir mon remboursement d impot"],
+    [/^.{0,35}dimanche.{0,12}combien.{0,15}$/, "combien suis je paye si je travaille le dimanche"],
+    [/^.{0,25}reprendre le travail apres (\d+|plusieurs|des|dix|cinq) ans.{0,25}$/, "comment trouver un travail"],
     [/^(mon )?(contrat|contrat de travail) (est )?en (anglais|allemand|francais).{0,30}$/, "dans quelle langue doit etre mon contrat de travail"],
     [/^.{0,25}\bavenant\b.{0,30}$/, "mon employeur peut il me changer de lieu de travail ou baisser mon salaire"],
     [/^.{0,25}(coupure|panne) (de|du) (courant|lumiere).{0,25}$/, "une panne de courant qui appeler"],

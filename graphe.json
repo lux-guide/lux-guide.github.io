@@ -267,7 +267,9 @@
     "it": "https://lux-guide.github.io/it/entrare-in-casa.html",
     "es": "https://lux-guide.github.io/es/instalarse-en-casa.html"
    },
-   "organismes": []
+   "organismes": [
+    "itm"
+   ]
   },
   {
    "id": "bail",

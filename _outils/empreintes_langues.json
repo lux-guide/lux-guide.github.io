@@ -415,7 +415,8 @@
    "Je vis à l'étranger avec une pension luxembourgeoise, dois-je envoyer un certificat de vie ?": "7dcbca42aa0b",
    "Puis-je récupérer mes cotisations de retraite avant 65 ans ?": "9a3716c0d1b8",
    "Puis-je racheter des années de retraite ?": "0bec7d360020",
-   "Quel jour la pension est-elle versée ?": "7821f526e11e"
+   "Quel jour la pension est-elle versée ?": "7821f526e11e",
+   "J'ai travaillé dans plusieurs pays, qui paie ma pension ?": "7370989366e9"
   },
   "sante_pratique": {
    "corps": "9c3e15276e63",
@@ -510,7 +511,8 @@
    "Tous les combien faut-il passer le contrôle technique ?": "31658b7bf56c",
    "Combien coûte une plaque personnalisée ?": "d5e2a2b94173",
    "Dois-je avancer la prime pour une voiture électrique ?": "7ff97497d9c2",
-   "Combien coûte la taxe auto chaque année ?": "58835683d1eb"
+   "Combien coûte la taxe auto chaque année ?": "58835683d1eb",
+   "J'ai perdu ma carte grise, ou on me l'a volée, que faire ?": "ef13c7052529"
   },
   "demenager": {
    "corps": "abb2cdcfee58",
@@ -718,7 +720,8 @@
   "emmenagement": {
    "corps": "51beeab3b2ab",
    "Faut-il un permis pour un abri de jardin ou de petits travaux ?": "48970064b523",
-   "Je viens d'un pays hors de l'Union : dois-je payer la douane sur mes meubles ?": "8cadc3930f7c"
+   "Je viens d'un pays hors de l'Union : dois-je payer la douane sur mes meubles ?": "8cadc3930f7c",
+   "Il y a peut-être de l'amiante dans ma maison, que faire ?": "9b29734823bd"
   },
   "animaux": {
    "corps": "8c466a4d1e65",
@@ -1230,7 +1233,8 @@
    "Je vis à l'étranger avec une pension luxembourgeoise, dois-je envoyer un certificat de vie ?": "7dcbca42aa0b",
    "Puis-je récupérer mes cotisations de retraite avant 65 ans ?": "9a3716c0d1b8",
    "Puis-je racheter des années de retraite ?": "0bec7d360020",
-   "Quel jour la pension est-elle versée ?": "7821f526e11e"
+   "Quel jour la pension est-elle versée ?": "7821f526e11e",
+   "J'ai travaillé dans plusieurs pays, qui paie ma pension ?": "7370989366e9"
   },
   "sante_pratique": {
    "corps": "9c3e15276e63",
@@ -1325,7 +1329,8 @@
    "Tous les combien faut-il passer le contrôle technique ?": "31658b7bf56c",
    "Combien coûte une plaque personnalisée ?": "d5e2a2b94173",
    "Dois-je avancer la prime pour une voiture électrique ?": "7ff97497d9c2",
-   "Combien coûte la taxe auto chaque année ?": "58835683d1eb"
+   "Combien coûte la taxe auto chaque année ?": "58835683d1eb",
+   "J'ai perdu ma carte grise, ou on me l'a volée, que faire ?": "ef13c7052529"
   },
   "demenager": {
    "corps": "abb2cdcfee58",
@@ -1533,7 +1538,8 @@
   "emmenagement": {
    "corps": "51beeab3b2ab",
    "Faut-il un permis pour un abri de jardin ou de petits travaux ?": "48970064b523",
-   "Je viens d'un pays hors de l'Union : dois-je payer la douane sur mes meubles ?": "8cadc3930f7c"
+   "Je viens d'un pays hors de l'Union : dois-je payer la douane sur mes meubles ?": "8cadc3930f7c",
+   "Il y a peut-être de l'amiante dans ma maison, que faire ?": "9b29734823bd"
   },
   "animaux": {
    "corps": "8c466a4d1e65",
@@ -2045,7 +2051,8 @@
    "Je vis à l'étranger avec une pension luxembourgeoise, dois-je envoyer un certificat de vie ?": "7dcbca42aa0b",
    "Puis-je récupérer mes cotisations de retraite avant 65 ans ?": "9a3716c0d1b8",
    "Puis-je racheter des années de retraite ?": "0bec7d360020",
-   "Quel jour la pension est-elle versée ?": "7821f526e11e"
+   "Quel jour la pension est-elle versée ?": "7821f526e11e",
+   "J'ai travaillé dans plusieurs pays, qui paie ma pension ?": "7370989366e9"
   },
   "sante_pratique": {
    "corps": "9c3e15276e63",
@@ -2140,7 +2147,8 @@
    "Tous les combien faut-il passer le contrôle technique ?": "31658b7bf56c",
    "Combien coûte une plaque personnalisée ?": "d5e2a2b94173",
    "Dois-je avancer la prime pour une voiture électrique ?": "7ff97497d9c2",
-   "Combien coûte la taxe auto chaque année ?": "58835683d1eb"
+   "Combien coûte la taxe auto chaque année ?": "58835683d1eb",
+   "J'ai perdu ma carte grise, ou on me l'a volée, que faire ?": "ef13c7052529"
   },
   "demenager": {
    "corps": "abb2cdcfee58",
@@ -2348,7 +2356,8 @@
   "emmenagement": {
    "corps": "51beeab3b2ab",
    "Faut-il un permis pour un abri de jardin ou de petits travaux ?": "48970064b523",
-   "Je viens d'un pays hors de l'Union : dois-je payer la douane sur mes meubles ?": "8cadc3930f7c"
+   "Je viens d'un pays hors de l'Union : dois-je payer la douane sur mes meubles ?": "8cadc3930f7c",
+   "Il y a peut-être de l'amiante dans ma maison, que faire ?": "9b29734823bd"
   },
   "animaux": {
    "corps": "8c466a4d1e65",
@@ -2673,7 +2682,8 @@
    "Tous les combien faut-il passer le contrôle technique ?": "31658b7bf56c",
    "Combien coûte une plaque personnalisée ?": "d5e2a2b94173",
    "Dois-je avancer la prime pour une voiture électrique ?": "7ff97497d9c2",
-   "Combien coûte la taxe auto chaque année ?": "58835683d1eb"
+   "Combien coûte la taxe auto chaque année ?": "58835683d1eb",
+   "J'ai perdu ma carte grise, ou on me l'a volée, que faire ?": "ef13c7052529"
   },
   "permis": {
    "corps": "3964c9b3c54c",
@@ -2864,7 +2874,8 @@
    "Je vis à l'étranger avec une pension luxembourgeoise, dois-je envoyer un certificat de vie ?": "7dcbca42aa0b",
    "Puis-je récupérer mes cotisations de retraite avant 65 ans ?": "9a3716c0d1b8",
    "Puis-je racheter des années de retraite ?": "0bec7d360020",
-   "Quel jour la pension est-elle versée ?": "7821f526e11e"
+   "Quel jour la pension est-elle versée ?": "7821f526e11e",
+   "J'ai travaillé dans plusieurs pays, qui paie ma pension ?": "7370989366e9"
   },
   "deductions": {
    "corps": "9fb149ce3cf6",
@@ -3187,7 +3198,8 @@
   "emmenagement": {
    "corps": "51beeab3b2ab",
    "Faut-il un permis pour un abri de jardin ou de petits travaux ?": "48970064b523",
-   "Je viens d'un pays hors de l'Union : dois-je payer la douane sur mes meubles ?": "8cadc3930f7c"
+   "Je viens d'un pays hors de l'Union : dois-je payer la douane sur mes meubles ?": "8cadc3930f7c",
+   "Il y a peut-être de l'amiante dans ma maison, que faire ?": "9b29734823bd"
   },
   "animaux": {
    "corps": "8c466a4d1e65",
