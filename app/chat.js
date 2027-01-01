@@ -197,6 +197,8 @@ window.CHAT = (function () {
     [/^.{0,15}rendre (l |mon |un )?(appartement|logement|maison).{0,10}(nettoyer|menage|propre).{0,10}$/, "dois je repeindre l appartement avant de partir"],
     [/^.{0,25}touch\w*( je)? (ma |la |une )?(retraite|pension).{0,70}(france|belgique|allemagne|pays).{0,30}$/, "j ai travaille dans plusieurs pays qui paie ma pension"],
     [/^.{0,6}arrive.{0,25}par quoi.{0,20}commenc.{0,6}$/, "dans quel ordre faire les demarches en arrivant"],
+    [/^.{0,25}(frais|cout|coute|prix|tarif).{0,15}notaire.{0,45}(achat|acheter|achete|immobilier|maison|appartement|logement).{0,6}$/, "quels frais s ajoutent au prix d achat d un logement"],
+    [/^.{0,12}(veux|vais|souhaite|voudrais) (louer|mettre en location) (mon|ma|un|une) (appartement|maison|logement|studio)\b.{0,15}(regle|loyer|combien|plafond).{0,25}$/, "mon loyer est il trop cher selon la loi"],
     [/^.{0,30}travailler (tout )?(en etant |quand on est |si je suis |pendant )?(a |en )?(la |ma )?(retraite|pensionne)e?.{0,6}$/, "puis je travailler en touchant ma pension"],
     [/^.{0,10}(fils|fille|enfant|ado|adolescente?).{0,25}(veut|voudrait|souhaite|aimerait) (faire|commencer|suivre) un apprentissage.{0,25}$/, "comment faire un apprentissage au luxembourg"],
     [/^.{0,10}(fils|fille|enfant|ado|adolescente?).{0,12}ne veut plus (aller|retourner) (a l ecole|au lycee|en cours).{0,15}$/, "mon ado peut il quitter l ecole a 16 ans"],
