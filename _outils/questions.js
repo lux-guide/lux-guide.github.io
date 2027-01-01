@@ -1542,6 +1542,7 @@ var ATTENDU = {
   "Frontalier retraité : où suis-je soigné ?": "pension", "Je suis retraité et j'habite en France, qui paie mes soins ?": "pension", "À quoi sert le formulaire S1 pour un retraité ?": "pension",
   "Mes économies sont-elles garanties si la banque fait faillite ?": "banque", "Mon argent est-il protégé si ma banque fait faillite ?": "banque", "C'est quoi la garantie des dépôts ?": "banque",
   "Comment récupérer mon dépôt de garantie ?": "bail",
+  "Comment démissionner ?": "contrat_travail", "Je suis enceinte, quand prévenir mon employeur ?": "conge_parental",
   "Ai-je droit à la préretraite ?": "pension", "Comment partir en préretraite à 57 ans ?": "pension", "préretraite travail de nuit": "pension",
   "Frontalier : ai-je droit au congé parental ?": "conge_parental",
   "Frontalier : ai-je droit au chômage luxembourgeois ?": "chomage",

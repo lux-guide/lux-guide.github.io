@@ -166,6 +166,8 @@ window.CHAT = (function () {
     [/^.{0,15}rendre (l |mon |un )?(appartement|logement|maison).{0,10}(nettoyer|menage|propre).{0,10}$/, "dois je repeindre l appartement avant de partir"],
     [/^.{0,25}touch\w*( je)? (ma |la |une )?(retraite|pension).{0,70}(france|belgique|allemagne|pays).{0,30}$/, "j ai travaille dans plusieurs pays qui paie ma pension"],
     [/^.{0,6}arrive.{0,25}par quoi.{0,20}commenc.{0,6}$/, "dans quel ordre faire les demarches en arrivant"],
+    [/^.{0,12}comment (demissionner|donner ma demission|poser ma demission).{0,6}$/, "je veux changer de travail comment demissionner"],
+    [/^.{0,20}\benceinte\b.{0,25}\b(prevenir|dire|annoncer|informer)\b.{0,25}\b(employeur|patron|chef|travail)\b.{0,10}$/, "je suis enceinte que dois je faire"],
     [/^.{0,20}\b(recuperer|rendre|rend pas|restituer)\b.{0,12}\b(depot de garantie|caution|garantie locative)\b.{0,20}$/, "le proprietaire ne me rend pas ma garantie locative que faire"],
     [/^.{0,30}\b(garantie des depots|fonds de garantie des depots|fgdl)\b.{0,30}$/, "mon argent est il protege si ma banque fait faillite"],
     [/^.{0,25}\b(conjoint|conjointe|mari|femme|epouse|partenaire)\b.{0,20}\b(couvert|couverte|assure|assuree)\b.{0,20}\b(cns|caisse de maladie|assurance maladie)\b.{0,10}$/, "mon conjoint ne travaille pas a t il l assurance maladie avec moi"],

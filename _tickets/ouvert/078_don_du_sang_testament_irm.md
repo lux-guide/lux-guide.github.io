@@ -29,3 +29,7 @@ Tenu par : Lux guide (foyer), 1er janvier 2027.
 **Fait le 01-01-2027, relecture « habitant », argent et logement (30 questions posées)** : « Mon argent est-il protégé si ma banque fait faillite ? » sur la fiche Banque, en six langues, d'après la page « La garantie » du Fonds de garantie des dépôts Luxembourg lue : 100 000 euros par personne et par banque, compte joint, 7 jours ouvrables, 2 500 000 euros pour une somme reçue depuis moins de 12 mois. « Garantie des dépôts » ne se confond plus avec le dépôt de garantie du bail, et « récupérer mon dépôt de garantie » mène à la bonne réponse. Quatre essais en français, un par autre langue.
 
 **Pas vérifié** : la page du fonds ne porte pas de date ; elle dit que le calcul des soldes temporairement élevés attend encore un règlement grand-ducal.
+
+**Fait le 01-01-2027, relecture « travail et famille » (30 questions posées, la réponse ouverte contrôlée une à une)** : 27 ouvraient la bonne réponse. Deux tournures ajoutées : « Comment démissionner ? » et « Je suis enceinte, quand prévenir mon employeur ? » mènent aux réponses existantes (deux essais, vérifiés dans l'assistant).
+
+**Manque noté, sans réponse** : « Puis-je démissionner pendant un arrêt maladie ? » ouvre la période d'essai ; aucune source lue sur ce point.
