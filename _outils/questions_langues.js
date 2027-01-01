@@ -8,6 +8,7 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "can I drive with a UK licence": "permis", "buy a flat as a foreigner": "achat", "is my diploma recognised": "emploi",
     "my son has to repeat the year": "ecole", "cancel my gym membership": "cout_vie", "are donations tax deductible": "deductions",
     "I lost my car papers": "vehicule", "my vehicle registration was stolen": "vehicule", "I worked in Germany and Luxembourg who pays my pension": "pension", "asbestos in my roof": "emmenagement",
     "when do the sales start": "cout_vie", "when is the next wage index": "cout_vie", "what day is child benefit paid": "allocations", "when is unemployment paid": "chomage", "what date is my pension paid": "pension", "the power is out who do I call": "energie", "when is revis paid": "coup_dur",
@@ -111,6 +112,7 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "trabalho na construção quantas férias": "conges",
     "o meu filho vai repetir o ano": "ecole", "quero cancelar o ginásio": "cout_vie", "os donativos descontam nos impostos": "deductions",
     "perdi o livrete do carro": "vehicule", "trabalhei em Portugal e no Luxemburgo quem paga a pensão": "pension", "tenho amianto no telhado": "emmenagement",
     "quando começam os saldos": "cout_vie", "quando é o próximo índex": "cout_vie", "em que dia pagam o abono de família": "allocations", "em que dia pagam o desemprego": "chomage", "quando é paga a pensão": "pension", "faltou a luz em casa a quem ligo": "energie",
@@ -319,6 +321,7 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "quanto costa andare dal medico": "assurance_sante", "quanto si guadagna in Lussemburgo": "cout_vie",
     "mio figlio deve ripetere l'anno": "ecole", "disdire la palestra": "cout_vie", "le donazioni si possono dedurre dalle tasse": "deductions",
     "ho perso il libretto della macchina": "vehicule", "ho lavorato in Italia e in Lussemburgo chi paga la pensione": "pension", "ho dell'amianto sul tetto di casa": "emmenagement",
     "quando cominciano i saldi": "cout_vie", "quando arriva il prossimo indice": "cout_vie", "in che giorno pagano gli assegni familiari": "allocations", "quando pagano la disoccupazione": "chomage", "quando pagano la pensione": "pension", "è andata via la corrente chi chiamo": "energie",
