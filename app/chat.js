@@ -123,6 +123,11 @@ window.CHAT = (function () {
   // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
+    [/^.{0,12}travailler (a|des) (14|15|16|17) ans$/, "a partir de quel age mon ado peut il travailler"],
+    [/^(je demenage|on demenage|nous demenageons)( bientot)?( |, )*(que faire|quoi faire|je fais quoi|quelles demarches|quoi declarer)?$/, "je demenage a l interieur du luxembourg que declarer"],
+    [/^.{0,12}enceinte.{1,12}periode d essai$/, "je suis enceinte et en cdd que se passe t il"],
+    [/^.{0,12}(pension|retraite) (sera|serait) de combien$/, "combien vais je toucher de pension"],
+    [/^garderie (le )?(mercredi|matin|soir|apres l ecole|avant l ecole)$/, "la garde avant et apres l ecole est elle payante"],
     [/^.{0,20}(barbier|coiffeur|coiffeuse|estheticienne) (a|en|dans) (mon compte|independant|independante)$/, "comment ouvrir un salon de coiffure ou un institut de beaute"],
     [/^.{0,20}charges (locatives )?(trop |tres )?(elevees|cheres|abusives).{0,15}$/, "mes charges ont beaucoup augmente puis je les contester"],
     [/^(je veux|je voudrais|j aimerais)? ?(faire|suivre|reprendre) (une|des) (formation|formations|etudes en travaillant)$/, "puis je avoir un conge pour suivre une formation"],

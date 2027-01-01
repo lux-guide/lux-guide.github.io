@@ -5,6 +5,9 @@
 "use strict";
 module.exports = {
   en: {
+    "Can my employer refuse my holiday dates?": ["my boss refuses my holidays"],
+    "I am pregnant and on a fixed-term contract, what happens?": ["pregnant during probation period"],
+    "Where can my child do sport, and what does the club ask for?": ["football club for my son", "swimming lessons for my child", "sports club for kids"],
     "Can I get leave to take a course?": ["I want to do a training course"],
     "Who pays property tax, the tenant or the owner?": ["property tax"],
     "How much deposit do I need to buy a home?": ["how much deposit to buy a house"],
@@ -227,7 +230,7 @@ module.exports = {
     "Is cannabis allowed in Luxembourg?": ["Is weed legal here"],
     "How do I contest a road fine?": ["How do I fight a speeding ticket", "Appeal a parking ticket"],
     "What is the minimum wage in Luxembourg?": ["How much is minimum wage"],
-    "I am moving within Luxembourg, what do I declare?": ["I am moving to another commune", "I want to change flat", "I am moving to another commune"],
+    "I am moving within Luxembourg, what do I declare?": ["I'm moving what do I need to do", "I am moving to another commune", "I want to change flat", "I am moving to another commune"],
     "My landlord is raising the rent. Is that allowed?": ["my rent went up a lot", "My rent doubled", "My rent went up"],
     "What costs come on top of the price of a home?": ["notary fees", "notary costs", "I want to buy a house", "Buying a house or a flat"],
     "My neighbour is noisy at night. What can I do?": ["neighbour's dog barks", "My neighbour is too loud"],
@@ -273,6 +276,11 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "Como acabar o meu seguro do carro ou da casa?": ["cancelar o seguro do carro"],
+    "Fui burlado na internet. O que faço?": ["fui enganado na internet"],
+    "Quanto vou receber?": ["quanto vou receber de reforma"],
+    "Estou grávida e tenho contrato a prazo, o que acontece?": ["grávida em período experimental"],
+    "Onde pode o meu filho praticar desporto, e o que pede o clube?": ["inscrever o meu filho no futebol", "aulas de natação para crianças"],
     "Estou esgotado do trabalho. Pode ser burnout. O que faço?": ["estou com burnout"],
     "Que despesas se juntam ao preço?": ["despesas do notário", "quanto custa o notário"],
     "Quero mudar de trabalho. Como me demito?": ["quero mudar de emprego"],
@@ -507,11 +515,15 @@ module.exports = {
     "Como pago uma multa de radar?": ["apanhei uma multa de velocidade", "multa por excesso de velocidade", "fui multado por excesso de velocidade", "recebi uma multa"],
     "O patrão não me paga o salário. O que faço?": ["não recebi o salário", "Ainda não recebi o meu salário", "o meu patrão não me pagou", "salário em atraso", "não recebi o ordenado este mês"],
     "O senhorio não me devolve a caução. O que faço?": ["como recebo a caução de volta", "recuperar a caução"],
-    "Como trazer os meus pais para o Luxemburgo?": ["trazer a minha mãe para viver comigo", "trazer o meu pai"],
+    "Como trazer os meus pais para o Luxemburgo?": ["trazer a minha mãe", "trazer a minha mãe para viver comigo", "trazer o meu pai"],
     "Fui despedido. O que faço primeiro?": ["perdi o meu emprego o que faço", "como me inscrevo no centro de emprego", "inscrever no desemprego ADEM", "perdi o emprego"],
     "Quanto paga o Estado pela creche?": ["quanto custa a creche", "quanto custa a creche"]
   },
   de: {
+    "Mein Arbeitgeber gibt mir kein Arbeitszeugnis. Was tun?": ["keine Lohnabrechnung bekommen"],
+    "Wie hole ich meine Eltern nach Luxemburg?": ["meine Mutter nachholen"],
+    "Ich bin schwanger und habe einen befristeten Vertrag. Was passiert?": ["schwanger in der Probezeit"],
+    "Wo kann mein Kind Sport treiben, und was verlangt der Verein?": ["Fußballverein für mein Kind", "Schwimmkurs für Kinder"],
     "Bekomme ich Bildungsurlaub?": ["ich will eine Weiterbildung machen"],
     "Wer zahlt die Grundsteuer, Mieter oder Vermieter?": ["Grundsteuer zahlen"],
     "Welche Nebenkosten kommen zum Kaufpreis dazu?": ["Notarkosten beim Hauskauf"],
@@ -625,7 +637,7 @@ module.exports = {
     "Dürfen ausländische Studierende neben dem Studium arbeiten?": ["darf ich mit Studentenvisum arbeiten"],
     "Kann ich in Teilzeit wechseln?": ["ich will Teilzeit arbeiten"],
     "Was ist ein Hausarzt oder Vertrauensarzt (médecin référent)?": ["ich will den Hausarzt wechseln"],
-    "Wohin mit einem alten Sofa oder Möbelstück?": ["wo entsorge ich alte Möbel", "wohin mit einer alten Matratze"],
+    "Wohin mit einem alten Sofa oder Möbelstück?": ["Sperrmüll entsorgen", "wo entsorge ich alte Möbel", "wohin mit einer alten Matratze"],
     "Darf ich neben der Rente arbeiten?": ["wie viel darf ich neben der Rente verdienen"],
     "Wie werde ich Tagesmutter oder Tagesvater?": ["ich möchte als Tagesmutter arbeiten"],
     "Die CNS will nicht erstatten, wie kann ich widersprechen?": ["Krankenkasse zahlt nicht"],
@@ -638,7 +650,7 @@ module.exports = {
     "Mein befristeter Vertrag läuft aus. Was passiert?": ["mein Vertrag läuft nächsten Monat aus"],
     "Wie viel wird bei einem Arztbesuch erstattet?": ["Geld zurück vom Arztbesuch"],
     "Mein Kind ist krank. Darf ich zu Hause bleiben?": ["mein Kind ist krank und ich muss arbeiten", "Kind krank zu Hause bleiben"],
-    "Ich ziehe innerhalb Luxemburgs um. Was muss ich melden?": ["ich bin umgezogen was muss ich tun", "ich ziehe in eine andere Gemeinde um"],
+    "Ich ziehe innerhalb Luxemburgs um. Was muss ich melden?": ["ich ziehe um was muss ich tun", "ich bin umgezogen was muss ich tun", "ich ziehe in eine andere Gemeinde um"],
     "Ich habe mein Portemonnaie oder meine Papiere verloren: Was tun?": ["meine Karte wurde gestohlen", "Geldbeutel verloren"],
     "Wie viele Tage Homeoffice sind für Grenzgänger möglich?": ["Homeoffice Grenzgänger Deutschland"],
     "Ich bin schwanger. Was muss ich tun?": ["meine Frau ist schwanger", "ich bin schwanger wann sage ich es dem Chef", "ich bin schwanger was steht mir zu"],
@@ -726,7 +738,7 @@ module.exports = {
     "Ich habe nachts oder am Wochenende Zahnschmerzen. Wen rufe ich an?": ["Zahnschmerzen am Sonntag", "Ich habe Zahnschmerzen"],
     "Zahlt die Krankenkasse meine Brille?": ["Werden Brillen bezahlt", "Ich brauche eine Brille"],
     "Ich wurde ohne Begründung entlassen. Ist das erlaubt?": ["Ich wurde ohne Grund entlassen"],
-    "Mein Nachbar macht nachts Lärm. Was tun?": ["der Hund des Nachbarn bellt", "Mein Nachbar ist zu laut"],
+    "Mein Nachbar macht nachts Lärm. Was tun?": ["laute Nachbarn", "der Hund des Nachbarn bellt", "Mein Nachbar ist zu laut"],
     "Kann ich in Luxemburg arbeiten und in Frankreich, Belgien oder Deutschland wohnen?": ["Ich wohne in Deutschland und arbeite in Luxemburg"],
     "Wie finde ich einen Arzt oder Kinderarzt?": ["Arzt der Deutsch spricht", "Hausarzt finden", "Ich brauche einen Arzt"],
     "Welche Notrufnummer soll ich wählen?": ["Krankenwagen oder Feuerwehr rufen"],
@@ -773,6 +785,9 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["Kita Kosten", "was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Quanto riceverò?": ["quanto sarà la mia pensione"],
+    "Sono incinta e ho un contratto a termine, cosa succede?": ["incinta in periodo di prova"],
+    "Dove può fare sport mio figlio, e che cosa chiede il club?": ["iscrivere mio figlio a calcio", "corso di nuoto per bambini"],
     "Sono esaurito dal lavoro, penso al burnout. Cosa faccio?": ["sono in burnout"],
     "Posso avere un congedo per seguire una formazione?": ["voglio fare un corso di formazione"],
     "Quali spese si aggiungono al prezzo?": ["spese notarili", "quanto costa il notaio"],
@@ -897,7 +912,7 @@ module.exports = {
     "Ho perso il portafoglio o i documenti: cosa fare?": ["mi hanno rubato il portafoglio", "mi hanno rubato la carta"],
     "Quanti giorni di telelavoro può fare un frontaliero?": ["telelavoro dalla Francia quanti giorni"],
     "Sono incinta. Cosa devo fare?": ["mia moglie è incinta", "sono incinta quando lo dico al capo", "sono incinta che diritti ho"],
-    "Come immatricolo un'auto portata dall'estero?": ["immatricolare la mia auto italiana", "targa lussemburghese per la mia auto"],
+    "Come immatricolo un'auto portata dall'estero?": ["comprare auto in Germania", "immatricolare la mia auto italiana", "targa lussemburghese per la mia auto"],
     "Quanto tempo ci vuole per avere la cittadinanza lussemburghese?": ["come ottenere la cittadinanza", "come chiedere la cittadinanza", "diventare lussemburghese"],
     "La mia patente europea resta valida?": ["devo cambiare la patente", "convertire la patente"],
     "Da che età la scuola è obbligatoria?": ["mio figlio ha 4 anni scuola", "a che età inizia la scuola"],
@@ -978,7 +993,7 @@ module.exports = {
     "Entro quanto tempo devo registrarmi al comune?": ["Dove mi registro quando arrivo in Lussemburgo"],
     "Quanto può chiedere il proprietario come cauzione?": ["Quanti mesi di caparra"],
     "Come si cerca una casa in affitto in Lussemburgo?": ["affittare senza contratto di lavoro", "come trovo casa", "cerco un appartamento in affitto", "Cerco un appartamento"],
-    "Cambio casa in Lussemburgo, che cosa devo dichiarare?": ["mi trasferisco in un altro comune", "Vorrei cambiare appartamento", "Mi trasferisco in un altro comune"],
+    "Cambio casa in Lussemburgo, che cosa devo dichiarare?": ["devo traslocare cosa fare", "mi trasferisco in un altro comune", "Vorrei cambiare appartamento", "Mi trasferisco in un altro comune"],
     "Non riesco più a pagare le bollette, chi può aiutarmi?": ["Ho dei debiti"],
     "Quanti soldi miei servono per comprare una casa?": ["comprare casa senza anticipo", "Vorrei comprare una casa"],
     "Come si apre un ristorante o un bar?": ["Vorrei aprire un ristorante, come faccio?"],
@@ -1015,6 +1030,10 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido", "quanto costa l'asilo nido"]
   },
   es: {
+    "Mi empresa no me da el certificado de trabajo, ¿qué hago?": ["no me dan la nómina"],
+    "¿Cuánto voy a cobrar de jubilación?": ["cuánto será mi pensión"],
+    "Estoy embarazada y tengo un contrato temporal, ¿qué pasa?": ["embarazada y todavía en prueba"],
+    "¿Dónde puede hacer deporte mi hijo, y qué pide el club?": ["apuntar a mi hijo al fútbol", "clases de natación para niños"],
     "Estoy agotado por el trabajo. Creo que es burnout. ¿Qué hago?": ["tengo burnout"],
     "¿Qué gastos se suman al precio de compra?": ["gastos de notario"],
     "Me han robado la bicicleta o el móvil: ¿qué hago?": ["me robaron la bici"],
@@ -1132,7 +1151,7 @@ module.exports = {
     "He perdido la cartera o los papeles: ¿qué hago?": ["me han robado la cartera", "me han robado la tarjeta"],
     "¿Cuántos días de teletrabajo puede hacer un fronterizo?": ["teletrabajo desde Francia cuántos días"],
     "Estoy embarazada. ¿Qué tengo que hacer?": ["mi mujer está embarazada", "estoy embarazada cuándo se lo digo al jefe", "estoy embarazada qué derechos tengo"],
-    "¿Cómo matriculo un coche traído de otro país?": ["matricular mi coche español", "matricular el coche en Luxemburgo"],
+    "¿Cómo matriculo un coche traído de otro país?": ["comprar coche en Alemania", "matricular mi coche español", "matricular el coche en Luxemburgo"],
     "¿Cuánto se tarda en obtener la nacionalidad luxemburguesa?": ["cómo pedir la nacionalidad", "hacerme luxemburgués"],
     "¿Mi carné de conducir europeo sigue valiendo?": ["tengo que cambiar el carné de conducir", "canjear el carné de conducir"],
     "¿A qué edad es obligatoria la escuela?": ["mi hijo tiene 4 años colegio", "a qué edad empieza el colegio"],
@@ -1251,7 +1270,7 @@ module.exports = {
     "Vuelvo a España o me voy a otro país: ¿qué hacer antes de irme?": ["dejar Luxemburgo"],
     "La empresa no me paga el salario. ¿Qué hago?": ["no me han pagado el sueldo", "No he recibido mi sueldo", "Mi sueldo llega tarde", "mi jefe no me ha pagado el sueldo", "no he cobrado este mes", "me deben el sueldo"],
     "El propietario no me devuelve la fianza. ¿Qué hago?": ["cómo recupero la fianza"],
-    "¿Cómo traer a mis padres a Luxemburgo?": ["traer a mi madre a vivir conmigo"],
+    "¿Cómo traer a mis padres a Luxemburgo?": ["traer a mi madre", "traer a mi madre a vivir conmigo"],
     "Me han despedido. ¿Qué hago primero?": ["me han despedido", "cómo me apunto al paro", "inscribirme en el paro", "he perdido el trabajo"],
     "¿Cuánto paga el Estado por la guardería?": ["cuánto cuesta la guardería", "cuánto cuesta la guardería"]
   }
