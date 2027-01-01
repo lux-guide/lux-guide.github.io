@@ -8,6 +8,7 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "why is my net salary lower in January": "impots_classes",
     "what is Wero": "banque", "send money to my family in Brazil": "banque", "how do I cancel a direct debit from my account": "banque",
     "which bank should I choose": "banque", "cheapest bank account Luxembourg": "banque",
     "carpool lane fine driving alone": "transport", "what is CMCM insurance": "assurance_sante",
@@ -119,6 +120,7 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "porque o meu salário líquido baixou em janeiro": "impots_classes",
     "enviar dinheiro para Cabo Verde": "banque", "quero fechar a minha conta do banco": "banque",
     "que banco escolher no Luxemburgo": "banque",
     "o que é a CMCM": "assurance_sante",
@@ -231,6 +233,7 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "warum ist mein Nettogehalt im Januar niedriger": "impots_classes",
     "Geld nach Brasilien schicken": "banque", "was ist der Nachfolger von Payconiq": "banque",
     "welche Bank soll ich für mein Konto wählen": "banque",
     "darf ich allein auf der Spur für Fahrgemeinschaften fahren": "transport", "was ist die CMCM": "assurance_sante",

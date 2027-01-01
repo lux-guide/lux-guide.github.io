@@ -123,6 +123,11 @@ window.CHAT = (function () {
   // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
+    [/^(mon |ma )?(enfant|bebe|fils|fille) (est )?malade.{0,30}$/, "mon enfant est malade puis je rester a la maison"],
+    [/^(travailler|je travaille|dois je travailler) (le )?(1er|premier|1) (janvier|mai|novembre).{0,20}$/, "mon patron peut il me faire travailler un jour ferie"],
+    [/^.{0,20}(combien de temps|quel delai|delai).{0,20}passeport.{0,15}$/, "comment faire un passeport"],
+    [/^(je (veux|voudrais) |comment )?changer (de |mon )(nom|prenom)( de famille)?$/, "peut on changer de nom ou de prenom"],
+    [/^.{0,15}(deneiger|deblayer|enlever la neige).{0,30}$/, "qui doit enlever la neige du trottoir"],
     [/^(?:mon |ma |notre )?(?:bebe|enfant|fille|fils).{0,20}premature.{0,30}$/, "combien dure le conge de maternite"],
     [/^organiser une fete dans (?:la|ma) rue$/, "comment organiser une fete dans ma rue"],
     [/^(mes |les |mon |un )?dons? .{0,15}(deductibles?|deduire|impots?)$/, "un don a une association reduit il mes impots"],
