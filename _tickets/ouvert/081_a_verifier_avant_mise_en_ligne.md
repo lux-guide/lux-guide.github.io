@@ -62,3 +62,13 @@ Liste courte pour la relecture de l'auteur : une ligne par point, avec la source
 - Frais d'achat : l'exemple à 700 000 euros (49 000, 4 000 et 100 euros) est mon calcul à partir des taux de 7 % et du crédit de 45 000 euros lus sur Guichet.lu (23-12-2026).
 
 - Ajout du 1er janvier 2027 au soir : « Quels papiers apporter pour se déclarer à la commune ? » (rubrique arrivée, six langues), d'après Guichet.lu, déclaration d'arrivée et de départ à la commune, page modifiée le 9 décembre 2026. Les délais de 3 jours et de 3 mois pour une personne venue d'un pays hors Union européenne viennent de cette page, pas relus dans la loi.
+
+
+## Retiré du site en attendant une source en vigueur
+
+- « Les dividendes de mes actions sont-ils imposés ? » : retirée des six langues le 1er janvier 2027 au soir. Sa seule source était une page Guichet.lu du 21 janvier 2013. La loi de l'impôt sur le revenu (articles 115 et 148) n'est pas au dépôt et Legilux ne se lit pas d'ici ; aucune page récente de l'Administration des contributions directes trouvée sur ce point (la page « Exonération des dividendes » renvoie au régime des sociétés mère et filiales). À remettre seulement après lecture de la loi en vigueur. Texte retiré, pour mémoire, NON vérifié :
+
+  > Oui, pour un résident : ils se reportent dans la déclaration d'impôt, rubrique des revenus de capitaux mobiliers, et sont imposés au barème. Deux allègements existent. La moitié du dividende est exonérée s'il vient d'une société de capitaux pleinement imposable du Luxembourg, d'un pays de l'Union européenne ou d'un pays lié au Luxembourg par une convention fiscale. Et les premiers 1 500 euros d'intérêts et de dividendes imposables de l'année sont exonérés, 3 000 euros pour un couple imposé ensemble. Une société luxembourgeoise retient déjà 15 % à la source : cette retenue se déduit de votre impôt dans la déclaration. Pour des dividendes étrangers, remplissez aussi le modèle 180. Non-résident, vos dividendes sont en principe imposés dans votre pays de résidence. La page officielle lue porte la date du 21 janvier 2013 : vérifiez avant de décider.
+  > Source d'alors : https://guichet.public.lu/fr/citoyens/fiscalite/declaration-impot-decompte/capitaux-mobiliers/banque-dividende-interets/identifier-declarer-dividendes.html
+
+- Règle posée le même soir : toute réponse fiscale dont la source a plus de deux ans se relit dans la loi ou sur une page récente de l'administration, sinon elle n'est pas mise en ligne. « Combien d'impôt vais-je payer ? » : pas de réponse écrite tant qu'un barème en vigueur n'a pas été lu.
