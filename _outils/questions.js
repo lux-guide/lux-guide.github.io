@@ -1565,6 +1565,7 @@ var ATTENDU = {
   "Combien coûte le notaire pour un achat immobilier ?": "achat", "Je veux louer mon appartement, quelles règles pour le loyer ?": "bail",
   "J'ai perdu mon emploi à 58 ans, que faire ?": "chomage",
   "Je viens d'arriver, comment trouver un logement rapidement ?": "recherche_logement", "Frontalier, puis-je inscrire mon enfant dans une crèche au Luxembourg ?": "garde",
+  "Comment trouver un emploi au Luxembourg depuis l'étranger ?": "emploi", "Comment trouver un emploi au Luxembourg ?": "emploi", "Où chercher du travail ?": "emploi",
   "Puis-je venir vivre au Luxembourg sans emploi ?": "arrivee", "Citoyen européen sans travail, puis-je rester plus de trois mois ?": "arrivee",
   "Ai-je droit à la préretraite ?": "pension", "Comment partir en préretraite à 57 ans ?": "pension", "préretraite travail de nuit": "pension",
   "Frontalier : ai-je droit au congé parental ?": "conge_parental",

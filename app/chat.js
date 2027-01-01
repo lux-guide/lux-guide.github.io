@@ -197,6 +197,7 @@ window.CHAT = (function () {
     [/^.{0,15}rendre (l |mon |un )?(appartement|logement|maison).{0,10}(nettoyer|menage|propre).{0,10}$/, "dois je repeindre l appartement avant de partir"],
     [/^.{0,25}touch\w*( je)? (ma |la |une )?(retraite|pension).{0,70}(france|belgique|allemagne|pays).{0,30}$/, "j ai travaille dans plusieurs pays qui paie ma pension"],
     [/^.{0,6}arrive.{0,25}par quoi.{0,20}commenc.{0,6}$/, "dans quel ordre faire les demarches en arrivant"],
+    [/^(comment|ou) (trouver|chercher) (un |du )(emploi|job|boulot|travail)( au| a| au luxembourg| a luxembourg)?( depuis (l etranger|mon pays|la france|la belgique|le portugal|l italie|l espagne))?$/, "comment trouver un travail au luxembourg"],
     [/^je (viens d arriver|suis nouveau|suis nouvelle)( au luxembourg| ici)? (?=(comment|ou|puis je|peut on|faut il) )/, ""],
     [/^.{0,25}(venir|aller) (vivre|habiter|m installer) au luxembourg sans (emploi|travail|contrat)( de travail)?.{0,6}$/, "citoyen de l union europeenne puis je m installer au luxembourg sans emploi"],
     [/^.{0,8}frontalier.{0,25}(inscrire|mettre) (mon|ma|mes) (enfants?|fils|fille|bebe) (dans une|en|a la) creche( au luxembourg)?.{0,6}$/, "je suis frontalier ai je droit au cheque service pour la creche"],
