@@ -166,6 +166,8 @@ window.CHAT = (function () {
     [/^.{0,15}rendre (l |mon |un )?(appartement|logement|maison).{0,10}(nettoyer|menage|propre).{0,10}$/, "dois je repeindre l appartement avant de partir"],
     [/^.{0,25}touch\w*( je)? (ma |la |une )?(retraite|pension).{0,70}(france|belgique|allemagne|pays).{0,30}$/, "j ai travaille dans plusieurs pays qui paie ma pension"],
     [/^.{0,6}arrive.{0,25}par quoi.{0,20}commenc.{0,6}$/, "dans quel ordre faire les demarches en arrivant"],
+    [/^.{0,30}\b(medecin|dentiste|specialiste|consulter|consultation)\b.{0,25}\b(pays d origine|a l etranger|dans mon pays|dans un autre pays)\b.{0,25}$/, "puis je me faire operer dans un autre pays et etre rembourse"],
+    [/^.{0,25}\btrier\b.{0,12}\b(dechets|poubelles?|ordures)\b.{0,6}$/, "comment fonctionne le tri des dechets"],
     [/^.{0,12}\b(rediger|ecrire)\b.{0,8}\btestament\b.{0,6}$/, "comment faire un testament"],
     [/^.{0,6}(c est quoi|qu est ce qu|comment (marche|fonctionne)).{0,12}\bmaisons? relais\b.{0,6}$/, "qu est ce qu une maison relais et comment y inscrire mon enfant"],
     [/^.{0,10}frontali\w+.{0,30}\b(payer|paie|cotis\w*)\b.{0,20}\bassurance dependance\b.{0,20}$/, "pourquoi mon salaire net est il plus bas que le brut"],

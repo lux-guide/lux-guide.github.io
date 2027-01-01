@@ -1536,6 +1536,8 @@ var ATTENDU = {
   "Comment obtenir un passeport pour mon bébé ?": "papiers", "Combien coûte un passeport pour un enfant de 3 ans ?": "papiers",
   "C'est quoi une maison relais ?": "garde", "Comment inscrire mon enfant à la maison relais ?": "garde",
   "Comment donner mon sang ?": "sante_pratique", "Où faire un don du sang ?": "sante_pratique", "Comment rédiger un testament ?": "deces",
+  "Comment trier mes déchets ?": "dechets", "Comment dois-je trier les poubelles ?": "dechets",
+  "Puis-je garder mon médecin dans mon pays d'origine ?": "assurance_sante", "Puis-je consulter un médecin à l'étranger et être remboursé ?": "assurance_sante",
   "Ai-je droit à la préretraite ?": "pension", "Comment partir en préretraite à 57 ans ?": "pension", "préretraite travail de nuit": "pension",
   "Frontalier : ai-je droit au congé parental ?": "conge_parental",
   "Frontalier : ai-je droit au chômage luxembourgeois ?": "chomage",

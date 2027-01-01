@@ -15,3 +15,7 @@ Tenu par : Lux guide (foyer), 1er janvier 2027.
 **Pas vérifié** : âge maximal, nombre de dons par an, contre-indications (la réponse le dit). La source est la Croix-Rouge, qui tient le centre de transfusion, et non un site de l'État.
 
 **Reste** : IRM, faute de source officielle lue.
+
+**Fait le 01-01-2027, relecture « arrivant » (30 questions posées)** : deux tournures ajoutées, sans contenu nouveau. « Comment trier mes déchets ? » ouvrait la fiche Frontalier et mène maintenant à « Comment fonctionne le tri des déchets ? » ; « Puis-je garder mon médecin dans mon pays d'origine ? » mène à la réponse sur les soins dans un autre pays. Quatre essais.
+
+**Laissé sans réponse** : « Comment louer une salle des fêtes ? » dépend de chaque commune, aucune source générale.
