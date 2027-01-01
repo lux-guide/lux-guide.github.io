@@ -30,7 +30,7 @@ Tenu par : Lux guide (foyer), 1er janvier 2027.
 
 **Reste, pas vérifié** :
 
-- LuxTrust gratuit par la banque : aucune page officielle lue. La fiche le dit ; la fiche Banque et deux réponses (« compte étranger pour le salaire », « compte luxembourgeois obligatoire ») disent encore « souvent offert » ou « souvent gratuit » : à adoucir en six langues, ou à confirmer sur la grille d'une banque.
+- LuxTrust gratuit par la banque : adouci le 01-01-2027 (Lux guide, foyer). « Souvent offert » et « souvent gratuit » deviennent « parfois », en six langues, sur la fiche Banque et dans deux réponses. Une seule banque lue : POST annonce LuxTrust « gratuitement » à ses clients (page ajoutée aux sources de la fiche Banque). Les pages de Spuerkeess, Raiffeisen et BIL essayées répondent 404 ; aucune grille tarifaire lue.
 - INLL : prix normal d'un cours (il s'affiche sur MyINL, pas sur une page lue) et heures d'ouverture.
 - eur-lex.europa.eu répond 202 sans contenu (protection contre les robots) : le règlement 260/2012 n'a pas été lu à la source, seulement son résumé sur europa.eu.
 - Banque, pièces d'ouverture d'un compte. Télécom, bail, chômage, véhicule : inchangé, voir plus haut.
