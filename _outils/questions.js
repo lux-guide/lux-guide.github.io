@@ -1535,6 +1535,7 @@ var ATTENDU = {
   "Où faire une prise de sang, et est-elle remboursée ?": "sante_pratique", "Où faire une prise de sang ?": "sante_pratique", "Les analyses de laboratoire sont-elles remboursées ?": "sante_pratique",
   "Comment obtenir un passeport pour mon bébé ?": "papiers", "Combien coûte un passeport pour un enfant de 3 ans ?": "papiers",
   "C'est quoi une maison relais ?": "garde", "Comment inscrire mon enfant à la maison relais ?": "garde",
+  "Comment donner mon sang ?": "sante_pratique", "Où faire un don du sang ?": "sante_pratique", "Comment rédiger un testament ?": "deces",
   "Ai-je droit à la préretraite ?": "pension", "Comment partir en préretraite à 57 ans ?": "pension", "préretraite travail de nuit": "pension",
   "Frontalier : ai-je droit au congé parental ?": "conge_parental",
   "Frontalier : ai-je droit au chômage luxembourgeois ?": "chomage",

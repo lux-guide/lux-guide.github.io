@@ -1,0 +1,17 @@
+# 078 — Don du sang, « rédiger un testament », IRM
+
+Trouvé le 1er janvier 2027 en relisant le site à la place d'un habitant de longue date (25 questions posées à l'assistant).
+
+- « Comment donner mon sang ? » : aucune réponse.
+- « Comment rédiger un testament ? » : aucune réponse, alors que « Comment faire un testament ? » existe (fiche Décès).
+- « Comment prendre rendez-vous pour une IRM ? » (reste du ticket 077) : aucune réponse, aucune source officielle lue.
+
+Tenu par : Lux guide (foyer), 1er janvier 2027.
+
+**Fait le 01-01-2027** :
+- « Comment donner mon sang ? » sur la fiche Médecins, pharmacies et urgences, en six langues, d'après trois pages du site dondusang.lu de la Croix-Rouge luxembourgeoise (qui, comment, où), lues en allemand : 18 ans, 50 kg, rendez-vous en ligne, questionnaire moins de 24 heures avant, 8 à 10 minutes de prélèvement, centre au 42, boulevard Joseph II. Deux essais en français, un par autre langue.
+- « Comment rédiger un testament ? » mène à « Comment faire un testament ? » (tournure, un essai).
+
+**Pas vérifié** : âge maximal, nombre de dons par an, contre-indications (la réponse le dit). La source est la Croix-Rouge, qui tient le centre de transfusion, et non un site de l'État.
+
+**Reste** : IRM, faute de source officielle lue.

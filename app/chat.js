@@ -157,6 +157,7 @@ window.CHAT = (function () {
     [/^.{0,15}rendre (l |mon |un )?(appartement|logement|maison).{0,10}(nettoyer|menage|propre).{0,10}$/, "dois je repeindre l appartement avant de partir"],
     [/^.{0,25}touch\w*( je)? (ma |la |une )?(retraite|pension).{0,70}(france|belgique|allemagne|pays).{0,30}$/, "j ai travaille dans plusieurs pays qui paie ma pension"],
     [/^.{0,6}arrive.{0,25}par quoi.{0,20}commenc.{0,6}$/, "dans quel ordre faire les demarches en arrivant"],
+    [/^.{0,12}\b(rediger|ecrire)\b.{0,8}\btestament\b.{0,6}$/, "comment faire un testament"],
     [/^.{0,6}(c est quoi|qu est ce qu|comment (marche|fonctionne)).{0,12}\bmaisons? relais\b.{0,6}$/, "qu est ce qu une maison relais et comment y inscrire mon enfant"],
     [/^.{0,10}frontali\w+.{0,30}\b(payer|paie|cotis\w*)\b.{0,20}\bassurance dependance\b.{0,20}$/, "pourquoi mon salaire net est il plus bas que le brut"],
     [/^.{0,10}frontali\w+.{0,30}\bouvrir un compte\b.{0,40}$/, "que faut il pour ouvrir un compte bancaire"],
