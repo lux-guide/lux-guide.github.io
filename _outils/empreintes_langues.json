@@ -37,7 +37,8 @@
    "Je ne peux pas payer mon électricité, peut-on me couper le courant ?": "ef57cf2b898b",
    "Je n'ai pas de domicile fixe, puis-je avoir une adresse officielle ?": "73dbb3293ad5",
    "Comment demander le complément de vie chère ?": "a32a626c994d",
-   "Quel jour le Revis est-il versé ?": "965f2eea5c11"
+   "Quel jour le Revis est-il versé ?": "965f2eea5c11",
+   "Je suis arrêté par la police, quels sont mes droits ?": "e0d7f3999d91"
   },
   "bail": {
    "corps": "81b6da98f612",
@@ -301,7 +302,8 @@
    "Combien sont remboursés les médicaments ?": "cb1ccac40b73",
    "C'est quoi la CMCM ?": "810ea9cd2cc5",
    "Une couronne, un bridge ou un implant dentaire, que paie la CNS ?": "d67c9fd4c01a",
-   "Combien d'échographies sont remboursées pendant la grossesse ?": "1007762c8f01"
+   "Combien d'échographies sont remboursées pendant la grossesse ?": "1007762c8f01",
+   "Je n'ai pas assez d'argent pour le médecin, qui peut m'aider ?": "25355a6645f6"
   },
   "banque": {
    "corps": "a22754196a34",
@@ -329,7 +331,8 @@
    "Que faire si ING ferme mon compte ?": "f4b72e2ea147",
    "Quelles offres de bienvenue les banques font-elles en ce moment ?": "9fd9bf8ea4e6",
    "Comment marche un compte commun avec mon conjoint ?": "fdc78d2affa3",
-   "Je me suis trompé de compte en faisant un virement, que faire ?": "7de69bb65479"
+   "Je me suis trompé de compte en faisant un virement, que faire ?": "7de69bb65479",
+   "J'ai cliqué sur un faux lien ou donné mes codes, que faire ?": "be4df3da6855"
   },
   "transport": {
    "corps": "ac618b6fa728",
@@ -396,13 +399,16 @@
    "À quelle distance du voisin planter une haie ou un arbre ?": "9843897cbd07",
    "J'ai un nid de frelons ou de guêpes chez moi, que faire ?": "76ba83bb3ef0",
    "Il y a de la moisissure dans mon logement, que faire ?": "f0a6adb78ac7",
-   "Un chantier fait du bruit tôt le matin, est-ce permis ?": "c098d20d2736"
+   "Un chantier fait du bruit tôt le matin, est-ce permis ?": "c098d20d2736",
+   "Le juge m'ordonne de quitter mon logement, puis-je avoir plus de temps ?": "d2efce6c0d60"
   },
   "violences": {
    "corps": "c91e3299a1fd",
    "Je subis des violences à la maison, qui appeler ?": "36ab2fc6ec2a",
    "J'ai été agressé dans la rue, que faire ?": "ae6ad0f26ea5",
-   "Quelqu'un me suit ou me harcèle, au téléphone ou sur internet, que faire ?": "14dde3caa2d3"
+   "Quelqu'un me suit ou me harcèle, au téléphone ou sur internet, que faire ?": "14dde3caa2d3",
+   "On me menace de publier des photos intimes, que faire ?": "258657e28494",
+   "Mon patron garde mon passeport ou me force à travailler, qui peut m'aider ?": "bff6f1564379"
   },
   "conges": {
    "corps": "ccb7c24b7cab",
@@ -487,7 +493,8 @@
    "Où voir mes résultats d'analyses et mon dossier médical en ligne ?": "cdff55428f36",
    "Peut-on boire l'eau du robinet au Luxembourg ?": "3ee2c4a70dc9",
    "Mon bébé ou mon enfant est malade en pleine nuit, où aller ?": "a5ce7fffa4c6",
-   "J'ai perdu l'ordonnance du médecin, que faire ?": "bb30df4467e8"
+   "J'ai perdu l'ordonnance du médecin, que faire ?": "bb30df4467e8",
+   "Douleur dans la poitrine, visage de travers, parole confuse : que faire ?": "f034d60644b0"
   },
   "declaration_impot": {
    "corps": "129d527d6c44",
@@ -937,7 +944,8 @@
    "Je ne peux pas payer mon électricité, peut-on me couper le courant ?": "ef57cf2b898b",
    "Je n'ai pas de domicile fixe, puis-je avoir une adresse officielle ?": "73dbb3293ad5",
    "Comment demander le complément de vie chère ?": "a32a626c994d",
-   "Quel jour le Revis est-il versé ?": "965f2eea5c11"
+   "Quel jour le Revis est-il versé ?": "965f2eea5c11",
+   "Je suis arrêté par la police, quels sont mes droits ?": "e0d7f3999d91"
   },
   "bail": {
    "corps": "81b6da98f612",
@@ -1182,7 +1190,8 @@
    "Combien sont remboursés les médicaments ?": "cb1ccac40b73",
    "C'est quoi la CMCM ?": "810ea9cd2cc5",
    "Une couronne, un bridge ou un implant dentaire, que paie la CNS ?": "d67c9fd4c01a",
-   "Combien d'échographies sont remboursées pendant la grossesse ?": "1007762c8f01"
+   "Combien d'échographies sont remboursées pendant la grossesse ?": "1007762c8f01",
+   "Je n'ai pas assez d'argent pour le médecin, qui peut m'aider ?": "25355a6645f6"
   },
   "banque": {
    "corps": "a22754196a34",
@@ -1210,7 +1219,8 @@
    "Que faire si ING ferme mon compte ?": "f4b72e2ea147",
    "Quelles offres de bienvenue les banques font-elles en ce moment ?": "9fd9bf8ea4e6",
    "Comment marche un compte commun avec mon conjoint ?": "fdc78d2affa3",
-   "Je me suis trompé de compte en faisant un virement, que faire ?": "7de69bb65479"
+   "Je me suis trompé de compte en faisant un virement, que faire ?": "7de69bb65479",
+   "J'ai cliqué sur un faux lien ou donné mes codes, que faire ?": "be4df3da6855"
   },
   "transport": {
    "corps": "ac618b6fa728",
@@ -1277,13 +1287,16 @@
    "À quelle distance du voisin planter une haie ou un arbre ?": "9843897cbd07",
    "J'ai un nid de frelons ou de guêpes chez moi, que faire ?": "76ba83bb3ef0",
    "Il y a de la moisissure dans mon logement, que faire ?": "f0a6adb78ac7",
-   "Un chantier fait du bruit tôt le matin, est-ce permis ?": "c098d20d2736"
+   "Un chantier fait du bruit tôt le matin, est-ce permis ?": "c098d20d2736",
+   "Le juge m'ordonne de quitter mon logement, puis-je avoir plus de temps ?": "d2efce6c0d60"
   },
   "violences": {
    "corps": "c91e3299a1fd",
    "Je subis des violences à la maison, qui appeler ?": "36ab2fc6ec2a",
    "J'ai été agressé dans la rue, que faire ?": "ae6ad0f26ea5",
-   "Quelqu'un me suit ou me harcèle, au téléphone ou sur internet, que faire ?": "14dde3caa2d3"
+   "Quelqu'un me suit ou me harcèle, au téléphone ou sur internet, que faire ?": "14dde3caa2d3",
+   "On me menace de publier des photos intimes, que faire ?": "258657e28494",
+   "Mon patron garde mon passeport ou me force à travailler, qui peut m'aider ?": "bff6f1564379"
   },
   "conges": {
    "corps": "ccb7c24b7cab",
@@ -1368,7 +1381,8 @@
    "Où voir mes résultats d'analyses et mon dossier médical en ligne ?": "cdff55428f36",
    "Peut-on boire l'eau du robinet au Luxembourg ?": "3ee2c4a70dc9",
    "Mon bébé ou mon enfant est malade en pleine nuit, où aller ?": "a5ce7fffa4c6",
-   "J'ai perdu l'ordonnance du médecin, que faire ?": "bb30df4467e8"
+   "J'ai perdu l'ordonnance du médecin, que faire ?": "bb30df4467e8",
+   "Douleur dans la poitrine, visage de travers, parole confuse : que faire ?": "f034d60644b0"
   },
   "declaration_impot": {
    "corps": "129d527d6c44",
@@ -1818,7 +1832,8 @@
    "Je ne peux pas payer mon électricité, peut-on me couper le courant ?": "ef57cf2b898b",
    "Je n'ai pas de domicile fixe, puis-je avoir une adresse officielle ?": "73dbb3293ad5",
    "Comment demander le complément de vie chère ?": "a32a626c994d",
-   "Quel jour le Revis est-il versé ?": "965f2eea5c11"
+   "Quel jour le Revis est-il versé ?": "965f2eea5c11",
+   "Je suis arrêté par la police, quels sont mes droits ?": "e0d7f3999d91"
   },
   "bail": {
    "corps": "81b6da98f612",
@@ -2063,7 +2078,8 @@
    "Combien sont remboursés les médicaments ?": "cb1ccac40b73",
    "C'est quoi la CMCM ?": "810ea9cd2cc5",
    "Une couronne, un bridge ou un implant dentaire, que paie la CNS ?": "d67c9fd4c01a",
-   "Combien d'échographies sont remboursées pendant la grossesse ?": "1007762c8f01"
+   "Combien d'échographies sont remboursées pendant la grossesse ?": "1007762c8f01",
+   "Je n'ai pas assez d'argent pour le médecin, qui peut m'aider ?": "25355a6645f6"
   },
   "banque": {
    "corps": "a22754196a34",
@@ -2091,7 +2107,8 @@
    "Que faire si ING ferme mon compte ?": "f4b72e2ea147",
    "Quelles offres de bienvenue les banques font-elles en ce moment ?": "9fd9bf8ea4e6",
    "Comment marche un compte commun avec mon conjoint ?": "fdc78d2affa3",
-   "Je me suis trompé de compte en faisant un virement, que faire ?": "7de69bb65479"
+   "Je me suis trompé de compte en faisant un virement, que faire ?": "7de69bb65479",
+   "J'ai cliqué sur un faux lien ou donné mes codes, que faire ?": "be4df3da6855"
   },
   "transport": {
    "corps": "ac618b6fa728",
@@ -2158,13 +2175,16 @@
    "À quelle distance du voisin planter une haie ou un arbre ?": "9843897cbd07",
    "J'ai un nid de frelons ou de guêpes chez moi, que faire ?": "76ba83bb3ef0",
    "Il y a de la moisissure dans mon logement, que faire ?": "f0a6adb78ac7",
-   "Un chantier fait du bruit tôt le matin, est-ce permis ?": "c098d20d2736"
+   "Un chantier fait du bruit tôt le matin, est-ce permis ?": "c098d20d2736",
+   "Le juge m'ordonne de quitter mon logement, puis-je avoir plus de temps ?": "d2efce6c0d60"
   },
   "violences": {
    "corps": "c91e3299a1fd",
    "Je subis des violences à la maison, qui appeler ?": "36ab2fc6ec2a",
    "J'ai été agressé dans la rue, que faire ?": "ae6ad0f26ea5",
-   "Quelqu'un me suit ou me harcèle, au téléphone ou sur internet, que faire ?": "14dde3caa2d3"
+   "Quelqu'un me suit ou me harcèle, au téléphone ou sur internet, que faire ?": "14dde3caa2d3",
+   "On me menace de publier des photos intimes, que faire ?": "258657e28494",
+   "Mon patron garde mon passeport ou me force à travailler, qui peut m'aider ?": "bff6f1564379"
   },
   "conges": {
    "corps": "ccb7c24b7cab",
@@ -2249,7 +2269,8 @@
    "Où voir mes résultats d'analyses et mon dossier médical en ligne ?": "cdff55428f36",
    "Peut-on boire l'eau du robinet au Luxembourg ?": "3ee2c4a70dc9",
    "Mon bébé ou mon enfant est malade en pleine nuit, où aller ?": "a5ce7fffa4c6",
-   "J'ai perdu l'ordonnance du médecin, que faire ?": "bb30df4467e8"
+   "J'ai perdu l'ordonnance du médecin, que faire ?": "bb30df4467e8",
+   "Douleur dans la poitrine, visage de travers, parole confuse : que faire ?": "f034d60644b0"
   },
   "declaration_impot": {
    "corps": "129d527d6c44",
@@ -2703,7 +2724,8 @@
    "Que faire si ING ferme mon compte ?": "f4b72e2ea147",
    "Quelles offres de bienvenue les banques font-elles en ce moment ?": "9fd9bf8ea4e6",
    "Comment marche un compte commun avec mon conjoint ?": "fdc78d2affa3",
-   "Je me suis trompé de compte en faisant un virement, que faire ?": "7de69bb65479"
+   "Je me suis trompé de compte en faisant un virement, que faire ?": "7de69bb65479",
+   "J'ai cliqué sur un faux lien ou donné mes codes, que faire ?": "be4df3da6855"
   },
   "recherche_logement": {
    "corps": "65df36f09ffb",
@@ -2836,7 +2858,8 @@
    "Où voir mes résultats d'analyses et mon dossier médical en ligne ?": "cdff55428f36",
    "Peut-on boire l'eau du robinet au Luxembourg ?": "3ee2c4a70dc9",
    "Mon bébé ou mon enfant est malade en pleine nuit, où aller ?": "a5ce7fffa4c6",
-   "J'ai perdu l'ordonnance du médecin, que faire ?": "bb30df4467e8"
+   "J'ai perdu l'ordonnance du médecin, que faire ?": "bb30df4467e8",
+   "Douleur dans la poitrine, visage de travers, parole confuse : que faire ?": "f034d60644b0"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -2934,7 +2957,9 @@
    "corps": "c91e3299a1fd",
    "Je subis des violences à la maison, qui appeler ?": "36ab2fc6ec2a",
    "J'ai été agressé dans la rue, que faire ?": "ae6ad0f26ea5",
-   "Quelqu'un me suit ou me harcèle, au téléphone ou sur internet, que faire ?": "14dde3caa2d3"
+   "Quelqu'un me suit ou me harcèle, au téléphone ou sur internet, que faire ?": "14dde3caa2d3",
+   "On me menace de publier des photos intimes, que faire ?": "258657e28494",
+   "Mon patron garde mon passeport ou me force à travailler, qui peut m'aider ?": "bff6f1564379"
   },
   "conges": {
    "corps": "ccb7c24b7cab",
@@ -3129,7 +3154,8 @@
    "Je ne peux pas payer mon électricité, peut-on me couper le courant ?": "ef57cf2b898b",
    "Je n'ai pas de domicile fixe, puis-je avoir une adresse officielle ?": "73dbb3293ad5",
    "Comment demander le complément de vie chère ?": "a32a626c994d",
-   "Quel jour le Revis est-il versé ?": "965f2eea5c11"
+   "Quel jour le Revis est-il versé ?": "965f2eea5c11",
+   "Je suis arrêté par la police, quels sont mes droits ?": "e0d7f3999d91"
   },
   "probleme_travail": {
    "corps": "022a06615a9c",
@@ -3173,7 +3199,8 @@
    "À quelle distance du voisin planter une haie ou un arbre ?": "9843897cbd07",
    "J'ai un nid de frelons ou de guêpes chez moi, que faire ?": "76ba83bb3ef0",
    "Il y a de la moisissure dans mon logement, que faire ?": "f0a6adb78ac7",
-   "Un chantier fait du bruit tôt le matin, est-ce permis ?": "c098d20d2736"
+   "Un chantier fait du bruit tôt le matin, est-ce permis ?": "c098d20d2736",
+   "Le juge m'ordonne de quitter mon logement, puis-je avoir plus de temps ?": "d2efce6c0d60"
   },
   "emploi": {
    "corps": "8a7fa8a01ee4",
@@ -3228,7 +3255,8 @@
    "Combien sont remboursés les médicaments ?": "cb1ccac40b73",
    "C'est quoi la CMCM ?": "810ea9cd2cc5",
    "Une couronne, un bridge ou un implant dentaire, que paie la CNS ?": "d67c9fd4c01a",
-   "Combien d'échographies sont remboursées pendant la grossesse ?": "1007762c8f01"
+   "Combien d'échographies sont remboursées pendant la grossesse ?": "1007762c8f01",
+   "Je n'ai pas assez d'argent pour le médecin, qui peut m'aider ?": "25355a6645f6"
   },
   "achat": {
    "corps": "64be16e8e6a0",

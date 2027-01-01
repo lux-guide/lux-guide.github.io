@@ -123,6 +123,19 @@ window.CHAT = (function () {
   // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
+    [/^.{0,25}(pas|plus) (d argent|les moyens|de quoi) .{0,15}(medecins?|me soigner|soigner|docteur|dentiste)$/, "je n ai pas assez d argent pour le medecin qui peut m aider"],
+    [/^.{0,10}(chat|chien|chienne|animal) .{0,15}(empoisonne|mange du poison|avale).{0,20}$/, "mon animal est malade la nuit ou le dimanche ou aller"],
+    [/^.{0,35}(mal|douleur|douleurs) (a|dans|au) (la )?(poitrine|coeur).{0,20}$|^.{0,40}(bouche|visage).{0,12}travers.{0,15}$|^.{0,20}(fait|fais) un (avc|infarctus).{0,15}$/, "douleur dans la poitrine visage de travers parole confuse que faire"],
+    [/^.{0,30}(ne bouge plus|ne respire plus|est inconscient|est inconsciente|ne se reveille pas|ne se reveille plus|perdu connaissance).{0,15}$|^.{0,15}enceinte.{0,10}(saigne|saignements?|perds du sang).{0,15}$|^.{0,30}(entrer chez moi|dans ma maison|forcer ma porte|forcer la porte)$/, "quel numero d urgence appeler"],
+    [/^.{0,8}(fils|fille|enfant|bebe) a (pris|avale|mange|bu) .{0,15}(medicaments?|cachets?|pilules?|javel|produit|pile).{0,15}$/, "mon enfant a avale un produit dangereux que faire"],
+    [/^(un homme|quelqu un|une personne|on|un type|un inconnu) me (suit|harcele|surveille).{0,20}$/, "quelqu un me suit ou me harcele au telephone ou sur internet que faire"],
+    [/^.{0,40}(menace|menacent|chantage).{0,25}(photos?|videos?|nudes?).{0,15}$/, "on me menace de publier des photos intimes que faire"],
+    [/^.{0,25}(pris|confisque|rend pas|rend plus) (mon passeport|mes papiers).{0,15}(travail|patron|employeur|chef)$|^.{0,8}patron .{0,15}(passeport|mes papiers|enferme|force a travailler).{0,15}$/, "mon patron garde mon passeport ou me force a travailler qui peut m aider"],
+    [/^.{0,15}arretee? par la police.{0,15}$|^(je suis|on m a|la police m a|mon (fils|mari|ami) est) arretee?$|^.{0,20}garde a vue.{0,15}$/, "je suis arrete par la police quels sont mes droits"],
+    [/^.{0,15}(clique|ouvert|appuye).{0,12}(lien|sms|mail).{0,20}$|^.{0,15}donne (mes|mon) codes?.{0,20}$/, "j ai clique sur un faux lien ou donne mes codes que faire"],
+    [/^.{0,12}(fais|fait|vais etre|suis|ete|va) (expulser|expulse|expulsee|m expulser).{0,20}$|^avis d expulsion.{0,15}$/, "le juge m ordonne de quitter mon logement puis je avoir plus de temps"],
+    [/^.{0,12}(plus|pas) (de |d )(courant|electricite|lumiere)( .{0,15})?$/, "une panne de courant qui appeler"],
+    [/^.{0,12}(^| )(accro|dependant|dependante|addict)( .{0,25})?$/, "alcool drogue jeux ou trouver de l aide"],
     [/^.{0,8}(ne veux plus vivre|n en peux plus|veux en finir|envie d en finir|pense au suicide|pensees suicidaires)( .{0,15})?$|^.{0,6}(fils|fille|enfant|ado) (se fait du mal|se scarifie|parle de suicide|veut mourir)$/, "je ne vais pas bien a qui parler tout de suite"],
     [/^.{0,8}(enfant|enfants|fils|fille|bebe) (est|sont|se fait) (battue?s?|frappee?s?|battre|frapper|maltraitee?s?)( .{0,30})?$|^.{0,15}violee?$/, "je subis des violences a la maison qui appeler"],
     [/^.{0,8}(mon|ma|mes) (mari|femme|copain|copine|conjoint|conjointe|compagnon|compagne|ex|pere|mere|parents|beau pere|belle mere|frere) m?.{0,3}(frappe|frappent|tape|tapent|bat|battent|cogne|gifle|violente).{0,15}$/, "je subis des violences a la maison qui appeler"],

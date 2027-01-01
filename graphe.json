@@ -111,7 +111,8 @@
     "es": "https://lux-guide.github.io/es/seguro-de-salud.html"
    },
    "organismes": [
-    "cns"
+    "cns",
+    "commune"
    ]
   },
   {
@@ -1068,7 +1069,8 @@
     "es": "https://lux-guide.github.io/es/violencia-ayuda.html"
    },
    "organismes": [
-    "police"
+    "police",
+    "itm"
    ]
   },
   {
@@ -1305,7 +1307,8 @@
    },
    "organismes": [
     "commune",
-    "adem"
+    "adem",
+    "police"
    ]
   },
   {

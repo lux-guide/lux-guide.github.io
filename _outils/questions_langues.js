@@ -8,6 +8,7 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "there is a fire": "sante_pratique", "chest pain": "sante_pratique", "my baby swallowed a battery": "sante_pratique", "I have nothing to eat": "coup_dur", "I am being evicted": "probleme_logement", "my employer took my passport": "violences", "arrested by the police": "coup_dur", "I can't afford a doctor": "assurance_sante",
     "I want to die": "sante_pratique", "I do not want to live any more": "sante_pratique", "my father hits me": "violences", "my child is being beaten": "violences",
     "my husband hits me": "violences", "I am scared of my husband": "violences", "I lost my keys": "papiers",
     "child sick at night": "sante_pratique", "is it safe to live in Luxembourg": "choisir_commune", "my luggage is lost": "reclamation",
@@ -135,6 +136,7 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "há um incêndio na minha casa": "sante_pratique", "dor no peito": "sante_pratique", "vou ser despejado": "probleme_logement", "cliquei num link falso, o que fazer": "banque", "o patrão ficou com o meu passaporte": "violences",
     "não quero viver mais": "sante_pratique", "o meu pai bate-me": "violences",
     "tenho medo do meu marido": "violences", "o meu marido bate-me": "violences",
     "perdi a minha mala no aeroporto": "reclamation", "perdi a receita do médico, o que fazer": "sante_pratique",
@@ -262,6 +264,7 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "Schmerzen in der Brust": "sante_pratique", "ich schlafe im Auto": "coup_dur", "ich werde geräumt": "probleme_logement", "mein Chef hat meinen Pass": "violences",
     "ich will sterben": "sante_pratique", "mein Vater schlägt mich": "violences",
     "ich habe Angst vor meinem Mann": "violences", "mein Mann schlägt mich": "violences",
     "Koffer verloren am Flughafen": "reclamation", "mein Kind hat nachts Fieber": "sante_pratique",
@@ -389,6 +392,7 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "dolore al petto": "sante_pratique", "non ho niente da mangiare": "coup_dur", "mi sfrattano dalla mia casa": "probleme_logement", "il capo ha il mio passaporto": "violences",
     "non voglio più vivere": "sante_pratique", "mio padre mi picchia": "violences",
     "ho paura di mio marito": "violences", "mio marito mi picchia": "violences",
     "ho perso la ricetta medica": "sante_pratique",
@@ -448,7 +452,7 @@ var ATTENDU = {
     "la CNS non mi rimborsa": "assurance_sante", "voglio lavorare come babysitter a casa mia": "garde", "quanto posso guadagnare oltre alla pensione": "pension",
     "il riscaldamento non funziona": "probleme_logement", "caldaia rotta": "probleme_logement", "parcheggio residenti": "dechets", "aprire un'azienda": "independant", "aprire un'attività": "independant",
     "rimborso della visita medica": "assurance_sante", "il mio contratto finisce il mese prossimo": "contrat_travail", "dove costa meno vivere": "choisir_commune", "dove gli affitti costano meno": "choisir_commune", "quante ferie ho": "conges", "mi hanno rubato la bici": "assurance_habitation",
-    "sono appena arrivato cosa faccio": "arrivee", "appena arrivata in Lussemburgo primi passi": "arrivee", "che classe fiscale ho": "impots_classes", "qual è la mia classe d'imposta": "impots_classes", "mio figlio ha 4 anni scuola": "ecole", "a che età inizia la scuola": "ecole", "devo cambiare la patente": "permis", "convertire la patente": "permis", "come chiedere la cittadinanza": "nationalite", "diventare lussemburghese": "nationalite", "immatricolare la mia auto italiana": "vehicule", "targa lussemburghese per la mia auto": "vehicule", "medico che parla italiano": "sante_pratique", "sono incinta che diritti ho": "conge_parental", "non ho ricevuto lo stipendio": "contrat_travail", "come trovo casa": "recherche_logement", "cerco un appartamento in affitto": "recherche_logement", "telelavoro dalla Francia quanti giorni": "frontalier", "quanto costa l'asilo nido": "garde", "mi hanno rubato il portafoglio": "papiers", "mi hanno rubato la carta": "papiers", "mi trasferisco in un altro comune": "demenager",
+    "sono appena arrivato cosa faccio": "arrivee", "appena arrivata in Lussemburgo primi passi": "arrivee", "che classe fiscale ho": "impots_classes", "qual è la mia classe d'imposta": "impots_classes", "mio figlio ha 4 anni scuola": "ecole", "a che età inizia la scuola": "ecole", "devo cambiare la patente": "permis", "convertire la patente": "permis", "come chiedere la cittadinanza": "nationalite", "diventare lussemburghese": "nationalite", "immatricolare la mia auto italiana": "vehicule", "targa lussemburghese per la mia auto": "vehicule", "medico che parla italiano": "sante_pratique", "sono incinta che diritti ho": "conge_parental", "non ho ricevuto lo stipendio": "contrat_travail", "come trovo casa": "recherche_logement", "cerco un appartamento in affitto": "recherche_logement", "telelavoro dalla Francia quanti giorni": "frontalier", "quanto costa l'asilo nido": "garde", "mi hanno rubato il portafoglio": "papiers", "mi hanno rubato la carta": "banque", "mi trasferisco in un altro comune": "demenager",
     "affidamento condiviso chi riceve gli assegni": "allocations", "quanto è l'assegno di mantenimento": "separation", "crepe nella casa nuova": "achat", "topi in cantina": "probleme_logement", "nido di vespe": "probleme_logement",
     "seggiolino auto fino a che età": "assurance_auto", "affitto il mio posto auto tasse": "achat",
     "frontaliere assegni familiari quale paese": "allocations", "indennità di licenziamento dopo 10 anni": "contrat_travail", "lavoro notturno supplemento": "contrat_travail", "telecamera al lavoro è legale": "probleme_travail", "ferie il primo anno": "conges", "cassa integrazione quanto ricevo": "chomage",
@@ -515,6 +519,7 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "dolor en el pecho": "sante_pratique", "hay un incendio en mi casa": "sante_pratique", "me van a desahuciar": "probleme_logement", "mi jefe tiene mi pasaporte": "violences",
     "no quiero vivir más": "sante_pratique", "mi padre me pega": "violences",
     "tengo miedo de mi marido": "violences", "mi marido me pega": "violences",
     "me equivoqué en la declaración de impuestos": "declaration_impot",
@@ -574,7 +579,7 @@ var ATTENDU = {
     "la CNS no me reembolsa": "assurance_sante", "quiero trabajar cuidando niños en casa": "garde", "cuánto puedo ganar además de la pensión": "pension",
     "la calefacción no funciona": "probleme_logement", "caldera averiada": "probleme_logement", "aparcamiento para residentes": "dechets", "abrir una empresa": "independant", "montar un negocio": "independant",
     "reembolso de la consulta médica": "assurance_sante", "mi contrato termina el mes que viene": "contrat_travail", "dónde es más barato vivir": "choisir_commune", "dónde son más baratos los alquileres": "choisir_commune", "cuántas vacaciones tengo": "conges",
-    "acabo de llegar qué hago primero": "arrivee", "recién llegado a Luxemburgo primeros pasos": "arrivee", "qué clase de impuestos tengo": "impots_classes", "cuál es mi clase de impuesto": "impots_classes", "mi hijo tiene 4 años colegio": "ecole", "a qué edad empieza el colegio": "ecole", "tengo que cambiar el carné de conducir": "permis", "canjear el carné de conducir": "permis", "cómo pedir la nacionalidad": "nationalite", "hacerme luxemburgués": "nationalite", "matricular mi coche español": "vehicule", "matricular el coche en Luxemburgo": "vehicule", "médico que hable español": "sante_pratique", "estoy embarazada qué derechos tengo": "conge_parental", "no me han pagado el sueldo": "contrat_travail", "cómo encontrar piso": "recherche_logement", "busco un piso de alquiler": "recherche_logement", "teletrabajo desde Francia cuántos días": "frontalier", "cuánto cuesta la guardería": "garde", "me han robado la cartera": "papiers", "me han robado la tarjeta": "papiers", "me mudo a otro municipio": "demenager",
+    "acabo de llegar qué hago primero": "arrivee", "recién llegado a Luxemburgo primeros pasos": "arrivee", "qué clase de impuestos tengo": "impots_classes", "cuál es mi clase de impuesto": "impots_classes", "mi hijo tiene 4 años colegio": "ecole", "a qué edad empieza el colegio": "ecole", "tengo que cambiar el carné de conducir": "permis", "canjear el carné de conducir": "permis", "cómo pedir la nacionalidad": "nationalite", "hacerme luxemburgués": "nationalite", "matricular mi coche español": "vehicule", "matricular el coche en Luxemburgo": "vehicule", "médico que hable español": "sante_pratique", "estoy embarazada qué derechos tengo": "conge_parental", "no me han pagado el sueldo": "contrat_travail", "cómo encontrar piso": "recherche_logement", "busco un piso de alquiler": "recherche_logement", "teletrabajo desde Francia cuántos días": "frontalier", "cuánto cuesta la guardería": "garde", "me han robado la cartera": "papiers", "me han robado la tarjeta": "banque", "me mudo a otro municipio": "demenager",
     "custodia compartida quién cobra la ayuda": "allocations", "cuánto es la pensión de alimentos": "separation", "grietas en la casa nueva": "achat", "ratas en el sótano": "probleme_logement", "nido de avispas": "probleme_logement",
     "silla de coche niño hasta qué edad": "assurance_auto", "alquilo mi plaza de garaje impuestos": "achat",
     "fronterizo ayuda por hijos qué país paga": "allocations", "indemnización por despido 10 años": "contrat_travail", "trabajo nocturno suplemento": "contrat_travail", "cámara en el trabajo es legal": "probleme_travail", "vacaciones el primer año": "conges", "paro parcial cuánto cobro": "chomage",
