@@ -198,7 +198,9 @@
     "it": "https://lux-guide.github.io/it/scegliere-dove-vivere.html",
     "es": "https://lux-guide.github.io/es/elegir-donde-vivir.html"
    },
-   "organismes": []
+   "organismes": [
+    "police"
+   ]
   },
   {
    "id": "frontalier",

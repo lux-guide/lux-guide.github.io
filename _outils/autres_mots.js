@@ -5,6 +5,9 @@
 "use strict";
 module.exports = {
   en: {
+    "My suitcase did not arrive at the airport, what can I do?": ["my luggage is lost", "lost luggage"],
+    "Is Luxembourg a safe country?": ["is it safe to live in Luxembourg", "is Luxembourg dangerous"],
+    "My baby or child is ill in the middle of the night, where do I go?": ["child sick at night", "my child has a fever at night"],
     "A crown, a bridge or a dental implant, what does the CNS pay?": ["dental crown cost"],
     "My boss fired me by text message or verbally, is it valid?": ["fired by text", "fired by WhatsApp"],
     "Am I covered if I fall ill on holiday abroad?": ["I got sick on holiday in Spain", "European health card", "skiing accident abroad who pays"],
@@ -244,6 +247,9 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "O Luxemburgo é um país seguro?": ["o Luxemburgo é perigoso"],
+    "Perdi a receita do médico, o que fazer?": ["perdi a receita médica"],
+    "A minha mala não chegou ao aeroporto, o que fazer?": ["perdi a minha mala no aeroporto", "mala perdida"],
     "Uma coroa, uma ponte ou um implante dentário, quanto paga a CNS?": ["implante dentário reembolso", "o implante dentário é reembolsado"],
     "Herdo de um familiar que vivia noutro país, tenho de pagar aqui?": ["herança do meu pai em Portugal", "herança em Portugal"],
     "O meu patrão despediu-me por SMS ou de viva voz, é válido?": ["despedido por WhatsApp"],
@@ -458,6 +464,10 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche", "quanto custa a creche"]
   },
   de: {
+    "Ich habe das Rezept vom Arzt verloren: Was tun?": ["Rezept verloren"],
+    "Ist Luxemburg ein sicheres Land?": ["ist Luxemburg gefährlich"],
+    "Mein Baby oder Kind ist mitten in der Nacht krank: Wohin?": ["mein Kind hat nachts Fieber"],
+    "Mein Koffer ist am Flughafen nicht angekommen: Was tun?": ["Koffer verloren am Flughafen", "Koffer verloren"],
     "Krone, Brücke oder Zahnimplantat: Was zahlt die CNS?": ["Zahnkrone Erstattung", "Zahnersatz Kosten"],
     "Mein Chef hat mir per SMS oder mündlich gekündigt: Gilt das?": ["Kündigung per WhatsApp gültig", "Ist eine Kündigung per WhatsApp gültig", "mündliche Kündigung"],
     "Bin ich versichert, wenn ich im Urlaub im Ausland krank werde?": ["europäische Krankenversicherungskarte"],
@@ -694,6 +704,9 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["Kita Kosten", "was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Il Lussemburgo è un Paese sicuro?": ["il Lussemburgo è pericoloso"],
+    "La mia valigia non è arrivata in aeroporto, che cosa faccio?": ["valigia persa"],
+    "Ho perso la ricetta del medico, che cosa faccio?": ["ho perso la ricetta medica"],
     "Ho sbagliato conto facendo un bonifico, che cosa faccio?": ["ho fatto un bonifico sbagliato, posso recuperare i soldi", "bonifico sbagliato"],
     "Eredito da un genitore che viveva in un altro Paese, devo pagare qui?": ["eredità in Italia"],
     "Il capo mi ha licenziato con un SMS o a voce, è valido?": ["licenziato con un messaggio", "licenziato su WhatsApp"],
@@ -912,6 +925,9 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido", "quanto costa l'asilo nido"]
   },
   es: {
+    "¿Es Luxemburgo un país seguro?": ["es peligroso Luxemburgo"],
+    "Mi maleta no ha llegado al aeropuerto, ¿qué hago?": ["maleta perdida"],
+    "Se me olvidó algo en la declaración de impuestos ya enviada, ¿qué hago?": ["me equivoqué en la declaración de impuestos"],
     "Heredo de un familiar que vivía en otro país, ¿tengo que pagar aquí?": ["herencia en España"],
     "Mi jefe me ha despedido por SMS o de palabra, ¿es válido?": ["me han despedido por WhatsApp", "despido verbal"],
     "¿Estoy cubierto si me pongo enfermo de vacaciones en mi país?": ["tarjeta sanitaria europea"],
