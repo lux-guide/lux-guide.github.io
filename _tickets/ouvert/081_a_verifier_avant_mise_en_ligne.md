@@ -91,3 +91,144 @@ Anciens textes, pour mémoire, NON vérifiés :
 
   > « Mes gains en crypto ou en bourse sont-ils imposés ? » : Oui, si vous revendez trop tôt et gagnez 500 euros ou plus dans l'année. Trop tôt, c'est dans les 6 mois pour un achat fait avant le 1er janvier 2027, et dans les 12 mois pour un achat fait depuis. Échanger une crypto contre une autre, ou payer avec, compte comme une vente. Passé ce délai, un particulier ne paie rien, sauf pour les actions s'il détient plus de 10 % de la société. Gardez la preuve de vos dates d'achat : c'est à vous de la montrer. Depuis 2026, les plateformes déclarent les opérations au fisc.
 
+
+## Sources de plus de deux ans : relevé complet du 1er janvier 2027 au soir
+
+Les 275 pages Guichet.lu et Administration des contributions directes citées par le site ont été rouvertes, et leur date officielle de dernière modification relevée par programme. 114 ont plus de deux ans (avant le 1er janvier 2025), 12 n'affichent pas de date ou ne répondent plus. Une page ancienne n'est pas forcément fausse, mais ses chiffres ne sont pas garantis en vigueur.
+
+### Pages fiscales de plus de deux ans (18), à relire en premier
+
+- 10/01/2014, rubrique pension : https://guichet.public.lu/fr/citoyens/fiscalite/declaration-impot-decompte/pension/perception-pension/identifier-declarer-pension-legale.html
+- 04/09/2014, rubrique deces : https://guichet.public.lu/fr/citoyens/fiscalite/heritage-donation/testament/succession-sans-testament.html
+- 02/11/2015, rubrique achat : https://guichet.public.lu/fr/citoyens/fiscalite/immobilier/impots-taxes-plus-value/payer-taxe-inoccupation.html
+- 11/06/2018, rubrique independant : https://guichet.public.lu/fr/citoyens/fiscalite/declaration-impot-decompte/paiement-impot/payer-impot-du-independant.html
+- 16/10/2019, rubrique frontalier : https://impotsdirects.public.lu/fr/archive/newsletter/2019/nl_16102019.html
+- 22/10/2019, rubrique achat,couple,deces : https://guichet.public.lu/fr/citoyens/fiscalite/heritage-donation/succession/droits-succession-heritage.html
+- 09/03/2021, rubrique conseil_fiscal : https://guichet.public.lu/fr/citoyens/fiscalite/declaration-impot-decompte/depenses-deductibles/contrat-prevoyance-resident.html
+- 21/06/2021, rubrique deductions : https://impotsdirects.public.lu/fr/az/a/abat_forf_dom.html
+- 30/06/2022, rubrique frontalier : https://impotsdirects.public.lu/fr/conventions.html
+- 13/10/2022, rubrique achat : https://guichet.public.lu/fr/citoyens/fiscalite/immobilier/impots-taxes-plus-value/impot-foncier.html
+- 26/10/2022, rubrique deductions : https://impotsdirects.public.lu/fr/az/c/cotis-epargne-logement.html
+- 06/01/2023, rubrique achat : https://guichet.public.lu/fr/citoyens/fiscalite/immobilier/location/declarer-revenu-location.html
+- 07/03/2023, rubrique frontalier : https://impotsdirects.public.lu/fr/az/t/teletravail.html
+- 21/03/2023, rubrique deces : https://guichet.public.lu/fr/citoyens/fiscalite/heritage-donation/testament/succession-avec-testament.html
+- 29/09/2023, rubrique contrat_travail : https://impotsdirects.public.lu/fr/archive/newsletter/2023/nl02102023.html
+- 06/02/2024, rubrique garde : https://guichet.public.lu/fr/citoyens/fiscalite/declaration-impot-decompte/depenses-deductibles/engager-personnel-menage.html
+- 28/10/2024, rubrique impots_classes : https://impotsdirects.public.lu/fr/az/t/Taux_de_retenue_inscrit_sur_la_fiche_de_retenue_d_imp__t_additionnelle.html
+- 18/11/2024, rubrique declaration_impot : https://impotsdirects.public.lu/fr/az/d/delais/recours.html
+
+Déjà traitées ce soir : fiche additionnelle (confirmée par une page du 22 décembre 2026), délais de recours et prévoyance-vieillesse (doublées par une page récente), succession sans testament (confirmée par le Code civil). Les autres ne sont pas relues.
+
+### Autres pages de plus de deux ans (96), par rubrique
+
+- 20/08/2012, contrat_travail : https://guichet.public.lu/fr/citoyens/travail/fin-contrat/deces-invalidite-employeur/mesures-deces-invalidite-employeur.html
+- 22/08/2012, dechets : https://guichet.public.lu/fr/citoyens/transport/transports-individuels/stationnement/vignette-stationnement-residentiel.html
+- 04/09/2012, sante_pratique : https://guichet.public.lu/fr/citoyens/sante/aides-domicile/aides-personnes-agees-dependantes.html
+- 26/09/2012, conge_parental : https://guichet.public.lu/fr/citoyens/citoyennete/choix-chgt-nom-prenom/choix/prenom-nom-enfant.html
+- 26/09/2012, garde : https://guichet.public.lu/fr/citoyens/famille-education/parents/garde-enfants/garde-domicile.html
+- 26/09/2012, reclamation : https://guichet.public.lu/fr/citoyens/justice/voies-recours-reglement-litiges/frais-avocat-justice/temoignage-justice.html
+- 01/02/2013, deces : https://guichet.public.lu/fr/citoyens/sante/fin-vie/deces/deces.html
+- 03/12/2013, deces : https://guichet.public.lu/fr/citoyens/sante/fin-vie/deces/acceptation-refus-succession.html
+- 28/05/2014, reclamation : https://guichet.public.lu/fr/citoyens/justice/voies-recours-reglement-litiges/recours-administratifs-judiciaires/jugement-civil.html
+- 16/06/2014, emmenagement,achat : https://guichet.public.lu/fr/citoyens/logement/construction-renovation-transformation/travaux/autorisation-batir.html
+- 10/07/2014, coup_dur : https://guichet.public.lu/fr/citoyens/aides/famille-education/aides-sociales/aide-sociale.html
+- 10/07/2014, coup_dur : https://guichet.public.lu/fr/citoyens/famille-education/aides-financieres/aides-sociales/aide-sociale.html
+- 04/03/2016, chomage : https://guichet.public.lu/fr/entreprises/ressources-humaines/fin-relation-travail/licenciement-resiliation/licenciement-collectif.html
+- 11/03/2016, contrat_travail : https://guichet.public.lu/fr/entreprises/ressources-humaines/contrat-convention/contrat-travail/modification.html
+- 17/10/2016, contrat_travail : https://guichet.public.lu/fr/citoyens/travail/conditions-travail/teletravail/teletravail.html
+- 20/03/2017, telecom : https://guichet.public.lu/fr/citoyens/justice/voies-recours-reglement-litiges/resolution-litige-amiable/mediation-ilr.html
+- 04/05/2018, papiers : https://guichet.public.lu/fr/citoyens/justice/certificats-copies-actes-casier-judiciaire/legalisation/legalisation-signature.html
+- 11/06/2018, cout_vie : https://guichet.public.lu/fr/citoyens/loisirs/tourisme/droits-voyageurs/transport-argent-marchandises/importation-marchandises-luxembourg.html
+- 11/06/2018, sante_pratique : https://guichet.public.lu/fr/citoyens/sante/services-urgence/appel-enfants-disparus.html
+- 14/06/2018, contrat_travail : https://guichet.public.lu/fr/citoyens/transport/transports-individuels/voiture-societe-salarie/taxe-circulation-belgique.html
+- 16/06/2018, assurance_habitation : https://guichet.public.lu/fr/citoyens/justice/e-commissariat-police/plaintes/deposer-plainte.html
+- 16/06/2018, assurance_auto : https://guichet.public.lu/fr/citoyens/transport/transports-individuels/degats-accidents/degat-vehicule.html
+- 09/04/2019, deces : https://guichet.public.lu/fr/citoyens/sante/fin-vie/deces/declaration-deces.html
+- 26/04/2019, conges : https://guichet.public.lu/fr/citoyens/travail/conges-jours-feries/annuel/conge-legal-annuel.html
+- 22/05/2019, probleme_travail : https://guichet.public.lu/fr/entreprises/ressources-humaines/conditions-travail/protection-donnees/informer-salaries.html
+- 12/07/2019, independant : https://guichet.public.lu/fr/entreprises/creation-developpement/forme-juridique/entreprise-individuelle-societe-personnes/entreprise-individuelle.html
+- 29/07/2019, contrat_travail : https://guichet.public.lu/fr/entreprises/ressources-humaines/conditions-travail/gestion/travail-nuit.html
+- 09/09/2019, langues : https://guichet.public.lu/fr/citoyens/loisirs/milieu-associatif/engagement-benevole/volontaire-services-secours.html
+- 22/10/2019, achat : https://guichet.public.lu/fr/citoyens/sante/fin-vie/deces/droits-succession-heritage.html
+- 06/11/2019, deces : https://guichet.public.lu/fr/citoyens/sante/fin-vie/deces/declaration-succession.html
+- 06/12/2019, sorties : https://guichet.public.lu/fr/citoyens/loisirs/milieu-associatif/organisation-manifestation/autorisation-manifestation.html
+- 07/01/2020, sorties : https://guichet.public.lu/fr/citoyens/loisirs/culture/activites-culturelles-lux/demande-kulturpass.html
+- 22/01/2020, achat : https://guichet.public.lu/fr/citoyens/logement/acquisition/aspects-contractuels/acquerir-bien-a-construire.html
+- 01/04/2020, contrat_travail : https://guichet.public.lu/fr/citoyens/travail/fin-contrat/demission/resiliation-contrat-preavis.html
+- 01/04/2020, contrat_travail,probleme_travail : https://guichet.public.lu/fr/entreprises/ressources-humaines/fin-relation-travail/licenciement-resiliation/licencier-preavis.html
+- 24/06/2020, achat : https://guichet.public.lu/fr/citoyens/logement/acquisition/aspects-contractuels/compromis-vente.html
+- 08/10/2020, nationalite : https://guichet.public.lu/fr/citoyens/citoyennete/nationalite-luxembourgeoise/possession-automatique/effet-loi.html
+- 11/02/2021, ecole : https://guichet.public.lu/fr/citoyens/famille-education/enseignement-fondamental/inscription/inscription-enseignement-fondamental.html
+- 11/05/2021, contrat_travail : https://guichet.public.lu/fr/entreprises/ressources-humaines/contrat-convention/contrat-travail/duree-determinee.html
+- 01/06/2021, papiers : https://guichet.public.lu/fr/citoyens/citoyennete/papiers-identite/carte-identite/perte-vol.html
+- 03/08/2021, ecole : https://guichet.public.lu/fr/citoyens/famille-education/enseignement-secondaire/aides-postprimaire/mybooks.html
+- 16/08/2021, vehicule : https://guichet.public.lu/fr/citoyens/transport/transports-individuels/vehicule-motorise/controle-technique-pneumatiques/controle-technique-obligatoire-vehicule.html
+- 25/10/2021, assurance_auto : https://guichet.public.lu/fr/citoyens/transport/transports-individuels/vehicule-motorise/controle-technique-pneumatiques/pneus-hiver.html
+- 17/11/2021, cout_vie : https://guichet.public.lu/fr/citoyens/loisirs/permis-licences/peche/permis-peche-eaux-interieures.html
+- 24/11/2021, etudes : https://guichet.public.lu/fr/citoyens/travail/conditions-travail/contrat-jeunes-actifs/contrat-apprentissage.html
+- 09/12/2021, pension : https://guichet.public.lu/fr/citoyens/travail/preretraite/indemnites/calculer-indemnite-preretraite.html
+- 24/12/2021, langues : https://guichet.public.lu/fr/citoyens/loisirs/milieu-associatif/engagement-benevole/creation-asbl.html
+- 27/01/2022, conge_parental : https://guichet.public.lu/fr/citoyens/famille-education/parents/naissance-adoption/declarer-naissance.html
+- 04/04/2022, separation : https://guichet.public.lu/fr/citoyens/famille-education/vie-conjugale/separation-divorce/divorce-consentement-mutuel.html
+- 04/04/2022, separation : https://guichet.public.lu/fr/citoyens/famille-education/vie-conjugale/separation-divorce/divorce-rupture-irremediable-relations-conjugales.html
+- 14/06/2022, handicap : https://guichet.public.lu/fr/citoyens/famille-education/aides-financieres/allocations-naissance-enfant/allocation-supplementaire-enfant-handicape.html
+- 07/07/2022, contrat_travail : https://guichet.public.lu/fr/citoyens/sante/affiliation-securite-sociale/certificat/certificat-ccss.html
+- 03/10/2022, independant : https://guichet.public.lu/fr/entreprises/sectoriel/alimentation/securite-alimentaire/securite-alimentaire-resume.html
+- 06/10/2022, conges : https://guichet.public.lu/fr/entreprises/ressources-humaines/conges/situation-perso/conge-accompagnement-fin-de-vie.html
+- 07/10/2022, contrat_travail : https://guichet.public.lu/fr/entreprises/ressources-humaines/contrat-convention/contrat-travail/saisonnier.html
+- 12/12/2022, cout_vie : https://guichet.public.lu/fr/citoyens/loisirs/culture/activites-culturelles-lux/inscription-bnl.html
+- 19/12/2022, pension : https://guichet.public.lu/fr/citoyens/travail/fin-contrat/demission/pension-complementaire-demission-licenciement.html
+- 14/02/2023, maladie : https://guichet.public.lu/fr/citoyens/travail/conges-jours-feries/situation-personnelle/conge-maladie-enfant.html
+- 03/04/2023, maladie : https://guichet.public.lu/fr/citoyens/travail/conditions-travail/visite-medicale/incapacite-travail-reclassement/declaration-incapacite-travail.html
+- 26/04/2023, reclamation,titre_sejour : https://guichet.public.lu/fr/citoyens/justice/voies-recours-reglement-litiges/recours-administratifs-judiciaires/recours-decision-administrative.html
+- 18/07/2023, vehicule : https://guichet.public.lu/fr/citoyens/transport/transports-individuels/vehicule-motorise/immatriculer-vehicule/payer-taxe-vehicule-ue.html
+- 18/10/2023, nationalite : https://guichet.public.lu/fr/citoyens/citoyennete/nationalite-luxembourgeoise/acquisition-recouvrement/naturalisation.html
+- 18/10/2023, papiers : https://guichet.public.lu/fr/citoyens/justice/certificats-copies-actes-casier-judiciaire/extrait-casier-judiciaire/casier-judiciaire-pers-physique.html
+- 18/10/2023, conge_parental : https://guichet.public.lu/fr/citoyens/travail/conges-jours-feries/situation-personnelle/conge-maternite.html
+- 18/10/2023, probleme_travail : https://guichet.public.lu/fr/citoyens/travail/fin-contrat/licenciement/contestation-licenciement-tribunal.html
+- 18/10/2023, independant : https://guichet.public.lu/fr/entreprises/creation-developpement/forme-juridique/societe-capitaux/sarl-s.html
+- 18/10/2023, independant : https://guichet.public.lu/fr/entreprises/creation-developpement/forme-juridique/societe-capitaux/sarl.html
+- 18/10/2023, independant,coup_dur : https://guichet.public.lu/fr/entreprises/gestion-juridique-comptabilite/contentieux/recouvrement/recouvrement-moins-10000.html
+- 18/10/2023, conges : https://guichet.public.lu/fr/entreprises/ressources-humaines/conges/formation-prof/conge-individuel-formation.html
+- 11/12/2023, vote : https://guichet.public.lu/fr/citoyens/citoyennete/elections/elections-communales/inscription-listes-electorales-communales.html
+- 02/01/2024, langues : https://guichet.public.lu/fr/citoyens/citoyennete/vivre-ensemble/pacte-citoyen.html
+- 02/01/2024, violences : https://guichet.public.lu/fr/citoyens/justice/voies-recours-reglement-litiges/indemnisation-victimes/victimes-infractions-violentes.html
+- 20/02/2024, metiers_sante : https://guichet.public.lu/fr/entreprises/creation-developpement/profession/autres-professions-liberales/profession-sante-reglementees.html
+- 21/02/2024, metiers_sante : https://guichet.public.lu/fr/entreprises/sectoriel/sante/autres-professions-sante-reglementees/pharmacien.html
+- 21/02/2024, metiers_sante : https://guichet.public.lu/fr/entreprises/sectoriel/sante/medecins/medecin-dentiste.html
+- 21/02/2024, metiers_sante : https://guichet.public.lu/fr/entreprises/sectoriel/sante/medecins/medecin-generaliste-specialiste.html
+- 05/04/2024, pension : https://guichet.public.lu/fr/citoyens/travail/pension/assurance-pension/partir-retraite-achat-periodes-assurance.html
+- 24/04/2024, luxtrust : https://guichet.public.lu/fr/citoyens/support/aide/myguichet.html
+- 14/05/2024, emploi : https://guichet.public.lu/fr/citoyens/famille-education/etudes-superieures/reconnaissance-diplomes/inscription-registre-titres.html
+- 06/06/2024, conges : https://guichet.public.lu/fr/entreprises/ressources-humaines/conges/situation-perso/conge-aidant.html
+- 06/06/2024, conge_parental : https://guichet.public.lu/fr/entreprises/ressources-humaines/conges/situation-perso/conge-paternite.html
+- 11/06/2024, arrivee : https://guichet.public.lu/fr/citoyens/citoyennete/changement-adresse/certificat-residence.html
+- 03/07/2024, contrat_travail : https://guichet.public.lu/fr/citoyens/travail/fin-contrat/licenciement/motifs-licenciement.html
+- 08/07/2024, permis : https://guichet.public.lu/fr/citoyens/transport/transports-individuels/infractions/retrait-immediat-permis-conduire.html
+- 09/07/2024, contrat_travail : https://guichet.public.lu/fr/citoyens/travail/fin-contrat/faillite-employeur/indemnites-faillite-employeur.html
+- 17/07/2024, conges : https://guichet.public.lu/fr/citoyens/travail/conges-jours-feries/jours-feries/travail-jours-feries.html
+- 23/07/2024, pension : https://guichet.public.lu/fr/citoyens/travail/pension/assurance-pension/retraite-pension-vieillesse.html
+- 05/08/2024, ecole : https://guichet.public.lu/fr/citoyens/famille-education/enseignement-secondaire/aides-postprimaire/aides-financieres-secondaire.html
+- 11/09/2024, garde : https://guichet.public.lu/fr/citoyens/famille-education/parents/garde-enfants/cheque-service.html
+- 20/09/2024, ecole : https://guichet.public.lu/fr/citoyens/famille-education/enseignement-fondamental/besoins-specifiques.html
+- 25/09/2024, papiers : https://guichet.public.lu/fr/citoyens/famille-education/vie-conjugale/certificats/certificat-autorisation-parentale.html
+- 26/09/2024, etudes : https://guichet.public.lu/fr/citoyens/famille-education/enseignement-secondaire/jeune-recemment-arrive-pays/reconnaissance-etudes/reconnaissance-bac-maturite.html
+- 14/10/2024, conge_parental : https://guichet.public.lu/fr/citoyens/famille-education/parents/naissance-adoption/adoption-pleniere.html
+- 18/10/2024, probleme_logement : https://guichet.public.lu/fr/citoyens/aides/logement-construction/aides-capital/isolation-acoustique-bruit-aerien.html
+- 06/11/2024, sante_pratique : https://guichet.public.lu/fr/citoyens/sante/services-urgence/appel-urgence.html
+- 20/11/2024, violences,probleme_travail,probleme_logement : https://guichet.public.lu/fr/citoyens/justice/voies-recours-reglement-litiges/frais-avocat-justice/demander-assistance-judiciaire.html
+
+### Pages sans date lisible ou qui ne répondent plus (12)
+
+- réponse 000, papiers : https://guichet.public.lu/fr/citoyens/citoyennete/certificats-copies-actes-casier-judiciaire/legalisation/legalisation-actes.html
+- réponse 000, couple : https://guichet.public.lu/fr/citoyens/famille-education/vie-conjugale/mariage/regime-matrimonial.html
+- réponse 000, titre_sejour : https://guichet.public.lu/fr/citoyens/immigration/vivre/non-luxembourg/immigration/pays-tiers/salarie/salarie-pays-tiers.html
+- réponse 000, handicap : https://guichet.public.lu/fr/leichte-sprache/transport/paiement-taxe-vehicule-automoteur.html
+- réponse 000, deductions : https://impotsdirects.public.lu/fr/az/f/frais_salar.html
+- réponse 000, pension : https://impotsdirects.public.lu/fr/az/r/reven_sourc_etrang.html
+- réponse 200, assurance_sante : https://guichet.public.lu/en/citoyens/sante/droits-devoirs-patient/resolution-litiges/juridiction-recours-securite-sociale.html
+- réponse 200, emmenagement : https://guichet.public.lu/fr/citoyens/logement/location.html
+- réponse 200, sante_pratique : https://guichet.public.lu/fr/citoyens/sante/services-urgence.html
+- réponse 200, frontalier : https://guichet.public.lu/fr/citoyens/travail.html
+- réponse 200, pension : https://guichet.public.lu/fr/citoyens/travail/preretraite/demandes.html
+- réponse 200, deductions : https://impotsdirects.public.lu/fr/az.html
