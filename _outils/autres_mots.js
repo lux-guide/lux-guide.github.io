@@ -5,6 +5,10 @@
 "use strict";
 module.exports = {
   en: {
+    "Am I covered if I fall ill on holiday abroad?": ["I got sick on holiday in Spain", "European health card", "skiing accident abroad who pays"],
+    "I am moving, how do I have my mail forwarded?": ["forward my post", "forward my mail"],
+    "How much does it cost to send a letter or a parcel?": ["send parcel to Poland", "send a registered letter", "how much is a stamp", "how much is a stamp in Luxembourg", "price of a stamp"],
+    "I missed the postman, how long does the post office keep my letter or parcel?": ["I missed a parcel delivery", "I missed a delivery", "I was not home when the parcel came"],
     "The landlord will not return my deposit. What can I do?": ["my landlord kept my deposit"],
     "Are winter tyres compulsory?": ["do I need snow tires"],
     "How do I apply for the cost-of-living supplement?": ["help with the cost of living", "energy bonus 2027 Luxembourg"],
@@ -238,6 +242,8 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "Estou coberto se ficar doente em férias no meu país?": ["cartão europeu de saúde", "fiquei doente de férias em Portugal quem paga"],
+    "Quanto custa enviar uma carta ou uma encomenda?": ["quanto custa um selo"],
     "O meu filho está doente. Posso ficar em casa?": ["o meu filho está doente posso faltar ao trabalho"],
     "Como faço um passaporte?": ["o meu passaporte caducou"],
     "Como pedir o complemento de custo de vida (complément vie chère)?": ["ajuda para o custo de vida", "subsídio de vida cara"],
@@ -447,6 +453,9 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche", "quanto custa a creche"]
   },
   de: {
+    "Bin ich versichert, wenn ich im Urlaub im Ausland krank werde?": ["europäische Krankenversicherungskarte"],
+    "Ich habe den Briefträger verpasst: Wie lange hebt die Post meinen Brief oder mein Paket auf?": ["Einschreiben nicht abgeholt", "Paket verpasst"],
+    "Was kostet es, einen Brief oder ein Paket zu verschicken?": ["was kostet eine Briefmarke"],
     "Ich habe früher in einem anderen EU-Land gearbeitet. Zählen diese Jahre für die Rente?": ["Rente in Deutschland und Luxemburg"],
     "Mein Auto hat eine Panne auf der Autobahn: Was tun?": ["mein Auto ist liegen geblieben"],
     "Wie bekomme ich einen Reisepass?": ["mein Reisepass ist abgelaufen"],
@@ -678,6 +687,9 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["Kita Kosten", "was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Sono coperto se mi ammalo in vacanza in Italia?": ["tessera sanitaria europea", "malato in vacanza all'estero chi paga"],
+    "Non ero in casa quando è passato il postino, per quanto tempo tengono la mia lettera o il pacco?": ["raccomandata non ritirata"],
+    "Quanto costa spedire una lettera o un pacco?": ["quanto costa un francobollo"],
     "Lavoro senza contratto scritto, ho dei diritti?": ["lavoro senza contratto"],
     "Ho avuto un incidente in auto: cosa fare?": ["ho avuto un incidente con la macchina"],
     "Quanto si riceve di disoccupazione in Lussemburgo?": ["quanto prendo di disoccupazione"],
@@ -890,6 +902,10 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido", "quanto costa l'asilo nido"]
   },
   es: {
+    "¿Estoy cubierto si me pongo enfermo de vacaciones en mi país?": ["tarjeta sanitaria europea"],
+    "Me mudo, ¿cómo hago para recibir el correo en la nueva dirección?": ["reenviar el correo"],
+    "No estaba en casa cuando pasó el cartero, ¿cuánto tiempo guardan mi carta o mi paquete?": ["carta certificada no recogida"],
+    "¿Cuánto cuesta enviar una carta o un paquete?": ["cuánto cuesta un sello"],
     "Trabajo sin contrato escrito, ¿tengo derechos?": ["trabajo sin contrato"],
     "¿Cómo me hago el pasaporte?": ["mi pasaporte ha caducado"],
     "¿Cómo pido el complemento por el coste de la vida (complément vie chère)?": ["ayuda por el coste de la vida", "prima de energía 2027"],

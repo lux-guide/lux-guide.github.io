@@ -123,6 +123,11 @@ window.CHAT = (function () {
   // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
+    [/^.{0,25}(garder|garde de|suspendre) (mon|le|du) courrier.{0,25}$/, "j ai rate le facteur combien de temps la poste garde t elle ma lettre ou mon colis"],
+    [/^.{0,20}mordre par un chien$|^un chien m a mordue?$/, "un chien a mordu quelqu un que faire"],
+    [/^.{0,12}(perdu|perdue|oublie) (mes|mon trousseau de|les) cles?.{0,20}$/, "j ai perdu mon portefeuille ou mes papiers que faire"],
+    [/^.{0,10}enfermee? dehors.{0,15}$/, "serrure vitre ou frigo du logement en panne qui paie"],
+    [/^.{0,10}carte europeenne (de |d )(sante|assurance maladie|maladie)$/, "suis je couvert si je tombe malade en vacances a l etranger"],
     [/^.{0,20}(recois|touche|percois|ai) (un |des |mes )?loyers? (en|au) (france|belgique|allemagne|portugal|italie|espagne).{0,10}$/, "je loue mon logement de france a quelqu un ou declarer le loyer"],
     [/^.{0,6}travaille au luxembourg et (j |je )?habite en (france|belgique|allemagne) ou.{0,14}impots?$/, "ou un frontalier paie t il ses impots"],
     [/^(je |j )bois (trop|beaucoup)( d alcool)?$/, "alcool drogue jeux ou trouver de l aide"],

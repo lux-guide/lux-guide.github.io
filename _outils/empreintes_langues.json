@@ -280,7 +280,7 @@
    "Mon conjoint ne travaille pas, a-t-il l'assurance maladie avec moi ?": "c219b5d09c0b",
    "Je n'ai pas de travail, comment avoir une assurance maladie ?": "3f476f0bfd33",
    "Combien coûte un séjour à l'hôpital ?": "b0b52002f99f",
-   "Suis-je couvert si je tombe malade en vacances à l'étranger ?": "bd3f354c7dc2",
+   "Suis-je couvert si je tombe malade en vacances à l'étranger ?": "90635f557df2",
    "Les lunettes sont-elles remboursées ?": "5eb32729857c",
    "Mon enfant a 18 ans, est-il encore assuré avec moi ?": "d8e83b5c88b7",
    "Une séance chez le psy est-elle remboursée ?": "7b8d00ee7ff8",
@@ -558,7 +558,8 @@
    "Quel préavis pour quitter mon appartement ?": "507387a25f64",
    "Sous quel délai le propriétaire doit-il rendre la garantie locative ?": "e691da411c05",
    "Le propriétaire peut-il me demander de partir ?": "288dc3433846",
-   "Je déménage à l'intérieur du Luxembourg, que déclarer ?": "8157771306d0"
+   "Je déménage à l'intérieur du Luxembourg, que déclarer ?": "8157771306d0",
+   "Je déménage, comment faire suivre mon courrier ?": "6122b5cfead2"
   },
   "telecom": {
    "corps": "ac4d81bd6a3a",
@@ -751,7 +752,9 @@
   "administration": {
    "corps": "2fcedf1de262",
    "À qui signaler un trou dans la route ou un lampadaire cassé ?": "bc71744cb243",
-   "J'entends une sirène ou mon téléphone sonne très fort, que faire ?": "a6d1eefb5c8e"
+   "J'entends une sirène ou mon téléphone sonne très fort, que faire ?": "a6d1eefb5c8e",
+   "Combien coûte l'envoi d'une lettre ou d'un colis ?": "016784096cc2",
+   "J'ai raté le facteur, combien de temps la poste garde-t-elle ma lettre ou mon colis ?": "571873b7d6f2"
   },
   "luxtrust": {
    "corps": "7927bf2fdc89",
@@ -1150,7 +1153,7 @@
    "Une séance chez le psy est-elle remboursée ?": "7b8d00ee7ff8",
    "Je suis sans papiers et sans assurance, puis-je me soigner ?": "6fa5ec0f740f",
    "Une complémentaire santé est-elle utile ?": "49758887f0ab",
-   "Suis-je couvert si je tombe malade en vacances à l'étranger ?": "bd3f354c7dc2",
+   "Suis-je couvert si je tombe malade en vacances à l'étranger ?": "90635f557df2",
    "Les séances d'orthophonie sont-elles remboursées ?": "249f9aa9d482",
    "J'ai du diabète, le lecteur et les capteurs sont-ils remboursés ?": "10d8e5e7d549",
    "Un appareil auditif est-il remboursé ?": "230d87616a23",
@@ -1422,7 +1425,8 @@
    "Quel préavis pour quitter mon appartement ?": "507387a25f64",
    "Sous quel délai le propriétaire doit-il rendre la garantie locative ?": "e691da411c05",
    "Le propriétaire peut-il me demander de partir ?": "288dc3433846",
-   "Je déménage à l'intérieur du Luxembourg, que déclarer ?": "8157771306d0"
+   "Je déménage à l'intérieur du Luxembourg, que déclarer ?": "8157771306d0",
+   "Je déménage, comment faire suivre mon courrier ?": "6122b5cfead2"
   },
   "telecom": {
    "corps": "ac4d81bd6a3a",
@@ -1615,7 +1619,9 @@
   "administration": {
    "corps": "2fcedf1de262",
    "À qui signaler un trou dans la route ou un lampadaire cassé ?": "bc71744cb243",
-   "J'entends une sirène ou mon téléphone sonne très fort, que faire ?": "a6d1eefb5c8e"
+   "J'entends une sirène ou mon téléphone sonne très fort, que faire ?": "a6d1eefb5c8e",
+   "Combien coûte l'envoi d'une lettre ou d'un colis ?": "016784096cc2",
+   "J'ai raté le facteur, combien de temps la poste garde-t-elle ma lettre ou mon colis ?": "571873b7d6f2"
   },
   "luxtrust": {
    "corps": "7927bf2fdc89",
@@ -2008,7 +2014,7 @@
    "Mon conjoint ne travaille pas, a-t-il l'assurance maladie avec moi ?": "c219b5d09c0b",
    "Je n'ai pas de travail, comment avoir une assurance maladie ?": "3f476f0bfd33",
    "Combien coûte un séjour à l'hôpital ?": "b0b52002f99f",
-   "Suis-je couvert si je tombe malade en vacances à l'étranger ?": "bd3f354c7dc2",
+   "Suis-je couvert si je tombe malade en vacances à l'étranger ?": "90635f557df2",
    "Les lunettes sont-elles remboursées ?": "5eb32729857c",
    "Mon enfant a 18 ans, est-il encore assuré avec moi ?": "d8e83b5c88b7",
    "Une séance chez le psy est-elle remboursée ?": "7b8d00ee7ff8",
@@ -2286,7 +2292,8 @@
    "Quel préavis pour quitter mon appartement ?": "507387a25f64",
    "Sous quel délai le propriétaire doit-il rendre la garantie locative ?": "e691da411c05",
    "Le propriétaire peut-il me demander de partir ?": "288dc3433846",
-   "Je déménage à l'intérieur du Luxembourg, que déclarer ?": "8157771306d0"
+   "Je déménage à l'intérieur du Luxembourg, que déclarer ?": "8157771306d0",
+   "Je déménage, comment faire suivre mon courrier ?": "6122b5cfead2"
   },
   "telecom": {
    "corps": "ac4d81bd6a3a",
@@ -2479,7 +2486,9 @@
   "administration": {
    "corps": "2fcedf1de262",
    "À qui signaler un trou dans la route ou un lampadaire cassé ?": "bc71744cb243",
-   "J'entends une sirène ou mon téléphone sonne très fort, que faire ?": "a6d1eefb5c8e"
+   "J'entends une sirène ou mon téléphone sonne très fort, que faire ?": "a6d1eefb5c8e",
+   "Combien coûte l'envoi d'une lettre ou d'un colis ?": "016784096cc2",
+   "J'ai raté le facteur, combien de temps la poste garde-t-elle ma lettre ou mon colis ?": "571873b7d6f2"
   },
   "luxtrust": {
    "corps": "7927bf2fdc89",
@@ -3140,7 +3149,8 @@
    "Quel préavis pour quitter mon appartement ?": "507387a25f64",
    "Sous quel délai le propriétaire doit-il rendre la garantie locative ?": "e691da411c05",
    "Le propriétaire peut-il me demander de partir ?": "288dc3433846",
-   "Je déménage à l'intérieur du Luxembourg, que déclarer ?": "8157771306d0"
+   "Je déménage à l'intérieur du Luxembourg, que déclarer ?": "8157771306d0",
+   "Je déménage, comment faire suivre mon courrier ?": "6122b5cfead2"
   },
   "assurance_sante": {
    "corps": "287bd67535c9",
@@ -3149,7 +3159,7 @@
    "Mon conjoint ne travaille pas, a-t-il l'assurance maladie avec moi ?": "c219b5d09c0b",
    "Je n'ai pas de travail, comment avoir une assurance maladie ?": "3f476f0bfd33",
    "Combien coûte un séjour à l'hôpital ?": "b0b52002f99f",
-   "Suis-je couvert si je tombe malade en vacances à l'étranger ?": "bd3f354c7dc2",
+   "Suis-je couvert si je tombe malade en vacances à l'étranger ?": "90635f557df2",
    "Les lunettes sont-elles remboursées ?": "5eb32729857c",
    "Mon enfant a 18 ans, est-il encore assuré avec moi ?": "d8e83b5c88b7",
    "Une séance chez le psy est-elle remboursée ?": "7b8d00ee7ff8",
@@ -3367,7 +3377,9 @@
   "administration": {
    "corps": "2fcedf1de262",
    "À qui signaler un trou dans la route ou un lampadaire cassé ?": "bc71744cb243",
-   "J'entends une sirène ou mon téléphone sonne très fort, que faire ?": "a6d1eefb5c8e"
+   "J'entends une sirène ou mon téléphone sonne très fort, que faire ?": "a6d1eefb5c8e",
+   "Combien coûte l'envoi d'une lettre ou d'un colis ?": "016784096cc2",
+   "J'ai raté le facteur, combien de temps la poste garde-t-elle ma lettre ou mon colis ?": "571873b7d6f2"
   },
   "luxtrust": {
    "corps": "7927bf2fdc89",
