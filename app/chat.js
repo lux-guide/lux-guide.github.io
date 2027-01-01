@@ -123,6 +123,7 @@ window.CHAT = (function () {
   // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
+    [/^.{0,20}passeport.{0,20}(combien de temps|delai|prix|cout).{0,15}$/, "comment faire un passeport"],
     [/^.{0,20}(proprietaire|proprio|bailleur) (veut|peut|peut il|voudrait) (visiter|entrer|venir).{0,40}$/, "mon proprietaire peut il entrer chez moi sans prevenir"],
     [/^.{0,10}chauffage (est )?(en panne|casse|ne marche (pas|plus)).{0,20}$/, "le chauffage ou une fuite d eau qui paie la reparation"],
     [/^.{0,25}(garder|garde de|suspendre) (mon|le|du) courrier.{0,25}$/, "j ai rate le facteur combien de temps la poste garde t elle ma lettre ou mon colis"],
