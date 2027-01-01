@@ -10,6 +10,7 @@ var ATTENDU = {
   en: {
     "parental leave for cross-border workers in Luxembourg": "conge_parental",
     "am I entitled to préretraite": "pension",
+    "I am retired and live in another country, who pays for my health care": "pension",
     "how do I give blood": "sante_pratique",
     "what is a maison relais and how do I enrol my child": "garde",
     "how do I get a passport for my baby": "papiers",
@@ -153,6 +154,7 @@ var ATTENDU = {
   pt: {
     "licença parental para trabalhador fronteiriço": "conge_parental",
     "tenho direito à pré-reforma": "pension",
+    "sou reformado e vivo noutro país, quem paga os meus cuidados de saúde": "pension",
     "como posso dar sangue": "sante_pratique",
     "o que é uma maison relais e como inscrevo o meu filho": "garde",
     "como obtenho um passaporte para o meu bebé": "papiers",
@@ -296,6 +298,7 @@ var ATTENDU = {
   de: {
     "Elternurlaub für Grenzgänger in Luxemburg": "conge_parental",
     "habe ich Anspruch auf den Vorruhestand": "pension",
+    "ich bin Rentner und wohne in einem anderen Land, wer bezahlt meine Gesundheitskosten": "pension",
     "wie kann ich Blut spenden": "sante_pratique",
     "was ist eine Maison relais und wie melde ich mein Kind an": "garde",
     "wie bekomme ich einen Reisepass für mein Baby": "papiers",
@@ -439,6 +442,7 @@ var ATTENDU = {
   it: {
     "congedo parentale per un frontaliere": "conge_parental",
     "ho diritto al prepensionamento": "pension",
+    "sono pensionato e vivo in un altro paese, chi paga le mie cure sanitarie": "pension",
     "come posso donare il sangue": "sante_pratique",
     "che cos'è una maison relais e come iscrivo mio figlio": "garde",
     "come ottengo un passaporto per il mio neonato": "papiers",
@@ -581,6 +585,7 @@ var ATTENDU = {
   es: {
     "permiso parental para trabajador fronterizo": "conge_parental",
     "tengo derecho a la prejubilación": "pension",
+    "estoy jubilado y vivo en otro país, ¿quién paga mi atención sanitaria?": "pension",
     "¿cómo puedo donar sangre?": "sante_pratique",
     "¿qué es una maison relais y cómo inscribo a mi hijo?": "garde",
     "¿cómo consigo un pasaporte para mi bebé?": "papiers",

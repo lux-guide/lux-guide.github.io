@@ -19,3 +19,9 @@ Tenu par : Lux guide (foyer), 1er janvier 2027.
 **Fait le 01-01-2027, relecture « arrivant » (30 questions posées)** : deux tournures ajoutées, sans contenu nouveau. « Comment trier mes déchets ? » ouvrait la fiche Frontalier et mène maintenant à « Comment fonctionne le tri des déchets ? » ; « Puis-je garder mon médecin dans mon pays d'origine ? » mène à la réponse sur les soins dans un autre pays. Quatre essais.
 
 **Laissé sans réponse** : « Comment louer une salle des fêtes ? » dépend de chaque commune, aucune source générale.
+
+**Fait le 01-01-2027, relecture « frontalier » (25 questions posées)** :
+- « Je suis retraité et j'habite dans un autre pays, qui paie mes soins de santé ? » sur la fiche Pension, en six langues, d'après la page CNS « retraite à l'étranger » (02-01-2025) lue : formulaire S1 de la CNAP avec une seule pension luxembourgeoise ; pays de résidence si on y touche une pension ou si on y travaille ; formulaire S3 pour l'ancien frontalier (2 ans sur les 5 dernières années, six pays). Trois essais en français, un par autre langue.
+- « Frontalier : mon conjoint est-il couvert par la CNS ? » mène à la réponse existante.
+
+**Pas vérifié** : le quatrième cas de la page (plusieurs pensions, aucune du pays de résidence) n'est pas repris ; la liste des six pays peut changer (annexe V du règlement 883/2004, non relue).
