@@ -1525,6 +1525,7 @@ var ATTENDU = {
   "Comment obtenir une pension d'invalidité ?": "pension", "Frontalier : comment fonctionne l'invalidité ?": "pension", "Je ne peux plus travailler à cause de ma santé, ai-je droit à une pension ?": "pension",
   "Qui hérite quand il n'y a pas de testament ?": "deces", "Qui hérite si je n'ai pas d'enfant ?": "deces", "Mon mari est décédé sans testament, quelle est ma part ?": "deces",
   "Je suis frontalier, puis-je me faire soigner au Luxembourg ?": "frontalier", "Frontalier belge : puis-je me faire soigner au Luxembourg ?": "frontalier", "Ma femme peut-elle aller chez le médecin au Luxembourg si je suis frontalier ?": "frontalier",
+  "Comment obtenir une place en maison de retraite ?": "handicap", "Comment inscrire ma mère dans une maison de soins ?": "handicap",
   "Ai-je droit à la préretraite ?": "pension", "Comment partir en préretraite à 57 ans ?": "pension", "préretraite travail de nuit": "pension",
   "Frontalier : ai-je droit au congé parental ?": "conge_parental",
   "Frontalier : ai-je droit au chômage luxembourgeois ?": "chomage",
