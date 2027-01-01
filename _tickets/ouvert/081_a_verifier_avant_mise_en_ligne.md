@@ -235,3 +235,16 @@ Déjà traitées ce soir : fiche additionnelle (confirmée par une page du 22 d�
 - Trajet domicile-travail, 99 euros par unité, 4 premières unités non comptées, plafond de 2 574 euros, forfait de 540 euros : retrouvés sur Guichet.lu « frais professionnels », mais la page date du 9 mars 2021. Aucune page de moins de deux ans trouvée : NON confirmé en vigueur, réponse laissée en ligne en l'état, à trancher.
 - Abattement pour ménage, soins et garde, 5 400 euros par an et impôt forfaitaire de 10 % : retrouvés sur Guichet.lu « engager du personnel de ménage », page du 6 février 2024 (presque trois ans). Le plafond de 450 euros par mois n'y figure pas. NON confirmé par une page récente, réponse laissée en l'état, à trancher.
 - Reste à faire dans la liste fiscale : frontalier (télétravail 2023, conventions 2022, revenus de source étrangère 2021), chèque-repas (lettre de 2023), droits de succession (2019), impôt foncier (2022), loyers (2023), indépendant (2018), pension (2014), taxe d'inoccupation (2015, réponse de l'autre session, non touchée).
+
+### Calcul de l'exemple à 700 000 euros (réponse « Quels frais s'ajoutent au prix d'achat d'un logement ? »)
+
+Calcul fait par moi, à partir des taux et du plafond lus sur Guichet.lu (crédit d'impôt sur les actes notariés, page du 23 décembre 2026).
+
+1. Prix du logement existant : 700 000 euros.
+2. Droit d'enregistrement, 6 % : 700 000 × 0,06 = 42 000 euros.
+3. Droit de transcription, 1 % : 700 000 × 0,01 = 7 000 euros.
+4. Total des droits, 7 % : 42 000 + 7 000 = 49 000 euros.
+5. Un acheteur seul, crédit de 45 000 euros : 49 000 − 45 000 = 4 000 euros à payer.
+6. Deux acheteurs, crédits jamais utilisés : 2 × 45 000 = 90 000 euros, supérieur à 49 000 ; il reste le minimum de perception de 100 euros.
+
+Ce que le calcul ne couvre pas : les honoraires du notaire, un logement neuf ou en construction (TVA, autre assiette), un crédit déjà entamé, la part de chacun quand les acheteurs n'achètent pas à parts égales. Le minimum de 100 euros vient de la même page ; il n'est pas relu dans la loi.
