@@ -13,6 +13,8 @@ Liste courte pour la relecture de l'auteur : une ligne par point, avec la source
 
 - Nationalité : 5 ans de résidence dont la dernière année sans interruption (art. 14), niveaux A2 et B1 et moitié des points (art. 15), 20 ans de résidence et cours de 24 heures (art. 28), enfant né ici (art. 4 et 6 : 5 années avant la majorité, 12 mois du parent avant la naissance), mariage avec un Luxembourgeois (art. 25) : relus dans la loi du 8 mars 2017, version consolidée au 24 décembre 2024 (`lois/textes/nationalite.json`). Le prix de 75 euros et la gratuité du cours « Vivre ensemble » ne sont pas dans la loi : ils viennent des pages déjà citées par la fiche.
 
+- Travail : 26 jours de congé et droit après 3 mois (art. L. 233-4 et L. 233-6), 11 jours fériés (art. L. 232-2), congés extraordinaires de mariage, partenariat, déménagement, décès et paternité (art. L. 233-16), préavis de démission de 1, 2 ou 3 mois, double pour l'employeur, départ au 15 ou au 1er (art. L. 124-3 et L. 124-4), heures supplémentaires en repos à une heure et demie ou payées 40 % de plus sans impôt (art. L. 211-27), période d'essai de 2 semaines à 6 mois, 3 ou 12 mois selon le cas, non renouvelable (art. L. 121-5) : relus dans le Code du travail, version consolidée au 1er janvier 2027 (`lois/textes/travail.json`). Le taux de 50 % des banques et assurances vient des conventions collectives, pas du Code.
+
 ## Source ancienne, chiffre non relu dans la loi
 
 - Aide financière pour un lycéen : page Guichet.lu du 05-08-2024 ; ni montant ni seuil donnés.
