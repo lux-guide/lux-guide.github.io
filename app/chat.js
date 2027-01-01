@@ -179,7 +179,7 @@ window.CHAT = (function () {
     [/^.{0,12}\bdeclarer (son|mon) depart\b.{0,30}$|^.{0,25}\bquitte (le pays|le luxembourg)\b.{0,12}\bdeclarer\b.{0,20}$/, "je pars vivre dans un autre pays que faire avant de quitter le luxembourg"],
     [/^.{0,6}(quelle est|combien (de temps )?dure|c est quoi)( la)? (duree de la )?periode d essai.{0,6}$/, "quelle est la duree de la periode d essai au luxembourg"],
     [/^.{0,20}\b(employeur|patron|chef|boss)\b.{0,6}\bne me paie (pas|plus)\b.{0,15}$/, "mon salaire n est pas arrive ou est paye en retard que faire"],
-    [/^.{0,15}\bdeduire\b.{0,15}\b(frais de garde|creche|nounou)\b.{0,20}$/, "qu est ce qui se deduit des impots"],
+    [/^.{0,15}\bdeduire\b.{0,15}\b(frais de garde|creche|nounou|femme de menage|aide menagere)\b.{0,20}$/, "les frais de creche ou de femme de menage reduisent ils mes impots"],
     [/^.{0,12}comment (demissionner|donner ma demission|poser ma demission).{0,6}$/, "je veux changer de travail comment demissionner"],
     [/^.{0,20}\benceinte\b.{0,25}\b(prevenir|dire|annoncer|informer)\b.{0,25}\b(employeur|patron|chef|travail)\b.{0,10}$/, "je suis enceinte que dois je faire"],
     [/^.{0,20}\b(recuperer|rendre|rend pas|restituer)\b.{0,12}\b(depot de garantie|caution|garantie locative)\b.{0,20}$/, "le proprietaire ne me rend pas ma garantie locative que faire"],

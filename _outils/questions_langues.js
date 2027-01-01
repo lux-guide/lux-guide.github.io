@@ -10,6 +10,7 @@ var ATTENDU = {
   en: {
     "parental leave for cross-border workers in Luxembourg": "conge_parental",
     "am I entitled to préretraite": "pension",
+    "do crèche or cleaner costs lower my taxes": "deductions",
     "how does a home-savings plan work and how much can I deduct": "deductions",
     "how do I vote by post in the local elections": "vote",
     "what is the VAT rate in Luxembourg": "cout_vie",
@@ -159,6 +160,7 @@ var ATTENDU = {
   pt: {
     "licença parental para trabalhador fronteiriço": "conge_parental",
     "tenho direito à pré-reforma": "pension",
+    "as despesas de creche reduzem os meus impostos": "deductions",
     "como funciona a poupança-habitação": "deductions",
     "como votar por correspondência nas eleições": "vote",
     "qual é a taxa de IVA no Luxemburgo": "cout_vie",
@@ -308,6 +310,7 @@ var ATTENDU = {
   de: {
     "Elternurlaub für Grenzgänger in Luxemburg": "conge_parental",
     "habe ich Anspruch auf den Vorruhestand": "pension",
+    "senken Kosten für die Kinderkrippe meine Steuern": "deductions",
     "wie funktioniert das Bausparen und wie viel kann ich absetzen": "deductions",
     "wie wähle ich per Briefwahl": "vote",
     "wie hoch ist die Mehrwertsteuer in Luxemburg": "cout_vie",
@@ -457,6 +460,7 @@ var ATTENDU = {
   it: {
     "congedo parentale per un frontaliere": "conge_parental",
     "ho diritto al prepensionamento": "pension",
+    "le spese di asilo nido riducono le mie tasse": "deductions",
     "come funziona il risparmio casa e quanto posso dedurre": "deductions",
     "come voto per corrispondenza alle elezioni comunali": "vote",
     "qual è l'aliquota IVA in Lussemburgo": "cout_vie",
@@ -605,6 +609,7 @@ var ATTENDU = {
   es: {
     "permiso parental para trabajador fronterizo": "conge_parental",
     "tengo derecho a la prejubilación": "pension",
+    "¿los gastos de guardería reducen mis impuestos?": "deductions",
     "¿cómo funciona el ahorro vivienda y cuánto puedo deducir?": "deductions",
     "¿cómo voto por correo en las elecciones municipales?": "vote",
     "¿cuál es el tipo de IVA en Luxemburgo?": "cout_vie",

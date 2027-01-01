@@ -27,3 +27,7 @@ Tenu par : Lux guide (foyer), 1er janvier 2027.
 **Fait le 01-01-2027, déductions** : « Comment fonctionne l'épargne-logement, et combien puis-je déduire ? » en six langues, d'après la page « cotisations d'épargne-logement » des Contributions directes : 1 344 euros par an de 18 à 40 ans, 672 euros sinon, plafond majoré pour le conjoint et par enfant, usages admis, reprise en cas de résiliation dans les 10 ans. Deux essais en français, un par autre langue.
 
 **Pas vérifié** : la page ne porte pas de date ; le plafond exact d'un ménage (âge de chaque personne) n'est pas calculé, la réponse donne seulement la règle ; les exceptions à la résiliation ne sont pas détaillées.
+
+**Fait le 01-01-2027, garde et impôt** : « Les frais de crèche ou de femme de ménage réduisent-ils mes impôts ? » en six langues, d'après la page « abattement forfaitaire » des Contributions directes : 5 400 euros par an au plus, ni plus que les frais réels ni plus que 450 euros par mois, enfant de moins de 14 ans, une seule fois en cas de cumul. Deux exemples (300 euros par mois = 3 600 ; 700 euros par mois = 5 400). Deux essais en français, un par autre langue ; la tournure « déduire les frais de garde » y mène.
+
+**Pas vérifié** : les deux exemples sont mon calcul à partir des plafonds lus ; la page ne porte pas de date ; l'économie d'impôt réelle dépend du taux de chacun et n'est pas chiffrée.
