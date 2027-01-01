@@ -12,3 +12,9 @@ Le site a 190 pages, mais l'outil de recherche n'en connaît qu'une. Les six mes
 - Sans réponse pour l'instant, faute de source lue : annuler un contrat signé avant de commencer, un test de tuberculose positif, louer sans CDI.
 
 Fini quand : quatre mesures sont notées et disent si le nombre de pages connues monte.
+
+## 1er janvier 2027, Lux guide (foyer)
+
+- « Annuler un contrat signé avant de commencer » : répondu en six langues dans la fiche Contrat de travail, d'après deux réponses de l'ITM lues en entier (D1a13 et D3c1).
+- « Test de tuberculose positif » : la Ligue médico-sociale a des pages, trouvées par la recherche mais pas lues ; pas de réponse écrite. « Louer sans CDI » : aucune source officielle trouvée.
+- La première mesure hebdomadaire est pour le 4 janvier : pas faite.

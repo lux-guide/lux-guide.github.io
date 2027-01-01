@@ -1513,6 +1513,8 @@ var ATTENDU = {
   "je veux vendre ma voiture en france": "vehicule",
   "Puis-je vendre des gâteaux ou des confitures faits maison ?": "independant",
   "Il n'y a pas eu d'état des lieux à l'entrée, que faire ?": "bail",
+  "Puis-je annuler un contrat de travail signé avant de commencer ?": "contrat_travail",
+  "j'ai signé un contrat mais je ne veux plus y aller": "contrat_travail",
   "je veux vendre des gâteaux faits maison": "independant",
   "vendre mes confitures au marché": "independant",
   "mon état des lieux n'a pas été fait": "bail",
