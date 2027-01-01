@@ -286,7 +286,9 @@
    "J'ai reçu une facture après l'hôpital, est-ce normal ?": "95ed3a107e85",
    "La CNS refuse de me rembourser, comment contester ?": "e1efed0974d7",
    "Puis-je choisir ou changer de caisse de maladie ?": "593c4277ee71",
-   "Combien de temps la CNS met-elle à me rembourser ?": "96f34a16476b"
+   "Combien de temps la CNS met-elle à me rembourser ?": "96f34a16476b",
+   "Combien sont remboursés les médicaments ?": "cb1ccac40b73",
+   "C'est quoi la CMCM ?": "810ea9cd2cc5"
   },
   "banque": {
    "corps": "018bb76126ed",
@@ -319,7 +321,8 @@
    "Combien coûte le parking près de la gare de Luxembourg ?": "e2ec230c0ebb",
    "Le bus scolaire est-il gratuit ?": "3140c0d04100",
    "Combien coûte la première classe en train ?": "119c5da92be9",
-   "Combien coûte le bus pour passer la frontière ?": "4e2da033c75e"
+   "Combien coûte le bus pour passer la frontière ?": "4e2da033c75e",
+   "Qui peut prendre la voie de covoiturage sur l'autoroute A3 ?": "300108cd4521"
   },
   "permis": {
    "corps": "3964c9b3c54c",
@@ -420,7 +423,8 @@
    "Puis-je racheter des années de retraite ?": "0bec7d360020",
    "Quel jour la pension est-elle versée ?": "7821f526e11e",
    "J'ai travaillé dans plusieurs pays, qui paie ma pension ?": "7370989366e9",
-   "Quelle est la pension minimum au Luxembourg ?": "555e512f6352"
+   "Quelle est la pension minimum au Luxembourg ?": "555e512f6352",
+   "Je quitte mon entreprise, que devient ma pension complémentaire ?": "6e1feddceff1"
   },
   "sante_pratique": {
    "corps": "9c3e15276e63",
@@ -536,7 +540,8 @@
    "Combien de temps pour avoir internet ?": "fb3b5db316b8",
    "Comment résilier mon contrat internet ou de téléphone ?": "22dc95c3e424",
    "Faut-il payer une redevance télé au Luxembourg ?": "cf03b643af03",
-   "Internet ne marche plus chez moi, que faire ?": "bd07c2b49a54"
+   "Internet ne marche plus chez moi, que faire ?": "bd07c2b49a54",
+   "Comment savoir si la fibre arrive chez moi ?": "58ec736c55bc"
   },
   "independant": {
    "corps": "e7d1dbb4ec4e",
@@ -812,7 +817,8 @@
    "Peut-on faire du camping sauvage ?": "384189587414",
    "Comment organiser une fête dans ma rue ?": "d5e752897a27",
    "Peut-on visiter le palais grand-ducal ?": "e50e155721ea",
-   "Où faire du vélo au Luxembourg ?": "4c12104cae86"
+   "Où faire du vélo au Luxembourg ?": "4c12104cae86",
+   "Combien coûte la piscine, et où apprendre à nager ?": "8be0880797ce"
   },
   "changements_2027": {
    "corps": "923e73bb31a8",
@@ -1115,7 +1121,9 @@
    "J'ai reçu une facture après l'hôpital, est-ce normal ?": "95ed3a107e85",
    "La CNS refuse de me rembourser, comment contester ?": "e1efed0974d7",
    "Puis-je choisir ou changer de caisse de maladie ?": "593c4277ee71",
-   "Combien de temps la CNS met-elle à me rembourser ?": "96f34a16476b"
+   "Combien de temps la CNS met-elle à me rembourser ?": "96f34a16476b",
+   "Combien sont remboursés les médicaments ?": "cb1ccac40b73",
+   "C'est quoi la CMCM ?": "810ea9cd2cc5"
   },
   "banque": {
    "corps": "018bb76126ed",
@@ -1148,7 +1156,8 @@
    "Combien coûte le parking près de la gare de Luxembourg ?": "e2ec230c0ebb",
    "Le bus scolaire est-il gratuit ?": "3140c0d04100",
    "Combien coûte la première classe en train ?": "119c5da92be9",
-   "Combien coûte le bus pour passer la frontière ?": "4e2da033c75e"
+   "Combien coûte le bus pour passer la frontière ?": "4e2da033c75e",
+   "Qui peut prendre la voie de covoiturage sur l'autoroute A3 ?": "300108cd4521"
   },
   "permis": {
    "corps": "3964c9b3c54c",
@@ -1249,7 +1258,8 @@
    "Puis-je racheter des années de retraite ?": "0bec7d360020",
    "Quel jour la pension est-elle versée ?": "7821f526e11e",
    "J'ai travaillé dans plusieurs pays, qui paie ma pension ?": "7370989366e9",
-   "Quelle est la pension minimum au Luxembourg ?": "555e512f6352"
+   "Quelle est la pension minimum au Luxembourg ?": "555e512f6352",
+   "Je quitte mon entreprise, que devient ma pension complémentaire ?": "6e1feddceff1"
   },
   "sante_pratique": {
    "corps": "9c3e15276e63",
@@ -1365,7 +1375,8 @@
    "Combien de temps pour avoir internet ?": "fb3b5db316b8",
    "Comment résilier mon contrat internet ou de téléphone ?": "22dc95c3e424",
    "Faut-il payer une redevance télé au Luxembourg ?": "cf03b643af03",
-   "Internet ne marche plus chez moi, que faire ?": "bd07c2b49a54"
+   "Internet ne marche plus chez moi, que faire ?": "bd07c2b49a54",
+   "Comment savoir si la fibre arrive chez moi ?": "58ec736c55bc"
   },
   "independant": {
    "corps": "e7d1dbb4ec4e",
@@ -1641,7 +1652,8 @@
    "Peut-on faire du camping sauvage ?": "384189587414",
    "Comment organiser une fête dans ma rue ?": "d5e752897a27",
    "Peut-on visiter le palais grand-ducal ?": "e50e155721ea",
-   "Où faire du vélo au Luxembourg ?": "4c12104cae86"
+   "Où faire du vélo au Luxembourg ?": "4c12104cae86",
+   "Combien coûte la piscine, et où apprendre à nager ?": "8be0880797ce"
   },
   "changements_2027": {
    "corps": "923e73bb31a8",
@@ -1944,7 +1956,9 @@
    "J'ai reçu une facture après l'hôpital, est-ce normal ?": "95ed3a107e85",
    "La CNS refuse de me rembourser, comment contester ?": "e1efed0974d7",
    "Puis-je choisir ou changer de caisse de maladie ?": "593c4277ee71",
-   "Combien de temps la CNS met-elle à me rembourser ?": "96f34a16476b"
+   "Combien de temps la CNS met-elle à me rembourser ?": "96f34a16476b",
+   "Combien sont remboursés les médicaments ?": "cb1ccac40b73",
+   "C'est quoi la CMCM ?": "810ea9cd2cc5"
   },
   "banque": {
    "corps": "018bb76126ed",
@@ -1977,7 +1991,8 @@
    "Combien coûte le parking près de la gare de Luxembourg ?": "e2ec230c0ebb",
    "Le bus scolaire est-il gratuit ?": "3140c0d04100",
    "Combien coûte la première classe en train ?": "119c5da92be9",
-   "Combien coûte le bus pour passer la frontière ?": "4e2da033c75e"
+   "Combien coûte le bus pour passer la frontière ?": "4e2da033c75e",
+   "Qui peut prendre la voie de covoiturage sur l'autoroute A3 ?": "300108cd4521"
   },
   "permis": {
    "corps": "3964c9b3c54c",
@@ -2078,7 +2093,8 @@
    "Puis-je racheter des années de retraite ?": "0bec7d360020",
    "Quel jour la pension est-elle versée ?": "7821f526e11e",
    "J'ai travaillé dans plusieurs pays, qui paie ma pension ?": "7370989366e9",
-   "Quelle est la pension minimum au Luxembourg ?": "555e512f6352"
+   "Quelle est la pension minimum au Luxembourg ?": "555e512f6352",
+   "Je quitte mon entreprise, que devient ma pension complémentaire ?": "6e1feddceff1"
   },
   "sante_pratique": {
    "corps": "9c3e15276e63",
@@ -2194,7 +2210,8 @@
    "Combien de temps pour avoir internet ?": "fb3b5db316b8",
    "Comment résilier mon contrat internet ou de téléphone ?": "22dc95c3e424",
    "Faut-il payer une redevance télé au Luxembourg ?": "cf03b643af03",
-   "Internet ne marche plus chez moi, que faire ?": "bd07c2b49a54"
+   "Internet ne marche plus chez moi, que faire ?": "bd07c2b49a54",
+   "Comment savoir si la fibre arrive chez moi ?": "58ec736c55bc"
   },
   "independant": {
    "corps": "e7d1dbb4ec4e",
@@ -2470,7 +2487,8 @@
    "Peut-on faire du camping sauvage ?": "384189587414",
    "Comment organiser une fête dans ma rue ?": "d5e752897a27",
    "Peut-on visiter le palais grand-ducal ?": "e50e155721ea",
-   "Où faire du vélo au Luxembourg ?": "4c12104cae86"
+   "Où faire du vélo au Luxembourg ?": "4c12104cae86",
+   "Combien coûte la piscine, et où apprendre à nager ?": "8be0880797ce"
   },
   "changements_2027": {
    "corps": "923e73bb31a8",
@@ -2896,7 +2914,8 @@
    "Combien coûte le parking près de la gare de Luxembourg ?": "e2ec230c0ebb",
    "Le bus scolaire est-il gratuit ?": "3140c0d04100",
    "Combien coûte la première classe en train ?": "119c5da92be9",
-   "Combien coûte le bus pour passer la frontière ?": "4e2da033c75e"
+   "Combien coûte le bus pour passer la frontière ?": "4e2da033c75e",
+   "Qui peut prendre la voie de covoiturage sur l'autoroute A3 ?": "300108cd4521"
   },
   "pension": {
    "corps": "5412bd267415",
@@ -2913,7 +2932,8 @@
    "Puis-je racheter des années de retraite ?": "0bec7d360020",
    "Quel jour la pension est-elle versée ?": "7821f526e11e",
    "J'ai travaillé dans plusieurs pays, qui paie ma pension ?": "7370989366e9",
-   "Quelle est la pension minimum au Luxembourg ?": "555e512f6352"
+   "Quelle est la pension minimum au Luxembourg ?": "555e512f6352",
+   "Je quitte mon entreprise, que devient ma pension complémentaire ?": "6e1feddceff1"
   },
   "deductions": {
    "corps": "9fb149ce3cf6",
@@ -3031,7 +3051,9 @@
    "J'ai reçu une facture après l'hôpital, est-ce normal ?": "95ed3a107e85",
    "La CNS refuse de me rembourser, comment contester ?": "e1efed0974d7",
    "Puis-je choisir ou changer de caisse de maladie ?": "593c4277ee71",
-   "Combien de temps la CNS met-elle à me rembourser ?": "96f34a16476b"
+   "Combien de temps la CNS met-elle à me rembourser ?": "96f34a16476b",
+   "Combien sont remboursés les médicaments ?": "cb1ccac40b73",
+   "C'est quoi la CMCM ?": "810ea9cd2cc5"
   },
   "achat": {
    "corps": "64be16e8e6a0",
@@ -3064,7 +3086,8 @@
    "Combien de temps pour avoir internet ?": "fb3b5db316b8",
    "Comment résilier mon contrat internet ou de téléphone ?": "22dc95c3e424",
    "Faut-il payer une redevance télé au Luxembourg ?": "cf03b643af03",
-   "Internet ne marche plus chez moi, que faire ?": "bd07c2b49a54"
+   "Internet ne marche plus chez moi, que faire ?": "bd07c2b49a54",
+   "Comment savoir si la fibre arrive chez moi ?": "58ec736c55bc"
   },
   "independant": {
    "corps": "e7d1dbb4ec4e",
@@ -3318,7 +3341,8 @@
    "Peut-on faire du camping sauvage ?": "384189587414",
    "Comment organiser une fête dans ma rue ?": "d5e752897a27",
    "Peut-on visiter le palais grand-ducal ?": "e50e155721ea",
-   "Où faire du vélo au Luxembourg ?": "4c12104cae86"
+   "Où faire du vélo au Luxembourg ?": "4c12104cae86",
+   "Combien coûte la piscine, et où apprendre à nager ?": "8be0880797ce"
   },
   "changements_2027": {
    "corps": "923e73bb31a8",

@@ -8,6 +8,8 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "carpool lane fine driving alone": "transport", "what is CMCM insurance": "assurance_sante",
+    "is my medicine reimbursed": "assurance_sante", "can I get fibre internet at my address": "telecom", "learn to swim lessons price": "sorties",
     "stolen number plate": "vehicule", "do we need a prenuptial contract": "couple", "how can I visit the grand ducal palace": "sorties", "where are the cycle paths in Luxembourg": "sorties",
     "can I drive a van with a B licence": "permis", "street party permission": "sorties", "does my boss pay for equipment when working from home": "contrat_travail",
     "what is the minimum pension": "pension",
@@ -115,6 +117,8 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "o que é a CMCM": "assurance_sante",
+    "reembolso de medicamentos na farmácia": "assurance_sante", "preço da piscina": "sorties",
     "roubaram a matrícula": "vehicule", "contrato de casamento": "couple",
     "conduzir uma carrinha com carta B": "permis",
     "pensão mínima": "pension",
@@ -223,6 +227,8 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "darf ich allein auf der Spur für Fahrgemeinschaften fahren": "transport", "was ist die CMCM": "assurance_sante",
+    "Werden Medikamente erstattet": "assurance_sante", "was wird aus meiner Betriebsrente wenn ich die Firma verlasse": "pension", "Gibt es Glasfaser an meiner Adresse": "telecom", "Was kostet der Eintritt ins Schwimmbad": "sorties",
     "Nummernschild gestohlen": "vehicule", "Ehevertrag beim Notar": "couple", "wo gibt es Radwege in Luxemburg": "sorties",
     "Transporter fahren mit Führerschein B": "permis", "Straßenfest mit den Nachbarn organisieren": "sorties",
     "wie hoch ist die Mindestrente": "pension",
@@ -330,6 +336,8 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "che cosa è la CMCM": "assurance_sante",
+    "rimborso dei medicinali in farmacia": "assurance_sante", "quanto costa la piscina": "sorties",
     "targa rubata": "vehicule", "dove sono le piste ciclabili in Lussemburgo": "sorties",
     "guidare un furgone con la patente B": "permis",
     "quanto è la pensione minima": "pension",
@@ -438,6 +446,8 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "qué es la CMCM": "assurance_sante",
+    "reembolso de los medicamentos en la farmacia": "assurance_sante", "cuánto cuesta la piscina": "sorties",
     "me robaron la matrícula del coche": "vehicule", "necesitamos un contrato de matrimonio ante notario": "couple",
     "conducir una furgoneta con permiso B": "permis",
     "cuánto es la pensión mínima en Luxemburgo": "pension",
