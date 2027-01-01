@@ -8,9 +8,10 @@ Chaque page est un résumé dans la langue du lecteur ; elle renvoie aux sources
 Pourquoi cet ordre : 88 300 Portugais, 49 300 Français, 25 500 Italiens, 18 300 Belges et 12 100 Allemands
 vivent au Luxembourg au 1er janvier 2026 (STATEC).
 
-État le 29-12-2026 : 58 fiches sur 61 en anglais, en portugais et en espagnol, 57 en allemand et en italien (le titre de séjour, réservé aux
-ressortissants hors Union, n'y est pas). Restent energie, cout_vie et changements_2027 : à traduire après la réécriture de janvier
-(ticket 037), pas avant, sinon le travail est à refaire. Menu des langues sur toutes les pages, liens hreflang entre
+État le 1er janvier 2027 : les 61 fiches en anglais, en portugais et en espagnol, 60 en allemand et en italien (le titre de séjour,
+réservé aux ressortissants hors Union, n'y est pas). energie, cout_vie et changements_2027 sont traduites, avec les montants de 2027.
+Les tableaux de chiffres aussi : ils manquaient sur cinq fiches, et `_outils/pages.js` échoue maintenant si un tableau n'est pas traduit.
+Il ne reste que l'étape 5, la relecture. Menu des langues sur toutes les pages, liens hreflang entre
 toutes les versions. Le guide répond dans la langue de la question
 (app/langues.js), sur l'accueil et en haut de l'accueil de chaque langue. Trouver ma commune, le budget et les cartes
 sont en français seulement.

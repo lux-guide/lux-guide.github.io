@@ -25,7 +25,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="assets/polices/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/polices/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="app/styles.css?v=57">
+<link rel="stylesheet" href="app/styles.css?v=58">
 <link rel="stylesheet" href="app/guide.css?v=4">
 <link rel="stylesheet" href="app/simulateur.css?v=7">
 <link rel="alternate" hreflang="fr" href="https://lux-guide.github.io/">
@@ -33,17 +33,17 @@
 <link rel="alternate" hreflang="pt" href="https://lux-guide.github.io/pt/">
 <link rel="alternate" hreflang="de" href="https://lux-guide.github.io/de/">
 <link rel="alternate" hreflang="it" href="https://lux-guide.github.io/it/">
-<link rel="stylesheet" href="app/entete.css?v=11">
+<link rel="stylesheet" href="app/entete.css?v=12">
 <link rel="stylesheet" href="app/visuels.css?v=3">
-<link rel="stylesheet" href="app/accueil.css?v=10">
-<script src="app/mesure.js?v=6" defer></script>
+<link rel="stylesheet" href="app/accueil.css?v=11">
+<script src="app/mesure.js?v=7" defer></script>
 </head>
 <body>
 
 <!-- La barre, ses menus et leur comportement sont communs a tout le site :
      app/entete.js les ecrit ici, avant que les autres scripts ne les cherchent. -->
 <header class="top" id="entete" data-racine=""></header>
-<script src="app/entete.js?v=26"></script>
+<script src="app/entete.js?v=27"></script>
 
 <main id="contenu">
 
@@ -143,20 +143,21 @@
     </section>
     <!-- Ici et non en fin de page : la carte se dessine avant que les outils,
          bien plus lourds, ne soient lus. -->
-    <script src="app/carte_accueil.js?v=3"></script>
-    <script src="app/accueil.js?v=2"></script>
+    <script src="app/carte_accueil.js?v=4"></script>
+    <script src="app/accueil.js?v=3"></script>
     <div class="grid" id="accueil-resultats"></div>
 
     <!-- « Par où commencer ? » : sept situations, chacune son chemin de
          quelques étapes. Écrit par app/chemins.js. -->
     <div id="accueil-chemins"></div>
+    <p class="acc-portes acc-plan"><a href="plan/">Toutes les démarches et ce qui les relie</a></p>
 
     <div id="accueil-reprise"></div>
 
     <!-- nouvelles : écrit par _outils/pages.js depuis actualites/nouvelles.json -->
     <section class="acc-nouvelles" aria-labelledby="nouvelles-titre">
       <h2 id="nouvelles-titre">Ce qui change en ce moment</h2>
-      <ul><li data-fin="2026-12-31"><a href="actualites/#vie-chere-2026"><small>Jusqu'au 31 décembre 2026, argent</small><b>Allocation de vie chère 2026 : à demander avant le 31 décembre</b></a></li><li data-fin="2026-12-31"><a href="actualites/#declaration-2025"><small>Jusqu'au 31 décembre 2026, impôts</small><b>Déclaration d'impôt 2025 : dernier jour le 31 décembre</b></a></li><li><a href="actualites/#vie-chere-2027"><small>18 décembre 2026, argent</small><b>Un seul complément de vie chère à partir de 2027</b></a></li></ul>
+      <ul><li><a href="actualites/#salaire-2027"><small>1er janvier 2027, argent</small><b>Salaire minimum : 2 876,60 euros brut par mois</b></a></li><li><a href="actualites/#allocations-2027"><small>1er janvier 2027, argent</small><b>Allocations familiales : de 361 à 436 euros par mois et par enfant</b></a></li><li><a href="actualites/#vie-chere-2027"><small>31 décembre 2026, argent</small><b>Complément de vie chère : le formulaire est en ligne</b></a></li></ul>
       <p><a href="actualites/">Toutes les nouvelles utiles</a></p>
       <script>(function(){var d=new Date(),j=d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2);[].forEach.call(document.querySelectorAll("[data-fin]"),function(e){if(e.getAttribute("data-fin")<j)e.hidden=true})})()</script>
     </section>
@@ -181,11 +182,6 @@
         <li><a href="restaurants/">Trouver un restaurant : par plat, avec les enfants, pour un anniversaire</a></li>
         <li><a href="fiches/">Toutes les fiches, chacune sur sa page</a></li>
         <li><a href="communes/">Les cent communes, chacune sur sa page</a></li>
-        <li><a href="en/" lang="en" hreflang="en"><span><img class="drapeau" src="assets/drapeaux/en.svg" alt="" width="20" height="15">Guides in English</span></a></li>
-        <li><a href="pt/" lang="pt" hreflang="pt"><span><img class="drapeau" src="assets/drapeaux/pt.svg" alt="" width="20" height="15">Guias em português</span></a></li>
-        <li><a href="de/" lang="de" hreflang="de"><span><img class="drapeau" src="assets/drapeaux/de.svg" alt="" width="20" height="15">Ratgeber auf Deutsch</span></a></li>
-        <li><a href="it/" lang="it" hreflang="it"><span><img class="drapeau" src="assets/drapeaux/it.svg" alt="" width="20" height="15">Guide in italiano</span></a></li>
-        <li><a href="es/" lang="es" hreflang="es"><span><img class="drapeau" src="assets/drapeaux/es.svg" alt="" width="20" height="15">Guías en español</span></a></li>
         <li><a href="frontaliers/">Le guide des frontaliers</a></li>
         <li><a href="actualites/">Ce qui change : les actualités utiles</a></li>
         <li><a href="echeances/">Mes échéances, à mettre dans l'agenda</a></li>
@@ -1252,17 +1248,17 @@
 <button id="widget-btn" hidden title="Poser une question" aria-label="Poser une question">?</button>
 
 <script src="app/bareme.js?v=40"></script>
-<script src="app/fiches/vehicule.js?v=10"></script>
-<script src="app/kb.js?v=96"></script>
+<script src="app/fiches/vehicule.js?v=11"></script>
+<script src="app/kb.js?v=97"></script>
 <script src="app/guide.js?v=2"></script>
-<script src="app/simulateur.js?v=42"></script>
+<script src="app/simulateur.js?v=43"></script>
 <script src="app/annee.js?v=1"></script>
 <script src="comparateur/contrats_kb.js?v=39"></script>
 <script src="comparateur/mrh_kb.js?v=39"></script>
 <script src="comparateur/offres_kb.js?v=39"></script>
-<script src="app/langues.js?v=4"></script>
-<script src="app/chat.js?v=51"></script>
-<script src="app/avantages.js?v=11"></script>
+<script src="app/langues.js?v=5"></script>
+<script src="app/chat.js?v=52"></script>
+<script src="app/avantages.js?v=12"></script>
 <script src="app/droits.js?v=2"></script>
 <!-- Avant ui.js : ils ecoutent le plan que ui.js envoie des son premier calcul. -->
 <script src="app/emprunt_champs.js?v=1"></script>
@@ -1273,8 +1269,8 @@
 <!-- Avant ui.js et hors du chargeur différé : le bloc « Par où commencer ? »
      est le deuxième écran de l'accueil, il doit être là au premier affichage. -->
 <script src="app/chemins.js?v=6"></script>
-<script src="app/ui.js?v=91"></script>
-<script src="app/carrousel.js?v=3"></script>
+<script src="app/ui.js?v=92"></script>
+<script src="app/carrousel.js?v=4"></script>
 <!-- Les modules d'onglet ne servent pas au premier affichage de l'accueil :
      ils arrivent juste après, dans l'ordre, sans retenir la page. Une adresse
      qui ouvre directement un de leurs onglets les charge tout de suite.
@@ -1296,6 +1292,6 @@
 })();
 </script>
 <!-- La recherche reste chargée d'emblée : son bouton et son raccourci doivent répondre à la première frappe. -->
-<script src="app/palette.js?v=55"></script>
+<script src="app/palette.js?v=56"></script>
 </body>
 </html>

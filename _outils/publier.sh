@@ -27,6 +27,12 @@ node _outils/questions.js | grep -q RATÉ && non "des questions ratées"
 node _outils/questions_langues.js >/dev/null || non "des questions en anglais, portugais, allemand ou italien ratées (node _outils/questions_langues.js)"
 node _outils/pages.js 2>&1 | grep -q "écrites" || non "les pages ne se refont pas"
 [ -z "$(git status --porcelain)" ] || non "il reste des changements à commiter"
+# Un fichier changé depuis la mise en ligne mais appelé avec le même ?v= : les navigateurs garderaient l'ancien.
+numeros() { git grep -hoE "(^|[^a-z_])${1//./\\.}\?v=[0-9]+" "$2" -- '*.html' '*.js' '*.css' | grep -oE 'v=[0-9]+' | sort -u | tr '\n' ' '; }
+for f in $(git diff --name-only --diff-filter=M origin/main HEAD -- '*.js' '*.css' '*.svg' | grep -vE '^(_outils|_tickets)/'); do
+  n=$(numeros "$(basename "$f")" HEAD)
+  [ -z "$n" ] || [ "$n" != "$(numeros "$(basename "$f")" origin/main)" ] || non "$f a changé, son numéro ?v= non"
+done
 git push -q -u origin "$B" && git push -q origin HEAD:pre-prod || non "envoi impossible"
 echo "pre-prod : $(git rev-parse --short HEAD), $(git rev-list --count --no-merges origin/main..HEAD) commit(s) en attente"
 [ "$1" = garder ] && exit 0

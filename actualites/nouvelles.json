@@ -1,18 +1,85 @@
 [
  {
-  "id": "vie-chere-2026",
-  "date": "2026-12-28",
-  "fin": "2026-12-31",
+  "id": "vie-chere-2027",
+  "date": "2026-12-31",
   "une": true,
   "theme": "Argent",
-  "titre": "Allocation de vie chère 2026 : à demander avant le 31 décembre",
-  "resume": "Elle va de 1 817 à 3 637 euros selon la taille du ménage, pour les revenus modestes, et la prime énergie se demande avec. La demande complète part au plus tard le jeudi 31 décembre 2026 au Fonds national de solidarité.",
-  "change": "Le cachet de la poste fait foi. Après cette date, la demande est refusée. Il faut habiter le Luxembourg depuis au moins trois mois.",
+  "etat": "Publié",
+  "titre": "Complément de vie chère : le formulaire est en ligne",
+  "resume": "Il a remplacé l'allocation de vie chère et la prime énergie : de 2 477 à 4 958 euros par an selon la taille du ménage, plus un supplément par enfant. Une personne seule le reçoit en entier jusqu'à 2 884 euros brut par mois.",
+  "change": "Vous aviez l'aide de 2026 ? Un formulaire déjà rempli arrive par la poste : signez-le et renvoyez-le. Sinon, téléchargez-le sur Guichet.lu.",
   "source": [
-   "Guichet.lu, allocation de vie chère et prime énergie",
-   "https://guichet.public.lu/fr/citoyens/aides/famille-education/revenus-modestes/allocation-vie-chere.html"
+   "Guichet.lu, complément vie chère",
+   "https://guichet.public.lu/fr/citoyens/aides/famille-education/revenus-modestes/complement-vie-chere.html"
   ],
   "fiche": "changements_2027"
+ },
+ {
+  "id": "salaire-2027",
+  "date": "2027-01-01",
+  "une": true,
+  "theme": "Argent",
+  "etat": "Publié",
+  "titre": "Salaire minimum : 2 876,60 euros brut par mois",
+  "resume": "Il a augmenté de 3,8 % le 1er janvier 2027. Une personne qualifiée gagne au moins 3 451,92 euros.",
+  "change": "L'employeur l'applique sans démarche. Vérifiez votre fiche de paie de janvier : la cotisation de santé monte aussi un peu, de 2,80 à 2,925 % du salaire.",
+  "source": [
+   "CCSS, paramètres sociaux",
+   "https://ccss.public.lu/fr/parametres-sociaux.html"
+  ],
+  "fiche": "cout_vie"
+ },
+ {
+  "id": "allocations-2027",
+  "date": "2027-01-01",
+  "une": true,
+  "theme": "Argent",
+  "etat": "Publié",
+  "titre": "Allocations familiales : de 361 à 436 euros par mois et par enfant",
+  "resume": "Le montant est de 361,18 euros avant six ans, 384,99 euros de six à onze ans et 435,99 euros à partir de douze ans.",
+  "change": "Rien à demander si vous les recevez déjà. Les frontaliers y ont droit aussi, avec une aide réduite si leur pays verse la sienne.",
+  "source": [
+   "Caisse pour l'avenir des enfants, montants",
+   "https://cae.public.lu/fr/allocations/allocation-pour-lavenir-des-enfants/montants.html"
+  ],
+  "fiche": "allocations"
+ },
+ {
+  "id": "lu-alert-janvier",
+  "date": "2026-12-31",
+  "fin": "2027-01-04",
+  "theme": "Services publics",
+  "titre": "Lundi 4 janvier, un SMS d'alerte arrivera : c'est un test",
+  "resume": "À partir de 11 heures, l'État teste les sirènes, le SMS LU-Alert et un nouveau moyen, les panneaux des autoroutes. Tous les téléphones reliés à un réseau luxembourgeois sont visés, ceux des frontaliers aussi.",
+  "change": "Il n'y a rien à faire. En cas de vraie alerte, le message dit comment se protéger.",
+  "source": [
+   "Gouvernement, communiqué du 31 décembre 2026",
+   "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/31-lu-alert.html"
+  ]
+ },
+ {
+  "id": "grippe-aviaire-2026",
+  "date": "2026-12-31",
+  "theme": "Animaux",
+  "titre": "Grippe aviaire : poules et volailles doivent rester enfermées",
+  "resume": "Un cas a été trouvé le 30 décembre sur une oie sauvage à Wintrange, dans la commune de Schengen. Les volailles restent dans un local fermé, ou dehors sous un filet, jusqu'à nouvel ordre.",
+  "change": "Cela vaut pour toute détention de volailles. Nourrissez-les à l'intérieur et signalez à un vétérinaire toute mort anormale. Les marchés et expositions d'oiseaux sont interdits.",
+  "source": [
+   "Administration vétérinaire, communiqué du 31 décembre 2026",
+   "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/31-grippe-aviaire.html"
+  ]
+ },
+ {
+  "id": "data-public-coupe",
+  "date": "2026-12-31",
+  "theme": "Services publics",
+  "titre": "Le portail des données publiques est coupé à son tour",
+  "resume": "Après une cyberattaque, l'État a mis data.public.lu hors ligne par précaution. Aucune date de retour n'est donnée.",
+  "change": "Nos chiffres restent affichés : ils sont enregistrés dans ce site. Seuls les liens vers ce portail peuvent ne pas s'ouvrir.",
+  "source": [
+   "Gouvernement, communiqué du 31 décembre 2026",
+   "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/31-data-public.html"
+  ]
  },
  {
   "id": "prefinancement-2027",
@@ -187,21 +254,6 @@
   "fiche": "emploi"
  },
  {
-  "id": "vie-chere-2027",
-  "date": "2026-12-18",
-  "une": true,
-  "theme": "Argent",
-  "etat": "Publié",
-  "titre": "Un seul complément de vie chère à partir de 2027",
-  "resume": "Il remplace l'allocation de vie chère et la prime énergie : de 2 477 à 4 958 euros par an selon la taille du ménage, plus un supplément par enfant.",
-  "change": "Il se demande une fois au Fonds national de solidarité. L'aide de 2026, elle, se demande au plus tard le 31 décembre 2026.",
-  "source": [
-   "Legilux, loi du 18 décembre 2026",
-   "https://legilux.public.lu/eli/etat/leg/loi/2026/12/18/a666/jo"
-  ],
-  "fiche": "changements_2027"
- },
- {
   "id": "bellegen-akt",
   "date": "2026-12-17",
   "theme": "Logement",
@@ -231,7 +283,6 @@
  {
   "id": "energie-2027",
   "date": "2026-12-17",
-  "une": true,
   "theme": "Argent",
   "etat": "Publié",
   "titre": "Électricité, gaz, mazout : les aides continuent en 2027",
@@ -286,7 +337,6 @@
   "id": "declaration-2025",
   "date": "2026-12-15",
   "fin": "2026-12-31",
-  "une": true,
   "theme": "Impôts",
   "titre": "Déclaration d'impôt 2025 : dernier jour le 31 décembre",
   "resume": "La déclaration pour les revenus de 2025 doit être chez l'Administration des contributions directes au plus tard le jeudi 31 décembre 2026.",

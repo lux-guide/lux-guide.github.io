@@ -629,6 +629,8 @@
     ["luxguide.droits.v1", "Votre situation dans « À quoi ai-je droit »"],
     ["luxguide.echeances.v1", "Vos dates, sur la page Mes échéances"],
     ["luxguide.loyer.v1", "Votre loyer, sur la page Loyer maximal"],
+    ["luxguide.gouts.v1", "La carte choisie à l'accueil, et si vous avez accepté les cookies, les thèmes que vous lisez"],
+    ["luxguide.tableau.v1", "Les colonnes gardées dans les tableaux comparatifs"],
     ["luxguide.epargne.v1", "Votre âge et votre foyer, sur la page Épargne et retraite dans une autre langue"],
     ["luxguide.pays.v1", "Votre pays, sur la page Frontaliers"],
     ["luxguide.chemin.v1", "La situation choisie sur l'accueil et les étapes déjà ouvertes"],
@@ -1555,6 +1557,30 @@
     });
   }
 
+  // Les schémas de la fiche, les mêmes que sur sa page (app/schemas.js, fabriqué par
+  // _outils/pages.js). Un clic sur une autre fiche pendant le chargement ne les pose nulle part.
+  var schemasDemandes = null;
+  function poserSchemas(id, texte) {
+    function poser() {
+      ((window.SCHEMAS || {})[id] || []).forEach(function (s) {
+        var h = texte.querySelectorAll("h2"), ou = s[0] ? h[s[0] - 1] : texte.querySelector("p:not(.chapo)");
+        if (!ou) return;
+        while (ou.nextElementSibling && ou.nextElementSibling.classList.contains("sch")) ou = ou.nextElementSibling;
+        ou.insertAdjacentHTML("afterend", s[1]);
+      });
+    }
+    if (window.SCHEMAS) { poser(); return; }
+    if (!schemasDemandes) {
+      schemasDemandes = [];
+      var c = document.createElement("link"), n = document.createElement("script");
+      c.rel = "stylesheet"; c.href = "app/schemas.css?v=1";
+      n.src = "app/schemas.js?v=1";
+      n.onload = function () { schemasDemandes.forEach(function (f) { f(); }); };
+      document.head.appendChild(c); document.head.appendChild(n);
+    }
+    schemasDemandes.push(poser);
+  }
+
   function montrerFiche(id, sansHash) {
     var f = window.KB.fiches.filter(function (x) { return x.id === id; })[0];
     if (!f) { rendreFiches(); return; }
@@ -1613,6 +1639,8 @@
       texte.appendChild(par);
     });
 
+    if (!guidee) poserSchemas(f.id, texte);
+
     (guidee ? [] : f.tableaux || []).forEach(function (t) {
       texte.appendChild(el("h3", null, t.titre));
       var wrap = el("div", "table-wrap"), tab = el("table");
@@ -1641,6 +1669,13 @@
       bc.appendChild(ulc); cote.appendChild(bc);
     }
 
+    // Ce qui se fait avant, ce qui suit : le plan le montre (plan/, _outils/graphe.js).
+    if (/^[a-z_0-9]+$/.test(f.id) && f.id !== "violences") {
+      var bp = el("div", "bloc"), ap = el("a", null, "Voir ce qui se fait avant et ce qui suit");
+      bp.appendChild(el("h4", null, "Autour de cette démarche"));
+      ap.href = "plan/#" + f.id; bp.appendChild(ap); cote.appendChild(bp);
+    }
+
     if (f.sources && f.sources.length) {
       var bs = el("div", "bloc");
       bs.appendChild(el("h4", null, "Sources officielles"));
@@ -1666,7 +1701,8 @@
       contrat_travail: [["demission", "Démissionner"], ["motifs-licenciement", "Demander les motifs d'un licenciement"], ["certificat-travail", "Demander un certificat de travail"]],
       conge_parental: [["conge-parental", "Demander un congé parental"]],
       reclamation: [["contester-facture", "Contester une facture"]],
-      assurance_auto: [["resilier-assurance", "Résilier une assurance"]]
+      assurance_auto: [["resilier-assurance", "Résilier une assurance"]],
+      cout_vie: [["resilier-abonnement", "Résilier un abonnement"]]
     }[f.id];
     if (lettres) {
       var bl = el("div", "bloc");
@@ -1926,6 +1962,23 @@
           montrerFiche(f.id);
         }));
       });
+      // Ce qui se fait avant la première fiche trouvée, et ce qui suit (app/avant.js).
+      var premier = hits[0] && hits[0].fiche, au = premier && (window.AVANT || {})[premier.id];
+      if (au) {
+        var fil = el("div", "accueil-fil");
+        [["À faire avant : ", au[0]], ["Ensuite : ", au[1]]].forEach(function (x) {
+          var fs = x[1].map(function (id) { return window.KB.fiches.filter(function (f) { return f.id === id; })[0]; }).filter(Boolean);
+          if (!fs.length) return;
+          var p = el("p", null, x[0]);
+          fs.forEach(function (f, i) {
+            if (i) p.appendChild(document.createTextNode(", "));
+            var a = el("a", null, f.titre.split(" : ")[0]); a.href = "#fiche/" + f.id; p.appendChild(a);
+          });
+          fil.appendChild(p);
+        });
+        fil.insertBefore(el("b", null, premier.titre), fil.firstChild);
+        g.insertBefore(fil, g.firstChild);
+      }
       direResultats((hits.length ? hits.length + (hits.length > 1 ? " fiches" : " fiche") : "") +
         (hits.length && qfaq.length ? " et " : "") +
         (qfaq.length ? qfaq.length + (qfaq.length > 1 ? " questions" : " question") : "") +
@@ -1938,6 +1991,14 @@
       }
       activerApparition(g);
     }
+    // Un millier d'octets, demandés quand on s'apprête à chercher.
+    if (qa) qa.addEventListener("focus", function () {
+      if (window.AVANT) return;
+      window.AVANT = {};
+      var n = document.createElement("script"); n.src = "app/avant.js?v=1";
+      n.onload = function () { if (qa.value.trim().length > 1) chercherAccueil(); };
+      document.head.appendChild(n);
+    }, { once: true });
     if (qa) qa.addEventListener("input", chercherAccueil);
     if (qa) qa.addEventListener("keydown", function (e) {
       if (e.key !== "Enter") return;

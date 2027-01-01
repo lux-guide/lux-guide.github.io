@@ -30,22 +30,24 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="../assets/polices/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/polices/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../app/styles.css?v=57">
-<link rel="stylesheet" href="../app/entete.css?v=11">
-<link rel="stylesheet" href="../fiches/page.css?v=13">
+<link rel="stylesheet" href="../app/styles.css?v=58">
+<link rel="stylesheet" href="../app/entete.css?v=12">
+<link rel="stylesheet" href="../fiches/page.css?v=14">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Loyers et trajets des cent communes du Luxembourg","description":"Loyer annoncé, prix au m² et temps de transport public jusqu'à la capitale et au Kirchberg, pour les cent communes du Luxembourg, dans un tableau à trier.","inLanguage":"fr","url":"https://lux-guide.github.io/communes/loyers-et-trajets.html","dateModified":"2026-12-31","publisher":{"@type":"Organization","name":"Vivre au Luxembourg","url":"https://lux-guide.github.io/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://lux-guide.github.io/"},{"@type":"ListItem","position":2,"name":"Communes","item":"https://lux-guide.github.io/communes/"},{"@type":"ListItem","position":3,"name":"Loyers et trajets","item":"https://lux-guide.github.io/communes/loyers-et-trajets.html"}]}]}</script>
-<script src="../app/mesure.js?v=6" defer></script>
+<script src="../app/mesure.js?v=7" defer></script>
 </head>
 <body>
 
 <header class="top" id="entete" data-racine="../"></header>
-<script src="../app/entete.js?v=26"></script>
+<script src="../app/entete.js?v=27"></script>
 
 <main id="contenu" class="fp">
 <nav class="fp-fil" aria-label="Fil d'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> <a href="./">Communes</a></nav>
 <h1>Loyers et trajets des cent communes</h1>
 <p class="lead">Ce que coûte un logement, et le temps pour rejoindre la capitale en transport public. Touchez un titre de colonne pour trier.</p>
-<div class="table-wrap fp-large" tabindex="0" role="region" aria-label="Tableau des cent communes"><table id="tab-communes"><thead><tr><th>Commune</th><th class="num" title="Loyer annoncé d'un appartement, par mois">Loyer</th><th class="num" title="Transport public jusqu'au centre de Luxembourg">Vers la capitale</th><th class="num" title="Prix annoncé d'un appartement, le m²">Appartement, le m²</th><th class="num" title="Prix annoncé d'une maison, le m²">Maison, le m²</th><th class="num" title="Transport public jusqu'au Kirchberg">Vers le Kirchberg</th></tr></thead><tbody>
+<form id="com-filtre" class="fp-net" data-n="Communes trouvées : #." data-sans="Sans chiffre publié, donc non montrées : #." hidden aria-label="Trouver des communes dans votre budget"><label>Nom de la commune<input name="nom" type="search" autocomplete="off" placeholder="Mamer"></label><label>Loyer maximum, en euros<input name="loyer" type="number" inputmode="numeric" min="0" step="50" placeholder="1500"></label><label>Trajet vers<select name="vers"><option value="2">La capitale</option><option value="5">Le Kirchberg</option></select></label><label>Trajet maximum<select name="min"><option value="0">Sans limite</option><option value="20">20 min</option><option value="30">30 min</option><option value="45">45 min</option><option value="60">60 min</option><option value="90">90 min</option></select></label></form>
+<p id="com-dit" class="hint" role="status"></p>
+<div class="table-wrap fp-large" tabindex="0" role="region" aria-label="Tableau des cent communes"><table id="tab-communes" data-epingler="Garder # en haut pour comparer"><thead><tr><th>Commune</th><th class="num" title="Loyer annoncé d'un appartement, par mois">Loyer</th><th class="num" title="Transport public jusqu'au centre de Luxembourg">Vers la capitale</th><th class="num" title="Prix annoncé d'un appartement, le m²">Appartement, le m²</th><th class="num" title="Prix annoncé d'une maison, le m²">Maison, le m²</th><th class="num" title="Transport public jusqu'au Kirchberg">Vers le Kirchberg</th></tr></thead><tbody>
 <tr><th scope="row"><a href="luxembourg.html">Luxembourg</a></th><td class="num" data-v="1988">1 988 €</td><td class="num" data-v="0">sur place</td><td class="num" data-v="11884">11 884 €</td><td class="num" data-v="8474">8 474 €</td><td class="num" data-v="16">16 min</td></tr>
 <tr><th scope="row"><a href="strassen.html">Strassen</a></th><td class="num" data-v="2076">2 076 €</td><td class="num" data-v="15">15 min</td><td class="num" data-v="10572">10 572 €</td><td class="num" data-v="8405">8 405 €</td><td class="num" data-v="26">26 min</td></tr>
 <tr><th scope="row"><a href="kopstal.html">Kopstal</a></th><td class="num" data-v="2339">2 339 €</td><td class="num" data-v="16">16 min</td><td class="num" data-v="8997">8 997 €</td><td class="num" data-v="8331">8 331 €</td><td class="num" data-v="29">29 min</td></tr>
@@ -152,11 +154,12 @@
 <p class="hint">Sources : Observatoire de l'Habitat, loyers annoncés 2025-26 Location appartement ; Observatoire de l'Habitat, prix annoncés 2025-26 Vente appartement ; Observatoire de l'Habitat, prix annoncés 2025-26 Vente maison. Calcul du site (_outils/trajets.js) d'après les horaires des transports publics, GTFS national, data.public.lu, fichier gtfs-20261223-20270702.zip, horaires du mardi 02/02/2027, départ à partir de 6 h, arrivée au plus tard à 8 h 30</p>
 <p><a href="../#trouver"><b>Classer les communes selon mon budget et mon travail</b></a></p>
 </main>
-<script src="tri.js?v=2"></script>
+<script src="tri.js?v=3"></script>
+<script src="../app/filtre.js?v=2"></script>
 
 <footer class="fp-pied"><p>Guide indépendant, sans lien avec l'État luxembourgeois. Seules les pages officielles citées en source font foi.</p>
 <p><a href="../">Accueil</a> <a href="../questions/">Questions</a> <a href="../travail/">Travail</a> <a href="../restaurants/">Restaurants</a> <a href="../ecoles/">Écoles</a> <a href="../fiches/">Toutes les fiches</a> <a href="../communes/">Toutes les communes</a> <a href="../salaire-net/">Du brut au net</a> <a href="../lettres/">Lettres prêtes</a> <a href="../echeances/">Mes échéances</a> <a href="../loyer-maximal/">Loyer maximal</a> <a href="../lois/">Les lois</a> <a href="../frontaliers/">Frontaliers</a> <a href="../assurance-vie/">Assurance vie</a> <a href="../actualites/">Ce qui change</a> <a href="../#donnees">Données publiques</a> <a href="#" data-cookies>Cookies</a></p></footer>
 
-<script src="../app/palette.js?v=55"></script>
+<script src="../app/palette.js?v=56"></script>
 </body>
 </html>

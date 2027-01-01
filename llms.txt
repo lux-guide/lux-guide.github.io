@@ -4,6 +4,8 @@
 
 ## L'essentiel
 
+- [Plan du guide](https://lux-guide.github.io/plan/): toutes les fiches et les liens entre elles : ce qui se fait avant, ce qui suit, ce que cela change
+- [Le même plan, en données](https://lux-guide.github.io/graphe.json): fiches, organismes, moments de la vie et liens typés, titres en six langues
 - [Questions fréquentes](https://lux-guide.github.io/questions/): réponses courtes, classées par ce que les gens demandent sur les forums
 - [Trouver du travail](https://lux-guide.github.io/travail/): métiers qui recrutent, concours européens de 2027, emplois de l'État
 - [Choisir un lycée](https://lux-guide.github.io/ecoles/): 39 lycées comparés : langue des cours, classe d'accueil, bac européen ou international, internat, dates d'inscription
@@ -100,7 +102,7 @@
 
 - [Banque et moyens de paiement au Luxembourg](https://lux-guide.github.io/fiches/banque.html): Un compte local n'est pas obligatoire, mais il débloque la garantie locative et l'identité numérique.
 - [Salaire, coût de la vie et indexation au Luxembourg](https://lux-guide.github.io/fiches/cout-vie.html): Des salaires élevés, un logement cher, et une indexation automatique qui n'existe pas ailleurs.
-- [Ce qui change au 1er janvier 2027 au Luxembourg](https://lux-guide.github.io/fiches/changements-2027.html): Salaire minimum, impôt, crédits d'impôt, allocations familiales, complément de vie chère : les montants d'avant et d'après, sur les lois publiées.
+- [Ce qui a changé au 1er janvier 2027 au Luxembourg](https://lux-guide.github.io/fiches/changements-2027.html): Salaire minimum, impôt, crédits d'impôt, allocations familiales, complément de vie chère : les montants d'avant et d'après, sur les lois publiées.
 - [Quand l'argent manque au Luxembourg](https://lux-guide.github.io/fiches/coup-dur.html): Loyer en retard, dettes, pension alimentaire impayée : à qui s'adresser, et quelles aides existent.
 
 ## Mobilité

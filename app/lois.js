@@ -138,6 +138,9 @@
       champ.value = h.slice(2); choix.value = "";
       // La question ne reste pas dans l'adresse : elle n'a pas à être mesurée ni partagée par mégarde.
       history.replaceState(null, "", location.pathname); lancer();
+    } else if (h.indexOf("texte=") === 0 && INDEX[h.slice(6)]) {
+      // Venu d'une fiche : la recherche se fait dans la loi dont elle parle.
+      choix.value = h.slice(6); champ.focus();
     } else if ((m = /^([a-z-]+)\/(.+)$/.exec(h)) && INDEX[m[1]]) {
       var moi = ++tour;
       charger([m[1]]).then(function () {

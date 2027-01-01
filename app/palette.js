@@ -32,12 +32,12 @@
 
   // Les mêmes adresses que les modules qui chargent déjà ces fichiers, pour
   // que le cache du navigateur serve aux deux.
-  var URL_LIEUX = "app/carte_accueil.js?v=3";
+  var URL_LIEUX = "app/carte_accueil.js?v=4";
   var URL_COMMUNES = "cartes/communes_kb.js?v=6";
   // Les 906 communes de l'autre côté de la frontière : 120 Ko une fois
   // compressées, donc jamais demandées d'avance (voir frontaliersVoulus).
   var URL_FRONTALIERS = "cartes/frontaliers_kb.js?v=1";
-  var URL_GUIDE = ["app/fiches/vehicule.js?v=10", "app/kb.js?v=96", "app/avantages.js?v=11"];
+  var URL_GUIDE = ["app/fiches/vehicule.js?v=11", "app/kb.js?v=97", "app/avantages.js?v=12"];
 
   var entete = document.getElementById("entete");
   var racine = entete ? (entete.getAttribute("data-racine") || "") : "";

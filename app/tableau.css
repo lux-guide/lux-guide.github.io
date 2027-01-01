@@ -1,0 +1,60 @@
+/* Le tableau comparatif du site : une colonne par chose comparée, une ligne par question.
+   Les noms restent collés sous la barre du site, les questions restent à gauche. Aucun cadre
+   qui défile : une barre de défilement dans la page fait perdre la ligne qu'on lisait.
+   Sur téléphone, deux colonnes côte à côte, et l'on choisit lesquelles (app/tableau.js). */
+.tc-boite { margin: 22px 0 28px; }
+.tc-choix { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 12px; font-size: 14px; color: var(--text-2); }
+.tc-choix button { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 14px; border: 1px solid var(--border-fort); border-radius: 999px; background: var(--surface); color: var(--text-2); font: inherit; font-weight: 550; cursor: pointer; transition: background .16s, color .16s, border-color .16s; }
+.tc-choix button::before { content: ""; width: 14px; height: 14px; border-radius: 4px; border: 1.6px solid currentColor; box-sizing: border-box; opacity: .55; }
+.tc-choix button[aria-pressed="true"] { border-color: transparent; background: var(--accent-soft); color: var(--accent); }
+.tc-choix button[aria-pressed="true"]::before { opacity: 1; background: linear-gradient(currentColor, currentColor) center / 6px 6px no-repeat; }
+
+.detail-texte .tc, .tc { width: 100%; margin: 0; table-layout: fixed; border-collapse: separate; border-spacing: 0; font-size: 15px; line-height: 1.5; }
+.tc :is(th, td) { padding: 16px; border: 0; border-bottom: 1px solid var(--border); background: none; text-align: left; vertical-align: top; font-weight: 400; letter-spacing: 0; text-transform: none; color: var(--text-2); overflow-wrap: break-word; }
+.tc thead { position: sticky; top: var(--h-top, 70px); z-index: 4; background: var(--bg); transition: box-shadow .2s; }
+.tc.colle thead { box-shadow: 0 12px 16px -14px rgba(11, 15, 22, .4); }
+.tc thead :is(th, td) { padding: 14px 16px; border-bottom: 1.5px solid var(--border-fort); vertical-align: bottom; font-size: 14px; }
+.tc thead b { display: block; font-family: var(--serif); font-size: 23px; font-weight: 400; line-height: 1.15; color: var(--text); }
+.tc thead a { display: inline-block; padding: 3px 0; color: var(--accent); text-decoration: none; font-weight: 550; }
+.tc thead a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.tc .tc-pays { display: block; width: 26px; height: 18px; margin: 0 0 7px; border-radius: 4px; box-shadow: inset 0 0 0 1px rgba(11, 15, 22, .14); }
+.tc col.tc-q { width: 20%; }
+.tc tbody th { color: var(--text); font-size: 14.5px; font-weight: 620; line-height: 1.4; }
+.tc tbody th svg { display: block; width: 22px; height: 22px; margin: 0 0 8px; color: var(--accent); }
+.tc tbody tr:last-child > * { border-bottom: 0; }
+.tc tbody tr:hover { background: none; }
+.tc td b { color: var(--text); font-weight: 650; }
+.tc td > b.tc-v { display: block; margin-bottom: 4px; font-family: var(--serif); font-size: 25px; font-weight: 400; line-height: 1.15; }
+.tc td a { display: inline-block; padding: 4px 0; font-size: 14px; }
+/* Ce qu'un assureur ne publie pas se lit comme un vide, pas comme une réponse. */
+.tc td.tc-rien { color: var(--muted); font-size: 14px; }
+.tc td.tc-rien::before { content: ""; display: block; width: 18px; height: 2px; margin: 10px 0 9px; border-radius: 2px; background: var(--border-fort); }
+/* La colonne sous le doigt ou la souris se lit d'un trait, du nom à la dernière ligne. */
+@media (hover: hover) {
+  .tc:has(tr > :nth-child(2):hover) td:nth-child(2), .tc:has(tr > :nth-child(3):hover) td:nth-child(3),
+  .tc:has(tr > :nth-child(4):hover) td:nth-child(4), .tc:has(tr > :nth-child(5):hover) td:nth-child(5) { background: color-mix(in srgb, var(--accent) 5%, transparent); }
+}
+.tc [hidden] { display: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .tc .tc-vient { animation: tc-vient .32s ease-out; }
+  @keyframes tc-vient { from { opacity: 0; transform: translateX(10px); } }
+}
+
+@media (max-width: 760px) {
+  .tc-choix button { min-height: 44px; }
+  .tc, .tc :is(thead, tbody) { display: block; }
+  .tc colgroup { display: none; }
+  .tc tr { display: grid; grid-template-columns: repeat(var(--vus, 2), minmax(0, 1fr)); gap: 0 14px; }
+  .tc thead tr { border-bottom: 1.5px solid var(--border-fort); }
+  .tc thead :is(th, td) { padding: 10px 0; border: 0; }
+  .tc thead td { display: none; }
+  .tc thead b { font-size: 21px; }
+  .tc tbody tr { padding: 0 0 18px; border-bottom: 1px solid var(--border); }
+  .tc tbody tr:last-child { border-bottom: 0; }
+  .tc tbody th { grid-column: 1 / -1; display: flex; align-items: center; gap: 9px; padding: 16px 0 8px; border: 0; font-size: 14px; color: var(--accent); }
+  .tc tbody th svg { flex: none; width: 19px; height: 19px; margin: 0; }
+  .tc tbody td { padding: 0; border: 0; min-width: 0; hyphens: auto; }
+  .tc tbody td + td { padding-left: 0; }
+  .tc td > b.tc-v { font-size: 22px; }
+}
+@media print { .tc thead { position: static; } .tc-choix { display: none; } }

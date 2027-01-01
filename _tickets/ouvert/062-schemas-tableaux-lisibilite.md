@@ -1,0 +1,24 @@
+# 062. Des schémas, des graphiques et des tableaux qui se lisent d'un coup d'oeil
+
+Demandé le 31 décembre 2026 : faciliter la lecture et la compréhension, fiche après fiche.
+
+## Fait
+
+- Vingt-sept schémas en six langues (`_outils/schemas.js`, posés par `_outils/lisible.js`) : arrêt maladie, préavis, congé parental, arrivée, achat, chômage, bail, classes d'impôt, déclaration, permis, nationalité, allocations, pension, déménagement, école, garde, indépendant, titre de séjour, frontaliers, décès, séparation, complémentaire santé, énergie (en français). La fiche véhicule a déjà ses étapes.
+- Délais et montants en gras, liens entre fiches dans le texte.
+- Tableau comparatif commun (`comparatif()` dans `_outils/pages.js`, `app/tableau.css`, `app/tableau.js`) : assurance vie, comparaison des lois, garde d'enfants, assurance auto (`_outils/tableaux.js`, posé au bout du texte d'une fiche).
+- Les mêmes schémas dans le guide interactif (`app/schemas.js`, fabriqué ; monter son `?v=` dans `app/ui.js` après une mise en ligne).
+- Titres collés et première colonne figée : salaires, cent communes, conventions, contrats habitation.
+- Menu à icônes et photos ; une icône par sujet (`_outils/icones.js`).
+- Carte de l'accueil à neuf grandeurs, au hasard, au choix ou selon les lectures.
+- Le graphe du guide (`_outils/graphe.js`) : 110 liens typés et vérifiés entre les 62 fiches, 16 moments de la vie, 13 organismes. Il fait le bloc « Autour de cette démarche » de chaque fiche, la page `plan/` en six langues et `graphe.json`. Chaque fiche y montre aussi ses délais (`app/echeances.js`) et les lettres utiles (`app/lettres.js`).
+
+## Reste
+
+- Tableau comparatif des banques (frais de compte, de carte, de virement) : bloqué le 31 décembre 2026, les sites des banques et le comparateur officiel ne sont pas joignables depuis la session. Ne rien écrire sans avoir lu leurs tarifs.
+- Relire les chiffres des schémas à chaque changement de barème : `_outils/schemas.js`.
+
+
+## Règle
+
+Un schéma ne dit rien que la fiche ne dise avec sa source. Il se place sous le titre qu'il explique.

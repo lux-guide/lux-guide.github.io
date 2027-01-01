@@ -8,7 +8,7 @@
 module.exports = {
   en: {
     ui: { fichier: "ready-made-letters", h1: "Letters ready to send", titre: "Letter templates for Luxembourg: lease, deposit, resignation",
-      desc: "13 letters in French for your landlord, employer or insurer in Luxembourg: end a lease, get your deposit back, resign. Fill in the form in English, with the deadline worked out.",
+      desc: "14 letters in French for your landlord, employer or insurer in Luxembourg: end a lease, get your deposit back, resign. Fill in the form in English, with the deadline worked out.",
       chapo: "Choose your situation and fill in a few fields in English. The letter writes itself in French, one of the country's administrative languages, with the last day to send it.",
       court: "Letters ready to send, in French, with an explanation in English", question: "How do I write a letter to my landlord or employer?", mots: "letter template model write notice landlord lease resign resignation deposit employer cancel insurance unpaid salary",
       groupes: ["Home", "Work", "Everyday life"], choisir: "Choose a letter", lettre: "The letter, in French", dit: "What this letter says", savoir: "Good to know", envoyer: "How to send it", guide: "The guide",
@@ -88,12 +88,17 @@ module.exports = {
         d: "You cancel the policy at its next renewal date with thirty days' notice, and ask for written confirmation and, for a car, your claims history.",
         r: ["The policy can be cancelled every year, thirty days before the premium is due.", "For a car, sign the new policy before you leave the old one: insurance is compulsory.", "Life and health insurance follow other rules."],
         e: "By registered letter, or handed over against a receipt.", ch: { contrat: "Which insurance, in French", numero: "Policy number", echeance: "Next date the premium is due" },
-        dl: { tard: "The thirty days' notice ran out on {0}: the policy usually runs for another year.", ok: "Send it before {0}, thirty days before the due date." } }
+        dl: { tard: "The thirty days' notice ran out on {0}: the policy usually runs for another year.", ok: "Send it before {0}, thirty days before the due date." } },
+      "resilier-abonnement": { t: "Cancel a subscription", c: "Gym, magazine, online service", q: "You do not want the subscription to go on after the current period.", a: "club or company",
+        d: "You cancel the subscription at the end of the current period, ask for no renewal and no further payment after that date, and ask for written confirmation.",
+        r: ["The contract says how long you are committed and how far ahead you must give notice.", "A clause that renews the contract for more than a year is unfair: it does not count.", "Internet and phone contracts follow other rules."],
+        e: "By registered letter with proof of delivery, unless the contract allows something simpler.", ch: { service: "Which subscription, in French", numero: "Member or contract number", fin: "End of the current period", preavis: ["Notice written in the contract", "1 month", "2 months", "3 months"] },
+        dl: { tard: "The notice period ran out on {0}: the subscription may go on, but not for more than a year.", ok: "Send it so that the letter arrives before {0}." } }
     }
   },
   pt: {
     ui: { fichier: "cartas-prontas", h1: "Cartas prontas a enviar", titre: "Modelos de cartas para o Luxemburgo: casa, caução, demissão",
-      desc: "13 cartas em francês para o senhorio, o patrão ou a seguradora no Luxemburgo: deixar a casa, recuperar a caução, demitir-se. O formulário é em português e o prazo é calculado.",
+      desc: "14 cartas em francês para o senhorio, o patrão ou a seguradora no Luxemburgo: deixar a casa, recuperar a caução, demitir-se. O formulário é em português e o prazo é calculado.",
       chapo: "Escolha a situação e preencha alguns campos em português. A carta escreve-se sozinha em francês, uma das línguas administrativas do país, com o último dia para a enviar.",
       court: "Cartas prontas a enviar, em francês, com a explicação em português", question: "Como escrever uma carta ao senhorio ou ao patrão?", mots: "carta modelo minuta escrever pré-aviso senhorio contrato demissão demitir caução patrão rescindir seguro salário atraso",
       groupes: ["Casa", "Trabalho", "Dia a dia"], choisir: "Escolher uma carta", lettre: "A carta, em francês", dit: "O que diz esta carta", savoir: "Bom saber", envoyer: "Como enviar", guide: "O guia",
@@ -173,12 +178,17 @@ module.exports = {
         d: "Acaba o contrato na próxima data de pagamento com trinta dias de aviso, e pede uma confirmação escrita e, para um carro, o historial de sinistros.",
         r: ["O contrato acaba-se todos os anos, trinta dias antes da data de pagamento do prémio.", "Para um carro, assine o novo contrato antes de deixar o antigo: o seguro é obrigatório.", "Um seguro de vida ou de saúde segue outras regras."],
         e: "Por carta registada, ou entregue contra recibo.", ch: { contrat: "Que seguro, em francês", numero: "Número do contrato", echeance: "Próxima data de pagamento do prémio" },
-        dl: { tard: "O aviso de trinta dias passou a {0}: em geral o contrato segue por mais um ano.", ok: "A enviar antes de {0}, trinta dias antes da data de pagamento." } }
+        dl: { tard: "O aviso de trinta dias passou a {0}: em geral o contrato segue por mais um ano.", ok: "A enviar antes de {0}, trinta dias antes da data de pagamento." } },
+      "resilier-abonnement": { t: "Cancelar uma assinatura", c: "Ginásio, revista, serviço em linha", q: "Não quer que a assinatura continue depois do período atual.", a: "clube ou empresa",
+        d: "Cancela a assinatura no fim do período atual, pede que não seja renovada nem cobrada depois dessa data, e pede uma confirmação escrita.",
+        r: ["O contrato diz até quando está comprometido e com que antecedência tem de avisar.", "Uma cláusula que renova o contrato por mais de um ano é abusiva: não conta.", "Para a internet ou o telefone, aplicam-se outras regras."],
+        e: "Por carta registada com aviso de receção, salvo se o contrato permitir algo mais simples.", ch: { service: "Que assinatura, em francês", numero: "Número de membro ou de contrato", fin: "Fim do período atual", preavis: ["Pré-aviso escrito no contrato", "1 mês", "2 meses", "3 meses"] },
+        dl: { tard: "O pré-aviso passou a {0}: a assinatura pode continuar, mas não por mais de um ano.", ok: "Enviar de modo que a carta chegue antes de {0}." } }
     }
   },
   de: {
     ui: { fichier: "fertige-briefe", h1: "Fertige Briefe zum Versenden", titre: "Musterbriefe für Luxemburg: Miete, Kaution, Kündigung",
-      desc: "13 Briefe auf Französisch an Vermieter, Arbeitgeber oder Versicherer in Luxemburg: Wohnung kündigen, Kaution zurückholen, Stelle kündigen. Formular auf Deutsch, Frist wird berechnet.",
+      desc: "14 Briefe auf Französisch an Vermieter, Arbeitgeber oder Versicherer in Luxemburg: Wohnung kündigen, Kaution zurückholen, Stelle kündigen. Formular auf Deutsch, Frist wird berechnet.",
       chapo: "Wählen Sie Ihre Lage und füllen Sie einige Felder auf Deutsch aus. Der Brief entsteht auf Französisch, einer der Verwaltungssprachen des Landes, mit dem letzten Tag für den Versand.",
       court: "Fertige Briefe auf Französisch, mit Erklärung auf Deutsch", question: "Wie schreibe ich einen Brief an Vermieter oder Arbeitgeber?", mots: "Brief Vorlage Muster schreiben Kündigung Kündigungsschreiben Vermieter Mietvertrag Kaution Arbeitgeber Versicherung kündigen Lohn unbezahlt",
       groupes: ["Wohnen", "Arbeit", "Alltag"], choisir: "Einen Brief wählen", lettre: "Der Brief, auf Französisch", dit: "Was dieser Brief sagt", savoir: "Gut zu wissen", envoyer: "So versenden Sie ihn", guide: "Der Ratgeber",
@@ -258,12 +268,17 @@ module.exports = {
         d: "Sie kündigen den Vertrag zur nächsten Fälligkeit mit dreißig Tagen Frist und bitten um schriftliche Bestätigung und, beim Auto, um Ihren Schadenverlauf.",
         r: ["Der Vertrag lässt sich jedes Jahr kündigen, dreißig Tage vor Fälligkeit der Prämie.", "Beim Auto unterschreiben Sie zuerst den neuen Vertrag: Die Versicherung ist Pflicht.", "Für Lebens- und Krankenversicherungen gelten andere Regeln."],
         e: "Per Einschreiben, oder gegen Empfangsbestätigung übergeben.", ch: { contrat: "Welche Versicherung, auf Französisch", numero: "Vertragsnummer", echeance: "Nächste Fälligkeit der Prämie" },
-        dl: { tard: "Die Frist von dreißig Tagen ist seit dem {0} vorbei: Der Vertrag läuft in der Regel ein weiteres Jahr.", ok: "Vor dem {0} abschicken, dreißig Tage vor der Fälligkeit." } }
+        dl: { tard: "Die Frist von dreißig Tagen ist seit dem {0} vorbei: Der Vertrag läuft in der Regel ein weiteres Jahr.", ok: "Vor dem {0} abschicken, dreißig Tage vor der Fälligkeit." } },
+      "resilier-abonnement": { t: "Ein Abo kündigen", c: "Fitnessstudio, Zeitschrift, Onlinedienst", q: "Sie möchten nicht, dass das Abo nach der laufenden Zeit weitergeht.", a: "Club oder Firma",
+        d: "Sie kündigen das Abo zum Ende der laufenden Zeit, möchten keine Verlängerung und keine weitere Abbuchung danach, und bitten um schriftliche Bestätigung.",
+        r: ["Im Vertrag steht, wie lange Sie gebunden sind und wie früh Sie kündigen müssen.", "Eine Klausel, die den Vertrag um mehr als ein Jahr verlängert, ist missbräuchlich: Sie gilt nicht.", "Für Internet und Telefon gelten andere Regeln."],
+        e: "Per Einschreiben mit Rückschein, außer der Vertrag erlaubt etwas Einfacheres.", ch: { service: "Welches Abo, auf Französisch", numero: "Mitglieds- oder Vertragsnummer", fin: "Ende der laufenden Zeit", preavis: ["Kündigungsfrist im Vertrag", "1 Monat", "2 Monate", "3 Monate"] },
+        dl: { tard: "Die Frist ist seit dem {0} vorbei: Das Abo kann weiterlaufen, aber nicht länger als ein Jahr.", ok: "So abschicken, dass der Brief vor dem {0} ankommt." } }
     }
   },
   it: {
     ui: { fichier: "lettere-pronte", h1: "Lettere pronte da inviare", titre: "Modelli di lettere per il Lussemburgo: affitto, cauzione, dimissioni",
-      desc: "13 lettere in francese per il proprietario, il datore di lavoro o l'assicuratore in Lussemburgo: lasciare casa, riavere la cauzione, dimettersi. Il modulo è in italiano e la scadenza è calcolata.",
+      desc: "14 lettere in francese per il proprietario, il datore di lavoro o l'assicuratore in Lussemburgo: lasciare casa, riavere la cauzione, dimettersi. Il modulo è in italiano e la scadenza è calcolata.",
       chapo: "Scelga la situazione e compili qualche campo in italiano. La lettera si scrive da sola in francese, una delle lingue amministrative del Paese, con l'ultimo giorno per inviarla.",
       court: "Lettere pronte da inviare, in francese, con la spiegazione in italiano", question: "Come scrivo una lettera al proprietario o al datore di lavoro?", mots: "lettera modello scrivere disdetta preavviso proprietario affitto dimissioni dimettersi cauzione datore disdire assicurazione stipendio pagato",
       groupes: ["Casa", "Lavoro", "Vita quotidiana"], choisir: "Scegliere una lettera", lettre: "La lettera, in francese", dit: "Che cosa dice questa lettera", savoir: "Da sapere", envoyer: "Come inviarla", guide: "La guida",
@@ -343,12 +358,17 @@ module.exports = {
         d: "Disdice il contratto alla prossima scadenza con trenta giorni di preavviso, e chiede una conferma scritta e, per un'auto, lo storico dei sinistri.",
         r: ["Il contratto si disdice ogni anno, trenta giorni prima della scadenza del premio.", "Per un'auto, firmi il nuovo contratto prima di lasciare il vecchio: l'assicurazione è obbligatoria.", "Un'assicurazione sulla vita o sanitaria segue altre regole."],
         e: "Per raccomandata, o consegnata contro ricevuta.", ch: { contrat: "Quale assicurazione, in francese", numero: "Numero di contratto", echeance: "Prossima scadenza del premio" },
-        dl: { tard: "Il preavviso di trenta giorni è scaduto il {0}: di solito il contratto continua per un altro anno.", ok: "Da inviare prima del {0}, trenta giorni prima della scadenza." } }
+        dl: { tard: "Il preavviso di trenta giorni è scaduto il {0}: di solito il contratto continua per un altro anno.", ok: "Da inviare prima del {0}, trenta giorni prima della scadenza." } },
+      "resilier-abonnement": { t: "Disdire un abbonamento", c: "Palestra, rivista, servizio online", q: "Non vuole che l'abbonamento continui dopo il periodo in corso.", a: "club o azienda",
+        d: "Disdice l'abbonamento alla fine del periodo in corso, chiede che non sia rinnovato né addebitato dopo quella data, e chiede una conferma scritta.",
+        r: ["Il contratto dice fino a quando è impegnato e con quanto anticipo deve avvisare.", "Una clausola che rinnova il contratto per più di un anno è abusiva: non vale.", "Per internet o il telefono valgono altre regole."],
+        e: "Per raccomandata con ricevuta di ritorno, salvo se il contratto prevede qualcosa di più semplice.", ch: { service: "Quale abbonamento, in francese", numero: "Numero di socio o di contratto", fin: "Fine del periodo in corso", preavis: ["Preavviso scritto nel contratto", "1 mese", "2 mesi", "3 mesi"] },
+        dl: { tard: "Il preavviso è scaduto il {0}: l'abbonamento può continuare, ma non per più di un anno.", ok: "Da inviare in modo che la lettera arrivi prima del {0}." } }
     }
   },
   es: {
     ui: { fichier: "cartas-listas", h1: "Cartas listas para enviar", titre: "Modelos de cartas para Luxemburgo: alquiler, fianza, dimisión",
-      desc: "13 cartas en francés para el propietario, la empresa o la aseguradora en Luxemburgo: dejar el piso, recuperar la fianza, dimitir. El formulario está en español y el plazo se calcula.",
+      desc: "14 cartas en francés para el propietario, la empresa o la aseguradora en Luxemburgo: dejar el piso, recuperar la fianza, dimitir. El formulario está en español y el plazo se calcula.",
       chapo: "Elija su situación y rellene algunos campos en español. La carta se escribe sola en francés, uno de los idiomas administrativos del país, con el último día para enviarla.",
       court: "Cartas listas para enviar, en francés, con la explicación en español", question: "¿Cómo escribo una carta al propietario o a la empresa?", mots: "carta modelo plantilla escribir preaviso casero propietario alquiler dimisión dimitir fianza empresa cancelar seguro salario impagado",
       groupes: ["Vivienda", "Trabajo", "Día a día"], choisir: "Elegir una carta", lettre: "La carta, en francés", dit: "Lo que dice esta carta", savoir: "Conviene saber", envoyer: "Cómo enviarla", guide: "La guía",
@@ -428,7 +448,12 @@ module.exports = {
         d: "Cancela el contrato en su próximo vencimiento con treinta días de preaviso, y pide una confirmación escrita y, para un coche, su historial de siniestros.",
         r: ["El contrato se cancela cada año, treinta días antes del vencimiento de la prima.", "Para un coche, firme el nuevo contrato antes de dejar el antiguo: el seguro es obligatorio.", "Un seguro de vida o de salud sigue otras reglas."],
         e: "Por carta certificada, o entregada contra recibo.", ch: { contrat: "Qué seguro, en francés", numero: "Número de contrato", echeance: "Próximo vencimiento de la prima" },
-        dl: { tard: "El preaviso de treinta días pasó el {0}: por lo general el contrato sigue un año más.", ok: "Hay que enviarla antes del {0}, treinta días antes del vencimiento." } }
+        dl: { tard: "El preaviso de treinta días pasó el {0}: por lo general el contrato sigue un año más.", ok: "Hay que enviarla antes del {0}, treinta días antes del vencimiento." } },
+      "resilier-abonnement": { t: "Cancelar una suscripción", c: "Gimnasio, revista, servicio en línea", q: "No quiere que la suscripción siga después del período actual.", a: "club o empresa",
+        d: "Cancela la suscripción al final del período actual, pide que no se renueve ni se cobre nada después de esa fecha, y pide una confirmación escrita.",
+        r: ["El contrato dice hasta cuándo está comprometido y con cuánta antelación debe avisar.", "Una cláusula que renueva el contrato por más de un año es abusiva: no cuenta.", "Para internet o el teléfono se aplican otras reglas."],
+        e: "Por carta certificada con acuse de recibo, salvo si el contrato permite algo más sencillo.", ch: { service: "Qué suscripción, en francés", numero: "Número de socio o de contrato", fin: "Fin del período actual", preavis: ["Preaviso escrito en el contrato", "1 mes", "2 meses", "3 meses"] },
+        dl: { tard: "El preaviso pasó el {0}: la suscripción puede seguir, pero no más de un año.", ok: "Envíela de modo que la carta llegue antes del {0}." } }
     }
   }
 };

@@ -98,7 +98,7 @@ if (process.argv.indexOf("--relu-lettres") !== -1) {
   console.log("Lettres relues dans les autres langues."); process.exit(0);
 }
 function versionsOutil(quoi) {
-  var o = { fr: { salaire: "salaire-net/", communes: "communes/loyers-et-trajets.html", questions: "questions/", lettres: "lettres/", echeances: "echeances/", loyer: "loyer-maximal/", frontaliers: "frontaliers/", acte: "immatriculation/", epargne: "prevoyance/", vie: "assurance-vie/" }[quoi] };
+  var o = { fr: { salaire: "salaire-net/", communes: "communes/loyers-et-trajets.html", questions: "questions/", lettres: "lettres/", echeances: "echeances/", loyer: "loyer-maximal/", frontaliers: "frontaliers/", acte: "immatriculation/", epargne: "prevoyance/", vie: "assurance-vie/", plan: "plan/" }[quoi] };
   LANGUES.forEach(function (l) { o[l] = l + "/" + OUTILS_LANGUES[l][quoi].fichier + ".html"; });
   return o;
 }
@@ -157,6 +157,17 @@ function replierSources(liens, plus) {
 }
 function ancre(q) { return q.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/œ/g, "oe").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""); }
 
+// La grandeur de la carte d'accueil dont parle une page. app/mesure.js en tient le compte sur
+// l'appareil, après un « Accepter », et la carte penche vers ce qu'on lit (app/accueil.js).
+var MESURE_DE = {};
+[["loyer", "bail recherche_logement loyer loyer-maximal probleme_logement logement_abordable demenager emmenagement"], ["prix_maison_m2", "achat acte interets assurance_habitation"],
+  ["sal_med", "salaire salaire-net emploi travail contrat_travail impots_classes declaration_impot deductions conseil_fiscal chomage independant impatries epargne"], ["trajet", "transport vehicule permis frontalier frontaliers communes assurance_auto"],
+  ["part_moins15", "garde allocations conge_parental"], ["eleves_classe", "ecole ecoles etudes"], ["pct_etr", "arrivee nationalite langues titre_sejour vote"], ["part_maisons", "choisir_commune lire_adresse energie"]
+].forEach(function (x) { x[1].split(" ").forEach(function (k) { MESURE_DE[k] = x[0]; }); });
+function sujetDe(o) {
+  var m = MESURE_DE[o.sujet || (o.url.match(/([^\/]+)\/$/) || [])[1]];
+  return m ? ' data-sujet="' + m + '"' : "";
+}
 function tete(o) {
   return '<!doctype html>\n<html lang="' + (o.la || "fr") + '">\n<head>\n<meta charset="utf-8">\n' +
     '<!-- Page fabriquée par _outils/pages.js : corriger la base, pas ce fichier. -->\n' +
@@ -179,9 +190,9 @@ function tete(o) {
     '<link rel="preload" href="../assets/polices/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>\n' +
     '<link rel="preload" href="../assets/polices/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>\n' +
     '<link rel="stylesheet" href="../' + v("app/styles.css") + '">\n<link rel="stylesheet" href="../' + v("app/entete.css") + '">\n' +
-    '<link rel="stylesheet" href="../fiches/page.css?v=13">\n' + (o.css ? '<link rel="stylesheet" href="' + o.css + '">\n' : "") +
+    '<link rel="stylesheet" href="../fiches/page.css?v=14">\n' + (o.tableau ? '<link rel="stylesheet" href="../app/tableau.css?v=1">\n<script src="../app/tableau.js?v=1" defer></script>\n' : "") + (o.css ? '<link rel="stylesheet" href="' + o.css + '">\n' : "") +
     '<script type="application/ld+json">' + JSON.stringify(o.ld).replace(/</g, "\\u003c") + "</script>\n" +
-    '<script src="../' + v("app/mesure.js") + '" defer></script>\n</head>\n<body>\n\n' +
+    '<script src="../' + v("app/mesure.js") + '" defer' + sujetDe(o) + '></script>\n</head>\n<body>\n\n' +
     (o.la ? enteteTrad(o.la, o.langues) : '<header class="top" id="entete" data-racine="../"></header>\n<script src="../' + v("app/entete.js") + '"></script>\n\n');
 }
 var PIED = '\n<footer class="fp-pied"><p>Guide indépendant, sans lien avec l\'État luxembourgeois. Seules les pages officielles citées en source font foi.</p>\n' +
@@ -194,22 +205,54 @@ function fil(etapes) {
   }) };
 }
 function table(t) {
-  function rang(l, balise) { return "<tr>" + l.map(function (c, i) { return "<" + balise + (i ? ' class="num"' : "") + ">" + esc(c) + "</" + balise + ">"; }).join("") + "</tr>"; }
-  return "<h3>" + esc(t.titre) + '</h3>\n<div class="table-wrap"><table><thead>' + rang(t.colonnes, "th") + "</thead><tbody>\n" +
+  function rang(l, balise) { return "<tr>" + l.map(function (c, i) { return "<" + balise + (i ? ' class="num"' : "") + ">" + (c && c.h ? c.h : esc(c)) + "</" + balise + ">"; }).join("") + "</tr>"; }
+  return "<h3>" + esc(t.titre) + '</h3>\n<div class="table-wrap' + (t.colonnes.length <= 4 ? " tient" : "") + '"><table><thead>' + rang(t.colonnes, "th") + "</thead><tbody>\n" +
     t.lignes.map(function (l) { return rang(l, "td"); }).join("\n") + "\n</tbody></table></div>\n";
 }
 
 function appels(p) { return esc(p).replace(/\b113\b/g, '<a href="tel:113">113</a>').replace(/20 60 10 60/g, '<a href="tel:+35220601060">20 60 10 60</a>'); }
+// Le texte d'une fiche, avec ses schémas (_outils/schemas.js) sous le sous-titre qu'ils expliquent.
+var LISIBLE = require("./lisible.js");
+function corpsFiche(id, l, corps, rendu) {
+  var S = LISIBLE.SCHEMAS[id] || [], n = 0, poses = 0;
+  function poser() { return S.filter(function (x) { return x.h === n; }).map(function (x) {
+    if (l !== "fr") memesNombres(l + "/" + id + " (schéma)", LISIBLE.textes(x, "fr"), LISIBLE.textes(x, l));
+    poses++; return LISIBLE.schema(x, l);
+  }).join(""); }
+  var h = corps.map(function (p, i) {
+    if (p && p.h) { n++; return "<h2>" + esc(p.h) + "</h2>\n" + poser(); }
+    return rendu(p) + (i === 0 ? poser() : "");
+  }).join("");
+  if (poses !== S.length) throw new Error("Schéma sans place : " + l + "/" + id);
+  return h + tableauFiche(id, l);
+}
+// Le tableau comparatif d'une fiche (_outils/tableaux.js), quand elle en a un.
+var TABLEAUX = require("./tableaux.js");
+function tableauFiche(id, l) {
+  var X = TABLEAUX[id], T = X && X[l];
+  if (!X) return "";
+  function mots(t) { return [t.titre, t.note].concat([].concat.apply([], t.cols), [].concat.apply([], t.lignes.map(function (r) { return [r[0]].concat(r[1].map(function (c) { return c.rien || (c.v ? c.v + " " + c.t : c); })); }))); }
+  if (l !== "fr") memesNombres(l + "/" + id + " (tableau)", mots(X.fr), mots(T));
+  var tel = X.tel ? '<a href="tel:+352' + X.tel.replace(/ /g, "") + '">' + X.tel.replace(/ /g, "\u00a0") + "</a>" : "";
+  return "<h2>" + esc(T.titre) + "</h2>\n" + comparatif({ cle: "fiche-" + id, comparer: T.comparer, cols: T.cols.map(function (c, i) { return { nom: esc(c[0]), sous: X.liens ? '<a href="' + X.liens[i] + '" rel="noopener">' + esc(c[1]) + "</a>" : "<span>" + esc(c[1]) + "</span>" }; }),
+    lignes: T.lignes.map(function (r, i) { return { nom: esc(r[0]), ic: X.ic[i], cases: r[1].map(function (c) {
+      if (c.rien) return { rien: 1, h: esc(c.rien) };
+      if (c.v) return { brut: 1, h: '<b class="tc-v">' + esc(insecable(c.v)) + "</b>" + esc(c.t) };
+      return { h: insecable(esc(c)).replace("{tel}", tel) };
+    }) }; }) }) + '<p class="hint">' + esc(T.note) + "</p>\n";
+}
 function fiche(f) {
   var url = SITE + "fiches/" + page(f), outil = OUTILS[f.cat] || DEFAUT, h = [];
-  h.push('<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> <a href="./">Fiches</a> <span aria-hidden="true">/</span> <a href="./#' + f.cat.toLowerCase() + '">' + esc(cat(f.cat)) + "</a>" + (versions(f.id) ? '<span class="fp-langue">' + LANGUES.filter(function (l) { return TRAD[l][f.id]; }).map(function (l) { return '<a lang="' + l + '" hreflang="' + l + '" href="../' + versions(f.id)[l] + '">' + drapeau(l) + LG.NOMS[l] + "</a>"; }).join(" ") + "</span>" : "") + "</nav>\n");
+  h.push('<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> <a href="./">Fiches</a> <span aria-hidden="true">/</span> <a href="./#' + f.cat.toLowerCase() + '">' + esc(cat(f.cat)) + "</a></nav>\n");
   h.push("<h1>" + esc(f.titre) + "</h1>\n" + '<div class="detail-corps">\n<article class="detail-texte">\n<p class="chapo">' + esc(f.resume) + "</p>\n");
   var qs = KB.faq.filter(function (q) { return q.fiche === f.id; });
   h.push(raccourcis(qs.length, "Questions fréquentes", "À retenir", "Sources officielles"));
   // Sur la fiche des violences, un numéro d'urgence s'appelle d'un doigt (même règle dans app/ui.js).
-  function para(p) { return f.id === "violences" ? appels(p) : esc(p); }
-  (f.corps || []).forEach(function (p) { h.push(p && p.h ? "<h2>" + esc(p.h) + "</h2>\n" : "<p>" + para(p) + "</p>\n"); });
+  var clair = LISIBLE.lisible(f.id, "fr", function (id) { var x = KB.fiches.filter(function (y) { return y.id === id; })[0]; return x && page(x); });
+  function para(p) { return f.id === "violences" ? appels(p) : clair(esc(p)); }
+  h.push(corpsFiche(f.id, "fr", f.corps || [], function (p) { return "<p>" + para(p) + "</p>\n"; }));
   (f.tableaux || []).forEach(function (t) { h.push(table(t)); });
+  h.push(autour(f.id, "fr"));
   if (qs.length) {
     h.push('<h2 id="questions">' + (qs.length > 1 ? "Questions fréquentes" : "Question fréquente") + "</h2>\n");
     h.push(questionsPage(qs.map(function (q) { return [q.q, q.a]; }), f.id));
@@ -225,12 +268,9 @@ function fiche(f) {
   if (f.pages) h.push('<div class="bloc"><h2>Sur ce site</h2>' + f.pages.map(function (p) { return '<a href="../' + p[0] + '">' + esc(p[1]) + "</a>"; }).join("\n") + "</div>\n");
   var L = w.LETTRES.liste.filter(function (l) { return l.fiche[0] === f.id; });
   if (L.length) h.push('<div class="bloc"><h2>Lettres prêtes</h2>' + L.map(function (l) { return '<a href="../lettres/#' + l.id + '">' + esc(l.titre) + "</a>"; }).join("\n") + "</div>\n");
-  var theme = KB.fiches.filter(function (x) { return x.cat === f.cat; }), ici = theme.indexOf(f);
-  h.push('<div class="bloc"><h2>À lire ensuite</h2>' + theme.slice(ici + 1).concat(theme.slice(0, ici)).slice(0, 5).map(function (x) {
-    return '<a href="' + page(x) + '">' + esc(x.titre) + "</a>";
-  }).join("\n") + "</div>\n</aside>\n</div>\n</main>\n");
+  h.push("</aside>\n</div>\n</main>\n");
   return { fichier: "fiches/" + page(f), corps: h.join(""), rendre: function (date) {
-    return tete({ titre: titreSeo(f), desc: f.resume, url: url, type: "article", langues: versions(f.id), ld: { "@context": "https://schema.org", "@graph": [
+    return tete({ sujet: f.id, tableau: !!TABLEAUX[f.id], titre: titreSeo(f), desc: f.resume, url: url, type: "article", langues: versions(f.id), ld: { "@context": "https://schema.org", "@graph": [
       { "@type": "Article", headline: titreSeo(f), description: f.resume, inLanguage: "fr", url: url, dateModified: date,
         citation: f.sources.map(function (s) { return s.u; }).filter(Boolean), publisher: { "@type": "Organization", name: "Vivre au Luxembourg", url: SITE } },
       fil([["Accueil", ""], ["Fiches", "fiches/"], [f.titre, "fiches/" + page(f)]])
@@ -238,6 +278,9 @@ function fiche(f) {
   } };
 }
 
+var ICONES = require("./icones.js");
+// La couleur d'un thème est celle de sa famille dans le menu (app/entete.css).
+var COULEUR = { Administratif: "th-demarches", Sante: "th-vivre", Logement: "th-logement", Travail: "th-travail", Quotidien: "th-vivre", Impots: "th-argent", Famille: "th-vivre", Finances: "th-argent", Mobilite: "th-demarches" };
 function sommaire() {
   var cats = [], n = KB.fiches.length;
   KB.fiches.forEach(function (f) { if (cats.indexOf(f.cat) === -1) cats.push(f.cat); });
@@ -246,7 +289,7 @@ function sommaire() {
     cats.map(function (c) {
       return '<section id="' + c.toLowerCase() + '"><h2>' + esc(cat(c)) + '</h2>\n<ul class="fp-liste">\n' +
         KB.fiches.filter(function (f) { return f.cat === c; }).map(function (f) {
-          return '<li><a href="' + page(f) + '">' + esc(f.titre) + "</a><p>" + esc(f.resume) + "</p></li>";
+          return '<li class="' + COULEUR[f.cat] + '"><span class="ico-c">' + ICONES.icone(ICONES.FICHES[f.id], "../") + '</span><a href="' + page(f) + '">' + esc(f.titre) + "</a><p>" + esc(f.resume) + "</p></li>";
         }).join("\n") + "\n</ul></section>\n";
     }).join("") + "</main>\n";
   var titre = "Toutes les fiches pratiques · Vivre au Luxembourg", desc = n + " fiches pratiques pour vivre au Luxembourg : démarches, logement, impôts, travail, famille, santé et transports, avec leurs sources officielles.";
@@ -359,7 +402,16 @@ function graphe(titre, desc, url, date, chemin) {
 var BRUTS = []; for (var bn = 3000; bn < 6000; bn += 250) BRUTS.push(bn); for (; bn <= 12000; bn += 500) BRUTS.push(bn);
 function loisSalaire() {
   return w.AVANTAGES.liste.filter(function (a) { return a.id === "cis"; })[0].sources.concat(KB.fiches.filter(function (f) { return f.id === "cout_vie"; })[0].sources).filter(function (s, i, l) {
-    return /legilux/.test(s.u) && !/tabac/.test(s.t) && l.map(function (x) { return x.u; }).indexOf(s.u) === i; });
+    return /legilux/.test(s.u) && !/tabac|soldes|consommation/.test(s.t) && l.map(function (x) { return x.u; }).indexOf(s.u) === i; });
+}
+// Ce qu'il reste d'un brut, en part : un petit chiffre gris à côté du net.
+function part(n, brut, l) { return ' <span class="part">' + Math.round(n / brut * 100) + (l === "en" ? "%" : "\u00a0%") + "</span>"; }
+// La barre du brut au net, au-dessus du détail. app/net.js la fait bouger avec les réponses.
+var BARRE_NET = { fr: ["Net", "Cotisations", "Impôt"], en: ["Net", "Contributions", "Tax"], pt: ["Líquido", "Contribuições", "Imposto"], de: ["Netto", "Beiträge", "Steuer"], it: ["Netto", "Contributi", "Imposta"], es: ["Neto", "Cotizaciones", "Impuesto"] };
+function barreNet(x, l) {
+  var b = x.brut, v = [x.netMensuel * 12 / b, (x.cotisations + x.dependance) / b, (x.impotTotal - x.credits) / b];
+  function pc(p) { return Math.round(p * 100) + (l === "en" ? "%" : "\u00a0%"); }
+  return '<div class="net-barre" id="net-barre" aria-hidden="true"><div>' + v.map(function (p, i) { return '<i class="n' + i + '" style="--p:' + (p * 100).toFixed(1) + '"></i>'; }).join("") + "</div><p>" + v.map(function (p, i) { return '<span class="n' + i + '">' + BARRE_NET[l][i] + "<b>" + pc(p) + "</b></span>"; }).join("") + "</p></div>\n";
 }
 function salaires() {
   var S = w.SIM, annees = S.annees().slice().reverse(), url = SITE + "salaire-net/", h = [];
@@ -367,7 +419,7 @@ function salaires() {
   function tableau(an) {
     S.choisirAnnee(an);
     return table({ titre: "Net par mois, règles de " + an, colonnes: ["Brut par mois", "Classe 1", "Classe 1a", "Classe 2"],
-      lignes: BRUTS.map(function (b) { return [eur(b)].concat(["classe1", "classe1a", "classe2"].map(function (c) { return eur(net(b, c)); })); }) }).replace("<h3>", "<h2>").replace("</h3>", "</h2>");
+      lignes: BRUTS.map(function (b) { return [eur(b)].concat(["classe1", "classe1a", "classe2"].map(function (c) { return { h: eur(net(b, c)) + part(net(b, c), b, "fr") }; })); }) }).replace("<h3>", "<h2>").replace("</h3>", "</h2>");
   }
   var tables = annees.map(tableau), an = annees[0];
   S.choisirAnnee(an);
@@ -376,20 +428,22 @@ function salaires() {
   var detail = table({ titre: "D'où vient ce net : 5\u00a0000\u00a0€ brut, classe 1, en " + an, colonnes: ["Par mois", ""], lignes: [
     ["Salaire brut", eur(5000)], ["Cotisations maladie et pension", "- " + eur(x.cotisations / 12)], ["Assurance dépendance", "- " + eur(x.dependance / 12)],
     ["Impôt, fonds pour l'emploi compris", "- " + eur(x.impotTotal / 12)], ["Crédits d'impôt", "+ " + eur(x.credits / 12)], ["Net", net5]
-  ] }).replace("<h3>", "<h2>").replace("</h3>", "</h2>");
+  ] }).replace(/^<h3>.*<\/h3>\n/, "").replace('class="table-wrap', 'id="net-detail" aria-live="polite" class="table-wrap');
   var titre = "Du brut au net au Luxembourg : le tableau " + an, desc = "Combien reste-t-il d'un salaire brut au Luxembourg en " + an + " ? Le net mensuel de 3\u00a0000 à 12\u00a0000\u00a0€ brut, en classe 1, 1a et 2. En classe 1, 5\u00a0000\u00a0€ brut donnent environ " + net5 + " net.";
   var loi = loisSalaire();
   h.push('<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> <a href="../#simulateur">Simulateur</a></nav>\n<h1>Du brut au net</h1>\n<div class="detail-corps">\n<article class="detail-texte">\n');
   h.push('<p class="chapo">Avec les règles de ' + an + ", 5\u00a0000\u00a0€ brut par mois donnent environ <b>" + net5 + " net</b> à une personne en classe 1. Voici les autres salaires, par classe d'impôt.</p>\n");
+  h.push('<h2 id="calcul">Votre salaire</h2>\n<form id="net-form" class="fp-net" data-an="' + an + '" hidden><label>Brut par mois, en euros<input name="brut" type="number" inputmode="numeric" min="0" step="50" value="5000"></label><label>Classe d\'impôt<select name="classe"><option value="classe1">Classe 1</option><option value="classe1a">Classe 1a</option><option value="classe2">Classe 2</option></select></label><label>Mois payés par an<select name="mois"><option>12</option><option>13</option><option>14</option></select></label></form>\n' + barreNet(x, "fr"));
+  h.push(detail + '<p class="hint">Chaque ligne est arrondie à l\'euro, la somme peut donc s\'écarter d\'un euro.</p>\n');
   h.push(tables[0]);
   h.push('<p class="hint">Classe 2 : le couple est imposé ensemble et ce salaire est son seul revenu. Avec deux salaires, l\'impôt est plus élevé : le <a href="../#simulateur">simulateur</a> fait le calcul à deux.</p>\n');
-  h.push(detail + '<p class="hint">Chaque ligne est arrondie à l\'euro, la somme peut donc s\'écarter d\'un euro.</p>\n');
   tables.slice(1).forEach(function (t) { h.push(t); });
   h.push("<h2>Ce que ces chiffres supposent</h2>\n<ul><li>Un salaire payé sur 12 mois, sans prime ni avantage en nature.</li><li>Un salarié du secteur privé, sans crédit d'impôt monoparental.</li><li>Les deux forfaits de base : 540\u00a0€ de frais d'obtention et 480\u00a0€ de dépenses spéciales par an.</li>" + (S.params().cissmMoisS2 ? "<li>Pour les salaires les plus bas, une moyenne sur l'année : un crédit d'impôt change en cours d'année " + an + ".</li>" : "") + "</ul>\n");
   h.push("<p>C'est une estimation, elle ne remplace ni une fiche de paie ni un calcul de l'administration." + (manque ? " " + esc(manque) : "") + "</p>\n");
   h.push('</article>\n<aside class="detail-cote">\n<div class="bloc cle"><h2>Votre cas exact</h2><a href="../#simulateur"><b>Ouvrir le simulateur</b></a><p class="hint">Deux salaires, treizième mois, régime des impatriés, parent seul.</p><a href="../#budget"><b>Mon budget</b></a><p class="hint">Ce qui reste après le loyer, dans la commune de votre choix.</p></div>\n');
   h.push('<div class="bloc"><h2>Sources officielles</h2>' + lien("https://impotsdirects.public.lu/fr/baremes.html", "Administration des contributions directes, barèmes") + "\n" + loi.map(function (s) { return lien(s.u, s.t); }).join("\n") + "</div>\n");
   h.push('<div class="bloc"><h2>À lire ensuite</h2><a href="../fiches/impots-classes.html">Classes d\'impôt</a><a href="../fiches/deductions.html">Ce qui réduit votre impôt</a><a href="../fiches/cout-vie.html">Salaire, coût de la vie et indexation</a><a href="../communes/loyers-et-trajets.html">Loyers et trajets des cent communes</a></div>\n</aside>\n</div>\n</main>\n');
+  h.push('<script src="../' + v("app/bareme.js") + '"></script>\n<script src="../' + v("app/simulateur.js") + '"></script>\n<script src="../app/net.js?v=2"></script>\n');
   var corps = h.join("");
   return { fichier: "salaire-net/index.html", corps: corps, rendre: function (date) {
     return tete({ titre: titre, desc: desc, url: url, type: "article", langues: versionsOutil("salaire"), ld: graphe(titre, desc, url, date, [["Accueil", ""], ["Du brut au net", "salaire-net/"]]) }) + corps + PIED;
@@ -409,6 +463,13 @@ function rangsCommunes() {
 }
 // L'ordre des colonnes à l'écran : le trajet suit le loyer, sinon le téléphone le cache à droite.
 var ORDRE_COMMUNES = [0, 3, 1, 2, 4];
+// Les réponses au-dessus du tableau des communes, dans les six langues.
+var FILTRE_FR = { titre: "Trouver des communes dans votre budget", loyer: "Loyer maximum, en euros", vers: "Trajet vers", lieux: ["La capitale", "Le Kirchberg"], min: "Trajet maximum", tous: "Sans limite", n: "Communes trouvées : #.", sans: "Sans chiffre publié, donc non montrées : #." };
+var CHERCHER = { fr: "Nom de la commune", en: "Name of the commune", pt: "Nome da comuna", de: "Name der Gemeinde", it: "Nome del comune", es: "Nombre del municipio" };
+var EPINGLER = { fr: "Garder # en haut pour comparer", en: "Keep # at the top to compare", pt: "Manter # em cima para comparar", de: "# oben behalten zum Vergleichen", it: "Tenere # in alto per confrontare", es: "Mantener # arriba para comparar" };
+function filtreCommunes(F, l) {
+  return '<form id="com-filtre" class="fp-net" data-n="' + F.n + '" data-sans="' + F.sans + '" hidden aria-label="' + esc(F.titre) + '"><label>' + CHERCHER[l] + '<input name="nom" type="search" autocomplete="off" placeholder="Mamer"></label><label>' + F.loyer + '<input name="loyer" type="number" inputmode="numeric" min="0" step="50" placeholder="1500"></label><label>' + F.vers + '<select name="vers"><option value="2">' + F.lieux[0] + '</option><option value="5">' + F.lieux[1] + '</option></select></label><label>' + F.min + '<select name="min"><option value="0">' + F.tous + "</option>" + [20, 30, 45, 60, 90].map(function (n) { return '<option value="' + n + '">' + n + " min</option>"; }).join("") + '</select></label></form>\n<p id="com-dit" class="hint" role="status"></p>\n';
+}
 function tableauCommunes() {
   var C = w.COMMUNES, T = w.TRAJET, url = SITE + "communes/loyers-et-trajets.html";
   var COLS = [["Loyer", "Loyer annoncé d'un appartement, par mois"], ["Appartement, le m²", "Prix annoncé d'un appartement, le m²"], ["Maison, le m²", "Prix annoncé d'une maison, le m²"], ["Vers la capitale", "Transport public jusqu'au centre de Luxembourg"], ["Vers le Kirchberg", "Transport public jusqu'au Kirchberg"]];
@@ -422,12 +483,13 @@ function tableauCommunes() {
   }
   var h = '<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> <a href="./">Communes</a></nav>\n<h1>Loyers et trajets des cent communes</h1>\n' +
     '<p class="lead">Ce que coûte un logement, et le temps pour rejoindre la capitale en transport public. Touchez un titre de colonne pour trier.</p>\n' +
-    '<div class="table-wrap fp-large" tabindex="0" role="region" aria-label="Tableau des cent communes"><table id="tab-communes"><thead><tr><th>Commune</th>' +
+    filtreCommunes(FILTRE_FR, "fr") +
+    '<div class="table-wrap fp-large" tabindex="0" role="region" aria-label="Tableau des cent communes"><table id="tab-communes" data-epingler="' + EPINGLER.fr + '"><thead><tr><th>Commune</th>' +
     ORDRE_COMMUNES.map(function (i) { var c = COLS[i]; return '<th class="num" title="' + esc(c[1]) + '">' + esc(c[0]) + "</th>"; }).join("") + "</tr></thead><tbody>\n" +
     l.map(function (x) { return '<tr><th scope="row"><a href="' + fichierCommune(x.nom) + '">' + esc(x.nom) + "</a></th>" + ORDRE_COMMUNES.map(function (i) { return cel(x, i); }).join("") + "</tr>"; }).join("\n") +
     "\n</tbody></table></div>\n<h2>Comment lire ce tableau</h2>\n<ul><li>Les loyers et les prix sont ceux des annonces, pas des contrats signés. Le loyer est celui d'un appartement, hors charges, toutes tailles confondues : une commune où l'on loue surtout des studios paraît moins chère.</li><li>Le loyer n'est publié que pour " + publies + " communes sur 100. Ailleurs il y a trop peu d'annonces, et le tableau l'écrit au lieu d'estimer.</li><li>" + "Les trajets sont calculés d'arrêt à arrêt, un matin de semaine, d'après les horaires officiels. La marche depuis chez vous s'ajoute.</li></ul>\n" +
     '<p class="hint">Sources : ' + ["loyer_appt", "prix_appt_m2", "prix_maison_m2"].map(function (id) { return esc(C.indicateurs.filter(function (i) { return i.id === id; })[0].source); }).join(" ; ") + ". " + esc(T.source()) + "</p>\n" +
-    '<p><a href="../#trouver"><b>Classer les communes selon mon budget et mon travail</b></a></p>\n</main>\n<script src="tri.js?v=2"></script>\n';
+    '<p><a href="../#trouver"><b>Classer les communes selon mon budget et mon travail</b></a></p>\n</main>\n<script src="tri.js?v=3"></script>\n<script src="../app/filtre.js?v=2"></script>\n';
   var titre = "Loyers et trajets des cent communes du Luxembourg", desc = "Loyer annoncé, prix au m² et temps de transport public jusqu'à la capitale et au Kirchberg, pour les cent communes du Luxembourg, dans un tableau à trier.";
   return { fichier: "communes/loyers-et-trajets.html", corps: h, rendre: function (date) {
     return tete({ titre: titre, desc: desc, url: url, type: "article", langues: versionsOutil("communes"), ld: graphe(titre, desc, url, date, [["Accueil", ""], ["Communes", "communes/"], ["Loyers et trajets", "communes/loyers-et-trajets.html"]]) }) + h + PIED;
@@ -483,10 +545,10 @@ function famillesTrad(l, ici) {
       var o = c.indexOf("outil:") === 0 && O[c.slice(6)], f = o ? { fichier: o.fichier, titre: c === "outil:questions" ? o.court : o.h1 } : T[c];
       if (!f) return "";
       var la = ici === l + "/" + f.fichier + ".html"; if (la) dedans = true;
-      return '<a href="' + f.fichier + '.html"' + (la ? ' aria-current="page"' : "") + ">" + esc(f.titre) + "</a>";
+      return '<a href="' + f.fichier + '.html"' + (la ? ' aria-current="page"' : "") + ">" + ICONES.icone(o ? ICONES.OUTILS[c.slice(6)] : ICONES.FICHES[c], "../").replace(/^/, '<span class="ico-c">') + "</span><b>" + esc(f.titre) + "</b></a>";
     }).join("");
     if (!LG[l].familles[i]) throw new Error(l + " : famille du menu sans nom, " + m[0]);
-    return '<details class="en-f"><summary' + (dedans ? ' class="actif"' : "") + ">" + esc(LG[l].familles[i]) + '<span class="chev" aria-hidden="true"></span></summary><div>' + liens + "</div></details>";
+    return '<details class="en-f th-' + m[0] + '"><summary' + (dedans ? ' class="actif"' : "") + ">" + esc(LG[l].familles[i]) + '<span class="chev" aria-hidden="true"></span></summary><div class="menu"><div class="mn-vue" aria-hidden="true"><img src="../assets/menu/' + (m[0] === "aide" ? "informer" : m[0]) + '.jpg" alt="" loading="lazy" width="560" height="315"><span>' + esc(LG[l].familles[i]) + "</span><em>" + esc(LG[l].dits[i]) + '</em></div><div class="mn-items">' + liens + "</div></div></details>";
   }).join("") + "</div>";
 }
 function enteteTrad(l, langues) {
@@ -499,9 +561,10 @@ function enteteTrad(l, langues) {
   '<script>try{var t=localStorage.getItem("luxguide.theme.v1");if(t==="clair"||t==="sombre")document.documentElement.setAttribute("data-theme",t==="clair"?"light":"dark")}catch(e){}' +
   "</script>\n<script src=\"../app/menu.js?v=1\" defer></script>\n\n";
 }
+// Les langues ne sont proposées qu'une fois, par le bouton de l'en-tête : on ne change pas de
+// langue à chaque page. Ne pas remettre de rangée de langues dans le fil ni dans le pied.
 function piedTrad(l) {
   return '\n<footer class="fp-pied"><p>' + LG[l].pied + '</p>\n<p><a href="./">' + LG[l].piedToutes + '</a> <a href="' + OUTILS_LANGUES[l].questions.fichier + '.html">' + OUTILS_LANGUES[l].questions.court + "</a> " +
-    Object.keys(SOMMAIRES).filter(function (x) { return x !== l; }).map(function (x) { return '<a href="../' + SOMMAIRES[x] + '" lang="' + x + '" hreflang="' + x + '">' + drapeau(x) + LG.NOMS[x] + "</a>"; }).join(" ") +
     ' <a href="#" data-cookies>Cookies</a></p></footer>\n</body>\n</html>\n';
 }
 function lue(t, l) {
@@ -520,9 +583,9 @@ var OUTILS_TRAD = ["../salaire-net/", "../communes/loyers-et-trajets.html", "../
 function outilsDe(l) {
   var O = OUTILS_LANGUES[l], x = OUTILS_TRAD.map(function (u, i) {
     var n = LG[l].liens[i], o = [O.salaire, O.communes][i];
-    return { u: o ? o.fichier + ".html" : u, la: o ? "" : ' hreflang="fr"', t: n[0] + (o ? "" : " (" + LG[l].source.fr + ")"), d: n[1] };
+    return { quoi: ["salaire", "communes"][i] || (/immat/.test(u) ? "voiture" : /pr[eé]voy/.test(u) ? "epargne" : "carte"), u: o ? o.fichier + ".html" : u, la: o ? "" : ' hreflang="fr"', t: n[0] + (o ? "" : " (" + LG[l].source.fr + ")"), d: n[1] };
   });
-  return x.slice(0, 2).concat(["lettres", "echeances", "loyer", "frontaliers", "epargne", "vie", "acte"].map(function (q) { return { u: O[q].fichier + ".html", la: "", t: O[q].h1, d: O[q].court }; }), x.slice(2));
+  return x.slice(0, 2).concat(["lettres", "echeances", "loyer", "frontaliers", "epargne", "vie", "acte", "plan"].map(function (q) { return { quoi: q, u: O[q].fichier + ".html", la: "", t: O[q].h1, d: O[q].court }; }), x.slice(2));
 }
 // À côté d'une fiche, les noms suffisent : les descriptions sont sur le sommaire.
 function outilsTrad(l) { return "<h2>" + LG[l].outils + "</h2>" + outilsDe(l).map(function (o) { return '<a href="' + o.u + '"' + o.la + ">" + o.t + "</a>"; }).join("\n"); }
@@ -531,13 +594,13 @@ function eurL(l, n) { var s = String(Math.round(n)).replace(/\B(?=(\d{3})+$)/g, 
 function pageOutil(l, quoi, titre, desc, corps, css) {
   var fich = l + "/" + OUTILS_LANGUES[l][quoi].fichier + ".html", url = SITE + fich;
   return { fichier: fich, corps: corps, rendre: function (date) {
-    return tete({ la: l, titre: titre, desc: desc, url: url, type: "article", css: css, langues: versionsOutil(quoi), ld: { "@context": "https://schema.org", "@graph": [
+    return tete({ la: l, sujet: quoi, titre: titre, desc: desc, url: url, type: "article", css: css, tableau: quoi === "vie", langues: versionsOutil(quoi), ld: { "@context": "https://schema.org", "@graph": [
       { "@type": "Article", headline: titre, description: desc, inLanguage: l, url: url, dateModified: date, publisher: { "@type": "Organization", name: "Vivre au Luxembourg", url: SITE } },
       fil([[LG[l].index.ariane, l + "/"], [OUTILS_LANGUES[l][quoi].h1, fich]])] } }) + corps + piedTrad(l);
   } };
 }
 function debutOutil(l, h1, fr) {
-  return '<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="' + LG[l].fil + '"><a href="./">' + LG[l].toutes + '</a><a class="fp-langue" lang="fr" hreflang="fr" href="' + fr + '">' + drapeau("fr") + "Lire en français</a></nav>\n<h1>" + esc(h1) + "</h1>\n";
+  return '<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="' + LG[l].fil + '"><a href="./">' + LG[l].toutes + "</a></nav>\n<h1>" + esc(h1) + "</h1>\n";
 }
 function salaireTrad(l) {
   var S = w.SIM, X = OUTILS_LANGUES[l].salaire, L = LG[l], annees = S.annees().slice().reverse(), an = annees[0], h = [], CL = ["classe1", "classe1a", "classe2"];
@@ -545,7 +608,7 @@ function salaireTrad(l) {
   function e(n) { return eurL(l, n); }
   var tables = annees.map(function (a) {
     S.choisirAnnee(a);
-    return table({ titre: X.tableau(a), colonnes: [X.colonne].concat(X.classes), lignes: BRUTS.map(function (b) { return [e(b)].concat(CL.map(function (c) { return e(calc(b, c).netMensuel); })); }) }).replace("<h3>", "<h2>").replace("</h3>", "</h2>");
+    return table({ titre: X.tableau(a), colonnes: [X.colonne].concat(X.classes), lignes: BRUTS.map(function (b) { return [e(b)].concat(CL.map(function (c) { var n = calc(b, c).netMensuel; return { h: e(n) + part(n, b, l) }; })); }) }).replace("<h3>", "<h2>").replace("</h3>", "</h2>");
   });
   S.choisirAnnee(an);
   var x = calc(5000, "classe1"), net5 = e(x.netMensuel), reserve = S.nonPublie();
@@ -555,7 +618,7 @@ function salaireTrad(l) {
   h.push('<form id="net-form" class="fp-net" data-an="' + an + '" hidden><label>' + X.brut + '<input name="brut" type="number" inputmode="numeric" min="0" step="50" value="5000"></label><label>' + X.classe + '<select name="classe">' +
     X.classes.map(function (c, i) { return '<option value="' + CL[i] + '">' + c + "</option>"; }).join("") + "</select></label><label>" + X.mois + '<select name="mois"><option>12</option><option>13</option><option>14</option></select></label></form>\n');
   var montants = ["", "- ", "- ", "- ", "+ ", ""], vals = [5000, x.cotisations / 12, x.dependance / 12, x.impotTotal / 12, x.credits / 12, x.netMensuel];
-  h.push('<div class="table-wrap" id="net-detail" aria-live="polite"><table><thead><tr><th>' + X.par + '</th><th class="num">€</th></tr></thead><tbody>\n' + X.lignes.map(function (t, i) { return "<tr" + (i === 5 ? ' class="total"' : "") + "><td>" + esc(t) + '</td><td class="num">' + montants[i] + e(vals[i]) + "</td></tr>"; }).join("\n") + "\n</tbody></table></div>\n");
+  h.push(barreNet(x, l) + '<div class="table-wrap tient" id="net-detail" aria-live="polite"><table><thead><tr><th>' + X.par + '</th><th class="num">€</th></tr></thead><tbody>\n' + X.lignes.map(function (t, i) { return "<tr" + (i === 5 ? ' class="total"' : "") + "><td>" + esc(t) + '</td><td class="num">' + montants[i] + e(vals[i]) + "</td></tr>"; }).join("\n") + "\n</tbody></table></div>\n");
   h.push('<p class="hint">' + X.arrondi + '</p>\n<p><a href="' + TRAD[l].impots_classes.fichier + '.html"><b>' + X.classeAide + "</b></a></p>\n");
   h.push(tables[0] + '<p class="hint">' + X.deux + "</p>\n" + tables.slice(1).join(""));
   h.push("<h2>" + X.suppose + "</h2>\n<ul>" + X.hypotheses.map(function (t) { return "<li>" + t + "</li>"; }).join("") + "</ul>\n<p>" + X.estimation + (reserve ? " " + X.nonPublie : "") + "</p>\n");
@@ -564,7 +627,7 @@ function salaireTrad(l) {
   h.push('</article>\n<aside class="detail-cote">\n<div class="bloc"><h2>' + L.sources + "</h2>" + src.map(function (s, i) {
     return lien(s.u, (X.sources ? X.sources[i] : s.t.replace(/ \([^()]*lue? le [^)]*\)$/, "")) + " (" + [L.source.fr, lue(s.t, l)].filter(Boolean).join(", ") + ")").replace("<a ", '<a hreflang="fr" '); }).join("\n") + "</div>\n");
   h.push('<div class="bloc"><h2>' + L.suite + "</h2>" + ["impots_classes", "deductions", "conseil_fiscal", "contrat_travail"].filter(function (id) { return TRAD[l][id]; }).map(function (id) { return '<a href="' + TRAD[l][id].fichier + '.html">' + esc(TRAD[l][id].titre) + "</a>"; }).join("\n") + "</div>\n</aside>\n</div>\n</main>\n");
-  h.push('<script src="../' + v("app/bareme.js") + '"></script>\n<script src="../' + v("app/simulateur.js") + '"></script>\n<script src="../app/net.js?v=1"></script>\n');
+  h.push('<script src="../' + v("app/bareme.js") + '"></script>\n<script src="../' + v("app/simulateur.js") + '"></script>\n<script src="../app/net.js?v=2"></script>\n');
   return pageOutil(l, "salaire", X.titre(an), X.desc(an, net5), h.join(""));
 }
 function communesTrad(l) {
@@ -572,16 +635,15 @@ function communesTrad(l) {
   var s = w.TRAJET.source(), m = s.match(/(gtfs-[\d-]+\.zip).*?(\d\d)\/(\d\d)\/(\d{4})/);
   if (!m) throw new Error("Source des trajets illisible : " + s);
   var h = debutOutil(l, X.h1, "../communes/loyers-et-trajets.html") + '<p class="lead">' + X.chapo + "</p>\n" +
-    // Sans script, les filtres ne serviraient à rien : app/filtre.js les montre.
-    '<form id="com-filtre" class="fp-net" data-n="' + X.filtre.n + '" data-sans="' + X.filtre.sans + '" hidden aria-label="' + esc(X.filtre.titre) + '"><label>' + X.filtre.loyer + '<input name="loyer" type="number" inputmode="numeric" min="0" step="50" placeholder="1500"></label><label>' + X.filtre.vers + '<select name="vers"><option value="2">' + X.filtre.lieux[0] + '</option><option value="5">' + X.filtre.lieux[1] + '</option></select></label><label>' + X.filtre.min + '<select name="min"><option value="0">' + X.filtre.tous + "</option>" + [20, 30, 45, 60, 90].map(function (n) { return '<option value="' + n + '">' + n + " min</option>"; }).join("") + '</select></label></form>\n<p id="com-dit" class="hint" role="status"></p>\n' +
-    '<div class="table-wrap fp-large" tabindex="0" role="region" aria-label="' + X.region + '"><table id="tab-communes"><thead><tr>' + "<th>" + X.cols[0] + "</th>" + ORDRE_COMMUNES.map(function (i) { return '<th class="num">' + X.cols[i + 1] + "</th>"; }).join("") + "</tr></thead><tbody>\n" +
+    filtreCommunes(X.filtre, l) +
+    '<div class="table-wrap fp-large" tabindex="0" role="region" aria-label="' + X.region + '"><table id="tab-communes" data-epingler="' + EPINGLER[l] + '"><thead><tr>' + "<th>" + X.cols[0] + "</th>" + ORDRE_COMMUNES.map(function (i) { return '<th class="num">' + X.cols[i + 1] + "</th>"; }).join("") + "</tr></thead><tbody>\n" +
     rangs.map(function (x) { return '<tr><th scope="row"><a href="../communes/' + fichierCommune(x.nom) + '" hreflang="fr">' + esc(x.nom) + "</a></th>" + ORDRE_COMMUNES.map(function (i) {
       var n = x.v[i];
       if (i === 3 && x.sur) return '<td class="num" data-v="0">' + X.place + "</td>";
       return n == null ? '<td class="num vide">' + X.non[i < 3 ? 0 : 1] + "</td>" : '<td class="num" data-v="' + n + '">' + (i < 3 ? eurL(l, n) : w.TRAJET.duree(n)) + "</td>";
     }).join("") + "</tr>"; }).join("\n") +
     "\n</tbody></table></div>\n<h2>" + X.lire + "</h2>\n<ul>" + X.notes(publies).map(function (t) { return "<li>" + t + "</li>"; }).join("") + '</ul>\n<p class="hint">' + X.source(m[1], LG[l].date(+m[2], LG[l].mois[+m[3] - 1], m[4])) + "</p>\n" +
-    '<p><a href="' + lieu.fichier + '.html"><b>' + esc(lieu.titre) + "</b></a></p>\n</main>\n" + '<script src="../communes/tri.js?v=2"></script>\n' + '<script src="../app/filtre.js?v=1"></script>\n';
+    '<p><a href="' + lieu.fichier + '.html"><b>' + esc(lieu.titre) + "</b></a></p>\n</main>\n" + '<script src="../communes/tri.js?v=3"></script>\n' + '<script src="../app/filtre.js?v=2"></script>\n';
   return pageOutil(l, "communes", X.titre, X.desc, h);
 }
 // Les questions des fiches traduites. En tête, la première traduite de chaque thème des forums.
@@ -622,9 +684,19 @@ function ficheTrad(l, id) {
     faq = t.faq.map(function (x) { return [x[1], x[2]]; });
   }
   var fich = l + "/" + t.fichier + ".html", url = SITE + fich, h = [];
-  h.push('<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="' + L.fil + '"><a href="./">' + L.toutes + '</a> <span aria-hidden="true">/</span> <span>' + esc(t.theme) + '</span><a class="fp-langue" lang="fr" hreflang="fr" href="../fiches/' + page(f) + '">' + drapeau("fr") + 'Lire en français</a></nav>\n');
+  h.push('<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="' + L.fil + '"><a href="./">' + L.toutes + '</a> <span aria-hidden="true">/</span> <span>' + esc(t.theme) + '</span></nav>\n');
   h.push("<h1>" + esc(t.titre) + '</h1>\n<div class="detail-corps">\n<article class="detail-texte">\n<p class="chapo">' + esc(t.resume) + "</p>\n" + raccourcis(faq.length, L.questions[1], L.cle, L.sources));
-  t.corps.forEach(function (p) { h.push(p.h ? "<h2>" + esc(p.h) + "</h2>\n" : p.l ? "<ul>" + p.l.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("\n") + "</ul>\n" : "<p>" + (id === "violences" ? appels(p) : esc(p)) + "</p>\n"); });
+  var clair = LISIBLE.lisible(id, l, function (x) { return T[x] && T[x].fichier + ".html"; });
+  h.push(corpsFiche(id, l, t.corps, function (p) { return p.l ? "<ul>" + p.l.map(function (x) { return "<li>" + clair(esc(x)) + "</li>"; }).join("\n") + "</ul>\n" : "<p>" + (id === "violences" ? appels(p) : clair(esc(p))) + "</p>\n"; }));
+  // Les tableaux d'une fiche : mêmes chiffres que le français, sinon la page ne s'écrit pas.
+  if ((t.tableaux || []).length !== (f.tableaux || []).length) throw new Error("Traduction incomplète, tableaux : " + ou);
+  (t.tableaux || []).forEach(function (x, i) {
+    var v = f.tableaux[i];
+    if (x.lignes.length !== v.lignes.length) throw new Error("Traduction incomplète, tableaux : " + ou);
+    x.lignes.forEach(function (r, j) { memesNombres(ou + " « " + r[0] + " »", v.lignes[j], r); });
+    h.push(table(x));
+  });
+  h.push(autour(id, l));
   h.push('<h2 id="questions">' + L.questions[faq.length > 1 ? 1 : 0] + "</h2>\n" + questionsPage(faq, id));
   h.push('</article>\n<aside class="detail-cote">\n<div class="bloc cle" id="essentiel"><h2>' + L.cle + "</h2><ul>" + t.aRetenir.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul></div>\n");
   // Le nom d'une source reste en français hors anglais : c'est celui de la page qu'on va lire.
@@ -634,12 +706,10 @@ function ficheTrad(l, id) {
   }), L.autresSources) + "</div>\n");
   var lt = w.LETTRES.liste.filter(function (x) { return x.fiche[0] === id; }), XL = LETTRES_LANGUES[l];
   if (lt.length) h.push('<div class="bloc"><h2>' + XL.ui.h1 + "</h2>" + lt.map(function (x) { return '<a href="' + XL.ui.fichier + ".html#" + x.id + '">' + esc(XL.l[x.id].t) + "</a>"; }).join("\n") + "</div>\n");
-  h.push('<div class="bloc">' + outilsTrad(l) + '</div>\n<div class="bloc"><h2>' + L.suite + "</h2>");
-  var ids = Object.keys(T), k = ids.indexOf(id);
-  h.push(ids.slice(k + 1).concat(ids.slice(0, k)).slice(0, 4).map(function (x) { return '<a href="' + T[x].fichier + '.html">' + esc(T[x].titre) + "</a>"; }).join("\n") + "</div>\n</aside>\n</div>\n</main>\n");
+  h.push('<div class="bloc">' + outilsTrad(l) + "</div>\n</aside>\n</div>\n</main>\n");
   var corps = h.join("");
   return { fichier: fich, corps: corps, rendre: function (date) {
-    return tete({ la: l, titre: t.seo, desc: t.resume, url: url, type: "article", langues: versions(id), ld: { "@context": "https://schema.org", "@graph": [
+    return tete({ la: l, sujet: id, tableau: !!TABLEAUX[id], titre: t.seo, desc: t.resume, url: url, type: "article", langues: versions(id), ld: { "@context": "https://schema.org", "@graph": [
       { "@type": "Article", headline: t.seo, description: t.resume, inLanguage: l, url: url, dateModified: date, citation: f.sources.map(function (s) { return s.u; }), publisher: { "@type": "Organization", name: "Vivre au Luxembourg", url: SITE } },
       fil([[L.index.ariane, l + "/"], [t.titre, fich]])] } }) + corps + piedTrad(l);
   } };
@@ -655,7 +725,9 @@ function carteTrad(l) {
   var X = ACCUEIL[l].carte, j = CARTE.sources.trajet.match(/(\d\d)\/(\d\d)\/(\d{4})/), M = {}, a = CARTE.sources.loyer.match(/\d{4}-\d{2}/);
   if (!j || !a) throw new Error("app/carte_accueil.js : date des horaires ou année des loyers introuvable");
   Object.keys(X).forEach(function (k) { if (typeof X[k] === "string") M[k] = X[k]; });
-  M.source = X.source(LG[l].date(+j[1], LG[l].mois[j[2] - 1], j[3])); M.note = X.note(a[0]);
+  M.source = X.source(LG[l].date(+j[1], LG[l].mois[j[2] - 1], j[3])); 
+  M.m = {}; Object.keys(X.m).forEach(function (id) { M.m[id] = [X.m[id][0], X.m[id][1], (X.m[id][2] || M.source).replace("#", a[0])]; });
+  ["source", "note", "titre", "vers", "loyer", "mois"].forEach(function (k) { delete M[k]; });
   M.base = "../"; M.sep = l === "en" ? "," : l === "pt" ? "\u00a0" : "."; M.avant = l === "en"; delete M.table;
   return '<div class="acc-carte"><figure class="carte-acc" id="carte-accueil"></figure><p class="acc-portes"><a href="' + OUTILS_LANGUES[l].communes.fichier + '.html">' + X.table + "</a></p></div>\n<script>window.CARTE_MOTS=" + JSON.stringify(M).replace(/</g, "\\u003c") + '</script>\n<script src="../' + v("app/carte_accueil.js") + '" defer></script>\n<script src="../' + v("app/accueil.js") + '" defer></script>\n';
 }
@@ -667,7 +739,7 @@ function situationsTrad(l) {
       var o = c.indexOf("outil:") === 0 && O[c.slice(6)], f = o ? { fichier: o.fichier, titre: o.h1 } : T[c];
       return f ? '<li><a href="' + f.fichier + '.html">' + esc(f.titre) + "</a></li>" : "";
     }).join("") + "</ul></div>";
-  }).join("\n") + "</div></section>\n";
+  }).join("\n") + '</div><p class="acc-portes acc-plan"><a href="' + O.plan.fichier + '.html">' + esc(O.plan.court) + "</a></p></section>\n";
 }
 function nouvellesTrad(l) {
   var X = ACCUEIL[l].nouvelles, L = LG[l], T = TRAD[l];
@@ -689,15 +761,15 @@ function sommaireTrad(l) {
     "</div>\n" + carteTrad(l) + "</div>\n" + situationsTrad(l) + nouvellesTrad(l) +
     // Les outils d'abord : ce sont eux qui donnent une réponse à soi.
     '<section id="t0"><h2>' + I.outils + '</h2>\n<p class="lead">' + I.outilsChapo + '</p>\n<ul class="fp-liste">\n' +
-    outilsDe(l).map(function (o) { return '<li><a href="' + o.u + '"' + o.la + ">" + o.t + "</a><p>" + o.d + ".</p></li>"; }).join("\n") + "\n</ul></section>\n" +
+    outilsDe(l).map(function (o) { return '<li class="th-argent"><span class="ico-c">' + ICONES.icone(ICONES.OUTILS[o.quoi], "../") + '</span><a href="' + o.u + '"' + o.la + ">" + o.t + "</a><p>" + o.d + ".</p></li>"; }).join("\n") + "\n</ul></section>\n" +
     // Repliés sur un téléphone, où la liste entière faisait quinze écrans ; ouverts dès qu'il y a la
     // place. Le petit script est écrit juste après la liste : rien ne bouge à l'affichage.
     themes.map(function (th, i) { var d = ids.filter(function (id) { return T[id].theme === th; }); return '<details class="fp-q fp-theme" id="t' + (i + 1) + '"><summary><h2>' + esc(th) + " <small>" + d.length + '</small></h2></summary>\n<ul class="fp-liste">\n' + d.map(function (id) {
-      return '<li><a href="' + T[id].fichier + '.html">' + esc(T[id].titre) + "</a><p>" + esc(T[id].resume) + "</p></li>"; }).join("\n") + "\n</ul></details>\n"; }).join("") +
+      return '<li class="' + COULEUR[KB.fiches.filter(function (f) { return f.id === id; })[0].cat] + '"><span class="ico-c">' + ICONES.icone(ICONES.FICHES[id], "../") + '</span><a href="' + T[id].fichier + '.html">' + esc(T[id].titre) + "</a><p>" + esc(T[id].resume) + "</p></li>"; }).join("\n") + "\n</ul></details>\n"; }).join("") +
     '<script>(function(){var t=[].slice.call(document.querySelectorAll(".fp-theme"));if(innerWidth>700)t.forEach(function(d){d.open=true});function v(){var d=document.getElementById(location.hash.slice(1));if(d&&t.indexOf(d)>=0){d.open=true;d.scrollIntoView()}}v();addEventListener("hashchange",v);[].forEach.call(document.querySelectorAll(".fp-themes a"),function(a){a.addEventListener("click",function(){var h=(a.getAttribute("href")||"").split("#")[1],d=h&&document.getElementById(h);if(d&&t.indexOf(d)>=0)d.open=true})})})()</script>\n' +
     "</main>\n" + '<script src="../' + v("app/langues.js") + '" defer></script>\n';
   return { fichier: l + "/index.html", corps: h, rendre: function () {
-    return tete({ la: l, titre: I.titre(ids.length), desc: I.desc(ids.length), url: SITE + l + "/", type: "website", css: "../app/accueil.css?v=10", langues: SOMMAIRES, ld: { "@context": "https://schema.org", "@graph": [fil([[I.ariane, l + "/"]])] } }) + h + piedTrad(l);
+    return tete({ la: l, titre: I.titre(ids.length), desc: I.desc(ids.length), url: SITE + l + "/", type: "website", css: "../app/accueil.css?v=11", langues: SOMMAIRES, ld: { "@context": "https://schema.org", "@graph": [fil([[I.ariane, l + "/"]])] } }) + h + piedTrad(l);
   } };
 }
 
@@ -736,23 +808,31 @@ function guideTrad(l) {
 LANGUES.forEach(function (l) { if (lire("app/mesure.js").indexOf(TRAD[l].violences.fichier) < 0) throw new Error(l + "/violences : ajouter « " + TRAD[l].violences.fichier + " » à la liste de app/mesure.js."); });
 
 // ---------- Les lettres ----------
+// Une icône par lettre, dans la couleur de sa famille : on la reconnaît avant de lire.
+var LETTRES_ICONES = { "resilier-abonnement": "calendrier", "conge-bail": "cle", "depart-accord": "contrat", "quitter-colocation": "carton", garantie: "euro", "hausse-loyer": "hausse", "contester-loyer": "balance", "salaire-impaye": "portefeuille",
+  demission: "sortie", "motifs-licenciement": "question", "certificat-travail": "dossier", "conge-parental": "bebe", "contester-facture": "eclair", "resilier-assurance": "parapluie" };
+function choixLettre(x, t, c) {
+  var th = { Logement: "logement", Travail: "travail", Quotidien: "vivre" }[x.groupe];
+  if (!LETTRES_ICONES[x.id]) throw new Error("Lettre sans icône : " + x.id);
+  return '<li><a class="th-' + th + '" href="#' + x.id + '"><span class="ico-c">' + ICONES.icone(LETTRES_ICONES[x.id], "../") + "</span><b>" + esc(t) + "</b><span>" + esc(c) + "</span></a></li>";
+}
 // Les modèles à trous, écrits dans la page ; app/lettres.js y pose les formulaires.
 function pageLettres() {
   var L = w.LETTRES, titre = "Lettres prêtes à envoyer", h = [];
   var desc = L.liste.length + " modèles de lettres pour le Luxembourg : congé du bail, garantie locative, loyer, démission, congé parental, facture. Le délai est calculé, la source est citée.";
   h.push('<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> Lettres</nav>\n<h1>' + titre + '</h1>\n<p class="chapo">Choisissez la situation, remplissez quelques champs : la lettre s\'écrit, avec la date limite pour l\'envoyer.</p>\n<nav class="lt-choix" aria-label="Choisir une lettre">');
   ["Logement", "Travail", "Quotidien"].forEach(function (g) {
-    h.push("<div><h2>" + g + "</h2><ul>" + L.liste.filter(function (l) { return l.groupe === g; }).map(function (l) { return '<li><a href="#' + l.id + '"><b>' + esc(l.titre) + "</b><span>" + esc(l.court) + "</span></a></li>"; }).join("") + "</ul></div>");
+    h.push("<div><h2>" + g + "</h2><ul>" + L.liste.filter(function (l) { return l.groupe === g; }).map(function (l) { return choixLettre(l, l.titre, l.court); }).join("") + "</ul></div>");
   });
   h.push('</nav>\n<div id="lettres">');
   L.liste.forEach(function (l) {
     h.push('<section class="lt" id="' + l.id + '"><h2 tabindex="-1">' + esc(l.titre) + "</h2><p>" + esc(l.quand) + '</p>\n<div class="lt-grille"><div class="lt-form"></div>\n<article class="lt-papier" aria-label="La lettre">' + L.papier(l, {}) + '</article>\n<div class="lt-regles"><h3>À savoir</h3><ul>' +
       l.regles.map(function (r) { return "<li>" + esc(r) + "</li>"; }).join("") + "</ul><h3>Comment l'envoyer</h3><p>" + esc(l.envoi) + '</p><p class="lt-sources">' + l.sources.map(function (s) { return lien(s.u, s.t); }).join("\n") + '<a href="../fiches/' + l.fiche[0].replace(/_/g, "-") + '.html">La fiche : ' + esc(l.fiche[1]) + "</a></p></div></div></section>\n");
   });
-  h.push('</div>\n<p class="hint" style="margin-top:34px">Ce sont des modèles, pas un conseil juridique. En cas de litige, relisez votre contrat et demandez conseil avant d\'envoyer.</p>\n</main>\n<script src="../app/lettres.js?v=4"></script>\n');
+  h.push('</div>\n<p class="hint" style="margin-top:34px">Ce sont des modèles, pas un conseil juridique. En cas de litige, relisez votre contrat et demandez conseil avant d\'envoyer.</p>\n</main>\n<script src="../app/lettres.js?v=5"></script>\n');
   var corps = h.join("");
   return { fichier: "lettres/index.html", corps: corps, rendre: function () {
-    return tete({ titre: "Lettres types au Luxembourg : bail, garantie, démission", desc: desc, url: SITE + "lettres/", type: "website", css: "lettres.css?v=1", langues: versionsOutil("lettres"), ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Lettres", "lettres/"]])] } }) + corps + PIED;
+    return tete({ titre: "Lettres types au Luxembourg : bail, garantie, démission", desc: desc, url: SITE + "lettres/", type: "website", css: "lettres.css?v=2", langues: versionsOutil("lettres"), ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Lettres", "lettres/"]])] } }) + corps + PIED;
   } };
 }
 
@@ -763,7 +843,7 @@ function lettresTrad(l) {
   if (RELUES.lettres !== empreinteLettres()) perimees.push(l + "/lettres (puis --relu-lettres)");
   h.push(debutOutil(l, U.h1, "../lettres/") + '<p class="chapo">' + U.chapo + '</p>\n<nav class="lt-choix" aria-label="' + esc(U.choisir) + '">');
   G.forEach(function (g, i) {
-    h.push("<div><h2>" + U.groupes[i] + "</h2><ul>" + L.liste.filter(function (x) { return x.groupe === g; }).map(function (x) { return '<li><a href="#' + x.id + '"><b>' + esc(X.l[x.id].t) + "</b><span>" + esc(X.l[x.id].c) + "</span></a></li>"; }).join("") + "</ul></div>");
+    h.push("<div><h2>" + U.groupes[i] + "</h2><ul>" + L.liste.filter(function (x) { return x.groupe === g; }).map(function (x) { return choixLettre(x, X.l[x.id].t, X.l[x.id].c); }).join("") + "</ul></div>");
   });
   h.push('</nav>\n<div id="lettres">');
   L.liste.forEach(function (x) {
@@ -779,8 +859,8 @@ function lettresTrad(l) {
   var mots = { ui: {}, l: {} };
   ["qui", "nom", "adresse", "ville", "dest", "destAdresse", "copier", "imprimer", "word", "garde", "copiee", "telecharge", "echec", "reste", "logement", "envoi"].forEach(function (k) { mots.ui[k] = U[k]; });
   L.liste.forEach(function (x) { var t = X.l[x.id]; mots.l[x.id] = { a: t.a, ch: t.ch, dl: t.dl }; });
-  h.push('</div>\n<p class="hint" style="margin-top:34px">' + U.avis + '</p>\n</main>\n<script type="application/json" id="lettres-l">' + JSON.stringify(mots).replace(/</g, "\\u003c") + '</script>\n<script src="../app/lettres.js?v=4"></script>\n');
-  return pageOutil(l, "lettres", U.titre, U.desc, h.join(""), "../lettres/lettres.css?v=1");
+  h.push('</div>\n<p class="hint" style="margin-top:34px">' + U.avis + '</p>\n</main>\n<script type="application/json" id="lettres-l">' + JSON.stringify(mots).replace(/</g, "\\u003c") + '</script>\n<script src="../app/lettres.js?v=5"></script>\n');
+  return pageOutil(l, "lettres", U.titre, U.desc, h.join(""), "../lettres/lettres.css?v=2");
 }
 
 // ---------- Ce qui change ----------
@@ -832,11 +912,12 @@ function blocAccueil() {
 
 // ---------- Mes échéances ----------
 // Le catalogue vit dans app/echeances.js. Sans script, la page donne tous les délais.
+var VERSEMENTS = require("./versements.js");
 function pageEcheances() {
   var E = w.ECHEANCES, titre = "Mes échéances", h = [];
   var desc = "Arrivée, bail, naissance, permis, voiture, emploi : donnez vos dates, la page calcule les délais à ne pas manquer au Luxembourg et les met dans votre agenda.";
-  h.push('<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> Mes échéances</nav>\n<h1>' + titre + '</h1>\n<p class="chapo">Donnez les dates qui vous concernent : la page calcule ce qu\'il faut faire, et jusqu\'à quand.</p>\n' +
-    '<div id="ec" hidden><form aria-label="Vos dates"></form><div class="ec-barre" role="status" hidden><b></b><button type="button">Voir la liste</button></div><section class="ec-res" aria-label="Vos échéances"></section></div>\n<div class="ec-regles"><h2>Tous les délais</h2>');
+  h.push('<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> Mes échéances</nav>\n<h1>' + titre + '</h1>\n<p class="chapo">Donnez les dates qui vous concernent : la page calcule ce qu\'il faut faire, et jusqu\'à quand.</p>\n' + VERSEMENTS.saut("fr", esc) +
+    '<div id="ec" hidden><form aria-label="Vos dates"></form><div class="ec-barre" role="status" hidden><b></b><button type="button">Voir la liste</button></div><section class="ec-res" aria-label="Vos échéances"></section></div>\n' + VERSEMENTS.versements("fr", esc, function (id) { return "../fiches/" + page(ficheDe(id)); }) + '<div class="ec-regles"><h2>Tous les délais</h2>');
   E.evenements.concat([["", "Pour tous"]]).forEach(function (e) {
     h.push("<h3>" + esc(e[1]) + "</h3><ul>" + E.regles.filter(function (r) { return r.e === e[0]; }).map(function (r) {
       return "<li><b>" + esc(typeof r.t === "function" ? r.t(null) : r.t) + " :</b> " + esc(r.quand.charAt(0).toLowerCase() + r.quand.slice(1)) + ". " + lien(r.s[1], r.s[0]) + "</li>";
@@ -845,7 +926,7 @@ function pageEcheances() {
   h.push('<p class="hint">Pages lues le 27 décembre 2026. Les dates calculées sont une aide : en cas de doute, l\'administration fait foi.</p></div>\n</main>\n<script src="../app/echeances.js?v=4"></script>\n');
   var corps = h.join("");
   return { fichier: "echeances/index.html", corps: corps, rendre: function () {
-    return tete({ titre: "Mes échéances au Luxembourg : tous les délais à respecter", desc: desc, url: SITE + "echeances/", type: "website", css: "echeances.css?v=1", langues: versionsOutil("echeances"), ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Mes échéances", "echeances/"]])] } }) + corps + PIED;
+    return tete({ titre: "Mes échéances au Luxembourg : tous les délais à respecter", desc: desc, url: SITE + "echeances/", type: "website", css: "echeances.css?v=2", langues: versionsOutil("echeances"), ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Mes échéances", "echeances/"]])] } }) + corps + PIED;
   } };
 }
 
@@ -857,7 +938,7 @@ function echeancesTrad(l) {
     var m = X.ev[e[0]], o = e[2] || [];
     if (!m || m.length !== o.length + 1 || o.some(function (x, i) { return x[2] && m[i + 1].length !== x[2].length + 1; })) throw new Error(l + "/echeances : questions de " + e[0]);
   });
-  h.push(debutOutil(l, U.h1, "../echeances/") + '<p class="chapo">' + U.chapo + '</p>\n<div id="ec" hidden><form aria-label="' + esc(U.vos) + '"></form><div class="ec-barre" role="status" hidden><b></b><button type="button">' + U.voir + '</button></div><section class="ec-res" aria-label="' + esc(U.vosEch) + '"></section></div>\n<div class="ec-regles"><h2>' + U.tous + "</h2>");
+  h.push(debutOutil(l, U.h1, "../echeances/") + '<p class="chapo">' + U.chapo + '</p>\n' + VERSEMENTS.saut(l, esc) + '<div id="ec" hidden><form aria-label="' + esc(U.vos) + '"></form><div class="ec-barre" role="status" hidden><b></b><button type="button">' + U.voir + '</button></div><section class="ec-res" aria-label="' + esc(U.vosEch) + '"></section></div>\n' + VERSEMENTS.versements(l, esc, function (id) { return TRAD[l][id].fichier + ".html"; }) + '<div class="ec-regles"><h2>' + U.tous + "</h2>");
   E.evenements.map(function (e) { return e[0]; }).concat("").forEach(function (e) {
     h.push("<h3>" + esc(e ? X.ev[e][0] : U.pour) + "</h3><ul>" + E.regles.filter(function (r) { return r.e === e; }).map(function (r) {
       var m = X.r[r.id], f = TRAD[l][r.f[0]];
@@ -870,7 +951,7 @@ function echeancesTrad(l) {
   });
   Object.keys(U).forEach(function (k) { if (["fichier", "h1", "titre", "desc", "chapo", "court", "question", "mots", "tous", "pour", "avis", "vos", "vosEch", "voir"].indexOf(k) === -1) mots.ui[k] = U[k]; });
   h.push('<p class="hint">' + U.avis + '</p></div>\n</main>\n<script type="application/json" id="ec-l">' + JSON.stringify(mots).replace(/</g, "\\u003c") + '</script>\n<script src="../app/echeances.js?v=4"></script>\n');
-  return pageOutil(l, "echeances", U.titre, U.desc, h.join(""), "../echeances/echeances.css?v=1");
+  return pageOutil(l, "echeances", U.titre, U.desc, h.join(""), "../echeances/echeances.css?v=2");
 }
 
 // ---------- Le loyer maximal ----------
@@ -949,9 +1030,9 @@ function pageLois() {
     '<div class="lo-liste"><h2>' + n + " lois, " + total.toLocaleString("fr-FR") + " articles</h2>" + themes.map(function (t) {
       return "<h3>" + esc(t) + "</h3><ul>" + Object.keys(I).filter(function (k) { return I[k].theme === t; }).map(function (k) { return "<li>" + lien(I[k].lien, I[k].titre) + " <span>" + I[k].articles + " articles, version du " + jour(I[k].date) + "</span></li>"; }).join("") + "</ul>";
     }).join("") +
-    '<h3>À savoir</h3><p>Une loi se lit rarement seule : un règlement, une convention collective ou un juge peuvent la préciser. Pour un cas réel, demandez conseil. Ces textes ont une valeur d\'information : seul le Journal officiel fait foi. Le Code de la sécurité sociale et la loi sur l\'impôt n\'y sont pas encore.</p><p class="hint">Textes : ' + lien("https://data.public.lu/fr/datasets/legilux-journal-officiel-du-grand-duche-de-luxembourg-1/", "Legilux, Journal officiel du Grand-Duché de Luxembourg") + ", données ouvertes sous licence CC BY. Votre recherche se fait dans votre navigateur et n'est envoyée nulle part.</p></div>\n</main>\n<script src=\"../app/lois.js?v=1\"></script>\n";
+    '<h3>À savoir</h3><p>Une loi se lit rarement seule : un règlement, une convention collective ou un juge peuvent la préciser. Pour un cas réel, demandez conseil. Ces textes ont une valeur d\'information : seul le Journal officiel fait foi. Le Code de la sécurité sociale et la loi sur l\'impôt n\'y sont pas encore.</p><p class="hint">Textes : ' + lien("https://data.public.lu/fr/datasets/legilux-journal-officiel-du-grand-duche-de-luxembourg-1/", "Legilux, Journal officiel du Grand-Duché de Luxembourg") + ", données ouvertes sous licence CC BY. Votre recherche se fait dans votre navigateur et n'est envoyée nulle part.</p></div>\n</main>\n<script src=\"../app/lois.js?v=2\"></script>\n";
   return { fichier: "lois/index.html", corps: corps, rendre: function () {
-    return tete({ titre: "Chercher dans les lois du Luxembourg : bail, travail, séjour", desc: desc, url: SITE + "lois/", type: "website", css: "lois.css?v=5", ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Chercher dans les lois", "lois/"]])] } }) + corps + PIED;
+    return tete({ titre: "Chercher dans les lois du Luxembourg : bail, travail, séjour", desc: desc, url: SITE + "lois/", type: "website", css: "lois.css?v=6", ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Chercher dans les lois", "lois/"]])] } }) + corps + PIED;
   } };
 }
 
@@ -959,19 +1040,21 @@ function pageLois() {
 // Le contenu et ses sources sont dans _outils/comparaison.js.
 function pageComparaison() {
   var C = require("./comparaison.js"), PAYS = ["Luxembourg", "France", "Belgique"];
+  var DRAPEAUX = ['<path fill="#ea141d" d="M0 0h26v6H0z"/><path fill="#fff" d="M0 6h26v6H0z"/><path fill="#00a1de" d="M0 12h26v6H0z"/>', '<path fill="#000091" d="M0 0h9v18H0z"/><path fill="#fff" d="M9 0h8v18H9z"/><path fill="#e1000f" d="M17 0h9v18h-9z"/>', '<path fill="#1c1c1c" d="M0 0h9v18H0z"/><path fill="#fdda24" d="M9 0h8v18H9z"/><path fill="#ef3340" d="M17 0h9v18h-9z"/>'];
   var desc = "Durée du travail, congés, jours fériés, préavis, salaire minimum, garantie locative, nationalité : ce que dit la loi au Luxembourg, en France et en Belgique, avec les textes officiels.";
   var corps = '<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> <a href="./">Ce que dit la loi</a> <span aria-hidden="true">/</span> Comparer</nav>\n<h1>Luxembourg, France, Belgique : qui dit quoi ?</h1>\n<p class="chapo">La même question, trois lois. Pour qui vient de l\'autre côté de la frontière, ou hésite à la traverser.</p>\n' +
-    C.groupes.map(function (g) {
-      return '<section class="lc"><h2>' + g[0] + '</h2><div class="lc-tete" aria-hidden="true"><span></span><div>' + PAYS.map(function (p) { return "<span>" + p + "</span>"; }).join("") + "</div></div>" + g[1].map(function (l) {
-        return '<div class="lc-l"><h3>' + esc(l[0]) + "</h3><dl>" + PAYS.map(function (p, i) {
-          var c = l[i + 1];
-          return "<div" + (i ? "" : ' class="lu"') + "><dt>" + p + "</dt><dd>" + (c ? "<b>" + esc(c[0]) + "</b> <span>" + esc(c[1]) + "</span> " + (/^http/.test(c[2]) ? lien(c[2], "Source") : '<a href="' + (c[2][0] === "#" ? "./" : "") + c[2] + '">' + (c[2][0] === "#" ? "Lire l'article" : "Voir la fiche") + "</a>") : "<span>Pas encore vérifié.</span>" + (C.aLire[g[0]] ? " " + lien(C.aLire[g[0]][1], C.aLire[g[0]][0]) : "")) + "</dd></div>";
-        }).join("") + "</dl></div>";
-      }).join("") + "</section>";
+    C.groupes.map(function (g, k) {
+      return '<section class="lc"><h2>' + g[0] + "</h2>" + comparatif({ cle: "pays", comparer: "Comparer", cols: PAYS.map(function (p, i) { return { nom: p, pays: DRAPEAUX[i] }; }),
+        lignes: g[1].map(function (l) {
+          return { nom: esc(l[0]), cases: PAYS.map(function (p, i) {
+            var c = l[i + 1];
+            return { brut: true, rien: !c, h: (c ? '<b class="tc-v">' + esc(c[0]) + "</b> " + esc(c[1]) + "<br>" + (/^http/.test(c[2]) ? lien(c[2], "Source") : '<a href="' + (c[2][0] === "#" ? "./" : "") + c[2] + '">' + (c[2][0] === "#" ? "Lire l'article" : "Voir la fiche") + "</a>") : "Pas encore vérifié." + (C.aLire[g[0]] ? " " + lien(C.aLire[g[0]][1], C.aLire[g[0]][0]) : "")) };
+          }) };
+        }) }) + "</section>";
     }).join("\n") +
     '<div class="lo-liste"><h2>À lire avec prudence</h2><p>Ce tableau donne la règle générale. Une convention collective, un contrat ou une situation particulière peuvent la changer, souvent en mieux pour vous. En Belgique, le bail dépend de la région : ces textes restent à vérifier. Le lien mène à la page officielle.</p><p class="hint">Textes lus le ' + C.lu + ' sur Legilux, Service-Public.gouv.fr, le Code du travail numérique français et le SPF Emploi belge.</p><p><a href="conventions.html">Les conventions collectives, secteur par secteur</a><br><a href="./">Chercher dans les lois du Luxembourg</a><br><a href="../frontaliers/">Le guide des frontaliers</a></p></div>\n</main>\n';
   return { fichier: "lois/comparer.html", corps: corps, rendre: function () {
-    return tete({ titre: "Travail et logement : Luxembourg, France et Belgique comparés", desc: desc, url: SITE + "lois/comparer.html", type: "article", css: "lois.css?v=5", ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Ce que dit la loi", "lois/"], ["Comparer", "lois/comparer.html"]])] } }) + corps + PIED;
+    return tete({ titre: "Travail et logement : Luxembourg, France et Belgique comparés", desc: desc, url: SITE + "lois/comparer.html", type: "article", tableau: true, css: "lois.css?v=6", ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Ce que dit la loi", "lois/"], ["Comparer", "lois/comparer.html"]])] } }) + corps + PIED;
   } };
 }
 
@@ -1006,7 +1089,7 @@ function pageConventions() {
     '<h2>Les autres conventions trouvées</h2><p>Elles sont aussi au Journal officiel. Le texte complet est ancien ou éparpillé en plusieurs avenants : nous ne les avons pas résumées.</p><ul>' + C.autres.map(function (a) { return "<li>" + lien(a[2], a[0]) + " <span>" + esc(a[1]) + "</span></li>"; }).join("") + "</ul>" +
     '<h2>À lire avec prudence</h2><p>C\'est un résumé : les textes prévoient des conditions et des exceptions. Vérifiez avant de vous en servir.</p><p class="hint">Règlements et annexes lus le ' + C.lu + ' sur Legilux, Journal officiel du Grand-Duché de Luxembourg.</p><p><a href="../fiches/conges.html">Congés et jours fériés : la règle générale</a><br><a href="comparer.html">Comparer avec la France et la Belgique</a></p></div>\n</main>\n';
   return { fichier: "lois/conventions.html", corps: corps, rendre: function () {
-    return tete({ titre: "Conventions collectives au Luxembourg : congés et 13e mois", desc: desc, url: SITE + "lois/conventions.html", type: "article", css: "lois.css?v=5", ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Ce que dit la loi", "lois/"], ["Conventions collectives", "lois/conventions.html"]])] } }) + corps + PIED;
+    return tete({ titre: "Conventions collectives au Luxembourg : congés et 13e mois", desc: desc, url: SITE + "lois/conventions.html", type: "article", css: "lois.css?v=6", ld: { "@context": "https://schema.org", "@graph": [fil([["Accueil", ""], ["Ce que dit la loi", "lois/"], ["Conventions collectives", "lois/conventions.html"]])] } }) + corps + PIED;
   } };
 }
 
@@ -1015,16 +1098,31 @@ function pageConventions() {
 // _outils/assurance_vie_langues.js. Les montants ne se coupent pas en fin de ligne.
 function insecable(x) { return x.replace(/(\d) (?=\d{3}\b)/g, "$1\u00a0").replace(/ ([€%?:])/g, "\u00a0$1"); }
 // Les besoins, les quatre tableaux et les questions à poser. note : ce qui suit le nom d'un lien vers une page en français.
+// Le dessin de chaque question, dans l'ordre des colonnes de _outils/assurance_vie.js.
+var VIE_ICONES = { retraite: ["part", "valise", "piece", "depart"], epargne: ["part", "valise", "retour", "depart"], deces: ["famille", "plus", "retour"] };
+// Le tableau comparatif du site (app/tableau.css, app/tableau.js) : une colonne par chose comparée.
+// o.cols : { nom, sous, pays } ; o.lignes : { nom, ic, cases: [{ h, rien }] }, h déjà en HTML.
+function comparatif(o) {
+  return '<div class="tc-boite"><table class="tc" data-cle="' + o.cle + '" data-comparer="' + esc(o.comparer) + '"><colgroup><col class="tc-q">' + o.cols.map(function () { return "<col>"; }).join("") + "</colgroup><thead><tr><td>" + (o.coin || "") + "</td>" +
+    o.cols.map(function (c) { return '<th scope="col">' + (c.pays ? '<svg class="tc-pays" viewBox="0 0 26 18" aria-hidden="true">' + c.pays + "</svg>" : "") + "<b>" + c.nom + "</b>" + (c.sous || "") + "</th>"; }).join("") + "</tr></thead><tbody>\n" +
+    o.lignes.map(function (l) {
+      if (l.cases.length !== o.cols.length) throw new Error("Tableau " + o.cle + " : une case manque, " + l.nom);
+      return '<tr><th scope="row">' + (l.ic ? LISIBLE.icone(l.ic) : "") + l.nom + "</th>" + l.cases.map(function (c) { return "<td" + (c.rien ? ' class="tc-rien"' : "") + ">" + (c.brut ? c.h : LISIBLE.gras(c.h)) + "</td>"; }).join("") + "</tr>";
+    }).join("\n") + "</tbody></table></div>";
+}
 function texteVie(A, mots, calc, note) {
   var n = insecable, pages = A.pages.map(function (x) { return lien(x[1], x[0]); }).join(", ") + note;
   function p(x) { return "<p>" + n(x).replace("{calc}", calc).replace("{pages}", pages) + "</p>"; }
   return '<ul class="av-besoins">' + A.besoins.map(function (b) { return '<li><a href="' + b[2] + '"><b>' + b[0] + "</b><span>" + b[1] + "</span></a></li>"; }).join("") + "</ul>\n" +
-    A.sections.map(function (s) {
-      return '<section id="' + s.id + '"><h2>' + s.titre + "</h2>" + s.avant.map(p).join("") + '<table><thead><tr><th scope="col">' + (s.premier || mots.assureur) + "</th>" + s.cols.map(function (c) { return '<th scope="col">' + n(c) + "</th>"; }).join("") + "</tr></thead><tbody>" +
-        s.lignes.map(function (l) {
-          if (l[3].length !== s.cols.length) throw new Error("assurance-vie, " + s.id + " : une case manque pour " + l[0]);
-          return '<tr><th scope="row"><b>' + l[0] + "</b>" + (l[2] ? lien(l[2], l[1]) : "") + "</th>" + l[3].map(function (c, i) { return '<td data-col="' + esc(n(s.cols[i])) + '">' + n(c) + "</td>"; }).join("") + "</tr>";
-        }).join("") + "</tbody></table>" + (s.apres || []).map(p).join("") + "</section>";
+    A.sections.map(function (s, z) {
+      return '<section id="' + s.id + '"><h2>' + s.titre + "</h2>" + s.avant.map(p).join("") + comparatif({ cle: "vie-" + s.id, comparer: mots.comparer, coin: s.premier,
+        // Les âges sont des lignes de barème : ils restent en lignes. Les assureurs passent en colonnes.
+        cols: s.premier ? s.cols.map(function (c) { return { nom: n(c) }; }) : s.lignes.map(function (l) { return { nom: l[0], sous: l[2] ? lien(l[2], l[1]) : "" }; }),
+        lignes: s.premier ? s.lignes.map(function (l) { return { nom: l[0], cases: l[3].map(function (c) { return { h: n(c) }; }) }; }) :
+          s.cols.map(function (c, i) { return { nom: n(c), ic: VIE_ICONES[s.id][i], cases: s.lignes.map(function (l, k) {
+            if (l[3].length !== s.cols.length) throw new Error("assurance-vie, " + s.id + " : une case manque pour " + l[0]);
+            return { h: n(l[3][i]), rien: /^Non (publi|pr\u00e9cis)/.test(ASSURANCE_VIE.sections[z].lignes[k][3][i]) };
+          }) }; }) }) + (s.apres || []).map(p).join("") + "</section>";
     }).join("\n") +
     '\n<section id="demander"><h2>' + mots.demander + "</h2><ul>" + A.demander.map(function (q) { return "<li>" + n(q) + "</li>"; }).join("") + "</ul><p>" + mots.devis + "</p></section>\n" +
     '<section id="frontaliers"><h2>' + mots.frontalier + "</h2>" + p(A.frontaliers);
@@ -1033,11 +1131,11 @@ function pageAssuranceVie() {
   var A = ASSURANCE_VIE, titre = "Assurance vie : quel contrat pour quel besoin ?";
   var desc = "Comparer les assurances vie pour résidents au Luxembourg : retraite, épargne, décès, prêt. AXA, Baloise, Foyer et Lalux : garanties, frais publiés, impôt.";
   var corps = '<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> Assurance vie</nav>\n<h1>' + insecable(titre) + '</h1>\n<p class="chapo">Le même mot désigne quatre contrats très différents. Partez de votre besoin, puis comparez les quatre assureurs dont nous avons lu les pages.</p>\n<div class="detail-corps">\n<div class="detail-texte av">\n' +
-    texteVie(A, { assureur: "Assureur", demander: "Avant de signer, demandez", devis: "Demandez un devis à deux assureurs au moins. Un courtier peut aussi le faire pour vous.", frontalier: "Si vous êtes frontalier" }, "../prevoyance/#simulateur", "") +
+    texteVie(A, { comparer: "Comparer", demander: "Avant de signer, demandez", devis: "Demandez un devis à deux assureurs au moins. Un courtier peut aussi le faire pour vous.", frontalier: "Si vous êtes frontalier" }, "../prevoyance/#simulateur", "") +
     '<p><a href="../frontaliers/">Le guide des frontaliers</a></p></section>\n</div>\n<aside class="detail-cote">\n<div class="bloc cle"><h2>Pour aller plus loin</h2><a href="../prevoyance/">Épargne et retraite : le calcul</a><a href="../fiches/deductions.html">Ce qui réduit votre impôt</a><a href="../fiches/achat.html">Acheter un logement</a></div>\n<div class="bloc"><h2>Sources</h2>' +
     A.sources.map(function (s) { return lien(s[1], s[0]); }).join("\n") + '<p class="hint">Pages lues le ' + A.lu + ". Les assureurs sont classés par ordre alphabétique. D'autres vendent aussi au Luxembourg : nous ne les avons pas tous lus. Ce n'est pas un conseil personnel.</p></div>\n</aside>\n</div>\n</main>\n";
   return { fichier: "assurance-vie/index.html", corps: corps, rendre: function (date) {
-    return tete({ titre: "Assurance vie au Luxembourg : comparer les contrats", desc: desc, url: SITE + "assurance-vie/", type: "article", css: "assurance-vie.css?v=1", langues: versionsOutil("vie"), ld: graphe(titre, desc, SITE + "assurance-vie/", date, [["Accueil", ""], ["Assurance vie", "assurance-vie/"]]) }) + corps + PIED;
+    return tete({ titre: "Assurance vie au Luxembourg : comparer les contrats", desc: desc, url: SITE + "assurance-vie/", type: "article", css: "assurance-vie.css?v=2", tableau: true, langues: versionsOutil("vie"), ld: graphe(titre, desc, SITE + "assurance-vie/", date, [["Accueil", ""], ["Assurance vie", "assurance-vie/"]]) }) + corps + PIED;
   } };
 }
 function vieTrad(l) {
@@ -1057,7 +1155,7 @@ function vieTrad(l) {
   var corps = debutOutil(l, X.ui.h1, "../assurance-vie/") + '<p class="chapo">' + X.ui.chapo + '</p>\n<div class="detail-corps">\n<div class="detail-texte av">\n' + texteVie(A, X.t, O.epargne.fichier + ".html", fr) +
     '<p><a href="' + O.frontaliers.fichier + '.html">' + X.t.guide + '</a></p></section>\n</div>\n<aside class="detail-cote">\n<div class="bloc cle"><h2>' + X.t.plus + '</h2><a href="' + O.epargne.fichier + '.html">' + esc(O.epargne.h1) + "</a>" + ["deductions", "achat"].map(function (i) { return '<a href="' + TRAD[l][i].fichier + '.html">' + esc(TRAD[l][i].titre) + "</a>"; }).join("") + '</div>\n<div class="bloc"><h2>' + X.t.sources + "</h2>" +
     F.sources.map(function (s) { return lien(s[1], s[0] + fr).replace("<a ", '<a hreflang="fr" '); }).join("\n") + '<p class="hint">' + X.t.hint + "</p></div>\n</aside>\n</div>\n</main>\n";
-  return pageOutil(l, "vie", X.ui.titre, X.ui.desc, corps, "../assurance-vie/assurance-vie.css?v=1");
+  return pageOutil(l, "vie", X.ui.titre, X.ui.desc, corps, "../assurance-vie/assurance-vie.css?v=2");
 }
 
 // ---------- Les frontaliers ----------
@@ -1345,6 +1443,96 @@ function pageRestaurants() {
   } };
 }
 
+// ---------- Le graphe du guide (_outils/graphe.js) ----------
+var GRAPHE = require("./graphe.js"), RESEAU = GRAPHE.construire(KB);
+LANGUES.forEach(function (l) { OUTILS_LANGUES[l].plan = GRAPHE.MOTS[l]; });
+// Le nom court d'une fiche, pour une étiquette : « Violences : se protéger » devient « Violences ».
+function nomCourt(t) { t = t.split(/ ?: /)[0]; return t.length > 32 ? t.split(", ")[0] : t; }
+// Une fiche dans une langue : rien si elle n'y est pas traduite.
+function noeud(id, l) {
+  var f = ficheDe(id), t = l === "fr" ? f : TRAD[l][id];
+  return t && { id: id, t: (GRAPHE.COURTS[id] || {})[l] || nomCourt(t.titre), long: t.titre, u: l === "fr" ? page(f) : t.fichier + ".html", ic: ICONES.FICHES[id], th: COULEUR[f.cat] };
+}
+function planDe(l) { return l === "fr" ? "../plan/" : GRAPHE.MOTS[l].fichier + ".html"; }
+// Le bloc de chaque fiche : ce qui se fait avant, où l'on est, ce qui suit, puis le reste.
+function autour(id, l) {
+  // Pour une victime de violences, la page va droit à l'aide : rien ne s'y ajoute.
+  if (id === "violences") return "";
+  var M = GRAPHE.MOTS[l], A = RESEAU.autour(id), moi = noeud(id, l), rangs = "";
+  function ici(ids) { return ids.map(function (x) { return noeud(x, l); }).filter(Boolean); }
+  function carte(n) { return '<a class="gr-n ' + n.th + '" href="' + n.u + '"><span class="ico-c">' + ICONES.icone(n.ic, "../") + "</span><b>" + esc(n.t) + "</b></a>"; }
+  function col(ids, t, cl) { ids = ici(ids); return ids.length ? '<div class="gr-col ' + cl + '"><div class="gr-l"><span class="gr-t">' + esc(t) + "</span>" + ids.map(carte).join("") + "</div></div>" : ""; }
+  function rang(t, cl, liens) { if (liens.length) rangs += '<div class="gr-r t-' + cl + '"><dt>' + esc(t) + "</dt><dd>" + liens.join("") + "</dd></div>"; }
+  function puce(n) { return '<a href="' + n.u + '">' + esc(n.t) + "</a>"; }
+  var avant = col(A.avant[1], M.t.avant[1], "gr-av"), apres = col(A.avant[0], M.t.avant[0], "gr-ap");
+  var ailleurs = RESEAU.delais(id), page = function (q) { return l === "fr" ? "../" + versionsOutil(q).fr : OUTILS_LANGUES[l][q].fichier + ".html"; };
+  ailleurs.forEach(function (d) { if (!w.ECHEANCES.regles.some(function (r) { return r.id === d; })) throw new Error("Délai inconnu : " + d); });
+  // Les délais viennent en premier : c'est ce qu'on perd à lire trop tard.
+  var delais = w.ECHEANCES.regles.filter(function (r) { return r.f[0] === id || ailleurs.indexOf(r.id) >= 0; }).map(function (r) {
+    var x = l === "fr" ? [typeof r.t === "function" ? r.t() : r.t, r.quand] : ECHEANCES_LANGUES[l].r[r.id];
+    return '<span class="gr-d"><b>' + esc([].concat(x[0])[0]) + "</b> " + esc(x[1]) + "</span>";
+  });
+  rang(M.t.delai[0], "delai", delais);
+  ["ouvre", "change", "mal", "aussi"].forEach(function (t) { [0, 1].forEach(function (s) { rang(M.t[t][s], t, ici(A[t][s]).map(puce)); }); });
+  rang(M.t.lettre[0], "lettre", RESEAU.lettres(id).map(function (q) {
+    var x = w.LETTRES.liste.filter(function (y) { return y.id === q; })[0];
+    if (!x) throw new Error("Lettre inconnue : " + q);
+    return x.fiche[0] === id ? "" : '<a href="' + page("lettres") + "#" + q + '">' + esc(l === "fr" ? x.titre : LETTRES_LANGUES[l].l[q].t) + "</a>";
+  }).filter(Boolean));
+  var O = l === "fr" ? versionsOutil : null;
+  var outils = RESEAU.outils(id);
+  if (delais.length && outils.indexOf("echeances") < 0) outils.push("echeances");
+  rang(M.t.outil[0], "outil", outils.map(function (q) {
+    return '<a href="' + (O ? "../" + O(q).fr : OUTILS_LANGUES[l][q].fichier + ".html") + '">' + esc(O ? OUTILS_NOMS[q] : OUTILS_LANGUES[l][q].h1) + "</a>";
+  }));
+  if (l === "fr") rang(M.t.loi[0], "loi", RESEAU.lois(id).map(function (q) { var x = w.LOIS_NOMS[q]; if (!x) throw new Error("Loi inconnue : " + q); return '<a href="../lois/#texte=' + q + '">' + esc(x) + "</a>"; }));
+  rang(M.t.org[0], "org", RESEAU.org[id].map(function (o) {
+    o = GRAPHE.ORGANISMES.filter(function (x) { return x[0] === o; })[0];
+    return "<span>" + (o[3].indexOf("http") ? "<b>" + esc(o[0] === "commune" && l !== "fr" ? "Commune" : o[1]) + "</b>" : '<a href="' + o[3] + '" target="_blank" rel="noopener">' + esc(o[1]) + "</a>") + " " + esc(o[4][l]) + "</span>";
+  }));
+  return '<section class="gr"><h2>' + esc(M.titre) + "</h2>\n" + (avant || apres ? '<div class="gr-fil">' + avant + '<div class="gr-ici ' + moi.th + '"><span class="ico-c">' + ICONES.icone(moi.ic, "../") + "</span><b>" + esc(moi.t) + "</b><span>" + esc(M.ici) + "</span></div>" + apres + "</div>\n" : "") +
+    (rangs ? '<dl class="gr-plus">' + rangs + "</dl>\n" : "") + '<p class="gr-plan"><a href="' + planDe(l) + "#" + id + '">' + ICONES.icone("reseau", "../") + esc(M.plan) + "</a></p></section>\n";
+}
+// Les noms français des outils et des lois, là où le bloc les cite.
+var OUTILS_NOMS = { salaire: "Salaire net", communes: "Loyers et trajets", loyer: "Loyer maximal", echeances: "Mes échéances", frontaliers: "Frontaliers : votre pays", epargne: "Épargne et retraite", vie: "Assurance vie", acte: "Dossier d'immatriculation" };
+w.LOIS_NOMS = { bail: "Bail à loyer", travail: "Code du travail", nationalite: "Nationalité", civil: "Code civil", partenariat: "Partenariat", immigration: "Immigration", etudes: "Aide pour études", assurance: "Contrat d'assurance", "logement-abordable": "Logement abordable", revis: "REVIS", "subvention-loyer": "Subvention de loyer", consommation: "Code de la consommation", copropriete: "Copropriété" };
+
+// La page « Plan du guide » : les moments de la vie, puis tous les sujets et leurs liens, tracés
+// par plan/plan.js. Sans script, il reste des listes de liens dans le bon ordre.
+function pagePlan(l) {
+  var M = GRAPHE.MOTS[l], fr = l === "fr", racine = fr ? "../fiches/" : "", themes = [], N = {};
+  function une(id) { var n = noeud(id, l); if (n) n.u = racine + n.u; return n; }
+  (fr ? KB.fiches.map(function (f) { return f.id; }) : Object.keys(TRAD[l])).forEach(function (id) {
+    var n = une(id), t = fr ? cat(ficheDe(id).cat) : TRAD[l][id].theme, r = themes.filter(function (x) { return x[0] === t; })[0];
+    if (!r) themes.push(r = [t, []]);
+    N[id] = n; r[1].push(n);
+  });
+  var liens = RESEAU.liens.filter(function (x) { return N[x[0]] && N[x[2]]; });
+  var h = fr ? '<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> <a href="../fiches/">Fiches</a></nav>\n<h1>' + esc(M.h1) + "</h1>\n" : debutOutil(l, M.h1);
+  h += '<p class="chapo">' + esc(M.chapo) + '</p>\n<h2 id="moments">' + esc(M.moments) + '</h2>\n<div class="pl-moments">' + GRAPHE.MOMENTS.map(function (m) {
+    return '<details class="pl-m th-' + m[2] + '" data-m="' + m[0] + '"><summary><span class="ico-c">' + ICONES.icone(m[1], "../") + "</span><b>" + esc(m[4][l]) + "</b></summary><ol>" + m[3].split(" ").map(une).filter(Boolean).map(function (n) { return '<li><a href="' + n.u + '">' + esc(n.t) + "</a></li>"; }).join("") + "</ol></details>";
+  }).join("") + '</div>\n<section class="pl-scene" id="pl-scene" aria-live="polite" hidden></section>\n<h2 id="carte">' + esc(M.carte) + '</h2>\n<div class="pl-tableau" id="pl-tableau">' + themes.map(function (t) {
+    return '<section><h3>' + esc(t[0]) + "</h3>" + t[1].map(function (n) { return '<a class="pl-n" data-id="' + n.id + '" href="' + n.u + '">' + ICONES.icone(n.ic, "../") + "<span>" + esc(n.t) + "</span></a>"; }).join("") + "</section>";
+  }).join("") + '</div>\n<p class="hint pl-note">' + esc(M.texte.replace("#n", Object.keys(N).length).replace("#l", liens.length)) + "</p>\n</main>\n";
+  h += "<script>window.PLAN = " + JSON.stringify({ n: Object.keys(N).reduce(function (o, id) { o[id] = [N[id].t, N[id].u, N[id].ic, RESEAU.org[id].map(function (x) { return x === "commune" && !fr ? "Commune" : GRAPHE.ORGANISMES.filter(function (y) { return y[0] === x; })[0][1]; })]; return o; }, {}), l: liens, t: GRAPHE.TYPES, m: { t: M.t, ouvrir: M.ouvrir, tout: M.tout, ordre: M.ordre } }).replace(/</g, "\\u003c") + ";</script>\n" + '<script src="../plan/plan.js?v=1"></script>\n';
+  if (!fr) return pageOutil(l, "plan", M.seo, M.chapo, h, "../plan/plan.css?v=1");
+  return { fichier: "plan/index.html", corps: h, rendre: function (date) {
+    return tete({ titre: M.seo, desc: M.chapo, url: SITE + "plan/", type: "website", css: "plan.css?v=1", langues: versionsOutil("plan"), ld: graphe(M.h1, M.chapo, SITE + "plan/", date, [["Accueil", ""], [M.h1, "plan/"]]) }) + h + PIED;
+  } };
+}
+// Le même graphe, pour qui veut le lire par programme.
+function grapheJson() {
+  var L = ["fr"].concat(LANGUES);
+  return JSON.stringify({
+    nom: "Vivre au Luxembourg : graphe des démarches", site: SITE, licence: "Libre de citation avec un lien vers la page. Seules les pages officielles citées par chaque fiche font foi.",
+    types: GRAPHE.TYPES.reduce(function (o, t) { o[t] = L.reduce(function (p, l) { p[l] = GRAPHE.MOTS[l].legende[t]; return p; }, {}); return o; }, {}),
+    fiches: KB.fiches.map(function (f) { return { id: f.id, theme: cat(f.cat), titre: L.reduce(function (o, l) { var n = noeud(f.id, l); if (n) o[l] = n.long; return o; }, {}), page: L.reduce(function (o, l) { var n = noeud(f.id, l); if (n) o[l] = SITE + (l === "fr" ? "fiches/" : l + "/") + n.u; return o; }, {}), organismes: RESEAU.org[f.id] }; }),
+    organismes: GRAPHE.ORGANISMES.map(function (o) { return { id: o[0], nom: o[1], site: /^http/.test(o[3]) ? o[3] : undefined, role: o[4] }; }),
+    moments: GRAPHE.MOMENTS.map(function (m) { return { id: m[0], nom: m[4], fiches: m[3].split(" ") }; }),
+    liens: RESEAU.liens.map(function (x) { return { de: x[0], type: x[1], vers: x[2] }; })
+  }, null, 1) + "\n";
+}
+
 // ---------- Le plan du site pour les assistants (llms.txt) ----------
 // Google dit ne pas s'en servir ; d'autres outils peuvent le lire. Il ne coûte rien, et il suit la base.
 function llms() {
@@ -1352,7 +1540,7 @@ function llms() {
   KB.fiches.forEach(function (f) { if (cats.indexOf(f.cat) === -1) cats.push(f.cat); });
   function l(nom, adr, desc) { return "- [" + nom + "](" + SITE + adr + ")" + (desc ? ": " + desc : ""); }
   return "# Vivre au Luxembourg\n\n> Guide indépendant et gratuit pour les nouveaux arrivants, les habitants et les frontaliers du Luxembourg. Chaque fiche cite les pages officielles lues, avec leur date. Seules ces pages officielles font foi.\n\n" +
-    "## L'essentiel\n\n" + [l("Questions fréquentes", "questions/", "réponses courtes, classées par ce que les gens demandent sur les forums"), l("Trouver du travail", "travail/", "métiers qui recrutent, concours européens de 2027, emplois de l'État"), l("Choisir un lycée", "ecoles/", "39 lycées comparés : langue des cours, classe d'accueil, bac européen ou international, internat, dates d'inscription"), l("Trouver un restaurant", "restaurants/", "par plat et par critère : enfants, anniversaire, repas d'affaires, terrasse, dimanche"), l("Du brut au net", "salaire-net/", "salaires nets par classe d'impôt"), l("Loyers et trajets par commune", "communes/loyers-et-trajets.html"), l("Frontaliers", "frontaliers/", "impôt, télétravail, soins et allocations pour la France, la Belgique et l'Allemagne"), l("Assurance vie", "assurance-vie/", "quatre assureurs comparés par besoin : retraite, épargne, décès, prêt"), l("Lois comparées", "lois/comparer.html", "Luxembourg, France, Belgique"), l("Conventions collectives", "lois/conventions.html"), l("Ce qui change", "actualites/"), l("Sources officielles", "sources/"), l("Guides in English", "en/"), l("Guias em português", "pt/"), l("Ratgeber auf Deutsch", "de/"), l("Guide in italiano", "it/")].join("\n") + "\n\n" +
+    "## L'essentiel\n\n" + [l("Plan du guide", "plan/", "toutes les fiches et les liens entre elles : ce qui se fait avant, ce qui suit, ce que cela change"), l("Le même plan, en données", "graphe.json", "fiches, organismes, moments de la vie et liens typés, titres en six langues"), l("Questions fréquentes", "questions/", "réponses courtes, classées par ce que les gens demandent sur les forums"), l("Trouver du travail", "travail/", "métiers qui recrutent, concours européens de 2027, emplois de l'État"), l("Choisir un lycée", "ecoles/", "39 lycées comparés : langue des cours, classe d'accueil, bac européen ou international, internat, dates d'inscription"), l("Trouver un restaurant", "restaurants/", "par plat et par critère : enfants, anniversaire, repas d'affaires, terrasse, dimanche"), l("Du brut au net", "salaire-net/", "salaires nets par classe d'impôt"), l("Loyers et trajets par commune", "communes/loyers-et-trajets.html"), l("Frontaliers", "frontaliers/", "impôt, télétravail, soins et allocations pour la France, la Belgique et l'Allemagne"), l("Assurance vie", "assurance-vie/", "quatre assureurs comparés par besoin : retraite, épargne, décès, prêt"), l("Lois comparées", "lois/comparer.html", "Luxembourg, France, Belgique"), l("Conventions collectives", "lois/conventions.html"), l("Ce qui change", "actualites/"), l("Sources officielles", "sources/"), l("Guides in English", "en/"), l("Guias em português", "pt/"), l("Ratgeber auf Deutsch", "de/"), l("Guide in italiano", "it/")].join("\n") + "\n\n" +
     cats.map(function (c) { return "## " + cat(c) + "\n\n" + KB.fiches.filter(function (f) { return f.cat === c; }).map(function (f) { return l(titreSeo(f), "fiches/" + page(f), f.resume); }).join("\n"); }).join("\n\n") + "\n";
 }
 
@@ -1368,8 +1556,9 @@ function insecables(f, s) {
   var francais = LANGUES.indexOf(f.split("/")[0]) < 0;
   return s.split(/(<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<textarea[\s\S]*?<\/textarea>|<pre[\s\S]*?<\/pre>|<title>[\s\S]*?<\/title>|<[^>]+>)/).map(function (x) {
     if (x[0] === "<") return x;
-    // « 25 % » ne se coupe pas en fin de ligne, dans aucune langue.
+    // « 25 % » et « 2 884 » ne se coupent pas en fin de ligne, dans aucune langue.
     x = x.replace(/(\d) (?=[%€])/g, "$1\u00a0");
+    x = x.replace(/(?<!\d)(\d{1,3}) (?=\d{3}(?!\d))/g, "$1\u00a0");
     return francais ? x.replace(/« /g, "«\u00a0").replace(/ (?=[:;?!»])/g, "\u00a0") : x;
   }).join("");
 }
@@ -1381,7 +1570,7 @@ function ecrire(f, s) {
   fs.writeFileSync(path.join(RACINE, f), s);
 }
 var plan = [["", null], ["prevoyance/", null], ["immatriculation/", null]];
-var pages = [sommaire()].concat(KB.fiches.map(fiche), [salaires(), sommaireCommunes(), tableauCommunes()], PORTRAITS.communes.map(commune), [pageLettres(), pageEcheances(), pageLoyer(), pageLois(), pageComparaison(), pageConventions(), pageActualites(), pageFrontaliers(), pageAssuranceVie(), pageQuestions(), pageTravail(), pageRestaurants(), pageEcoles(), pageSources()], [].concat.apply([], LANGUES.map(function (l) { return [sommaireTrad(l), questionsTrad(l), salaireTrad(l), communesTrad(l), lettresTrad(l), echeancesTrad(l), loyerTrad(l), frontaliersTrad(l), acteTrad(l), epargneTrad(l), vieTrad(l)].concat(Object.keys(TRAD[l]).map(function (id) { return ficheTrad(l, id); })); })));
+var pages = [sommaire()].concat(KB.fiches.map(fiche), [salaires(), sommaireCommunes(), tableauCommunes()], PORTRAITS.communes.map(commune), [pageLettres(), pageEcheances(), pageLoyer(), pageLois(), pageComparaison(), pageConventions(), pageActualites(), pageFrontaliers(), pageAssuranceVie(), pageQuestions(), pageTravail(), pageRestaurants(), pageEcoles(), pageSources(), pagePlan("fr")], [].concat.apply([], LANGUES.map(function (l) { return [sommaireTrad(l), questionsTrad(l), salaireTrad(l), communesTrad(l), lettresTrad(l), echeancesTrad(l), loyerTrad(l), frontaliersTrad(l), acteTrad(l), epargneTrad(l), vieTrad(l), pagePlan(l)].concat(Object.keys(TRAD[l]).map(function (id) { return ficheTrad(l, id); })); })));
 pages.forEach(function (p) {
   var adr = p.fichier.replace(/index\.html$/, ""), meme = existant(p.fichier).replace(/\u00a0/g, " ").indexOf(p.corps.replace(/\u00a0/g, " ")) !== -1;
   var date = (meme && dateDe(SITE + adr)) || jour;
@@ -1400,6 +1589,19 @@ function ecrireAccueil() {
 ecrire("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
   plan.map(function (p) { return "<url><loc>" + SITE + p[0] + "</loc>" + (p[1] ? "<lastmod>" + p[1] + "</lastmod>" : "") + "</url>"; }).join("\n") + "\n</urlset>\n");
 ecrire("llms.txt", llms());
+ecrire("graphe.json", grapheJson());
+// Pour la recherche de l'accueil : par fiche, celles d'avant et celles d'après, trois au plus.
+ecrire("app/avant.js", "// Fabriqué par _outils/pages.js depuis _outils/graphe.js.\nwindow.AVANT = " + JSON.stringify(KB.fiches.reduce(function (o, f) {
+  var a = RESEAU.autour(f.id).avant; if (a[0].length + a[1].length) o[f.id] = [a[1].slice(0, 3), a[0].slice(0, 3)]; return o;
+}, {})) + ";\n");
+// Les mêmes schémas pour le guide interactif de l'accueil (app/ui.js) : chargés à la première
+// fiche ouverte, eux et leur style, repris de fiches/page.css pour n'être écrits qu'une fois.
+ecrire("app/schemas.js", "// Fabriqué par _outils/pages.js : ne pas modifier ici, mais dans _outils/schemas.js.\nwindow.SCHEMAS = " + JSON.stringify(Object.keys(LISIBLE.SCHEMAS).reduce(function (o, id) {
+  o[id] = LISIBLE.SCHEMAS[id].map(function (x) { return [x.h, LISIBLE.schema(x, "fr")]; }); return o;
+}, {}), null, 0).replace(/\],"/g, '],\n"') + ";\n");
+var STYLE_SCH = lire("fiches/page.css").match(/\/\* -+ Les schémas [\s\S]*?@media print \{ \.sch \{[^\n]*\n/);
+if (!STYLE_SCH) throw new Error("Le style des schémas n'est plus dans fiches/page.css.");
+ecrire("app/schemas.css", "/* Repris de fiches/page.css par _outils/pages.js. */\n" + STYLE_SCH[0]);
 ecrire("robots.txt", "User-agent: *\nAllow: /\n\nSitemap: " + SITE + "sitemap.xml\n");
 
 // Une fiche retirée de la base laisse une page orpheline : on la signale, on ne l'efface pas.

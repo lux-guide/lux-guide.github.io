@@ -1,0 +1,2464 @@
+{
+ "nom": "Vivre au Luxembourg : graphe des démarches",
+ "site": "https://lux-guide.github.io/",
+ "licence": "Libre de citation avec un lien vers la page. Seules les pages officielles citées par chaque fiche font foi.",
+ "types": {
+  "avant": {
+   "fr": "à faire avant",
+   "en": "comes first",
+   "pt": "a fazer antes",
+   "de": "kommt zuerst",
+   "it": "da fare prima",
+   "es": "se hace antes"
+  },
+  "ouvre": {
+   "fr": "donne droit à",
+   "en": "gives you",
+   "pt": "dá direito a",
+   "de": "ermöglicht",
+   "it": "dà diritto a",
+   "es": "da derecho a"
+  },
+  "change": {
+   "fr": "modifie",
+   "en": "changes",
+   "pt": "altera",
+   "de": "ändert",
+   "it": "cambia",
+   "es": "cambia"
+  },
+  "mal": {
+   "fr": "si ça se passe mal",
+   "en": "if it goes wrong",
+   "pt": "se correr mal",
+   "de": "wenn es schiefgeht",
+   "it": "se va male",
+   "es": "si sale mal"
+  },
+  "aussi": {
+   "fr": "à lire ensemble",
+   "en": "read together",
+   "pt": "ler em conjunto",
+   "de": "gehört zusammen",
+   "it": "da leggere insieme",
+   "es": "leer juntos"
+  }
+ },
+ "fiches": [
+  {
+   "id": "arrivee",
+   "theme": "Administratif",
+   "titre": {
+    "fr": "Les huit premiers jours",
+    "en": "Your first eight days",
+    "pt": "Os primeiros oito dias",
+    "de": "Die ersten acht Tage",
+    "it": "I primi otto giorni",
+    "es": "Los primeros ocho días"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/arrivee.html",
+    "en": "https://lux-guide.github.io/en/arrival.html",
+    "pt": "https://lux-guide.github.io/pt/chegada.html",
+    "de": "https://lux-guide.github.io/de/ankunft.html",
+    "it": "https://lux-guide.github.io/it/arrivo.html",
+    "es": "https://lux-guide.github.io/es/llegada.html"
+   },
+   "organismes": [
+    "commune"
+   ]
+  },
+  {
+   "id": "matricule",
+   "theme": "Santé",
+   "titre": {
+    "fr": "Sécurité sociale et remboursements",
+    "en": "Social security and refunds",
+    "pt": "Segurança social e reembolsos",
+    "de": "Sozialversicherung und Erstattung",
+    "it": "Previdenza sociale e rimborsi",
+    "es": "Seguridad social y reembolsos"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/matricule.html",
+    "en": "https://lux-guide.github.io/en/social-security.html",
+    "pt": "https://lux-guide.github.io/pt/seguranca-social.html",
+    "de": "https://lux-guide.github.io/de/sozialversicherung.html",
+    "it": "https://lux-guide.github.io/it/previdenza-sociale.html",
+    "es": "https://lux-guide.github.io/es/seguridad-social.html"
+   },
+   "organismes": [
+    "ccss"
+   ]
+  },
+  {
+   "id": "assurance_sante",
+   "theme": "Santé",
+   "titre": {
+    "fr": "La complémentaire santé",
+    "en": "Health insurance and top-up cover",
+    "pt": "O que a saúde custa, e o seguro complementar",
+    "de": "Was Gesundheit kostet, und die Zusatzversicherung",
+    "it": "Quanto costa curarsi, e l'assicurazione complementare",
+    "es": "Lo que cuesta la salud, y el seguro complementario"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/assurance-sante.html",
+    "en": "https://lux-guide.github.io/en/health-insurance.html",
+    "pt": "https://lux-guide.github.io/pt/seguro-de-saude.html",
+    "de": "https://lux-guide.github.io/de/krankenversicherung.html",
+    "it": "https://lux-guide.github.io/it/assicurazione-sanitaria.html",
+    "es": "https://lux-guide.github.io/es/seguro-de-salud.html"
+   },
+   "organismes": [
+    "cns"
+   ]
+  },
+  {
+   "id": "administration",
+   "theme": "Administratif",
+   "titre": {
+    "fr": "Comment fonctionne l'administration",
+    "en": "Dealing with public offices",
+    "pt": "Como funcionam os serviços públicos",
+    "de": "Wie die Behörden arbeiten",
+    "it": "Come funzionano gli uffici pubblici",
+    "es": "Cómo funciona la administración"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/administration.html",
+    "en": "https://lux-guide.github.io/en/dealing-with-public-offices.html",
+    "pt": "https://lux-guide.github.io/pt/servicos-publicos.html",
+    "de": "https://lux-guide.github.io/de/behoerden.html",
+    "it": "https://lux-guide.github.io/it/uffici-pubblici.html",
+    "es": "https://lux-guide.github.io/es/servicios-publicos.html"
+   },
+   "organismes": []
+  },
+  {
+   "id": "luxtrust",
+   "theme": "Administratif",
+   "titre": {
+    "fr": "LuxTrust et MyGuichet",
+    "en": "LuxTrust and MyGuichet",
+    "pt": "LuxTrust e MyGuichet",
+    "de": "LuxTrust und MyGuichet",
+    "it": "LuxTrust e MyGuichet",
+    "es": "LuxTrust y MyGuichet"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/luxtrust.html",
+    "en": "https://lux-guide.github.io/en/luxtrust-and-myguichet.html",
+    "pt": "https://lux-guide.github.io/pt/luxtrust-e-myguichet.html",
+    "de": "https://lux-guide.github.io/de/luxtrust-und-myguichet.html",
+    "it": "https://lux-guide.github.io/it/luxtrust-e-myguichet.html",
+    "es": "https://lux-guide.github.io/es/luxtrust-y-myguichet.html"
+   },
+   "organismes": [
+    "guichet"
+   ]
+  },
+  {
+   "id": "recherche_logement",
+   "theme": "Logement",
+   "titre": {
+    "fr": "Trouver un logement",
+    "en": "Finding a home to rent",
+    "pt": "Encontrar casa",
+    "de": "Eine Wohnung finden",
+    "it": "Trovare casa",
+    "es": "Encontrar vivienda"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/recherche-logement.html",
+    "en": "https://lux-guide.github.io/en/finding-a-home.html",
+    "pt": "https://lux-guide.github.io/pt/encontrar-casa.html",
+    "de": "https://lux-guide.github.io/de/wohnung-finden.html",
+    "it": "https://lux-guide.github.io/it/trovare-casa.html",
+    "es": "https://lux-guide.github.io/es/encontrar-vivienda.html"
+   },
+   "organismes": []
+  },
+  {
+   "id": "choisir_commune",
+   "theme": "Logement",
+   "titre": {
+    "fr": "Choisir sa commune",
+    "en": "Choosing where to live",
+    "pt": "Escolher onde viver",
+    "de": "Die richtige Gemeinde wählen",
+    "it": "Scegliere dove vivere",
+    "es": "Elegir dónde vivir"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/choisir-commune.html",
+    "en": "https://lux-guide.github.io/en/choosing-where-to-live.html",
+    "pt": "https://lux-guide.github.io/pt/escolher-onde-viver.html",
+    "de": "https://lux-guide.github.io/de/wo-wohnen.html",
+    "it": "https://lux-guide.github.io/it/scegliere-dove-vivere.html",
+    "es": "https://lux-guide.github.io/es/elegir-donde-vivir.html"
+   },
+   "organismes": []
+  },
+  {
+   "id": "frontalier",
+   "theme": "Travail",
+   "titre": {
+    "fr": "Habiter en France, en Belgique ou en Allemagne",
+    "en": "Living in France, Belgium or Germany",
+    "pt": "Viver em França, na Bélgica ou na Alemanha",
+    "de": "In Deutschland, Frankreich oder Belgien wohnen",
+    "it": "Abitare in Francia, in Belgio o in Germania",
+    "es": "Vivir en Francia, Bélgica o Alemania"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/frontalier.html",
+    "en": "https://lux-guide.github.io/en/cross-border-worker.html",
+    "pt": "https://lux-guide.github.io/pt/trabalhador-fronteirico.html",
+    "de": "https://lux-guide.github.io/de/grenzgaenger.html",
+    "it": "https://lux-guide.github.io/it/frontaliero.html",
+    "es": "https://lux-guide.github.io/es/trabajador-fronterizo.html"
+   },
+   "organismes": [
+    "cns",
+    "ccss",
+    "cae"
+   ]
+  },
+  {
+   "id": "reclamation",
+   "theme": "Quotidien",
+   "titre": {
+    "fr": "Contester une facture ou un service",
+    "en": "Disputing a bill or a service",
+    "pt": "Contestar uma fatura ou um serviço",
+    "de": "Eine Rechnung oder Leistung anfechten",
+    "it": "Contestare una fattura o un servizio",
+    "es": "Reclamar una factura o un servicio"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/reclamation.html",
+    "en": "https://lux-guide.github.io/en/complaints.html",
+    "pt": "https://lux-guide.github.io/pt/reclamar.html",
+    "de": "https://lux-guide.github.io/de/beschwerde.html",
+    "it": "https://lux-guide.github.io/it/reclami.html",
+    "es": "https://lux-guide.github.io/es/reclamar.html"
+   },
+   "organismes": [
+    "ilr"
+   ]
+  },
+  {
+   "id": "emmenagement",
+   "theme": "Logement",
+   "titre": {
+    "fr": "Emménager et meubler",
+    "en": "Moving in and furnishing",
+    "pt": "Entrar em casa e mobilar",
+    "de": "Einziehen und einrichten",
+    "it": "Entrare in casa e arredare",
+    "es": "Entrar en la vivienda y amueblarla"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/emmenagement.html",
+    "en": "https://lux-guide.github.io/en/moving-in-and-furnishing.html",
+    "pt": "https://lux-guide.github.io/pt/instalar-a-casa.html",
+    "de": "https://lux-guide.github.io/de/einziehen-und-einrichten.html",
+    "it": "https://lux-guide.github.io/it/entrare-in-casa.html",
+    "es": "https://lux-guide.github.io/es/instalarse-en-casa.html"
+   },
+   "organismes": [
+    "itm"
+   ]
+  },
+  {
+   "id": "bail",
+   "theme": "Logement",
+   "titre": {
+    "fr": "Signer un bail",
+    "en": "Signing a lease",
+    "pt": "Assinar um contrato de arrendamento",
+    "de": "Einen Mietvertrag unterschreiben",
+    "it": "Firmare un contratto d'affitto",
+    "es": "Firmar un contrato de alquiler"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/bail.html",
+    "en": "https://lux-guide.github.io/en/signing-a-lease.html",
+    "pt": "https://lux-guide.github.io/pt/contrato-de-arrendamento.html",
+    "de": "https://lux-guide.github.io/de/mietvertrag.html",
+    "it": "https://lux-guide.github.io/it/contratto-di-affitto.html",
+    "es": "https://lux-guide.github.io/es/contrato-de-alquiler.html"
+   },
+   "organismes": [
+    "commune"
+   ]
+  },
+  {
+   "id": "demenager",
+   "theme": "Logement",
+   "titre": {
+    "fr": "Changer de logement",
+    "en": "Moving to another home",
+    "pt": "Mudar de casa",
+    "de": "Umziehen in Luxemburg",
+    "it": "Cambiare casa",
+    "es": "Cambiar de vivienda"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/demenager.html",
+    "en": "https://lux-guide.github.io/en/moving-home.html",
+    "pt": "https://lux-guide.github.io/pt/mudar-de-casa.html",
+    "de": "https://lux-guide.github.io/de/umziehen.html",
+    "it": "https://lux-guide.github.io/it/cambiare-casa.html",
+    "es": "https://lux-guide.github.io/es/mudarse-dentro-del-pais.html"
+   },
+   "organismes": [
+    "guichet"
+   ]
+  },
+  {
+   "id": "lire_adresse",
+   "theme": "Logement",
+   "titre": {
+    "fr": "Lire une adresse avant de signer",
+    "en": "Checking an address before you sign",
+    "pt": "Verificar uma morada antes de assinar",
+    "de": "Eine Adresse vor der Unterschrift prüfen",
+    "it": "Verificare un indirizzo prima di firmare",
+    "es": "Comprobar una dirección antes de firmar"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/lire-adresse.html",
+    "en": "https://lux-guide.github.io/en/checking-an-address.html",
+    "pt": "https://lux-guide.github.io/pt/verificar-uma-morada.html",
+    "de": "https://lux-guide.github.io/de/adresse-pruefen.html",
+    "it": "https://lux-guide.github.io/it/verificare-un-indirizzo.html",
+    "es": "https://lux-guide.github.io/es/comprobar-una-direccion.html"
+   },
+   "organismes": []
+  },
+  {
+   "id": "assurance_habitation",
+   "theme": "Logement",
+   "titre": {
+    "fr": "Assurer son logement",
+    "en": "Home insurance",
+    "pt": "Seguro de casa",
+    "de": "Die Wohnung versichern",
+    "it": "Assicurare la casa",
+    "es": "Seguro de hogar"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/assurance-habitation.html",
+    "en": "https://lux-guide.github.io/en/home-insurance.html",
+    "pt": "https://lux-guide.github.io/pt/seguro-de-casa.html",
+    "de": "https://lux-guide.github.io/de/wohnungsversicherung.html",
+    "it": "https://lux-guide.github.io/it/assicurazione-casa.html",
+    "es": "https://lux-guide.github.io/es/seguro-de-hogar.html"
+   },
+   "organismes": []
+  },
+  {
+   "id": "achat",
+   "theme": "Logement",
+   "titre": {
+    "fr": "Acheter un logement",
+    "en": "Buying a home",
+    "pt": "Comprar casa",
+    "de": "Eine Wohnung oder ein Haus kaufen",
+    "it": "Comprare casa",
+    "es": "Comprar una vivienda"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/achat.html",
+    "en": "https://lux-guide.github.io/en/buying-a-home.html",
+    "pt": "https://lux-guide.github.io/pt/comprar-casa.html",
+    "de": "https://lux-guide.github.io/de/immobilie-kaufen.html",
+    "it": "https://lux-guide.github.io/it/comprare-casa.html",
+    "es": "https://lux-guide.github.io/es/comprar-vivienda.html"
+   },
+   "organismes": []
+  },
+  {
+   "id": "logement_abordable",
+   "theme": "Logement",
+   "titre": {
+    "fr": "Logement abordable et à coût modéré",
+    "en": "Affordable housing to buy",
+    "pt": "Comprar uma casa a preço acessível",
+    "de": "Bezahlbar kaufen",
+    "it": "Comprare casa a prezzo accessibile",
+    "es": "Comprar una vivienda a precio asequible"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/logement-abordable.html",
+    "en": "https://lux-guide.github.io/en/affordable-housing.html",
+    "pt": "https://lux-guide.github.io/pt/habitacao-acessivel.html",
+    "de": "https://lux-guide.github.io/de/bezahlbarer-wohnraum.html",
+    "it": "https://lux-guide.github.io/it/casa-a-prezzo-accessibile.html",
+    "es": "https://lux-guide.github.io/es/vivienda-asequible.html"
+   },
+   "organismes": []
+  },
+  {
+   "id": "impots_classes",
+   "theme": "Impôts",
+   "titre": {
+    "fr": "Classes d'impôt",
+    "en": "Tax classes",
+    "pt": "Classes de imposto",
+    "de": "Steuerklassen",
+    "it": "Classi d'imposta",
+    "es": "Clases de impuesto"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/impots-classes.html",
+    "en": "https://lux-guide.github.io/en/tax-classes.html",
+    "pt": "https://lux-guide.github.io/pt/classes-de-imposto.html",
+    "de": "https://lux-guide.github.io/de/steuerklassen.html",
+    "it": "https://lux-guide.github.io/it/classi-di-imposta.html",
+    "es": "https://lux-guide.github.io/es/clases-de-impuesto.html"
+   },
+   "organismes": [
+    "acd"
+   ]
+  },
+  {
+   "id": "deductions",
+   "theme": "Impôts",
+   "titre": {
+    "fr": "Ce qui réduit votre impôt",
+    "en": "What lowers your tax",
+    "pt": "O que baixa o seu imposto",
+    "de": "Was Ihre Steuer senkt",
+    "it": "Cosa riduce le Sue imposte",
+    "es": "Lo que baja su impuesto"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/deductions.html",
+    "en": "https://lux-guide.github.io/en/tax-deductions.html",
+    "pt": "https://lux-guide.github.io/pt/deducoes-nos-impostos.html",
+    "de": "https://lux-guide.github.io/de/steuern-sparen.html",
+    "it": "https://lux-guide.github.io/it/detrazioni-fiscali.html",
+    "es": "https://lux-guide.github.io/es/deducciones-de-impuestos.html"
+   },
+   "organismes": []
+  },
+  {
+   "id": "conseil_fiscal",
+   "theme": "Impôts",
+   "titre": {
+    "fr": "Conseil fiscal : les leviers de la première année",
+    "en": "Your first tax year: what to do",
+    "pt": "Impostos no primeiro ano: o que fazer",
+    "de": "Steuern im ersten Jahr",
+    "it": "Le tasse del primo anno: cosa fare",
+    "es": "Impuestos el primer año: qué hacer"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/conseil-fiscal.html",
+    "en": "https://lux-guide.github.io/en/first-year-tax-tips.html",
+    "pt": "https://lux-guide.github.io/pt/primeiro-ano-impostos.html",
+    "de": "https://lux-guide.github.io/de/steuern-im-ersten-jahr.html",
+    "it": "https://lux-guide.github.io/it/tasse-primo-anno.html",
+    "es": "https://lux-guide.github.io/es/impuestos-el-primer-ano.html"
+   },
+   "organismes": [
+    "acd"
+   ]
+  },
+  {
+   "id": "impatries",
+   "theme": "Impôts",
+   "titre": {
+    "fr": "Régime des impatriés",
+    "en": "The impatriate tax regime",
+    "pt": "O regime fiscal dos impatriados",
+    "de": "Die Steuerregelung für Impatriates",
+    "it": "Il regime fiscale degli impatriati",
+    "es": "El régimen fiscal de los impatriados"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/impatries.html",
+    "en": "https://lux-guide.github.io/en/impatriate-tax-regime.html",
+    "pt": "https://lux-guide.github.io/pt/regime-dos-impatriados.html",
+    "de": "https://lux-guide.github.io/de/impatriates-steuerregelung.html",
+    "it": "https://lux-guide.github.io/it/regime-degli-impatriati.html",
+    "es": "https://lux-guide.github.io/es/regimen-de-impatriados.html"
+   },
+   "organismes": []
+  },
+  {
+   "id": "interets",
+   "theme": "Impôts",
+   "titre": {
+    "fr": "Déduire les intérêts d'emprunt",
+    "en": "Deducting mortgage interest",
+    "pt": "Deduzir os juros do crédito da casa",
+    "de": "Kreditzinsen absetzen",
+    "it": "Dedurre gli interessi del mutuo",
+    "es": "Deducir los intereses de la hipoteca"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/interets.html",
+    "en": "https://lux-guide.github.io/en/mortgage-interest-deduction.html",
+    "pt": "https://lux-guide.github.io/pt/deduzir-juros-do-credito.html",
+    "de": "https://lux-guide.github.io/de/kreditzinsen-absetzen.html",
+    "it": "https://lux-guide.github.io/it/dedurre-interessi-mutuo.html",
+    "es": "https://lux-guide.github.io/es/deducir-intereses-de-la-hipoteca.html"
+   },
+   "organismes": []
+  },
+  {
+   "id": "independant",
+   "theme": "Travail",
+   "titre": {
+    "fr": "Exercer en indépendant",
+    "en": "Working for yourself",
+    "pt": "Trabalhar por conta própria",
+    "de": "Selbstständig arbeiten",
+    "it": "Lavorare in proprio",
+    "es": "Trabajar por cuenta propia"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/independant.html",
+    "en": "https://lux-guide.github.io/en/self-employed.html",
+    "pt": "https://lux-guide.github.io/pt/trabalhar-por-conta-propria.html",
+    "de": "https://lux-guide.github.io/de/selbststaendig.html",
+    "it": "https://lux-guide.github.io/it/lavorare-in-proprio.html",
+    "es": "https://lux-guide.github.io/es/trabajar-por-cuenta-propia.html"
+   },
+   "organismes": [
+    "ccss",
+    "guichet"
+   ]
+  },
+  {
+   "id": "allocations",
+   "theme": "Famille",
+   "titre": {
+    "fr": "Allocations familiales",
+    "en": "Child benefit",
+    "pt": "Abono de família",
+    "de": "Kindergeld",
+    "it": "Assegni familiari",
+    "es": "Ayudas por hijos"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/allocations.html",
+    "en": "https://lux-guide.github.io/en/child-benefit.html",
+    "pt": "https://lux-guide.github.io/pt/abono-de-familia.html",
+    "de": "https://lux-guide.github.io/de/kindergeld.html",
+    "it": "https://lux-guide.github.io/it/assegni-familiari.html",
+    "es": "https://lux-guide.github.io/es/ayudas-por-hijos.html"
+   },
+   "organismes": [
+    "cae",
+    "guichet"
+   ]
+  },
+  {
+   "id": "conges",
+   "theme": "Travail",
+   "titre": {
+    "fr": "Congés et jours fériés",
+    "en": "Annual leave and public holidays",
+    "pt": "Férias e feriados",
+    "de": "Urlaub und Feiertage",
+    "it": "Ferie e giorni festivi",
+    "es": "Vacaciones y festivos"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/conges.html",
+    "en": "https://lux-guide.github.io/en/holidays.html",
+    "pt": "https://lux-guide.github.io/pt/ferias-e-feriados.html",
+    "de": "https://lux-guide.github.io/de/urlaub-und-feiertage.html",
+    "it": "https://lux-guide.github.io/it/ferie-e-festivi.html",
+    "es": "https://lux-guide.github.io/es/vacaciones-y-festivos.html"
+   },
+   "organismes": []
+  },
+  {
+   "id": "emploi",
+   "theme": "Travail",
+   "titre": {
+    "fr": "Chercher un emploi",
+    "en": "Finding a job",
+    "pt": "Procurar emprego",
+    "de": "Arbeit finden",
+    "it": "Cercare lavoro",
+    "es": "Buscar trabajo"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/emploi.html",
+    "en": "https://lux-guide.github.io/en/finding-a-job.html",
+    "pt": "https://lux-guide.github.io/pt/procurar-emprego.html",
+    "de": "https://lux-guide.github.io/de/arbeit-finden.html",
+    "it": "https://lux-guide.github.io/it/cercare-lavoro.html",
+    "es": "https://lux-guide.github.io/es/buscar-trabajo.html"
+   },
+   "organismes": [
+    "adem",
+    "guichet"
+   ]
+  },
+  {
+   "id": "banque",
+   "theme": "Finances",
+   "titre": {
+    "fr": "Banque et moyens de paiement",
+    "en": "Bank account and payments",
+    "pt": "Banco e pagamentos",
+    "de": "Bank und Zahlungen",
+    "it": "Banca e pagamenti",
+    "es": "Banco y pagos"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/banque.html",
+    "en": "https://lux-guide.github.io/en/bank-account.html",
+    "pt": "https://lux-guide.github.io/pt/banco.html",
+    "de": "https://lux-guide.github.io/de/bankkonto.html",
+    "it": "https://lux-guide.github.io/it/banca.html",
+    "es": "https://lux-guide.github.io/es/banco.html"
+   },
+   "organismes": [
+    "commune"
+   ]
+  },
+  {
+   "id": "cout_vie",
+   "theme": "Finances",
+   "titre": {
+    "fr": "Salaire, coût de la vie et indexation",
+    "en": "Pay, cost of living and indexation",
+    "pt": "Salário, custo de vida e indexação",
+    "de": "Gehalt, Lebenshaltungskosten und Index",
+    "it": "Stipendio, costo della vita e indicizzazione",
+    "es": "Salario, coste de la vida e indexación"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/cout-vie.html",
+    "en": "https://lux-guide.github.io/en/salary-and-cost-of-living.html",
+    "pt": "https://lux-guide.github.io/pt/salario-e-custo-de-vida.html",
+    "de": "https://lux-guide.github.io/de/gehalt-und-lebenshaltungskosten.html",
+    "it": "https://lux-guide.github.io/it/stipendio-e-costo-della-vita.html",
+    "es": "https://lux-guide.github.io/es/salario-y-coste-de-la-vida.html"
+   },
+   "organismes": [
+    "commune",
+    "guichet"
+   ]
+  },
+  {
+   "id": "changements_2027",
+   "theme": "Finances",
+   "titre": {
+    "fr": "Ce qui a changé au 1er janvier 2027",
+    "en": "What changed on 1 January 2027",
+    "pt": "O que mudou a 1 de janeiro de 2027",
+    "de": "Was sich am 1. Januar 2027 geändert hat",
+    "it": "Che cosa è cambiato il 1° gennaio 2027",
+    "es": "Qué cambió el 1 de enero de 2027"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/changements-2027.html",
+    "en": "https://lux-guide.github.io/en/whats-new-2027.html",
+    "pt": "https://lux-guide.github.io/pt/novidades-2027.html",
+    "de": "https://lux-guide.github.io/de/aenderungen-2027.html",
+    "it": "https://lux-guide.github.io/it/novita-2027.html",
+    "es": "https://lux-guide.github.io/es/novedades-2027.html"
+   },
+   "organismes": [
+    "guichet"
+   ]
+  },
+  {
+   "id": "ecole",
+   "theme": "Famille",
+   "titre": {
+    "fr": "Scolariser ses enfants",
+    "en": "School for your children",
+    "pt": "Pôr os filhos na escola",
+    "de": "Kinder in der Schule anmelden",
+    "it": "Iscrivere i figli a scuola",
+    "es": "Escolarizar a los hijos"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/ecole.html",
+    "en": "https://lux-guide.github.io/en/schools.html",
+    "pt": "https://lux-guide.github.io/pt/escola.html",
+    "de": "https://lux-guide.github.io/de/schule.html",
+    "it": "https://lux-guide.github.io/it/scuola.html",
+    "es": "https://lux-guide.github.io/es/escuela.html"
+   },
+   "organismes": []
+  },
+  {
+   "id": "garde",
+   "theme": "Famille",
+   "titre": {
+    "fr": "Garde d'enfants et chèque-service",
+    "en": "Childcare and childcare vouchers",
+    "pt": "Creche, guarda de crianças e chèque-service",
+    "de": "Kinderbetreuung und Chèque-service",
+    "it": "Asilo nido, custodia dei bambini e chèque-service",
+    "es": "Guardería, cuidado de niños y chèque-service"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/garde.html",
+    "en": "https://lux-guide.github.io/en/childcare.html",
+    "pt": "https://lux-guide.github.io/pt/creche-e-guarda.html",
+    "de": "https://lux-guide.github.io/de/kinderbetreuung.html",
+    "it": "https://lux-guide.github.io/it/asilo-nido.html",
+    "es": "https://lux-guide.github.io/es/guarderia.html"
+   },
+   "organismes": [
+    "cae"
+   ]
+  },
+  {
+   "id": "sante_pratique",
+   "theme": "Santé",
+   "titre": {
+    "fr": "Se soigner au quotidien",
+    "en": "Doctors, pharmacies and emergencies",
+    "pt": "Médico, farmácia e urgências",
+    "de": "Arzt, Apotheke und Notfall",
+    "it": "Medico, farmacia ed emergenze",
+    "es": "Médico, farmacia y urgencias"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/sante-pratique.html",
+    "en": "https://lux-guide.github.io/en/seeing-a-doctor.html",
+    "pt": "https://lux-guide.github.io/pt/medico-e-urgencias.html",
+    "de": "https://lux-guide.github.io/de/arzt-und-notfall.html",
+    "it": "https://lux-guide.github.io/it/medico-e-emergenze.html",
+    "es": "https://lux-guide.github.io/es/medico-y-urgencias.html"
+   },
+   "organismes": [
+    "cns",
+    "commune",
+    "police"
+   ]
+  },
+  {
+   "id": "permis",
+   "theme": "Mobilité",
+   "titre": {
+    "fr": "Permis de conduire",
+    "en": "Driving licence",
+    "pt": "Carta de condução",
+    "de": "Führerschein",
+    "it": "Patente di guida",
+    "es": "Permiso de conducir"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/permis.html",
+    "en": "https://lux-guide.github.io/en/driving-licence.html",
+    "pt": "https://lux-guide.github.io/pt/carta-de-conducao.html",
+    "de": "https://lux-guide.github.io/de/fuehrerschein.html",
+    "it": "https://lux-guide.github.io/it/patente.html",
+    "es": "https://lux-guide.github.io/es/permiso-de-conducir.html"
+   },
+   "organismes": [
+    "guichet",
+    "snca",
+    "police"
+   ]
+  },
+  {
+   "id": "vehicule",
+   "theme": "Mobilité",
+   "titre": {
+    "fr": "Immatriculer son véhicule",
+    "en": "Registering your car",
+    "pt": "Matricular o carro",
+    "de": "Das Auto anmelden",
+    "it": "Immatricolare l'auto",
+    "es": "Matricular el coche"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/vehicule.html",
+    "en": "https://lux-guide.github.io/en/registering-a-car.html",
+    "pt": "https://lux-guide.github.io/pt/matricular-o-carro.html",
+    "de": "https://lux-guide.github.io/de/auto-anmelden.html",
+    "it": "https://lux-guide.github.io/it/immatricolare-auto.html",
+    "es": "https://lux-guide.github.io/es/matricular-el-coche.html"
+   },
+   "organismes": [
+    "snct",
+    "snca",
+    "guichet"
+   ]
+  },
+  {
+   "id": "assurance_auto",
+   "theme": "Mobilité",
+   "titre": {
+    "fr": "Assurer son véhicule",
+    "en": "Car insurance",
+    "pt": "Seguro do carro",
+    "de": "Das Auto versichern",
+    "it": "Assicurare l'auto",
+    "es": "Seguro del coche"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/assurance-auto.html",
+    "en": "https://lux-guide.github.io/en/car-insurance.html",
+    "pt": "https://lux-guide.github.io/pt/seguro-do-carro.html",
+    "de": "https://lux-guide.github.io/de/autoversicherung.html",
+    "it": "https://lux-guide.github.io/it/assicurazione-auto.html",
+    "es": "https://lux-guide.github.io/es/seguro-del-coche.html"
+   },
+   "organismes": [
+    "police"
+   ]
+  },
+  {
+   "id": "transport",
+   "theme": "Mobilité",
+   "titre": {
+    "fr": "Transports publics gratuits",
+    "en": "Free public transport",
+    "pt": "Transportes públicos gratuitos",
+    "de": "Kostenloser öffentlicher Verkehr",
+    "it": "Trasporti pubblici gratuiti",
+    "es": "Transporte público gratis"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/transport.html",
+    "en": "https://lux-guide.github.io/en/public-transport.html",
+    "pt": "https://lux-guide.github.io/pt/transportes-gratuitos.html",
+    "de": "https://lux-guide.github.io/de/kostenloser-nahverkehr.html",
+    "it": "https://lux-guide.github.io/it/trasporti-gratuiti.html",
+    "es": "https://lux-guide.github.io/es/transporte-publico-gratis.html"
+   },
+   "organismes": []
+  },
+  {
+   "id": "telecom",
+   "theme": "Quotidien",
+   "titre": {
+    "fr": "Internet et téléphonie",
+    "en": "Internet and phone",
+    "pt": "Internet e telefone",
+    "de": "Internet und Telefon",
+    "it": "Internet e telefono",
+    "es": "Internet y teléfono"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/telecom.html",
+    "en": "https://lux-guide.github.io/en/internet-and-phone.html",
+    "pt": "https://lux-guide.github.io/pt/internet-e-telefone.html",
+    "de": "https://lux-guide.github.io/de/internet-und-telefon.html",
+    "it": "https://lux-guide.github.io/it/internet-e-telefono.html",
+    "es": "https://lux-guide.github.io/es/internet-y-telefono.html"
+   },
+   "organismes": [
+    "ilr"
+   ]
+  },
+  {
+   "id": "sorties",
+   "theme": "Quotidien",
+   "titre": {
+    "fr": "Visiter et sortir",
+    "en": "Visiting and going out",
+    "pt": "Visitar e sair",
+    "de": "Ausflüge und Freizeit",
+    "it": "Visitare e uscire",
+    "es": "Visitar y salir"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/sorties.html",
+    "en": "https://lux-guide.github.io/en/visiting-luxembourg.html",
+    "pt": "https://lux-guide.github.io/pt/visitar-o-luxemburgo.html",
+    "de": "https://lux-guide.github.io/de/luxemburg-besichtigen.html",
+    "it": "https://lux-guide.github.io/it/visitare-il-lussemburgo.html",
+    "es": "https://lux-guide.github.io/es/visitar-luxemburgo.html"
+   },
+   "organismes": []
+  },
+  {
+   "id": "langues",
+   "theme": "Quotidien",
+   "titre": {
+    "fr": "Langues et intégration",
+    "en": "Languages and settling in",
+    "pt": "As línguas e a integração",
+    "de": "Sprachen und Einleben",
+    "it": "Lingue e integrazione",
+    "es": "Los idiomas y la integración"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/langues.html",
+    "en": "https://lux-guide.github.io/en/learning-the-languages.html",
+    "pt": "https://lux-guide.github.io/pt/aprender-as-linguas.html",
+    "de": "https://lux-guide.github.io/de/sprachen-lernen.html",
+    "it": "https://lux-guide.github.io/it/imparare-le-lingue.html",
+    "es": "https://lux-guide.github.io/es/aprender-los-idiomas.html"
+   },
+   "organismes": [
+    "commune"
+   ]
+  },
+  {
+   "id": "nationalite",
+   "theme": "Administratif",
+   "titre": {
+    "fr": "Nationalité luxembourgeoise",
+    "en": "Luxembourg nationality",
+    "pt": "Nacionalidade luxemburguesa",
+    "de": "Luxemburgische Staatsangehörigkeit",
+    "it": "Cittadinanza lussemburghese",
+    "es": "Nacionalidad luxemburguesa"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/nationalite.html",
+    "en": "https://lux-guide.github.io/en/luxembourg-nationality.html",
+    "pt": "https://lux-guide.github.io/pt/nacionalidade-luxemburguesa.html",
+    "de": "https://lux-guide.github.io/de/luxemburgische-staatsangehoerigkeit.html",
+    "it": "https://lux-guide.github.io/it/cittadinanza-lussemburghese.html",
+    "es": "https://lux-guide.github.io/es/nacionalidad-luxemburguesa.html"
+   },
+   "organismes": []
+  },
+  {
+   "id": "dechets",
+   "theme": "Quotidien",
+   "titre": {
+    "fr": "Déchets et vie communale",
+    "en": "Waste, recycling and parking",
+    "pt": "Lixo, reciclagem e estacionamento",
+    "de": "Müll, Recycling und Parken",
+    "it": "Rifiuti, riciclo e parcheggio",
+    "es": "Basura, reciclaje y aparcamiento"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/dechets.html",
+    "en": "https://lux-guide.github.io/en/waste-and-parking.html",
+    "pt": "https://lux-guide.github.io/pt/lixo-e-estacionamento.html",
+    "de": "https://lux-guide.github.io/de/muell-und-parken.html",
+    "it": "https://lux-guide.github.io/it/rifiuti-e-parcheggio.html",
+    "es": "https://lux-guide.github.io/es/basura-y-aparcamiento.html"
+   },
+   "organismes": [
+    "commune"
+   ]
+  },
+  {
+   "id": "pension",
+   "theme": "Travail",
+   "titre": {
+    "fr": "Retraite et pension de vieillesse",
+    "en": "Retirement and old-age pension",
+    "pt": "Reforma",
+    "de": "Rente",
+    "it": "Pensione",
+    "es": "Jubilación"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/pension.html",
+    "en": "https://lux-guide.github.io/en/pension.html",
+    "pt": "https://lux-guide.github.io/pt/reforma.html",
+    "de": "https://lux-guide.github.io/de/rente.html",
+    "it": "https://lux-guide.github.io/it/pensione.html",
+    "es": "https://lux-guide.github.io/es/jubilacion.html"
+   },
+   "organismes": [
+    "cnap"
+   ]
+  },
+  {
+   "id": "chomage",
+   "theme": "Travail",
+   "titre": {
+    "fr": "Perdre son emploi : chômage et ADEM",
+    "en": "Losing your job: unemployment benefit and ADEM",
+    "pt": "Perder o emprego: desemprego e ADEM",
+    "de": "Arbeitsplatz verloren: Arbeitslosengeld und ADEM",
+    "it": "Perdere il lavoro: disoccupazione e ADEM",
+    "es": "Perder el empleo: paro y ADEM"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/chomage.html",
+    "en": "https://lux-guide.github.io/en/unemployment.html",
+    "pt": "https://lux-guide.github.io/pt/desemprego.html",
+    "de": "https://lux-guide.github.io/de/arbeitslosigkeit.html",
+    "it": "https://lux-guide.github.io/it/disoccupazione.html",
+    "es": "https://lux-guide.github.io/es/paro.html"
+   },
+   "organismes": [
+    "adem",
+    "guichet"
+   ]
+  },
+  {
+   "id": "contrat_travail",
+   "theme": "Travail",
+   "titre": {
+    "fr": "Contrat de travail, essai, préavis et licenciement",
+    "en": "Employment contract, trial period, notice and dismissal",
+    "pt": "Contrato de trabalho, período de experiência e despedimento",
+    "de": "Arbeitsvertrag, Probezeit und Kündigung",
+    "it": "Contratto di lavoro, periodo di prova e licenziamento",
+    "es": "Contrato de trabajo, periodo de prueba y despido"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/contrat-travail.html",
+    "en": "https://lux-guide.github.io/en/employment-contract.html",
+    "pt": "https://lux-guide.github.io/pt/contrato-de-trabalho.html",
+    "de": "https://lux-guide.github.io/de/arbeitsvertrag.html",
+    "it": "https://lux-guide.github.io/it/contratto-di-lavoro.html",
+    "es": "https://lux-guide.github.io/es/contrato-de-trabajo.html"
+   },
+   "organismes": [
+    "itm",
+    "ccss",
+    "guichet"
+   ]
+  },
+  {
+   "id": "handicap",
+   "theme": "Santé",
+   "titre": {
+    "fr": "Handicap et perte d'autonomie",
+    "en": "Disability and long-term care",
+    "pt": "Deficiência e dependência",
+    "de": "Behinderung und Pflege",
+    "it": "Disabilità e non autosufficienza",
+    "es": "Discapacidad y dependencia"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/handicap.html",
+    "en": "https://lux-guide.github.io/en/disability-and-care.html",
+    "pt": "https://lux-guide.github.io/pt/deficiencia-e-dependencia.html",
+    "de": "https://lux-guide.github.io/de/behinderung-und-pflege.html",
+    "it": "https://lux-guide.github.io/it/disabilita-e-assistenza.html",
+    "es": "https://lux-guide.github.io/es/discapacidad-y-dependencia.html"
+   },
+   "organismes": [
+    "cns",
+    "cae"
+   ]
+  },
+  {
+   "id": "violences",
+   "theme": "Famille",
+   "titre": {
+    "fr": "Violences : trouver de l'aide",
+    "en": "Violence: getting help",
+    "pt": "Violência: encontrar ajuda",
+    "de": "Gewalt: Hilfe finden",
+    "it": "Violenza: trovare aiuto",
+    "es": "Violencia: encontrar ayuda"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/violences.html",
+    "en": "https://lux-guide.github.io/en/violence-help.html",
+    "pt": "https://lux-guide.github.io/pt/violencia.html",
+    "de": "https://lux-guide.github.io/de/gewalt-hilfe.html",
+    "it": "https://lux-guide.github.io/it/violenza.html",
+    "es": "https://lux-guide.github.io/es/violencia-ayuda.html"
+   },
+   "organismes": [
+    "police"
+   ]
+  },
+  {
+   "id": "probleme_travail",
+   "theme": "Travail",
+   "titre": {
+    "fr": "Un problème au travail",
+    "en": "A problem at work",
+    "pt": "Um problema no trabalho",
+    "de": "Probleme bei der Arbeit",
+    "it": "Un problema sul lavoro",
+    "es": "Un problema en el trabajo"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/probleme-travail.html",
+    "en": "https://lux-guide.github.io/en/problem-at-work.html",
+    "pt": "https://lux-guide.github.io/pt/problema-no-trabalho.html",
+    "de": "https://lux-guide.github.io/de/probleme-bei-der-arbeit.html",
+    "it": "https://lux-guide.github.io/it/problema-sul-lavoro.html",
+    "es": "https://lux-guide.github.io/es/problema-en-el-trabajo.html"
+   },
+   "organismes": [
+    "itm"
+   ]
+  },
+  {
+   "id": "probleme_logement",
+   "theme": "Logement",
+   "titre": {
+    "fr": "Un problème avec mon logement",
+    "en": "A problem with my home",
+    "pt": "Um problema com a minha casa",
+    "de": "Ein Problem mit meiner Wohnung",
+    "it": "Un problema con la casa in affitto",
+    "es": "Un problema con mi vivienda"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/probleme-logement.html",
+    "en": "https://lux-guide.github.io/en/problem-with-my-home.html",
+    "pt": "https://lux-guide.github.io/pt/problema-na-casa.html",
+    "de": "https://lux-guide.github.io/de/probleme-mit-der-wohnung.html",
+    "it": "https://lux-guide.github.io/it/problema-con-la-casa.html",
+    "es": "https://lux-guide.github.io/es/problema-en-la-vivienda.html"
+   },
+   "organismes": [
+    "commune"
+   ]
+  },
+  {
+   "id": "maladie",
+   "theme": "Santé",
+   "titre": {
+    "fr": "Arrêt maladie et incapacité de travail",
+    "en": "Sick leave",
+    "pt": "Baixa por doença",
+    "de": "Krankschreibung",
+    "it": "Assenza per malattia",
+    "es": "Baja por enfermedad"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/maladie.html",
+    "en": "https://lux-guide.github.io/en/sick-leave.html",
+    "pt": "https://lux-guide.github.io/pt/baixa-por-doenca.html",
+    "de": "https://lux-guide.github.io/de/krankschreibung.html",
+    "it": "https://lux-guide.github.io/it/malattia.html",
+    "es": "https://lux-guide.github.io/es/baja-por-enfermedad.html"
+   },
+   "organismes": [
+    "cns",
+    "guichet"
+   ]
+  },
+  {
+   "id": "conge_parental",
+   "theme": "Famille",
+   "titre": {
+    "fr": "Maternité, paternité et congé parental",
+    "en": "Maternity, paternity and parental leave",
+    "pt": "Licença de maternidade, de paternidade e parental",
+    "de": "Mutterschutz, Vaterschaftsurlaub und Elternurlaub",
+    "it": "Maternità, paternità e congedo parentale",
+    "es": "Permiso de maternidad, de paternidad y parental"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/conge-parental.html",
+    "en": "https://lux-guide.github.io/en/parental-leave.html",
+    "pt": "https://lux-guide.github.io/pt/licenca-de-maternidade-e-parental.html",
+    "de": "https://lux-guide.github.io/de/mutterschutz-und-elternzeit.html",
+    "it": "https://lux-guide.github.io/it/maternita-e-congedo-parentale.html",
+    "es": "https://lux-guide.github.io/es/permiso-de-maternidad-y-parental.html"
+   },
+   "organismes": [
+    "cae",
+    "cns",
+    "guichet"
+   ]
+  },
+  {
+   "id": "declaration_impot",
+   "theme": "Impôts",
+   "titre": {
+    "fr": "Faire sa déclaration d'impôt",
+    "en": "Filing your tax return",
+    "pt": "Fazer a declaração de impostos",
+    "de": "Die Steuererklärung",
+    "it": "La dichiarazione dei redditi",
+    "es": "Hacer la declaración de impuestos"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/declaration-impot.html",
+    "en": "https://lux-guide.github.io/en/tax-return.html",
+    "pt": "https://lux-guide.github.io/pt/declaracao-de-impostos.html",
+    "de": "https://lux-guide.github.io/de/steuererklaerung.html",
+    "it": "https://lux-guide.github.io/it/dichiarazione-dei-redditi.html",
+    "es": "https://lux-guide.github.io/es/declaracion-de-la-renta.html"
+   },
+   "organismes": [
+    "guichet",
+    "acd"
+   ]
+  },
+  {
+   "id": "couple",
+   "theme": "Famille",
+   "titre": {
+    "fr": "Mariage et partenariat (PACS)",
+    "en": "Marriage and registered partnership (PACS)",
+    "pt": "Casamento e união registada (PACS)",
+    "de": "Heirat und Partnerschaft (PACS)",
+    "it": "Matrimonio e unione registrata (PACS)",
+    "es": "Matrimonio y pareja registrada (PACS)"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/couple.html",
+    "en": "https://lux-guide.github.io/en/marriage-and-partnership.html",
+    "pt": "https://lux-guide.github.io/pt/casamento-e-uniao.html",
+    "de": "https://lux-guide.github.io/de/heirat-und-partnerschaft.html",
+    "it": "https://lux-guide.github.io/it/matrimonio-e-unione.html",
+    "es": "https://lux-guide.github.io/es/matrimonio-y-pareja-registrada.html"
+   },
+   "organismes": [
+    "commune"
+   ]
+  },
+  {
+   "id": "etudes",
+   "theme": "Famille",
+   "titre": {
+    "fr": "Études supérieures et aides financières",
+    "en": "Higher education and student aid",
+    "pt": "Ensino superior e bolsas",
+    "de": "Studium und Studienbeihilfe",
+    "it": "Università e borse di studio",
+    "es": "Estudios superiores y becas"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/etudes.html",
+    "en": "https://lux-guide.github.io/en/studying.html",
+    "pt": "https://lux-guide.github.io/pt/ensino-superior-e-bolsas.html",
+    "de": "https://lux-guide.github.io/de/studium-und-beihilfen.html",
+    "it": "https://lux-guide.github.io/it/universita-e-borse.html",
+    "es": "https://lux-guide.github.io/es/estudios-superiores-y-becas.html"
+   },
+   "organismes": [
+    "guichet"
+   ]
+  },
+  {
+   "id": "quitter",
+   "theme": "Administratif",
+   "titre": {
+    "fr": "Quitter le Luxembourg",
+    "en": "Leaving Luxembourg",
+    "pt": "Sair do Luxemburgo",
+    "de": "Luxemburg verlassen",
+    "it": "Lasciare il Lussemburgo",
+    "es": "Irse de Luxemburgo"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/quitter.html",
+    "en": "https://lux-guide.github.io/en/leaving-luxembourg.html",
+    "pt": "https://lux-guide.github.io/pt/sair-do-luxemburgo.html",
+    "de": "https://lux-guide.github.io/de/luxemburg-verlassen.html",
+    "it": "https://lux-guide.github.io/it/lasciare-il-lussemburgo.html",
+    "es": "https://lux-guide.github.io/es/irse-de-luxemburgo.html"
+   },
+   "organismes": [
+    "guichet",
+    "acd"
+   ]
+  },
+  {
+   "id": "papiers",
+   "theme": "Administratif",
+   "titre": {
+    "fr": "Carte d'identité, passeport, papiers perdus",
+    "en": "Identity card, passport and lost papers",
+    "pt": "Bilhete de identidade, passaporte e papéis perdidos",
+    "de": "Personalausweis, Pass und verlorene Papiere",
+    "it": "Carta d'identità, passaporto e documenti persi",
+    "es": "Documento de identidad, pasaporte y papeles perdidos"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/papiers.html",
+    "en": "https://lux-guide.github.io/en/id-and-passport.html",
+    "pt": "https://lux-guide.github.io/pt/documentos-de-identidade.html",
+    "de": "https://lux-guide.github.io/de/ausweis-und-pass.html",
+    "it": "https://lux-guide.github.io/it/documenti-di-identita.html",
+    "es": "https://lux-guide.github.io/es/documentos-de-identidad.html"
+   },
+   "organismes": [
+    "guichet",
+    "police"
+   ]
+  },
+  {
+   "id": "coup_dur",
+   "theme": "Finances",
+   "titre": {
+    "fr": "Quand l'argent manque",
+    "en": "When money runs short",
+    "pt": "Quando falta dinheiro",
+    "de": "Wenn das Geld fehlt",
+    "it": "Quando mancano i soldi",
+    "es": "Cuando falta dinero"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/coup-dur.html",
+    "en": "https://lux-guide.github.io/en/money-problems.html",
+    "pt": "https://lux-guide.github.io/pt/falta-de-dinheiro.html",
+    "de": "https://lux-guide.github.io/de/wenn-das-geld-fehlt.html",
+    "it": "https://lux-guide.github.io/it/quando-mancano-i-soldi.html",
+    "es": "https://lux-guide.github.io/es/falta-de-dinero.html"
+   },
+   "organismes": [
+    "commune",
+    "adem"
+   ]
+  },
+  {
+   "id": "separation",
+   "theme": "Famille",
+   "titre": {
+    "fr": "Se séparer ou divorcer",
+    "en": "Separation and divorce",
+    "pt": "Separação e divórcio",
+    "de": "Trennung und Scheidung",
+    "it": "Separazione e divorzio",
+    "es": "Separación y divorcio"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/separation.html",
+    "en": "https://lux-guide.github.io/en/separation-and-divorce.html",
+    "pt": "https://lux-guide.github.io/pt/separacao-e-divorcio.html",
+    "de": "https://lux-guide.github.io/de/trennung-und-scheidung.html",
+    "it": "https://lux-guide.github.io/it/separazione-e-divorzio.html",
+    "es": "https://lux-guide.github.io/es/separacion-y-divorcio.html"
+   },
+   "organismes": []
+  },
+  {
+   "id": "deces",
+   "theme": "Famille",
+   "titre": {
+    "fr": "Après le décès d'un proche",
+    "en": "After a death in the family",
+    "pt": "Depois da morte de um familiar",
+    "de": "Nach einem Todesfall",
+    "it": "Dopo la morte di un familiare",
+    "es": "Después del fallecimiento de un familiar"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/deces.html",
+    "en": "https://lux-guide.github.io/en/after-a-death.html",
+    "pt": "https://lux-guide.github.io/pt/depois-de-uma-morte.html",
+    "de": "https://lux-guide.github.io/de/nach-einem-todesfall.html",
+    "it": "https://lux-guide.github.io/it/dopo-un-decesso.html",
+    "es": "https://lux-guide.github.io/es/tras-un-fallecimiento.html"
+   },
+   "organismes": [
+    "commune",
+    "cnap"
+   ]
+  },
+  {
+   "id": "titre_sejour",
+   "theme": "Administratif",
+   "titre": {
+    "fr": "Venir d'un pays hors de l'Union",
+    "en": "Coming from outside the EU",
+    "pt": "Vir de um país fora da União Europeia",
+    "es": "Venir de un país de fuera de la Unión Europea"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/titre-sejour.html",
+    "en": "https://lux-guide.github.io/en/residence-permit.html",
+    "pt": "https://lux-guide.github.io/pt/autorizacao-de-residencia.html",
+    "es": "https://lux-guide.github.io/es/permiso-de-residencia.html"
+   },
+   "organismes": [
+    "guichet"
+   ]
+  },
+  {
+   "id": "animaux",
+   "theme": "Quotidien",
+   "titre": {
+    "fr": "Chiens et animaux de compagnie",
+    "en": "Dogs and other pets",
+    "pt": "Cães e outros animais",
+    "de": "Hunde und andere Haustiere",
+    "it": "Cani e altri animali",
+    "es": "Perros y otros animales"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/animaux.html",
+    "en": "https://lux-guide.github.io/en/dogs-and-pets.html",
+    "pt": "https://lux-guide.github.io/pt/caes-e-animais.html",
+    "de": "https://lux-guide.github.io/de/hunde-und-haustiere.html",
+    "it": "https://lux-guide.github.io/it/cani-e-animali.html",
+    "es": "https://lux-guide.github.io/es/perros-y-otros-animales.html"
+   },
+   "organismes": [
+    "commune"
+   ]
+  },
+  {
+   "id": "metiers_sante",
+   "theme": "Travail",
+   "titre": {
+    "fr": "Travailler dans la santé",
+    "en": "Working in healthcare",
+    "pt": "Trabalhar na saúde",
+    "de": "Im Gesundheitswesen arbeiten",
+    "it": "Lavorare nella sanità",
+    "es": "Trabajar en la sanidad"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/metiers-sante.html",
+    "en": "https://lux-guide.github.io/en/working-in-healthcare.html",
+    "pt": "https://lux-guide.github.io/pt/trabalhar-na-saude.html",
+    "de": "https://lux-guide.github.io/de/arbeiten-im-gesundheitswesen.html",
+    "it": "https://lux-guide.github.io/it/lavorare-nella-sanita.html",
+    "es": "https://lux-guide.github.io/es/trabajar-en-la-sanidad.html"
+   },
+   "organismes": [
+    "guichet"
+   ]
+  },
+  {
+   "id": "vote",
+   "theme": "Administratif",
+   "titre": {
+    "fr": "Voter et participer",
+    "en": "Voting and taking part",
+    "pt": "Votar e participar",
+    "de": "Wählen und mitmachen",
+    "it": "Votare e partecipare",
+    "es": "Votar y participar"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/vote.html",
+    "en": "https://lux-guide.github.io/en/voting.html",
+    "pt": "https://lux-guide.github.io/pt/votar.html",
+    "de": "https://lux-guide.github.io/de/waehlen.html",
+    "it": "https://lux-guide.github.io/it/votare.html",
+    "es": "https://lux-guide.github.io/es/votar.html"
+   },
+   "organismes": []
+  },
+  {
+   "id": "energie",
+   "theme": "Logement",
+   "titre": {
+    "fr": "Électricité, gaz et aides à l'énergie",
+    "en": "Electricity, gas and energy aid",
+    "pt": "Eletricidade, gás e ajudas à energia",
+    "de": "Strom, Gas und Energiehilfen",
+    "it": "Elettricità, gas e aiuti per l'energia",
+    "es": "Electricidad, gas y ayudas a la energía"
+   },
+   "page": {
+    "fr": "https://lux-guide.github.io/fiches/energie.html",
+    "en": "https://lux-guide.github.io/en/electricity-and-gas.html",
+    "pt": "https://lux-guide.github.io/pt/eletricidade-e-gas.html",
+    "de": "https://lux-guide.github.io/de/strom-und-gas.html",
+    "it": "https://lux-guide.github.io/it/elettricita-e-gas.html",
+    "es": "https://lux-guide.github.io/es/electricidad-y-gas.html"
+   },
+   "organismes": []
+  }
+ ],
+ "organismes": [
+  {
+   "id": "commune",
+   "nom": "La commune",
+   "role": {
+    "fr": "l'administration de votre lieu de vie",
+    "en": "your town hall",
+    "pt": "a câmara do lugar onde vive",
+    "de": "Ihre Gemeindeverwaltung",
+    "it": "il Suo municipio",
+    "es": "su ayuntamiento"
+   }
+  },
+  {
+   "id": "guichet",
+   "nom": "Guichet.lu",
+   "site": "https://guichet.public.lu/",
+   "role": {
+    "fr": "les démarches de l'État, en ligne",
+    "en": "state procedures, online",
+    "pt": "os serviços do Estado, em linha",
+    "de": "Behördengänge des Staates, online",
+    "it": "le pratiche dello Stato, in linea",
+    "es": "los trámites del Estado, en línea"
+   }
+  },
+  {
+   "id": "ccss",
+   "nom": "CCSS",
+   "site": "https://ccss.public.lu/",
+   "role": {
+    "fr": "l'affiliation à la sécurité sociale",
+    "en": "social security registration",
+    "pt": "a inscrição na segurança social",
+    "de": "Anmeldung zur Sozialversicherung",
+    "it": "l'iscrizione alla sicurezza sociale",
+    "es": "el alta en la seguridad social"
+   }
+  },
+  {
+   "id": "cns",
+   "nom": "CNS",
+   "site": "https://cns.public.lu/",
+   "role": {
+    "fr": "la caisse de maladie",
+    "en": "the health fund",
+    "pt": "a caixa de saúde",
+    "de": "die Krankenkasse",
+    "it": "la cassa malattia",
+    "es": "la caja de enfermedad"
+   }
+  },
+  {
+   "id": "cae",
+   "nom": "CAE",
+   "site": "https://cae.public.lu/",
+   "role": {
+    "fr": "les allocations et le congé parental",
+    "en": "child benefit and parental leave",
+    "pt": "os abonos e a licença parental",
+    "de": "Kindergeld und Elternzeit",
+    "it": "gli assegni e il congedo parentale",
+    "es": "las prestaciones y el permiso parental"
+   }
+  },
+  {
+   "id": "cnap",
+   "nom": "CNAP",
+   "site": "https://cnap.public.lu/",
+   "role": {
+    "fr": "les pensions du secteur privé",
+    "en": "private sector pensions",
+    "pt": "as pensões do setor privado",
+    "de": "Renten der Privatwirtschaft",
+    "it": "le pensioni del settore privato",
+    "es": "las pensiones del sector privado"
+   }
+  },
+  {
+   "id": "acd",
+   "nom": "ACD",
+   "site": "https://impotsdirects.public.lu/",
+   "role": {
+    "fr": "l'administration des impôts",
+    "en": "the tax office",
+    "pt": "a administração fiscal",
+    "de": "die Steuerverwaltung",
+    "it": "l'amministrazione fiscale",
+    "es": "la administración de impuestos"
+   }
+  },
+  {
+   "id": "adem",
+   "nom": "ADEM",
+   "site": "https://adem.public.lu/",
+   "role": {
+    "fr": "l'agence pour l'emploi",
+    "en": "the employment agency",
+    "pt": "a agência de emprego",
+    "de": "die Arbeitsagentur",
+    "it": "l'agenzia per l'impiego",
+    "es": "la agencia de empleo"
+   }
+  },
+  {
+   "id": "itm",
+   "nom": "ITM",
+   "site": "https://itm.public.lu/",
+   "role": {
+    "fr": "l'inspection du travail",
+    "en": "the labour inspectorate",
+    "pt": "a inspeção do trabalho",
+    "de": "die Gewerbeaufsicht",
+    "it": "l'ispettorato del lavoro",
+    "es": "la inspección de trabajo"
+   }
+  },
+  {
+   "id": "snca",
+   "nom": "SNCA",
+   "site": "https://snca.public.lu/",
+   "role": {
+    "fr": "les permis et les cartes grises",
+    "en": "licences and car registration",
+    "pt": "as cartas e as matrículas",
+    "de": "Führerscheine und Zulassungen",
+    "it": "patenti e immatricolazioni",
+    "es": "permisos y matriculaciones"
+   }
+  },
+  {
+   "id": "snct",
+   "nom": "SNCT",
+   "site": "https://www.snct.lu/",
+   "role": {
+    "fr": "le contrôle technique",
+    "en": "the vehicle inspection",
+    "pt": "a inspeção técnica",
+    "de": "die Fahrzeugprüfung",
+    "it": "la revisione",
+    "es": "la inspección técnica"
+   }
+  },
+  {
+   "id": "ilr",
+   "nom": "ILR",
+   "site": "https://www.ilr.lu/",
+   "role": {
+    "fr": "le régulateur de l'énergie et des télécoms",
+    "en": "the energy and telecoms regulator",
+    "pt": "o regulador da energia e das telecomunicações",
+    "de": "die Aufsicht für Energie und Telekom",
+    "it": "il regolatore di energia e telecomunicazioni",
+    "es": "el regulador de la energía y las telecomunicaciones"
+   }
+  },
+  {
+   "id": "police",
+   "nom": "Police",
+   "site": "https://police.public.lu/",
+   "role": {
+    "fr": "le 113 en cas d'urgence",
+    "en": "call 113 in an emergency",
+    "pt": "113 em caso de urgência",
+    "de": "113 im Notfall",
+    "it": "il 113 in caso di emergenza",
+    "es": "el 113 en caso de urgencia"
+   }
+  }
+ ],
+ "moments": [
+  {
+   "id": "arriver",
+   "nom": {
+    "fr": "J'arrive au Luxembourg",
+    "en": "I am moving to Luxembourg",
+    "pt": "Vou chegar ao Luxemburgo",
+    "de": "Ich ziehe nach Luxemburg",
+    "it": "Arrivo in Lussemburgo",
+    "es": "Llego a Luxemburgo"
+   },
+   "fiches": [
+    "titre_sejour",
+    "arrivee",
+    "matricule",
+    "banque",
+    "impots_classes",
+    "conseil_fiscal"
+   ]
+  },
+  {
+   "id": "louer",
+   "nom": {
+    "fr": "Je cherche à louer",
+    "en": "I want to rent",
+    "pt": "Quero arrendar",
+    "de": "Ich suche eine Mietwohnung",
+    "it": "Cerco casa in affitto",
+    "es": "Busco piso de alquiler"
+   },
+   "fiches": [
+    "choisir_commune",
+    "recherche_logement",
+    "lire_adresse",
+    "bail",
+    "assurance_habitation",
+    "emmenagement"
+   ]
+  },
+  {
+   "id": "acheter",
+   "nom": {
+    "fr": "Je veux acheter",
+    "en": "I want to buy",
+    "pt": "Quero comprar casa",
+    "de": "Ich möchte kaufen",
+    "it": "Voglio comprare casa",
+    "es": "Quiero comprar"
+   },
+   "fiches": [
+    "choisir_commune",
+    "lire_adresse",
+    "logement_abordable",
+    "achat",
+    "interets",
+    "assurance_habitation"
+   ]
+  },
+  {
+   "id": "demenager",
+   "nom": {
+    "fr": "Je déménage",
+    "en": "I am moving home",
+    "pt": "Vou mudar de casa",
+    "de": "Ich ziehe um",
+    "it": "Cambio casa",
+    "es": "Me mudo"
+   },
+   "fiches": [
+    "demenager",
+    "recherche_logement",
+    "bail",
+    "emmenagement",
+    "energie",
+    "dechets"
+   ]
+  },
+  {
+   "id": "travailler",
+   "nom": {
+    "fr": "Je cherche du travail",
+    "en": "I am looking for a job",
+    "pt": "Procuro trabalho",
+    "de": "Ich suche Arbeit",
+    "it": "Cerco lavoro",
+    "es": "Busco trabajo"
+   },
+   "fiches": [
+    "langues",
+    "emploi",
+    "contrat_travail",
+    "impots_classes",
+    "conges"
+   ]
+  },
+  {
+   "id": "entreprendre",
+   "nom": {
+    "fr": "Je me mets à mon compte",
+    "en": "I am going self-employed",
+    "pt": "Vou trabalhar por conta própria",
+    "de": "Ich mache mich selbstständig",
+    "it": "Mi metto in proprio",
+    "es": "Me hago autónomo"
+   },
+   "fiches": [
+    "independant",
+    "matricule",
+    "declaration_impot",
+    "pension"
+   ]
+  },
+  {
+   "id": "frontalier",
+   "nom": {
+    "fr": "Je suis frontalier",
+    "en": "I am a cross-border worker",
+    "pt": "Sou fronteiriço",
+    "de": "Ich bin Grenzgänger",
+    "it": "Sono frontaliere",
+    "es": "Soy trabajador fronterizo"
+   },
+   "fiches": [
+    "frontalier",
+    "contrat_travail",
+    "impots_classes",
+    "chomage",
+    "allocations"
+   ]
+  },
+  {
+   "id": "enfant",
+   "nom": {
+    "fr": "Un bébé arrive",
+    "en": "A baby is on the way",
+    "pt": "Vem aí um bebé",
+    "de": "Ein Baby kommt",
+    "it": "Arriva un bambino",
+    "es": "Viene un bebé"
+   },
+   "fiches": [
+    "conge_parental",
+    "allocations",
+    "garde",
+    "ecole"
+   ]
+  },
+  {
+   "id": "couple",
+   "nom": {
+    "fr": "On se marie ou on se pacse",
+    "en": "We are getting married or registering",
+    "pt": "Vamos casar ou viver em parceria",
+    "de": "Wir heiraten oder tragen uns ein",
+    "it": "Ci sposiamo o ci uniamo",
+    "es": "Nos casamos o nos registramos"
+   },
+   "fiches": [
+    "couple",
+    "impots_classes",
+    "declaration_impot",
+    "achat"
+   ]
+  },
+  {
+   "id": "voiture",
+   "nom": {
+    "fr": "J'ai une voiture",
+    "en": "I have a car",
+    "pt": "Tenho carro",
+    "de": "Ich habe ein Auto",
+    "it": "Ho un'auto",
+    "es": "Tengo coche"
+   },
+   "fiches": [
+    "permis",
+    "assurance_auto",
+    "vehicule",
+    "transport"
+   ]
+  },
+  {
+   "id": "malade",
+   "nom": {
+    "fr": "Je suis malade",
+    "en": "I am ill",
+    "pt": "Estou doente",
+    "de": "Ich bin krank",
+    "it": "Sono malato",
+    "es": "Estoy enfermo"
+   },
+   "fiches": [
+    "maladie",
+    "sante_pratique",
+    "assurance_sante",
+    "handicap"
+   ]
+  },
+  {
+   "id": "chomage",
+   "nom": {
+    "fr": "Je perds mon emploi",
+    "en": "I am losing my job",
+    "pt": "Perco o emprego",
+    "de": "Ich verliere meine Arbeit",
+    "it": "Perdo il lavoro",
+    "es": "Pierdo el trabajo"
+   },
+   "fiches": [
+    "probleme_travail",
+    "chomage",
+    "emploi",
+    "coup_dur"
+   ]
+  },
+  {
+   "id": "separation",
+   "nom": {
+    "fr": "On se sépare",
+    "en": "We are separating",
+    "pt": "Vamos separar-nos",
+    "de": "Wir trennen uns",
+    "it": "Ci separiamo",
+    "es": "Nos separamos"
+   },
+   "fiches": [
+    "separation",
+    "violences",
+    "impots_classes",
+    "allocations",
+    "coup_dur"
+   ]
+  },
+  {
+   "id": "retraite",
+   "nom": {
+    "fr": "Je prépare ma retraite",
+    "en": "I am planning my retirement",
+    "pt": "Preparo a reforma",
+    "de": "Ich plane meine Rente",
+    "it": "Preparo la pensione",
+    "es": "Preparo la jubilación"
+   },
+   "fiches": [
+    "pension",
+    "deductions",
+    "declaration_impot"
+   ]
+  },
+  {
+   "id": "deces",
+   "nom": {
+    "fr": "Un proche est mort",
+    "en": "Someone close has died",
+    "pt": "Morreu alguém próximo",
+    "de": "Ein Angehöriger ist gestorben",
+    "it": "È morta una persona cara",
+    "es": "Ha muerto un ser querido"
+   },
+   "fiches": [
+    "deces",
+    "pension",
+    "impots_classes"
+   ]
+  },
+  {
+   "id": "partir",
+   "nom": {
+    "fr": "Je quitte le Luxembourg",
+    "en": "I am leaving Luxembourg",
+    "pt": "Vou deixar o Luxemburgo",
+    "de": "Ich verlasse Luxemburg",
+    "it": "Lascio il Lussemburgo",
+    "es": "Me voy de Luxemburgo"
+   },
+   "fiches": [
+    "quitter",
+    "demenager",
+    "vehicule",
+    "pension"
+   ]
+  }
+ ],
+ "liens": [
+  {
+   "de": "titre_sejour",
+   "type": "avant",
+   "vers": "arrivee"
+  },
+  {
+   "de": "arrivee",
+   "type": "avant",
+   "vers": "matricule"
+  },
+  {
+   "de": "arrivee",
+   "type": "avant",
+   "vers": "banque"
+  },
+  {
+   "de": "arrivee",
+   "type": "avant",
+   "vers": "garde"
+  },
+  {
+   "de": "arrivee",
+   "type": "avant",
+   "vers": "ecole"
+  },
+  {
+   "de": "arrivee",
+   "type": "avant",
+   "vers": "permis"
+  },
+  {
+   "de": "arrivee",
+   "type": "avant",
+   "vers": "vehicule"
+  },
+  {
+   "de": "arrivee",
+   "type": "avant",
+   "vers": "animaux"
+  },
+  {
+   "de": "choisir_commune",
+   "type": "avant",
+   "vers": "recherche_logement"
+  },
+  {
+   "de": "recherche_logement",
+   "type": "avant",
+   "vers": "bail"
+  },
+  {
+   "de": "lire_adresse",
+   "type": "avant",
+   "vers": "bail"
+  },
+  {
+   "de": "banque",
+   "type": "avant",
+   "vers": "bail"
+  },
+  {
+   "de": "bail",
+   "type": "avant",
+   "vers": "assurance_habitation"
+  },
+  {
+   "de": "bail",
+   "type": "avant",
+   "vers": "emmenagement"
+  },
+  {
+   "de": "emmenagement",
+   "type": "avant",
+   "vers": "energie"
+  },
+  {
+   "de": "emmenagement",
+   "type": "avant",
+   "vers": "telecom"
+  },
+  {
+   "de": "emmenagement",
+   "type": "avant",
+   "vers": "dechets"
+  },
+  {
+   "de": "demenager",
+   "type": "avant",
+   "vers": "emmenagement"
+  },
+  {
+   "de": "banque",
+   "type": "avant",
+   "vers": "achat"
+  },
+  {
+   "de": "lire_adresse",
+   "type": "avant",
+   "vers": "achat"
+  },
+  {
+   "de": "achat",
+   "type": "avant",
+   "vers": "assurance_habitation"
+  },
+  {
+   "de": "emploi",
+   "type": "avant",
+   "vers": "contrat_travail"
+  },
+  {
+   "de": "metiers_sante",
+   "type": "avant",
+   "vers": "emploi"
+  },
+  {
+   "de": "assurance_auto",
+   "type": "avant",
+   "vers": "vehicule"
+  },
+  {
+   "de": "impots_classes",
+   "type": "avant",
+   "vers": "conseil_fiscal"
+  },
+  {
+   "de": "conseil_fiscal",
+   "type": "avant",
+   "vers": "deductions"
+  },
+  {
+   "de": "deductions",
+   "type": "avant",
+   "vers": "declaration_impot"
+  },
+  {
+   "de": "luxtrust",
+   "type": "avant",
+   "vers": "declaration_impot"
+  },
+  {
+   "de": "langues",
+   "type": "avant",
+   "vers": "nationalite"
+  },
+  {
+   "de": "ecole",
+   "type": "avant",
+   "vers": "etudes"
+  },
+  {
+   "de": "conge_parental",
+   "type": "avant",
+   "vers": "garde"
+  },
+  {
+   "de": "chomage",
+   "type": "avant",
+   "vers": "emploi"
+  },
+  {
+   "de": "papiers",
+   "type": "avant",
+   "vers": "quitter"
+  },
+  {
+   "de": "matricule",
+   "type": "ouvre",
+   "vers": "sante_pratique"
+  },
+  {
+   "de": "matricule",
+   "type": "ouvre",
+   "vers": "maladie"
+  },
+  {
+   "de": "matricule",
+   "type": "ouvre",
+   "vers": "pension"
+  },
+  {
+   "de": "contrat_travail",
+   "type": "ouvre",
+   "vers": "conges"
+  },
+  {
+   "de": "contrat_travail",
+   "type": "ouvre",
+   "vers": "chomage"
+  },
+  {
+   "de": "emploi",
+   "type": "ouvre",
+   "vers": "impatries"
+  },
+  {
+   "de": "arrivee",
+   "type": "ouvre",
+   "vers": "allocations"
+  },
+  {
+   "de": "arrivee",
+   "type": "ouvre",
+   "vers": "vote"
+  },
+  {
+   "de": "achat",
+   "type": "ouvre",
+   "vers": "interets"
+  },
+  {
+   "de": "banque",
+   "type": "ouvre",
+   "vers": "luxtrust"
+  },
+  {
+   "de": "conge_parental",
+   "type": "ouvre",
+   "vers": "allocations"
+  },
+  {
+   "de": "etudes",
+   "type": "ouvre",
+   "vers": "allocations"
+  },
+  {
+   "de": "vote",
+   "type": "ouvre",
+   "vers": "nationalite"
+  },
+  {
+   "de": "maladie",
+   "type": "ouvre",
+   "vers": "handicap"
+  },
+  {
+   "de": "deces",
+   "type": "ouvre",
+   "vers": "pension"
+  },
+  {
+   "de": "couple",
+   "type": "change",
+   "vers": "impots_classes"
+  },
+  {
+   "de": "couple",
+   "type": "change",
+   "vers": "declaration_impot"
+  },
+  {
+   "de": "separation",
+   "type": "change",
+   "vers": "impots_classes"
+  },
+  {
+   "de": "separation",
+   "type": "change",
+   "vers": "allocations"
+  },
+  {
+   "de": "separation",
+   "type": "change",
+   "vers": "probleme_logement"
+  },
+  {
+   "de": "deces",
+   "type": "change",
+   "vers": "impots_classes"
+  },
+  {
+   "de": "achat",
+   "type": "change",
+   "vers": "declaration_impot"
+  },
+  {
+   "de": "independant",
+   "type": "change",
+   "vers": "declaration_impot"
+  },
+  {
+   "de": "independant",
+   "type": "change",
+   "vers": "matricule"
+  },
+  {
+   "de": "demenager",
+   "type": "change",
+   "vers": "vehicule"
+  },
+  {
+   "de": "demenager",
+   "type": "change",
+   "vers": "energie"
+  },
+  {
+   "de": "demenager",
+   "type": "change",
+   "vers": "animaux"
+  },
+  {
+   "de": "impatries",
+   "type": "change",
+   "vers": "impots_classes"
+  },
+  {
+   "de": "frontalier",
+   "type": "change",
+   "vers": "chomage"
+  },
+  {
+   "de": "frontalier",
+   "type": "change",
+   "vers": "allocations"
+  },
+  {
+   "de": "changements_2027",
+   "type": "change",
+   "vers": "impots_classes"
+  },
+  {
+   "de": "changements_2027",
+   "type": "change",
+   "vers": "allocations"
+  },
+  {
+   "de": "changements_2027",
+   "type": "change",
+   "vers": "energie"
+  },
+  {
+   "de": "cout_vie",
+   "type": "change",
+   "vers": "choisir_commune"
+  },
+  {
+   "de": "quitter",
+   "type": "change",
+   "vers": "pension"
+  },
+  {
+   "de": "quitter",
+   "type": "change",
+   "vers": "vehicule"
+  },
+  {
+   "de": "handicap",
+   "type": "change",
+   "vers": "declaration_impot"
+  },
+  {
+   "de": "pension",
+   "type": "change",
+   "vers": "declaration_impot"
+  },
+  {
+   "de": "bail",
+   "type": "mal",
+   "vers": "probleme_logement"
+  },
+  {
+   "de": "demenager",
+   "type": "mal",
+   "vers": "probleme_logement"
+  },
+  {
+   "de": "contrat_travail",
+   "type": "mal",
+   "vers": "probleme_travail"
+  },
+  {
+   "de": "maladie",
+   "type": "mal",
+   "vers": "probleme_travail"
+  },
+  {
+   "de": "probleme_travail",
+   "type": "mal",
+   "vers": "chomage"
+  },
+  {
+   "de": "couple",
+   "type": "mal",
+   "vers": "separation"
+  },
+  {
+   "de": "separation",
+   "type": "mal",
+   "vers": "violences"
+  },
+  {
+   "de": "chomage",
+   "type": "mal",
+   "vers": "coup_dur"
+  },
+  {
+   "de": "cout_vie",
+   "type": "mal",
+   "vers": "coup_dur"
+  },
+  {
+   "de": "probleme_logement",
+   "type": "mal",
+   "vers": "coup_dur"
+  },
+  {
+   "de": "telecom",
+   "type": "mal",
+   "vers": "reclamation"
+  },
+  {
+   "de": "energie",
+   "type": "mal",
+   "vers": "reclamation"
+  },
+  {
+   "de": "sante_pratique",
+   "type": "mal",
+   "vers": "reclamation"
+  },
+  {
+   "de": "assurance_auto",
+   "type": "mal",
+   "vers": "reclamation"
+  },
+  {
+   "de": "assurance_habitation",
+   "type": "mal",
+   "vers": "reclamation"
+  },
+  {
+   "de": "administration",
+   "type": "mal",
+   "vers": "reclamation"
+  },
+  {
+   "de": "banque",
+   "type": "mal",
+   "vers": "coup_dur"
+  },
+  {
+   "de": "arrivee",
+   "type": "aussi",
+   "vers": "administration"
+  },
+  {
+   "de": "garde",
+   "type": "aussi",
+   "vers": "ecole"
+  },
+  {
+   "de": "ecole",
+   "type": "aussi",
+   "vers": "langues"
+  },
+  {
+   "de": "transport",
+   "type": "aussi",
+   "vers": "choisir_commune"
+  },
+  {
+   "de": "transport",
+   "type": "aussi",
+   "vers": "frontalier"
+  },
+  {
+   "de": "sorties",
+   "type": "aussi",
+   "vers": "langues"
+  },
+  {
+   "de": "sorties",
+   "type": "aussi",
+   "vers": "garde"
+  },
+  {
+   "de": "logement_abordable",
+   "type": "aussi",
+   "vers": "achat"
+  },
+  {
+   "de": "logement_abordable",
+   "type": "aussi",
+   "vers": "recherche_logement"
+  },
+  {
+   "de": "handicap",
+   "type": "aussi",
+   "vers": "emploi"
+  },
+  {
+   "de": "administration",
+   "type": "aussi",
+   "vers": "luxtrust"
+  },
+  {
+   "de": "papiers",
+   "type": "aussi",
+   "vers": "administration"
+  },
+  {
+   "de": "papiers",
+   "type": "aussi",
+   "vers": "nationalite"
+  },
+  {
+   "de": "independant",
+   "type": "aussi",
+   "vers": "emploi"
+  },
+  {
+   "de": "metiers_sante",
+   "type": "aussi",
+   "vers": "sante_pratique"
+  },
+  {
+   "de": "assurance_sante",
+   "type": "aussi",
+   "vers": "sante_pratique"
+  },
+  {
+   "de": "assurance_sante",
+   "type": "aussi",
+   "vers": "deductions"
+  },
+  {
+   "de": "titre_sejour",
+   "type": "aussi",
+   "vers": "emploi"
+  },
+  {
+   "de": "pension",
+   "type": "aussi",
+   "vers": "deductions"
+  },
+  {
+   "de": "dechets",
+   "type": "aussi",
+   "vers": "animaux"
+  },
+  {
+   "de": "permis",
+   "type": "aussi",
+   "vers": "vehicule"
+  },
+  {
+   "de": "changements_2027",
+   "type": "aussi",
+   "vers": "cout_vie"
+  }
+ ]
+}

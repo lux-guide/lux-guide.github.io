@@ -12,13 +12,14 @@
   // dans aucune langue : _outils/pages.js refuse une traduction absente de cette liste.
   if (/\/(violences|violence-help|violencia|violencia-ayuda|gewalt-hilfe|violenza)\.html$/.test(location.pathname)) return;
   var MOTS = {
-    fr: ["Ce site utilise des cookies.", "Détails", "Refuser", "Accepter", "Si vous acceptez, Google Analytics compte les visites. Ce que vous remplissez, comme votre salaire ou votre commune, reste sur votre appareil dans tous les cas, pour ne pas avoir à le saisir de nouveau. Vous pouvez l'effacer dans les réglages, « Mes données »."],
-    en: ["This site uses cookies.", "Details", "Decline", "Accept", "If you accept, Google Analytics counts visits. What you enter, such as your salary or your commune, is kept on your device either way, so you do not have to fill it in again. You can erase it in the settings, under “Mes données”."],
-    pt: ["Este site usa cookies.", "Detalhes", "Recusar", "Aceitar", "Se aceitar, o Google Analytics conta as visitas. O que preenche, como o seu salário ou o seu município, fica sempre no seu aparelho, para não ter de o escrever outra vez. Pode apagá-lo nas definições, em « Mes données »."],
-    de: ["Diese Website verwendet Cookies.", "Details", "Ablehnen", "Annehmen", "Wenn Sie annehmen, zählt Google Analytics die Besuche. Was Sie eingeben, etwa Ihr Gehalt oder Ihre Gemeinde, bleibt in jedem Fall auf Ihrem Gerät, damit Sie es nicht noch einmal eingeben müssen. Löschen können Sie es in den Einstellungen unter « Mes données »."],
-    it: ["Questo sito usa i cookie.", "Dettagli", "Rifiuta", "Accetta", "Se accetta, Google Analytics conta le visite. Quello che inserisce, come lo stipendio o il comune, resta in ogni caso sul Suo dispositivo, per non doverlo scrivere di nuovo. Può cancellarlo nelle impostazioni, in « Mes données »."],
-    es: ["Este sitio usa cookies.", "Detalles", "Rechazar", "Aceptar", "Si acepta, Google Analytics cuenta las visitas. Lo que usted escribe, como su salario o su municipio, se queda siempre en su dispositivo, para no tener que escribirlo otra vez. Puede borrarlo en los ajustes, en « Mes données »."]
+    fr: ["Ce site utilise des cookies.", "Détails", "Refuser", "Accepter", "Si vous acceptez, Google Analytics compte les visites, et le site retient sur votre appareil les thèmes que vous lisez, pour choisir la carte de l'accueil. Ce que vous remplissez, comme votre salaire ou votre commune, reste sur votre appareil dans tous les cas, pour ne pas avoir à le saisir de nouveau. Vous pouvez l'effacer dans les réglages, « Mes données »."],
+    en: ["This site uses cookies.", "Details", "Decline", "Accept", "If you accept, Google Analytics counts visits, and the site remembers on your device which topics you read, to choose the map on the home page. What you enter, such as your salary or your commune, is kept on your device either way, so you do not have to fill it in again. You can erase it in the settings, under “Mes données”."],
+    pt: ["Este site usa cookies.", "Detalhes", "Recusar", "Aceitar", "Se aceitar, o Google Analytics conta as visitas, e o site guarda no seu aparelho os temas que lê, para escolher o mapa da página inicial. O que preenche, como o seu salário ou o seu município, fica sempre no seu aparelho, para não ter de o escrever outra vez. Pode apagá-lo nas definições, em « Mes données »."],
+    de: ["Diese Website verwendet Cookies.", "Details", "Ablehnen", "Annehmen", "Wenn Sie annehmen, zählt Google Analytics die Besuche, und die Website merkt sich auf Ihrem Gerät, welche Themen Sie lesen, um die Karte der Startseite auszuwählen. Was Sie eingeben, etwa Ihr Gehalt oder Ihre Gemeinde, bleibt in jedem Fall auf Ihrem Gerät, damit Sie es nicht noch einmal eingeben müssen. Löschen können Sie es in den Einstellungen unter « Mes données »."],
+    it: ["Questo sito usa i cookie.", "Dettagli", "Rifiuta", "Accetta", "Se accetta, Google Analytics conta le visite, e il sito ricorda sul Suo dispositivo i temi che legge, per scegliere la mappa della pagina iniziale. Quello che inserisce, come lo stipendio o il comune, resta in ogni caso sul Suo dispositivo, per non doverlo scrivere di nuovo. Può cancellarlo nelle impostazioni, in « Mes données »."],
+    es: ["Este sitio usa cookies.", "Detalles", "Rechazar", "Aceptar", "Si acepta, Google Analytics cuenta las visitas, y el sitio recuerda en su dispositivo los temas que lee, para elegir el mapa de la portada. Lo que usted escribe, como su salario o su municipio, se queda siempre en su dispositivo, para no tener que escribirlo otra vez. Puede borrarlo en los ajustes, en « Mes données »."]
   };
+  var sujet = (document.currentScript || { getAttribute: function () { return null; } }).getAttribute("data-sujet");
   var charge = false, bandeau = null, retour = null;
 
   function lire() {
@@ -52,9 +53,18 @@
       });
     });
   }
+  // Les thèmes lus, pour la carte de l'accueil (app/accueil.js). Un compte par thème, sur
+  // l'appareil et nulle part ailleurs : rien de tout cela ne part vers Google.
+  var GOUTS = "luxguide.gouts.v1", PANNEAUX = { budget: "sal_med", simulateur: "sal_med", trouver: "loyer", carte: "loyer", lignes: "trajet", jeux: "part_moins15" };
+  function gouts(f) {
+    try { var g = JSON.parse(localStorage.getItem(GOUTS)) || {}; f(g); localStorage.setItem(GOUTS, JSON.stringify(g)); } catch (e) { /* stockage indisponible */ }
+  }
+  function lu(m) { if (m && lire() === "oui") gouts(function (g) { g.lus = g.lus || {}; g.lus[m] = Math.min(20, (g.lus[m] || 0) + 1); }); }
+  window.addEventListener("hashchange", function () { lu(PANNEAUX[location.hash.slice(1)]); });
+
   function choisir(c) {
     try { localStorage.setItem(CLE, JSON.stringify({ choix: c, le: Date.now() })); } catch (e) { /* la question reviendra */ }
-    if (c === "oui") mesurer(); else arreter();
+    if (c === "oui") { mesurer(); lu(sujet); } else { arreter(); gouts(function (g) { delete g.lus; }); }
     bandeau.remove(); bandeau = null;
     if (retour && retour.focus) retour.focus();
     retour = null;
@@ -103,6 +113,6 @@
   });
 
   var choix = lire();
-  if (choix === "oui") mesurer();
+  if (choix === "oui") { mesurer(); lu(sujet); }
   else if (choix !== "non") demander();
 })();

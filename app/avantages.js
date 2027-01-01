@@ -61,7 +61,7 @@
       titre: "Crédit d'impôt pour salariés",
       chiffre: "600 €", sous: "par an, salaire brut de 11 266 à 40 000 €",
       court: "L'employeur le déduit lui-même de la retenue d'impôt sur le salaire.",
-      texte: "Un crédit d'impôt vient en déduction de la retenue sur salaire, et l'employeur l'applique lui-même sur la base de la fiche de retenue. Il vaut 600 euros par an pour un salaire brut annuel de 11 266 à 40 000 euros, puis diminue jusqu'à 80 000 euros, à partir desquels il n'est plus accordé. Un crédit d'impôt CO2 de 216 euros par an suit la même logique jusqu'à 40 000 euros, dégressif ensuite ; il passe à 240 euros au 1er janvier 2027, avec les mêmes limites de salaire. Deux autres crédits changent au 1er janvier 2027 : le crédit d'impôt salaire social minimum, pour un brut mensuel de 1 800 à 3 600 euros, passe de 81 à 179 euros par mois au plus, puis à 200 euros à partir du 1er juillet 2027, et le crédit d'impôt conjoncture prend fin le 31 décembre 2026.",
+      texte: "Un crédit d'impôt vient en déduction de la retenue sur salaire, et l'employeur l'applique lui-même sur la base de la fiche de retenue. Il vaut 600 euros par an pour un salaire brut annuel de 11 266 à 40 000 euros, puis diminue jusqu'à 80 000 euros, à partir desquels il n'est plus accordé. Un crédit d'impôt CO2 de 240 euros par an suit la même logique jusqu'à 40 000 euros, dégressif ensuite. Le crédit d'impôt salaire social minimum, pour un brut mensuel de 1 800 à 3 600 euros, est de 179 euros par mois au plus depuis le 1er janvier 2027, et de 200 euros à partir du 1er juillet 2027. Le crédit d'impôt conjoncture a pris fin le 31 décembre 2026.",
       savoir: "Il est imputable et restituable : si la retenue est inférieure au crédit, la différence est versée au salarié.",
       sources: [{ t: "Administration des contributions directes, CIS et CI-CO2 salarié à partir de 2026", u: "https://impotsdirects.public.lu/fr/az/c/credit-impot-salaries/cis2026.html" },
         { t: "Legilux, loi du 18 décembre 2026, budget 2027 (page lue le 24 décembre 2026)", u: "https://legilux.public.lu/eli/etat/leg/loi/2026/12/18/a673/jo" },
@@ -239,11 +239,11 @@
     {
       id: "allocations", moment: "famille", mode: "demande",
       titre: "Allocations familiales",
-      chiffre: "315,04 €", sous: "par mois et par enfant, 361,18 € à partir du 1er janvier 2027",
+      chiffre: "361,18 €", sous: "par mois et par enfant, plus dès 6 ans et dès 12 ans",
       // Lu par budget.js, qui prend le montant de l'année choisie.
       parAnnee: { "2026": "315,04 €", "2027": "361,18 €" },
       court: "Dès que l'enfant réside au Luxembourg, sans condition de nationalité.",
-      texte: "Toute famille dont l'enfant réside au Luxembourg reçoit une allocation de 315,04 euros par mois et par enfant, majorée de 23,81 euros au-delà de six ans et de 59,44 euros au-delà de douze ans, valeurs du 1er juin au 31 décembre 2026. À partir du 1er janvier 2027, l'allocation est de 361,18 euros par mois avant six ans, 384,99 euros de six à onze ans et 435,99 euros à partir de douze ans. Il n'y a aucune condition de nationalité. Une allocation de rentrée scolaire s'y ajoute chaque année en août, sans démarche.",
+      texte: "Toute famille dont l'enfant réside au Luxembourg reçoit une allocation. Depuis le 1er janvier 2027, elle est de 361,18 euros par mois avant six ans, 384,99 euros de six à onze ans et 435,99 euros à partir de douze ans. Il n'y a aucune condition de nationalité. Une allocation de rentrée scolaire s'y ajoute chaque année en août, sans démarche.",
       savoir: "Seule la première demande est à faire, auprès de la Caisse pour l'avenir des enfants. Les montants suivent l'indexation, ils sont revalorisés à chaque tranche indiciaire.",
       sources: [{ t: "Caisse pour l'avenir des enfants, montants de l'allocation", u: "https://cae.public.lu/fr/allocations/allocation-pour-lavenir-des-enfants/montants.html" },
         { t: "CAE, réforme de l'allocation familiale au 1er janvier 2027 (page lue le 24 décembre 2026)", u: "https://cae.public.lu/fr/actualites/2026/reform-alloc-fam.html" },
@@ -266,9 +266,9 @@
     {
       id: "conge-parental", moment: "famille", mode: "demande",
       titre: "Congé parental indemnisé",
-      chiffre: "2 771 à 4 619 €", sous: "par mois à temps plein, par parent ; 2 876 à 4 794 € à partir du 1er janvier 2027",
+      chiffre: "2 876 à 4 794 €", sous: "par mois à temps plein, par parent",
       court: "Une indemnité remplace le salaire pendant le congé, pour chaque parent.",
-      texte: "Chaque parent peut prendre un congé parental indemnisé par la Caisse pour l'avenir des enfants, en remplacement du salaire. À temps plein, l'indemnité est calculée sur le revenu des douze mois précédents, avec une limite inférieure de 2 771,33 euros et une limite supérieure de 4 618,88 euros par mois, montants publiés par la caisse en mai 2026 et valables jusqu'au 31 décembre. À partir du 1er janvier 2027, les limites sont de 2 876,60 et 4 794,34 euros, et la caisse adapte l'indemnité d'office. L'indemnité est soumise aux cotisations et à l'impôt, la caisse figurant comme employeur sur la fiche de retenue.",
+      texte: "Chaque parent peut prendre un congé parental indemnisé par la Caisse pour l'avenir des enfants, en remplacement du salaire. À temps plein, l'indemnité est calculée sur le revenu des douze mois précédents, avec une limite inférieure de 2 876,60 euros et une limite supérieure de 4 794,34 euros par mois depuis le 1er janvier 2027. Pour un congé commencé avant, la caisse adapte l'indemnité d'office. L'indemnité est soumise aux cotisations et à l'impôt, la caisse figurant comme employeur sur la fiche de retenue.",
       savoir: "Le congé se demande à l'employeur puis à la caisse, avec des délais qui dépendent du moment choisi. Le calculateur officiel donne le montant sur votre revenu.",
       sources: [{ t: "Caisse pour l'avenir des enfants, montants du congé parental (page lue le 24 décembre 2026)", u: "https://cae.public.lu/fr/conge-parental/informations-generales/montants.html" },
         { t: "CAE, hausse du salaire social minimum au 1er janvier 2027 (page lue le 24 décembre 2026)", u: "https://cae.public.lu/fr/actualites/2026/hausse-salaire-minim.html" },
@@ -398,15 +398,15 @@
     {
       id: "vie-chere", moment: "quotidien", mode: "demande",
       titre: "Complément de vie chère",
-      chiffre: "2 477 à 4 958 €", sous: "par an à partir du 1er janvier 2027, selon la taille du ménage, plus des suppléments par enfant",
-      court: "Pour un ménage à revenu modeste. L'aide de 2026 se demande au plus tard le 31 décembre 2026.",
-      texte: "Au 1er janvier 2027, le complément de vie chère remplace l'allocation de vie chère et la prime énergie. Il vaut par an 2 477,42 euros pour une personne seule, 3 097,57 pour deux, 3 717,72 pour trois, 4 337,87 pour quatre et 4 958,02 à partir de cinq. S'y ajoutent 307,50 euros par enfant de 4 ou 5 ans, 1 025,08 euros de 6 à 11 ans, 3 075,05 euros de 12 à 29 ans en cours de scolarité, et 2 460,06 euros pour une personne de 65 ans ou pensionnée. Le montant est entier jusqu'à une limite de revenu brut, au moins 2 778,87 euros par mois pour une personne seule, puis il diminue et s'arrête à 1,4 fois cette limite. Pour 2026, le Fonds national de solidarité verse, sur demande, une allocation de vie chère aux ménages à revenu modeste : 1 817 euros pour une personne seule, 2 272 euros pour deux, 2 727 pour trois, 3 182 pour quatre, 3 637 à partir de cinq. Une prime énergie s'y ajoute, de 600 euros pour une personne seule à 1 200 euros à partir de cinq. Le revenu brut mensuel ne doit pas dépasser 2 710,52 euros pour une personne seule, davantage selon la taille du ménage.",
-      savoir: "Il faut résider au Luxembourg sans interruption depuis trois mois. L'aide de 2026 se demande au plus tard le 31 décembre 2026. Le complément de 2027 se demande une seule fois au Fonds national de solidarité, il est versé par trimestre, et la loi ne fixe pas de date limite. La même demande peut servir pour la subvention de loyer, avec une copie du bail ; le formulaire n'était pas publié au 24 décembre 2026.",
-      sources: [{ t: "Guichet.lu, allocation de vie chère et prime énergie (page lue le 24 décembre 2026)", u: "https://guichet.public.lu/fr/citoyens/aides/famille-education/revenus-modestes/allocation-vie-chere.html" },
-        { t: "Legilux, loi du 18 décembre 2026, complément de vie chère (page lue le 24 décembre 2026)", u: "https://legilux.public.lu/eli/etat/leg/loi/2026/12/18/a666/jo" },
-        { t: "Gouvernement luxembourgeois, complément de vie chère, 27 février 2026 (page lue le 24 décembre 2026)", u: "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/02-fevrier/27-mifa-cvc.html" }],
-      verifie: "18 septembre 2026",
-      lien: { fiche: "changements_2027", texte: "Fiche « Ce qui change au 1er janvier 2027 »" }
+      chiffre: "2 477 à 4 958 €", sous: "par an, selon la taille du ménage, plus des suppléments par enfant",
+      court: "Pour un ménage à revenu modeste. Le formulaire est sur Guichet.lu.",
+      texte: "Depuis le 1er janvier 2027, le complément de vie chère remplace l'allocation de vie chère et la prime énergie. Il vaut par an 2 477,42 euros pour une personne seule, 3 097,57 pour deux, 3 717,72 pour trois, 4 337,87 pour quatre et 4 958,02 à partir de cinq. S'y ajoutent 307,50 euros par enfant de 4 ou 5 ans, 1 025,08 euros de 6 à 11 ans, 3 075,05 euros de 12 à 29 ans en cours de scolarité, et 2 460,06 euros pour une personne de 65 ans ou pensionnée. Le montant est entier jusqu'à un revenu brut de 2 884,44 euros par mois pour une personne seule, 4 326,17 pour deux, 5 191,20 pour trois et 6 056,24 pour quatre. Au-dessus, il diminue et s'arrête à 1,4 fois cette limite.",
+      savoir: "Il faut résider au Luxembourg sans interruption depuis trois mois. Envoyez le formulaire signé au Fonds national de solidarité, B.P. 2411, L-1024 Luxembourg. Vous aviez l'aide l'an dernier ? Un formulaire déjà rempli arrive chez vous : signez-le et renvoyez-le. L'argent est versé en janvier, avril, juillet et octobre. La même demande peut servir pour la subvention de loyer, avec une copie du bail.",
+      sources: [{ t: "Guichet.lu, complément de vie chère (page lue le 1er janvier 2027)", u: "https://guichet.public.lu/fr/citoyens/aides/famille-education/revenus-modestes/complement-vie-chere.html" },
+        { t: "Fonds national de solidarité, montant du complément (page lue le 1er janvier 2027)", u: "https://fns.public.lu/fr/cvc/montant.html" },
+        { t: "Legilux, loi du 18 décembre 2026, complément de vie chère (page lue le 24 décembre 2026)", u: "https://legilux.public.lu/eli/etat/leg/loi/2026/12/18/a666/jo" }],
+      verifie: "1er janvier 2027",
+      lien: { fiche: "changements_2027", texte: "Fiche « Ce qui a changé au 1er janvier 2027 »" }
     }
   ];
 

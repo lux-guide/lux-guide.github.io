@@ -4,9 +4,10 @@
 @media (min-width: 860px) { .lt-choix { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .lt-choix h2 { font-family: inherit; font-size: 15px; font-weight: 650; letter-spacing: 0; margin: 0 0 6px; color: var(--muted); }
 .lt-choix ul { list-style: none; margin: 0; padding: 0; }
-.lt-choix a { display: block; padding: 11px 0; border-top: 1px solid var(--border); color: var(--text); text-decoration: none; }
+.lt-choix a { display: grid; grid-template-columns: 42px minmax(0, 1fr); gap: 0 14px; align-items: start; padding: 11px 0; border-top: 1px solid var(--border); color: var(--text); text-decoration: none; }
 .lt-choix b { display: block; font-weight: 600; }
-.lt-choix span { font-size: 14.5px; color: var(--muted); }
+.lt-choix .ico-c { grid-row: 1 / span 2; margin-top: 2px; }
+.lt-choix span:not(.ico-c) { font-size: 14.5px; color: var(--muted); }
 .lt-choix a:hover b { color: var(--accent); }
 .lt-choix a[aria-current] { box-shadow: -14px 0 0 var(--surface), -17px 0 0 var(--accent); }
 .lt-choix a[aria-current] b { color: var(--accent); }
