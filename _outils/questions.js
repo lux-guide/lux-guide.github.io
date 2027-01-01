@@ -1516,6 +1516,7 @@ var ATTENDU = {
   "Puis-je annuler un contrat de travail signé avant de commencer ?": "contrat_travail",
   "Je suis frontalier, ai-je droit au congé parental luxembourgeois ?": "conge_parental",
   "Je suis citoyen de l'Union européenne, ai-je besoin d'une autorisation pour venir travailler ?": "arrivee", "Faut-il un visa quand on est français ?": "arrivee", "Je suis portugais, ai-je besoin d'un permis de travail ?": "arrivee",
+  "Comment devenir bénévole au Luxembourg ?": "langues", "Comment devenir bénévole ?": "langues", "Je veux faire du bénévolat": "langues", "Comment devenir pompier volontaire ?": "langues",
   "Ai-je droit à la préretraite ?": "pension", "Comment partir en préretraite à 57 ans ?": "pension", "préretraite travail de nuit": "pension",
   "Frontalier : ai-je droit au congé parental ?": "conge_parental",
   "Frontalier : ai-je droit au chômage luxembourgeois ?": "chomage",

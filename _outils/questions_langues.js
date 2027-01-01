@@ -10,6 +10,7 @@ var ATTENDU = {
   en: {
     "parental leave for cross-border workers in Luxembourg": "conge_parental",
     "am I entitled to préretraite": "pension",
+    "how do I become a volunteer": "langues",
     "I am an EU citizen, do I need a work permit": "arrivee",
     "I signed a job contract but want to cancel before starting": "contrat_travail",
     "fired by text message": "probleme_travail", "affordable housing for cross-border workers": "logement_abordable",
@@ -136,6 +137,7 @@ var ATTENDU = {
   pt: {
     "licença parental para trabalhador fronteiriço": "conge_parental",
     "tenho direito à pré-reforma": "pension",
+    "como posso ser voluntário": "langues",
     "sou cidadão da União Europeia, preciso de visto": "arrivee",
     "assinei um contrato de trabalho mas quero desistir antes de começar": "contrat_travail",
     "despedido por SMS": "probleme_travail",
@@ -262,6 +264,7 @@ var ATTENDU = {
   de: {
     "Elternurlaub für Grenzgänger in Luxemburg": "conge_parental",
     "habe ich Anspruch auf den Vorruhestand": "pension",
+    "wie kann ich mich ehrenamtlich engagieren": "langues",
     "ich bin EU-Bürger, brauche ich eine Arbeitserlaubnis": "arrivee",
     "kann ich einen unterschriebenen Arbeitsvertrag vor dem ersten Tag rückgängig machen": "contrat_travail",
     "Ist eine Kündigung per WhatsApp gültig": "probleme_travail",
@@ -388,6 +391,7 @@ var ATTENDU = {
   it: {
     "congedo parentale per un frontaliere": "conge_parental",
     "ho diritto al prepensionamento": "pension",
+    "come posso fare volontariato": "langues",
     "sono cittadino dell'Unione europea, mi serve un visto": "arrivee",
     "ho firmato un contratto di lavoro ma voglio rinunciare prima di cominciare": "contrat_travail",
     "licenziato con un messaggio": "probleme_travail",
@@ -513,6 +517,7 @@ var ATTENDU = {
   es: {
     "permiso parental para trabajador fronterizo": "conge_parental",
     "tengo derecho a la prejubilación": "pension",
+    "cómo puedo ser voluntario": "langues",
     "soy ciudadano de la Unión Europea, necesito visado": "arrivee",
     "firmé un contrato de trabajo pero quiero renunciar antes de empezar": "contrat_travail",
     "me han despedido por WhatsApp": "probleme_travail",
