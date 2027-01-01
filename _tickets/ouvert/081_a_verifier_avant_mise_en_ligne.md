@@ -9,6 +9,8 @@ Liste courte pour la relecture de l'auteur : une ligne par point, avec la source
 - Préretraite : âge de 57 ans, 5 ans dans l'entreprise, 20 ans de travail posté, 3 années au plus, taux de 85, 80 puis 75 % et plafond cotisable relus dans le Code du travail, articles L. 582-2, L. 583-1, L. 584-2 et L. 585-1, version consolidée au 1er janvier 2027 (`lois/textes/travail.json`). L'exemple à 4 000 euros (3 400, 3 200, 3 000) est mon calcul.
 - Congé parental du frontalier : 12 mois d'affiliation continue, 10 heures par semaine, contrat pendant tout le congé, et aucune condition de résidence, relus dans le Code du travail, article L. 234-43, version consolidée au 1er janvier 2027 (déjà cité par la fiche). Le délai de 15 jours pour la demande vient de la page de la Caisse pour l'avenir des enfants, pas de cet article.
 
+- Bail : garantie de 2 mois au plus, frais d'agence par moitié, moitié de la garantie rendue dans le mois, 10 % du loyer par mois de retard après mise en demeure, hausse de 10 % au plus et tous les 2 ans au plus, commission des loyers après un mois sans accord et pas avant six mois de bail : relus dans la loi du 21 septembre 2006, articles 3, 5, 8 et 11, version consolidée au 2 octobre 2026 (`lois/textes/bail.json`). La réponse sur la hausse de loyer est précisée d'après l'article 3.
+
 ## Source ancienne, chiffre non relu dans la loi
 
 - Aide financière pour un lycéen : page Guichet.lu du 05-08-2024 ; ni montant ni seuil donnés.
