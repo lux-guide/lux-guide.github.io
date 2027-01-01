@@ -2,6 +2,8 @@
 
 Type : contenu. Demandé par l'utilisateur le 28-12-2026.
 
+Tenu par : Lux guide (foyer), 1er janvier 2027.
+
 **Fait** : `lois/conventions.html` résume dix-huit conventions obligatoires pour tout un secteur (congé, prime de fin d'année, un point utile). Contenu : `_outils/conventions.js`.
 
 **Méthode**, à refaire quand un règlement change :
