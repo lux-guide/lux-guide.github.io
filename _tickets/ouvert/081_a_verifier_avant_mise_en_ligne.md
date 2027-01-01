@@ -45,3 +45,4 @@ Liste courte pour la relecture de l'auteur : une ligne par point, avec la source
 - Citoyen de l'Union sans emploi : réponse tirée de la loi du 29 août 2008, articles 5, 6, 8 et 9, version consolidée au 5 décembre 2026 (`lois/textes/immigration.json`). Le règlement qui chiffre les « ressources suffisantes » n'a pas été lu ; la réponse le dit.
 - Dividendes (moitié exonérée, 1 500 euros exonérés, 3 000 pour un couple, retenue de 15 %, modèle 180) : page Guichet.lu datée du 21-01-2013, lue en entier ; la loi de l'impôt sur le revenu (articles 115 et 148) n'est pas dans le dépôt et n'a pas été relue. La réponse donne la date de la page.
 - Convention avec la France : le PDF de la convention du 20 mars 2018 publié par l'ACD est une image sans texte, illisible d'ici.
+- Frais d'achat : l'exemple à 700 000 euros (49 000, 4 000 et 100 euros) est mon calcul à partir des taux de 7 % et du crédit de 45 000 euros lus sur Guichet.lu (23-12-2026).

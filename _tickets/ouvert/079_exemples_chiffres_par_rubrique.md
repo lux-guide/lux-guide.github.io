@@ -31,3 +31,7 @@ Tenu par : Lux guide (foyer), 1er janvier 2027.
 **Fait le 01-01-2027, garde et impôt** : « Les frais de crèche ou de femme de ménage réduisent-ils mes impôts ? » en six langues, d'après la page « abattement forfaitaire » des Contributions directes : 5 400 euros par an au plus, ni plus que les frais réels ni plus que 450 euros par mois, enfant de moins de 14 ans, une seule fois en cas de cumul. Deux exemples (300 euros par mois = 3 600 ; 700 euros par mois = 5 400). Deux essais en français, un par autre langue ; la tournure « déduire les frais de garde » y mène.
 
 **Pas vérifié** : les deux exemples sont mon calcul à partir des plafonds lus ; la page ne porte pas de date ; l'économie d'impôt réelle dépend du taux de chacun et n'est pas chiffrée.
+
+**Fait le 01-01-2027 (soir), achat** : « Quels frais s'ajoutent au prix d'achat d'un logement ? » donne maintenant les taux (7 %, soit 6 % d'enregistrement et 1 % de transcription), le crédit de 45 000 euros par acheteur et un exemple à 700 000 euros (49 000 euros de droits ; 4 000 euros pour un acheteur seul ; 100 euros au minimum pour deux acheteurs), en six langues. Source : Guichet.lu, crédit d'impôt sur les actes notariés, mise à jour le 23-12-2026, relue.
+
+**Pas vérifié** : l'exemple est mon calcul à partir des taux et du plafond lus ; les honoraires du notaire ne sont pas chiffrés ; le cas d'un logement neuf (part terrain et part construction) n'est pas traité.
