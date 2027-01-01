@@ -694,6 +694,7 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["Kita Kosten", "was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Ho sbagliato conto facendo un bonifico, che cosa faccio?": ["ho fatto un bonifico sbagliato, posso recuperare i soldi", "bonifico sbagliato"],
     "Eredito da un genitore che viveva in un altro Paese, devo pagare qui?": ["eredità in Italia"],
     "Il capo mi ha licenziato con un SMS o a voce, è valido?": ["licenziato con un messaggio", "licenziato su WhatsApp"],
     "Sono coperto se mi ammalo in vacanza in Italia?": ["tessera sanitaria europea", "malato in vacanza all'estero chi paga"],
