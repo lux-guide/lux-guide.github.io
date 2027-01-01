@@ -252,7 +252,7 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
-    "Kündigung per WhatsApp gültig": "probleme_travail",
+    "Ist eine Kündigung per WhatsApp gültig": "probleme_travail",
     "Post nachsenden beim Umzug": "demenager", "Paket verschicken Preis": "administration",
     "mein Reisepass ist abgelaufen": "papiers", "ich hatte einen Arbeitsunfall": "probleme_travail", "ich bin umgezogen was muss ich tun": "demenager", "mein Baby ist da was nun": "conge_parental", "mein Auto ist liegen geblieben": "assurance_auto", "Rente in Deutschland und Luxemburg": "pension",
     "Lottogewinn Steuern zahlen": "declaration_impot",

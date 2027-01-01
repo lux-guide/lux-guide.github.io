@@ -455,7 +455,7 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche", "quanto custa a creche"]
   },
   de: {
-    "Mein Chef hat mir per SMS oder mündlich gekündigt: Gilt das?": ["Kündigung per WhatsApp gültig", "mündliche Kündigung"],
+    "Mein Chef hat mir per SMS oder mündlich gekündigt: Gilt das?": ["Kündigung per WhatsApp gültig", "Ist eine Kündigung per WhatsApp gültig", "mündliche Kündigung"],
     "Bin ich versichert, wenn ich im Urlaub im Ausland krank werde?": ["europäische Krankenversicherungskarte"],
     "Ich habe den Briefträger verpasst: Wie lange hebt die Post meinen Brief oder mein Paket auf?": ["Einschreiben nicht abgeholt", "Paket verpasst"],
     "Was kostet es, einen Brief oder ein Paket zu verschicken?": ["was kostet eine Briefmarke"],
