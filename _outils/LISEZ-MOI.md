@@ -176,6 +176,13 @@ Le menu a six familles, rangées par besoin. En français, elles sont dans `app/
 
 Des journaux, on ne donne que le lien : leur texte leur appartient.
 
+## Les offres ponctuelles des banques
+
+`_outils/offres_banques.js` tient les offres limitées : `debut`, `fin`, `lien`, et le texte en six langues. Passer chaque
+lundi sur les sites de BIL, Raiffeisen, Spuerkeess et POST, ouvrir la page et le règlement de chaque offre, puis mettre
+`vu` au jour du passage. Une offre finie disparaît seule de la fiche, et `pages.js` rappelle de l'enlever du fichier.
+Dire ce que l'offre demande et ce qu'elle coûte ensuite, pas seulement le cadeau.
+
 ## Les échéances
 
 `app/echeances.js` tient les délais (`REGLES`) : `e` l'événement, `quand` le délai en clair, `d` le calcul, `s` la page

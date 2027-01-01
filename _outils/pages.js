@@ -190,7 +190,7 @@ function tete(o) {
     '<link rel="preload" href="../assets/polices/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>\n' +
     '<link rel="preload" href="../assets/polices/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>\n' +
     '<link rel="stylesheet" href="../' + v("app/styles.css") + '">\n<link rel="stylesheet" href="../' + v("app/entete.css") + '">\n' +
-    '<link rel="stylesheet" href="../fiches/page.css?v=14">\n' + (o.tableau ? '<link rel="stylesheet" href="../app/tableau.css?v=1">\n<script src="../app/tableau.js?v=1" defer></script>\n' : "") + (o.css ? '<link rel="stylesheet" href="' + o.css + '">\n' : "") +
+    '<link rel="stylesheet" href="../fiches/page.css?v=14">\n' + (o.tableau ? '<link rel="stylesheet" href="../app/tableau.css?v=2">\n<script src="../app/tableau.js?v=1" defer></script>\n' : "") + (o.css ? '<link rel="stylesheet" href="' + o.css + '">\n' : "") +
     '<script type="application/ld+json">' + JSON.stringify(o.ld).replace(/</g, "\\u003c") + "</script>\n" +
     '<script src="../' + v("app/mesure.js") + '" defer' + sujetDe(o) + '></script>\n</head>\n<body>\n\n' +
     (o.la ? enteteTrad(o.la, o.langues) : '<header class="top" id="entete" data-racine="../"></header>\n<script src="../' + v("app/entete.js") + '"></script>\n\n');
@@ -224,8 +224,31 @@ function corpsFiche(id, l, corps, rendu) {
     return rendu(p) + (i === 0 ? poser() : "");
   }).join("");
   if (poses !== S.length) throw new Error("Schéma sans place : " + l + "/" + id);
-  return h + tableauFiche(id, l);
+  return h + (id === "banque" ? offresBanques(l) : "") + tableauFiche(id, l);
 }
+// Les offres ponctuelles des banques (_outils/offres_banques.js) : début, fin, et le compte à rebours.
+// Le jour se lit dans le navigateur : une offre finie disparaît sans attendre une mise en ligne.
+var OFFRES_B = require("./offres_banques.js");
+(function () {
+  var j = new Date().toISOString().slice(0, 10);
+  OFFRES_B.offres.forEach(function (o) { if (o.fin && o.fin < j) console.log("Offre finie, à enlever de _outils/offres_banques.js : " + o.fr[0] + ", " + o.fin); });
+  if (new Date(j) - new Date(OFFRES_B.vu) > 7 * 864e5) console.log("Offres des banques lues le " + OFFRES_B.vu + " : repasser sur leurs sites (_outils/offres_banques.js)");
+})();
+function offresBanques(l) {
+  var X = OFFRES_B.mots[l], L = LG[l], O = OFFRES_B.offres;
+  function dite(d) { var p = d.split("-"); return l === "fr" ? dateDite(d) : L.date(+p[2], L.mois[p[1] - 1], p[0]); }
+  if (!O.length) return "";
+  if (l !== "fr") O.forEach(function (o) { memesNombres(l + "/banque (offres)", o.fr, o[l]); });
+  // Plus aucune offre en cours : le titre part avec la dernière.
+  var fin = O.every(function (o) { return o.fin; }) ? O.map(function (o) { return o.fin; }).sort().pop() : "";
+  return '<section class="of"' + (fin ? ' data-fin="' + fin + '"' : "") + " data-dans='" + esc(JSON.stringify(X.dans)).replace(/'/g, "&#39;") + "' data-reste='" + esc(JSON.stringify(X.reste)).replace(/'/g, "&#39;") + "'><h2 id=\"offres\">" + esc(X.titre) + "</h2>\n<ul>" + O.map(function (o) {
+    var t = o[l];
+    return "<li" + (o.fin ? ' data-debut="' + o.debut + '" data-fin="' + o.fin + '"' : "") + "><small>" + esc(t[0]) + "</small><b>" + esc(insecable(t[1])) + "</b><p>" + esc(insecable(t[2])) + "</p>" +
+      (o.fin ? "<dl><div><dt>" + X.debut + "</dt><dd>" + esc(dite(o.debut)) + "</dd></div><div><dt>" + X.fin + "</dt><dd>" + esc(dite(o.fin)) + "</dd></div></dl><em hidden></em>" : '<p class="of-sans">' + esc(X.sans) + "</p>") +
+      '<a href="' + o.lien + '" hreflang="fr" rel="noopener">' + esc(X.lien) + "</a></li>";
+  }).join("\n") + '</ul>\n<p class="hint">' + esc(X.intro.replace("{vu}", dite(OFFRES_B.vu))) + "</p></section>\n" + PASSE + COMPTE;
+}
+var COMPTE = '<script>(function(){var d=new Date(),a=Date.UTC(d.getFullYear(),d.getMonth(),d.getDate()),s=document.querySelector(".of"),D=JSON.parse(s.getAttribute("data-dans")),R=JSON.parse(s.getAttribute("data-reste"));function n(x){return Math.round((Date.parse(x)-a)/864e5)}[].forEach.call(s.querySelectorAll("li[data-fin]"),function(e){var i=n(e.getAttribute("data-debut")),f=n(e.getAttribute("data-fin")),m=e.querySelector("em");if(f<0)return;m.textContent=(i>1?D[1].replace("#",i):i===1?D[0]:f>1?R[2].replace("#",f):R[f]);m.className=i>0?"of-tot":"";m.hidden=false})})()</script>\n';
 // Le tableau comparatif d'une fiche (_outils/tableaux.js), quand elle en a un.
 var TABLEAUX = require("./tableaux.js");
 function tableauFiche(id, l) {

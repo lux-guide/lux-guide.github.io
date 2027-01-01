@@ -292,10 +292,10 @@
    "C'est quoi la CMCM ?": "810ea9cd2cc5"
   },
   "banque": {
-   "corps": "018bb76126ed",
+   "corps": "fe7c3c526964",
    "Je me suis fait arnaquer sur internet, que faire ?": "f0e83cd51e3d",
    "J'ai signé un crédit à la consommation, puis-je changer d'avis ?": "55c86d6c545e",
-   "Peut-on prêter son argent à l'État luxembourgeois ?": "2599d4428a5f",
+   "Peut-on prêter son argent à l'État luxembourgeois ?": "59fd5f0f77da",
    "J'ai payé en plusieurs fois, puis-je annuler ?": "6d9ef23c3ef4",
    "La banque me refuse un crédit, puis-je savoir pourquoi ?": "989ddd4ef681",
    "Ma carte a été débitée deux fois ou sans mon accord, que faire ?": "b62b70deb7b5",
@@ -305,15 +305,17 @@
    "Mon compte est à découvert, que peut faire la banque ?": "f43ba6508513",
    "Je veux changer de banque, est-ce compliqué ?": "d50b8fd52b9a",
    "J'ai perdu ma carte bancaire, ou on me l'a volée, que faire ?": "11d011c34040",
-   "Quelle banque est la moins chère au Luxembourg ?": "8a3bbad24d6b",
+   "Quelle banque est la moins chère au Luxembourg ?": "40196a0f476c",
    "Payconiq ne marche plus, par quoi le remplacer ?": "a1ffa6c3f523",
    "Combien coûte l'envoi d'argent à l'étranger ?": "db9a398d8e0b",
-   "Retirer de l'argent au distributeur est-il payant ?": "2b725134f9a5",
+   "Retirer de l'argent au distributeur est-il payant ?": "43a40cba708c",
    "Une société a pris de l'argent sur mon compte, puis-je annuler le prélèvement ?": "ab231ff41f48",
    "Combien d'argent liquide puis-je transporter en voyage ?": "f13b5d28df96",
    "Comment fermer mon compte bancaire ?": "a30cc6f781c2",
    "La banque me demande d'où vient mon argent, est-ce normal ?": "5d66ff141636",
-   "Quelle banque pour un étudiant ou un enfant ?": "b45408cdb79d"
+   "Quelle banque pour un étudiant ou un enfant ?": "301f22d0367d",
+   "Que faire si ING ferme mon compte ?": "f4b72e2ea147",
+   "Quelles offres de bienvenue les banques font-elles en ce moment ?": "9fd9bf8ea4e6"
   },
   "transport": {
    "corps": "ac618b6fa728",
@@ -1137,10 +1139,10 @@
    "C'est quoi la CMCM ?": "810ea9cd2cc5"
   },
   "banque": {
-   "corps": "018bb76126ed",
+   "corps": "fe7c3c526964",
    "Je me suis fait arnaquer sur internet, que faire ?": "f0e83cd51e3d",
    "J'ai signé un crédit à la consommation, puis-je changer d'avis ?": "55c86d6c545e",
-   "Peut-on prêter son argent à l'État luxembourgeois ?": "2599d4428a5f",
+   "Peut-on prêter son argent à l'État luxembourgeois ?": "59fd5f0f77da",
    "J'ai payé en plusieurs fois, puis-je annuler ?": "6d9ef23c3ef4",
    "La banque me refuse un crédit, puis-je savoir pourquoi ?": "989ddd4ef681",
    "Ma carte a été débitée deux fois ou sans mon accord, que faire ?": "b62b70deb7b5",
@@ -1150,15 +1152,17 @@
    "Mon compte est à découvert, que peut faire la banque ?": "f43ba6508513",
    "Je veux changer de banque, est-ce compliqué ?": "d50b8fd52b9a",
    "J'ai perdu ma carte bancaire, ou on me l'a volée, que faire ?": "11d011c34040",
-   "Quelle banque est la moins chère au Luxembourg ?": "8a3bbad24d6b",
+   "Quelle banque est la moins chère au Luxembourg ?": "40196a0f476c",
    "Payconiq ne marche plus, par quoi le remplacer ?": "a1ffa6c3f523",
    "Combien coûte l'envoi d'argent à l'étranger ?": "db9a398d8e0b",
-   "Retirer de l'argent au distributeur est-il payant ?": "2b725134f9a5",
+   "Retirer de l'argent au distributeur est-il payant ?": "43a40cba708c",
    "Une société a pris de l'argent sur mon compte, puis-je annuler le prélèvement ?": "ab231ff41f48",
    "Combien d'argent liquide puis-je transporter en voyage ?": "f13b5d28df96",
    "Comment fermer mon compte bancaire ?": "a30cc6f781c2",
    "La banque me demande d'où vient mon argent, est-ce normal ?": "5d66ff141636",
-   "Quelle banque pour un étudiant ou un enfant ?": "b45408cdb79d"
+   "Quelle banque pour un étudiant ou un enfant ?": "301f22d0367d",
+   "Que faire si ING ferme mon compte ?": "f4b72e2ea147",
+   "Quelles offres de bienvenue les banques font-elles en ce moment ?": "9fd9bf8ea4e6"
   },
   "transport": {
    "corps": "ac618b6fa728",
@@ -1982,10 +1986,10 @@
    "C'est quoi la CMCM ?": "810ea9cd2cc5"
   },
   "banque": {
-   "corps": "018bb76126ed",
+   "corps": "fe7c3c526964",
    "Je me suis fait arnaquer sur internet, que faire ?": "f0e83cd51e3d",
    "J'ai signé un crédit à la consommation, puis-je changer d'avis ?": "55c86d6c545e",
-   "Peut-on prêter son argent à l'État luxembourgeois ?": "2599d4428a5f",
+   "Peut-on prêter son argent à l'État luxembourgeois ?": "59fd5f0f77da",
    "J'ai payé en plusieurs fois, puis-je annuler ?": "6d9ef23c3ef4",
    "La banque me refuse un crédit, puis-je savoir pourquoi ?": "989ddd4ef681",
    "Ma carte a été débitée deux fois ou sans mon accord, que faire ?": "b62b70deb7b5",
@@ -1995,15 +1999,17 @@
    "Mon compte est à découvert, que peut faire la banque ?": "f43ba6508513",
    "Je veux changer de banque, est-ce compliqué ?": "d50b8fd52b9a",
    "J'ai perdu ma carte bancaire, ou on me l'a volée, que faire ?": "11d011c34040",
-   "Quelle banque est la moins chère au Luxembourg ?": "8a3bbad24d6b",
+   "Quelle banque est la moins chère au Luxembourg ?": "40196a0f476c",
    "Payconiq ne marche plus, par quoi le remplacer ?": "a1ffa6c3f523",
    "Combien coûte l'envoi d'argent à l'étranger ?": "db9a398d8e0b",
-   "Retirer de l'argent au distributeur est-il payant ?": "2b725134f9a5",
+   "Retirer de l'argent au distributeur est-il payant ?": "43a40cba708c",
    "Une société a pris de l'argent sur mon compte, puis-je annuler le prélèvement ?": "ab231ff41f48",
    "Combien d'argent liquide puis-je transporter en voyage ?": "f13b5d28df96",
    "Comment fermer mon compte bancaire ?": "a30cc6f781c2",
    "La banque me demande d'où vient mon argent, est-ce normal ?": "5d66ff141636",
-   "Quelle banque pour un étudiant ou un enfant ?": "b45408cdb79d"
+   "Quelle banque pour un étudiant ou un enfant ?": "301f22d0367d",
+   "Que faire si ING ferme mon compte ?": "f4b72e2ea147",
+   "Quelles offres de bienvenue les banques font-elles en ce moment ?": "9fd9bf8ea4e6"
   },
   "transport": {
    "corps": "ac618b6fa728",
@@ -2570,10 +2576,10 @@
    "Qui déclare l'entrée à la sécurité sociale ?": "dae600ecda2c"
   },
   "banque": {
-   "corps": "018bb76126ed",
+   "corps": "fe7c3c526964",
    "Je me suis fait arnaquer sur internet, que faire ?": "f0e83cd51e3d",
    "J'ai signé un crédit à la consommation, puis-je changer d'avis ?": "55c86d6c545e",
-   "Peut-on prêter son argent à l'État luxembourgeois ?": "2599d4428a5f",
+   "Peut-on prêter son argent à l'État luxembourgeois ?": "59fd5f0f77da",
    "J'ai payé en plusieurs fois, puis-je annuler ?": "6d9ef23c3ef4",
    "La banque me refuse un crédit, puis-je savoir pourquoi ?": "989ddd4ef681",
    "Ma carte a été débitée deux fois ou sans mon accord, que faire ?": "b62b70deb7b5",
@@ -2583,15 +2589,17 @@
    "Mon compte est à découvert, que peut faire la banque ?": "f43ba6508513",
    "Je veux changer de banque, est-ce compliqué ?": "d50b8fd52b9a",
    "J'ai perdu ma carte bancaire, ou on me l'a volée, que faire ?": "11d011c34040",
-   "Quelle banque est la moins chère au Luxembourg ?": "8a3bbad24d6b",
+   "Quelle banque est la moins chère au Luxembourg ?": "40196a0f476c",
    "Payconiq ne marche plus, par quoi le remplacer ?": "a1ffa6c3f523",
    "Combien coûte l'envoi d'argent à l'étranger ?": "db9a398d8e0b",
-   "Retirer de l'argent au distributeur est-il payant ?": "2b725134f9a5",
+   "Retirer de l'argent au distributeur est-il payant ?": "43a40cba708c",
    "Une société a pris de l'argent sur mon compte, puis-je annuler le prélèvement ?": "ab231ff41f48",
    "Combien d'argent liquide puis-je transporter en voyage ?": "f13b5d28df96",
    "Comment fermer mon compte bancaire ?": "a30cc6f781c2",
    "La banque me demande d'où vient mon argent, est-ce normal ?": "5d66ff141636",
-   "Quelle banque pour un étudiant ou un enfant ?": "b45408cdb79d"
+   "Quelle banque pour un étudiant ou un enfant ?": "301f22d0367d",
+   "Que faire si ING ferme mon compte ?": "f4b72e2ea147",
+   "Quelles offres de bienvenue les banques font-elles en ce moment ?": "9fd9bf8ea4e6"
   },
   "recherche_logement": {
    "corps": "65df36f09ffb",

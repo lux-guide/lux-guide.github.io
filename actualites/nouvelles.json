@@ -396,5 +396,19 @@
    "Guichet.lu, 12 novembre 2026",
    "https://guichet.public.lu/fr/citoyens/actualites/2026/novembre/12-phishing.html"
   ]
+ },
+ {
+  "id": "housing-bond-2027",
+  "date": "2027-01-01",
+  "fin": "2027-01-22",
+  "theme": "Argent",
+  "titre": "Housing Bond : prêter à l'État du 14 au 22 janvier",
+  "resume": "L'État emprunte 250 millions d'euros aux particuliers pour payer des logements abordables. On peut prêter de 1 000 à 100 000 euros par personne et par banque, pour 3 ans.",
+  "change": "Cela se fait auprès de sa banque, dès le 14 janvier à 14 heures. Le taux est annoncé à ce moment-là, et celle de 2026 était partie en moins d'une journée.",
+  "source": [
+   "Spuerkeess, Housing Bond",
+   "https://www.spuerkeess.lu/fr/housing-bond/"
+  ],
+  "fiche": "banque"
  }
 ]
