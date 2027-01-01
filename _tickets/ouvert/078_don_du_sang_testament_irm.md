@@ -41,3 +41,7 @@ Tenu par : Lux guide (foyer), 1er janvier 2027.
 **Fait le 01-01-2027** : « Comment demander les allocations familiales ? » sur la fiche Allocations, en six langues, d'après trois pages de la CAE lues (démarches, conditions générales, versement) : formulaire, acte de naissance, relevé d'identité bancaire, preuve de séjour hors Union, certificat de résidence et demande dans le pays de résidence pour un non-résident, due du mois de naissance à 18 ans. Trois essais en français, un par autre langue.
 
 **Pas vérifié** : délai de traitement (la réponse le dit) ; l'envoi en ligne renvoie à une autre rubrique non lue.
+
+**Fait le 01-01-2027** : « Quel est le taux de TVA au Luxembourg ? » sur la fiche Coût de la vie, en six langues, d'après la page « taux de TVA » de l'administration (pfi.public.lu) : 17 %, 14 %, 8 % et 3 %. « Quand sont les soldes ? » ouvrait le congé sans solde : corrigé. Quatre essais en français, un par autre langue.
+
+**Pas vérifié** : la liste des produits de chaque taux (annexes A, B et C de la loi du 12 février 1979), la réponse le dit ; la page lue ne porte pas de date. « Solde de tout compte » ouvre le certificat de travail : pas de réponse dédiée, pas de source lue.

@@ -1545,6 +1545,8 @@ var ATTENDU = {
   "Comment démissionner ?": "contrat_travail", "Je suis enceinte, quand prévenir mon employeur ?": "conge_parental",
   "Que faire si je perds mon emploi ?": "chomage", "Combien de jours de congé ai-je par an ?": "conges", "Mon conjoint peut-il travailler ?": "titre_sejour", "Ai-je besoin d'une assurance habitation ?": "assurance_habitation", "Comment avoir internet à la maison ?": "telecom", "Quand vais-je recevoir ma carte d'impôt ?": "conseil_fiscal", "Dois-je faire une déclaration d'impôt la première année ?": "declaration_impot", "Mon permis non européen est-il valable ?": "permis", "Faut-il déclarer son départ quand on quitte le pays ?": "quitter", "Quelle est la période d'essai ?": "contrat_travail", "Que faire si mon employeur ne me paie pas ?": "contrat_travail", "Puis-je déduire les frais de garde d'enfants ?": "deductions",
   "Comment demander les allocations familiales ?": "allocations", "Comment toucher les allocations familiales ?": "allocations", "Quels documents pour la demande d'allocations familiales ?": "allocations",
+  "Quel est le taux de TVA ?": "cout_vie", "Combien est la TVA au Luxembourg ?": "cout_vie",
+  "Quand sont les soldes ?": "cout_vie", "C'est quand les soldes d'été ?": "cout_vie",
   "Ai-je droit à la préretraite ?": "pension", "Comment partir en préretraite à 57 ans ?": "pension", "préretraite travail de nuit": "pension",
   "Frontalier : ai-je droit au congé parental ?": "conge_parental",
   "Frontalier : ai-je droit au chômage luxembourgeois ?": "chomage",

@@ -166,6 +166,7 @@ window.CHAT = (function () {
     [/^.{0,15}rendre (l |mon |un )?(appartement|logement|maison).{0,10}(nettoyer|menage|propre).{0,10}$/, "dois je repeindre l appartement avant de partir"],
     [/^.{0,25}touch\w*( je)? (ma |la |une )?(retraite|pension).{0,70}(france|belgique|allemagne|pays).{0,30}$/, "j ai travaille dans plusieurs pays qui paie ma pension"],
     [/^.{0,6}arrive.{0,25}par quoi.{0,20}commenc.{0,6}$/, "dans quel ordre faire les demarches en arrivant"],
+    [/^.{0,25}\b(les|des|aux) soldes\b(?! de tout compte).{0,25}$/, "quand sont les soldes en 2027"],
     [/^.{0,25}\b(perds|perdu|perdre)\b.{0,6}\b(mon|son) (emploi|travail|boulot|job)\b.{0,15}$/, "je viens d etre licencie que faire en premier"],
     [/^.{0,8}combien de jours de conges?( payes?)?( ai je| a t on| par an| ai je par an| a t on par an| ai je droit)?.{0,6}$/, "combien de jours de conge donne la loi"],
     [/^.{0,6}(mon|ma) (conjoint|conjointe|mari|femme|epouse|partenaire) (peut|pourra) (il|elle|t il|t elle) travailler.{0,20}$/, "mon conjoint peut il travailler avec un titre de sejour membre de famille"],
