@@ -1538,6 +1538,7 @@ var ATTENDU = {
   "Comment donner mon sang ?": "sante_pratique", "Où faire un don du sang ?": "sante_pratique", "Comment rédiger un testament ?": "deces",
   "Comment trier mes déchets ?": "dechets", "Comment dois-je trier les poubelles ?": "dechets",
   "Puis-je garder mon médecin dans mon pays d'origine ?": "assurance_sante", "Puis-je consulter un médecin à l'étranger et être remboursé ?": "assurance_sante",
+  "Frontalier : mon conjoint est-il couvert par la CNS ?": "assurance_sante", "Ma femme est-elle assurée à la caisse de maladie avec moi ?": "assurance_sante",
   "Ai-je droit à la préretraite ?": "pension", "Comment partir en préretraite à 57 ans ?": "pension", "préretraite travail de nuit": "pension",
   "Frontalier : ai-je droit au congé parental ?": "conge_parental",
   "Frontalier : ai-je droit au chômage luxembourgeois ?": "chomage",
