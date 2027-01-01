@@ -235,6 +235,11 @@ module.exports = {
   ],
   energie: [
     { h: 1, type: "choix", ic: ["outil", "euro"],
-      fr: { t: "Qui appeler ?", i: [["Une panne, le compteur", "Le gestionnaire de réseau", "Il dépend de votre adresse, vous ne le choisissez pas"], ["Un prix, une facture", "Le fournisseur", "Vous le choisissez, et en changer est gratuit"]] } }
+      fr: { t: "Qui appeler ?", i: [["Une panne, le compteur", "Le gestionnaire de réseau", "Il dépend de votre adresse, vous ne le choisissez pas"], ["Un prix, une facture", "Le fournisseur", "Vous le choisissez, et en changer est gratuit"]] },
+      en: { t: "Who should I call?", i: [["A power cut, the meter", "The network operator", "It depends on your address, you do not choose it"], ["A price, a bill", "The supplier", "You choose it, and switching is free"]] },
+      pt: { t: "Quem devo contactar?", i: [["Uma falha de luz, o contador", "O gestor da rede", "Depende da sua morada, não o escolhe"], ["Um preço, uma fatura", "O fornecedor", "É você que escolhe, e mudar é gratuito"]] },
+      de: { t: "Wen rufe ich an?", i: [["Stromausfall, Zähler", "Den Netzbetreiber", "Er hängt von Ihrer Adresse ab, Sie wählen ihn nicht"], ["Preis, Rechnung", "Den Anbieter", "Sie wählen ihn, und der Wechsel ist kostenlos"]] },
+      it: { t: "Chi chiamare?", i: [["Un guasto, il contatore", "Il gestore della rete", "Dipende dal Suo indirizzo, non lo sceglie Lei"], ["Un prezzo, una bolletta", "Il fornitore", "Lo sceglie Lei, e cambiare è gratuito"]] },
+      es: { t: "¿A quién llamar?", i: [["Un apagón, el contador", "El gestor de la red", "Depende de su dirección, usted no lo elige"], ["Un precio, una factura", "El proveedor", "Usted lo elige, y cambiar es gratis"]] } }
   ]
 };

@@ -15,8 +15,8 @@ module.exports = {
   MENU: [
     ["demarches", "arrivee", "titre_sejour", "matricule", "papiers", "vehicule", "permis", "outil:lettres", "outil:echeances"],
     ["travail", "emploi", "outil:salaire", "contrat_travail", "conges", "outil:frontaliers", "chomage"],
-    ["argent", "banque", "impots_classes", "declaration_impot", "deductions", "allocations", "outil:epargne", "outil:vie"],
-    ["logement", "choisir_commune", "outil:communes", "recherche_logement", "bail", "outil:loyer", "demenager", "achat"],
+    ["argent", "changements_2027", "cout_vie", "banque", "impots_classes", "declaration_impot", "deductions", "allocations", "outil:epargne", "outil:vie"],
+    ["logement", "choisir_commune", "outil:communes", "recherche_logement", "bail", "outil:loyer", "demenager", "energie", "achat"],
     ["vivre", "ecole", "garde", "transport", "sante_pratique", "langues", "sorties"],
     ["aide", "outil:plan", "outil:questions", "coup_dur", "probleme_logement", "probleme_travail", "violences", "deces"]
   ],

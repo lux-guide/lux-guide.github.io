@@ -796,6 +796,34 @@
    "Quand les magasins sont-ils ouverts au Luxembourg ?": "a87d683779c7",
    "Puis-je tirer un feu d'artifice ou des pétards au Nouvel An ?": "23128f9796e6",
    "Peut-on faire du camping sauvage ?": "384189587414"
+  },
+  "changements_2027": {
+   "corps": "923e73bb31a8",
+   "Qu'est-ce qui a changé au 1er janvier 2027 au Luxembourg ?": "b2f8e6514280"
+  },
+  "cout_vie": {
+   "corps": "3aec4a010b7c",
+   "Y a-t-il une bibliothèque gratuite ?": "1692d6ec6992",
+   "Que vais-je payer sur un colis venu de loin ?": "a6d87521f4ae",
+   "Quel est un bon salaire au Luxembourg ?": "e5fc5396993b",
+   "Où trouver un bon restaurant, ou un restaurant avec des jeux pour enfants ?": "6642029499d2",
+   "Comment avoir le droit de pêcher ?": "cc9b298194e7",
+   "Le tabac va-t-il augmenter en 2027 ?": "b35dcdcc0fba",
+   "Que puis-je rapporter de Suisse ou d'un pays hors de l'Union ?": "462b2ad689ef",
+   "Quel salaire faut-il pour vivre au Luxembourg ?": "6b528966a71a",
+   "Le salaire luxembourgeois compense-t-il le coût de la vie ?": "85aa4efa92c5",
+   "Qu'est-ce que l'indexation des salaires ?": "b779f37c021a"
+  },
+  "energie": {
+   "corps": "d60bd856bebc",
+   "Combien coûte l'électricité au Luxembourg ?": "cc8cc239103a",
+   "Quelle aide pour installer une borne de recharge à la maison ?": "990eaec95cd8",
+   "Quelle aide pour isoler ma maison ou changer mes fenêtres ?": "ba385e390d55",
+   "Quelle aide pour des panneaux solaires ?": "30574cee9f87",
+   "L'essence, le mazout et le gaz en bouteille vont-ils augmenter en 2027 ?": "58ee70346c0a",
+   "Peut-on changer de fournisseur d'électricité, et est-ce payant ?": "7c787e7cb44c",
+   "Y a-t-il encore une prime pour acheter une voiture électrique ?": "f6a3f8832113",
+   "Que faire avec le compteur d'électricité quand on déménage ?": "98bad577572a"
   }
  },
  "de": {
@@ -1576,6 +1604,34 @@
    "Quand les magasins sont-ils ouverts au Luxembourg ?": "a87d683779c7",
    "Puis-je tirer un feu d'artifice ou des pétards au Nouvel An ?": "23128f9796e6",
    "Peut-on faire du camping sauvage ?": "384189587414"
+  },
+  "changements_2027": {
+   "corps": "923e73bb31a8",
+   "Qu'est-ce qui a changé au 1er janvier 2027 au Luxembourg ?": "b2f8e6514280"
+  },
+  "cout_vie": {
+   "corps": "3aec4a010b7c",
+   "Y a-t-il une bibliothèque gratuite ?": "1692d6ec6992",
+   "Que vais-je payer sur un colis venu de loin ?": "a6d87521f4ae",
+   "Quel est un bon salaire au Luxembourg ?": "e5fc5396993b",
+   "Où trouver un bon restaurant, ou un restaurant avec des jeux pour enfants ?": "6642029499d2",
+   "Comment avoir le droit de pêcher ?": "cc9b298194e7",
+   "Le tabac va-t-il augmenter en 2027 ?": "b35dcdcc0fba",
+   "Que puis-je rapporter de Suisse ou d'un pays hors de l'Union ?": "462b2ad689ef",
+   "Quel salaire faut-il pour vivre au Luxembourg ?": "6b528966a71a",
+   "Le salaire luxembourgeois compense-t-il le coût de la vie ?": "85aa4efa92c5",
+   "Qu'est-ce que l'indexation des salaires ?": "b779f37c021a"
+  },
+  "energie": {
+   "corps": "d60bd856bebc",
+   "Combien coûte l'électricité au Luxembourg ?": "cc8cc239103a",
+   "Quelle aide pour installer une borne de recharge à la maison ?": "990eaec95cd8",
+   "Quelle aide pour isoler ma maison ou changer mes fenêtres ?": "ba385e390d55",
+   "Quelle aide pour des panneaux solaires ?": "30574cee9f87",
+   "L'essence, le mazout et le gaz en bouteille vont-ils augmenter en 2027 ?": "58ee70346c0a",
+   "Peut-on changer de fournisseur d'électricité, et est-ce payant ?": "7c787e7cb44c",
+   "Y a-t-il encore une prime pour acheter une voiture électrique ?": "f6a3f8832113",
+   "Que faire avec le compteur d'électricité quand on déménage ?": "98bad577572a"
   }
  },
  "it": {
@@ -2356,6 +2412,34 @@
    "Quand les magasins sont-ils ouverts au Luxembourg ?": "a87d683779c7",
    "Puis-je tirer un feu d'artifice ou des pétards au Nouvel An ?": "23128f9796e6",
    "Peut-on faire du camping sauvage ?": "384189587414"
+  },
+  "changements_2027": {
+   "corps": "923e73bb31a8",
+   "Qu'est-ce qui a changé au 1er janvier 2027 au Luxembourg ?": "b2f8e6514280"
+  },
+  "cout_vie": {
+   "corps": "3aec4a010b7c",
+   "Y a-t-il une bibliothèque gratuite ?": "1692d6ec6992",
+   "Que vais-je payer sur un colis venu de loin ?": "a6d87521f4ae",
+   "Quel est un bon salaire au Luxembourg ?": "e5fc5396993b",
+   "Où trouver un bon restaurant, ou un restaurant avec des jeux pour enfants ?": "6642029499d2",
+   "Comment avoir le droit de pêcher ?": "cc9b298194e7",
+   "Le tabac va-t-il augmenter en 2027 ?": "b35dcdcc0fba",
+   "Que puis-je rapporter de Suisse ou d'un pays hors de l'Union ?": "462b2ad689ef",
+   "Quel salaire faut-il pour vivre au Luxembourg ?": "6b528966a71a",
+   "Le salaire luxembourgeois compense-t-il le coût de la vie ?": "85aa4efa92c5",
+   "Qu'est-ce que l'indexation des salaires ?": "b779f37c021a"
+  },
+  "energie": {
+   "corps": "d60bd856bebc",
+   "Combien coûte l'électricité au Luxembourg ?": "cc8cc239103a",
+   "Quelle aide pour installer une borne de recharge à la maison ?": "990eaec95cd8",
+   "Quelle aide pour isoler ma maison ou changer mes fenêtres ?": "ba385e390d55",
+   "Quelle aide pour des panneaux solaires ?": "30574cee9f87",
+   "L'essence, le mazout et le gaz en bouteille vont-ils augmenter en 2027 ?": "58ee70346c0a",
+   "Peut-on changer de fournisseur d'électricité, et est-ce payant ?": "7c787e7cb44c",
+   "Y a-t-il encore une prime pour acheter une voiture électrique ?": "f6a3f8832113",
+   "Que faire avec le compteur d'électricité quand on déménage ?": "98bad577572a"
   }
  },
  "es": {
@@ -3155,6 +3239,34 @@
    "Quand les magasins sont-ils ouverts au Luxembourg ?": "a87d683779c7",
    "Puis-je tirer un feu d'artifice ou des pétards au Nouvel An ?": "23128f9796e6",
    "Peut-on faire du camping sauvage ?": "384189587414"
+  },
+  "changements_2027": {
+   "corps": "923e73bb31a8",
+   "Qu'est-ce qui a changé au 1er janvier 2027 au Luxembourg ?": "b2f8e6514280"
+  },
+  "cout_vie": {
+   "corps": "3aec4a010b7c",
+   "Y a-t-il une bibliothèque gratuite ?": "1692d6ec6992",
+   "Que vais-je payer sur un colis venu de loin ?": "a6d87521f4ae",
+   "Quel est un bon salaire au Luxembourg ?": "e5fc5396993b",
+   "Où trouver un bon restaurant, ou un restaurant avec des jeux pour enfants ?": "6642029499d2",
+   "Comment avoir le droit de pêcher ?": "cc9b298194e7",
+   "Le tabac va-t-il augmenter en 2027 ?": "b35dcdcc0fba",
+   "Que puis-je rapporter de Suisse ou d'un pays hors de l'Union ?": "462b2ad689ef",
+   "Quel salaire faut-il pour vivre au Luxembourg ?": "6b528966a71a",
+   "Le salaire luxembourgeois compense-t-il le coût de la vie ?": "85aa4efa92c5",
+   "Qu'est-ce que l'indexation des salaires ?": "b779f37c021a"
+  },
+  "energie": {
+   "corps": "d60bd856bebc",
+   "Combien coûte l'électricité au Luxembourg ?": "cc8cc239103a",
+   "Quelle aide pour installer une borne de recharge à la maison ?": "990eaec95cd8",
+   "Quelle aide pour isoler ma maison ou changer mes fenêtres ?": "ba385e390d55",
+   "Quelle aide pour des panneaux solaires ?": "30574cee9f87",
+   "L'essence, le mazout et le gaz en bouteille vont-ils augmenter en 2027 ?": "58ee70346c0a",
+   "Peut-on changer de fournisseur d'électricité, et est-ce payant ?": "7c787e7cb44c",
+   "Y a-t-il encore une prime pour acheter une voiture électrique ?": "f6a3f8832113",
+   "Que faire avec le compteur d'électricité quand on déménage ?": "98bad577572a"
   }
  },
  "lettres": "ebfce713763c",

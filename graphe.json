@@ -628,10 +628,20 @@
    "id": "cout_vie",
    "theme": "Finances",
    "titre": {
-    "fr": "Salaire, coût de la vie et indexation"
+    "fr": "Salaire, coût de la vie et indexation",
+    "en": "Pay, cost of living and indexation",
+    "pt": "Salário, custo de vida e indexação",
+    "de": "Gehalt, Lebenshaltungskosten und Index",
+    "it": "Stipendio, costo della vita e indicizzazione",
+    "es": "Salario, coste de la vida e indexación"
    },
    "page": {
-    "fr": "https://lux-guide.github.io/fiches/cout-vie.html"
+    "fr": "https://lux-guide.github.io/fiches/cout-vie.html",
+    "en": "https://lux-guide.github.io/en/salary-and-cost-of-living.html",
+    "pt": "https://lux-guide.github.io/pt/salario-e-custo-de-vida.html",
+    "de": "https://lux-guide.github.io/de/gehalt-und-lebenshaltungskosten.html",
+    "it": "https://lux-guide.github.io/it/stipendio-e-costo-della-vita.html",
+    "es": "https://lux-guide.github.io/es/salario-y-coste-de-la-vida.html"
    },
    "organismes": [
     "commune",
@@ -642,10 +652,20 @@
    "id": "changements_2027",
    "theme": "Finances",
    "titre": {
-    "fr": "Ce qui a changé au 1er janvier 2027"
+    "fr": "Ce qui a changé au 1er janvier 2027",
+    "en": "What changed on 1 January 2027",
+    "pt": "O que mudou a 1 de janeiro de 2027",
+    "de": "Was sich am 1. Januar 2027 geändert hat",
+    "it": "Che cosa è cambiato il 1° gennaio 2027",
+    "es": "Qué cambió el 1 de enero de 2027"
    },
    "page": {
-    "fr": "https://lux-guide.github.io/fiches/changements-2027.html"
+    "fr": "https://lux-guide.github.io/fiches/changements-2027.html",
+    "en": "https://lux-guide.github.io/en/whats-new-2027.html",
+    "pt": "https://lux-guide.github.io/pt/novidades-2027.html",
+    "de": "https://lux-guide.github.io/de/aenderungen-2027.html",
+    "it": "https://lux-guide.github.io/it/novita-2027.html",
+    "es": "https://lux-guide.github.io/es/novedades-2027.html"
    },
    "organismes": [
     "guichet"
@@ -1416,10 +1436,20 @@
    "id": "energie",
    "theme": "Logement",
    "titre": {
-    "fr": "Électricité, gaz et aides à l'énergie"
+    "fr": "Électricité, gaz et aides à l'énergie",
+    "en": "Electricity, gas and energy aid",
+    "pt": "Eletricidade, gás e ajudas à energia",
+    "de": "Strom, Gas und Energiehilfen",
+    "it": "Elettricità, gas e aiuti per l'energia",
+    "es": "Electricidad, gas y ayudas a la energía"
    },
    "page": {
-    "fr": "https://lux-guide.github.io/fiches/energie.html"
+    "fr": "https://lux-guide.github.io/fiches/energie.html",
+    "en": "https://lux-guide.github.io/en/electricity-and-gas.html",
+    "pt": "https://lux-guide.github.io/pt/eletricidade-e-gas.html",
+    "de": "https://lux-guide.github.io/de/strom-und-gas.html",
+    "it": "https://lux-guide.github.io/it/elettricita-e-gas.html",
+    "es": "https://lux-guide.github.io/es/electricidad-y-gas.html"
    },
    "organismes": []
   }

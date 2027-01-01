@@ -688,6 +688,14 @@ function ficheTrad(l, id) {
   h.push("<h1>" + esc(t.titre) + '</h1>\n<div class="detail-corps">\n<article class="detail-texte">\n<p class="chapo">' + esc(t.resume) + "</p>\n" + raccourcis(faq.length, L.questions[1], L.cle, L.sources));
   var clair = LISIBLE.lisible(id, l, function (x) { return T[x] && T[x].fichier + ".html"; });
   h.push(corpsFiche(id, l, t.corps, function (p) { return p.l ? "<ul>" + p.l.map(function (x) { return "<li>" + clair(esc(x)) + "</li>"; }).join("\n") + "</ul>\n" : "<p>" + (id === "violences" ? appels(p) : clair(esc(p))) + "</p>\n"; }));
+  // Les tableaux d'une fiche : mêmes chiffres que le français, sinon la page ne s'écrit pas.
+  if ((t.tableaux || []).length !== (f.tableaux || []).length) throw new Error("Traduction incomplète, tableaux : " + ou);
+  (t.tableaux || []).forEach(function (x, i) {
+    var v = f.tableaux[i];
+    if (x.lignes.length !== v.lignes.length) throw new Error("Traduction incomplète, tableaux : " + ou);
+    x.lignes.forEach(function (r, j) { memesNombres(ou + " « " + r[0] + " »", v.lignes[j], r); });
+    h.push(table(x));
+  });
   h.push(autour(id, l));
   h.push('<h2 id="questions">' + L.questions[faq.length > 1 ? 1 : 0] + "</h2>\n" + questionsPage(faq, id));
   h.push('</article>\n<aside class="detail-cote">\n<div class="bloc cle" id="essentiel"><h2>' + L.cle + "</h2><ul>" + t.aRetenir.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul></div>\n");

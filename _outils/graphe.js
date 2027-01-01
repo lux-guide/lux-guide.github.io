@@ -144,7 +144,9 @@ var COURTS = {
   garde: { fr: "Crèche et chèque-service", en: "Childcare", pt: "Creche e chèque-service", de: "Kinderbetreuung", it: "Asilo nido e custodia", es: "Guardería y cuidado" },
   dechets: { fr: "Déchets et vie communale", en: "Waste and recycling", pt: "Lixo e reciclagem", de: "Müll und Recycling", it: "Rifiuti e riciclo", es: "Basura y reciclaje" },
   violences: { fr: "Violences", en: "Violence", pt: "Violência", de: "Gewalt", it: "Violenza", es: "Violencia" },
-  cout_vie: { fr: "Salaires et coût de la vie" }, energie: { fr: "Électricité et gaz" }, conseil_fiscal: { fr: "Première année d'impôt" }
+  cout_vie: { fr: "Salaires et coût de la vie", en: "Pay and cost of living", pt: "Salário e custo de vida", de: "Gehalt und Lebenskosten", it: "Stipendio e costo della vita", es: "Salario y coste de la vida" },
+  energie: { fr: "Électricité et gaz", en: "Electricity and gas", pt: "Eletricidade e gás", de: "Strom und Gas", it: "Elettricità e gas", es: "Electricidad y gas" },
+  changements_2027: { fr: "Ce qui change en 2027", en: "What changed in 2027", pt: "O que mudou em 2027", de: "Neu seit Januar 2027", it: "Novità del 2027", es: "Novedades de 2027" }, conseil_fiscal: { fr: "Première année d'impôt" }
 };
 var TYPES = ["avant", "ouvre", "change", "mal", "aussi"];
 

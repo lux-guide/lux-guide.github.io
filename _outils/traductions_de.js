@@ -159,6 +159,14 @@ module.exports = {
       "Seit dem 1. Januar 2027 bekommt ein Kind unter sechs Jahren 361,18 Euro im Monat, von sechs bis elf Jahren 384,99 Euro, ab zwölf Jahren 435,99 Euro. Jedes Jahr im August gibt es außerdem eine Schulbeginnzulage: 179,40 Euro ab sechs Jahren und 333,19 Euro ab zwölf Jahren. Sie kommt automatisch, ohne Antrag.",
       "Das Gesetz vom 10. November 2026 hat diese Beträge erhöht. Für die Monate Juni bis Dezember 2026 bekam ein Kind 315,04 Euro im Monat, dazu 23,81 Euro ab sechs Jahren oder 59,44 Euro ab zwölf Jahren. Auch die Zulage im August folgt jetzt der Lohnindexierung.",
       "Nur den ersten Antrag müssen Sie selbst stellen, bei der CAE, online über MyGuichet oder per Formular. Die Beträge steigen mit jeder Indexierung. Deshalb stimmt ein Betrag, den Sie vor einem Jahr gelesen haben, nicht mehr."],
+    tableaux: [
+      { titre: "Beträge pro Kind, mit Alterszuschlägen", colonnes: ["Situation", "Bis 31. Dezember 2026", "Ab 1. Januar 2027"], lignes: [
+        ["Unter 6 Jahren, pro Monat", "315,04 €", "361,18 €"],
+        ["6 bis 11 Jahre, pro Monat", "338,85 €", "384,99 €"],
+        ["Ab 12 Jahren, pro Monat", "374,48 €", "435,99 €"],
+        ["Schulanfang, ab 6 Jahren, im August", "115 €", "179,40 €"],
+        ["Schulanfang, ab 12 Jahren, im August", "235 €", "333,19 €"]] }
+    ],
     aRetenir: ["Die Staatsangehörigkeit spielt keine Rolle, nur der Wohnsitz.", "Die Schulbeginnzulage kommt automatisch.", "Die Beträge steigen mit jeder Indexierung.", "46,14 Euro mehr pro Monat und Kind ab dem 1. Januar 2027, ab zwölf Jahren 61,51 Euro mehr."],
     faq: [["Combien touche-t-on à la naissance d'un enfant ?", "Wie viel Geld gibt es bei der Geburt eines Kindes?", "1.783,65 €, in 3 Teilen zu je 594,55 €, seit dem 1. Januar 2027. Voraussetzung sind die vorgesehenen Untersuchungen in der Schwangerschaft, nach der Geburt und für das Kind bis zum Alter von 2 Jahren. Beantragen Sie jeden Teil innerhalb eines Jahres. Auch eine Grenzgängerin, die hier arbeitet, kann Anspruch haben, wenn ihr Land nicht dieselbe Leistung zahlt."],
       ["Quel est le montant des allocations familiales ?", "Wie hoch ist das Kindergeld?", "Seit dem 1. Januar 2027: 361,18 Euro im Monat unter sechs Jahren, 384,99 Euro von sechs bis elf, 435,99 Euro ab zwölf. Die Zulage zum Schulbeginn, die im August automatisch kommt, beträgt 179,40 Euro ab sechs Jahren und 333,19 Euro ab zwölf Jahren."],
@@ -283,6 +291,92 @@ module.exports = {
       ["Mon enfant a une maladie, comment l'école peut-elle s'en occuper ?", "Mein Kind hat eine Krankheit, wie kann die Schule damit umgehen?", "Bitten Sie Ihren Arzt um einen PAI, einen individuellen Betreuungsplan. Es gibt ihn bei Asthma, Allergie, Diabetes oder Epilepsie, von der Krippe bis zum Gymnasium. Darin steht, welche Medikamente das Kind bekommt und was im Notfall zu tun ist. Sie und der Arzt unterschreiben, dann schickt einer von Ihnen ihn an die Abteilung für Schulmedizin (Division de la médecine scolaire), die die Schule informiert. Die Notfalltasche prüfen Sie selbst. Ein französischer PAI gilt auch hier."],
       ["Mon enfant est handicapé ou autiste, dans quelle école ira-t-il ?", "Mein Kind ist behindert oder autistisch, in welche Schule kommt es?", "Meist in die Schule im Viertel, mit Unterstützung: Weniger als 1 % der Schüler besuchen eine Sonderschule. Sprechen Sie zuerst mit der Lehrkraft. Die Inklusionskommission Ihrer Region oder des Lyzeums erstellt dann mit Ihnen einen Plan: Er braucht Ihre Zustimmung. Reicht das nicht, kann ein Fachzentrum helfen oder Ihr Kind aufnehmen. Fragen beantwortet der Dienst für inklusive Bildung unter (+352) 247-85180."],
       ["Puis-je faire l'école à la maison à mon enfant ?", "Darf ich mein Kind zu Hause unterrichten?", "Ja, aber das ist die Ausnahme, und Sie brauchen vorher eine Genehmigung. Die Schule ist ab 4 Jahren Pflicht. Für die Grundschule schreiben Sie dem Direktor Ihrer Region und nennen Ihre Gründe. Er kann die Genehmigung zeitlich begrenzen und prüft, was das Kind lernt. Im Parlament wird ein neues Gesetz beraten (Entwurf 8588): Am 31. Dezember 2026 war es noch nicht beschlossen. Fragen Sie die regionale Schuldirektion nach den aktuellen Regeln."]]
+  },
+  changements_2027: {
+    fichier: "aenderungen-2027", titre: "Was sich am 1. Januar 2027 geändert hat", seo: "Luxemburg 2027: neue Beträge für Lohn, Steuer, Kindergeld", theme: "Geld und Steuern",
+    resume: "Mindestlohn, Steuer, Steuergutschriften, Kindergeld, Teuerungszulage: die Beträge vorher und nachher, aus den veröffentlichten Gesetzen.",
+    corps: [
+      "Dieser Ratgeber zeigt, was sich am 1. Januar 2027 geändert hat, und nichts anderes. Jeder Betrag stammt aus dem Gesetz oder von der Seite der Behörde. Was noch nicht veröffentlicht ist, steht am Ende.",
+      { h: "Auf der Lohnabrechnung" },
+      "Der Mindestlohn ist um 3,8 % gestiegen. Die Beitragsgrenze, das Fünffache dieses Lohns, ist mitgestiegen. Die Steuerstufen wurden um etwa 2,5 % angehoben, die Sätze bleiben gleich: Bei gleichem Lohn sinkt die Steuer ein wenig. Die CO2-Steuergutschrift stieg von 216 auf 240 Euro im Jahr. Die Steuergutschrift zum Mindestlohn hat sich mehr als verdoppelt und steigt im Juli noch einmal. Die befristete Steuergutschrift (crédit d'impôt conjoncture) endete am 31. Dezember 2026. Der Beitrag für die Krankenversorgung ist etwas höher: 2,925 % Ihres Bruttolohns statt 2,80 %. Sie müssen nichts beantragen: Der Arbeitgeber wendet das alles an.",
+      "Unser Brutto-Netto-Rechner kennt beide Jahre: Sie können 2026 und 2027 vergleichen.",
+      { h: "Die Teuerungszulage: Sie müssen sie beantragen" },
+      "Das ist die einzige Neuerung, bei der Sie selbst etwas tun müssen. Die neue Teuerungszulage (complément vie chère) ersetzt die alte Zulage und die Energieprämie. Sie ist für Haushalte mit kleinem Einkommen, die seit mindestens drei Monaten ohne Unterbrechung in Luxemburg leben. Das Formular gibt es auf Guichet.lu, auch auf Deutsch. Alle Erwachsenen im Haushalt unterschreiben, und Sie schicken es per Post an den Fonds national de solidarité, B.P. 2411, L-1024 Luxembourg, mit Ihren Bankdaten (RIB). Sie hatten die Hilfe 2026? Der Fonds schickt Ihnen ein schon ausgefülltes Formular: prüfen, unterschreiben, zurückschicken. Wer das Revis bekommt, das Mindesteinkommen, muss nichts beantragen. Das Geld kommt im Januar, April, Juli und Oktober. Wird der Antrag später angenommen, bekommen Sie trotzdem den Betrag für das ganze Jahr, mit einer höheren ersten Zahlung. Sie wohnen zur Miete? Derselbe Antrag kann auch für den Mietzuschuss gelten: Sagen Sie es dem Fonds und legen Sie den Mietvertrag und die Zahlungsbelege bei.",
+      "Den vollen Betrag gibt es bis zu einer bestimmten Grenze des Bruttoeinkommens im Haushalt. Darüber sinkt die Hilfe, und beim 1,4-Fachen dieser Grenze endet sie. Es zählt der Durchschnitt der zwei niedrigsten von den drei Monaten vor dem Antrag. Das Kindergeld zählt nicht mit. Für eine Person liegt die Grenze bei 2.884,44 Euro im Monat. Die Tabelle unten auf der Seite nennt die anderen.",
+      "Auch das Revis ist gestiegen, um etwa 3,8 %, wie der Mindestlohn. Das zeigen die Beträge im Gesetz zum 1. Januar 2027.",
+      { h: "Für Familien" },
+      "Das Kindergeld ist für alle Kinder gestiegen, ohne Antrag, wenn Sie es schon bekommen. Die Unter- und die Obergrenze beim Elterngeld folgen dem Mindestlohn, und die Kasse passt laufende Fälle selbst an.",
+      { h: "Für Wohnen und Sparen" },
+      "Die Steuergutschrift auf die Notarurkunde, der Bëllegen Akt, beträgt 45.000 Euro pro Person, für alle seit dem 16. Juli 2026 unterschriebenen Urkunden. Wurde sie bei Ihnen mit 40.000 Euro gerechnet, verlangen Sie die Differenz bei der Administration de l'enregistrement. Beim Bausparen sind in jedem Alter 1.344 Euro abziehbar. Die staatliche Hilfe für Strom und Gas läuft bis 31. Dezember 2027 weiter.",
+      { h: "Noch nicht bekannt oder noch nicht beschlossen" },
+      "Die Einkommensgrenzen 2027 für bezahlbares Wohnen waren am 24. Dezember 2026 nicht veröffentlicht. Die Reform der Betreuungsgutscheine (chèque-service accueil), der Gesetzentwurf 8686, lag noch im Ausschuss. Die Verdopplung des Mehrwertsteuervorteils beim Wohnen auf 100.000 Euro braucht die Zustimmung der Europäischen Kommission: Es bleibt bei 50.000 Euro.",
+      "Die einheitliche Steuerklasse beginnt nicht 2027: Sie ist für den 1. Januar 2028 beschlossen."
+    ],
+    aRetenir: ["Die Teuerungszulage beantragen: Das Formular steht auf Guichet.lu.", "Lohn, Steuergutschriften und laufende Zulagen ändern sich ohne Antrag."],
+    faq: [["Qu'est-ce qui a changé au 1er janvier 2027 au Luxembourg ?", "Was hat sich am 1. Januar 2027 in Luxemburg geändert?", "Der Mindestlohn beträgt 2.876,60 Euro, die Steuer sinkt bei gleichem Lohn ein wenig, und das Kindergeld ist gestiegen. Die CO2-Steuergutschrift beträgt 240 Euro im Jahr. Der Krankenbeitrag steigt auf 2,925 % des Lohns. Eine Teuerungszulage (complément vie chère), die Sie beim Fonds national de solidarité beantragen, ersetzt die alte Zulage und die Energieprämie."]],
+    tableaux: [
+      { titre: "Einkommen und Steuer", colonnes: ["Was", "2026", "2027"], lignes: [
+        ["Mindestlohn ohne Qualifikation, brutto pro Monat", "2.771,33 €", "2.876,60 €"],
+        ["Beitragsgrenze, brutto pro Monat", "13.856,63 €", "14.383,01 €"],
+        ["Beitrag zur Kranken­versorgung, Anteil der Beschäf­tigten", "2,80 %", "2,925 %"],
+        ["Jahres­einkommen ohne Steuer, Klasse 1", "13.230 €", "13.565 €"],
+        ["CO2-Steuer­gutschrift, höchstens, pro Jahr", "216 €", "240 €"],
+        ["Steuer­gutschrift zum Mindest­lohn, höchstens, pro Monat", "81 €", "179 € bis 30. Juni, danach 200 €"],
+        ["Befristete Steuer­gutschrift", "Juni bis Dezember", "abgeschafft"],
+        ["Renten", "", "+ 2,3 % brutto"]] },
+      { titre: "Familie, Wohnen, Energie", colonnes: ["Was", "2026", "2027"], lignes: [
+        ["Kindergeld, unter 6 Jahren, pro Monat", "315,04 €", "361,18 €"],
+        ["Kindergeld, 6 bis 11 Jahre, pro Monat", "338,85 €", "384,99 €"],
+        ["Kindergeld, ab 12 Jahren, pro Monat", "374,48 €", "435,99 €"],
+        ["Elternzeit in Vollzeit, brutto pro Monat", "von 2.771,33 € bis 4.618,88 €", "von 2.876,60 € bis 4.794,34 €"],
+        ["Bëllegen Akt, pro Person", "40.000 €, dann 45.000 € für Urkunden seit dem 16. Juli", "45.000 €"],
+        ["Abziehbares Bausparen, pro Person und Jahr", "1.344 € von 18 bis 40 Jahren, danach 672 €", "1.344 € in jedem Alter"],
+        ["Stromzuschuss, unter 25.000 kWh im Jahr", "4 Cent pro kWh, August bis Dezember", "4 Cent pro kWh, das ganze Jahr"],
+        ["Gaszuschuss für Haushalte", "15 Cent pro m³, August bis Dezember", "15 Cent pro m³, das ganze Jahr"]] },
+      { titre: "Teuerungszulage: Bruttoeinkommen des Haushalts, das Sie nicht überschreiten dürfen, pro Monat", colonnes: ["Haushalt", "Volle Hilfe bis", "Gekürzte Hilfe bis"], lignes: [
+        ["1 Person", "2.884,44 €", "4.038,22 €"],
+        ["2 Personen", "4.326,17 €", "6.056,64 €"],
+        ["3 Personen", "5.191,20 €", "7.267,68 €"],
+        ["4 Personen", "6.056,24 €", "8.478,74 €"],
+        ["5 Personen", "6.921,27 €", "9.689,78 €"],
+        ["6 Personen", "7.786,31 €", "10.900,83 €"]] },
+      { titre: "Teuerungszulage, volle Beträge pro Jahr", colonnes: ["Haushalt", "Teuerungszulage und Energieprämie 2026", "Neue Zulage 2027"], lignes: [
+        ["1 Person", "1.817 € + 600 €", "2.477,42 €"],
+        ["2 Personen", "2.272 € + 750 €", "3.097,57 €"],
+        ["3 Personen", "2.727 € + 900 €", "3.717,72 €"],
+        ["4 Personen", "3.182 € + 1.050 €", "4.337,87 €"],
+        ["5 Personen und mehr", "3.637 € + 1.200 €", "4.958,02 €"],
+        ["Zusätzlich, Kind von 4 oder 5 Jahren", "", "307,50 €"],
+        ["Zusätzlich, Kind von 6 bis 11 Jahren", "", "1.025,08 €"],
+        ["Zusätzlich, 12 bis 29 Jahre, in Ausbildung", "", "3.075,05 €"],
+        ["Zusätzlich, erste Person ab 65 oder mit Rente", "2.400 € mit der Zulage, 1.200 € nur mit der Prämie", "2.460,06 €"],
+        ["Zusätzlich, jede weitere Person ab 65 oder mit Rente", "1.200 € oder 600 €", "1.230,08 €"]] }
+    ]
+  },
+  cout_vie: {
+    fichier: "gehalt-und-lebenshaltungskosten", titre: "Gehalt, Lebenshaltungskosten und Index", seo: "Lebenshaltungskosten in Luxemburg: Mindestlohn, Index, Gehalt", theme: "Geld und Steuern",
+    resume: "Hohe Löhne, teures Wohnen und Löhne, die automatisch mit den Preisen steigen: Das gibt es anderswo kaum.",
+    corps: [
+      "In Luxemburg folgen die Löhne automatisch den Preisen. Liegt der Preisindex im Sechsmonatsdurchschnitt mehr als 2,5 % über der letzten Stufe, steigen im nächsten Monat alle Löhne, Renten und Mindestleistungen um denselben Satz. Das nennt man den Index. In Europa ist das selten. Deshalb ändern sich gesetzliche Beträge manchmal mitten im Jahr, und eine Zahl aus dem Internet ist schnell veraltet.",
+      "Der Mindestlohn gehört zu den höchsten in Europa. Viele Sozial- und Steuergrenzen hängen davon ab, vor allem die Beitragsgrenze: Sie liegt beim Fünffachen des Mindestlohns.",
+      { h: "Was sich im Januar 2027 auf der Lohnabrechnung geändert hat" },
+      "Seit dem 1. Januar 2027 beträgt der Mindestlohn ohne Qualifikation in Vollzeit 2.876,60 Euro brutto im Monat. Ein Gesetz vom 18. Dezember 2026 hat ihn um 3,8 % erhöht: Vorher waren es 2.771,33 Euro. Qualifizierte dürfen nicht weniger als 3.451,92 Euro verdienen. Diese Erhöhung kommt zum Index hinzu, sie gehört nicht dazu. Alles, was sich nach diesem Lohn richtet, steigt mit: Die Beitragsgrenze, das Fünffache dieses Lohns, stieg von 13.856,63 auf 14.383,01 Euro im Monat.",
+      "Auch andere Zeilen ändern sich. Die CO2-Steuergutschrift stieg von 216 auf 240 Euro im Jahr, bis 40.000 Euro Bruttojahreslohn; danach sinkt sie bis 80.000 Euro. Die Steuergutschrift zum Mindestlohn, für Löhne von 1.800 bis 3.600 Euro brutto im Monat, stieg von 81 auf höchstens 179 Euro im Monat. Am 1. Juli 2027 steigt sie auf 200 Euro. Die befristete Steuergutschrift vom 1. Juni bis 31. Dezember 2026 ist ausgelaufen. Und der Beitrag zur Krankenversorgung stieg von 5,60 % auf 5,85 %. Sie und Ihr Arbeitgeber zahlen je die Hälfte: Ihnen werden also 2,925 % vom Bruttolohn abgezogen, 2026 waren es 2,80 %.",
+      { h: "Wohin der höhere Lohn geht" },
+      "Das Wohnen verschlingt den größten Teil des Lohnvorteils gegenüber den Nachbarregionen. Deshalb wohnen viele Beschäftigte lieber jenseits der Grenze. Dafür ist der öffentliche Verkehr kostenlos, und Haushalte, vor allem in Klasse 2, zahlen oft weniger Steuern als in den Nachbarländern.",
+      "Noch ein Punkt vor der Unterschrift: Ein 13. Monatsgehalt ist üblich, aber nicht gesetzlich vorgeschrieben. Es hängt vom Vertrag oder vom Tarifvertrag ab. Vergleichen Sie Angebote also nach dem gesamten Bruttojahresgehalt, nicht nach dem Monatsgehalt."
+    ],
+    aRetenir: ["Löhne steigen automatisch, sobald die Preise um 2,5 % gestiegen sind.", "Beitragsgrenze: das Fünffache des Mindestlohns.", "Angebote nach dem Bruttojahresgehalt vergleichen, 13. Monat eingerechnet."],
+    faq: [["Y a-t-il une bibliothèque gratuite ?", "Gibt es eine kostenlose Bibliothek?", "Ja, die Nationalbibliothek (Bibliothèque nationale) in Luxemburg-Stadt. Die Anmeldung ist ab 14 Jahren kostenlos, online auf MyGuichet, und gilt zwei Jahre. Sie können Bücher ausleihen und online lesen, wenn Sie in Luxemburg oder in einer Nachbarregion wohnen."],
+      ["Que vais-je payer sur un colis venu de loin ?", "Was zahle ich für ein Paket von weit her?", "Keinen Zoll, wenn es aus der EU kommt; für Alkohol und Tabak gelten eigene Steuern. Aus einem Land außerhalb der EU: die Mehrwertsteuer, dazu 3 Euro Zoll pro Warenart, wenn die Sendung höchstens 150 Euro wert ist, und 2 Euro Bearbeitungsgebühr pro Warenart, die Sie bei einer Rückgabe nicht zurückbekommen. Über 150 Euro hängt der Zoll von der Ware ab."],
+      ["Quel est un bon salaire au Luxembourg ?", "Was ist ein gutes Gehalt in Luxemburg?", "Die Hälfte der Vollzeitbeschäftigten verdiente 2022 weniger als 58.126 Euro brutto im Jahr, mit Prämien und 13. Monat: Das ist die neueste amtliche Zahl. Das gesetzliche Minimum liegt bei 2.876,60 Euro brutto im Monat, seit dem 1. Januar 2027. Berechnen Sie Ihr Netto und ziehen Sie die Miete in der gewünschten Gemeinde ab."],
+      ["Où trouver un bon restaurant, ou un restaurant avec des jeux pour enfants ?", "Wo finde ich ein gutes Restaurant, oder eines mit Spielecke für Kinder?", "Unsere Seite „Trouver un restaurant“ (auf Französisch) im Menü durchsucht rund 1.900 Adressen. Schreiben Sie, was Sie möchten, zum Beispiel „sushi“. Sie können auch Geburtstag, Geschäftsessen oder Terrasse wählen. Lesen Sie dann neue Bewertungen, in denen es um das Gericht geht, nicht nur die Note."],
+      ["Comment avoir le droit de pêcher ?", "Brauche ich einen Angelschein?", "Ja, ab 14 Jahren. Sie kaufen ihn online auf MyGuichet, er kommt per E-Mail. Der normale Schein kostet 4 Euro im Monat oder 18 Euro im Jahr. Für das Ufer des Stausees Haute-Sûre oder der Sauer zwischen Ettelbrück und Wallendorf brauchen Sie den Schein A, für 30 Euro im Jahr. An anderen Flüssen brauchen Sie auch die schriftliche Zustimmung des Inhabers der Fischereirechte. An manchen Weihern, etwa in Remerschen oder Echternach, zahlen Sie vor Ort, ohne Schein."],
+      ["Le tabac va-t-il augmenter en 2027 ?", "Wird Tabak 2027 teurer?", "Die Steuern sind am 1. Januar 2027 gestiegen, auf Zigaretten, Drehtabak und Tabak zum Erhitzen. Die Verordnung legt den Preis der Packung nicht fest: Das entscheiden die Hersteller, und wir haben keine amtliche Liste der neuen Preise gefunden."],
+      ["Que puis-je rapporter de Suisse ou d'un pays hors de l'Union ?", "Was darf ich aus der Schweiz oder einem Land außerhalb der EU mitbringen?", "Waren bis 300 Euro pro Person, wenn Sie mit Auto oder Zug zurückkommen, 430 Euro mit dem Flugzeug. Dazu: 200 Zigaretten, 4 Liter Wein und 16 Liter Bier. Darüber melden Sie die Einkäufe beim Zoll an und zahlen die Abgaben. Für einen einzelnen Gegenstand lassen sich die Grenzen mehrerer Personen nicht zusammenrechnen. Aus einem EU-Land gibt es keine Wertgrenze."],
+      ["Quel salaire faut-il pour vivre au Luxembourg ?", "Welches Gehalt braucht man zum Leben in Luxemburg?", "Das hängt von der Gemeinde und der Familie ab: Die Miete wiegt am schwersten. Berechnen Sie Ihr Netto mit unserem Rechner und ziehen Sie Miete und Ausgaben ab. Zum Vergleich: Der Mindestlohn ohne Qualifikation liegt bei 2.876,60 Euro brutto im Monat, seit dem 1. Januar 2027."],
+      ["Le salaire luxembourgeois compense-t-il le coût de la vie ?", "Gleicht das Luxemburger Gehalt die Lebenshaltungskosten aus?", "Vergleichen Sie das Bruttojahresgehalt mit 13. Monat und rechnen Sie das Wohnen von Anfang an ein: Es verschlingt den größten Teil des Lohnvorteils gegenüber den Nachbarregionen. Der Mindestlohn gehört zu den höchsten in Europa, und viele Sozial- und Steuergrenzen richten sich danach."],
+      ["Qu'est-ce que l'indexation des salaires ?", "Was ist die Lohnindexierung?", "Ein automatischer Vorgang: Liegt der Preisindex im Sechsmonatsdurchschnitt mehr als 2,5 % über der letzten Stufe, steigen Löhne, Renten und Mindestleistungen um denselben Satz."]]
   },
   impots_classes: {
     fichier: "steuerklassen", titre: "Steuerklassen", seo: "Steuerklassen in Luxemburg: 1, 1a und 2, Ehepaare und zweites Gehalt", theme: "Geld und Steuern",
@@ -1285,6 +1379,15 @@ module.exports = {
       "Melden Sie Verlust oder Diebstahl der Polizei, auf der Wache oder auf MyGuichet. Sie bekommen eine Bescheinigung, die Sie für neue Papiere brauchen. Informieren Sie auch Ihre Gemeinde. Bei einem luxemburgischen Ausweis informieren Sie Guichet.lu, das ihn sperrt: Sie haben 7 Arbeitstage, um ihn zu finden, bevor er endgültig ungültig wird.",
       "Waren auch Ihre Bankkarten im Portemonnaie, rufen Sie zuerst Ihre Bank an und lassen Sie sie sperren."
     ],
+    tableaux: [
+      { titre: "Preise und Wartezeiten", colonnes: ["Dokument", "Preis", "Dauer"], lignes: [
+        ["Personalausweis, über 15 Jahre", "14 €", "10 Arbeitstage"],
+        ["Personalausweis, 4 bis 15 Jahre", "10 €", "10 Arbeitstage"],
+        ["Personalausweis, unter 4 Jahren", "5 €", "10 Arbeitstage"],
+        ["Personalausweis, schnell", "45 €", "3 Arbeitstage"],
+        ["Reisepass für Erwachsene, 10 Jahre", "50 €", "7 Werktage"],
+        ["Reisepass im Eilverfahren", "150 €, oder 90 € unter 4 Jahren", "3 Werktage"]] }
+    ],
     aRetenir: ["Papiere verloren: Polizei, dann Gemeinde, dann neuer Antrag.", "Ausländer erneuern ihre Papiere beim Konsulat.", "Ein Kind hat seinen eigenen Pass."],
     faq: [["J'ai perdu mon portefeuille ou mes papiers, que faire ?", "Ich habe mein Portemonnaie oder meine Papiere verloren: Was tun?", "Rufen Sie zuerst Ihre Bank an, um die Karten zu sperren. Melden Sie dann Verlust oder Diebstahl der Polizei, auf der Wache oder auf MyGuichet: Mit der Bescheinigung beantragen Sie neue Papiere. Informieren Sie auch die Gemeinde. Einen neuen Ausweis oder Pass bekommen Sie bei Ihrem Konsulat."],
       ["Comment obtenir un extrait de casier judiciaire ?", "Wie bekomme ich ein Führungszeugnis?", "Kostenlos: auf MyGuichet, per E-Mail, per Post oder vor Ort. Üblich ist Bulletin Nr. 3. Nr. 5 ist für die Arbeit mit Kindern. Sind Sie nicht Luxemburger, zeigt der Auszug nur Verurteilungen in Luxemburg: Man kann auch den aus Ihrem Land verlangen."],
@@ -1342,6 +1445,35 @@ module.exports = {
     aRetenir: ["Vor einem großen Kauf Preise auf beiden Seiten der Grenze vergleichen.", "Lampen einplanen: Sie sind bei der Schlüsselübergabe selten montiert."],
     faq: [["Faut-il un permis pour un abri de jardin ou de petits travaux ?", "Brauche ich eine Genehmigung für ein Gartenhaus oder kleine Arbeiten?", "Fragen Sie immer zuerst die Gemeinde: Sie legt fest, welche kleinen Arbeiten ohne Genehmigung gehen. Im Januar 2025 kündigte das Wohnungsministerium an, dass Gartenhäuser unter 12 m² nichts mehr brauchen und solche von 12 bis 20 m² nur eine Meldung. Ob das schon überall gilt, konnten wir nicht prüfen."],
       ["Je viens d'un pays hors de l'Union : dois-je payer la douane sur mes meubles ?", "Ich komme aus einem Land außerhalb der EU: Zahle ich Zoll auf meine Möbel?", "Nein, wenn Sie mindestens 12 Monate außerhalb der EU gelebt haben und die Befreiung beantragen. Bringen Sie Ihre Sachen spätestens 12 Monate nach der Ankunft ins Land, mit einer datierten und unterschriebenen Liste samt Wert. Verkaufen und verleihen Sie sie ein Jahr lang nicht. Alkohol und Tabak bleiben steuerpflichtig; ein Auto braucht einen eigenen Antrag."]]
+  },
+  energie: {
+    fichier: "strom-und-gas", titre: "Strom, Gas und Energiehilfen", seo: "Strom und Gas in Luxemburg: Preis, Anbieter, Energiehilfen", theme: "Wohnen",
+    resume: "Sie wählen den Anbieter, nicht das Netz. Der Wechsel ist kostenlos, und Hilfen beantragt man, bevor man Arbeiten bestellt.",
+    corps: [
+      "Beim Einzug unterschreiben viele schnell einen Stromvertrag und sehen ihn nie wieder an. Dabei ist der Markt offen, Kunden sind gut geschützt, und der Staat zahlt einen Teil der Rechnung. Dieser Ratgeber erklärt die Verträge und die Hilfen für Umbau, Auto und Fahrrad.",
+      { h: "Anbieter und Netzbetreiber: zwei Aufgaben" },
+      "Zwei Unternehmen sind beteiligt, und wer sie verwechselt, verliert Zeit. Der Netzbetreiber (gestionnaire de réseau) kümmert sich um den Anschluss, den Zähler, die Ablesung und die Leitungen. Er hängt von Ihrer Adresse ab, Sie wählen ihn nicht. Der Anbieter (fournisseur) verkauft Ihnen die Energie und schickt die Rechnung, und ihn wählen Sie frei. Bei Stromausfall oder Zählerproblemen rufen Sie den ersten an, bei Fragen zu Preis oder Rechnung den zweiten.",
+      "Der Wechsel des Anbieters ist kostenlos, betrifft den Anschluss nicht und unterbricht den Strom nicht. Beim Strom hat der Netzbetreiber seit dem 1. Januar 2026 höchstens vierundzwanzig Stunden ab Eingang des Antrags. Meist kündigt der neue Anbieter den alten Vertrag für Sie. Ein Vorbehalt: Ein befristeter Vertrag lässt sich normalerweise nicht vorzeitig kündigen, und es kann eine Strafzahlung anfallen. Die Regulierungsbehörde ILR bietet online einen amtlichen Vergleich: Nehmen Sie ihn statt der Vergleiche der Anbieter.",
+      { h: "Einziehen und ausziehen" },
+      "Wer ohne eigenen Anbieter einzieht, hat trotzdem Strom: Er kommt vom Standardanbieter. Das ist meist teurer und für Privatleute auf sechs Monate begrenzt. Danach endet die Lieferung ohne Vertrag, außer Sie zeigen, dass kein Anbieter Sie nehmen wollte. Schließen Sie also einen Vertrag ab, sobald Sie die Schlüssel haben.",
+      "Lesen Sie am Umzugstag selbst den Zähler ab, machen Sie ein Foto und schicken Sie den Stand an Ihren Anbieter. Diese Zahl trennt Ihren Verbrauch von dem der nächsten Bewohner. Die Schlussrechnung muss innerhalb von sechs Wochen nach Vertragsende kommen. Ohne Ablesung mit Datum wird geschätzt, selten zu Ihren Gunsten.",
+      { h: "Was der Staat 2027 übernimmt" },
+      "Einen Teil Ihrer Stromrechnung zahlt der Staat, ohne Antrag. Seit dem 1. Januar 2026 und für mindestens drei Jahre trägt er einen großen Teil der Netzkosten, und er übernimmt für Haushalte die Abgabe für erneuerbare Energien. Dazu kommen 4 Cent pro Kilowattstunde, mit Steuern, für Haushalte mit weniger als 25.000 Kilowattstunden im Jahr. Das gilt seit dem 1. August 2026. Beim Gas sind es seit demselben Tag 15 Cent pro Kubikmeter für Haushalte.",
+      "Diese beiden Hilfen sind befristet. Ein Gesetz vom 18. Dezember 2026 hat sie mit denselben Beträgen bis 31. Dezember 2027 verlängert. Für die Zeit danach ist bisher nichts geplant. Alle diese Hilfen stehen direkt auf der Rechnung: Wenn Sie Angebote vergleichen, prüfen Sie, ob die Preise auf derselben Grundlage berechnet sind.",
+      { h: "Sanierung, Elektroauto und Energiepass" },
+      "Der Klimabonus fördert die energetische Sanierung und erneuerbare Energien. In einem Einfamilienhaus gibt es beim Ersatz eines fossilen Heizkessels oder einer direkten Elektroheizung 10.000 Euro für eine Luft-Wasser-Wärmepumpe und 12.000 Euro für eine Erdwärmepumpe. Jeder Betrag steigt um 2.000 Euro bei Bestellungen zwischen dem 1. Januar 2026 und dem 30. Juni 2027, wenn die Rechnung spätestens vom 31. Dezember 2028 ist. Ohne einen solchen Ersatz sind es 6.000 und 8.000 Euro. Solaranlagen werden nach ihrer Leistung gefördert, bis 10.000 Euro. Am wichtigsten ist die Reihenfolge: Bei einer Sanierung beantragen Sie die grundsätzliche Zusage (accord de principe), bevor die Arbeiten beginnen. Seit dem 1. Januar 2027 kann ein Betrieb aus dem amtlichen Register die Hilfe direkt von der Rechnung abziehen. Die öffentliche Energieagentur Klima-Agence berät und hat einen Förderrechner.",
+      "Für den Verkehr gelten die Hilfen für Fahrzeuge, die bis 30. Juni 2030 gekauft oder geleast werden. Ein reines Elektroauto bekommt 6.000 Euro, wenn es höchstens 160 Wh pro Kilometer verbraucht, und 3.000 Euro bis 180 Wh, oder bis 200 Wh bei höchstens 150 kW Leistung. Ein gebrauchtes Elektroauto, mindestens drei Jahre alt und nie im Ausland zugelassen, bekommt 1.500 Euro. Eine Ladestation zu Hause wird mit der Hälfte des Nettopreises gefördert, bis 750 Euro, oder 1.200 Euro für eine intelligente Station. Seit dem 1. Januar 2027 gilt das für neue Stationen nur, wenn sie die Norm EN ISO 15118-20:2022 erfüllen. Im Mehrfamilienhaus wird eine einfache Station nur gefördert, wenn ein gemeinsames System sie steuert. Beim Fahrrad, mit oder ohne Motor, deckt die Hilfe die Hälfte des Nettopreises bis 600 Euro, aber nur für Menschen mit der Teuerungszulage (complément vie chère), nach dem Gesetz vom 16. Dezember 2026. Für ein 2026 gekauftes Fahrrad zählte die alte Zulage oder die Energieprämie. Mit derselben Zulage gibt es das Sozialleasing für ein Elektroauto: Der Staat senkt die Raten bei einem Neuwagen um insgesamt 10.800 Euro, bei einem Vertrag über drei Jahre. Seit dem 1. Januar 2027 können teilnehmende Händler die Hilfe direkt von der Rechnung für ein Neufahrzeug abziehen.",
+      "Noch ein Dokument: der Energiepass (passeport énergétique). Er stuft eine Wohnung von A+ bis I ein und gilt zehn Jahre. Verkäufer oder Vermieter müssen Ihnen die Klassen nennen, sie stehen auch in den Anzeigen. Verlangen Sie ihn vor der Unterschrift: Bei gleicher Miete zeigt er, welche Wohnung mehr Heizkosten hat."
+    ],
+    aRetenir: ["Den Anbieter wählen und wechseln Sie kostenlos; der Netzbetreiber hängt von der Adresse ab.", "Zähler am Tag des Einzugs und des Auszugs ablesen und fotografieren.", "Geförderte Sanierung: die Zusage beantragen, bevor die Arbeiten beginnen."],
+    faq: [["Combien coûte l'électricité au Luxembourg ?", "Was kostet Strom in Luxemburg?", "Etwa 1.000 Euro im Jahr für einen Haushalt mit 3.900 kWh: Das war die Schätzung der Regierung für 2026, bei 25,8 Cent pro kWh, mit den Grundhilfen. Weitere 4 Cent pro kWh werden seit August 2026 und das ganze Jahr 2027 abgezogen. Der Preis hängt vom Anbieter ab: Vergleichen Sie, der Wechsel ist kostenlos."],
+      ["Quelle aide pour installer une borne de recharge à la maison ?", "Welche Hilfe gibt es für eine Ladestation zu Hause?", "Die Hälfte des Nettopreises, bis 750 €, oder 1.200 € für eine intelligente Station. Seit dem 1. Januar 2027 muss eine neue Station die Norm EN ISO 15118-20:2022 erfüllen: Lassen Sie das in den Kostenvoranschlag schreiben. Ein zugelassener Elektriker muss sie einbauen. Beantragen Sie die Hilfe spätestens ein Jahr nach dem Ende des Rechnungsjahres."],
+      ["Quelle aide pour isoler ma maison ou changer mes fenêtres ?", "Welche Hilfe gibt es für Dämmung oder neue Fenster?", "Die Hilfe heißt Klimabonus. Beantragen Sie die grundsätzliche Zusage, bevor die Arbeiten beginnen. Für ein einzelnes Bauteil, etwa Dach oder Fenster, nehmen Sie einen zugelassenen Betrieb oder einen Energieberater. Für mehrere brauchen Sie eine Energieberatung. Seit dem 1. Januar 2027 kann ein teilnehmender Betrieb die Hilfe von der Rechnung abziehen, auch bei einer Wärmepumpe: Fragen Sie vor der Unterschrift. Die Klima-Agence berät kostenlos unter 8002 11 90."],
+      ["Quelle aide pour des panneaux solaires ?", "Welche Hilfe gibt es für Solaranlagen?", "Für 5 kW etwa 4.950 Euro, für 10 kW etwa 8.250 Euro. Höchstens sind es 10.000 Euro, und nie mehr als die Rechnung. Den Strom müssen Sie selbst verbrauchen. Der Installateur kann die Hilfe von der Rechnung abziehen: Klären Sie das vor einer Anzahlung, die unter 30 % bleiben muss."],
+      ["L'essence, le mazout et le gaz en bouteille vont-ils augmenter en 2027 ?", "Werden Benzin, Heizöl und Flaschengas 2027 teurer?", "Die CO2-Steuer ist am 1. Januar 2027 gestiegen. Pro Liter und ohne Mehrwertsteuer sind das etwa 1,1 Cent bei Benzin, 1,2 bei Diesel und 1,4 bei Heizöl. Einen Teil gleicht der Staat aus: 15 Cent weniger pro Liter Heizöl und pro Kilo Flaschengas, das ganze Jahr 2027, also 1,80 Euro bei einer 12-Kilo-Flasche. Die niedrigere Steuer auf Kraftstoffe, geplant bis Ende 2026, gilt bis 28. Februar 2027. Der Preis an der Tankstelle folgt auch dem Ölpreis."],
+      ["Peut-on changer de fournisseur d'électricité, et est-ce payant ?", "Kann ich den Stromanbieter wechseln, und kostet das etwas?", "Ja, frei und kostenlos. Der Wechsel betrifft den Anschluss nicht. Beim Strom erledigt ihn der Netzbetreiber seit dem 1. Januar 2026 in höchstens vierundzwanzig Stunden, und der neue Anbieter kündigt meist den alten Vertrag. Nur ein befristeter Vertrag kann eine Strafzahlung bei vorzeitigem Ausstieg vorsehen."],
+      ["Y a-t-il encore une prime pour acheter une voiture électrique ?", "Gibt es noch eine Prämie für ein Elektroauto?", "Ja. Die Hilfen gelten für Fahrzeuge, die bis 30. Juni 2030 gekauft oder geleast werden: 6.000 oder 3.000 Euro je nach Verbrauch des Modells und 1.500 Euro für ein mindestens drei Jahre altes Gebrauchtes. Die Hilfe für ein Fahrrad gibt es nur bei kleinem Einkommen: Für einen Kauf ab dem 1. Januar 2027 müssen Sie die Teuerungszulage bekommen. Beim Kauf im Jahr 2026 zählte die alte Zulage oder die Energieprämie."],
+      ["Que faire avec le compteur d'électricité quand on déménage ?", "Was mache ich beim Umzug mit dem Stromzähler?", "Lesen Sie ihn am selben Tag ab, machen Sie ein Foto und schicken Sie den Stand an Ihren Anbieter. Die Schlussrechnung muss innerhalb von sechs Wochen nach Vertragsende kommen. Schließen Sie in der neuen Wohnung schnell einen Vertrag ab: Sonst kommt der Strom vom Standardanbieter, meist teurer und nur für sechs Monate."]]
   },
   animaux: {
     fichier: "hunde-und-haustiere", titre: "Hunde und andere Haustiere", seo: "Hund in Luxemburg: anmelden, Hundesteuer, Leine und Reisen", theme: "Familie",
@@ -1449,6 +1581,15 @@ module.exports = {
       { h: "Wiederverkauf zum geregelten Preis" },
       "Diese Wohnungen werden mit einem Erbbaurecht (bail emphytéotique) von 99 Jahren verkauft, in denen der öffentliche Bauträger zurückkaufen darf. Der Preis geht von dem aus, was Sie gezahlt haben, abzüglich der Hilfen, steigt mit dem Baukostenindex und sinkt mit der Abnutzung. Rechnen Sie nicht mit einem Marktgewinn: Es ist eine Wohnung zum Leben, keine Geldanlage."
     ],
+    tableaux: [
+      { titre: "Grenzen für das Netto-Jahreseinkommen des Haushalts", colonnes: ["Haushalt", "Bezahlbarer Verkauf", "Verkauf zu mäßigen Kosten"], lignes: [
+        ["1 Erwachsener ohne Kinder", "61.422,07 €", "72.339,21 €"],
+        ["Haushalt ohne Kinder", "92.137,91 €", "108.518,41 €"],
+        ["Mit 1 Kind", "116.708,66 €", "137.448,34 €"],
+        ["Mit 2 Kindern", "141.279,41 €", "166.387,86 €"],
+        ["Mit 3 Kindern", "165.850,16 €", "195.327,38 €"],
+        ["Für jedes weitere Kind", "+ 18.425,66 €", "+ 21.699,84 €"]] }
+    ],
     aRetenir: ["Eine Immobilie im Ausland schließt den ganzen Haushalt aus.", "Die Grenze steigt nur mit unterhaltenen Kindern.", "Geregelter Wiederverkauf: zum Wohnen, nicht zum Anlegen."],
     faq: [["Qui peut prétendre à un logement à coût modéré ?", "Wer kann eine Wohnung zu moderaten Kosten kaufen?", "Sie müssen unter einer Grenze für das Nettoeinkommen des Haushalts bleiben und dürfen keine andere Wohnung besitzen, in Luxemburg oder im Ausland, spätestens neun Monate nach der Schlüsselübergabe. Das gilt für alle, die mit Ihnen wohnen."],
       ["Comment demander un logement social ou abordable à louer ?", "Wie beantrage ich eine Sozialwohnung oder eine bezahlbare Mietwohnung?", "Ein Antrag gilt für das ganze Land. Melden Sie sich auf MyGuichet im Register der bezahlbaren Wohnungen an, dem RENLA, und wählen Sie einen sozialen Vermieter. Schicken Sie ihm dann Ihre Unterlagen innerhalb von 6 Monaten: Ohne sie stehen Sie nicht auf der Warteliste. Sie müssen volljährig sein, ein Aufenthaltsrecht von mehr als 3 Monaten haben, keine Wohnung besitzen und unter einer Einkommensgrenze liegen. Fragen? Rufen Sie (+352) 247 84 800 an."],
@@ -1500,6 +1641,13 @@ module.exports = {
       { l: ["Jahre 1 und 2: ohne Grenze", "Jahre 3 bis 6: 4.000 € für eine Person, 8.000 € für ein Paar, 16.000 € für ein Paar mit 2 Kindern", "Jahre 7 bis 11: 3.000 €, 6.000 € und 12.000 €", "Danach: 2.000 €, 4.000 € und 8.000 €"] },
       "Bei einem Kredit von 800.000 Euro zu 4,3 % liegen die Zinsen im ersten Jahr bei etwa 34.000 Euro. Die ersten zwei Jahre gehen voll durch, ab dem dritten schneidet die Grenze fast die Hälfte ab. Rechnen Sie, bevor Sie sich binden.",
       "Zinszuschüsse des Staates werden abgezogen, und Zinsen für eine Zweitwohnung sind nicht absetzbar."
+    ],
+    tableaux: [
+      { titre: "Jährliche Grenze nach Haushalt", colonnes: ["Zeitraum", "1 Person", "Paar", "Paar mit 2 Kindern"], lignes: [
+        ["Jahre 1 und 2", "voll", "voll", "voll"],
+        ["Jahre 3 bis 6", "4.000 €", "8.000 €", "16.000 €"],
+        ["Jahre 7 bis 11", "3.000 €", "6.000 €", "12.000 €"],
+        ["Danach", "2.000 €", "4.000 €", "8.000 €"]] }
     ],
     aRetenir: ["Die Grenze gilt mal die Zahl der Personen im Haushalt.", "Die ersten zwei Jahre haben keine Grenze.", "Nur für den Hauptwohnsitz."],
     faq: [["Les intérêts d'un prêt immobilier sont-ils déductibles ?", "Sind Zinsen für den Hauskredit absetzbar?", "Ja, für den Hauptwohnsitz. Der Abzug ist zwei Jahre lang voll, dann begrenzt, und die Grenze gilt mal die Zahl der Personen im Haushalt, mit Partner und Kindern."]]

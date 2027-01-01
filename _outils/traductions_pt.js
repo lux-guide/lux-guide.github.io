@@ -159,6 +159,14 @@ module.exports = {
       "Desde 1 de janeiro de 2027, uma criança com menos de seis anos recebe 361,18 euros por mês, dos seis aos onze anos 384,99 euros, e a partir dos doze anos 435,99 euros. Todos os anos, em agosto, junta-se um subsídio de regresso às aulas de 179,40 euros a partir dos seis anos e de 333,19 euros a partir dos doze anos, pago automaticamente, sem pedido.",
       "Foi a lei de 10 de novembro de 2026 que aumentou estes valores. Para os meses de junho a dezembro de 2026, uma criança recebia 315,04 euros por mês, mais 23,81 euros a partir dos seis anos ou 59,44 euros a partir dos doze anos. O subsídio de agosto acompanha agora também a indexação dos salários.",
       "Só o primeiro pedido depende de si: faz-se à CAE, na internet pelo MyGuichet ou por formulário. Os valores sobem com cada indexação dos salários, e por isso um valor lido há um ano já não está certo."],
+    tableaux: [
+      { titre: "Valores por criança, com os suplementos de idade", colonnes: ["Situação", "Até 31 de dezembro de 2026", "A partir de 1 de janeiro de 2027"], lignes: [
+        ["Menos de 6 anos, por mês", "315,04 €", "361,18 €"],
+        ["Dos 6 aos 11 anos, por mês", "338,85 €", "384,99 €"],
+        ["12 anos ou mais, por mês", "374,48 €", "435,99 €"],
+        ["Regresso às aulas, desde os 6 anos, em agosto", "115 €", "179,40 €"],
+        ["Regresso às aulas, desde os 12 anos, em agosto", "235 €", "333,19 €"]] }
+    ],
     aRetenir: ["Sem condição de nacionalidade: só conta a residência.", "O subsídio de regresso às aulas é automático.", "Os valores sobem com cada indexação.", "Mais 46,14 euros por mês e por criança a 1 de janeiro de 2027, e mais 61,51 euros a partir dos doze anos."],
     faq: [["Combien touche-t-on à la naissance d'un enfant ?", "Quanto se recebe quando nasce uma criança?", "1 783,65 €, em 3 partes de 594,55 €, desde 1 de janeiro de 2027. É preciso fazer os exames previstos durante a gravidez, depois do parto e, para a criança, até aos 2 anos. Peça cada parte no prazo de um ano. Uma mulher que trabalha aqui e vive num país vizinho também pode ter direito, se o país dela não pagar a mesma ajuda."],
       ["Quel est le montant des allocations familiales ?", "Quanto é o abono de família?", "Desde 1 de janeiro de 2027: 361,18 euros por mês antes dos seis anos, 384,99 euros dos seis aos onze, 435,99 euros a partir dos doze. O abono escolar, pago automaticamente em agosto, é de 179,40 euros a partir dos seis anos e de 333,19 euros a partir dos doze."],
@@ -284,6 +292,92 @@ module.exports = {
       ["Mon enfant est handicapé ou autiste, dans quelle école ira-t-il ?", "Para que escola vai uma criança com deficiência ou autismo?", "Na maioria dos casos, para a escola do bairro, com apoio: menos de 1 % dos alunos vão para uma escola especializada. Fale primeiro com o professor. A comissão de inclusão da sua região, ou do liceu, prepara depois um plano consigo: é preciso o seu acordo. Se ele precisar de mais, um centro especializado pode ajudá-lo ou acolhê-lo. Para perguntas: o serviço da educação inclusiva, (+352) 247-85180."],
       ["Puis-je faire l'école à la maison à mon enfant ?", "Posso ensinar o meu filho em casa?", "Sim, mas é a exceção e precisa de uma autorização antes de começar. A escola é obrigatória a partir dos 4 anos. Para o ensino fundamental, escreva ao diretor da sua região e explique as suas razões. Ele pode limitar a autorização no tempo e controla o que a criança aprende. Uma nova lei está em discussão no Parlamento (projeto 8588): em 31 de dezembro de 2026 ainda não estava aprovada. Pergunte as regras atuais à direção da região."]]
   },
+  changements_2027: {
+    fichier: "novidades-2027", titre: "O que mudou a 1 de janeiro de 2027", seo: "Luxemburgo 2027: novos valores de salário, imposto e abono", theme: "Dinheiro e impostos",
+    resume: "Salário mínimo, imposto, créditos de imposto, abono de família, complemento de custo de vida: os valores de antes e de depois, segundo as leis publicadas.",
+    corps: [
+      "Este guia junta o que mudou em 1 de janeiro de 2027, e mais nada. Cada valor vem da lei ou da página da administração. O que ainda não foi publicado está no fim.",
+      { h: "No recibo de vencimento" },
+      "O salário mínimo subiu 3,8 %. O teto dos descontos, que é cinco vezes esse salário, subiu com ele. Os escalões do imposto subiram cerca de 2,5 % sem mudar as taxas: com o mesmo salário, o imposto desce um pouco. O crédito de imposto CO2 passou de 216 para 240 euros por ano. O crédito de imposto do salário mínimo mais do que duplicou e volta a subir em julho. O crédito de imposto temporário (crédit d'impôt conjoncture) acabou a 31 de dezembro de 2026. O desconto para a saúde leva um pouco mais: 2,925 % do salário bruto, em vez de 2,80 %. Não tem de pedir nada: o empregador aplica tudo isto.",
+      "O nosso simulador de salário líquido conhece os dois anos: pode comparar 2026 e 2027.",
+      { h: "O complemento de custo de vida: é preciso pedir" },
+      "É a única novidade que exige um pedido. O complemento de custo de vida (complément vie chère) substituiu o subsídio de custo de vida e o prémio de energia. É para famílias com rendimentos modestos que vivem no Luxemburgo há pelo menos três meses sem interrupção. O formulário descarrega-se em Guichet.lu. Todos os adultos da casa assinam, e envia-se por correio ao Fonds national de solidarité, B.P. 2411, L-1024 Luxembourg, com o comprovativo bancário (RIB). Teve a ajuda de 2026? O Fundo envia-lhe um formulário já preenchido: verifique, assine, devolva. Quem recebe o Revis, o rendimento mínimo, não tem de pedir nada. O dinheiro chega em janeiro, abril, julho e outubro. Se o processo for aceite mais tarde, recebe na mesma o valor do ano, com um primeiro pagamento maior. É inquilino? O mesmo pedido pode servir para o subsídio de renda: diga-o ao Fundo e junte o contrato e as provas de pagamento da renda.",
+      "Recebe o valor inteiro até um certo rendimento bruto da casa. Acima, a ajuda diminui, e acaba a 1,4 vezes esse limite. Conta a média dos dois meses mais baixos entre os três meses antes do pedido. O abono de família não conta. Para uma pessoa só, o limite é de 2 884,44 euros por mês. O quadro no fim da página dá os outros.",
+      "O Revis também subiu, cerca de 3,8 %, como o salário mínimo. É o que mostram os valores da lei para 1 de janeiro de 2027.",
+      { h: "Para as famílias" },
+      "O abono de família subiu para todas as crianças, sem nenhum pedido se já o recebe. O mínimo e o máximo da licença parental seguem o salário mínimo, e a caixa adapta os processos em curso.",
+      { h: "Para a casa e a poupança" },
+      "O crédito de imposto sobre a escritura, o Bëllegen Akt, é de 45 000 euros por pessoa, para as escrituras assinadas desde 16 de julho de 2026. Se o seu foi contado a 40 000 euros, peça a diferença à Administration de l'enregistrement. A dedução da poupança-habitação é de 1 344 euros em qualquer idade. A ajuda do Estado na eletricidade e no gás continua até 31 de dezembro de 2027.",
+      { h: "O que ainda não se sabe, ou não foi votado" },
+      "Os limites de rendimento de 2027 para a habitação acessível não estavam publicados a 24 de dezembro de 2026. A reforma do cheque-serviço (chèque-service accueil), o projeto de lei 8686, ainda estava em comissão. Duplicar para 100 000 euros a vantagem de IVA na habitação depende do acordo da Comissão Europeia: fica em 50 000 euros.",
+      "A classe de imposto única não começa em 2027: foi votada para 1 de janeiro de 2028."
+    ],
+    aRetenir: ["Pedir o complemento de custo de vida: o formulário está em Guichet.lu.", "Salário, créditos de imposto e abonos já pagos adaptam-se sem pedido."],
+    faq: [["Qu'est-ce qui a changé au 1er janvier 2027 au Luxembourg ?", "O que mudou a 1 de janeiro de 2027 no Luxemburgo?", "O salário mínimo é de 2 876,60 euros, o imposto desce um pouco com o mesmo salário e o abono de família subiu. O crédito de imposto CO2 é de 240 euros por ano. O desconto para a saúde sobe para 2,925 % do salário. Um complemento de custo de vida (complément vie chère), a pedir ao Fonds national de solidarité, substitui o subsídio de custo de vida e o prémio de energia."]],
+    tableaux: [
+      { titre: "Rendimentos e imposto", colonnes: ["O quê", "Em 2026", "Em 2027"], lignes: [
+        ["Salário mínimo não qualificado, bruto por mês", "2 771,33 €", "2 876,60 €"],
+        ["Teto dos descontos, bruto por mês", "13 856,63 €", "14 383,01 €"],
+        ["Desconto para a saúde, parte do trabalhador", "2,80 %", "2,925 %"],
+        ["Rendimento anual sem imposto, classe 1", "13 230 €", "13 565 €"],
+        ["Crédito de imposto CO2, no máximo, por ano", "216 €", "240 €"],
+        ["Crédito de imposto do salário mínimo, no máximo, por mês", "81 €", "179 € até 30 de junho, 200 € depois"],
+        ["Crédito de imposto temporário", "de junho a dezembro", "acabou"],
+        ["Pensões", "", "+ 2,3 % bruto"]] },
+      { titre: "Família, casa, energia", colonnes: ["O quê", "Em 2026", "Em 2027"], lignes: [
+        ["Abono de família, menos de 6 anos, por mês", "315,04 €", "361,18 €"],
+        ["Abono de família, dos 6 aos 11 anos, por mês", "338,85 €", "384,99 €"],
+        ["Abono de família, 12 anos ou mais, por mês", "374,48 €", "435,99 €"],
+        ["Licença parental a tempo inteiro, bruto por mês", "de 2 771,33 € a 4 618,88 €", "de 2 876,60 € a 4 794,34 €"],
+        ["Bëllegen Akt, por pessoa", "40 000 €, depois 45 000 € para as escrituras assinadas desde 16 de julho", "45 000 €"],
+        ["Poupança-habitação dedutível, por ano e por pessoa", "1 344 € dos 18 aos 40 anos, 672 € depois", "1 344 € em qualquer idade"],
+        ["Subsídio da eletricidade, abaixo de 25 000 kWh por ano", "4 cêntimos por kWh, de agosto a dezembro", "4 cêntimos por kWh, todo o ano"],
+        ["Compensação do gás para as famílias", "15 cêntimos por m³, de agosto a dezembro", "15 cêntimos por m³, todo o ano"]] },
+      { titre: "Complemento de custo de vida: o rendimento bruto da casa a não ultrapassar, por mês", colonnes: ["Agregado", "Ajuda inteira até", "Ajuda reduzida até"], lignes: [
+        ["1 pessoa", "2 884,44 €", "4 038,22 €"],
+        ["2 pessoas", "4 326,17 €", "6 056,64 €"],
+        ["3 pessoas", "5 191,20 €", "7 267,68 €"],
+        ["4 pessoas", "6 056,24 €", "8 478,74 €"],
+        ["5 pessoas", "6 921,27 €", "9 689,78 €"],
+        ["6 pessoas", "7 786,31 €", "10 900,83 €"]] },
+      { titre: "Complemento de custo de vida, valores inteiros por ano", colonnes: ["Agregado", "Subsídio de custo de vida e prémio de energia 2026", "Complemento 2027"], lignes: [
+        ["1 pessoa", "1 817 € + 600 €", "2 477,42 €"],
+        ["2 pessoas", "2 272 € + 750 €", "3 097,57 €"],
+        ["3 pessoas", "2 727 € + 900 €", "3 717,72 €"],
+        ["4 pessoas", "3 182 € + 1 050 €", "4 337,87 €"],
+        ["5 pessoas ou mais", "3 637 € + 1 200 €", "4 958,02 €"],
+        ["A mais, criança de 4 ou 5 anos", "", "307,50 €"],
+        ["A mais, criança dos 6 aos 11 anos", "", "1 025,08 €"],
+        ["A mais, dos 12 aos 29 anos, a estudar", "", "3 075,05 €"],
+        ["A mais, primeira pessoa com 65 anos ou pensionista", "2 400 € com o subsídio, 1 200 € só com o prémio", "2 460,06 €"],
+        ["A mais, cada outra pessoa com 65 anos ou pensionista", "1 200 € ou 600 €", "1 230,08 €"]] }
+    ]
+  },
+  cout_vie: {
+    fichier: "salario-e-custo-de-vida", titre: "Salário, custo de vida e indexação", seo: "Custo de vida no Luxemburgo: salário mínimo, índex, bom salário", theme: "Dinheiro e impostos",
+    resume: "Salários altos, casa cara, e uma subida automática dos salários com os preços, rara noutros países.",
+    corps: [
+      "No Luxemburgo, os salários seguem os preços automaticamente. Quando a média de seis meses do índice de preços passa 2,5 % acima do último degrau, todos os salários, pensões e mínimos sociais sobem o mesmo no mês seguinte. Chama-se índex. É raro na Europa, e explica porque é que os valores legais mudam às vezes a meio do ano e porque é que um valor encontrado na internet fica depressa desatualizado.",
+      "O salário mínimo é dos mais altos da Europa. Muitos limites sociais e fiscais dependem dele, a começar pelo teto dos descontos, fixado em cinco vezes o seu valor.",
+      { h: "O que mudou no recibo de vencimento em janeiro de 2027" },
+      "Desde 1 de janeiro de 2027, o salário mínimo de um trabalhador não qualificado a tempo inteiro é de 2 876,60 euros brutos por mês. Uma lei de 18 de dezembro de 2026 aumentou-o 3,8 %: era de 2 771,33 euros. Um trabalhador qualificado não pode ganhar menos de 3 451,92 euros. Esta subida soma-se ao índex, não faz parte dele. Tudo o que se calcula com este salário segue: o teto dos descontos, cinco vezes este salário, passou de 13 856,63 para 14 383,01 euros por mês.",
+      "Outras linhas mudam. O crédito de imposto CO2 passou de 216 para 240 euros por ano até 40 000 euros de salário bruto anual, e depois diminui até 80 000 euros. O crédito de imposto do salário mínimo, para salários de 1 800 a 3 600 euros brutos por mês, passou de 81 para 179 euros por mês no máximo. Sobe para 200 euros a 1 de julho de 2027. O crédito de imposto temporário, pago de 1 de junho a 31 de dezembro de 2026, acabou. Por fim, o desconto para a saúde passou de 5,60 % para 5,85 %. O trabalhador e o empregador pagam metade cada um: tiram-lhe portanto 2,925 % do salário bruto, contra 2,80 % em 2026.",
+      { h: "Para onde vai a diferença de salário" },
+      "A casa leva a maior parte da diferença de salário com as regiões vizinhas, e por isso muitos trabalhadores preferem morar do outro lado da fronteira. Em troca, os transportes públicos são gratuitos, e as famílias, sobretudo na classe 2, pagam muitas vezes menos imposto do que nos países vizinhos.",
+      "Um último ponto antes de assinar: o 13.º mês é frequente, mas a lei não o obriga. Depende do contrato ou da convenção coletiva. Compare por isso as ofertas pelo bruto anual total, e não pelo salário mensal."
+    ],
+    aRetenir: ["Os salários sobem automaticamente a cada 2,5 % de aumento dos preços.", "Teto dos descontos: cinco vezes o salário mínimo.", "Comparar as ofertas pelo bruto anual, 13.º mês incluído."],
+    faq: [["Y a-t-il une bibliothèque gratuite ?", "Há uma biblioteca gratuita?", "Sim, a Biblioteca Nacional (Bibliothèque nationale), na cidade do Luxemburgo. A inscrição é gratuita a partir dos 14 anos, em linha no MyGuichet, e vale dois anos. Pode levar livros emprestados e ler em linha se morar no Luxemburgo ou numa região vizinha."],
+      ["Que vais-je payer sur un colis venu de loin ?", "Quanto pago por uma encomenda vinda de longe?", "Nenhum direito aduaneiro se vier da União Europeia; o álcool e o tabaco têm as suas próprias taxas. De um país fora da União: o IVA, mais 3 euros de alfândega por tipo de artigo se o envio valer 150 euros ou menos, mais 2 euros de despesas de tratamento por tipo de artigo, que não são devolvidos se devolver a compra. Acima de 150 euros, a alfândega depende do produto."],
+      ["Quel est un bon salaire au Luxembourg ?", "O que é um bom salário no Luxemburgo?", "Metade dos trabalhadores a tempo inteiro ganhava menos de 58 126 euros brutos por ano em 2022, com prémios e 13.º mês: é o último número oficial. O mínimo legal é de 2 876,60 euros brutos por mês desde 1 de janeiro de 2027. Calcule o líquido e tire a renda da comuna que tem em vista."],
+      ["Où trouver un bon restaurant, ou un restaurant avec des jeux pour enfants ?", "Onde encontrar um bom restaurante, ou um com jogos para crianças?", "A nossa página «Trouver un restaurant» (em francês), no menu, procura em cerca de 1 900 endereços. Escreva o que quer, por exemplo «sushi». Também pode escolher um aniversário, um almoço de negócios ou uma esplanada. Leia depois as opiniões recentes que falam do prato, não só a nota."],
+      ["Comment avoir le droit de pêcher ?", "É preciso licença para pescar?", "Sim, a partir dos 14 anos. Compra-se em linha no MyGuichet e chega por e-mail. A licença normal custa 4 euros por mês ou 18 euros por ano. Para pescar da margem do lago da Haute-Sûre, ou do Sûre entre Ettelbruck e Wallendorf, é preciso a licença A, a 30 euros por ano. Nos outros rios, peça também o acordo escrito de quem tem o direito de pesca. Nalguns lagos, como Remerschen ou Echternach, paga-se no local, sem licença."],
+      ["Le tabac va-t-il augmenter en 2027 ?", "O tabaco vai aumentar em 2027?", "As taxas subiram a 1 de janeiro de 2027, nos cigarros, no tabaco de enrolar e no tabaco aquecido. O regulamento não fixa o preço do maço: são os fabricantes que decidem, e não encontrámos nenhuma lista oficial dos novos preços."],
+      ["Que puis-je rapporter de Suisse ou d'un pays hors de l'Union ?", "O que posso trazer da Suíça ou de um país fora da União Europeia?", "Compras até 300 euros por pessoa se voltar de carro ou de comboio, 430 euros de avião. Além disso: 200 cigarros, 4 litros de vinho e 16 litros de cerveja. Acima, declare as compras na alfândega e pague as taxas. Não se podem somar os limites de várias pessoas para um só objeto. De um país da União, não há limite de valor."],
+      ["Quel salaire faut-il pour vivre au Luxembourg ?", "Que salário é preciso para viver no Luxemburgo?", "Depende da comuna e da família: a renda é o que pesa mais. Calcule o líquido com o nosso simulador e tire a renda e as despesas. Como referência, o salário mínimo não qualificado é de 2 876,60 euros brutos por mês desde 1 de janeiro de 2027."],
+      ["Le salaire luxembourgeois compense-t-il le coût de la vie ?", "O salário luxemburguês compensa o custo de vida?", "Compare o bruto anual, 13.º mês incluído, e conte a casa desde o início: é ela que leva a maior parte da diferença de salário com as regiões vizinhas. O salário mínimo é dos mais altos da Europa e serve de base a muitos limites sociais e fiscais."],
+      ["Qu'est-ce que l'indexation des salaires ?", "O que é a indexação dos salários?", "Um mecanismo automático: quando a média de seis meses do índice de preços passa 2,5 % acima do último degrau, os salários, as pensões e os mínimos sobem todos o mesmo."]]
+  },
   impots_classes: {
     fichier: "classes-de-imposto", titre: "Classes de imposto", seo: "Classes de imposto no Luxemburgo: 1, 1a e 2, casais e segundo salário", theme: "Dinheiro e impostos",
     resume: "Só há três classes: 1, 1a e 2. Com o mesmo rendimento, a diferença entre a classe 1 e a classe 2 passa muitas vezes de mil euros por mês.",
@@ -353,6 +447,15 @@ module.exports = {
       "Se é da família de um cidadão da União Europeia, as regras são outras.",
       { h: "Renovar, e depois ficar" },
       "Peça a renovação o mais tardar dois meses antes do fim. A nova autorização de trabalhador dura até quatro anos. Se acabar enquanto o pedido está a ser tratado, pode ficar e continuar a trabalhar até à resposta. Depois de cinco anos de residência legal sem interrupção, pode pedir o estatuto de residente de longa duração."],
+    tableaux: [
+      { titre: "Os prazos a anotar", colonnes: ["Passo", "Quando"], lignes: [
+        ["Visto D", "Antes de partir, com vários meses de antecedência"],
+        ["Declaração de chegada na comuna", "Nos 3 dias seguintes"],
+        ["Pedido da autorização de residência", "No máximo 3 meses antes do fim do visto D"],
+        ["Mudança de empregador", "Avisar e depois esperar 30 dias"],
+        ["Renovação (trabalhador)", "No máximo 2 meses antes de caducar"],
+        ["Residente de longa duração", "Depois de 5 anos"]] }
+    ],
     aRetenir: ["O visto D pede-se antes de partir, não no Luxemburgo.", "Município em 3 dias, depois controlo médico, depois autorização de residência.", "Novo patrão ou desemprego: avisar a imigração."],
     faq: [["Venu avec un visa de touriste, puis-je chercher du travail et rester ?", "Vim como turista. Posso procurar trabalho e ficar?", "Um visto de curta duração dá 90 dias no máximo em cada 180, para visitar, sem trabalhar. Mesmo um emprego de menos de três meses pede uma autorização de trabalho obtida antes. Para viver e trabalhar cá, quem não é europeu pede em princípio a autorização no seu país, antes de vir."],
       ["Avec un titre de séjour d'un autre pays de l'Union, puis-je travailler au Luxembourg ?", "Tenho autorização de residência de Portugal. Posso trabalhar no Luxemburgo?", "Em regra, não diretamente. A regra é a mesma para a autorização de qualquer outro país da União: é preciso um contrato e um visto D luxemburguês, pedido antes de acabar a sua autorização atual, e demora muitas vezes vários meses. Se ela acabar antes da resposta, tem de esperar no seu país de origem."],
@@ -1322,6 +1425,15 @@ module.exports = {
       "Declare a perda ou o roubo à polícia, numa esquadra ou no MyGuichet. Recebe um certificado, necessário para fazer novos documentos. Avise também a sua comuna. Com um bilhete luxemburguês, avise o Guichet.lu, que o suspende: tem 7 dias úteis para o encontrar antes de ser anulado.",
       "Se a carteira tinha também os cartões do banco, ligue primeiro ao banco para os bloquear."
     ],
+    tableaux: [
+      { titre: "Preços e prazos", colonnes: ["Documento", "Preço", "Prazo"], lignes: [
+        ["Cartão de identidade, mais de 15 anos", "14 €", "10 dias úteis"],
+        ["Cartão de identidade, 4 a 15 anos", "10 €", "10 dias úteis"],
+        ["Cartão de identidade, menos de 4 anos", "5 €", "10 dias úteis"],
+        ["Cartão de identidade, serviço rápido", "45 €", "3 dias úteis"],
+        ["Passaporte de adulto, 10 anos", "50 €", "7 dias úteis"],
+        ["Passaporte urgente", "150 €, ou 90 € antes dos 4 anos", "3 dias úteis"]] }
+    ],
     aRetenir: ["Papéis perdidos: polícia, depois comuna, depois novo pedido.", "Estrangeiro: renove os documentos no seu consulado.", "Uma criança tem o seu próprio passaporte."],
     faq: [["J'ai perdu mon portefeuille ou mes papiers, que faire ?", "Perdi a carteira ou os documentos: que fazer?", "Ligue primeiro ao banco para bloquear os cartões. Declare depois a perda ou o roubo à polícia, na esquadra ou no MyGuichet: o certificado serve para fazer novos documentos. Avise também a comuna. Para um novo cartão de cidadão ou passaporte, dirija-se ao seu consulado."],
       ["Comment obtenir un extrait de casier judiciaire ?", "Como obter um registo criminal?", "É gratuito: no MyGuichet, por email, por correio ou no local. O boletim n.º 3 é o mais comum. O n.º 5 é para trabalhar com crianças. Se não é luxemburguês, só mostra as condenações no Luxemburgo: podem pedir-lhe também o do seu país."],
@@ -1379,6 +1491,35 @@ module.exports = {
     aRetenir: ["Comparar os preços dos dois lados da fronteira antes de uma compra grande.", "Contar com os candeeiros: raramente estão montados na entrega das chaves."],
     faq: [["Faut-il un permis pour un abri de jardin ou de petits travaux ?", "É preciso licença para um abrigo de jardim ou pequenas obras?", "Pergunte sempre à comuna antes de começar: é ela que fixa a lista das pequenas obras sem licença. Em janeiro de 2025, o Ministério da Habitação anunciou que os abrigos com menos de 12 m² deixariam de precisar de qualquer pedido, e os de 12 a 20 m² só de uma declaração. Não conseguimos confirmar que a regra já se aplica em todo o lado."],
       ["Je viens d'un pays hors de l'Union : dois-je payer la douane sur mes meubles ?", "Venho de fora da União Europeia: pago alfândega pelos meus móveis?", "Não, se viveu pelo menos 12 meses fora da União e se pedir a isenção. Traga as suas coisas no máximo 12 meses depois de chegar, com uma lista datada e assinada que indique o valor. Não as venda nem as empreste durante um ano. O álcool e o tabaco continuam a pagar imposto; um carro exige um processo à parte."]]
+  },
+  energie: {
+    fichier: "eletricidade-e-gas", titre: "Eletricidade, gás e ajudas à energia", seo: "Eletricidade e gás no Luxemburgo: preço, fornecedor e ajudas", theme: "Casa",
+    resume: "Escolhe o fornecedor, não a rede. Mudar é gratuito, e as ajudas pedem-se antes de encomendar as obras.",
+    corps: [
+      "Ao mudar de casa, muitos assinam um contrato de eletricidade à pressa e nunca mais olham para ele. Mas o mercado é aberto, o cliente está bem protegido, e o Estado paga uma parte da fatura. Este guia trata dos contratos e das ajudas para obras, carros e bicicletas.",
+      { h: "Fornecedor e gestor da rede: dois papéis" },
+      "Há duas empresas, e confundi-las faz perder tempo. O gestor da rede (gestionnaire de réseau) trata da ligação, do contador, das leituras e das linhas. Depende da sua morada e não o escolhe. O fornecedor (fournisseur) vende-lhe a energia e manda a fatura, e esse escolhe-se livremente. Uma falha de luz ou um problema no contador: ligue ao primeiro. Um preço ou uma fatura: ao segundo.",
+      "Mudar de fornecedor é gratuito, não mexe na ligação e não corta a luz. Para a eletricidade, desde 1 de janeiro de 2026, o gestor da rede tem vinte e quatro horas no máximo para fazer a mudança, a contar do pedido. Em geral é o novo fornecedor que cancela o contrato antigo. Um aviso: um contrato com prazo fixo não se cancela normalmente antes do fim, e pode haver uma penalização. O regulador, o ILR, tem um comparador oficial em linha: use-o em vez das comparações feitas pelos fornecedores.",
+      { h: "Entrar e sair de uma casa" },
+      "Se entra numa casa sem ter escolhido fornecedor, não fica sem luz: recebe-a do fornecedor por defeito. É geralmente mais caro, e limitado a seis meses para um particular. Depois, sem contrato, o fornecimento para, exceto se provar que nenhum fornecedor o aceitou. Faça portanto um contrato logo que receba as chaves.",
+      "No dia da mudança, leia o contador, tire uma fotografia e envie o número ao fornecedor. É ele que separa o seu consumo do consumo de quem vem a seguir. A conta final deve chegar nas seis semanas depois do fim do contrato. Sem leitura com data, a divisão é uma estimativa, raramente a seu favor.",
+      { h: "O que o Estado paga em 2027" },
+      "Uma parte da sua fatura de eletricidade é paga pelo Estado, sem nenhum pedido. Desde 1 de janeiro de 2026, e durante pelo menos três anos, o Estado paga uma boa parte dos custos da rede, e paga pelas famílias a contribuição para as energias renováveis. A isso juntam-se 4 cêntimos por quilowatt-hora, com impostos, para as casas que consomem menos de 25 000 quilowatts-hora por ano, desde 1 de agosto de 2026. No gás, são 15 cêntimos por metro cúbico para as famílias desde a mesma data.",
+      "Estas duas ajudas são temporárias. Uma lei de 18 de dezembro de 2026 prolongou-as, com os mesmos valores, até 31 de dezembro de 2027. Depois dessa data, nada está previsto por agora. Todas estas ajudas aparecem diretamente na fatura: se comparar ofertas, veja se os preços são apresentados na mesma base.",
+      { h: "Obras, carro elétrico e certificado energético" },
+      "O Klimabonus ajuda a pagar as obras de energia e as energias renováveis. Numa moradia, para substituir uma caldeira a combustível fóssil ou um aquecimento elétrico direto, a ajuda é de 10 000 euros para uma bomba de calor ar-água e de 12 000 euros para uma bomba geotérmica. Cada valor sobe 2 000 euros para as encomendas feitas entre 1 de janeiro de 2026 e 30 de junho de 2027, se a fatura tiver data de 31 de dezembro de 2028 no máximo. Sem essa substituição, a ajuda é de 6 000 e de 8 000 euros. Os painéis solares são ajudados segundo a potência, até 10 000 euros. O mais importante é a ordem: para uma obra, peça o acordo de princípio (accord de principe) antes de começar. Desde 1 de janeiro de 2027, uma empresa inscrita no registo oficial pode descontar a ajuda diretamente na fatura. A agência pública de energia, Klima-Agence, aconselha os particulares e tem um simulador.",
+      "Para os transportes, as ajudas valem para veículos comprados ou em leasing até 30 de junho de 2030. Um carro totalmente elétrico recebe 6 000 euros se consumir no máximo 160 Wh por quilómetro, e 3 000 euros até 180 Wh, ou até 200 Wh se a potência não passar de 150 kW. Um elétrico usado com pelo menos três anos, nunca matriculado no estrangeiro, recebe 1 500 euros. Um carregador em casa é ajudado em metade do preço sem IVA, até 750 euros, ou 1 200 euros para um carregador inteligente. Desde 1 de janeiro de 2027, um carregador novo só tem ajuda se respeitar a norma EN ISO 15118-20:2022. Num prédio, um carregador simples só tem ajuda se for gerido por um sistema coletivo. Para uma bicicleta, normal ou elétrica, a ajuda cobre metade do preço sem IVA, até 600 euros, mas só para quem recebe o complemento de custo de vida (complément vie chère), segundo a lei de 16 de dezembro de 2026. Para uma bicicleta comprada em 2026, era o subsídio de custo de vida ou o prémio de energia. O mesmo complemento dá acesso ao leasing social de um carro elétrico: o Estado baixa a renda em 10 800 euros no total para um carro novo, num contrato de três anos. Desde 1 de janeiro de 2027, os concessionários participantes podem descontar a ajuda diretamente na fatura de um veículo novo.",
+      "Um último documento: o certificado energético, chamado passeport énergétique. Classifica uma casa de A+ a I e vale dez anos. O vendedor ou o senhorio tem de lhe comunicar as classes, que também aparecem nos anúncios. Peça-o antes de assinar: entre duas casas com a mesma renda, é ele que mostra qual gasta mais em aquecimento."
+    ],
+    aRetenir: ["O fornecedor escolhe-se e muda-se de graça; o gestor da rede depende da morada.", "Ler e fotografar o contador no dia da entrada e no dia da saída.", "Obras com ajuda: pedir o acordo de princípio antes de começar."],
+    faq: [["Combien coûte l'électricité au Luxembourg ?", "Quanto custa a eletricidade no Luxemburgo?", "Conte com cerca de 1 000 euros por ano para uma família que consome 3 900 kWh: era a estimativa do governo para 2026, a 25,8 cêntimos por kWh, com as ajudas de base. Mais 4 cêntimos por kWh são descontados desde agosto de 2026 e durante todo o ano de 2027. O preço depende do fornecedor: compare, mudar é gratuito."],
+      ["Quelle aide pour installer une borne de recharge à la maison ?", "Que ajuda há para instalar um carregador em casa?", "Metade do preço sem IVA, até 750 €, ou 1 200 € para um carregador inteligente. Desde 1 de janeiro de 2027, um carregador novo tem de respeitar a norma EN ISO 15118-20:2022: peça que o escrevam no orçamento. Um eletricista autorizado tem de o instalar. Peça a ajuda no máximo um ano depois do fim do ano da fatura."],
+      ["Quelle aide pour isoler ma maison ou changer mes fenêtres ?", "Que ajuda há para isolar a casa ou mudar as janelas?", "A ajuda chama-se Klimabonus. Peça o acordo de princípio antes do início das obras. Para um só elemento, como o telhado ou as janelas, escolha uma empresa autorizada ou um conselheiro de energia. Para vários, é preciso um conselho em energia. Desde 1 de janeiro de 2027, uma empresa participante pode descontar a ajuda na fatura, também para uma bomba de calor: pergunte antes de assinar. A Klima-Agence aconselha de graça pelo 8002 11 90."],
+      ["Quelle aide pour des panneaux solaires ?", "Que ajuda há para painéis solares?", "Para 5 kW, cerca de 4 950 euros; para 10 kW, cerca de 8 250 euros. O máximo é de 10 000 euros, e a ajuda nunca passa o valor da fatura. Tem de usar você mesmo a energia produzida. O instalador pode descontar a ajuda na fatura: confirme antes de pagar um sinal, que deve ficar abaixo de 30 %."],
+      ["L'essence, le mazout et le gaz en bouteille vont-ils augmenter en 2027 ?", "A gasolina, o gasóleo de aquecimento e o gás em garrafa vão aumentar em 2027?", "A taxa CO2 subiu a 1 de janeiro de 2027. Por litro e sem IVA, são cerca de 1,1 cêntimos na gasolina, 1,2 no gasóleo e 1,4 no gasóleo de aquecimento. O Estado compensa uma parte: 15 cêntimos a menos por litro de gasóleo de aquecimento e por quilo de gás em garrafa, todo o ano de 2027, ou seja 1,80 euros numa garrafa de 12 quilos. A taxa reduzida nos combustíveis, prevista até ao fim de 2026, dura até 28 de fevereiro de 2027. O preço na bomba segue também o preço do petróleo."],
+      ["Peut-on changer de fournisseur d'électricité, et est-ce payant ?", "Posso mudar de fornecedor de eletricidade, e paga-se?", "Sim, livremente e de graça. A mudança não mexe na ligação. Para a eletricidade, o gestor da rede fá-la em vinte e quatro horas no máximo desde 1 de janeiro de 2026, e o novo fornecedor cancela em geral o contrato antigo. Só um contrato com prazo fixo pode ter uma penalização se sair antes do fim."],
+      ["Y a-t-il encore une prime pour acheter une voiture électrique ?", "Ainda há um prémio para comprar um carro elétrico?", "Sim. As ajudas valem para veículos comprados ou em leasing até 30 de junho de 2030: 6 000 ou 3 000 euros segundo o consumo do modelo, e 1 500 euros para um usado com pelo menos três anos. A ajuda para uma bicicleta é só para famílias com rendimentos modestos: para uma compra a partir de 1 de janeiro de 2027, é preciso receber o complemento de custo de vida. Para uma compra em 2026, era o subsídio de custo de vida ou o prémio de energia."],
+      ["Que faire avec le compteur d'électricité quand on déménage ?", "O que fazer com o contador da eletricidade numa mudança?", "Leia-o no próprio dia, tire uma fotografia e envie o número ao fornecedor. A conta final deve chegar nas seis semanas depois do fim do contrato. Na casa nova, faça depressa um contrato: senão, a luz vem do fornecedor por defeito, geralmente mais caro e limitado a seis meses."]]
   },
   animaux: {
     fichier: "caes-e-animais", titre: "Cães e outros animais", seo: "Ter um cão no Luxemburgo: registo, taxa, trela e viagens", theme: "Família",
@@ -1486,6 +1627,15 @@ module.exports = {
       { h: "Uma revenda a preço controlado" },
       "Estas casas são vendidas com um direito sobre o terreno (bail emphytéotique) de 99 anos, durante o qual o promotor público pode recomprar. O preço de recompra parte do que pagou, menos as ajudas recebidas, sobe com o índice do custo da construção e desce com o desgaste. Não conte com um lucro de mercado: é uma casa para viver, não um investimento."
     ],
+    tableaux: [
+      { titre: "Limites do rendimento anual líquido da casa", colonnes: ["Agregado", "Venda acessível", "Venda a custo moderado"], lignes: [
+        ["1 adulto sem filhos a cargo", "61 422,07 €", "72 339,21 €"],
+        ["Casa sem filhos a cargo", "92 137,91 €", "108 518,41 €"],
+        ["Com 1 filho a cargo", "116 708,66 €", "137 448,34 €"],
+        ["Com 2 filhos a cargo", "141 279,41 €", "166 387,86 €"],
+        ["Com 3 filhos a cargo", "165 850,16 €", "195 327,38 €"],
+        ["Por cada filho a mais", "+ 18 425,66 €", "+ 21 699,84 €"]] }
+    ],
     aRetenir: ["Uma casa no estrangeiro exclui toda a família.", "O limite só sobe com os filhos a cargo.", "Revenda a preço controlado: para viver, não para investir."],
     faq: [["Qui peut prétendre à un logement à coût modéré ?", "Quem pode comprar uma casa a custo moderado?", "É preciso ficar abaixo de um limite de rendimento líquido e não ter outra casa, no Luxemburgo ou no estrangeiro, o mais tardar nove meses depois da entrega das chaves. Isto vale também para todas as pessoas que vivem consigo."],
       ["Comment demander un logement social ou abordable à louer ?", "Como pedir uma habitação social ou acessível para arrendar?", "Um só pedido chega para todo o país. Inscreva-se no MyGuichet, no registo das habitações acessíveis, o RENLA, e escolha um senhorio social. Envie-lhe depois os documentos no prazo de 6 meses: sem eles, não está na lista de espera. É preciso ser maior de idade, ter direito de residência de mais de 3 meses, não ter casa própria e ficar abaixo de um limite de rendimento. Dúvidas? Ligue (+352) 247 84 800."],
@@ -1537,6 +1687,13 @@ module.exports = {
       { l: ["Anos 1 e 2: sem limite", "Anos 3 a 6: 4 000 € para uma pessoa, 8 000 € para um casal, 16 000 € para um casal com 2 filhos", "Anos 7 a 11: 3 000 €, 6 000 € e 12 000 €", "Depois: 2 000 €, 4 000 € e 8 000 €"] },
       "Num empréstimo de 800 000 euros a 4,3 %, os juros do primeiro ano rondam 34 000 euros. Os dois primeiros anos passam por inteiro, mas a partir do terceiro o limite corta quase metade dos juros. Faça as contas antes de se comprometer.",
       "As ajudas do Estado aos juros descontam-se da despesa, e os juros de uma segunda casa não se deduzem."
+    ],
+    tableaux: [
+      { titre: "Limite anual segundo o agregado", colonnes: ["Período", "1 pessoa", "Casal", "Casal com 2 filhos"], lignes: [
+        ["Anos 1 e 2", "tudo", "tudo", "tudo"],
+        ["Anos 3 a 6", "4 000 €", "8 000 €", "16 000 €"],
+        ["Anos 7 a 11", "3 000 €", "6 000 €", "12 000 €"],
+        ["Depois", "2 000 €", "4 000 €", "8 000 €"]] }
     ],
     aRetenir: ["O limite multiplica-se pelo número de pessoas da família.", "Os dois primeiros anos não têm limite.", "Só para a casa principal."],
     faq: [["Les intérêts d'un prêt immobilier sont-ils déductibles ?", "Os juros do crédito da casa são dedutíveis?", "Sim, para a casa principal. A dedução é completa nos dois primeiros anos, depois tem limite, e esse limite multiplica-se pelo número de pessoas da família, com cônjuge e filhos."]]

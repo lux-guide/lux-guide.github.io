@@ -159,6 +159,14 @@ module.exports = {
       "Dal 1º gennaio 2027 un bambino sotto i sei anni riceve 361,18 euro al mese, dai sei agli undici anni 384,99 euro, dai dodici anni 435,99 euro. Ogni anno, in agosto, si aggiunge un assegno per il rientro a scuola di 179,40 euro dai sei anni e di 333,19 euro dai dodici anni, versato automaticamente, senza domanda.",
       "È la legge del 10 novembre 2026 che ha aumentato questi importi. Per i mesi da giugno a dicembre 2026 un bambino riceveva 315,04 euro al mese, più 23,81 euro dai sei anni o 59,44 euro dai dodici anni. Anche l'assegno di agosto segue ora l'indicizzazione degli stipendi.",
       "Solo la prima domanda spetta a Lei, presso la CAE, online su MyGuichet o con un modulo. Gli importi aumentano a ogni indicizzazione: per questo una cifra letta un anno fa non è più giusta."],
+    tableaux: [
+      { titre: "Importi per figlio, supplementi di età compresi", colonnes: ["Situazione", "Fino al 31 dicembre 2026", "Dal 1° gennaio 2027"], lignes: [
+        ["Meno di 6 anni, al mese", "315,04 €", "361,18 €"],
+        ["Da 6 a 11 anni, al mese", "338,85 €", "384,99 €"],
+        ["12 anni e più, al mese", "374,48 €", "435,99 €"],
+        ["Rientro a scuola, dai 6 anni, ad agosto", "115 €", "179,40 €"],
+        ["Rientro a scuola, dai 12 anni, ad agosto", "235 €", "333,19 €"]] }
+    ],
     aRetenir: ["Nessuna condizione di nazionalità: conta solo la residenza.", "L'assegno per il rientro a scuola è automatico.", "Gli importi aumentano a ogni indicizzazione.", "46,14 euro in più al mese per bambino dal 1º gennaio 2027, 61,51 euro in più dai dodici anni."],
     faq: [["Combien touche-t-on à la naissance d'un enfant ?", "Quanto si riceve alla nascita di un bambino?", "1.783,65 €, in 3 parti da 594,55 €, dal 1° gennaio 2027. Bisogna fare gli esami previsti durante la gravidanza, dopo il parto e, per il bambino, fino a 2 anni. Chieda ogni parte entro un anno. Anche una frontaliera che lavora qui può averne diritto, se il suo Paese non versa lo stesso aiuto."],
       ["Quel est le montant des allocations familiales ?", "Quanto sono gli assegni familiari?", "Dal 1° gennaio 2027: 361,18 euro al mese sotto i sei anni, 384,99 euro da sei a undici, 435,99 euro dai dodici. L'assegno scolastico, versato automaticamente in agosto, è di 179,40 euro dai sei anni e di 333,19 euro dai dodici."],
@@ -283,6 +291,92 @@ module.exports = {
       ["Mon enfant a une maladie, comment l'école peut-elle s'en occuper ?", "Mio figlio ha una malattia, come può occuparsene la scuola?", "Chieda al medico un PAI, il progetto di accoglienza individualizzato. Esiste per l'asma, un'allergia, il diabete o l'epilessia, dal nido al liceo. Dice quali medicinali dare e cosa fare in un'emergenza. Lei e il medico lo firmate, poi uno dei due lo manda alla divisione di medicina scolastica (Division de la médecine scolaire), che avvisa la scuola. Controllare la borsa d'emergenza spetta a Lei. Un PAI francese è valido anche qui."],
       ["Mon enfant est handicapé ou autiste, dans quelle école ira-t-il ?", "Mio figlio è disabile o autistico, in quale scuola andrà?", "Nella maggior parte dei casi nella scuola del quartiere, con un sostegno: meno dell'1 % degli alunni va in una scuola speciale. Ne parli prima con l'insegnante. La commissione d'inclusione della Sua regione, o del liceo, prepara poi un piano con Lei: serve il Suo accordo. Se ha bisogno di più, un centro specializzato può aiutarlo o accoglierlo. Per domande: il servizio dell'educazione inclusiva, al (+352) 247-85180."],
       ["Puis-je faire l'école à la maison à mon enfant ?", "Posso fare scuola a casa a mio figlio?", "Sì, ma è l'eccezione e serve un'autorizzazione prima di iniziare. La scuola è obbligatoria dai 4 anni. Per la scuola primaria, scriva al direttore della Sua regione spiegando i motivi. Il direttore può limitare l'autorizzazione nel tempo e controlla che cosa impara il bambino. Una nuova legge è in discussione in Parlamento (progetto 8588): il 31 dicembre 2026 non era ancora approvata. Chieda le regole attuali alla direzione regionale."]]
+  },
+  changements_2027: {
+    fichier: "novita-2027", titre: "Che cosa è cambiato il 1° gennaio 2027", seo: "Lussemburgo 2027: nuovi importi per stipendio, tasse, assegni", theme: "Soldi e tasse",
+    resume: "Salario minimo, imposta, crediti d'imposta, assegni familiari, aiuto contro il carovita: gli importi di prima e di dopo, dalle leggi pubblicate.",
+    corps: [
+      "Questa guida raccoglie ciò che è cambiato il 1° gennaio 2027, e nient'altro. Ogni importo viene dalla legge o dalla pagina dell'amministrazione. Ciò che non è ancora pubblicato è detto alla fine.",
+      { h: "In busta paga" },
+      "Il salario minimo è aumentato del 3,8 %. Il tetto dei contributi, che è cinque volte questo salario, è salito con lui. Gli scaglioni dell'imposta sono saliti di circa il 2,5 % senza cambiare le aliquote: a parità di stipendio, l'imposta scende un po'. Il credito d'imposta CO2 è passato da 216 a 240 euro all'anno. Il credito d'imposta sul salario minimo è più che raddoppiato e salirà ancora a luglio. Il credito d'imposta temporaneo (crédit d'impôt conjoncture) è finito il 31 dicembre 2026. Il contributo per le cure sanitarie pesa un po' di più: il 2,925 % dello stipendio lordo, contro il 2,80 %. Non deve chiedere nulla: il datore di lavoro applica tutto questo.",
+      "Il nostro calcolatore dello stipendio netto conosce i due anni: può confrontare 2026 e 2027.",
+      { h: "L'aiuto contro il carovita: bisogna chiederlo" },
+      "È l'unica novità che richiede una domanda. Il nuovo aiuto (complément vie chère) ha sostituito l'assegno carovita e il premio energia. È per le famiglie con redditi modesti che vivono in Lussemburgo da almeno tre mesi senza interruzione. Il modulo si scarica su Guichet.lu. Tutti gli adulti della casa lo firmano, e si spedisce per posta al Fonds national de solidarité, B.P. 2411, L-1024 Luxembourg, con le coordinate bancarie (RIB). Aveva l'aiuto del 2026? Il Fondo Le manda un modulo già compilato: controlli, firmi, rispedisca. Chi riceve il Revis, il reddito minimo, non deve chiedere nulla. Il denaro arriva a gennaio, aprile, luglio e ottobre. Se la domanda è accettata più tardi, riceve comunque la somma dell'anno, con un primo versamento più alto. È in affitto? La stessa domanda può servire per il sussidio per l'affitto: lo dica al Fondo e alleghi il contratto e le prove di pagamento.",
+      "L'importo è intero fino a un certo reddito lordo della casa. Sopra, l'aiuto diminuisce, e finisce a 1,4 volte quel limite. Conta la media dei due mesi più bassi tra i tre mesi prima della domanda. Gli assegni familiari non contano. Per una persona sola, il limite è di 2.884,44 euro al mese. La tabella in fondo alla pagina dà gli altri.",
+      "Anche il Revis è aumentato, di circa il 3,8 %, come il salario minimo. Lo mostrano gli importi della legge per il 1° gennaio 2027.",
+      { h: "Per le famiglie" },
+      "Gli assegni familiari sono aumentati per tutti i bambini, senza domanda se li riceve già. Il minimo e il massimo del congedo parentale seguono il salario minimo, e la cassa adegua da sola le pratiche in corso.",
+      { h: "Per la casa e il risparmio" },
+      "Il credito d'imposta sull'atto notarile, il Bëllegen Akt, è di 45.000 euro a persona, per gli atti firmati dal 16 luglio 2026. Se il Suo è stato contato a 40.000 euro, chieda la differenza all'Administration de l'enregistrement. La deduzione per il risparmio casa è di 1.344 euro a qualsiasi età. L'aiuto dello Stato su elettricità e gas continua fino al 31 dicembre 2027.",
+      { h: "Che cosa non si sa ancora, o non è ancora votato" },
+      "I limiti di reddito 2027 per gli alloggi a prezzo accessibile non erano pubblicati il 24 dicembre 2026. La riforma dei buoni per la custodia (chèque-service accueil), il progetto di legge 8686, era ancora in commissione. Il raddoppio a 100.000 euro del vantaggio IVA sulla casa aspetta il sì della Commissione europea: resta di 50.000 euro.",
+      "La classe d'imposta unica non comincia nel 2027: è votata per il 1° gennaio 2028."
+    ],
+    aRetenir: ["Chiedere l'aiuto contro il carovita: il modulo è su Guichet.lu.", "Stipendio, crediti d'imposta e assegni in corso si adeguano da soli."],
+    faq: [["Qu'est-ce qui a changé au 1er janvier 2027 au Luxembourg ?", "Che cosa è cambiato il 1° gennaio 2027 in Lussemburgo?", "Il salario minimo è di 2.876,60 euro, l'imposta scende un po' a parità di stipendio, e gli assegni familiari sono aumentati. Il credito d'imposta CO2 è di 240 euro all'anno. Il contributo sanitario sale al 2,925 % dello stipendio. Un aiuto contro il carovita (complément vie chère), da chiedere al Fonds national de solidarité, sostituisce l'assegno carovita e il premio energia."]],
+    tableaux: [
+      { titre: "Redditi e imposta", colonnes: ["Che cosa", "Nel 2026", "Nel 2027"], lignes: [
+        ["Salario minimo non qualificato, lordo al mese", "2.771,33 €", "2.876,60 €"],
+        ["Tetto dei contributi, lordo al mese", "13.856,63 €", "14.383,01 €"],
+        ["Contributo per le cure sanitarie, parte del lavoratore", "2,80 %", "2,925 %"],
+        ["Reddito annuo senza imposta, classe 1", "13.230 €", "13.565 €"],
+        ["Credito d'imposta CO2, al massimo, all'anno", "216 €", "240 €"],
+        ["Credito d'imposta sul salario minimo, al massimo, al mese", "81 €", "179 € fino al 30 giugno, poi 200 €"],
+        ["Credito d'imposta temporaneo", "da giugno a dicembre", "abolito"],
+        ["Pensioni", "", "+ 2,3 % lordo"]] },
+      { titre: "Famiglia, casa, energia", colonnes: ["Che cosa", "Nel 2026", "Nel 2027"], lignes: [
+        ["Assegno familiare, meno di 6 anni, al mese", "315,04 €", "361,18 €"],
+        ["Assegno familiare, da 6 a 11 anni, al mese", "338,85 €", "384,99 €"],
+        ["Assegno familiare, 12 anni e più, al mese", "374,48 €", "435,99 €"],
+        ["Congedo parentale a tempo pieno, lordo al mese", "da 2.771,33 € a 4.618,88 €", "da 2.876,60 € a 4.794,34 €"],
+        ["Bëllegen Akt, a persona", "40.000 €, poi 45.000 € per gli atti firmati dal 16 luglio", "45.000 €"],
+        ["Risparmio casa deducibile, all'anno e a persona", "1.344 € da 18 a 40 anni, poi 672 €", "1.344 € a qualsiasi età"],
+        ["Sussidio per l'elettricità, sotto 25.000 kWh all'anno", "4 centesimi per kWh, da agosto a dicembre", "4 centesimi per kWh, tutto l'anno"],
+        ["Compensazione sul gas delle famiglie", "15 centesimi per m³, da agosto a dicembre", "15 centesimi per m³, tutto l'anno"]] },
+      { titre: "Aiuto contro il carovita: il reddito lordo della casa da non superare, al mese", colonnes: ["Persone in casa", "Aiuto intero fino a", "Aiuto ridotto fino a"], lignes: [
+        ["1 persona", "2.884,44 €", "4.038,22 €"],
+        ["2 persone", "4.326,17 €", "6.056,64 €"],
+        ["3 persone", "5.191,20 €", "7.267,68 €"],
+        ["4 persone", "6.056,24 €", "8.478,74 €"],
+        ["5 persone", "6.921,27 €", "9.689,78 €"],
+        ["6 persone", "7.786,31 €", "10.900,83 €"]] },
+      { titre: "Aiuto contro il carovita, importi interi all'anno", colonnes: ["Persone in casa", "Assegno carovita e premio energia 2026", "Nuovo aiuto 2027"], lignes: [
+        ["1 persona", "1.817 € + 600 €", "2.477,42 €"],
+        ["2 persone", "2.272 € + 750 €", "3.097,57 €"],
+        ["3 persone", "2.727 € + 900 €", "3.717,72 €"],
+        ["4 persone", "3.182 € + 1.050 €", "4.337,87 €"],
+        ["5 persone e più", "3.637 € + 1.200 €", "4.958,02 €"],
+        ["In più, bambino di 4 o 5 anni", "", "307,50 €"],
+        ["In più, bambino da 6 a 11 anni", "", "1.025,08 €"],
+        ["In più, da 12 a 29 anni, a scuola o all'università", "", "3.075,05 €"],
+        ["In più, prima persona di 65 anni o in pensione", "2.400 € con l'assegno, 1.200 € con il solo premio", "2.460,06 €"],
+        ["In più, ogni altra persona di 65 anni o in pensione", "1.200 € o 600 €", "1.230,08 €"]] }
+    ]
+  },
+  cout_vie: {
+    fichier: "stipendio-e-costo-della-vita", titre: "Stipendio, costo della vita e indicizzazione", seo: "Costo della vita in Lussemburgo: salario minimo, indice, stipendi", theme: "Soldi e tasse",
+    resume: "Stipendi alti, casa cara, e stipendi che salgono da soli con i prezzi: altrove è raro.",
+    corps: [
+      "In Lussemburgo gli stipendi seguono i prezzi in automatico. Quando la media su sei mesi dell'indice dei prezzi supera del 2,5 % l'ultimo scatto, tutti gli stipendi, le pensioni e i minimi sociali salgono della stessa percentuale il mese dopo. Si chiama indice. È raro in Europa, e spiega perché gli importi di legge cambiano a volte durante l'anno e perché una cifra trovata su internet invecchia presto.",
+      "Il salario minimo è tra i più alti d'Europa. Molti limiti sociali e fiscali dipendono da lui, a cominciare dal tetto dei contributi, fissato a cinque volte il suo importo.",
+      { h: "Che cosa è cambiato in busta paga a gennaio 2027" },
+      "Dal 1° gennaio 2027 il salario minimo di un lavoratore non qualificato a tempo pieno è di 2.876,60 euro lordi al mese. Una legge del 18 dicembre 2026 l'ha aumentato del 3,8 %: era di 2.771,33 euro. Un lavoratore qualificato non può guadagnare meno di 3.451,92 euro. Questo aumento si aggiunge all'indice, non ne fa parte. Tutto ciò che si calcola su questo salario segue: il tetto dei contributi, cinque volte questo salario, è passato da 13.856,63 a 14.383,01 euro al mese.",
+      "Altre righe cambiano. Il credito d'imposta CO2 è passato da 216 a 240 euro all'anno fino a 40.000 euro di stipendio lordo annuo, poi scende fino a 80.000 euro. Il credito d'imposta sul salario minimo, per stipendi da 1.800 a 3.600 euro lordi al mese, è passato da 81 a 179 euro al mese al massimo. Salirà a 200 euro il 1° luglio 2027. Il credito d'imposta temporaneo, versato dal 1° giugno al 31 dicembre 2026, è finito. Infine, il contributo per le cure sanitarie è passato dal 5,60 % al 5,85 %. Lei e il datore di lavoro ne pagate metà ciascuno: Le tolgono quindi il 2,925 % dello stipendio lordo, contro il 2,80 % nel 2026.",
+      { h: "Dove va lo stipendio più alto" },
+      "La casa assorbe gran parte della differenza di stipendio con le regioni vicine, e per questo molti lavoratori scelgono di abitare oltre il confine. In cambio, i trasporti pubblici sono gratuiti, e le famiglie, soprattutto in classe 2, pagano spesso meno tasse che nei paesi vicini.",
+      "Un ultimo punto prima di firmare: la tredicesima è frequente, ma la legge non la impone. Dipende dal contratto o dal contratto collettivo. Confronti quindi le offerte sul lordo annuo totale, non sullo stipendio mensile."
+    ],
+    aRetenir: ["Gli stipendi salgono da soli a ogni aumento dei prezzi del 2,5 %.", "Tetto dei contributi: cinque volte il salario minimo.", "Confrontare le offerte sul lordo annuo, tredicesima compresa."],
+    faq: [["Y a-t-il une bibliothèque gratuite ?", "C'è una biblioteca gratuita?", "Sì, la Biblioteca nazionale (Bibliothèque nationale), nella città di Lussemburgo. L'iscrizione è gratuita dai 14 anni, online su MyGuichet, e vale due anni. Può prendere libri in prestito e leggere online se abita in Lussemburgo o in una regione vicina."],
+      ["Que vais-je payer sur un colis venu de loin ?", "Quanto pago per un pacco che arriva da lontano?", "Nessun dazio se viene dall'Unione europea; alcol e tabacco hanno le loro tasse. Da un paese fuori dall'Unione: l'IVA, più 3 euro di dogana per tipo di articolo se l'invio vale al massimo 150 euro, più 2 euro di spese di gestione per tipo di articolo, che non si recuperano se rimanda l'acquisto. Sopra i 150 euro, il dazio dipende dal prodotto."],
+      ["Quel est un bon salaire au Luxembourg ?", "Qual è un buono stipendio in Lussemburgo?", "La metà dei lavoratori a tempo pieno guadagnava meno di 58.126 euro lordi all'anno nel 2022, premi e tredicesima compresi: è l'ultima cifra ufficiale. Il minimo di legge è di 2.876,60 euro lordi al mese dal 1° gennaio 2027. Calcoli il netto, poi tolga l'affitto del comune che Le interessa."],
+      ["Où trouver un bon restaurant, ou un restaurant avec des jeux pour enfants ?", "Dove trovare un buon ristorante, o uno con giochi per bambini?", "La nostra pagina «Trouver un restaurant» (in francese), nel menu, cerca tra circa 1.900 indirizzi. Scriva che cosa vuole, per esempio «sushi». Può anche scegliere un compleanno, un pranzo di lavoro o una terrazza. Poi legga le recensioni recenti che parlano del piatto, non solo il voto."],
+      ["Comment avoir le droit de pêcher ?", "Serve un permesso per pescare?", "Sì, dai 14 anni. Si compra online su MyGuichet e arriva per e-mail. Il permesso normale costa 4 euro al mese o 18 euro all'anno. Per pescare dalla riva del lago della Haute-Sûre, o del Sûre tra Ettelbruck e Wallendorf, serve il permesso A, a 30 euro all'anno. Sugli altri fiumi chieda anche l'accordo scritto di chi ha il diritto di pesca. In alcuni stagni, come Remerschen o Echternach, si paga sul posto, senza permesso."],
+      ["Le tabac va-t-il augmenter en 2027 ?", "Il tabacco aumenterà nel 2027?", "Le tasse sono salite il 1° gennaio 2027, su sigarette, tabacco da rollare e tabacco riscaldato. Il regolamento non fissa il prezzo del pacchetto: lo decidono i produttori, e non abbiamo trovato una lista ufficiale dei nuovi prezzi."],
+      ["Que puis-je rapporter de Suisse ou d'un pays hors de l'Union ?", "Che cosa posso portare dalla Svizzera o da un paese fuori dall'Unione europea?", "Acquisti fino a 300 euro a persona se rientra in auto o in treno, 430 euro in aereo. In più: 200 sigarette, 4 litri di vino e 16 litri di birra. Oltre, dichiari gli acquisti alla dogana e paghi le tasse. Non si possono sommare i limiti di più persone per un solo oggetto. Da un paese dell'Unione non c'è limite di valore."],
+      ["Quel salaire faut-il pour vivre au Luxembourg ?", "Che stipendio serve per vivere in Lussemburgo?", "Dipende dal comune e dalla famiglia: l'affitto pesa più di tutto. Calcoli il netto con il nostro calcolatore, poi tolga l'affitto e le spese. Come riferimento, il salario minimo non qualificato è di 2.876,60 euro lordi al mese dal 1° gennaio 2027."],
+      ["Le salaire luxembourgeois compense-t-il le coût de la vie ?", "Lo stipendio lussemburghese compensa il costo della vita?", "Confronti il lordo annuo, tredicesima compresa, e conti la casa fin dall'inizio: assorbe gran parte della differenza di stipendio con le regioni vicine. Il salario minimo è tra i più alti d'Europa e fa da base a molti limiti sociali e fiscali."],
+      ["Qu'est-ce que l'indexation des salaires ?", "Che cos'è l'indicizzazione degli stipendi?", "Un meccanismo automatico: quando la media su sei mesi dell'indice dei prezzi supera del 2,5 % l'ultimo scatto, stipendi, pensioni e minimi salgono tutti della stessa percentuale."]]
   },
   impots_classes: {
     fichier: "classi-di-imposta", titre: "Classi d'imposta", seo: "Classi d'imposta in Lussemburgo: 1, 1a e 2, coppie e secondo stipendio", theme: "Soldi e tasse",
@@ -1285,6 +1379,15 @@ module.exports = {
       "Dichiari la perdita o il furto alla polizia, in un commissariato o su MyGuichet. Riceve un certificato, necessario per rifare i documenti. Avvisi anche il comune. Con una carta lussemburghese, avvisi Guichet.lu, che la sospende: ha 7 giorni lavorativi per ritrovarla prima che sia annullata.",
       "Se nel portafoglio c'erano anche le carte bancarie, chiami prima la banca per bloccarle."
     ],
+    tableaux: [
+      { titre: "Prezzi e tempi", colonnes: ["Documento", "Prezzo", "Tempo"], lignes: [
+        ["Carta d'identità, più di 15 anni", "14 €", "10 giorni lavorativi"],
+        ["Carta d'identità, da 4 a 15 anni", "10 €", "10 giorni lavorativi"],
+        ["Carta d'identità, meno di 4 anni", "5 €", "10 giorni lavorativi"],
+        ["Carta d'identità, servizio rapido", "45 €", "3 giorni lavorativi"],
+        ["Passaporto per adulti, 10 anni", "50 €", "7 giorni lavorativi"],
+        ["Passaporto urgente", "150 €, o 90 € prima dei 4 anni", "3 giorni lavorativi"]] }
+    ],
     aRetenir: ["Documenti persi: polizia, poi comune, poi nuova domanda.", "Gli stranieri rinnovano i documenti al loro consolato.", "Un bambino ha il suo passaporto."],
     faq: [["J'ai perdu mon portefeuille ou mes papiers, que faire ?", "Ho perso il portafoglio o i documenti: cosa fare?", "Chiami prima la banca per bloccare le carte. Poi dichiari la perdita o il furto alla polizia, in commissariato o su MyGuichet: il certificato serve per rifare i documenti. Avvisi anche il comune. Per una nuova carta o un passaporto, si rivolga al Suo consolato."],
       ["Comment obtenir un extrait de casier judiciaire ?", "Come ottenere un certificato penale?", "È gratuito: su MyGuichet, per e-mail, per posta o sul posto. Il bollettino n. 3 è il più comune. Il n. 5 serve per lavorare con i bambini. Se non è lussemburghese, mostra solo le condanne in Lussemburgo: possono chiederLe anche quello del Suo Paese."],
@@ -1342,6 +1445,35 @@ module.exports = {
     aRetenir: ["Confrontare i prezzi dalle due parti del confine prima di una spesa importante.", "Prevedere le lampade: raramente sono montate alla consegna delle chiavi."],
     faq: [["Faut-il un permis pour un abri de jardin ou de petits travaux ?", "Serve un permesso per una casetta da giardino o piccoli lavori?", "Chieda sempre al comune prima di cominciare: è lui che fissa l'elenco dei piccoli lavori senza permesso. A gennaio 2025 il Ministero dell'Alloggio ha annunciato che le casette sotto i 12 m² non avrebbero più bisogno di nulla, e quelle da 12 a 20 m² solo di una dichiarazione. Non abbiamo potuto verificare che la regola valga già ovunque."],
       ["Je viens d'un pays hors de l'Union : dois-je payer la douane sur mes meubles ?", "Vengo da fuori dell'Unione: pago la dogana sui miei mobili?", "No, se ha vissuto almeno 12 mesi fuori dell'Unione e chiede l'esenzione. Porti le sue cose al più tardi 12 mesi dopo l'arrivo, con un elenco datato e firmato che ne indichi il valore. Non le venda e non le presti per un anno. Alcol e tabacco restano tassati; un'auto richiede una pratica a parte."]]
+  },
+  energie: {
+    fichier: "elettricita-e-gas", titre: "Elettricità, gas e aiuti per l'energia", seo: "Elettricità e gas in Lussemburgo: prezzo, fornitore, aiuti", theme: "Casa",
+    resume: "Lei sceglie il fornitore, non la rete. Cambiare è gratuito, e gli aiuti si chiedono prima di ordinare i lavori.",
+    corps: [
+      "Quando si entra in casa, si firma spesso in fretta un contratto per l'elettricità e poi non lo si guarda più. Eppure il mercato è aperto, il cliente è ben protetto, e lo Stato paga una parte della bolletta. Questa guida parla dei contratti e degli aiuti per lavori, auto e biciclette.",
+      { h: "Fornitore e gestore della rete: due ruoli" },
+      "Ci sono due aziende, e confonderle fa perdere tempo. Il gestore della rete (gestionnaire de réseau) si occupa dell'allacciamento, del contatore, delle letture e delle linee. Dipende dal Suo indirizzo e non si sceglie. Il fornitore (fournisseur) Le vende l'energia e manda la bolletta, e si sceglie liberamente. Per un guasto o un problema al contatore, chiami il primo. Per un prezzo o una bolletta, il secondo.",
+      "Cambiare fornitore è gratuito, non tocca l'allacciamento e non interrompe la corrente. Per l'elettricità, dal 1° gennaio 2026 il gestore della rete ha al massimo ventiquattro ore per fare il cambio, da quando riceve la richiesta. Di solito è il nuovo fornitore a disdire il vecchio contratto. Un'avvertenza: un contratto a tempo determinato di regola non si disdice prima della fine, e può esserci una penale. L'autorità del settore, l'ILR, ha un comparatore ufficiale online: meglio quello dei confronti fatti dai fornitori.",
+      { h: "Entrare e uscire da una casa" },
+      "Se entra in una casa senza avere scelto un fornitore, non resta al buio: la corrente arriva dal fornitore di riserva. Di solito costa di più, ed è limitata a sei mesi per un privato. Dopo, senza contratto, la fornitura si ferma, salvo se dimostra che nessun fornitore L'ha accettata. Faccia quindi un contratto appena riceve le chiavi.",
+      "Il giorno del trasloco legga Lei il contatore, faccia una foto e mandi il numero al fornitore. È questa cifra che separa il Suo consumo da quello di chi viene dopo. Il conto finale deve arrivare entro sei settimane dalla fine del contratto. Senza una lettura con la data, la divisione è una stima, raramente a Suo favore.",
+      { h: "Che cosa paga lo Stato nel 2027" },
+      "Una parte della Sua bolletta dell'elettricità la paga lo Stato, senza nessuna domanda. Dal 1° gennaio 2026, e per almeno tre anni, lo Stato paga gran parte dei costi di rete, e paga per le famiglie il contributo per le energie rinnovabili. Si aggiungono 4 centesimi per chilowattora, tasse comprese, per le case che consumano meno di 25.000 chilowattora all'anno, dal 1° agosto 2026. Per il gas, le famiglie hanno 15 centesimi per metro cubo dalla stessa data.",
+      "Questi due aiuti sono temporanei. Una legge del 18 dicembre 2026 li ha prolungati, con gli stessi importi, fino al 31 dicembre 2027. Per dopo, per ora non è previsto nulla. Tutti questi aiuti compaiono direttamente in bolletta: se confronta le offerte, controlli che i prezzi siano calcolati sulla stessa base.",
+      { h: "Lavori, auto elettrica e certificato energetico" },
+      "Il Klimabonus aiuta a pagare i lavori per l'energia e le energie rinnovabili. In una casa singola, per sostituire una caldaia a combustibile fossile o un riscaldamento elettrico diretto, l'aiuto è di 10.000 euro per una pompa di calore aria-acqua e di 12.000 euro per una pompa geotermica. Ogni importo sale di 2.000 euro per gli ordini fatti tra il 1° gennaio 2026 e il 30 giugno 2027, se la fattura è datata al più tardi 31 dicembre 2028. Senza questa sostituzione, l'aiuto è di 6.000 e di 8.000 euro. I pannelli solari sono aiutati secondo la potenza, fino a 10.000 euro. Conta soprattutto l'ordine: per una ristrutturazione, chieda l'accordo di principio (accord de principe) prima dell'inizio dei lavori. Dal 1° gennaio 2027, un'impresa iscritta al registro ufficiale può togliere l'aiuto direttamente dalla fattura. L'agenzia pubblica per l'energia, Klima-Agence, dà consigli e ha un calcolatore degli aiuti.",
+      "Per la mobilità, gli aiuti valgono per i veicoli comprati o presi in leasing fino al 30 giugno 2030. Un'auto tutta elettrica ha 6.000 euro se consuma al massimo 160 Wh al chilometro, e 3.000 euro fino a 180 Wh, o fino a 200 Wh se la potenza non supera 150 kW. Un'elettrica usata di almeno tre anni, mai immatricolata all'estero, ha 1.500 euro. Una stazione di ricarica a casa è aiutata per metà del prezzo senza IVA, fino a 750 euro, o 1.200 euro per una stazione intelligente. Dal 1° gennaio 2027, una stazione nuova ha l'aiuto solo se rispetta la norma EN ISO 15118-20:2022. In un condominio, una stazione semplice ha l'aiuto solo se la gestisce un sistema comune. Per una bicicletta, normale o elettrica, l'aiuto copre metà del prezzo senza IVA, fino a 600 euro, ma solo per chi riceve l'aiuto contro il carovita (complément vie chère), secondo la legge del 16 dicembre 2026. Per una bicicletta comprata nel 2026, contava l'assegno carovita o il premio energia. Lo stesso aiuto apre al leasing sociale di un'auto elettrica: lo Stato abbassa il canone di 10.800 euro in totale per un'auto nuova, con un contratto di tre anni. Dal 1° gennaio 2027, i concessionari che partecipano possono togliere l'aiuto direttamente dalla fattura di un veicolo nuovo.",
+      "Un ultimo documento: il certificato energetico, chiamato passeport énergétique. Classifica una casa da A+ a I e vale dieci anni. Chi vende o affitta deve comunicarLe le classi, che si trovano anche negli annunci. Lo chieda prima di firmare: tra due case con lo stesso affitto, mostra quale costa di più da riscaldare."
+    ],
+    aRetenir: ["Il fornitore si sceglie e si cambia gratis; il gestore della rete dipende dall'indirizzo.", "Leggere e fotografare il contatore il giorno in cui entra e il giorno in cui esce.", "Lavori con aiuto: chiedere l'accordo di principio prima di cominciare."],
+    faq: [["Combien coûte l'électricité au Luxembourg ?", "Quanto costa l'elettricità in Lussemburgo?", "Circa 1.000 euro all'anno per una famiglia che consuma 3.900 kWh: era la stima del governo per il 2026, a 25,8 centesimi per kWh, aiuti di base compresi. Altri 4 centesimi per kWh sono tolti da agosto 2026 e per tutto il 2027. Il prezzo dipende dal fornitore: confronti, cambiare è gratuito."],
+      ["Quelle aide pour installer une borne de recharge à la maison ?", "Quale aiuto c'è per una stazione di ricarica a casa?", "Metà del prezzo senza IVA, fino a 750 €, o 1.200 € per una stazione intelligente. Dal 1° gennaio 2027, una stazione nuova deve rispettare la norma EN ISO 15118-20:2022: la faccia scrivere nel preventivo. Deve installarla un elettricista autorizzato. Chieda l'aiuto al più tardi un anno dopo la fine dell'anno della fattura."],
+      ["Quelle aide pour isoler ma maison ou changer mes fenêtres ?", "Quale aiuto c'è per isolare la casa o cambiare le finestre?", "L'aiuto si chiama Klimabonus. Chieda l'accordo di principio prima dell'inizio dei lavori. Per un solo elemento, come il tetto o le finestre, scelga un'impresa autorizzata o un consulente per l'energia. Per più elementi serve una consulenza energetica. Dal 1° gennaio 2027, un'impresa che partecipa può togliere l'aiuto dalla fattura, anche per una pompa di calore: lo chieda prima di firmare. Klima-Agence consiglia gratis all'8002 11 90."],
+      ["Quelle aide pour des panneaux solaires ?", "Quale aiuto c'è per i pannelli solari?", "Per 5 kW, circa 4.950 euro; per 10 kW, circa 8.250 euro. Il massimo è di 10.000 euro, e l'aiuto non supera mai la fattura. Deve usare Lei la corrente prodotta. L'installatore può togliere l'aiuto dalla fattura: lo verifichi prima di versare un acconto, che deve restare sotto il 30 %."],
+      ["L'essence, le mazout et le gaz en bouteille vont-ils augmenter en 2027 ?", "Benzina, gasolio da riscaldamento e gas in bombola aumenteranno nel 2027?", "La tassa CO2 è salita il 1° gennaio 2027. Al litro e senza IVA, sono circa 1,1 centesimi sulla benzina, 1,2 sul gasolio e 1,4 sul gasolio da riscaldamento. Lo Stato compensa in parte: 15 centesimi in meno al litro di gasolio da riscaldamento e al chilo di gas in bombola, per tutto il 2027, cioè 1,80 euro su una bombola da 12 chili. La tassa ridotta sui carburanti, prevista fino a fine 2026, dura fino al 28 febbraio 2027. Il prezzo alla pompa segue anche quello del petrolio."],
+      ["Peut-on changer de fournisseur d'électricité, et est-ce payant ?", "Si può cambiare fornitore di elettricità, e si paga?", "Sì, liberamente e gratis. Il cambio non tocca l'allacciamento. Per l'elettricità, il gestore della rete lo fa in ventiquattro ore al massimo dal 1° gennaio 2026, e il nuovo fornitore di solito disdice il vecchio contratto. Solo un contratto a tempo determinato può prevedere una penale se esce prima della fine."],
+      ["Y a-t-il encore une prime pour acheter une voiture électrique ?", "C'è ancora un bonus per comprare un'auto elettrica?", "Sì. Gli aiuti valgono per i veicoli comprati o presi in leasing fino al 30 giugno 2030: 6.000 o 3.000 euro secondo il consumo del modello, e 1.500 euro per un'usata di almeno tre anni. L'aiuto per una bicicletta è solo per i redditi modesti: per un acquisto dal 1° gennaio 2027, deve ricevere l'aiuto contro il carovita. Per un acquisto nel 2026, contava l'assegno carovita o il premio energia."],
+      ["Que faire avec le compteur d'électricité quand on déménage ?", "Che cosa fare con il contatore dell'elettricità in un trasloco?", "Lo legga il giorno stesso, faccia una foto e mandi il numero al fornitore. Il conto finale deve arrivare entro sei settimane dalla fine del contratto. Nella nuova casa faccia presto un contratto: altrimenti la corrente arriva dal fornitore di riserva, di solito più caro e limitato a sei mesi."]]
   },
   animaux: {
     fichier: "cani-e-animali", titre: "Cani e altri animali", seo: "Avere un cane in Lussemburgo: registrazione, tassa, guinzaglio", theme: "Famiglia",
@@ -1449,6 +1581,15 @@ module.exports = {
       { h: "Una rivendita a prezzo controllato" },
       "Queste case si vendono con un diritto sul terreno (bail emphytéotique) di 99 anni, durante il quale il promotore pubblico può riacquistare. Il prezzo parte da quanto ha pagato, meno gli aiuti ricevuti, sale con l'indice del costo di costruzione e scende con l'usura. Non si aspetti un guadagno di mercato: è una casa per viverci, non un investimento."
     ],
+    tableaux: [
+      { titre: "Limiti del reddito netto annuo della famiglia", colonnes: ["Famiglia", "Vendita a prezzo accessibile", "Vendita a costo moderato"], lignes: [
+        ["1 adulto senza figli a carico", "61.422,07 €", "72.339,21 €"],
+        ["Famiglia senza figli a carico", "92.137,91 €", "108.518,41 €"],
+        ["Con 1 figlio a carico", "116.708,66 €", "137.448,34 €"],
+        ["Con 2 figli a carico", "141.279,41 €", "166.387,86 €"],
+        ["Con 3 figli a carico", "165.850,16 €", "195.327,38 €"],
+        ["Per ogni figlio in più", "+ 18.425,66 €", "+ 21.699,84 €"]] }
+    ],
     aRetenir: ["Una casa all'estero esclude tutta la famiglia.", "Il limite sale solo con i figli a carico.", "Rivendita a prezzo controllato: per abitare, non per investire."],
     faq: [["Qui peut prétendre à un logement à coût modéré ?", "Chi può comprare una casa a costo moderato?", "Bisogna restare sotto un limite di reddito netto e non avere un'altra casa, in Lussemburgo o all'estero, al più tardi nove mesi dopo la consegna delle chiavi. Vale anche per tutte le persone che vivono con Lei."],
       ["Comment demander un logement social ou abordable à louer ?", "Come chiedere una casa popolare o a prezzo accessibile in affitto?", "Una sola domanda vale per tutto il paese. Si iscriva su MyGuichet al registro degli alloggi accessibili, il RENLA, e scelga un locatore sociale. Gli mandi poi i documenti entro 6 mesi: senza, non è in lista d'attesa. Bisogna essere maggiorenni, avere un diritto di soggiorno di più di 3 mesi, non possedere una casa e restare sotto un limite di reddito. Domande? Chiami il (+352) 247 84 800."],
@@ -1500,6 +1641,13 @@ module.exports = {
       { l: ["Anni 1 e 2: senza limite", "Anni da 3 a 6: 4.000 € per una persona, 8.000 € per una coppia, 16.000 € per una coppia con 2 figli", "Anni da 7 a 11: 3.000 €, 6.000 € e 12.000 €", "Dopo: 2.000 €, 4.000 € e 8.000 €"] },
       "Su un mutuo di 800.000 euro al 4,3 %, gli interessi del primo anno sono circa 34.000 euro. I primi due anni passano per intero, ma dal terzo il limite taglia quasi metà degli interessi. Faccia i conti prima di impegnarsi.",
       "I contributi dello Stato sugli interessi si tolgono dalla spesa, e gli interessi di una seconda casa non sono deducibili."
+    ],
+    tableaux: [
+      { titre: "Limite annuo secondo la famiglia", colonnes: ["Periodo", "1 persona", "Coppia", "Coppia con 2 figli"], lignes: [
+        ["Anni 1 e 2", "intero", "intero", "intero"],
+        ["Anni da 3 a 6", "4.000 €", "8.000 €", "16.000 €"],
+        ["Anni da 7 a 11", "3.000 €", "6.000 €", "12.000 €"],
+        ["Dopo", "2.000 €", "4.000 €", "8.000 €"]] }
     ],
     aRetenir: ["Il limite si moltiplica per il numero di persone della famiglia.", "I primi due anni sono senza limite.", "Solo per la casa principale."],
     faq: [["Les intérêts d'un prêt immobilier sont-ils déductibles ?", "Gli interessi del mutuo sono deducibili?", "Sì, per la casa principale. La deduzione è completa i primi due anni, poi ha un limite, che si moltiplica per il numero di persone della famiglia, coniuge e figli compresi."]]

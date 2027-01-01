@@ -61,6 +61,15 @@ module.exports = {
       { h: "Deadlines to note" },
       { l: ["D visa: before you leave, several months ahead", "Declaration of arrival at the commune: within 3 days", "Residence permit application: at least 3 months before the D visa expires", "Change of employer: notify, then wait 30 days", "Renewal (employee): at least 2 months before expiry", "Long-term resident: after 5 years"] }
     ],
+    tableaux: [
+      { titre: "Deadlines to note", colonnes: ["Step", "When"], lignes: [
+        ["Visa D", "Before you leave, several months ahead"],
+        ["Declaring your arrival at the commune", "Within 3 days"],
+        ["Application for the residence permit", "At least 3 months before visa D ends"],
+        ["Change of employer", "Report it, then wait 30 days"],
+        ["Renewal (employee)", "At least 2 months before it expires"],
+        ["Long-term resident", "After 5 years"]] }
+    ],
     aRetenir: ["Apply for the D visa before you leave, not from Luxembourg.", "Commune within 3 days, then the medical check, then the residence permit.", "New employer or unemployment: tell the immigration authority."],
     faq: [["I come from Ukraine. How can I be protected in Luxembourg?", "Apply for temporary protection. Book an appointment online on MyGuichet, then come with your identity papers to the Guichet unique Ukraine, 12-14 avenue Emile Reuter in Luxembourg, open on Thursday mornings. It is mainly for people who lived in Ukraine before 24 February 2022. If you work, you can then apply for an employee residence permit."],
       ["How long does it take to get a residence permit?", "Several months in most cases. The time depends on your reason for coming: work, studies or family. Send a complete file, before you come to Luxembourg."],
@@ -177,6 +186,96 @@ module.exports = {
       ["How much deposit can a landlord ask for?", "Two months' rent at most since the reform of 1 August 2024, down from three. Agency fees are also split equally between landlord and tenant."]],
     sources: ["Law of 21 September 2006 on leases, articles 2bis to 2sexies (flat sharing) and 13 (tenant leaving)", "Logement.lu, questions about residential leases", "Guichet.lu, help with the rental deposit", "Logement.lu, rent subsidy", "Guichet.lu, rent subsidy", "Logement.lu, residential leases", "Guichet.lu, signing a lease", "Guichet.lu, inventory of fixtures", "Guichet.lu, disputes over the rent"],
     empreinte: "d5b2f2f7f14f"
+  },
+  changements_2027: {
+    fichier: "whats-new-2027", titre: "What changed on 1 January 2027", seo: "Luxembourg 2027: new amounts for wages, tax, family allowance", theme: "Money and tax",
+    resume: "Minimum wage, tax, tax credits, family allowance, cost-of-living supplement: the amounts before and after, from the published laws.",
+    corps: [
+      "This guide brings together what changed on 1 January 2027, and nothing else. Each amount comes from the law or from the administration's own page. What is not published yet is listed at the end.",
+      { h: "On your payslip" },
+      "The minimum wage went up by 3.8%. The ceiling for social contributions, which is five times that wage, went up with it. The tax bands were raised by about 2.5% and the rates did not change: on the same pay, tax goes down a little. The CO2 tax credit went from 216 to 240 euros a year. The minimum-wage tax credit more than doubled and goes up again in July. The temporary economic tax credit (crédit d'impôt conjoncture) ended on 31 December 2026. Health care costs you a little more: 2.925% of your gross pay, up from 2.80%. You have nothing to ask for: your employer applies all this.",
+      "Our net pay calculator knows both years, so you can compare 2026 and 2027.",
+      { h: "The cost-of-living supplement: you must apply" },
+      "This is the one change that needs action from you. The cost-of-living supplement (complément vie chère) replaced the cost-of-living allowance and the energy bonus. It is for households on a modest income that have lived in Luxembourg for at least three months without a break. Download the form from Guichet.lu. All the adults in the household sign it, and you post it to the Fonds national de solidarité, B.P. 2411, L-1024 Luxembourg, with your bank details (RIB). Did you get the 2026 aid? The Fund sends you a form that is already filled in: check it, sign it, send it back. People on Revis, the minimum income, have nothing to ask for. The money comes in January, April, July and October. If your file is accepted later, you still get the amount for the whole year, with a bigger first payment. Are you a tenant? The same form can also be used for the rent subsidy: tell the Fund, and add your lease and proof that you pay the rent.",
+      "You get the full amount up to a certain gross household income. Above it the aid goes down, and it stops at 1.4 times that limit. The Fund takes the average of the two lowest months among the three months before you apply. Family allowance does not count. For one person, the limit is 2,884.44 euros a month. The table at the bottom of the page gives the others.",
+      "Revis went up too, by about 3.8%, like the minimum wage. That is what the amounts in the law for 1 January 2027 show.",
+      { h: "For families" },
+      "Family allowance went up for every child, with no form to fill in if you already receive it. The lowest and highest parental leave payments follow the minimum wage, and the fund adjusts current files by itself.",
+      { h: "For housing and savings" },
+      "The tax credit on the notary's deed, the Bëllegen Akt, is 45,000 euros per person, for all deeds signed since 16 July 2026. If yours was counted at 40,000 euros, ask the registration duties office (Administration de l'enregistrement) for the difference. The home savings deduction is 1,344 euros at any age. State aid on electricity and gas goes on until 31 December 2027.",
+      { h: "Not known yet, or not voted yet" },
+      "The 2027 income limits for affordable housing were not published on 24 December 2026. The reform of the childcare vouchers (chèque-service accueil), bill 8686, was still in committee. Doubling the VAT benefit on housing to 100,000 euros is waiting for the European Commission's approval: it stays at 50,000 euros.",
+      "The single tax class does not start in 2027: it has been voted for 1 January 2028."
+    ],
+    aRetenir: ["Apply for the cost-of-living supplement: the form is on Guichet.lu.", "Pay, tax credits and allowances already being paid adjust by themselves."],
+    faq: [["What changed on 1 January 2027 in Luxembourg?", "The minimum wage is 2,876.60 euros, tax goes down a little on the same pay, and family allowance went up. The CO2 tax credit is 240 euros a year. The health contribution rises to 2.925% of pay. A cost-of-living supplement (complément vie chère), to request from the Fonds national de solidarité, replaces the cost-of-living allowance and the energy bonus."]],
+    tableaux: [
+      { titre: "Pay and tax", colonnes: ["What", "In 2026", "In 2027"], lignes: [
+        ["Minimum wage, unskilled, gross per month", "€2,771.33", "€2,876.60"],
+        ["Ceiling for contributions, gross per month", "€13,856.63", "€14,383.01"],
+        ["Health contribution, employee's share", "2.80%", "2.925%"],
+        ["Yearly income with no tax, class 1", "€13,230", "€13,565"],
+        ["CO2 tax credit, at most, per year", "€216", "€240"],
+        ["Minimum-wage tax credit, at most, per month", "€81", "€179 until 30 June, then €200"],
+        ["Temporary economic tax credit", "June to December", "ended"],
+        ["Pensions", "", "+ 2.3% gross"]] },
+      { titre: "Family, housing, energy", colonnes: ["What", "In 2026", "In 2027"], lignes: [
+        ["Family allowance, under 6, per month", "€315.04", "€361.18"],
+        ["Family allowance, 6 to 11, per month", "€338.85", "€384.99"],
+        ["Family allowance, 12 and over, per month", "€374.48", "€435.99"],
+        ["Full-time parental leave, gross per month", "from €2,771.33 to €4,618.88", "from €2,876.60 to €4,794.34"],
+        ["Bëllegen Akt, per person", "€40,000, then €45,000 for deeds signed since 16 July", "€45,000"],
+        ["Home savings you can deduct, per person and per year", "€1,344 from age 18 to 40, then €672", "€1,344 at any age"],
+        ["Electricity subsidy, under 25,000 kWh a year", "4 cents per kWh, August to December", "4 cents per kWh, all year"],
+        ["Gas compensation for households", "15 cents per m³, August to December", "15 cents per m³, all year"]] },
+      { titre: "Cost-of-living supplement: gross household income you must not exceed, per month", colonnes: ["Household", "Full aid up to", "Reduced aid up to"], lignes: [
+        ["1 person", "€2,884.44", "€4,038.22"],
+        ["2 people", "€4,326.17", "€6,056.64"],
+        ["3 people", "€5,191.20", "€7,267.68"],
+        ["4 people", "€6,056.24", "€8,478.74"],
+        ["5 people", "€6,921.27", "€9,689.78"],
+        ["6 people", "€7,786.31", "€10,900.83"]] },
+      { titre: "Cost-of-living supplement, full amounts per year", colonnes: ["Household", "Cost-of-living allowance and energy bonus 2026", "Supplement 2027"], lignes: [
+        ["1 person", "€1,817 + €600", "€2,477.42"],
+        ["2 people", "€2,272 + €750", "€3,097.57"],
+        ["3 people", "€2,727 + €900", "€3,717.72"],
+        ["4 people", "€3,182 + €1,050", "€4,337.87"],
+        ["5 people or more", "€3,637 + €1,200", "€4,958.02"],
+        ["Extra, child aged 4 or 5", "", "€307.50"],
+        ["Extra, child aged 6 to 11", "", "€1,025.08"],
+        ["Extra, aged 12 to 29 and in education", "", "€3,075.05"],
+        ["Extra, first person aged 65 or on a pension", "€2,400 with the allowance, €1,200 with the bonus only", "€2,460.06"],
+        ["Extra, each other person aged 65 or on a pension", "€1,200 or €600", "€1,230.08"]] }
+    ],
+    sources: ["Legilux, law of 18 December 2026, minimum wage", "Legilux, law of 18 December 2026, 2027 budget", "Legilux, law of 18 November 2026, tax credits and home savings", "Legilux, law of 18 December 2026, cost-of-living supplement", "Guichet.lu, cost-of-living supplement", "Fonds national de solidarité, amount of the cost-of-living supplement", "CCSS, social parameters for 2027", "CCSS, who pays the contributions", "CAE, family allowance amounts", "Legilux, law of 10 November 2026, family benefits", "CAE, parental leave amounts", "CNAP, what changes on 1 January 2027", "Legilux, law of 18 December 2026, Bëllegen Akt", "Guichet.lu, tax credit on notary's deeds", "Legilux, law of 18 December 2026, State payments for electricity and gas", "Government of Luxembourg, energy aid extended in 2027", "CNS, 2027 budget of health and maternity insurance", "Parliament, file 8686, childcare vouchers", "Three-party agreement of June 2026, VAT on housing", "Legilux, law of 18 November 2026, single tax class"],
+    empreinte: "7f0e9962cdf7"
+  },
+  cout_vie: {
+    fichier: "salary-and-cost-of-living", titre: "Pay, cost of living and indexation", seo: "Cost of living in Luxembourg: minimum wage, indexation, good salary", theme: "Money and tax",
+    resume: "High pay, expensive housing, and wages that rise automatically with prices, which is rare elsewhere.",
+    corps: [
+      "In Luxembourg, wages follow prices automatically. When the six-month average of the price index goes more than 2.5% above its last step, all wages, pensions and minimum benefits rise by the same amount the next month. This is called the index. It is rare in Europe, and it explains why legal amounts sometimes change in the middle of the year, and why a figure found online is quickly out of date.",
+      "The minimum wage is one of the highest in Europe. Many social and tax limits are based on it, starting with the ceiling for social contributions, set at five times the minimum wage.",
+      { h: "What changed on your payslip in January 2027" },
+      "Since 1 January 2027, the minimum wage for an unskilled full-time employee is 2,876.60 euros gross a month. A law of 18 December 2026 raised it by 3.8%: it was 2,771.33 euros. A skilled employee cannot earn less than 3,451.92 euros. This rise comes on top of the index, it is not part of it. Everything based on this wage follows: the ceiling for contributions, five times the minimum wage, went from 13,856.63 to 14,383.01 euros a month.",
+      "Other lines move. The CO2 tax credit went from 216 to 240 euros a year up to 40,000 euros of gross yearly pay, then falls until 80,000 euros. The minimum-wage tax credit, for gross pay of 1,800 to 3,600 euros a month, went from 81 to 179 euros a month at most. It rises to 200 euros on 1 July 2027. The temporary economic tax credit, paid from 1 June to 31 December 2026, is over. Lastly, the contribution for health care went from 5.60% to 5.85%. You and your employer each pay half: so 2.925% of your gross pay is taken, compared with 2.80% in 2026.",
+      { h: "Where the extra pay goes" },
+      "Housing takes most of the pay gap with the neighbouring regions, which is why many employees choose to live across the border. In return, public transport is free, and households, above all in tax class 2, often pay less tax than in the neighbouring countries.",
+      "One last thing to check before you sign: a 13th month of pay is common, but the law does not require it. It depends on your contract or on the collective agreement. So compare offers on total gross pay per year, not on the monthly figure."
+    ],
+    aRetenir: ["Wages rise automatically each time prices go up by 2.5%.", "Ceiling for contributions: five times the minimum wage.", "Compare offers on gross yearly pay, 13th month included."],
+    faq: [["Is there a free library?", "Yes, the National Library (Bibliothèque nationale) in Luxembourg City. Registration is free from age 14, online on MyGuichet, and lasts two years. You can borrow books and read online if you live in Luxembourg or in a neighbouring region."],
+      ["What will I pay on a parcel from far away?", "No customs duty if it comes from the EU; alcohol and tobacco have their own taxes. From a country outside the EU: VAT, plus 3 euros of customs duty per type of item if the parcel is worth 150 euros or less, plus 2 euros of handling fee per type of item, which you do not get back if you return the purchase. Above 150 euros, the duty depends on the product."],
+      ["What is a good salary in Luxembourg?", "Half of full-time employees earned less than 58,126 euros gross a year in 2022, bonuses and 13th month included: this is the latest official figure. The legal minimum is 2,876.60 euros gross a month since 1 January 2027. Work out your net pay, then take off the rent in the commune you have in mind."],
+      ["Where can I find a good restaurant, or one with games for children?", "Our page “Trouver un restaurant” (in French), in the menu, searches about 1,900 addresses. Write what you want as you would say it, for example “sushi”. You can also choose a birthday, a business meal or a terrace. Then read recent reviews that talk about the dish, not only the rating."],
+      ["Do I need a permit to go fishing?", "Yes, from age 14. You buy it online on MyGuichet and it comes by email. The ordinary permit costs 4 euros a month or 18 euros a year. To fish from the bank of the Haute-Sûre lake, or of the Sûre between Ettelbruck and Wallendorf, you need permit A, at 30 euros a year. On other rivers, also ask for written consent from the person who holds the fishing rights. At some ponds, such as Remerschen or Echternach, you pay on the spot, with no permit."],
+      ["Will tobacco cost more in 2027?", "Taxes went up on 1 January 2027, on cigarettes, rolling tobacco and heated tobacco. The regulation does not set the price of a packet: the manufacturers decide it, and we found no official list of the new prices."],
+      ["What can I bring back from Switzerland or another country outside the EU?", "Purchases worth up to 300 euros per person if you come back by car or train, 430 euros by plane. On top of that: 200 cigarettes, 4 litres of wine and 16 litres of beer. Above that, declare your purchases to customs and pay the taxes. You cannot add up several people's limits for one item. From an EU country, there is no limit on value."],
+      ["What salary do I need to live in Luxembourg?", "It depends on the commune and on your family: rent weighs the most. Work out your net pay with our calculator, then take off the rent and your spending. As a guide, the minimum wage for an unskilled worker is 2,876.60 euros gross a month since 1 January 2027."],
+      ["Does the higher pay make up for the cost of living?", "Compare gross pay per year, 13th month included, and count housing from the start: it takes most of the pay gap with the neighbouring regions. The minimum wage is one of the highest in Europe and many social and tax limits are based on it."],
+      ["What is wage indexation?", "An automatic system: when the six-month average of the price index goes more than 2.5% above its last step, wages, pensions and minimum benefits all rise by the same amount."]],
+    sources: ["CCSS, social parameters for 2027", "CCSS, who pays the contributions", "Guichet.lu, bringing in goods", "Regulation of 18 December 2026, tobacco duties", "Guichet.lu, fishing permit", "Luxembourg for Tourism, national tourism database", "STATEC, pay in Luxembourg in 2022", "Customs, parcels and mail", "Guichet.lu, registering at the National Library", "STATEC, price index and inflation", "CNAP, what changes on 1 January 2027", "Legilux, law of 18 December 2026, minimum wage", "Legilux, law of 18 December 2026, 2027 budget", "Government of Luxembourg, 2027 budget, 7 October 2026", "Legilux, law of 18 November 2026, tax credits and home savings", "Parliament, file 8775", "CNS, 2027 budget of health and maternity insurance", "Government of Luxembourg, four-party committee, 21 October 2026"],
+    empreinte: "163338c21e55"
   },
   impots_classes: {
     fichier: "tax-classes", titre: "Tax classes", seo: "Luxembourg tax classes 1, 1a and 2 explained", theme: "Money and tax",
@@ -590,6 +689,14 @@ module.exports = {
       "Since 1 January 2027, a child under six gets €361.18 a month, a child aged six to eleven €384.99, and a child aged twelve or over €435.99. Every August there is also a back-to-school allowance of €179.40 from age six and €333.19 from age twelve, paid automatically, with no application.",
       "The law of 10 November 2026 raised these amounts. For the months from June to December 2026, a child got €315.04 a month, plus €23.81 from age six or €59.44 from age twelve. The August allowance now follows wage indexation too.",
       "Only the first application is up to you: apply to the fund, online through MyGuichet or by form. The amounts rise with each wage indexation, which is why a figure you read a year ago is no longer right."],
+    tableaux: [
+      { titre: "Amounts per child, age supplements included", colonnes: ["Situation", "Until 31 December 2026", "From 1 January 2027"], lignes: [
+        ["Under 6, per month", "€315.04", "€361.18"],
+        ["6 to 11, per month", "€338.85", "€384.99"],
+        ["12 and over, per month", "€374.48", "€435.99"],
+        ["Back to school, from age 6, in August", "€115", "€179.40"],
+        ["Back to school, from age 12, in August", "€235", "€333.19"]] }
+    ],
     aRetenir: ["No nationality condition: only residence counts.", "The back-to-school allowance is automatic.", "Amounts rise with each wage indexation.", "€46.14 more per month and per child from 1 January 2027, €61.51 more from age twelve."],
     faq: [["How much do you get when a child is born?", "€1,783.65, in 3 payments of €594.55, since 1 January 2027. The required check-ups must be done during pregnancy, after the birth, and then for the child up to age 2. Apply for each payment within a year. A cross-border worker employed here may also be entitled, if her country does not pay the same benefit."],
       ["My child is turning 18, does child benefit continue?", "Yes, up to 25 at most, if your child is in secondary school on site, at least 24 hours a week, or in an apprenticeship paid less than the minimum wage. Payment stops every year on 31 July: send the fund the request to continue, and it resumes from 1 August. Distance courses do not count. For higher education there is no more benefit: apply for the State's student aid."],
@@ -1458,6 +1565,15 @@ module.exports = {
       "Report the loss or theft to the police, at a station or online on MyGuichet. You receive a certificate, which you need to get a new card. Tell your commune too. With a Luxembourg card, tell the Guichet.lu reception, which suspends it: you have 7 working days to find it before it is cancelled for good.",
       "If your wallet also held your bank cards, call your bank first to block them."
     ],
+    tableaux: [
+      { titre: "Prices and waiting times", colonnes: ["Document", "Price", "Time"], lignes: [
+        ["Identity card, over 15", "€14", "10 working days"],
+        ["Identity card, 4 to 15", "€10", "10 working days"],
+        ["Identity card, under 4", "€5", "10 working days"],
+        ["Identity card, fast service", "€45", "3 working days"],
+        ["Adult passport, 10 years", "€50", "7 working days"],
+        ["Urgent passport", "€150, or €90 under age 4", "3 working days"]] }
+    ],
     aRetenir: ["Lost papers: police, then commune, then a new application.", "Foreign nationals renew their papers at their consulate.", "A child has their own passport."],
     faq: [["How do I get a criminal record extract?", "It is free: online on MyGuichet, by email, by post or in person. Bulletin no. 3 is the most common. No. 5 is for working with children, and the employer must tell you which one they need. If you are not a Luxembourg national, the extract shows only convictions in Luxembourg: you may also be asked for one from your own country."],
       ["Where can I have an official document translated?", "By a sworn translator: public offices generally accept only those. The Ministry of Justice publishes their names, language by language, with phone and email. Ask several for a price. Before you pay, check that the translation is needed: a document in French, German or English is often accepted as it is."],
@@ -1525,6 +1641,37 @@ module.exports = {
       ["I come from outside the EU: do I pay customs on my furniture?", "No, if you have lived at least 12 months outside the EU and you ask for the exemption. Bring your belongings in no later than 12 months after you arrive, with a dated and signed list showing their value. Do not sell or lend them for a year. Alcohol and tobacco are still taxed; a car needs a separate file."]],
     sources: ["Customs, moving from a country outside the EU", "Guichet.lu, building permit", "Logement.lu, administrative simplification, January 2025", "Guichet.lu, residential lease"],
     empreinte: "e902aa311147"
+  },
+  energie: {
+    fichier: "electricity-and-gas", titre: "Electricity, gas and energy aid", seo: "Electricity and gas in Luxembourg: price, supplier, energy aid", theme: "Housing",
+    resume: "You choose your supplier, not your network. Switching is free, and aid must be requested before you order any works.",
+    corps: [
+      "When people move in, they often sign an electricity contract in a hurry and never look at it again. Yet the market is open, customers are well protected, and the State pays part of the bill. This guide covers contracts and aid for works, cars and bikes.",
+      { h: "Supplier and network operator: two different roles" },
+      "Two companies are involved, and mixing them up wastes time. The network operator (gestionnaire de réseau) looks after the connection, the meter, the readings and the lines. It depends on your address and you do not choose it. The supplier (fournisseur) sells you the energy and sends the bill, and you choose it freely. For a power cut or a meter problem, call the first. For a price or a bill, call the second.",
+      "Switching supplier is free, does not touch the connection and causes no power cut. For electricity, since 1 January 2026 the network operator has twenty-four hours at most to make the switch once it gets the request. The new supplier usually ends the old contract for you. One caution: a fixed-term contract cannot normally be ended early, and you may have to pay a penalty. The energy regulator, ILR, has an official comparison tool online: use it rather than the comparisons made by suppliers.",
+      { h: "Moving in and moving out" },
+      "If you move in without choosing a supplier, you still have power: a default supplier provides it. This is usually more expensive, and limited to six months for a private customer. After that, with no contract, the supply stops, unless you show that no supplier would take you. So sign a contract as soon as you get the keys.",
+      "On moving day, read the meter yourself, take a photo of it and send the figure to your supplier. It separates what you used from what the next person uses. The final bill must reach you within six weeks of the end of the contract. Without a dated reading, the split is an estimate, rarely in your favour.",
+      { h: "What the State pays in 2027" },
+      "Part of your electricity bill is paid by the State, and you have nothing to ask for. Since 1 January 2026, and for at least three years, the State pays a large share of the network costs, and it pays the renewable energy charge for households. On top of that comes 4 cents per kilowatt-hour, tax included, for homes that use less than 25,000 kilowatt-hours a year, since 1 August 2026. For gas, households get 15 cents per cubic metre since the same date.",
+      "These two payments are temporary. A law of 18 December 2026 extended them, at the same amounts, until 31 December 2027. Nothing is planned after that for now. All this aid appears directly on the bill: if you compare offers, check that the prices shown are worked out on the same basis.",
+      { h: "Renovation, electric cars and the energy certificate" },
+      "The Klimabonus scheme helps pay for energy renovation and renewable energy. In a single-family house, if you replace a fossil-fuel boiler or direct electric heating, the aid is 10,000 euros for an air-to-water heat pump and 12,000 euros for a ground-source heat pump. Each amount goes up by 2,000 euros for orders placed between 1 January 2026 and 30 June 2027, if the bill is dated 31 December 2028 at the latest. Without such a replacement, the aid is 6,000 and 8,000 euros. Solar panels are helped according to their power, up to 10,000 euros. The order matters most: for a renovation, ask for the agreement in principle (accord de principe) before the works start. Since 1 January 2027, a company on the official register can take the aid straight off its bill. The public energy agency, Klima-Agence, advises people and has an aid calculator.",
+      "For transport, the scheme runs for vehicles bought or leased until 30 June 2030. A fully electric car gets 6,000 euros if it uses 160 Wh per kilometre at most, and 3,000 euros up to 180 Wh, or up to 200 Wh if its power is no more than 150 kW. A used electric car at least three years old, never registered abroad, gets 1,500 euros. A home charger is helped for half its price before VAT, up to 750 euros, or 1,200 euros for a smart charger. Since 1 January 2027, a new charger only qualifies if it meets the standard EN ISO 15118-20:2022. In a block of flats, a simple charger only qualifies if a shared system controls it. For a bike, ordinary or electric, the aid covers half the price before VAT, up to 600 euros, but only for people who receive the cost-of-living supplement (complément vie chère), under the law of 16 December 2026. For a bike bought in 2026, it was the cost-of-living allowance or the energy bonus. The same supplement opens the social leasing of an electric car: the State lowers the rent by 10,800 euros in total for a new car, on a three-year contract. Since 1 January 2027, dealers who take part can take the aid straight off the bill for a new vehicle.",
+      "One last document: the energy performance certificate, called passeport énergétique. It rates a home from A+ to I and is valid for ten years. The seller or the landlord must tell you the classes, which also appear in adverts. Ask for it before you sign a lease: between two homes at the same rent, it shows which one costs more to heat."
+    ],
+    aRetenir: ["You choose your supplier and switch for free; the network operator depends on your address.", "Read and photograph the meter the day you move in and the day you move out.", "Aid for renovation: ask for the agreement in principle before the works start."],
+    faq: [["How much does electricity cost in Luxembourg?", "About 1,000 euros a year for a household that uses 3,900 kWh: this was the government's estimate for 2026, at 25.8 cents per kWh, basic aid included. A further 4 cents per kWh has been taken off since August 2026 and for all of 2027. The price depends on the supplier: compare, switching is free."],
+      ["What aid is there for a charging point at home?", "Half the price before VAT, up to €750, or €1,200 for a smart charger. Since 1 January 2027, a new charger must meet the standard EN ISO 15118-20:2022 to qualify: have it written on the quote. A certified electrician must fit it. Apply within one year after the end of the year on the bill."],
+      ["What aid is there to insulate my house or change my windows?", "The aid is called Klimabonus. Ask for the agreement in principle before the works start. For a single item, such as the roof or the windows, use a certified company or an energy adviser. For several, you need energy advice. Since 1 January 2027, a company that takes part can take the aid off your bill, also for a heat pump: ask before you sign. Klima-Agence advises you free of charge on 8002 11 90."],
+      ["What aid is there for solar panels?", "For 5 kW, about 4,950 euros; for 10 kW, about 8,250 euros. The maximum is 10,000 euros, and the aid is never more than the bill. You must use the power yourself. The installer can take the aid off the bill: check this before you pay a deposit, which must stay under 30%."],
+      ["Will petrol, heating oil and bottled gas cost more in 2027?", "The CO2 tax went up on 1 January 2027. Per litre and before VAT, that is about 1.1 cents on petrol, 1.2 on diesel and 1.4 on heating oil. The State makes up for part of it: 15 cents off per litre of heating oil and per kilo of bottled gas, all through 2027, or 1.80 euros on a 12-kilo bottle. The lower tax on fuel, planned until the end of 2026, lasts until 28 February 2027. Prices at the pump also follow the price of oil."],
+      ["Can I change electricity supplier, and does it cost anything?", "Yes, freely and free of charge. The switch does not touch the connection. For electricity, the network operator does it in twenty-four hours at most since 1 January 2026, and the new supplier usually ends the old contract. Only a fixed-term contract can include a penalty if you leave early."],
+      ["Is there still a bonus for buying an electric car?", "Yes. The scheme runs for vehicles bought or leased until 30 June 2030, with 6,000 or 3,000 euros depending on how much the model uses, and 1,500 euros for a used car at least three years old. Aid for a bike is only for households on a modest income: for a purchase from 1 January 2027, you must receive the cost-of-living supplement. For a purchase in 2026, it was the cost-of-living allowance or the energy bonus."],
+      ["What do I do about the electricity meter when I move?", "Read it on the day, take a photo and send the figure to your supplier. The final bill must reach you within six weeks of the end of the contract. In the new home, sign a contract quickly: otherwise the default supplier provides your power, usually at a higher price and for six months at most."]],
+    sources: ["Government, new in 2027", "Heating oil and bottled gas, law of 18 December 2026", "Regulation of 23 December 2026, lower fuel tax until 28 February 2027", "Regulation of 18 December 2026, CO2 tax in 2027", "Guichet.lu, Klimabonus 2026, technical installations", "Guichet.lu, Klimabonus 2026, renovation", "Guichet.lu, aid for a charging point, 2026 scheme", "Government of Luxembourg, yearly cost of electricity in 2026, 2 December 2025", "Luxembourg Regulatory Institute (ILR), electricity questions", "Ministry of the Economy, State aid on electricity bills", "Government of Luxembourg, energy aid extended in 2027, 16 December 2026", "Amendment to the three-party agreement of 29 October 2026", "Legilux, law of 18 December 2026, State payments for electricity and gas", "Legilux, law of 16 December 2026, social leasing", "Legilux, law of 18 December 2026, cost-of-living supplement", "Government of Luxembourg, Klimabonus Mobilitéit 2026-2030, 11 November 2026", "Legilux, law of 8 December 2026, aid for zero-emission vehicles and bikes", "Legilux, law of 8 December 2026, aid for charging points", "ILR, law of 1 August 2007 on the electricity market, version of 7 April 2026"],
+    empreinte: "3d29e520c01f"
   },
   animaux: {
     fichier: "dogs-and-pets", titre: "Dogs and other pets", seo: "Dogs in Luxembourg: registration, tax, leash, travel with a pet", theme: "Family",
@@ -1650,6 +1797,15 @@ module.exports = {
       { h: "Resale at a controlled price" },
       "These homes are sold with a 99-year lease on the land (bail emphytéotique), during which the public developer keeps a right to buy back, written into the notarial deed. The buy-back price starts from the price you paid, less the grants and benefits received. It rises with the construction cost index, then is reduced for wear and any damage. In other words, do not expect a market gain: it is a home to live in, not an investment."
     ],
+    tableaux: [
+      { titre: "Net yearly household income limits", colonnes: ["Household", "Affordable sale", "Moderate-cost sale"], lignes: [
+        ["1 adult, no dependent children", "€61,422.07", "€72,339.21"],
+        ["Household with no dependent children", "€92,137.91", "€108,518.41"],
+        ["With 1 dependent child", "€116,708.66", "€137,448.34"],
+        ["With 2 dependent children", "€141,279.41", "€166,387.86"],
+        ["With 3 dependent children", "€165,850.16", "€195,327.38"],
+        ["Each further child", "+ €18,425.66", "+ €21,699.84"]] }
+    ],
     aRetenir: ["Property owned abroad disqualifies the whole household.", "The limit goes up only with dependent children.", "Controlled resale price: to live in, not to invest."],
     faq: [["How do I apply for social or affordable housing to rent?", "One application covers the whole country. Register on MyGuichet in the register of affordable housing, the RENLA, and choose a social landlord. Then send them your documents within 6 months: without them, you are not on the waiting list. You must be an adult, have a right to stay of more than 3 months, own no home and stay under an income limit. Any questions? Call (+352) 247 84 800."],
       ["How much is the rent for social housing?", "Between 10 and 35% of the net income of the whole household, not counting service charges. An example from the ministry: a couple with 2 children pays 200 euros a month if they earn 2,000 euros net, and 1,023 euros if they earn 5,000. If your income goes up, you keep the home, but the rent rises."],
@@ -1709,6 +1865,13 @@ module.exports = {
       { l: ["Years 1 and 2: no limit, for any household", "Years 3 to 6: €4,000 for one person, €8,000 for a couple, €16,000 for a couple with 2 children", "Years 7 to 11: €3,000, €6,000 and €12,000", "After that: €2,000, €4,000 and €8,000"] },
       "On a loan of €800,000 at 4.3%, first-year interest is close to €34,000. The first two years therefore pass in full, but from the third the limit cuts off almost half of the interest. It is worth doing the calculation before you commit yourself.",
       "Two last limits: interest subsidies paid by the state reduce the deductible expense by the same amount, and interest on a second home is not deductible."
+    ],
+    tableaux: [
+      { titre: "Yearly limit by household", colonnes: ["Period", "1 person", "Couple", "Couple with 2 children"], lignes: [
+        ["Years 1 and 2", "in full", "in full", "in full"],
+        ["Years 3 to 6", "€4,000", "€8,000", "€16,000"],
+        ["Years 7 to 11", "€3,000", "€6,000", "€12,000"],
+        ["After that", "€2,000", "€4,000", "€8,000"]] }
     ],
     aRetenir: ["The limit is multiplied by the number of people in the household.", "The first two years have no limit.", "Main home only."],
     faq: [["Is mortgage interest deductible?", "Yes, for your main home. The deduction is full for the first two years, then limited. Above all, the limit is multiplied by the number of people in the household, spouse and children included."]],
