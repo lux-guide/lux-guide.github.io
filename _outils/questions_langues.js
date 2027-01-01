@@ -8,6 +8,8 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "my ex does not pay child support": "coup_dur", "I cannot pay my tax bill": "declaration_impot",
+    "are school meals free": "garde", "I need my birth certificate": "papiers",
     "my boss refuses my holidays": "conges",
     "football club for my son": "sorties", "can my 16 year old work": "etudes",
     "mould in my bedroom": "probleme_logement", "the lift is broken": "probleme_logement", "I want to do a training course": "conges", "who pays notary fees": "achat",
@@ -141,6 +143,8 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "o meu ex não paga a pensão": "coup_dur",
+    "preciso da certidão de nascimento": "papiers", "quanto custa a cantina da escola": "garde",
     "quanto vou receber de reforma": "pension",
     "inscrever o meu filho no futebol": "sorties", "trabalhar com 16 anos": "etudes",
     "bolor no quarto": "probleme_logement",
@@ -274,6 +278,8 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "wählen bei Kommunalwahlen": "vote", "Erbschaftssteuer zahlen": "deces",
+    "ich brauche meine Geburtsurkunde": "papiers", "Schulessen kostenlos": "garde",
     "meine Mutter aus Serbien einladen": "titre_sejour", "unbefristeter Aufenthalt nach 5 Jahren": "titre_sejour",
     "brauche ich ein Visum für Luxemburg": "titre_sejour", "ich habe einen deutschen Aufenthaltstitel und will in Luxemburg arbeiten": "titre_sejour", "Blaue Karte Luxemburg": "titre_sejour", "meine Frau aus der Türkei nachholen": "titre_sejour|couple", "Aufenthaltstitel verlängern": "titre_sejour",
     "laute Nachbarn": "probleme_logement", "ich ziehe um was muss ich tun": "demenager",
@@ -409,6 +415,8 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "il mio ex non paga gli alimenti": "coup_dur",
+    "mi serve il certificato di nascita": "papiers", "quanto costa la mensa della scuola": "garde",
     "invitare mia madre dall Albania": "titre_sejour", "soggiorno permanente dopo 5 anni": "titre_sejour",
     "ho un permesso di soggiorno italiano, posso lavorare in Lussemburgo": "titre_sejour", "mi serve il visto per il Lussemburgo": "titre_sejour", "che cosa è la carta blu europea": "titre_sejour", "rinnovare il permesso di soggiorno": "titre_sejour", "far venire mia moglie dal Marocco": "titre_sejour|couple",
     "devo traslocare cosa fare": "demenager",
@@ -543,6 +551,8 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "mi ex no paga la pensión": "coup_dur",
+    "necesito mi partida de nacimiento": "papiers", "cuánto cuesta el comedor del colegio": "garde",
     "cuánto será mi pensión": "pension",
     "apuntar a mi hijo al fútbol": "sorties", "trabajar con 16 años": "etudes",
     "moho en la habitación": "probleme_logement", "trabajar después de jubilarse": "pension",

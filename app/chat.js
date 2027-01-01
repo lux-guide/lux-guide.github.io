@@ -123,6 +123,9 @@ window.CHAT = (function () {
   // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
+    [/^(je suis )?frontalier.{0,12} (et )?(malade|en arret maladie|en maladie)$/, "je suis frontalier et malade a qui envoyer mon arret"],
+    [/^(je dois|il faut|comment) (rembourser|payer) (les|mes|des) impots.{0,12}$/, "je ne peux pas payer mes impots d un coup que faire"],
+    [/^mon ex( mari| femme)? ne (me )?(paie|paye|verse|donne) (pas|rien|plus)( la pension| l argent| pour les enfants)?$/, "l autre parent ne paie pas la pension alimentaire que faire"],
     [/^.{0,12}travailler (a|des) (14|15|16|17) ans$/, "a partir de quel age mon ado peut il travailler"],
     [/^(je demenage|on demenage|nous demenageons)( bientot)?( |, )*(que faire|quoi faire|je fais quoi|quelles demarches|quoi declarer)?$/, "je demenage a l interieur du luxembourg que declarer"],
     [/^.{0,12}enceinte.{1,12}periode d essai$/, "je suis enceinte et en cdd que se passe t il"],

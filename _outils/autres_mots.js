@@ -5,6 +5,10 @@
 "use strict";
 module.exports = {
   en: {
+    "How do I get a criminal record extract?": ["criminal record certificate"],
+    "Do I need a permit to go fishing?": ["fishing licence"],
+    "The other parent does not pay child support. What can I do?": ["my ex does not pay child support"],
+    "I cannot pay my tax all at once, what can I do?": ["I owe taxes", "I cannot pay my tax bill"],
     "Can my employer refuse my holiday dates?": ["my boss refuses my holidays"],
     "I am pregnant and on a fixed-term contract, what happens?": ["pregnant during probation period"],
     "Where can my child do sport, and what does the club ask for?": ["football club for my son", "swimming lessons for my child", "sports club for kids"],
@@ -276,6 +280,8 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "Sou estrangeiro: posso votar no Luxemburgo?": ["votar nas eleições"],
+    "Não consigo pagar os impostos de uma só vez, o que fazer?": ["devo impostos"],
     "Como acabar o meu seguro do carro ou da casa?": ["cancelar o seguro do carro"],
     "Fui burlado na internet. O que faço?": ["fui enganado na internet"],
     "Quanto vou receber?": ["quanto vou receber de reforma"],
@@ -470,7 +476,7 @@ module.exports = {
     "O patrão pode mudar o meu horário sem o meu acordo?": ["O patrão mudou o meu horário"],
     "Posso receber o salário numa conta de outro país?": ["Posso ter uma conta em Portugal para receber o salário"],
     "O senhorio pode proibir animais?": ["posso ter um cão no apartamento", "Posso ter um cão ou um gato no apartamento"],
-    "O outro progenitor não paga a pensão de alimentos, o que faço?": ["O pai do meu filho não paga a pensão", "A mãe do meu filho não paga a pensão dos filhos"],
+    "O outro progenitor não paga a pensão de alimentos, o que faço?": ["o meu ex não paga", "o meu ex não paga a pensão de alimentos aos filhos", "O pai do meu filho não paga a pensão", "A mãe do meu filho não paga a pensão dos filhos"],
     "Quanto é o salário mínimo no Luxemburgo?": ["Quanto é o salário mínimo"],
     "Posso ter dupla nacionalidade?": ["Posso ter duas nacionalidades"],
     "O que acontece se a minha empresa falir?": ["A empresa faliu, falência"],
@@ -520,6 +526,7 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche", "quanto custa a creche"]
   },
   de: {
+    "Zahlen meine Kinder Steuern auf mein Erbe?": ["Erbschaftssteuer", "Erbschaftssteuer zahlen"],
     "Ich lebe seit fünf Jahren hier: Wie bekomme ich den langfristigen Aufenthalt?": ["unbefristeter Aufenthalt nach 5 Jahren", "Daueraufenthalt"],
     "Mein Partner kommt nicht aus der EU und wir sind nicht verheiratet: Kann er kommen?": ["meine Freundin kommt aus Brasilien"],
     "Wie lade ich einen Angehörigen ein, der ein Visum braucht?": ["Mutter aus Serbien einladen", "Einladung für Visum"],
@@ -752,7 +759,7 @@ module.exports = {
     "Ich möchte kündigen. Welche Frist gilt?": ["Ich will meinen Job kündigen", "Ich will kündigen"],
     "Wie schnell muss ich mich bei der Gemeinde anmelden?": ["Wo melde ich mich in der Gemeinde an"],
     "Wie sucht man in Luxemburg eine Wohnung?": ["wie finde ich eine Wohnung", "Wohnung zur Miete gesucht", "Ich suche eine Wohnung"],
-    "Ich kann meine Rechnungen nicht mehr zahlen. Wer hilft mir?": ["Ich habe Schulden"],
+    "Ich kann meine Rechnungen nicht mehr zahlen. Wer hilft mir?": ["ich kann meine Rechnungen nicht bezahlen", "Ich habe Schulden"],
     "Wie viel Eigenkapital brauche ich, um eine Wohnung zu kaufen?": ["Ich will ein Haus kaufen"],
     "Muss ich Gewinne mit Krypto oder an der Börse versteuern?": ["Steuer auf Bitcoin und Aktien"],
     "Mir geht es nicht gut. Mit wem kann ich jetzt reden?": ["ich will sterben", "ich will mich umbringen", "Selbstmordgedanken", "ich kann nicht mehr", "Ich bin depressiv und brauche Hilfe", "Ich will nicht mehr leben", "Ich denke an Selbstmord Suizid", "Ich bin depressiv und brauche jemanden zum Reden"],
@@ -773,7 +780,7 @@ module.exports = {
     "Ich kann mich bei MyGuichet nicht anmelden. Wen rufe ich an?": ["mein luxtrust funktioniert nicht"],
     "Der Fluglärm stört mich. Was kann ich tun?": ["die flugzeuge sind nachts zu laut", "Lärm der Flugzeuge"],
     "Was ist das REVIS und wer hat Anspruch darauf?": ["wer bekommt das revis", "Grundeinkommen Sozialhilfe"],
-    "Darf ich als Ausländer in Luxemburg wählen?": ["Darf ich als Deutscher hier wählen"],
+    "Darf ich als Ausländer in Luxemburg wählen?": ["wählen bei Kommunalwahlen", "Darf ich als Deutscher hier wählen"],
     "Wo kann ich mein Elektroauto in der Stadt laden?": ["wo kann ich mein auto laden", "Ladestation Elektroauto"],
     "Wem melde ich ein Loch in der Straße oder eine kaputte Straßenlampe?": ["Schlagloch in der Straße"],
     "Wohin mit alten Medikamenten?": ["abgelaufene Medikamente entsorgen"],
@@ -792,6 +799,12 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["Kita Kosten", "was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Sono straniero: posso votare in Lussemburgo?": ["votare alle comunali"],
+    "I miei figli pagheranno una tassa sulla mia eredità?": ["tassa di successione"],
+    "Serve un permesso per pescare?": ["licenza di pesca"],
+    "Come ottenere un certificato penale?": ["casellario giudiziale"],
+    "Non riesco a pagare le tasse tutte insieme, che fare?": ["devo pagare le tasse ma non posso"],
+    "Come ottengo una copia del mio atto di nascita?": ["mi serve il certificato di nascita", "estratto di nascita"],
     "Sono qui da cinque anni: come ottengo il permesso di lungo periodo?": ["soggiorno permanente dopo 5 anni"],
     "Il mio partner non è europeo e non siamo sposati: può venire?": ["la mia ragazza è brasiliana"],
     "Come invito un parente che ha bisogno del visto?": ["invitare mia madre dall'Albania", "lettera di invito per il visto"],
@@ -992,7 +1005,7 @@ module.exports = {
     "Il mio affitto è troppo caro secondo la legge?": ["Il mio affitto è troppo alto"],
     "Che cosa posso detrarre dalle tasse?": ["Che cosa posso scaricare dalle tasse"],
     "Il proprietario può vietare gli animali?": ["Posso tenere un cane o un gatto in appartamento"],
-    "L'altro genitore non paga il mantenimento, che cosa faccio?": ["assegno di mantenimento non pagato", "Il padre di mio figlio non paga il mantenimento"],
+    "L'altro genitore non paga il mantenimento, che cosa faccio?": ["il mio ex non paga gli alimenti", "assegno di mantenimento non pagato", "Il padre di mio figlio non paga il mantenimento"],
     "Come sposarsi in Lussemburgo?": ["Vorrei sposarmi"],
     "Quanto è il salario minimo in Lussemburgo?": ["Quanto è il salario minimo"],
     "Ho mal di denti di notte o nel fine settimana, chi chiamo?": ["Ho mal di denti"],
@@ -1045,6 +1058,10 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido", "quanto costa l'asilo nido"]
   },
   es: {
+    "¿Hace falta un permiso para pescar?": ["licencia de pesca"],
+    "Soy extranjero: ¿puedo votar en Luxemburgo?": ["votar en las municipales"],
+    "No puedo pagar los impuestos de una vez, ¿qué hago?": ["tengo una deuda de impuestos"],
+    "¿Cómo consigo una copia de mi partida de nacimiento?": ["necesito mi partida de nacimiento", "certificado de nacimiento"],
     "Mi empresa no me da el certificado de trabajo, ¿qué hago?": ["no me dan la nómina"],
     "¿Cuánto voy a cobrar de jubilación?": ["cuánto será mi pensión"],
     "Estoy embarazada y tengo un contrato temporal, ¿qué pasa?": ["embarazada y todavía en prueba"],
@@ -1238,7 +1255,7 @@ module.exports = {
     "Crío solo a mis hijos, ¿qué ayudas tengo?": ["Soy madre soltera"],
     "¿Qué puedo deducir de los impuestos?": ["Qué gastos puedo desgravar"],
     "¿Puede el propietario prohibir animales?": ["puedo tener un perro en el piso", "Puedo tener un perro o un gato en el piso"],
-    "El otro progenitor no paga la pensión de alimentos, ¿qué hago?": ["El padre de mi hijo no paga la pensión", "La madre de mis hijos no paga la pensión"],
+    "El otro progenitor no paga la pensión de alimentos, ¿qué hago?": ["mi ex no paga la pensión", "El padre de mi hijo no paga la pensión", "La madre de mis hijos no paga la pensión"],
     "¿Cómo casarse en Luxemburgo?": ["Quiero casarme"],
     "¿Cuánto es el salario mínimo en Luxemburgo?": ["Cuánto es el salario mínimo"],
     "¿Puedo pedir pasar a tiempo parcial?": ["quiero trabajar a tiempo parcial", "Quiero trabajar media jornada"],
