@@ -90,6 +90,7 @@
    },
    "organismes": [
     "ccss",
+    "guichet",
     "cns"
    ]
   },
@@ -114,7 +115,8 @@
    },
    "organismes": [
     "cns",
-    "guichet"
+    "guichet",
+    "commune"
    ]
   },
   {
@@ -724,6 +726,7 @@
     "es": "https://lux-guide.github.io/es/guarderia.html"
    },
    "organismes": [
+    "guichet",
     "cae"
    ]
   },
@@ -1074,7 +1077,8 @@
     "es": "https://lux-guide.github.io/es/violencia-ayuda.html"
    },
    "organismes": [
-    "police"
+    "police",
+    "itm"
    ]
   },
   {
@@ -1311,7 +1315,8 @@
    },
    "organismes": [
     "commune",
-    "adem"
+    "adem",
+    "police"
    ]
   },
   {

@@ -141,8 +141,8 @@ function questionsPage(faq, id_) {
   var plie = faq.length > REPLI && id_ !== "violences";
   return faq.map(function (q) {
     var id = ' id="' + ancre(q[0]) + '"', titre = esc(q[0]);
-    return plie ? '<details class="fp-q"><summary><h3>' + titre + "</h3></summary><p" + id + ">" + esc(q[1]) + "</p></details>\n"
-      : "<h3" + id + ">" + titre + "</h3>\n<p>" + esc(q[1]) + "</p>\n";
+    return plie ? '<details class="fp-q"><summary><h3>' + titre + "</h3></summary><p" + id + ">" + appels(q[1]) + "</p></details>\n"
+      : "<h3" + id + ">" + titre + "</h3>\n<p>" + appels(q[1]) + "</p>\n";
   }).join("");
 }
 // En haut d'une fiche qui a beaucoup de questions, dire qu'elles existent : sur téléphone, elles
@@ -190,7 +190,7 @@ function tete(o) {
     '<link rel="preload" href="../assets/polices/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>\n' +
     '<link rel="preload" href="../assets/polices/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>\n' +
     '<link rel="stylesheet" href="../' + v("app/styles.css") + '">\n<link rel="stylesheet" href="../' + v("app/entete.css") + '">\n' +
-    '<link rel="stylesheet" href="../fiches/page.css?v=14">\n' + (o.tableau ? '<link rel="stylesheet" href="../app/tableau.css?v=2">\n<script src="../app/tableau.js?v=1" defer></script>\n' : "") + (o.css ? '<link rel="stylesheet" href="' + o.css + '">\n' : "") +
+    '<link rel="stylesheet" href="../fiches/page.css?v=15">\n' + (o.tableau ? '<link rel="stylesheet" href="../app/tableau.css?v=2">\n<script src="../app/tableau.js?v=1" defer></script>\n' : "") + (o.css ? '<link rel="stylesheet" href="' + o.css + '">\n' : "") +
     '<script type="application/ld+json">' + JSON.stringify(o.ld).replace(/</g, "\\u003c") + "</script>\n" +
     '<script src="../' + v("app/mesure.js") + '" defer' + sujetDe(o) + '></script>\n</head>\n<body>\n\n' +
     (o.la ? enteteTrad(o.la, o.langues) : '<header class="top" id="entete" data-racine="../"></header>\n<script src="../' + v("app/entete.js") + '"></script>\n\n');
@@ -210,7 +210,15 @@ function table(t) {
     t.lignes.map(function (l) { return rang(l, "td"); }).join("\n") + "\n</tbody></table></div>\n";
 }
 
-function appels(p) { return esc(p).replace(/\b113\b/g, '<a href="tel:113">113</a>').replace(/20 60 10 60/g, '<a href="tel:+35220601060">20 60 10 60</a>'); }
+// Un numéro de téléphone se touche du doigt : en urgence, personne ne recopie un numéro. On n'écrit
+// que dans le texte, jamais dans une balise, et un montant comme « 112 euros » n'est pas un numéro.
+var TEL = /(?<![\d+.,\/-]|\d[ \u00a0])(11[23]|116[ \u00a0](?:111|000)|8002[ \u00a0]\d\d[ \u00a0]?\d\d|247[- \u00a0]\d{5}|6[0-9]1[ \u00a0]\d{3}[ \u00a0]\d{3}|\d\d(?:[ \u00a0]\d\d){2,3}(?:[ \u00a0]\d(?![ \u00a0]?\d))?)(?![\d]|[ \u00a0.,\/-]\d|[ \u00a0]?(?:€|%|m²|km|euros?|communes?|habitants?|questions?|jours?|days|Tage))/g;
+function tels(h) {
+  return h.split(/(<a [^>]*>.*?<\/a>|<[^>]+>)/).map(function (m, i) {
+    return i % 2 ? m : m.replace(TEL, function (n) { var c = n.replace(/\D/g, ""); return '<a href="tel:' + (c.length === 3 || /^116/.test(c) ? c : "+352" + c) + '">' + n.replace(/ /g, "\u00a0") + "</a>"; });
+  }).join("");
+}
+function appels(p) { return tels(esc(p)); }
 // Le texte d'une fiche, avec ses schémas (_outils/schemas.js) sous le sous-titre qu'ils expliquent.
 var LISIBLE = require("./lisible.js");
 function corpsFiche(id, l, corps, rendu) {
@@ -272,7 +280,7 @@ function fiche(f) {
   h.push(raccourcis(qs.length, "Questions fréquentes", "À retenir", "Sources officielles"));
   // Sur la fiche des violences, un numéro d'urgence s'appelle d'un doigt (même règle dans app/ui.js).
   var clair = LISIBLE.lisible(f.id, "fr", function (id) { var x = KB.fiches.filter(function (y) { return y.id === id; })[0]; return x && page(x); });
-  function para(p) { return f.id === "violences" ? appels(p) : clair(esc(p)); }
+  function para(p) { return f.id === "violences" ? appels(p) : tels(clair(esc(p))); }
   h.push(corpsFiche(f.id, "fr", f.corps || [], function (p) { return "<p>" + para(p) + "</p>\n"; }));
   (f.tableaux || []).forEach(function (t) { h.push(table(t)); });
   h.push(autour(f.id, "fr"));
@@ -679,7 +687,7 @@ function questionsTrad(l) {
   });
   var tete1 = [];
   require("./forums.js").THEMES.forEach(function (th) { var q = th.questions.concat(th.plus || []).filter(function (q) { return par[q] && tete1.indexOf(q) < 0; })[0]; if (q) tete1.push(q); });
-  function une(k) { var x = par[k]; return '<details class="qu-plus" id="' + ancre(x.q) + '"><summary>' + esc(x.q) + "</summary><p>" + (x.id === "violences" ? appels(x.a) : esc(x.a)) + '</p><p class="qu-suite"><a href="' + T[x.id].fichier + '.html">' + X.guide + ": " + esc(T[x.id].titre) + "</a></p></details>"; }
+  function une(k) { var x = par[k]; return '<details class="qu-plus" id="' + ancre(x.q) + '"><summary>' + esc(x.q) + "</summary><p>" + appels(x.a) + '</p><p class="qu-suite"><a href="' + T[x.id].fichier + '.html">' + X.guide + ": " + esc(T[x.id].titre) + "</a></p></details>"; }
   h.push(debutOutil(l, X.h1, "../questions/") + '<p class="lead">' + X.chapo(n) + "</p>\n" + boiteDemande(l) +
     '<nav class="fp-themes" aria-label="' + X.court + '">' + themes.map(function (th, i) { return '<a href="#t' + (i + 1) + '">' + esc(th) + "</a>"; }).join("") + "</nav>\n" +
     '<div class="qu-page">\n<section><h2>' + X.top + '</h2>\n<p class="hint">' + X.topChapo + "</p>\n" + tete1.map(une).join("\n") + "</section>\n");
@@ -710,7 +718,7 @@ function ficheTrad(l, id) {
   h.push('<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="' + L.fil + '"><a href="./">' + L.toutes + '</a> <span aria-hidden="true">/</span> <span>' + esc(t.theme) + '</span></nav>\n');
   h.push("<h1>" + esc(t.titre) + '</h1>\n<div class="detail-corps">\n<article class="detail-texte">\n<p class="chapo">' + esc(t.resume) + "</p>\n" + raccourcis(faq.length, L.questions[1], L.cle, L.sources));
   var clair = LISIBLE.lisible(id, l, function (x) { return T[x] && T[x].fichier + ".html"; });
-  h.push(corpsFiche(id, l, t.corps, function (p) { return p.l ? "<ul>" + p.l.map(function (x) { return "<li>" + clair(esc(x)) + "</li>"; }).join("\n") + "</ul>\n" : "<p>" + (id === "violences" ? appels(p) : clair(esc(p))) + "</p>\n"; }));
+  h.push(corpsFiche(id, l, t.corps, function (p) { return p.l ? "<ul>" + p.l.map(function (x) { return "<li>" + tels(clair(esc(x))) + "</li>"; }).join("\n") + "</ul>\n" : "<p>" + (id === "violences" ? appels(p) : tels(clair(esc(p)))) + "</p>\n"; }));
   // Les tableaux d'une fiche : mêmes chiffres que le français, sinon la page ne s'écrit pas.
   if ((t.tableaux || []).length !== (f.tableaux || []).length) throw new Error("Traduction incomplète, tableaux : " + ou);
   (t.tableaux || []).forEach(function (x, i) {
@@ -1312,7 +1320,7 @@ function pageQuestions() {
   function nb(x) { return String(x).replace(/\B(?=(\d{3})+$)/g, "\u202f"); }
   h.push('<main id="contenu" class="fp">\n<nav class="fp-fil" aria-label="Fil d\'Ariane"><a href="../">Accueil</a> <span aria-hidden="true">/</span> Questions</nav>\n<h1>' + titre + '</h1>\n' +
     '<p class="chapo">' + n + " questions que l'on se pose avant de venir, ou une fois sur place. Chaque réponse tient en quelques lignes et mène à la fiche, avec ses sources officielles.</p>\n" +
-    '<p><a class="btn" href="../#faq">Poser une autre question</a></p>\n<div class="detail-corps">\n<div class="detail-texte qu-page">\n');
+    '<p><a class="btn" href="../#faq">Chercher une autre question</a></p>\n<div class="detail-corps">\n<div class="detail-texte qu-page">\n');
   h.push('<section id="chiffres"><h2>Ce que les gens demandent le plus</h2>\n<p>Sur les forums Luxembourg d\'Expat.com, près d\'un sujet sur deux parle de travail, de visa ou de métiers de la santé.</p>\n' +
     '<table class="st st-q"><caption><span class="st-cle st-cle-b"></span>Nombre de sujets sur ce thème, parmi ' + total + ' sujets classés</caption><thead><tr><th scope="col">Thème</th><th scope="col" class="st-v">Sujets, part du total</th><th scope="col" class="st-n">Vues</th></tr></thead><tbody>\n' +
     Q.THEMES.map(function (t) {
@@ -1328,13 +1336,13 @@ function pageQuestions() {
       if (!x) throw new Error("Question absente de app/kb.js : " + q);
       var f = KB.fiches.filter(function (y) { return y.id === x.fiche; })[0], s = f.sources.filter(function (y) { return y.u; }).length;
       // La première de chaque thème reste ouverte : elle montre à quoi ressemble une réponse.
-      h.push('<details class="qu-plus"' + (q === t.questions[0] ? " open" : "") + "><summary><h3>" + esc(q) + '</h3></summary><p id="' + ancre(q) + '">' + esc(x.a) + '</p><p class="qu-suite"><a href="../fiches/' + page(f) + '">' + esc(f.titre) + "</a>, avec " + (s > 1 ? "ses " + s + " sources officielles" : "sa source officielle") + "</p></details>\n");
+      h.push('<details class="qu-plus"' + (q === t.questions[0] ? " open" : "") + "><summary><h3>" + esc(q) + '</h3></summary><p id="' + ancre(q) + '">' + appels(x.a) + '</p><p class="qu-suite"><a href="../fiches/' + page(f) + '">' + esc(f.titre) + "</a>, avec " + (s > 1 ? "ses " + s + " sources officielles" : "sa source officielle") + "</p></details>\n");
     });
     if (t.plus) h.push(t.plus.map(function (q) {
       var x = KB.faq.filter(function (y) { return y.q === q; })[0];
       if (!x) throw new Error("Question absente de app/kb.js : " + q);
       var f = KB.fiches.filter(function (y) { return y.id === x.fiche; })[0];
-      return '<details class="qu-plus"><summary><h3>' + esc(q) + '</h3></summary><p id="' + ancre(q) + '">' + esc(x.a) + '</p><p class="qu-suite"><a href="../fiches/' + page(f) + '">' + esc(f.titre) + "</a>, avec ses sources officielles</p></details>\n";
+      return '<details class="qu-plus"><summary><h3>' + esc(q) + '</h3></summary><p id="' + ancre(q) + '">' + appels(x.a) + '</p><p class="qu-suite"><a href="../fiches/' + page(f) + '">' + esc(f.titre) + "</a>, avec ses sources officielles</p></details>\n";
     }).join(""));
     if (t.documents) h.push('<div class="qu-docs"><h3>Documents et outils utiles</h3>\n<ul>' + t.documents.map(function (d) { return '<li><a href="' + esc(d[1]) + '" rel="noopener">' + esc(d[0]) + "</a><span>" + esc(d[2]) + "</span></li>"; }).join("\n") + "</ul></div>\n");
     h.push('<p class="hint">Sur le forum : ' + t.exemples.map(function (e) { return '<a href="' + esc(e[1]) + '" rel="noopener">' + esc(e[0]) + "</a>"; }).join(", ") + ".</p></section>\n");
@@ -1393,7 +1401,7 @@ function pageTravail() {
     "<p><b>Le vrai filtre, ce sont les langues.</b> Fonctionnaires et employés de l'État doivent connaître le luxembourgeois, le français et l'allemand. Depuis le 15 septembre 2026, il faut un niveau B2 dans l'une, au choix, et B1 dans les deux autres. Un diplôme obtenu en français ou en allemand, ou un certificat de langue, dispense de l'épreuve. Pour un poste de salarié de l'État, chaque offre fixe ses propres langues.</p>\n" +
     "<h3>Comment cela se passe</h3>\n<ol class=\"tr-portes\"><li><b>Choisir une offre</b> sur GovJobs, puis postuler sur MyGuichet.</li><li><b>Passer l'épreuve d'aptitude générale</b>, en français ou en allemand : logique, organisation, mises en situation. Il y a des créneaux tous les jours ouvrables. Il faut une moyenne de 5 sur 9, et la réussite vaut un an. Après deux échecs, il faut attendre douze mois.</li><li><b>Passer l'épreuve du service</b> qui recrute : test, entretien ou cas pratique.</li><li><b>Prouver ses langues</b>, seulement si vous êtes retenu.</li></ol>\n<p>L'épreuve d'aptitude est obligatoire pour devenir fonctionnaire. Sans elle, on peut parfois être pris comme employé de l'État, sous contrat. " + lien("https://govjobs.public.lu/fr/postuler/postes-ouverts.html", "Voir les postes de l'État") + "</p></section>\n");
   h.push("<section id=\"diplome\"><h2>Selon votre diplôme</h2>\n<div class=\"table-wrap\"><table><thead><tr><th>Vous avez</th><th>État luxembourgeois</th><th>Institutions européennes</th></tr></thead><tbody>\n" + T.DIPLOMES.map(function (d) { return "<tr><td><b>" + esc(d[0]) + "</b></td><td>" + esc(d[1]) + "</td><td>" + esc(d[2]) + "</td></tr>"; }).join("\n") + "\n</tbody></table></div>\n<p>Dans le privé, aucune règle générale : l'annonce fixe le diplôme. Quelques métiers exigent une autorisation, comme la <a href=\"../fiches/metiers-sante.html\">santé</a>. Un diplôme étranger se fait d'abord <a href=\"../fiches/emploi.html\">reconnaître</a>.</p></section>\n");
-  h.push("<section id=\"questions\"><h2>Les questions qui reviennent</h2>\n" + T.QUESTIONS.map(function (q) { var x = KB.faq.filter(function (y) { return y.q === q; })[0]; if (!x) throw new Error("Question absente de app/kb.js : " + q); return '<details class="fp-q"><summary><h3>' + esc(q) + '</h3></summary><p id="' + ancre(q) + '">' + esc(x.a) + "</p></details>\n"; }).join("") + "</section>\n");
+  h.push("<section id=\"questions\"><h2>Les questions qui reviennent</h2>\n" + T.QUESTIONS.map(function (q) { var x = KB.faq.filter(function (y) { return y.q === q; })[0]; if (!x) throw new Error("Question absente de app/kb.js : " + q); return '<details class="fp-q"><summary><h3>' + esc(q) + '</h3></summary><p id="' + ancre(q) + '">' + appels(x.a) + "</p></details>\n"; }).join("") + "</section>\n");
   h.push('</div>\n<aside class="detail-cote">\n<div class="bloc cle"><h2>Sur cette page</h2><a href="#metier">Votre métier est-il recherché</a><a href="#secteurs">Les secteurs</a><a href="#offres">Où trouver les offres</a><a href="#europe">Travailler pour l\'Europe</a><a href="#concours">Les concours de 2027</a><a href="#etat">Travailler pour l\'État</a><a href="#diplome">Selon votre diplôme</a></div>\n<div class="bloc"><h2>Avant de signer</h2><a href="../salaire-net/">Le salaire net</a><a href="../fiches/contrat-travail.html">Le contrat de travail</a><a href="../lois/conventions.html">Les conventions collectives</a><a href="../fiches/titre-sejour.html">Venir d\'un pays hors de l\'Union</a><a href="../frontaliers/">Habiter de l\'autre côté</a></div>\n<div class="bloc"><h2>Sources officielles</h2>' + T.SOURCES.map(function (s) { return lien(s[1], s[0]); }).join("\n") + '<p class="hint">Pages lues le 28 décembre 2026.</p></div>\n</aside>\n</div>\n</main>\n' + PASSE + '\n<script src="../app/travail.js?v=1" defer></script>\n');
   var corps = h.join("");
   return { fichier: "travail/index.html", corps: corps, rendre: function (date) {

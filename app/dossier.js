@@ -391,7 +391,8 @@
       ligne(dl, ch.question, window.CHAT.afficher ? window.CHAT.afficher(court(v, 60)) : court(v, 60));
     });
     var nh = objet(c) && Array.isArray(c.historique) ? c.historique.length : 0;
-    var outil = ["#assistant", n ? "Revoir mes réponses" : "Répondre aux questions"];
+    // Sans réponse gardée, rien n'envoie vers le chatbot tant qu'il est caché de la barre.
+    var outil = n || document.querySelector(".tab-assistant") ? ["#assistant", n ? "Revoir mes réponses" : "Répondre aux questions"] : null;
     if (!n && !nh) {
       return carte("profil", "Mon profil",
         [p("Vos réponses aux questions sur votre situation : seul ou en famille, statut, location ou achat, véhicule, où vous en êtes, pays de départ. Le parcours et les fiches se filtrent d'après elles.")], outil, true);
