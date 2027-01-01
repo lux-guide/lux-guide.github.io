@@ -1547,8 +1547,9 @@ function insecables(f, s) {
   var francais = LANGUES.indexOf(f.split("/")[0]) < 0;
   return s.split(/(<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<textarea[\s\S]*?<\/textarea>|<pre[\s\S]*?<\/pre>|<title>[\s\S]*?<\/title>|<[^>]+>)/).map(function (x) {
     if (x[0] === "<") return x;
-    // « 25 % » ne se coupe pas en fin de ligne, dans aucune langue.
+    // « 25 % » et « 2 884 » ne se coupent pas en fin de ligne, dans aucune langue.
     x = x.replace(/(\d) (?=[%€])/g, "$1\u00a0");
+    x = x.replace(/(?<!\d)(\d{1,3}) (?=\d{3}(?!\d))/g, "$1\u00a0");
     return francais ? x.replace(/« /g, "«\u00a0").replace(/ (?=[:;?!»])/g, "\u00a0") : x;
   }).join("");
 }

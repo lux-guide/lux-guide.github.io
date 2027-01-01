@@ -784,7 +784,7 @@ window.KB = {
         "Le simulateur de salaire net de ce site connaît les deux années. Vous pouvez y comparer 2026 et 2027.",
         { h: "Le complément de vie chère, à demander" },
         "C'est la nouveauté qui demande une démarche. Le complément de vie chère a remplacé l'allocation de vie chère et la prime énergie. Il s'adresse aux ménages à revenu modeste qui vivent au Luxembourg depuis au moins trois mois sans interruption. Le formulaire se télécharge sur Guichet.lu. Tous les adultes du ménage le signent, et il s'envoie par la poste au Fonds national de solidarité, B.P. 2411, L-1024 Luxembourg, avec un relevé d'identité bancaire. Vous aviez l'aide de 2026 ? Le Fonds envoie un formulaire déjà rempli : vérifiez, signez, renvoyez. Les bénéficiaires du Revis n'ont rien à demander. L'argent arrive en janvier, avril, juillet et octobre. Un dossier accepté plus tard donne quand même la somme de l'année, avec un premier versement plus gros. Vous êtes locataire ? La même demande peut servir pour la subvention de loyer : dites-le au Fonds, et joignez le bail et les preuves de paiement du loyer.",
-        "Le montant est entier jusqu'à une limite de revenu brut du ménage, puis il diminue, et il s'arrête à 1,4 fois cette limite. Le revenu retenu est la moyenne des deux mois les plus bas parmi les trois mois qui précèdent la demande. Les allocations familiales n'y entrent pas. La limite est de 2 884,44 euros par mois pour une personne, 4 326,17 euros pour deux, 5 191,20 euros pour trois et 6 056,24 euros pour quatre. Au-dessus, vous recevez encore une partie de l'aide jusqu'à 4 038,22 euros pour une personne, 6 056,64 pour deux, 7 267,68 pour trois et 8 478,74 pour quatre.",
+        "Le montant est entier jusqu'à une limite de revenu brut du ménage, puis il diminue, et il s'arrête à 1,4 fois cette limite. Le revenu retenu est la moyenne des deux mois les plus bas parmi les trois mois qui précèdent la demande. Les allocations familiales n'y entrent pas. Pour une personne seule, la limite est de 2 884,44 euros par mois. Le tableau en bas de page donne les autres.",
         "Le Revis a augmenté aussi, d'environ 3,8 %, comme le salaire minimum. C'est ce que montrent les montants de la loi applicables au 1er janvier 2027.",
         { h: "Pour les familles" },
         "Les allocations familiales ont augmenté pour tous les enfants, sans démarche si vous les recevez déjà. Le minimum et le maximum de l'indemnité de congé parental suivent le salaire social minimum, et la caisse adapte les dossiers en cours.",
@@ -819,6 +819,17 @@ window.KB = {
           ["Épargne-logement déductible, par an et par personne", "1 344 € de 18 à 40 ans, 672 € ensuite", "1 344 € à tout âge"],
           ["Subvention de l'électricité, sous 25 000 kWh par an", "4 centimes par kWh, d'août à décembre", "4 centimes par kWh, toute l'année"],
           ["Compensation sur le gaz des ménages", "15 centimes par m³, d'août à décembre", "15 centimes par m³, toute l'année"]
+        ]
+      }, {
+        titre: "Complément de vie chère : le revenu brut du ménage à ne pas dépasser, par mois",
+        colonnes: ["Ménage", "Aide entière jusqu'à", "Aide réduite jusqu'à"],
+        lignes: [
+          ["1 personne", "2 884,44 €", "4 038,22 €"],
+          ["2 personnes", "4 326,17 €", "6 056,64 €"],
+          ["3 personnes", "5 191,20 €", "7 267,68 €"],
+          ["4 personnes", "6 056,24 €", "8 478,74 €"],
+          ["5 personnes", "6 921,27 €", "9 689,78 €"],
+          ["6 personnes", "7 786,31 €", "10 900,83 €"]
         ]
       }, {
         titre: "Complément de vie chère, montants entiers par an",

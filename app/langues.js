@@ -196,7 +196,7 @@
   // Les règles de l'impôt pèsent 33 ko : elles ne se chargent que pour cette question.
   // _outils/pages.js vérifie que ces deux versions sont celles de l'accueil.
   function calcul(racine) {
-    return w.SIM ? Promise.resolve() : script(racine + "app/bareme.js?v=40").then(function () { return script(racine + "app/simulateur.js?v=42"); });
+    return w.SIM ? Promise.resolve() : script(racine + "app/bareme.js?v=40").then(function () { return script(racine + "app/simulateur.js?v=43"); });
   }
   // La même forme que chercher(), ou null.
   function salaire(l, I, q, racine) {
