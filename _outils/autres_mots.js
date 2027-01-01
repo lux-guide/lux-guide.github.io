@@ -5,6 +5,7 @@
 "use strict";
 module.exports = {
   en: {
+    "My boss fired me by text message or verbally, is it valid?": ["fired by text", "fired by WhatsApp"],
     "Am I covered if I fall ill on holiday abroad?": ["I got sick on holiday in Spain", "European health card", "skiing accident abroad who pays"],
     "I am moving, how do I have my mail forwarded?": ["forward my post", "forward my mail"],
     "How much does it cost to send a letter or a parcel?": ["send parcel to Poland", "send a registered letter", "how much is a stamp", "how much is a stamp in Luxembourg", "price of a stamp"],
@@ -242,6 +243,7 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "O meu patrão despediu-me por SMS ou de viva voz, é válido?": ["despedido por WhatsApp"],
     "Estou coberto se ficar doente em férias no meu país?": ["cartão europeu de saúde", "fiquei doente de férias em Portugal quem paga"],
     "Quanto custa enviar uma carta ou uma encomenda?": ["quanto custa um selo"],
     "O meu filho está doente. Posso ficar em casa?": ["o meu filho está doente posso faltar ao trabalho"],
@@ -453,6 +455,7 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche", "quanto custa a creche"]
   },
   de: {
+    "Mein Chef hat mir per SMS oder mündlich gekündigt: Gilt das?": ["Kündigung per WhatsApp gültig", "mündliche Kündigung"],
     "Bin ich versichert, wenn ich im Urlaub im Ausland krank werde?": ["europäische Krankenversicherungskarte"],
     "Ich habe den Briefträger verpasst: Wie lange hebt die Post meinen Brief oder mein Paket auf?": ["Einschreiben nicht abgeholt", "Paket verpasst"],
     "Was kostet es, einen Brief oder ein Paket zu verschicken?": ["was kostet eine Briefmarke"],
@@ -687,6 +690,7 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["Kita Kosten", "was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Il capo mi ha licenziato con un SMS o a voce, è valido?": ["licenziato con un messaggio", "licenziato su WhatsApp"],
     "Sono coperto se mi ammalo in vacanza in Italia?": ["tessera sanitaria europea", "malato in vacanza all'estero chi paga"],
     "Non ero in casa quando è passato il postino, per quanto tempo tengono la mia lettera o il pacco?": ["raccomandata non ritirata"],
     "Quanto costa spedire una lettera o un pacco?": ["quanto costa un francobollo"],
@@ -902,6 +906,7 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido", "quanto costa l'asilo nido"]
   },
   es: {
+    "Mi jefe me ha despedido por SMS o de palabra, ¿es válido?": ["me han despedido por WhatsApp", "despido verbal"],
     "¿Estoy cubierto si me pongo enfermo de vacaciones en mi país?": ["tarjeta sanitaria europea"],
     "Me mudo, ¿cómo hago para recibir el correo en la nueva dirección?": ["reenviar el correo"],
     "No estaba en casa cuando pasó el cartero, ¿cuánto tiempo guardan mi carta o mi paquete?": ["carta certificada no recogida"],

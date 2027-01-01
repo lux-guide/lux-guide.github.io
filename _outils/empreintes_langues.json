@@ -219,7 +219,8 @@
    "Mon patron peut-il me filmer ou me surveiller au travail ?": "9262e12cbc13",
    "Comment aller au tribunal contre mon employeur ?": "e12cb9bfd8e7",
    "Je suis convoqué à un entretien préalable, que faire ?": "c6cc00ad5cda",
-   "Puis-je refuser de travailler le dimanche ?": "60ae2cd82f59"
+   "Puis-je refuser de travailler le dimanche ?": "60ae2cd82f59",
+   "Mon patron m'a licencié par SMS ou à l'oral, est-ce valable ?": "715030e41bff"
   },
   "titre_sejour": {
    "corps": "a9d4ecab39a8",
@@ -807,7 +808,8 @@
    "corps": "c7141f6ebbd6",
    "Qui peut prétendre à un logement à coût modéré ?": "0bbd5e1837a4",
    "Comment demander un logement social ou abordable à louer ?": "6ce72cb4b181",
-   "Quel est le loyer d'un logement social ?": "33a521782c05"
+   "Quel est le loyer d'un logement social ?": "33a521782c05",
+   "Je suis frontalier, puis-je demander un logement abordable au Luxembourg ?": "9f870627808a"
   },
   "conseil_fiscal": {
    "corps": "7d332d4e699c",
@@ -1105,7 +1107,8 @@
    "Mon patron peut-il me filmer ou me surveiller au travail ?": "9262e12cbc13",
    "Comment aller au tribunal contre mon employeur ?": "e12cb9bfd8e7",
    "Je suis convoqué à un entretien préalable, que faire ?": "c6cc00ad5cda",
-   "Puis-je refuser de travailler le dimanche ?": "60ae2cd82f59"
+   "Puis-je refuser de travailler le dimanche ?": "60ae2cd82f59",
+   "Mon patron m'a licencié par SMS ou à l'oral, est-ce valable ?": "715030e41bff"
   },
   "maladie": {
    "corps": "d1f9901755e6",
@@ -1674,7 +1677,8 @@
    "corps": "c7141f6ebbd6",
    "Qui peut prétendre à un logement à coût modéré ?": "0bbd5e1837a4",
    "Comment demander un logement social ou abordable à louer ?": "6ce72cb4b181",
-   "Quel est le loyer d'un logement social ?": "33a521782c05"
+   "Quel est le loyer d'un logement social ?": "33a521782c05",
+   "Je suis frontalier, puis-je demander un logement abordable au Luxembourg ?": "9f870627808a"
   },
   "conseil_fiscal": {
    "corps": "7d332d4e699c",
@@ -1972,7 +1976,8 @@
    "Mon patron peut-il me filmer ou me surveiller au travail ?": "9262e12cbc13",
    "Comment aller au tribunal contre mon employeur ?": "e12cb9bfd8e7",
    "Je suis convoqué à un entretien préalable, que faire ?": "c6cc00ad5cda",
-   "Puis-je refuser de travailler le dimanche ?": "60ae2cd82f59"
+   "Puis-je refuser de travailler le dimanche ?": "60ae2cd82f59",
+   "Mon patron m'a licencié par SMS ou à l'oral, est-ce valable ?": "715030e41bff"
   },
   "maladie": {
    "corps": "d1f9901755e6",
@@ -2541,7 +2546,8 @@
    "corps": "c7141f6ebbd6",
    "Qui peut prétendre à un logement à coût modéré ?": "0bbd5e1837a4",
    "Comment demander un logement social ou abordable à louer ?": "6ce72cb4b181",
-   "Quel est le loyer d'un logement social ?": "33a521782c05"
+   "Quel est le loyer d'un logement social ?": "33a521782c05",
+   "Je suis frontalier, puis-je demander un logement abordable au Luxembourg ?": "9f870627808a"
   },
   "conseil_fiscal": {
    "corps": "7d332d4e699c",
@@ -3096,7 +3102,8 @@
    "Mon patron peut-il me filmer ou me surveiller au travail ?": "9262e12cbc13",
    "Comment aller au tribunal contre mon employeur ?": "e12cb9bfd8e7",
    "Je suis convoqué à un entretien préalable, que faire ?": "c6cc00ad5cda",
-   "Puis-je refuser de travailler le dimanche ?": "60ae2cd82f59"
+   "Puis-je refuser de travailler le dimanche ?": "60ae2cd82f59",
+   "Mon patron m'a licencié par SMS ou à l'oral, est-ce valable ?": "715030e41bff"
   },
   "probleme_logement": {
    "corps": "9cabe761e72c",
@@ -3427,7 +3434,8 @@
    "corps": "c7141f6ebbd6",
    "Qui peut prétendre à un logement à coût modéré ?": "0bbd5e1837a4",
    "Comment demander un logement social ou abordable à louer ?": "6ce72cb4b181",
-   "Quel est le loyer d'un logement social ?": "33a521782c05"
+   "Quel est le loyer d'un logement social ?": "33a521782c05",
+   "Je suis frontalier, puis-je demander un logement abordable au Luxembourg ?": "9f870627808a"
   },
   "conseil_fiscal": {
    "corps": "7d332d4e699c",

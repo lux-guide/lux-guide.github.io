@@ -8,6 +8,7 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "fired by text message": "probleme_travail", "affordable housing for cross-border workers": "logement_abordable",
     "forward my mail to my new address": "demenager", "how much is a stamp in Luxembourg": "administration", "I missed a parcel delivery": "administration", "skiing accident abroad who pays": "assurance_sante",
     "how do I find a pediatrician": "sante_pratique", "do I need snow tires": "assurance_auto", "how to open a small shop": "independant", "what happens if I lose my job": "chomage",
     "is a lottery win taxed": "declaration_impot", "tax on rent from my house in France": "declaration_impot",
@@ -129,6 +130,7 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "despedido por SMS": "probleme_travail",
     "enviar uma encomenda para Portugal": "administration", "reenviar o correio para a nova morada": "demenager",
     "o meu passaporte caducou": "papiers", "mudei de casa o que tenho de fazer": "demenager",
     "ganhei a lotaria, tenho de pagar imposto": "declaration_impot",
@@ -250,6 +252,7 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "Kündigung per WhatsApp gültig": "probleme_travail",
     "Post nachsenden beim Umzug": "demenager", "Paket verschicken Preis": "administration",
     "mein Reisepass ist abgelaufen": "papiers", "ich hatte einen Arbeitsunfall": "probleme_travail", "ich bin umgezogen was muss ich tun": "demenager", "mein Baby ist da was nun": "conge_parental", "mein Auto ist liegen geblieben": "assurance_auto", "Rente in Deutschland und Luxemburg": "pension",
     "Lottogewinn Steuern zahlen": "declaration_impot",
@@ -371,6 +374,7 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "licenziato con un messaggio": "probleme_travail",
     "quanto costa spedire un pacco": "administration",
     "il mio passaporto è scaduto": "papiers", "servono le gomme da neve": "assurance_auto", "come ottenere la cittadinanza": "nationalite", "quanto prendo di disoccupazione": "chomage", "mio figlio è malato posso stare a casa": "maladie", "affittare senza contratto di lavoro": "recherche_logement", "ho avuto un incidente sul lavoro": "probleme_travail",
     "vincita alla lotteria tasse": "declaration_impot",
@@ -491,6 +495,7 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "me han despedido por WhatsApp": "probleme_travail",
     "cuánto cuesta enviar un paquete": "administration",
     "mi pasaporte ha caducado": "papiers", "me he mudado qué tengo que hacer": "demenager", "alquilar sin contrato de trabajo": "recherche_logement", "dolor de muelas el domingo por la noche": "sante_pratique",
     "impuestos por ganar la lotería": "declaration_impot",
