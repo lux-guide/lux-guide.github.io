@@ -155,7 +155,8 @@
    "Puis-je démissionner sans faire mon préavis ?": "c9a6f27d4f70",
    "Comment savoir si mon employeur m'a déclaré ?": "433f73ab9bd3",
    "Mon employeur doit-il payer mes frais de télétravail ?": "bca43c3e3b71",
-   "Mon employeur peut-il refuser le télétravail ?": "be95a525540e"
+   "Mon employeur peut-il refuser le télétravail ?": "be95a525540e",
+   "Que vérifier avant de signer un contrat de travail ?": "45f5bfdbbbf2"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -251,7 +252,8 @@
    "Je suis frontalier et malade, à qui envoyer mon arrêt ?": "4e7a909fa9c8",
    "Mon arrêt maladie se termine et je ne vais pas mieux, que faire ?": "12b36fd25625",
    "Combien suis-je payé quand je suis en arrêt maladie ?": "438ff365d47f",
-   "Puis-je travailler ou faire du sport pendant un arrêt maladie ?": "b3ce44c5d1c9"
+   "Puis-je travailler ou faire du sport pendant un arrêt maladie ?": "b3ce44c5d1c9",
+   "Je suis malade et je ne peux pas aller travailler, que faire ?": "c5cc1c02f961"
   },
   "frontalier": {
    "corps": "be9038450d3c",
@@ -341,7 +343,8 @@
    "Le bus scolaire est-il gratuit ?": "3140c0d04100",
    "Combien coûte la première classe en train ?": "119c5da92be9",
    "Combien coûte le bus pour passer la frontière ?": "4e2da033c75e",
-   "Qui peut prendre la voie de covoiturage sur l'autoroute A3 ?": "300108cd4521"
+   "Qui peut prendre la voie de covoiturage sur l'autoroute A3 ?": "300108cd4521",
+   "Puis-je prendre mon vélo dans le train, le bus ou le tram ?": "94dff4bc1840"
   },
   "permis": {
    "corps": "3964c9b3c54c",
@@ -490,7 +493,9 @@
    "Je ne peux pas payer mes impôts d'un coup, que faire ?": "0f5e526f15c2",
    "Je vends mes affaires sur Vinted ou Facebook, dois-je payer un impôt ?": "362ba09090b7",
    "Les impôts me demandent des avances, pourquoi ?": "f608b3262a8c",
-   "Comment remplir et envoyer ma déclaration d'impôt ?": "ca71d2eba6ea"
+   "Comment remplir et envoyer ma déclaration d'impôt ?": "ca71d2eba6ea",
+   "Je loue mon logement de France à quelqu'un, où déclarer le loyer ?": "f61393a6e9ff",
+   "J'ai gagné au loto, dois-je payer un impôt ?": "3432a765d17c"
   },
   "deductions": {
    "corps": "9fb149ce3cf6",
@@ -1033,7 +1038,8 @@
    "Puis-je démissionner sans faire mon préavis ?": "c9a6f27d4f70",
    "Comment savoir si mon employeur m'a déclaré ?": "433f73ab9bd3",
    "Mon employeur doit-il payer mes frais de télétravail ?": "bca43c3e3b71",
-   "Mon employeur peut-il refuser le télétravail ?": "be95a525540e"
+   "Mon employeur peut-il refuser le télétravail ?": "be95a525540e",
+   "Que vérifier avant de signer un contrat de travail ?": "45f5bfdbbbf2"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -1110,7 +1116,8 @@
    "Je suis frontalier et malade, à qui envoyer mon arrêt ?": "4e7a909fa9c8",
    "Mon arrêt maladie se termine et je ne vais pas mieux, que faire ?": "12b36fd25625",
    "Combien suis-je payé quand je suis en arrêt maladie ?": "438ff365d47f",
-   "Puis-je travailler ou faire du sport pendant un arrêt maladie ?": "b3ce44c5d1c9"
+   "Puis-je travailler ou faire du sport pendant un arrêt maladie ?": "b3ce44c5d1c9",
+   "Je suis malade et je ne peux pas aller travailler, que faire ?": "c5cc1c02f961"
   },
   "frontalier": {
    "corps": "be9038450d3c",
@@ -1200,7 +1207,8 @@
    "Le bus scolaire est-il gratuit ?": "3140c0d04100",
    "Combien coûte la première classe en train ?": "119c5da92be9",
    "Combien coûte le bus pour passer la frontière ?": "4e2da033c75e",
-   "Qui peut prendre la voie de covoiturage sur l'autoroute A3 ?": "300108cd4521"
+   "Qui peut prendre la voie de covoiturage sur l'autoroute A3 ?": "300108cd4521",
+   "Puis-je prendre mon vélo dans le train, le bus ou le tram ?": "94dff4bc1840"
   },
   "permis": {
    "corps": "3964c9b3c54c",
@@ -1349,7 +1357,9 @@
    "Je ne peux pas payer mes impôts d'un coup, que faire ?": "0f5e526f15c2",
    "Je vends mes affaires sur Vinted ou Facebook, dois-je payer un impôt ?": "362ba09090b7",
    "Les impôts me demandent des avances, pourquoi ?": "f608b3262a8c",
-   "Comment remplir et envoyer ma déclaration d'impôt ?": "ca71d2eba6ea"
+   "Comment remplir et envoyer ma déclaration d'impôt ?": "ca71d2eba6ea",
+   "Je loue mon logement de France à quelqu'un, où déclarer le loyer ?": "f61393a6e9ff",
+   "J'ai gagné au loto, dois-je payer un impôt ?": "3432a765d17c"
   },
   "deductions": {
    "corps": "9fb149ce3cf6",
@@ -1892,7 +1902,8 @@
    "Puis-je démissionner sans faire mon préavis ?": "c9a6f27d4f70",
    "Comment savoir si mon employeur m'a déclaré ?": "433f73ab9bd3",
    "Mon employeur doit-il payer mes frais de télétravail ?": "bca43c3e3b71",
-   "Mon employeur peut-il refuser le télétravail ?": "be95a525540e"
+   "Mon employeur peut-il refuser le télétravail ?": "be95a525540e",
+   "Que vérifier avant de signer un contrat de travail ?": "45f5bfdbbbf2"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -1969,7 +1980,8 @@
    "Je suis frontalier et malade, à qui envoyer mon arrêt ?": "4e7a909fa9c8",
    "Mon arrêt maladie se termine et je ne vais pas mieux, que faire ?": "12b36fd25625",
    "Combien suis-je payé quand je suis en arrêt maladie ?": "438ff365d47f",
-   "Puis-je travailler ou faire du sport pendant un arrêt maladie ?": "b3ce44c5d1c9"
+   "Puis-je travailler ou faire du sport pendant un arrêt maladie ?": "b3ce44c5d1c9",
+   "Je suis malade et je ne peux pas aller travailler, que faire ?": "c5cc1c02f961"
   },
   "frontalier": {
    "corps": "be9038450d3c",
@@ -2059,7 +2071,8 @@
    "Le bus scolaire est-il gratuit ?": "3140c0d04100",
    "Combien coûte la première classe en train ?": "119c5da92be9",
    "Combien coûte le bus pour passer la frontière ?": "4e2da033c75e",
-   "Qui peut prendre la voie de covoiturage sur l'autoroute A3 ?": "300108cd4521"
+   "Qui peut prendre la voie de covoiturage sur l'autoroute A3 ?": "300108cd4521",
+   "Puis-je prendre mon vélo dans le train, le bus ou le tram ?": "94dff4bc1840"
   },
   "permis": {
    "corps": "3964c9b3c54c",
@@ -2208,7 +2221,9 @@
    "Je ne peux pas payer mes impôts d'un coup, que faire ?": "0f5e526f15c2",
    "Je vends mes affaires sur Vinted ou Facebook, dois-je payer un impôt ?": "362ba09090b7",
    "Les impôts me demandent des avances, pourquoi ?": "f608b3262a8c",
-   "Comment remplir et envoyer ma déclaration d'impôt ?": "ca71d2eba6ea"
+   "Comment remplir et envoyer ma déclaration d'impôt ?": "ca71d2eba6ea",
+   "Je loue mon logement de France à quelqu'un, où déclarer le loyer ?": "f61393a6e9ff",
+   "J'ai gagné au loto, dois-je payer un impôt ?": "3432a765d17c"
   },
   "deductions": {
    "corps": "9fb149ce3cf6",
@@ -2717,7 +2732,8 @@
    "Puis-je démissionner sans faire mon préavis ?": "c9a6f27d4f70",
    "Comment savoir si mon employeur m'a déclaré ?": "433f73ab9bd3",
    "Mon employeur doit-il payer mes frais de télétravail ?": "bca43c3e3b71",
-   "Mon employeur peut-il refuser le télétravail ?": "be95a525540e"
+   "Mon employeur peut-il refuser le télétravail ?": "be95a525540e",
+   "Que vérifier avant de signer un contrat de travail ?": "45f5bfdbbbf2"
   },
   "chomage": {
    "corps": "4db5e95c91fe",
@@ -2930,7 +2946,8 @@
    "Je suis frontalier et malade, à qui envoyer mon arrêt ?": "4e7a909fa9c8",
    "Mon arrêt maladie se termine et je ne vais pas mieux, que faire ?": "12b36fd25625",
    "Combien suis-je payé quand je suis en arrêt maladie ?": "438ff365d47f",
-   "Puis-je travailler ou faire du sport pendant un arrêt maladie ?": "b3ce44c5d1c9"
+   "Puis-je travailler ou faire du sport pendant un arrêt maladie ?": "b3ce44c5d1c9",
+   "Je suis malade et je ne peux pas aller travailler, que faire ?": "c5cc1c02f961"
   },
   "garde": {
    "corps": "f689bb139d06",
@@ -2981,7 +2998,9 @@
    "Je ne peux pas payer mes impôts d'un coup, que faire ?": "0f5e526f15c2",
    "Je vends mes affaires sur Vinted ou Facebook, dois-je payer un impôt ?": "362ba09090b7",
    "Les impôts me demandent des avances, pourquoi ?": "f608b3262a8c",
-   "Comment remplir et envoyer ma déclaration d'impôt ?": "ca71d2eba6ea"
+   "Comment remplir et envoyer ma déclaration d'impôt ?": "ca71d2eba6ea",
+   "Je loue mon logement de France à quelqu'un, où déclarer le loyer ?": "f61393a6e9ff",
+   "J'ai gagné au loto, dois-je payer un impôt ?": "3432a765d17c"
   },
   "nationalite": {
    "corps": "a863b0f46ea7",
@@ -3008,7 +3027,8 @@
    "Le bus scolaire est-il gratuit ?": "3140c0d04100",
    "Combien coûte la première classe en train ?": "119c5da92be9",
    "Combien coûte le bus pour passer la frontière ?": "4e2da033c75e",
-   "Qui peut prendre la voie de covoiturage sur l'autoroute A3 ?": "300108cd4521"
+   "Qui peut prendre la voie de covoiturage sur l'autoroute A3 ?": "300108cd4521",
+   "Puis-je prendre mon vélo dans le train, le bus ou le tram ?": "94dff4bc1840"
   },
   "pension": {
    "corps": "5412bd267415",

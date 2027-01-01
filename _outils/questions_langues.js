@@ -8,6 +8,8 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "is a lottery win taxed": "declaration_impot", "tax on rent from my house in France": "declaration_impot",
+    "can I bring my bicycle on the train": "transport", "I am sick today and cannot work": "maladie", "what to check before I sign my work contract": "contrat_travail",
     "my client does not pay my invoice": "independant", "do I have to pay for school books in secondary school": "ecole",
     "my car was towed where is it": "permis", "how do I pay a parking ticket": "permis", "my boss says no to remote work": "contrat_travail", "I found a hidden defect after buying my flat": "achat",
     "can I sell homemade cakes at the market": "independant", "no inventory was done when I moved in": "bail",
@@ -125,6 +127,8 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "ganhei a lotaria, tenho de pagar imposto": "declaration_impot",
+    "levar a bicicleta no comboio": "transport", "estou doente não posso trabalhar": "maladie",
     "o meu cliente não me paga a fatura": "independant",
     "rebocaram o meu carro": "permis", "recebi uma multa de estacionamento": "permis",
     "posso trabalhar durante a baixa médica": "maladie",
@@ -242,6 +246,8 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "Lottogewinn Steuern zahlen": "declaration_impot",
+    "Fahrrad im Zug mitnehmen": "transport", "ich bin krank und kann nicht arbeiten": "maladie",
     "mein Kunde bezahlt die Rechnung nicht": "independant", "Schulbücher kostenlos Lycée": "ecole",
     "mein Auto wurde abgeschleppt": "permis", "mein Chef lehnt Homeoffice ab": "contrat_travail",
     "kein Übergabeprotokoll beim Einzug gemacht": "bail",
@@ -359,6 +365,8 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "vincita alla lotteria tasse": "declaration_impot",
+    "portare la bici in treno": "transport",
     "libri di scuola gratis al liceo": "ecole",
     "mi hanno portato via la macchina con il carro attrezzi": "permis",
     "che lingua parlano i bambini all'asilo nido": "garde",
@@ -475,6 +483,8 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "impuestos por ganar la lotería": "declaration_impot",
+    "llevar la bici en el tren": "transport",
     "mi cliente no me paga la factura": "independant",
     "la grúa se llevó mi coche": "permis",
     "vender pasteles caseros en el mercado": "independant",
