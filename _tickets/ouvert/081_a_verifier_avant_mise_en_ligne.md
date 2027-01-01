@@ -228,3 +228,10 @@ Déjà traitées ce soir : fiche additionnelle (confirmée par une page du 22 d�
 - réponse 200, frontalier : https://guichet.public.lu/fr/citoyens/travail.html
 - réponse 200, pension : https://guichet.public.lu/fr/citoyens/travail/preretraite/demandes.html
 - réponse 200, deductions : https://impotsdirects.public.lu/fr/az.html
+
+### Déductions : état au 1er janvier 2027, fin de soirée
+
+- Épargne-logement, 1 344 et 672 euros : confirmés par Guichet.lu, page du 19 novembre 2026. La source de 2022 peut être remplacée par celle-ci.
+- Trajet domicile-travail, 99 euros par unité, 4 premières unités non comptées, plafond de 2 574 euros, forfait de 540 euros : retrouvés sur Guichet.lu « frais professionnels », mais la page date du 9 mars 2021. Aucune page de moins de deux ans trouvée : NON confirmé en vigueur, réponse laissée en ligne en l'état, à trancher.
+- Abattement pour ménage, soins et garde, 5 400 euros par an et impôt forfaitaire de 10 % : retrouvés sur Guichet.lu « engager du personnel de ménage », page du 6 février 2024 (presque trois ans). Le plafond de 450 euros par mois n'y figure pas. NON confirmé par une page récente, réponse laissée en l'état, à trancher.
+- Reste à faire dans la liste fiscale : frontalier (télétravail 2023, conventions 2022, revenus de source étrangère 2021), chèque-repas (lettre de 2023), droits de succession (2019), impôt foncier (2022), loyers (2023), indépendant (2018), pension (2014), taxe d'inoccupation (2015, réponse de l'autre session, non touchée).
