@@ -16,3 +16,5 @@ Tenu par : Lux guide (foyer), 1er janvier 2027.
 - Contrôle avant et après sur 976 questions : 11 réponses changent, toutes vers la bonne réponse ; aucune autre ne bouge.
 
 **Pas vérifié** : les cinq autres langues n'ont pas d'essai « ouvre sa propre réponse » ; « Je suis frontalier, dois-je faire une déclaration d'impôt au Luxembourg ? » ouvre la réponse générale sur l'impôt du frontalier, qui ne dit pas si la déclaration est obligatoire.
+
+**Fait le 01-01-2027, cinq autres langues** : même contrôle sur les 3 651 questions traduites. Six écarts, tous en portugais : cinq questions courtes dont la langue n'était pas reconnue (vacinas, contraceção, taxista, seguro de dependência, comparar contratos), corrigées par cinq mots ajoutés à la liste portugaise de `app/langues.js` ; une question (demande d'allocations) ouvrait sa voisine sur le montant, son titre portugais est reformulé. `_outils/questions_langues.js` porte maintenant l'essai permanent (3 651 sur 3 651).

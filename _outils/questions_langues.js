@@ -822,10 +822,24 @@ Object.keys(LIEUX).forEach(function (l) {
   });
 });
 // Les questions françaises de _outils/questions.js et de la base restent françaises.
+// Chaque question traduite, posée telle quelle, est lue dans sa langue et ouvre sa propre réponse.
+var siennes = 0, ecarts = 0;
+Object.keys(ATTENDU).forEach(function (l) {
+  var T = require("./traductions_" + l + ".js"), I = L.indexer(l, JSON.parse(fs.readFileSync(path.join(R, l, "guide.json"), "utf8")));
+  Object.keys(T).forEach(function (id) {
+    (T[id].faq || []).forEach(function (e) {
+      var q = e.length === 3 ? e[1] : e[0], dite = L.detecter(q), r = L.chercher(l, I, q);
+      siennes++;
+      if (dite === l && r.sure && r.question === q) return;
+      ecarts++; console.log(l + " « " + q + " » n'ouvre pas sa propre réponse : " + (dite !== l ? "langue lue : " + dite : r.sure ? "« " + r.question + " »" : "pas de réponse sûre"));
+    });
+  });
+});
+console.log(siennes - ecarts + "/" + siennes + " questions traduites ouvrent leur propre réponse.");
 var fr = (fs.readFileSync(path.join(__dirname, "questions.js"), "utf8").match(/^  "(?:[^"\\]|\\.)*"/gm) || []).map(function (x) { return JSON.parse(x.trim()); });
 // Des recherches en deux ou trois mots, sans petit mot français pour les reconnaître.
 fr = fr.concat(["job étudiant", "baby sitting", "carte grise", "freelance visa", "home office frontalier", "pass navigo", "black friday", "leasing voiture électrique", "salaire net", "salaire ingénieur débutant", "coworking", "burn out", "bail étudiant colocation", "crèche prix", "meilleur quartier", "appartement deux chambres", "divorce amiable", "chômage frontalier belge", "permis poids lourd", "allocation familiale", "luxtrust token perdu", "contrat CDD renouvellement", "mutuelle santé", "tram horaire", "parking résidentiel vignette", "piscine enfants", "prix immobilier Esch", "prime vélo", "passeport urgent", "bulletin scolaire", "apostille diplôme", "cours luxembourgeois", "sport club", "visa schengen", "rendez-vous bierger-center", "dentiste urgence dimanche", "location meublée", "trottinette assurance", "animaux avion", "déménagement camion", "machine à laver", "smartphone cassé", "wifi appartement", "facture gaz", "soldes hiver", "marché noël", "noel boutiques", "cinéma", "médiateur", "naturalisation", "bourse Cedies", "tutelle parents", "procuration vote", "chasse", "pêche permis", "barbecue parc", "drone", "airbnb", "startup"]);
 var perdues = fr.filter(function (q) { return L.detecter(q); });
 perdues.forEach(function (q) { console.log("fr « " + q + " » : prise pour " + L.detecter(q)); });
 console.log(bons + "/" + total + " questions en cinq langues, " + (fr.length - perdues.length) + "/" + fr.length + " questions françaises reconnues.");
-process.exit(bons === total && !perdues.length ? 0 : 1);
+process.exit(bons === total && !perdues.length && !ecarts ? 0 : 1);
