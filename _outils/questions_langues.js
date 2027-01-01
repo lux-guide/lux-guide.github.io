@@ -10,6 +10,7 @@ var ATTENDU = {
   en: {
     "parental leave for cross-border workers in Luxembourg": "conge_parental",
     "am I entitled to préretraite": "pension",
+    "where can I have a blood test": "sante_pratique",
     "how do I get my annual salary certificate": "impots_classes",
     "can I register with the commune before I have a home": "arrivee",
     "how do I get my social security card": "matricule",
@@ -147,6 +148,7 @@ var ATTENDU = {
   pt: {
     "licença parental para trabalhador fronteiriço": "conge_parental",
     "tenho direito à pré-reforma": "pension",
+    "onde posso fazer análises ao sangue": "sante_pratique",
     "como obtenho o meu certificado anual de salário": "impots_classes",
     "posso registar-me na comuna antes de ter casa": "arrivee",
     "como obtenho o meu cartão de segurança social": "matricule",
@@ -284,6 +286,7 @@ var ATTENDU = {
   de: {
     "Elternurlaub für Grenzgänger in Luxemburg": "conge_parental",
     "habe ich Anspruch auf den Vorruhestand": "pension",
+    "wo kann ich Blut abnehmen lassen": "sante_pratique",
     "wie bekomme ich meine jährliche Lohnbescheinigung": "impots_classes",
     "kann ich mich bei der Gemeinde anmelden, bevor ich eine Wohnung habe": "arrivee",
     "wie bekomme ich meine Sozialversicherungskarte": "matricule",
@@ -421,6 +424,7 @@ var ATTENDU = {
   it: {
     "congedo parentale per un frontaliere": "conge_parental",
     "ho diritto al prepensionamento": "pension",
+    "dove posso fare un prelievo del sangue": "sante_pratique",
     "come ottengo il mio certificato annuale di retribuzione": "impots_classes",
     "posso registrarmi al comune prima di avere un alloggio": "arrivee",
     "come ottengo la mia tessera di sicurezza sociale": "matricule",
@@ -557,6 +561,7 @@ var ATTENDU = {
   es: {
     "permiso parental para trabajador fronterizo": "conge_parental",
     "tengo derecho a la prejubilación": "pension",
+    "¿dónde puedo hacerme un análisis de sangre?": "sante_pratique",
     "¿dónde consigo mi certificado anual de salario de la empresa?": "impots_classes",
     "puedo registrarme en el municipio antes de tener vivienda": "arrivee",
     "cómo consigo mi tarjeta de seguridad social": "matricule",
