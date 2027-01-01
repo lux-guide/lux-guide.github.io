@@ -10,6 +10,7 @@ var ATTENDU = {
   en: {
     "parental leave for cross-border workers in Luxembourg": "conge_parental",
     "am I entitled to préretraite": "pension",
+    "how do I get an invalidity pension": "pension",
     "can I buy a prepaid SIM card without ID": "telecom",
     "cross-border worker driving a Luxembourg company car at home": "contrat_travail",
     "where is my Luxembourg pension taxed if I retire abroad": "pension",
@@ -140,6 +141,7 @@ var ATTENDU = {
   pt: {
     "licença parental para trabalhador fronteiriço": "conge_parental",
     "tenho direito à pré-reforma": "pension",
+    "como obter uma pensão de invalidez": "pension",
     "comprar um cartão SIM pré-pago sem documentos": "telecom",
     "trabalhador fronteiriço com carro de empresa luxemburguês": "contrat_travail",
     "onde é tributada a minha pensão luxemburguesa se for viver para o estrangeiro": "pension",
@@ -270,6 +272,7 @@ var ATTENDU = {
   de: {
     "Elternurlaub für Grenzgänger in Luxemburg": "conge_parental",
     "habe ich Anspruch auf den Vorruhestand": "pension",
+    "wie bekomme ich eine Invalidenrente": "pension",
     "Prepaid-SIM-Karte kaufen ohne Ausweis": "telecom",
     "Grenzgänger mit luxemburgischem Firmenwagen zu Hause fahren": "contrat_travail",
     "wo wird meine luxemburgische Rente besteuert, wenn ich ins Ausland ziehe": "pension",
@@ -400,6 +403,7 @@ var ATTENDU = {
   it: {
     "congedo parentale per un frontaliere": "conge_parental",
     "ho diritto al prepensionamento": "pension",
+    "come ottenere una pensione d'invalidità": "pension",
     "comprare una SIM prepagata senza documento": "telecom",
     "frontaliere con auto aziendale lussemburghese": "contrat_travail",
     "dove è tassata la mia pensione lussemburghese se vado all'estero": "pension",
@@ -529,6 +533,7 @@ var ATTENDU = {
   es: {
     "permiso parental para trabajador fronterizo": "conge_parental",
     "tengo derecho a la prejubilación": "pension",
+    "cómo obtener una pensión de invalidez": "pension",
     "comprar una tarjeta SIM de prepago sin documentación": "telecom",
     "trabajador fronterizo con coche de empresa luxemburgués": "contrat_travail",
     "dónde tributa mi pensión luxemburguesa si me voy al extranjero": "pension",
