@@ -7,19 +7,24 @@
 <url><loc>https://lux-guide.github.io/fiches/arrivee.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://lux-guide.github.io/fiches/matricule.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://lux-guide.github.io/fiches/assurance-sante.html</loc><lastmod>2027-01-01</lastmod></url>
+<<<<<<< HEAD
 <url><loc>https://lux-guide.github.io/fiches/administration.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://lux-guide.github.io/fiches/luxtrust.html</loc><lastmod>2027-01-01</lastmod></url>
+=======
+<url><loc>https://lux-guide.github.io/fiches/administration.html</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://lux-guide.github.io/fiches/luxtrust.html</loc><lastmod>2026-12-31</lastmod></url>
+>>>>>>> origin/pre-prod
 <url><loc>https://lux-guide.github.io/fiches/recherche-logement.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://lux-guide.github.io/fiches/choisir-commune.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://lux-guide.github.io/fiches/frontalier.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/fiches/reclamation.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/fiches/emmenagement.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/fiches/bail.html</loc><lastmod>2027-01-01</lastmod></url>
-<url><loc>https://lux-guide.github.io/fiches/demenager.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://lux-guide.github.io/fiches/demenager.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/fiches/lire-adresse.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://lux-guide.github.io/fiches/assurance-habitation.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://lux-guide.github.io/fiches/achat.html</loc><lastmod>2027-01-01</lastmod></url>
-<url><loc>https://lux-guide.github.io/fiches/logement-abordable.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://lux-guide.github.io/fiches/logement-abordable.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/fiches/impots-classes.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/fiches/deductions.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/fiches/conseil-fiscal.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -49,11 +54,11 @@
 <url><loc>https://lux-guide.github.io/fiches/contrat-travail.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/fiches/handicap.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/fiches/violences.html</loc><lastmod>2026-12-31</lastmod></url>
-<url><loc>https://lux-guide.github.io/fiches/probleme-travail.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://lux-guide.github.io/fiches/probleme-travail.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/fiches/probleme-logement.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://lux-guide.github.io/fiches/maladie.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/fiches/conge-parental.html</loc><lastmod>2027-01-01</lastmod></url>
-<url><loc>https://lux-guide.github.io/fiches/declaration-impot.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://lux-guide.github.io/fiches/declaration-impot.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/fiches/couple.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/fiches/etudes.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/fiches/quitter.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -210,7 +215,7 @@
 <url><loc>https://lux-guide.github.io/en/driving-licence.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/en/registering-a-car.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/en/violence-help.html</loc><lastmod>2026-12-31</lastmod></url>
-<url><loc>https://lux-guide.github.io/en/problem-at-work.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://lux-guide.github.io/en/problem-at-work.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/en/problem-with-my-home.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://lux-guide.github.io/en/health-insurance.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/en/luxembourg-nationality.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -224,8 +229,13 @@
 <url><loc>https://lux-guide.github.io/en/holidays.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://lux-guide.github.io/en/parental-leave.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/en/pension.html</loc><lastmod>2027-01-01</lastmod></url>
+<<<<<<< HEAD
 <url><loc>https://lux-guide.github.io/en/seeing-a-doctor.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/en/tax-return.html</loc><lastmod>2026-12-31</lastmod></url>
+=======
+<url><loc>https://lux-guide.github.io/en/seeing-a-doctor.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://lux-guide.github.io/en/tax-return.html</loc><lastmod>2027-01-01</lastmod></url>
+>>>>>>> origin/pre-prod
 <url><loc>https://lux-guide.github.io/en/tax-deductions.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/en/buying-a-home.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/en/moving-home.html</loc><lastmod>2027-01-01</lastmod></url>
@@ -245,8 +255,13 @@
 <url><loc>https://lux-guide.github.io/en/car-insurance.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://lux-guide.github.io/en/leaving-luxembourg.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://lux-guide.github.io/en/id-and-passport.html</loc><lastmod>2027-01-01</lastmod></url>
+<<<<<<< HEAD
 <url><loc>https://lux-guide.github.io/en/dealing-with-public-offices.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://lux-guide.github.io/en/luxtrust-and-myguichet.html</loc><lastmod>2027-01-01</lastmod></url>
+=======
+<url><loc>https://lux-guide.github.io/en/dealing-with-public-offices.html</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://lux-guide.github.io/en/luxtrust-and-myguichet.html</loc><lastmod>2026-12-31</lastmod></url>
+>>>>>>> origin/pre-prod
 <url><loc>https://lux-guide.github.io/en/moving-in-and-furnishing.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/en/electricity-and-gas.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/en/dogs-and-pets.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -285,7 +300,7 @@
 <url><loc>https://lux-guide.github.io/pt/classes-de-imposto.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/pt/nacionalidade-luxemburguesa.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://lux-guide.github.io/pt/autorizacao-de-residencia.html</loc><lastmod>2027-01-01</lastmod></url>
-<url><loc>https://lux-guide.github.io/pt/problema-no-trabalho.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://lux-guide.github.io/pt/problema-no-trabalho.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/pt/baixa-por-doenca.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/pt/trabalhador-fronteirico.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/pt/seguro-de-saude.html</loc><lastmod>2027-01-01</lastmod></url>
@@ -297,8 +312,13 @@
 <url><loc>https://lux-guide.github.io/pt/ferias-e-feriados.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://lux-guide.github.io/pt/licenca-de-maternidade-e-parental.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/pt/reforma.html</loc><lastmod>2027-01-01</lastmod></url>
+<<<<<<< HEAD
 <url><loc>https://lux-guide.github.io/pt/medico-e-urgencias.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/pt/declaracao-de-impostos.html</loc><lastmod>2026-12-31</lastmod></url>
+=======
+<url><loc>https://lux-guide.github.io/pt/medico-e-urgencias.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://lux-guide.github.io/pt/declaracao-de-impostos.html</loc><lastmod>2027-01-01</lastmod></url>
+>>>>>>> origin/pre-prod
 <url><loc>https://lux-guide.github.io/pt/deducoes-nos-impostos.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/pt/comprar-casa.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/pt/matricular-o-carro.html</loc><lastmod>2027-01-01</lastmod></url>
@@ -319,8 +339,13 @@
 <url><loc>https://lux-guide.github.io/pt/seguro-do-carro.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://lux-guide.github.io/pt/sair-do-luxemburgo.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://lux-guide.github.io/pt/documentos-de-identidade.html</loc><lastmod>2027-01-01</lastmod></url>
+<<<<<<< HEAD
 <url><loc>https://lux-guide.github.io/pt/servicos-publicos.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://lux-guide.github.io/pt/luxtrust-e-myguichet.html</loc><lastmod>2027-01-01</lastmod></url>
+=======
+<url><loc>https://lux-guide.github.io/pt/servicos-publicos.html</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://lux-guide.github.io/pt/luxtrust-e-myguichet.html</loc><lastmod>2026-12-31</lastmod></url>
+>>>>>>> origin/pre-prod
 <url><loc>https://lux-guide.github.io/pt/instalar-a-casa.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/pt/eletricidade-e-gas.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/pt/caes-e-animais.html</loc><lastmod>2027-01-01</lastmod></url>
@@ -358,7 +383,7 @@
 <url><loc>https://lux-guide.github.io/de/gehalt-und-lebenshaltungskosten.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/de/steuerklassen.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/de/luxemburgische-staatsangehoerigkeit.html</loc><lastmod>2026-12-31</lastmod></url>
-<url><loc>https://lux-guide.github.io/de/probleme-bei-der-arbeit.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://lux-guide.github.io/de/probleme-bei-der-arbeit.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/de/krankschreibung.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/de/grenzgaenger.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/de/krankenversicherung.html</loc><lastmod>2027-01-01</lastmod></url>
@@ -370,8 +395,13 @@
 <url><loc>https://lux-guide.github.io/de/urlaub-und-feiertage.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://lux-guide.github.io/de/mutterschutz-und-elternzeit.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/de/rente.html</loc><lastmod>2027-01-01</lastmod></url>
+<<<<<<< HEAD
 <url><loc>https://lux-guide.github.io/de/arzt-und-notfall.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/de/steuererklaerung.html</loc><lastmod>2026-12-31</lastmod></url>
+=======
+<url><loc>https://lux-guide.github.io/de/arzt-und-notfall.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://lux-guide.github.io/de/steuererklaerung.html</loc><lastmod>2027-01-01</lastmod></url>
+>>>>>>> origin/pre-prod
 <url><loc>https://lux-guide.github.io/de/steuern-sparen.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/de/immobilie-kaufen.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/de/auto-anmelden.html</loc><lastmod>2027-01-01</lastmod></url>
@@ -392,8 +422,13 @@
 <url><loc>https://lux-guide.github.io/de/autoversicherung.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://lux-guide.github.io/de/luxemburg-verlassen.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://lux-guide.github.io/de/ausweis-und-pass.html</loc><lastmod>2027-01-01</lastmod></url>
+<<<<<<< HEAD
 <url><loc>https://lux-guide.github.io/de/behoerden.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://lux-guide.github.io/de/luxtrust-und-myguichet.html</loc><lastmod>2027-01-01</lastmod></url>
+=======
+<url><loc>https://lux-guide.github.io/de/behoerden.html</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://lux-guide.github.io/de/luxtrust-und-myguichet.html</loc><lastmod>2026-12-31</lastmod></url>
+>>>>>>> origin/pre-prod
 <url><loc>https://lux-guide.github.io/de/einziehen-und-einrichten.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/de/strom-und-gas.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/de/hunde-und-haustiere.html</loc><lastmod>2027-01-01</lastmod></url>
@@ -431,7 +466,7 @@
 <url><loc>https://lux-guide.github.io/it/stipendio-e-costo-della-vita.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/it/classi-di-imposta.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/it/cittadinanza-lussemburghese.html</loc><lastmod>2026-12-31</lastmod></url>
-<url><loc>https://lux-guide.github.io/it/problema-sul-lavoro.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://lux-guide.github.io/it/problema-sul-lavoro.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/it/malattia.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/it/frontaliero.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/it/assicurazione-sanitaria.html</loc><lastmod>2027-01-01</lastmod></url>
@@ -443,8 +478,13 @@
 <url><loc>https://lux-guide.github.io/it/ferie-e-festivi.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://lux-guide.github.io/it/maternita-e-congedo-parentale.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/it/pensione.html</loc><lastmod>2027-01-01</lastmod></url>
+<<<<<<< HEAD
 <url><loc>https://lux-guide.github.io/it/medico-e-emergenze.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/it/dichiarazione-dei-redditi.html</loc><lastmod>2026-12-31</lastmod></url>
+=======
+<url><loc>https://lux-guide.github.io/it/medico-e-emergenze.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://lux-guide.github.io/it/dichiarazione-dei-redditi.html</loc><lastmod>2027-01-01</lastmod></url>
+>>>>>>> origin/pre-prod
 <url><loc>https://lux-guide.github.io/it/detrazioni-fiscali.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/it/comprare-casa.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/it/immatricolare-auto.html</loc><lastmod>2027-01-01</lastmod></url>
@@ -465,8 +505,13 @@
 <url><loc>https://lux-guide.github.io/it/assicurazione-auto.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://lux-guide.github.io/it/lasciare-il-lussemburgo.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://lux-guide.github.io/it/documenti-di-identita.html</loc><lastmod>2027-01-01</lastmod></url>
+<<<<<<< HEAD
 <url><loc>https://lux-guide.github.io/it/uffici-pubblici.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://lux-guide.github.io/it/luxtrust-e-myguichet.html</loc><lastmod>2027-01-01</lastmod></url>
+=======
+<url><loc>https://lux-guide.github.io/it/uffici-pubblici.html</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://lux-guide.github.io/it/luxtrust-e-myguichet.html</loc><lastmod>2026-12-31</lastmod></url>
+>>>>>>> origin/pre-prod
 <url><loc>https://lux-guide.github.io/it/entrare-in-casa.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/it/elettricita-e-gas.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/it/cani-e-animali.html</loc><lastmod>2027-01-01</lastmod></url>
@@ -513,13 +558,13 @@
 <url><loc>https://lux-guide.github.io/es/guarderia.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/es/permiso-de-maternidad-y-parental.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/es/elegir-donde-vivir.html</loc><lastmod>2027-01-01</lastmod></url>
-<url><loc>https://lux-guide.github.io/es/declaracion-de-la-renta.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://lux-guide.github.io/es/declaracion-de-la-renta.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/es/nacionalidad-luxemburguesa.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://lux-guide.github.io/es/transporte-publico-gratis.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/es/jubilacion.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/es/deducciones-de-impuestos.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/es/falta-de-dinero.html</loc><lastmod>2027-01-01</lastmod></url>
-<url><loc>https://lux-guide.github.io/es/problema-en-el-trabajo.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://lux-guide.github.io/es/problema-en-el-trabajo.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/es/problema-en-la-vivienda.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://lux-guide.github.io/es/buscar-trabajo.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://lux-guide.github.io/es/mudarse-dentro-del-pais.html</loc><lastmod>2027-01-01</lastmod></url>
@@ -540,8 +585,13 @@
 <url><loc>https://lux-guide.github.io/es/seguro-del-coche.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://lux-guide.github.io/es/irse-de-luxemburgo.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://lux-guide.github.io/es/documentos-de-identidad.html</loc><lastmod>2027-01-01</lastmod></url>
+<<<<<<< HEAD
 <url><loc>https://lux-guide.github.io/es/servicios-publicos.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://lux-guide.github.io/es/luxtrust-y-myguichet.html</loc><lastmod>2027-01-01</lastmod></url>
+=======
+<url><loc>https://lux-guide.github.io/es/servicios-publicos.html</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://lux-guide.github.io/es/luxtrust-y-myguichet.html</loc><lastmod>2026-12-31</lastmod></url>
+>>>>>>> origin/pre-prod
 <url><loc>https://lux-guide.github.io/es/instalarse-en-casa.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/es/electricidad-y-gas.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://lux-guide.github.io/es/perros-y-otros-animales.html</loc><lastmod>2027-01-01</lastmod></url>

@@ -399,7 +399,9 @@
     "it": "https://lux-guide.github.io/it/casa-a-prezzo-accessibile.html",
     "es": "https://lux-guide.github.io/es/vivienda-asequible.html"
    },
-   "organismes": []
+   "organismes": [
+    "guichet"
+   ]
   },
   {
    "id": "impots_classes",

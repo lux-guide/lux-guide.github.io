@@ -2,6 +2,8 @@
 
 Type : visibilité. Ouvert le 28-12-2026.
 
+Tenu par : Lux guide (foyer), 1er janvier 2027.
+
 Le site a 190 pages, mais l'outil de recherche n'en connaît qu'une. Les six mesures de départ sont dans `_outils/VISIBILITE.md`.
 
 - Une fois par semaine, à partir du 4 janvier 2027 : refaire les six recherches, ajouter une colonne.

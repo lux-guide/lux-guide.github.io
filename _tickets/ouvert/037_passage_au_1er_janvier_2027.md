@@ -2,6 +2,8 @@
 
 Type : exactitude.
 
+Tenu par : Lux guide (foyer), 1er janvier 2027.
+
 Fait le 1er janvier 2027, sur les pages officielles du jour : salaire minimum, plafond cotisable,
 part du salarié pour les soins de santé (2,925 %, dans le simulateur aussi), allocations, naissance,
 congé parental, complément de vie chère (limites, formulaire, adresse), crédits d'impôt, énergie,
