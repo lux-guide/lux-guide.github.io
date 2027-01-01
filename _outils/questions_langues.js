@@ -10,6 +10,7 @@ var ATTENDU = {
   en: {
     "parental leave for cross-border workers in Luxembourg": "conge_parental",
     "am I entitled to préretraite": "pension",
+    "how do I get a screening mammogram and is it free": "sante_pratique",
     "how do I send a doctor's invoice to the CNS to be refunded": "assurance_sante",
     "do crèche or cleaner costs lower my taxes": "deductions",
     "how does a home-savings plan work and how much can I deduct": "deductions",
@@ -161,6 +162,7 @@ var ATTENDU = {
   pt: {
     "licença parental para trabalhador fronteiriço": "conge_parental",
     "tenho direito à pré-reforma": "pension",
+    "como fazer uma mamografia de rastreio": "sante_pratique",
     "como envio uma fatura do médico à CNS para ser reembolsado": "assurance_sante",
     "as despesas de creche reduzem os meus impostos": "deductions",
     "como funciona a poupança-habitação": "deductions",
@@ -312,6 +314,7 @@ var ATTENDU = {
   de: {
     "Elternurlaub für Grenzgänger in Luxemburg": "conge_parental",
     "habe ich Anspruch auf den Vorruhestand": "pension",
+    "wie mache ich eine Mammographie zur Früherkennung": "sante_pratique",
     "wie schicke ich eine Arztrechnung an die CNS": "assurance_sante",
     "senken Kosten für die Kinderkrippe meine Steuern": "deductions",
     "wie funktioniert das Bausparen und wie viel kann ich absetzen": "deductions",
@@ -463,6 +466,7 @@ var ATTENDU = {
   it: {
     "congedo parentale per un frontaliere": "conge_parental",
     "ho diritto al prepensionamento": "pension",
+    "come faccio una mammografia di screening": "sante_pratique",
     "come invio una fattura del medico alla CNS per il rimborso": "assurance_sante",
     "le spese di asilo nido riducono le mie tasse": "deductions",
     "come funziona il risparmio casa e quanto posso dedurre": "deductions",
@@ -613,6 +617,7 @@ var ATTENDU = {
   es: {
     "permiso parental para trabajador fronterizo": "conge_parental",
     "tengo derecho a la prejubilación": "pension",
+    "¿cómo hago una mamografía de cribado y es gratuita?": "sante_pratique",
     "¿cómo envío una factura del médico a la CNS para el reembolso?": "assurance_sante",
     "¿los gastos de guardería reducen mis impuestos?": "deductions",
     "¿cómo funciona el ahorro vivienda y cuánto puedo deducir?": "deductions",

@@ -57,3 +57,7 @@ Tenu par : Lux guide (foyer), 1er janvier 2027.
 **Fait le 01-01-2027** : « Comment envoyer une facture de médecin à la CNS pour être remboursé ? » sur la fiche Assurance santé, en six langues, d'après la page CNS « être remboursé en pratique » (mise à jour le 01-12-2026) : original et preuve de paiement, adresse L-2980, lettre sans timbre depuis le Luxembourg, matricule sur la facture, compte bancaire par MyGuichet.lu, 2 ans, envoi numérique si la facture est électronique. Deux essais en français, un par autre langue.
 
 **Pas vérifié** : le fonctionnement de la GesondheetsApp n'a pas été lu ; la page dit seulement que le remboursement numérique « deviendra la norme en 2027 », sans date.
+
+**Fait le 01-01-2027** : « Comment faire une mammographie de dépistage, et est-elle gratuite ? » sur la fiche Santé pratique, en six langues, d'après la page « Programme Mammographie » du Portail Santé (mise à jour le 30-09-2026) : femmes de 45 à 74 ans affiliées à la CNS, tous les 2 ans, gratuit dans le programme, un seul rendez-vous dans un centre agréé, pièces à apporter, double lecture, résultat par courrier, téléphone du centre de coordination. Deux essais en français, un par autre langue.
+
+**Pas vérifié** : la liste des centres agréés n'est pas reprise ; la façon dont une non-résidente obtient son invitation n'est pas décrite sur la page lue ; le dépistage hors de la tranche d'âge n'est pas traité.

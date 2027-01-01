@@ -1552,6 +1552,7 @@ var ATTENDU = {
   "Les frais de crèche réduisent-ils mes impôts ?": "deductions", "Puis-je déduire ma femme de ménage ?": "deductions",
   "Que faire en cas de cambriolage ?": "assurance_habitation", "Comment faire garder mon enfant pendant les vacances scolaires ?": "garde", "Comment trouver un dentiste, est-ce remboursé ?": "assurance_sante", "Comment me faire rembourser une facture de médecin ?": "assurance_sante", "Comment obtenir un arrêt maladie ?": "maladie",
   "Où envoyer ma facture pour le remboursement ?": "assurance_sante", "Quelle est l'adresse de la CNS pour les remboursements ?": "assurance_sante",
+  "Comment prendre rendez-vous pour une mammographie ?": "sante_pratique", "Le dépistage du cancer du sein est-il gratuit ?": "sante_pratique",
   "Ai-je droit à la préretraite ?": "pension", "Comment partir en préretraite à 57 ans ?": "pension", "préretraite travail de nuit": "pension",
   "Frontalier : ai-je droit au congé parental ?": "conge_parental",
   "Frontalier : ai-je droit au chômage luxembourgeois ?": "chomage",
