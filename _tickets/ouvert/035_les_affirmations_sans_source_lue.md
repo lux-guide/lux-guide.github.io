@@ -2,6 +2,8 @@
 
 Type : contenu. Suite du ticket 033.
 
+Tenu par : Lux guide (foyer), 1er janvier 2027.
+
 **Sites refusés par le réseau de la session** : sante.public.lu, luxembourg.public.lu, environnement.public.lu, europa.eu, eur-lex.europa.eu, cssf.lu, inll.lu, eursc.eu, mediateurconsommation.lu.
 
 - Banque : interdiction de refuser un IBAN étranger, pièces d'ouverture. Déchets : toute la fiche. Santé : libre choix du médecin. Animaux : voyage dans l'Union.
