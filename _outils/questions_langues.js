@@ -9,6 +9,7 @@ var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
     "parental leave for cross-border workers in Luxembourg": "conge_parental",
+    "am I entitled to préretraite": "pension",
     "I signed a job contract but want to cancel before starting": "contrat_travail",
     "fired by text message": "probleme_travail", "affordable housing for cross-border workers": "logement_abordable",
     "forward my mail to my new address": "demenager", "how much is a stamp in Luxembourg": "administration", "I missed a parcel delivery": "administration", "skiing accident abroad who pays": "assurance_sante",
@@ -133,6 +134,7 @@ var ATTENDU = {
   },
   pt: {
     "licença parental para trabalhador fronteiriço": "conge_parental",
+    "tenho direito à pré-reforma": "pension",
     "assinei um contrato de trabalho mas quero desistir antes de começar": "contrat_travail",
     "despedido por SMS": "probleme_travail",
     "enviar uma encomenda para Portugal": "administration", "reenviar o correio para a nova morada": "demenager",
@@ -257,6 +259,7 @@ var ATTENDU = {
   },
   de: {
     "Elternurlaub für Grenzgänger in Luxemburg": "conge_parental",
+    "habe ich Anspruch auf den Vorruhestand": "pension",
     "kann ich einen unterschriebenen Arbeitsvertrag vor dem ersten Tag rückgängig machen": "contrat_travail",
     "Ist eine Kündigung per WhatsApp gültig": "probleme_travail",
     "Post nachsenden beim Umzug": "demenager", "Paket verschicken Preis": "administration",
@@ -381,6 +384,7 @@ var ATTENDU = {
   },
   it: {
     "congedo parentale per un frontaliere": "conge_parental",
+    "ho diritto al prepensionamento": "pension",
     "ho firmato un contratto di lavoro ma voglio rinunciare prima di cominciare": "contrat_travail",
     "licenziato con un messaggio": "probleme_travail",
     "quanto costa spedire un pacco": "administration",
@@ -504,6 +508,7 @@ var ATTENDU = {
   },
   es: {
     "permiso parental para trabajador fronterizo": "conge_parental",
+    "tengo derecho a la prejubilación": "pension",
     "firmé un contrato de trabajo pero quiero renunciar antes de empezar": "contrat_travail",
     "me han despedido por WhatsApp": "probleme_travail",
     "cuánto cuesta enviar un paquete": "administration",

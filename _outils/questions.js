@@ -1515,6 +1515,7 @@ var ATTENDU = {
   "Il n'y a pas eu d'état des lieux à l'entrée, que faire ?": "bail",
   "Puis-je annuler un contrat de travail signé avant de commencer ?": "contrat_travail",
   "Je suis frontalier, ai-je droit au congé parental luxembourgeois ?": "conge_parental",
+  "Ai-je droit à la préretraite ?": "pension", "Comment partir en préretraite à 57 ans ?": "pension", "préretraite travail de nuit": "pension",
   "Frontalier : ai-je droit au congé parental ?": "conge_parental",
   "Frontalier : ai-je droit au chômage luxembourgeois ?": "chomage",
   "Où toucherai-je ma retraite si j'ai travaillé en France et au Luxembourg ?": "pension",
