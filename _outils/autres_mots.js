@@ -5,6 +5,11 @@
 "use strict";
 module.exports = {
   en: {
+    "How many days of paternity leave are there in Luxembourg?": ["I am going to be a father"],
+    "I do not earn much, what help can I get?": ["help for low income", "benefits for low income"],
+    "I have lost my social security card, how do I get another one?": ["I lost my health insurance card"],
+    "My car has been impounded, how do I get it back?": ["my car was towed", "my car was impounded"],
+    "My residence permit has been refused, what can I do?": ["my residence permit was refused"],
     "I do not have enough money for the doctor, who can help me?": ["I can't afford a doctor", "I cannot afford the doctor"],
     "Chest pain, a drooping face, confused speech: what should I do?": ["chest pain", "heart attack", "signs of a stroke"],
     "I am under arrest, what are my rights?": ["arrested by the police", "I was arrested"],
@@ -125,7 +130,7 @@ module.exports = {
     "Which communes have cheaper housing?": ["cheap place to live near luxembourg city", "where is rent cheaper"],
     "My fixed-term contract is ending. What happens?": ["my contract ends next month"],
     "How much of a doctor's visit is reimbursed?": ["can I get money back from the doctor", "how do I get refunded for the doctor"],
-    "My child is ill, can I stay at home?": ["my son is sick and I have to work", "my daughter is ill can I miss work"],
+    "My child is ill, can I stay at home?": ["my child is sick how many days", "my son is sick and I have to work", "my daughter is ill can I miss work"],
     "I have lost my wallet or my papers, what do I do?": ["my card was stolen", "I lost my wallet"],
     "How much does the State pay towards nursery?": ["how much does daycare cost"],
     "How many days can a cross-border worker work from home?": ["am I allowed to work from home in France", "home office days cross-border"],
@@ -258,6 +263,11 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "Recusaram-me a autorização de residência, o que posso fazer?": ["recusaram o meu título de residência"],
+    "Quantos dias de licença de paternidade tenho?": ["vou ser pai"],
+    "Ganho pouco, a que ajudas tenho direito?": ["ganho pouco ajudas", "ajudas para quem ganha pouco"],
+    "Perdi o cartão de segurança social, como peço outro?": ["perdi o cartão da segurança social"],
+    "O meu carro foi rebocado para o depósito, como o recupero?": ["o meu carro foi rebocado"],
     "Dor no peito, cara descaída, fala confusa: o que fazer?": ["dor no peito", "ataque cardíaco"],
     "Estou detido pela polícia, quais são os meus direitos?": ["fui detido"],
     "O meu patrão fica com o meu passaporte ou obriga-me a trabalhar, quem me pode ajudar?": ["o patrão ficou com o meu passaporte"],
@@ -487,6 +497,10 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche", "quanto custa a creche"]
   },
   de: {
+    "Wie viele Tage Vaterschaftsurlaub gibt es?": ["ich werde Vater"],
+    "Ich verdiene wenig: Welche Hilfen bekomme ich?": ["Hilfe bei niedrigem Einkommen"],
+    "Ich habe meine Sozialversicherungskarte verloren: Wie bekomme ich eine neue?": ["Sozialversicherungskarte verloren"],
+    "Mein Auto wurde abgeschleppt, wie bekomme ich es zurück?": ["mein Auto wurde abgeschleppt"],
     "Schmerzen in der Brust, hängendes Gesicht, verwirrte Sprache: Was tun?": ["Schmerzen in der Brust", "Herzinfarkt", "Schlaganfall"],
     "Ich bin festgenommen: Welche Rechte habe ich?": ["ich wurde festgenommen"],
     "Mein Chef behält meinen Pass oder zwingt mich zu arbeiten: Wer hilft mir?": ["mein Chef hat meinen Pass"],
@@ -737,6 +751,10 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["Kita Kosten", "was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Quanti giorni di congedo di paternità ho?": ["sto per diventare papà"],
+    "Guadagno poco, a quali aiuti ho diritto?": ["aiuti per chi guadagna poco"],
+    "Ho perso la tessera di sicurezza sociale, come ne ottengo un'altra?": ["ho perso la tessera sanitaria"],
+    "La mia auto è stata rimossa, come la recupero?": ["hanno rimosso la mia auto"],
     "Dolore al petto, viso storto, parole confuse: che cosa fare?": ["dolore al petto", "infarto"],
     "Sono in stato di arresto, quali sono i miei diritti?": ["sono stato arrestato"],
     "Il mio capo tiene il mio passaporto o mi costringe a lavorare, chi può aiutarmi?": ["il capo ha il mio passaporto"],
@@ -970,6 +988,11 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido", "quanto costa l'asilo nido"]
   },
   es: {
+    "Me han denegado el permiso de residencia, ¿qué puedo hacer?": ["me denegaron la residencia"],
+    "¿Cuántos días de permiso de paternidad tengo?": ["voy a ser padre"],
+    "Gano poco, ¿a qué ayudas tengo derecho?": ["ayudas para bajos ingresos"],
+    "He perdido mi tarjeta de la seguridad social, ¿cómo consigo otra?": ["perdí la tarjeta sanitaria"],
+    "La grúa se llevó mi coche al depósito, ¿cómo lo recupero?": ["la grúa se llevó mi coche"],
     "Dolor en el pecho, cara torcida, habla confusa: ¿qué hago?": ["dolor en el pecho", "infarto"],
     "Estoy detenido por la policía, ¿qué derechos tengo?": ["me han detenido"],
     "Mi jefe se queda con mi pasaporte o me obliga a trabajar, ¿quién me ayuda?": ["mi jefe tiene mi pasaporte"],

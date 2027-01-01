@@ -13,7 +13,8 @@
   },
   "matricule": {
    "corps": "c58c521b24ba",
-   "Qui déclare l'entrée à la sécurité sociale ?": "dae600ecda2c"
+   "Qui déclare l'entrée à la sécurité sociale ?": "dae600ecda2c",
+   "J'ai perdu ma carte de sécurité sociale, comment en avoir une autre ?": "cb400c29d7d5"
   },
   "recherche_logement": {
    "corps": "65df36f09ffb",
@@ -38,7 +39,8 @@
    "Je n'ai pas de domicile fixe, puis-je avoir une adresse officielle ?": "73dbb3293ad5",
    "Comment demander le complément de vie chère ?": "a32a626c994d",
    "Quel jour le Revis est-il versé ?": "965f2eea5c11",
-   "Je suis arrêté par la police, quels sont mes droits ?": "e0d7f3999d91"
+   "Je suis arrêté par la police, quels sont mes droits ?": "e0d7f3999d91",
+   "Je gagne peu, à quelles aides ai-je droit ?": "115b64800e10"
   },
   "bail": {
    "corps": "81b6da98f612",
@@ -241,7 +243,8 @@
    "Peut-on immigrer au Luxembourg sans contrat de travail ?": "3d7c72babda4",
    "Quels examens médicaux pour obtenir mon titre de séjour ?": "0b1d3465943c",
    "Je viens d'Ukraine, comment être protégé au Luxembourg ?": "664360fc4dfb",
-   "Après cinq ans ici, comment obtenir un titre de séjour de longue durée ?": "24e6e42ce4b4"
+   "Après cinq ans ici, comment obtenir un titre de séjour de longue durée ?": "24e6e42ce4b4",
+   "On me refuse mon titre de séjour, que puis-je faire ?": "7e957b8d1682"
   },
   "maladie": {
    "corps": "d1f9901755e6",
@@ -920,7 +923,8 @@
   },
   "matricule": {
    "corps": "c58c521b24ba",
-   "Qui déclare l'entrée à la sécurité sociale ?": "dae600ecda2c"
+   "Qui déclare l'entrée à la sécurité sociale ?": "dae600ecda2c",
+   "J'ai perdu ma carte de sécurité sociale, comment en avoir une autre ?": "cb400c29d7d5"
   },
   "recherche_logement": {
    "corps": "65df36f09ffb",
@@ -945,7 +949,8 @@
    "Je n'ai pas de domicile fixe, puis-je avoir une adresse officielle ?": "73dbb3293ad5",
    "Comment demander le complément de vie chère ?": "a32a626c994d",
    "Quel jour le Revis est-il versé ?": "965f2eea5c11",
-   "Je suis arrêté par la police, quels sont mes droits ?": "e0d7f3999d91"
+   "Je suis arrêté par la police, quels sont mes droits ?": "e0d7f3999d91",
+   "Je gagne peu, à quelles aides ai-je droit ?": "115b64800e10"
   },
   "bail": {
    "corps": "81b6da98f612",
@@ -1808,7 +1813,8 @@
   },
   "matricule": {
    "corps": "c58c521b24ba",
-   "Qui déclare l'entrée à la sécurité sociale ?": "dae600ecda2c"
+   "Qui déclare l'entrée à la sécurité sociale ?": "dae600ecda2c",
+   "J'ai perdu ma carte de sécurité sociale, comment en avoir une autre ?": "cb400c29d7d5"
   },
   "recherche_logement": {
    "corps": "65df36f09ffb",
@@ -1833,7 +1839,8 @@
    "Je n'ai pas de domicile fixe, puis-je avoir une adresse officielle ?": "73dbb3293ad5",
    "Comment demander le complément de vie chère ?": "a32a626c994d",
    "Quel jour le Revis est-il versé ?": "965f2eea5c11",
-   "Je suis arrêté par la police, quels sont mes droits ?": "e0d7f3999d91"
+   "Je suis arrêté par la police, quels sont mes droits ?": "e0d7f3999d91",
+   "Je gagne peu, à quelles aides ai-je droit ?": "115b64800e10"
   },
   "bail": {
    "corps": "81b6da98f612",
@@ -2696,7 +2703,8 @@
   },
   "matricule": {
    "corps": "c58c521b24ba",
-   "Qui déclare l'entrée à la sécurité sociale ?": "dae600ecda2c"
+   "Qui déclare l'entrée à la sécurité sociale ?": "dae600ecda2c",
+   "J'ai perdu ma carte de sécurité sociale, comment en avoir une autre ?": "cb400c29d7d5"
   },
   "banque": {
    "corps": "a22754196a34",
@@ -2995,7 +3003,8 @@
    "Peut-on immigrer au Luxembourg sans contrat de travail ?": "3d7c72babda4",
    "Quels examens médicaux pour obtenir mon titre de séjour ?": "0b1d3465943c",
    "Je viens d'Ukraine, comment être protégé au Luxembourg ?": "664360fc4dfb",
-   "Après cinq ans ici, comment obtenir un titre de séjour de longue durée ?": "24e6e42ce4b4"
+   "Après cinq ans ici, comment obtenir un titre de séjour de longue durée ?": "24e6e42ce4b4",
+   "On me refuse mon titre de séjour, que puis-je faire ?": "7e957b8d1682"
   },
   "frontalier": {
    "corps": "be9038450d3c",
@@ -3155,7 +3164,8 @@
    "Je n'ai pas de domicile fixe, puis-je avoir une adresse officielle ?": "73dbb3293ad5",
    "Comment demander le complément de vie chère ?": "a32a626c994d",
    "Quel jour le Revis est-il versé ?": "965f2eea5c11",
-   "Je suis arrêté par la police, quels sont mes droits ?": "e0d7f3999d91"
+   "Je suis arrêté par la police, quels sont mes droits ?": "e0d7f3999d91",
+   "Je gagne peu, à quelles aides ai-je droit ?": "115b64800e10"
   },
   "probleme_travail": {
    "corps": "022a06615a9c",

@@ -123,6 +123,13 @@ window.CHAT = (function () {
   // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
+    [/^.{0,35}frontaliere? .{0,25}(paye|payer|paie) .{0,10}impots?.{0,15}$/, "ou un frontalier paie t il ses impots"],
+    [/^.{0,15}enfants? malade.{0,10}(combien|conge|jours).{0,15}$/, "mon enfant est malade puis je rester a la maison"],
+    [/^.{0,12}(vais etre|deviens|futur|bientot) (papa|pere).{0,15}$/, "combien de jours de conge de paternite au luxembourg"],
+    [/^.{0,20}(refuse|refus|rejete|rejet).{0,12}(titre|carte|permis|demande) de sejour.{0,15}$/, "on me refuse mon titre de sejour que puis je faire"],
+    [/^.{0,30}fourriere.{0,20}$/, "ma voiture est a la fourriere comment la recuperer"],
+    [/^.{0,15}(perdu|vole|volee) (ma |la )?carte (de |d )?(secu|securite sociale|cns|assurance maladie).{0,10}$/, "j ai perdu ma carte de securite sociale comment en avoir une autre"],
+    [/^.{0,20}aides?.{0,15}(gagne peu|petits? salaires?|petits? revenus?|revenus? modestes?|bas salaires?).{0,10}$/, "je gagne peu a quelles aides ai je droit"],
     [/^.{0,25}(pas|plus) (d argent|les moyens|de quoi) .{0,15}(medecins?|me soigner|soigner|docteur|dentiste)$/, "je n ai pas assez d argent pour le medecin qui peut m aider"],
     [/^.{0,10}(chat|chien|chienne|animal) .{0,15}(empoisonne|mange du poison|avale).{0,20}$/, "mon animal est malade la nuit ou le dimanche ou aller"],
     [/^.{0,35}(mal|douleur|douleurs) (a|dans|au) (la )?(poitrine|coeur).{0,20}$|^.{0,40}(bouche|visage).{0,12}travers.{0,15}$|^.{0,20}(fait|fais) un (avc|infarctus).{0,15}$/, "douleur dans la poitrine visage de travers parole confuse que faire"],
