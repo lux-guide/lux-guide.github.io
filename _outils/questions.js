@@ -1554,6 +1554,7 @@ var ATTENDU = {
   "Où envoyer ma facture pour le remboursement ?": "assurance_sante", "Quelle est l'adresse de la CNS pour les remboursements ?": "assurance_sante",
   "Comment prendre rendez-vous pour une mammographie ?": "sante_pratique", "Le dépistage du cancer du sein est-il gratuit ?": "sante_pratique",
   "J'ai reçu une invitation pour le dépistage du cancer colorectal": "sante_pratique", "Comment commander le kit de dépistage du cancer du côlon ?": "sante_pratique",
+  "Je suis frontalier, où suis-je imposé ?": "frontalier", "Je suis frontalier belge, où payer mes impôts ?": "frontalier", "Je suis frontalier, puis-je avoir une bourse pour mon enfant étudiant ?": "etudes", "Je suis frontalier, où vais-je toucher ma retraite ?": "pension", "Je suis frontalier, puis-je demander la nationalité luxembourgeoise ?": "nationalite", "Quelle banque pour mon fils étudiant ?": "banque",
   "Ai-je droit à la préretraite ?": "pension", "Comment partir en préretraite à 57 ans ?": "pension", "préretraite travail de nuit": "pension",
   "Frontalier : ai-je droit au congé parental ?": "conge_parental",
   "Frontalier : ai-je droit au chômage luxembourgeois ?": "chomage",
@@ -1720,4 +1721,18 @@ Promise.all(qs.map(function (q) {
     if (veut === null ? eu === null : veut.split("|").indexOf(eu) !== -1) return;
     ratees++; console.log("RATÉ  " + q + "\n      attendu " + (veut || "aucune réponse sûre") + ", obtenu " + (eu || "aucune réponse sûre"));
   });
-})).then(function () { console.log(qs.length - ratees + " questions justes sur " + qs.length); process.exit(ratees ? 1 : 0); });
+})).then(function () {
+  console.log(qs.length - ratees + " questions justes sur " + qs.length);
+  // Chaque question du guide, posée telle quelle, ouvre sa propre réponse : une tournure ou un
+  // mot-clé qui l'envoie vers une voisine se voit ici, alors que la fiche seule resterait juste.
+  var faq = w.KB.faq, perdues = 0;
+  return Promise.all(faq.map(function (f) {
+    return w.CHAT.repondre(f.q, w.CHAT.profilVide(), []).then(function (r) {
+      if (r.texte.indexOf("« " + f.q + " »") !== -1 || r.texte.indexOf(f.a.slice(0, 60)) !== -1) return;
+      perdues++; console.log("RATÉ  " + f.q + "\n      n'ouvre pas sa propre réponse : " + r.texte.slice(0, 110));
+    });
+  })).then(function () {
+    console.log(faq.length - perdues + " questions du guide ouvrent leur propre réponse sur " + faq.length);
+    process.exit(ratees || perdues ? 1 : 0);
+  });
+});
