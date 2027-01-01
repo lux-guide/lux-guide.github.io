@@ -60,3 +60,5 @@ Liste courte pour la relecture de l'auteur : une ligne par point, avec la source
 - Dividendes (moitié exonérée, 1 500 euros exonérés, 3 000 pour un couple, retenue de 15 %, modèle 180) : page Guichet.lu datée du 21-01-2013, lue en entier ; la loi de l'impôt sur le revenu (articles 115 et 148) n'est pas dans le dépôt et n'a pas été relue. La réponse donne la date de la page.
 - Convention avec la France : le PDF de la convention du 20 mars 2018 publié par l'ACD est une image sans texte, illisible d'ici.
 - Frais d'achat : l'exemple à 700 000 euros (49 000, 4 000 et 100 euros) est mon calcul à partir des taux de 7 % et du crédit de 45 000 euros lus sur Guichet.lu (23-12-2026).
+
+- Ajout du 1er janvier 2027 au soir : « Quels papiers apporter pour se déclarer à la commune ? » (rubrique arrivée, six langues), d'après Guichet.lu, déclaration d'arrivée et de départ à la commune, page modifiée le 9 décembre 2026. Les délais de 3 jours et de 3 mois pour une personne venue d'un pays hors Union européenne viennent de cette page, pas relus dans la loi.

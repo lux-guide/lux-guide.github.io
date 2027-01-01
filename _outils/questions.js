@@ -1569,6 +1569,7 @@ var ATTENDU = {
   "Mes actions sont-elles imposées à la vente ?": "declaration_impot", "Comment fonctionne l'imposition des cryptomonnaies ?": "declaration_impot", "Quand dois-je rendre ma déclaration d'impôt ?": "declaration_impot", "Que se passe-t-il si je rends ma déclaration en retard ?": "declaration_impot", "Que faire si je ne peux pas payer mon impôt ?": "declaration_impot",
   "Les dividendes sont-ils imposés ?": "declaration_impot", "Comment déclarer mes dividendes ?": "declaration_impot",
   "Puis-je venir vivre au Luxembourg sans emploi ?": "arrivee", "Citoyen européen sans travail, puis-je rester plus de trois mois ?": "arrivee",
+  "Quels papiers pour m'inscrire à la commune ?": "arrivee", "Comment m'inscrire à la commune ?": "arrivee", "Comment trouver un logement ?": "recherche_logement", "Quels documents apporter à la commune en arrivant ?": "arrivee",
   "Frontalier, comment obtenir ma pension luxembourgeoise ?": "pension", "Comment préparer ma retraite ?": "pension", "Je vis ici depuis 20 ans, puis-je devenir luxembourgeois ?": "nationalite",
   "Puis-je travailler comme indépendant à côté de mon emploi ?": "independant", "Je suis surendetté, que faire ?": "coup_dur",
   "Comment inscrire mon bébé à la CNS ?": "conge_parental", "Faut-il déclarer mon nouveau-né à la caisse de maladie ?": "conge_parental",

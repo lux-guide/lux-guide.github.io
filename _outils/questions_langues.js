@@ -10,6 +10,7 @@ var ATTENDU = {
   en: {
     "parental leave for cross-border workers in Luxembourg": "conge_parental",
     "am I entitled to préretraite": "pension",
+    "which documents do I bring to register with the commune": "arrivee",
     "are the dividends from my shares taxed": "declaration_impot",
     "as an EU citizen can I settle in Luxembourg without a job": "arrivee",
     "can I work while drawing my old-age pension": "pension",
@@ -174,6 +175,7 @@ var ATTENDU = {
   pt: {
     "licença parental para trabalhador fronteiriço": "conge_parental",
     "tenho direito à pré-reforma": "pension",
+    "que documentos levar para me inscrever na comuna": "arrivee",
     "os dividendos das minhas ações são tributados": "declaration_impot",
     "sou cidadão da União Europeia, posso instalar-me no Luxemburgo sem emprego": "arrivee",
     "posso trabalhar enquanto recebo a pensão de velhice": "pension",
@@ -338,6 +340,7 @@ var ATTENDU = {
   de: {
     "Elternurlaub für Grenzgänger in Luxemburg": "conge_parental",
     "habe ich Anspruch auf den Vorruhestand": "pension",
+    "welche Unterlagen brauche ich für die Anmeldung bei der Gemeinde": "arrivee",
     "werden die Dividenden meiner Aktien besteuert": "declaration_impot",
     "kann ich als EU-Bürger ohne Arbeit nach Luxemburg ziehen": "arrivee",
     "darf ich arbeiten, während ich meine Altersrente beziehe": "pension",
@@ -502,6 +505,7 @@ var ATTENDU = {
   it: {
     "congedo parentale per un frontaliere": "conge_parental",
     "ho diritto al prepensionamento": "pension",
+    "quali documenti portare per registrarmi al comune": "arrivee",
     "i dividendi delle mie azioni sono tassati": "declaration_impot",
     "sono cittadino dell'Unione europea, posso stabilirmi in Lussemburgo senza lavoro": "arrivee",
     "posso lavorare mentre ricevo la pensione di vecchiaia": "pension",
@@ -665,6 +669,7 @@ var ATTENDU = {
   es: {
     "permiso parental para trabajador fronterizo": "conge_parental",
     "tengo derecho a la prejubilación": "pension",
+    "qué documentos llevar para empadronarme en el municipio": "arrivee",
     "¿tributan los dividendos de mis acciones?": "declaration_impot",
     "soy ciudadano de la Unión Europea, ¿puedo instalarme en Luxemburgo sin empleo?": "arrivee",
     "¿puedo trabajar mientras cobro mi pensión de vejez?": "pension",
