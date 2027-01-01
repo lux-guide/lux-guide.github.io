@@ -5,6 +5,7 @@
 "use strict";
 module.exports = {
   en: {
+    "How do I apply for the cost-of-living supplement?": ["help with the cost of living", "energy bonus 2027 Luxembourg"],
     "Can I homeschool my child?": ["homeschooling my kids in Luxembourg"],
     "How do I know if my employer has declared me?": ["my boss has not declared me"],
     "My parcel is lost, what do I do?": ["my package never arrived"],
@@ -235,6 +236,7 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "Como pedir o complemento de custo de vida (complément vie chère)?": ["ajuda para o custo de vida", "subsídio de vida cara"],
     "Posso ensinar o meu filho em casa?": ["ensino em casa para o meu filho"],
     "Como saber se o meu patrão me declarou?": ["o patrão não me declarou à segurança social"],
     "A minha encomenda perdeu-se, o que faço?": ["a minha encomenda nunca chegou"],
@@ -441,6 +443,7 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche", "quanto custa a creche"]
   },
   de: {
+    "Wie beantrage ich die Teuerungszulage (complément vie chère)?": ["Hilfe für Haushalte mit wenig Einkommen", "Energieprämie 2027 beantragen"],
     "Darf ich mein Kind zu Hause unterrichten?": ["Hausunterricht für mein Kind"],
     "Woher weiß ich, ob mein Arbeitgeber mich angemeldet hat?": ["mein Chef hat mich nicht angemeldet"],
     "Mein Paket ist verloren, was tun?": ["mein Paket ist nie angekommen"],
@@ -668,6 +671,7 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["Kita Kosten", "was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Come si chiede l'aiuto contro il carovita (complément vie chère)?": ["aiuto per il costo della vita", "premio energia 2027 come chiederlo"],
     "Posso fare scuola a casa a mio figlio?": ["istruzione a casa per mio figlio"],
     "Come so se il datore di lavoro mi ha dichiarato?": ["il capo non mi ha messo in regola"],
     "Il mio pacco è andato perso, cosa faccio?": ["il mio pacco non è mai arrivato"],
@@ -874,6 +878,7 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido", "quanto costa l'asilo nido"]
   },
   es: {
+    "¿Cómo pido el complemento por el coste de la vida (complément vie chère)?": ["ayuda por el coste de la vida", "prima de energía 2027"],
     "¿Puedo educar a mi hijo en casa?": ["educar a los niños en casa"],
     "¿Cómo sé si la empresa me ha dado de alta?": ["mi jefe no me ha dado de alta"],
     "Mi paquete se ha perdido, ¿qué hago?": ["mi paquete nunca llegó"],

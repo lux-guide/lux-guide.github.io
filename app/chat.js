@@ -123,6 +123,7 @@ window.CHAT = (function () {
   // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
+    [/^(une |des |quelles? )?aides? .{0,12}(petits|bas|faibles) (revenus|salaires)( 2027)?$/, "comment demander le complement de vie chere"],
     [/^(je veux |puis je |comment )?donner (ma|notre) maison a (mes|nos|mon|ma) (enfants?|fils|fille)$/, "combien coute une donation de sa maison a ses enfants"],
     [/^(j ai )?(deux|2|plusieurs) (employeurs|patrons|salaires) .{0,20}impots?$/, "j ai un deuxieme emploi combien d impot sur ce salaire"],
     [/^harcelement (au|dans mon|dans le) (bureau|travail|boulot|service)$/, "je subis un harcelement au travail que faire"],

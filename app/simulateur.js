@@ -90,6 +90,9 @@ window.SIM = (function () {
     // dependance (un quart) en sortent, comme en 2026. Une tranche d'index en
     // cours d'annee demandera de relever cette ligne.
     ssmAnnuel: 34519.20,       // 2 876,60 x 12
+    // CCSS, parametres sociaux 2027 : soins de sante 5,85 %, « par parts egales
+    // entre l'assure et l'employeur » (page Charge des cotisations).
+    tauxMaladieNature: 0.02925,
     // Memorial A673, article 4, point 13.
     cico2Plein: 240,
     cico2Taux: 0.006,
@@ -104,8 +107,7 @@ window.SIM = (function () {
   var JEUX = [
     { annee: 2026, effet: "2026-01-01", bareme: "BAREME_2025", regles: REGLES_2026, nonPublie: "" },
     { annee: 2027, effet: "2027-01-01", bareme: "BAREME_2027", regles: Object.assign({}, REGLES_2026, CHANGE_2027),
-      nonPublie: "La part de la cotisation de santé prélevée sur le salaire n'était pas publiée pour 2027 au 24 décembre 2026 : le calcul garde " +
-        "celle de 2026, 2,80 %. Le taux global, lui, passe de 5,60 % à 5,85 % : le net réel peut donc être un peu plus bas." }
+      nonPublie: "" }
   ];
 
   // Le jeu en vigueur a une date donnee : le dernier dont la date d'effet est

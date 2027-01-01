@@ -642,12 +642,14 @@
    "id": "changements_2027",
    "theme": "Finances",
    "titre": {
-    "fr": "Ce qui change au 1er janvier 2027"
+    "fr": "Ce qui a changé au 1er janvier 2027"
    },
    "page": {
     "fr": "https://lux-guide.github.io/fiches/changements-2027.html"
    },
-   "organismes": []
+   "organismes": [
+    "guichet"
+   ]
   },
   {
    "id": "ecole",

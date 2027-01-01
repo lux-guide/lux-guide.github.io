@@ -124,12 +124,12 @@ module.exports = {
   ],
   allocations: [
     { h: 0, type: "barres", v: [[315.04, 361.18], [338.85, 384.99], [374.48, 435.99]],
-      fr: { t: "Par mois et par enfant, selon l'âge", u: ["€", "€"], s: ["En 2026", "À partir de janvier 2027"], i: ["Moins de 6 ans", "De 6 à 11 ans", "12 ans et plus"], n: "Une seule demande à faire, la première. Les hausses suivent sans démarche." },
-      en: { t: "Per month and per child, by age", u: ["€", "€"], s: ["In 2026", "From January 2027"], i: ["Under 6", "6 to 11", "12 and over"], n: "You apply only once. Increases follow without any paperwork." },
-      pt: { t: "Por mês e por filho, segundo a idade", u: ["€", "€"], s: ["Em 2026", "A partir de janeiro de 2027"], i: ["Menos de 6 anos", "De 6 a 11 anos", "12 anos ou mais"], n: "Só há um pedido a fazer, o primeiro. Os aumentos seguem sem formalidades." },
-      de: { t: "Pro Monat und Kind, nach Alter", u: ["€", "€"], s: ["2026", "Ab Januar 2027"], i: ["Unter 6 Jahren", "6 bis 11 Jahre", "Ab 12 Jahren"], n: "Sie stellen nur einen Antrag, den ersten. Erhöhungen kommen von selbst." },
-      it: { t: "Al mese e per figlio, secondo l'età", u: ["€", "€"], s: ["Nel 2026", "Da gennaio 2027"], i: ["Meno di 6 anni", "Da 6 a 11 anni", "12 anni e più"], n: "Una sola domanda, la prima. Gli aumenti seguono senza formalità." },
-      es: { t: "Al mes y por hijo, según la edad", u: ["€", "€"], s: ["En 2026", "Desde enero de 2027"], i: ["Menos de 6 años", "De 6 a 11 años", "12 años o más"], n: "Solo hay que hacer una solicitud, la primera. Las subidas llegan sin trámites." } }
+      fr: { t: "Par mois et par enfant, selon l'âge", u: ["€", "€"], s: ["En 2026", "En 2027"], i: ["Moins de 6 ans", "De 6 à 11 ans", "12 ans et plus"], n: "Une seule demande à faire, la première. Les hausses suivent sans démarche." },
+      en: { t: "Per month and per child, by age", u: ["€", "€"], s: ["In 2026", "In 2027"], i: ["Under 6", "6 to 11", "12 and over"], n: "You apply only once. Increases follow without any paperwork." },
+      pt: { t: "Por mês e por filho, segundo a idade", u: ["€", "€"], s: ["Em 2026", "Em 2027"], i: ["Menos de 6 anos", "De 6 a 11 anos", "12 anos ou mais"], n: "Só há um pedido a fazer, o primeiro. Os aumentos seguem sem formalidades." },
+      de: { t: "Pro Monat und Kind, nach Alter", u: ["€", "€"], s: ["2026", "2027"], i: ["Unter 6 Jahren", "6 bis 11 Jahre", "Ab 12 Jahren"], n: "Sie stellen nur einen Antrag, den ersten. Erhöhungen kommen von selbst." },
+      it: { t: "Al mese e per figlio, secondo l'età", u: ["€", "€"], s: ["Nel 2026", "Nel 2027"], i: ["Meno di 6 anni", "Da 6 a 11 anni", "12 anni e più"], n: "Una sola domanda, la prima. Gli aumenti seguono senza formalità." },
+      es: { t: "Al mes y por hijo, según la edad", u: ["€", "€"], s: ["En 2026", "En 2027"], i: ["Menos de 6 años", "De 6 a 11 años", "12 años o más"], n: "Solo hay que hacer una solicitud, la primera. Las subidas llegan sin trámites." } }
   ],
   pension: [
     { h: 1, type: "frise", p: [1, 1, 1],

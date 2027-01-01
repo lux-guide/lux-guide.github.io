@@ -29,13 +29,14 @@
    "Je n'arrive plus à payer mon loyer, qui peut m'aider ?": "b82eb5235822",
    "Comment avoir un avocat gratuit ?": "02a4573756e5",
    "J'ai trop de dettes, existe-t-il une procédure ?": "86e6d238110c",
-   "Qu'est-ce que le REVIS et qui y a droit ?": "31afb71dafd7",
+   "Qu'est-ce que le REVIS et qui y a droit ?": "a3830d0e7067",
    "J'ai reçu une ordonnance de paiement ou un huissier, que faire ?": "c4aa978dd894",
    "Je n'arrive plus à payer mes factures, qui peut m'aider ?": "647a17853090",
    "L'autre parent ne paie pas la pension alimentaire, que faire ?": "ec7bd94f72bc",
    "Quelles aides pour un parent qui élève seul ses enfants ?": "69290306b1e4",
    "Je ne peux pas payer mon électricité, peut-on me couper le courant ?": "ef57cf2b898b",
-   "Je n'ai pas de domicile fixe, puis-je avoir une adresse officielle ?": "73dbb3293ad5"
+   "Je n'ai pas de domicile fixe, puis-je avoir une adresse officielle ?": "73dbb3293ad5",
+   "Comment demander le complément de vie chère ?": "a32a626c994d"
   },
   "bail": {
    "corps": "81b6da98f612",
@@ -76,9 +77,9 @@
    "Mon CDD se termine, ai-je droit au chômage ?": "efd403a0b0e1"
   },
   "allocations": {
-   "corps": "866b6e725801",
-   "Combien touche-t-on à la naissance d'un enfant ?": "142d4576f3f6",
-   "Quel est le montant des allocations familiales ?": "a2c6881215fc",
+   "corps": "92eedb73537f",
+   "Combien touche-t-on à la naissance d'un enfant ?": "918e353dcf54",
+   "Quel est le montant des allocations familiales ?": "c84a81223f6a",
    "Mon enfant a 18 ans, les allocations continuent-elles ?": "46516eb2f0ae",
    "Je suis frontalier, quel pays paie les allocations familiales ?": "5a631be9143a",
    "En garde alternée, quel parent touche les allocations familiales ?": "772ae39c7f43",
@@ -118,7 +119,7 @@
    "Le travail de nuit est-il payé plus cher ?": "53dbe029b483",
    "Puis-je demander à passer à temps partiel ?": "d9e5295d6bfb",
    "Que se passe-t-il si mon entreprise fait faillite ?": "bba3908049e3",
-   "Quel est le salaire minimum au Luxembourg ?": "89827cf0e082",
+   "Quel est le salaire minimum au Luxembourg ?": "8c07f0719d17",
    "Combien vaut un chèque-repas ?": "5b8af4529545",
    "Mon employeur peut-il changer mes horaires sans mon accord ?": "69c131889da7",
    "Mon planning change au dernier moment, est-ce permis ?": "0614f146a370",
@@ -171,7 +172,7 @@
    "Puis-je faire l'école à la maison à mon enfant ?": "5cccccb8d52e"
   },
   "impots_classes": {
-   "corps": "b7128ff7443e",
+   "corps": "3cd43f39e2fa",
    "C'est quoi la fiche de retenue d'impôt ?": "f3186acab231",
    "Quelle classe d'impôt pour un parent seul ?": "15b01285f552",
    "Pourquoi la déclaration se solde-t-elle souvent par un montant à payer ?": "d0d354479ec3",
@@ -382,7 +383,7 @@
    "Mon père ou ma mère est malade, puis-je prendre un congé pour l'aider ?": "ebcc06f23f37"
   },
   "conge_parental": {
-   "corps": "840e32dcb4bc",
+   "corps": "43012308d14b",
    "Je suis enceinte, que dois-je faire ?": "3b4e28b18784",
    "Mon enfant naît au Luxembourg : où et quand le déclarer ?": "b70f80694269",
    "Bébé est né, quelles démarches faire en premier ?": "dfc592766f4b",
@@ -399,7 +400,7 @@
    "Mon bébé vient de naître, quelles démarches ?": "1a4ff8f6bd5b"
   },
   "pension": {
-   "corps": "49c619c98413",
+   "corps": "5412bd267415",
    "Puis-je toucher ma pension luxembourgeoise à l'étranger ?": "4ee62ec3932c",
    "Je pars bientôt à la retraite, quelles démarches faire ?": "365963f3ca7a",
    "Puis-je travailler en touchant ma pension ?": "83c5f762d36b",
@@ -493,7 +494,7 @@
    "Dans quel délai immatriculer un véhicule qu'on amène avec soi ?": "f08e4f5849fd",
    "Comment vendre ma voiture au Luxembourg ?": "2225ed0233c1",
    "Où recharger ma voiture électrique en ville ?": "a17e8c960cc4",
-   "L'État aide-t-il à louer une voiture électrique ?": "6ab65d0be433",
+   "L'État aide-t-il à louer une voiture électrique ?": "6a59a8c1a359",
    "Faut-il repasser le contrôle technique en arrivant au Luxembourg ?": "4ef71a3dd625",
    "Faut-il une vignette pour rouler en Allemagne ?": "91fa05d90930",
    "Ma vieille voiture part à la casse, que faire ?": "a51c99244f7d",
@@ -529,7 +530,7 @@
    "corps": "e7d1dbb4ec4e",
    "Comment créer ma société au Luxembourg ?": "b9c9e97cd9bf",
    "Existe-t-il un statut de micro-entrepreneur au Luxembourg ?": "768e75b7d06f",
-   "Combien coûtent les cotisations sociales quand on est indépendant ?": "4f0adb52caca",
+   "Combien coûtent les cotisations sociales quand on est indépendant ?": "6ffc726c7349",
    "Comment un indépendant paie-t-il ses impôts ?": "192807a5a4de",
    "Comment ouvrir un restaurant ou un café ?": "474cab035200",
    "Peut-on exercer une activité indépendante en plus d'un emploi salarié ?": "16d433df8b96",
@@ -538,7 +539,7 @@
   "etudes": {
    "corps": "0653a7f266e7",
    "Un étudiant étranger peut-il travailler pendant ses études ?": "0a531daf89d3",
-   "Mon stage doit-il être payé ?": "067ec3c2c65e",
+   "Mon stage doit-il être payé ?": "95cf95b1f159",
    "Mon bac étranger est-il valable au Luxembourg ?": "68b3a9a0a50f",
    "Comment faire un apprentissage au Luxembourg ?": "13b1ecf09434",
    "Quel est le salaire d'un job d'été ?": "775e45530a32",
@@ -610,7 +611,7 @@
    "La maison de retraite est trop chère, existe-t-il une aide ?": "27d02ce0f35c",
    "Comment obtenir une carte d'invalidité ?": "c92a372707d7",
    "Comment demander l'assurance dépendance ?": "59f9c651a17d",
-   "Mon enfant a un handicap, quelle aide financière ?": "2e638d16d300",
+   "Mon enfant a un handicap, quelle aide financière ?": "ec5816cff4e6",
    "Comment mettre un parent sous tutelle ?": "6c61489c5357",
    "Je suis adulte et handicapé, à quelles aides ai-je droit ?": "c51da52fe9cd",
    "Ma mère ou mon père perd la mémoire, vers qui me tourner ?": "f8efcd271a01"
@@ -827,13 +828,14 @@
    "Je n'arrive plus à payer mon loyer, qui peut m'aider ?": "b82eb5235822",
    "Comment avoir un avocat gratuit ?": "02a4573756e5",
    "J'ai trop de dettes, existe-t-il une procédure ?": "86e6d238110c",
-   "Qu'est-ce que le REVIS et qui y a droit ?": "31afb71dafd7",
+   "Qu'est-ce que le REVIS et qui y a droit ?": "a3830d0e7067",
    "J'ai reçu une ordonnance de paiement ou un huissier, que faire ?": "c4aa978dd894",
    "Je n'arrive plus à payer mes factures, qui peut m'aider ?": "647a17853090",
    "L'autre parent ne paie pas la pension alimentaire, que faire ?": "ec7bd94f72bc",
    "Quelles aides pour un parent qui élève seul ses enfants ?": "69290306b1e4",
    "Je ne peux pas payer mon électricité, peut-on me couper le courant ?": "ef57cf2b898b",
-   "Je n'ai pas de domicile fixe, puis-je avoir une adresse officielle ?": "73dbb3293ad5"
+   "Je n'ai pas de domicile fixe, puis-je avoir une adresse officielle ?": "73dbb3293ad5",
+   "Comment demander le complément de vie chère ?": "a32a626c994d"
   },
   "bail": {
    "corps": "81b6da98f612",
@@ -874,9 +876,9 @@
    "Mon CDD se termine, ai-je droit au chômage ?": "efd403a0b0e1"
   },
   "allocations": {
-   "corps": "866b6e725801",
-   "Combien touche-t-on à la naissance d'un enfant ?": "142d4576f3f6",
-   "Quel est le montant des allocations familiales ?": "a2c6881215fc",
+   "corps": "92eedb73537f",
+   "Combien touche-t-on à la naissance d'un enfant ?": "918e353dcf54",
+   "Quel est le montant des allocations familiales ?": "c84a81223f6a",
    "Mon enfant a 18 ans, les allocations continuent-elles ?": "46516eb2f0ae",
    "Je suis frontalier, quel pays paie les allocations familiales ?": "5a631be9143a",
    "En garde alternée, quel parent touche les allocations familiales ?": "772ae39c7f43",
@@ -916,7 +918,7 @@
    "Le travail de nuit est-il payé plus cher ?": "53dbe029b483",
    "Puis-je demander à passer à temps partiel ?": "d9e5295d6bfb",
    "Que se passe-t-il si mon entreprise fait faillite ?": "bba3908049e3",
-   "Quel est le salaire minimum au Luxembourg ?": "89827cf0e082",
+   "Quel est le salaire minimum au Luxembourg ?": "8c07f0719d17",
    "Combien vaut un chèque-repas ?": "5b8af4529545",
    "Mon employeur peut-il changer mes horaires sans mon accord ?": "69c131889da7",
    "Mon planning change au dernier moment, est-ce permis ?": "0614f146a370",
@@ -969,7 +971,7 @@
    "Puis-je faire l'école à la maison à mon enfant ?": "5cccccb8d52e"
   },
   "impots_classes": {
-   "corps": "b7128ff7443e",
+   "corps": "3cd43f39e2fa",
    "C'est quoi la fiche de retenue d'impôt ?": "f3186acab231",
    "Quelle classe d'impôt pour un parent seul ?": "15b01285f552",
    "Pourquoi la déclaration se solde-t-elle souvent par un montant à payer ?": "d0d354479ec3",
@@ -1161,7 +1163,7 @@
    "Mon père ou ma mère est malade, puis-je prendre un congé pour l'aider ?": "ebcc06f23f37"
   },
   "conge_parental": {
-   "corps": "840e32dcb4bc",
+   "corps": "43012308d14b",
    "Je suis enceinte, que dois-je faire ?": "3b4e28b18784",
    "Mon enfant naît au Luxembourg : où et quand le déclarer ?": "b70f80694269",
    "Bébé est né, quelles démarches faire en premier ?": "dfc592766f4b",
@@ -1178,7 +1180,7 @@
    "Mon bébé vient de naître, quelles démarches ?": "1a4ff8f6bd5b"
   },
   "pension": {
-   "corps": "49c619c98413",
+   "corps": "5412bd267415",
    "Je vis au Luxembourg avec une pension française, belge ou allemande : où payer l'impôt ?": "ee9c4007276f",
    "Je pars bientôt à la retraite, quelles démarches faire ?": "365963f3ca7a",
    "Puis-je travailler en touchant ma pension ?": "83c5f762d36b",
@@ -1273,7 +1275,7 @@
    "Faut-il repasser le contrôle technique en arrivant au Luxembourg ?": "4ef71a3dd625",
    "Comment vendre ma voiture au Luxembourg ?": "2225ed0233c1",
    "Où recharger ma voiture électrique en ville ?": "a17e8c960cc4",
-   "L'État aide-t-il à louer une voiture électrique ?": "6ab65d0be433",
+   "L'État aide-t-il à louer une voiture électrique ?": "6a59a8c1a359",
    "Faut-il une vignette pour rouler en Allemagne ?": "91fa05d90930",
    "Ma vieille voiture part à la casse, que faire ?": "a51c99244f7d",
    "La carte grise n'est pas au nom du vendeur, est-ce bloquant ?": "edff403545be",
@@ -1308,7 +1310,7 @@
    "corps": "e7d1dbb4ec4e",
    "Comment créer ma société au Luxembourg ?": "b9c9e97cd9bf",
    "Existe-t-il un statut de micro-entrepreneur au Luxembourg ?": "768e75b7d06f",
-   "Combien coûtent les cotisations sociales quand on est indépendant ?": "4f0adb52caca",
+   "Combien coûtent les cotisations sociales quand on est indépendant ?": "6ffc726c7349",
    "Comment un indépendant paie-t-il ses impôts ?": "192807a5a4de",
    "Comment ouvrir un restaurant ou un café ?": "474cab035200",
    "Peut-on exercer une activité indépendante en plus d'un emploi salarié ?": "16d433df8b96",
@@ -1317,7 +1319,7 @@
   "etudes": {
    "corps": "0653a7f266e7",
    "Un étudiant étranger peut-il travailler pendant ses études ?": "0a531daf89d3",
-   "Mon stage doit-il être payé ?": "067ec3c2c65e",
+   "Mon stage doit-il être payé ?": "95cf95b1f159",
    "Mon bac étranger est-il valable au Luxembourg ?": "68b3a9a0a50f",
    "Comment faire un apprentissage au Luxembourg ?": "13b1ecf09434",
    "Quel est le salaire d'un job d'été ?": "775e45530a32",
@@ -1389,7 +1391,7 @@
    "La maison de retraite est trop chère, existe-t-il une aide ?": "27d02ce0f35c",
    "Comment obtenir une carte d'invalidité ?": "c92a372707d7",
    "Comment demander l'assurance dépendance ?": "59f9c651a17d",
-   "Mon enfant a un handicap, quelle aide financière ?": "2e638d16d300",
+   "Mon enfant a un handicap, quelle aide financière ?": "ec5816cff4e6",
    "Comment mettre un parent sous tutelle ?": "6c61489c5357",
    "Je suis adulte et handicapé, à quelles aides ai-je droit ?": "c51da52fe9cd",
    "Ma mère ou mon père perd la mémoire, vers qui me tourner ?": "f8efcd271a01"
@@ -1606,13 +1608,14 @@
    "Je n'arrive plus à payer mon loyer, qui peut m'aider ?": "b82eb5235822",
    "Comment avoir un avocat gratuit ?": "02a4573756e5",
    "J'ai trop de dettes, existe-t-il une procédure ?": "86e6d238110c",
-   "Qu'est-ce que le REVIS et qui y a droit ?": "31afb71dafd7",
+   "Qu'est-ce que le REVIS et qui y a droit ?": "a3830d0e7067",
    "J'ai reçu une ordonnance de paiement ou un huissier, que faire ?": "c4aa978dd894",
    "Je n'arrive plus à payer mes factures, qui peut m'aider ?": "647a17853090",
    "L'autre parent ne paie pas la pension alimentaire, que faire ?": "ec7bd94f72bc",
    "Quelles aides pour un parent qui élève seul ses enfants ?": "69290306b1e4",
    "Je ne peux pas payer mon électricité, peut-on me couper le courant ?": "ef57cf2b898b",
-   "Je n'ai pas de domicile fixe, puis-je avoir une adresse officielle ?": "73dbb3293ad5"
+   "Je n'ai pas de domicile fixe, puis-je avoir une adresse officielle ?": "73dbb3293ad5",
+   "Comment demander le complément de vie chère ?": "a32a626c994d"
   },
   "bail": {
    "corps": "81b6da98f612",
@@ -1653,9 +1656,9 @@
    "Mon CDD se termine, ai-je droit au chômage ?": "efd403a0b0e1"
   },
   "allocations": {
-   "corps": "866b6e725801",
-   "Combien touche-t-on à la naissance d'un enfant ?": "142d4576f3f6",
-   "Quel est le montant des allocations familiales ?": "a2c6881215fc",
+   "corps": "92eedb73537f",
+   "Combien touche-t-on à la naissance d'un enfant ?": "918e353dcf54",
+   "Quel est le montant des allocations familiales ?": "c84a81223f6a",
    "Mon enfant a 18 ans, les allocations continuent-elles ?": "46516eb2f0ae",
    "Je suis frontalier, quel pays paie les allocations familiales ?": "5a631be9143a",
    "En garde alternée, quel parent touche les allocations familiales ?": "772ae39c7f43",
@@ -1695,7 +1698,7 @@
    "Le travail de nuit est-il payé plus cher ?": "53dbe029b483",
    "Puis-je demander à passer à temps partiel ?": "d9e5295d6bfb",
    "Que se passe-t-il si mon entreprise fait faillite ?": "bba3908049e3",
-   "Quel est le salaire minimum au Luxembourg ?": "89827cf0e082",
+   "Quel est le salaire minimum au Luxembourg ?": "8c07f0719d17",
    "Combien vaut un chèque-repas ?": "5b8af4529545",
    "Mon employeur peut-il changer mes horaires sans mon accord ?": "69c131889da7",
    "Mon planning change au dernier moment, est-ce permis ?": "0614f146a370",
@@ -1748,7 +1751,7 @@
    "Puis-je faire l'école à la maison à mon enfant ?": "5cccccb8d52e"
   },
   "impots_classes": {
-   "corps": "b7128ff7443e",
+   "corps": "3cd43f39e2fa",
    "C'est quoi la fiche de retenue d'impôt ?": "f3186acab231",
    "Quelle classe d'impôt pour un parent seul ?": "15b01285f552",
    "Pourquoi la déclaration se solde-t-elle souvent par un montant à payer ?": "d0d354479ec3",
@@ -1940,7 +1943,7 @@
    "Mon père ou ma mère est malade, puis-je prendre un congé pour l'aider ?": "ebcc06f23f37"
   },
   "conge_parental": {
-   "corps": "840e32dcb4bc",
+   "corps": "43012308d14b",
    "Je suis enceinte, que dois-je faire ?": "3b4e28b18784",
    "Mon enfant naît au Luxembourg : où et quand le déclarer ?": "b70f80694269",
    "Bébé est né, quelles démarches faire en premier ?": "dfc592766f4b",
@@ -1957,7 +1960,7 @@
    "Mon bébé vient de naître, quelles démarches ?": "1a4ff8f6bd5b"
   },
   "pension": {
-   "corps": "49c619c98413",
+   "corps": "5412bd267415",
    "Puis-je toucher ma pension luxembourgeoise à l'étranger ?": "4ee62ec3932c",
    "Je pars bientôt à la retraite, quelles démarches faire ?": "365963f3ca7a",
    "Puis-je travailler en touchant ma pension ?": "83c5f762d36b",
@@ -2051,7 +2054,7 @@
    "Dans quel délai immatriculer un véhicule qu'on amène avec soi ?": "f08e4f5849fd",
    "Comment vendre ma voiture au Luxembourg ?": "2225ed0233c1",
    "Où recharger ma voiture électrique en ville ?": "a17e8c960cc4",
-   "L'État aide-t-il à louer une voiture électrique ?": "6ab65d0be433",
+   "L'État aide-t-il à louer une voiture électrique ?": "6a59a8c1a359",
    "Faut-il repasser le contrôle technique en arrivant au Luxembourg ?": "4ef71a3dd625",
    "Faut-il une vignette pour rouler en Allemagne ?": "91fa05d90930",
    "Ma vieille voiture part à la casse, que faire ?": "a51c99244f7d",
@@ -2087,7 +2090,7 @@
    "corps": "e7d1dbb4ec4e",
    "Comment créer ma société au Luxembourg ?": "b9c9e97cd9bf",
    "Existe-t-il un statut de micro-entrepreneur au Luxembourg ?": "768e75b7d06f",
-   "Combien coûtent les cotisations sociales quand on est indépendant ?": "4f0adb52caca",
+   "Combien coûtent les cotisations sociales quand on est indépendant ?": "6ffc726c7349",
    "Comment un indépendant paie-t-il ses impôts ?": "192807a5a4de",
    "Comment ouvrir un restaurant ou un café ?": "474cab035200",
    "Peut-on exercer une activité indépendante en plus d'un emploi salarié ?": "16d433df8b96",
@@ -2096,7 +2099,7 @@
   "etudes": {
    "corps": "0653a7f266e7",
    "Un étudiant étranger peut-il travailler pendant ses études ?": "0a531daf89d3",
-   "Mon stage doit-il être payé ?": "067ec3c2c65e",
+   "Mon stage doit-il être payé ?": "95cf95b1f159",
    "Mon bac étranger est-il valable au Luxembourg ?": "68b3a9a0a50f",
    "Comment faire un apprentissage au Luxembourg ?": "13b1ecf09434",
    "Quel est le salaire d'un job d'été ?": "775e45530a32",
@@ -2168,7 +2171,7 @@
    "La maison de retraite est trop chère, existe-t-il une aide ?": "27d02ce0f35c",
    "Comment obtenir une carte d'invalidité ?": "c92a372707d7",
    "Comment demander l'assurance dépendance ?": "59f9c651a17d",
-   "Mon enfant a un handicap, quelle aide financière ?": "2e638d16d300",
+   "Mon enfant a un handicap, quelle aide financière ?": "ec5816cff4e6",
    "Comment mettre un parent sous tutelle ?": "6c61489c5357",
    "Je suis adulte et handicapé, à quelles aides ai-je droit ?": "c51da52fe9cd",
    "Ma mère ou mon père perd la mémoire, vers qui me tourner ?": "f8efcd271a01"
@@ -2433,7 +2436,7 @@
    "Le travail de nuit est-il payé plus cher ?": "53dbe029b483",
    "Puis-je demander à passer à temps partiel ?": "d9e5295d6bfb",
    "Que se passe-t-il si mon entreprise fait faillite ?": "bba3908049e3",
-   "Quel est le salaire minimum au Luxembourg ?": "89827cf0e082",
+   "Quel est le salaire minimum au Luxembourg ?": "8c07f0719d17",
    "Combien vaut un chèque-repas ?": "5b8af4529545",
    "Mon employeur peut-il changer mes horaires sans mon accord ?": "69c131889da7",
    "Mon planning change au dernier moment, est-ce permis ?": "0614f146a370",
@@ -2534,7 +2537,7 @@
    "Puis-je faire l'école à la maison à mon enfant ?": "5cccccb8d52e"
   },
   "impots_classes": {
-   "corps": "b7128ff7443e",
+   "corps": "3cd43f39e2fa",
    "C'est quoi la fiche de retenue d'impôt ?": "f3186acab231",
    "Quelle classe d'impôt pour un parent seul ?": "15b01285f552",
    "Pourquoi la déclaration se solde-t-elle souvent par un montant à payer ?": "d0d354479ec3",
@@ -2552,7 +2555,7 @@
    "Dans quel délai immatriculer un véhicule qu'on amène avec soi ?": "f08e4f5849fd",
    "Comment vendre ma voiture au Luxembourg ?": "2225ed0233c1",
    "Où recharger ma voiture électrique en ville ?": "a17e8c960cc4",
-   "L'État aide-t-il à louer une voiture électrique ?": "6ab65d0be433",
+   "L'État aide-t-il à louer une voiture électrique ?": "6a59a8c1a359",
    "Faut-il repasser le contrôle technique en arrivant au Luxembourg ?": "4ef71a3dd625",
    "Faut-il une vignette pour rouler en Allemagne ?": "91fa05d90930",
    "Ma vieille voiture part à la casse, que faire ?": "a51c99244f7d",
@@ -2583,9 +2586,9 @@
    "Mon enfant peut-il conduire à 17 ans ?": "1a66fbae8fc6"
   },
   "allocations": {
-   "corps": "866b6e725801",
-   "Combien touche-t-on à la naissance d'un enfant ?": "142d4576f3f6",
-   "Quel est le montant des allocations familiales ?": "a2c6881215fc",
+   "corps": "92eedb73537f",
+   "Combien touche-t-on à la naissance d'un enfant ?": "918e353dcf54",
+   "Quel est le montant des allocations familiales ?": "c84a81223f6a",
    "Mon enfant a 18 ans, les allocations continuent-elles ?": "46516eb2f0ae",
    "Je suis frontalier, quel pays paie les allocations familiales ?": "5a631be9143a",
    "En garde alternée, quel parent touche les allocations familiales ?": "772ae39c7f43",
@@ -2680,7 +2683,7 @@
    "La crèche est-elle gratuite pendant quelques heures ?": "a4660b28142b"
   },
   "conge_parental": {
-   "corps": "840e32dcb4bc",
+   "corps": "43012308d14b",
    "Je suis enceinte, que dois-je faire ?": "3b4e28b18784",
    "Mon enfant naît au Luxembourg : où et quand le déclarer ?": "b70f80694269",
    "Bébé est né, quelles démarches faire en premier ?": "dfc592766f4b",
@@ -2742,7 +2745,7 @@
    "Combien coûte le bus pour passer la frontière ?": "4e2da033c75e"
   },
   "pension": {
-   "corps": "49c619c98413",
+   "corps": "5412bd267415",
    "Puis-je toucher ma pension luxembourgeoise à l'étranger ?": "4ee62ec3932c",
    "Je pars bientôt à la retraite, quelles démarches faire ?": "365963f3ca7a",
    "Puis-je travailler en touchant ma pension ?": "83c5f762d36b",
@@ -2769,13 +2772,14 @@
    "Je n'arrive plus à payer mon loyer, qui peut m'aider ?": "b82eb5235822",
    "Comment avoir un avocat gratuit ?": "02a4573756e5",
    "J'ai trop de dettes, existe-t-il une procédure ?": "86e6d238110c",
-   "Qu'est-ce que le REVIS et qui y a droit ?": "31afb71dafd7",
+   "Qu'est-ce que le REVIS et qui y a droit ?": "a3830d0e7067",
    "J'ai reçu une ordonnance de paiement ou un huissier, que faire ?": "c4aa978dd894",
    "Je n'arrive plus à payer mes factures, qui peut m'aider ?": "647a17853090",
    "L'autre parent ne paie pas la pension alimentaire, que faire ?": "ec7bd94f72bc",
    "Quelles aides pour un parent qui élève seul ses enfants ?": "69290306b1e4",
    "Je ne peux pas payer mon électricité, peut-on me couper le courant ?": "ef57cf2b898b",
-   "Je n'ai pas de domicile fixe, puis-je avoir une adresse officielle ?": "73dbb3293ad5"
+   "Je n'ai pas de domicile fixe, puis-je avoir une adresse officielle ?": "73dbb3293ad5",
+   "Comment demander le complément de vie chère ?": "a32a626c994d"
   },
   "probleme_travail": {
    "corps": "022a06615a9c",
@@ -2907,7 +2911,7 @@
    "corps": "e7d1dbb4ec4e",
    "Comment créer ma société au Luxembourg ?": "b9c9e97cd9bf",
    "Existe-t-il un statut de micro-entrepreneur au Luxembourg ?": "768e75b7d06f",
-   "Combien coûtent les cotisations sociales quand on est indépendant ?": "4f0adb52caca",
+   "Combien coûtent les cotisations sociales quand on est indépendant ?": "6ffc726c7349",
    "Comment un indépendant paie-t-il ses impôts ?": "192807a5a4de",
    "Comment ouvrir un restaurant ou un café ?": "474cab035200",
    "Peut-on exercer une activité indépendante en plus d'un emploi salarié ?": "16d433df8b96",
@@ -2916,7 +2920,7 @@
   "etudes": {
    "corps": "0653a7f266e7",
    "Un étudiant étranger peut-il travailler pendant ses études ?": "0a531daf89d3",
-   "Mon stage doit-il être payé ?": "067ec3c2c65e",
+   "Mon stage doit-il être payé ?": "95cf95b1f159",
    "Mon bac étranger est-il valable au Luxembourg ?": "68b3a9a0a50f",
    "Comment faire un apprentissage au Luxembourg ?": "13b1ecf09434",
    "Quel est le salaire d'un job d'été ?": "775e45530a32",
@@ -2971,7 +2975,7 @@
    "La maison de retraite est trop chère, existe-t-il une aide ?": "27d02ce0f35c",
    "Comment obtenir une carte d'invalidité ?": "c92a372707d7",
    "Comment demander l'assurance dépendance ?": "59f9c651a17d",
-   "Mon enfant a un handicap, quelle aide financière ?": "2e638d16d300",
+   "Mon enfant a un handicap, quelle aide financière ?": "ec5816cff4e6",
    "Comment mettre un parent sous tutelle ?": "6c61489c5357",
    "Je suis adulte et handicapé, à quelles aides ai-je droit ?": "c51da52fe9cd",
    "Ma mère ou mon père perd la mémoire, vers qui me tourner ?": "f8efcd271a01"

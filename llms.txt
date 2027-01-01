@@ -102,7 +102,7 @@
 
 - [Banque et moyens de paiement au Luxembourg](https://lux-guide.github.io/fiches/banque.html): Un compte local n'est pas obligatoire, mais il débloque la garantie locative et l'identité numérique.
 - [Salaire, coût de la vie et indexation au Luxembourg](https://lux-guide.github.io/fiches/cout-vie.html): Des salaires élevés, un logement cher, et une indexation automatique qui n'existe pas ailleurs.
-- [Ce qui change au 1er janvier 2027 au Luxembourg](https://lux-guide.github.io/fiches/changements-2027.html): Salaire minimum, impôt, crédits d'impôt, allocations familiales, complément de vie chère : les montants d'avant et d'après, sur les lois publiées.
+- [Ce qui a changé au 1er janvier 2027 au Luxembourg](https://lux-guide.github.io/fiches/changements-2027.html): Salaire minimum, impôt, crédits d'impôt, allocations familiales, complément de vie chère : les montants d'avant et d'après, sur les lois publiées.
 - [Quand l'argent manque au Luxembourg](https://lux-guide.github.io/fiches/coup-dur.html): Loyer en retard, dettes, pension alimentaire impayée : à qui s'adresser, et quelles aides existent.
 
 ## Mobilité

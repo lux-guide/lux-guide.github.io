@@ -7,17 +7,17 @@
   "lien": "https://legilux.public.lu/eli/etat/leg/loi/2006/09/21/n1/consolide/20261002",
   "articles": 46,
   "ko": 63,
-  "vu": "2026-12-28"
+  "vu": "2027-01-01"
  },
  "aides-logement": {
   "nom": "Aides au logement",
   "titre": "Loi modifiée du 7 août 2023 relative aux aides individuelles au logement",
   "theme": "Logement",
-  "date": "2026-01-04",
-  "lien": "https://legilux.public.lu/eli/etat/leg/loi/2023/08/07/a554/consolide/20260104",
+  "date": "2027-01-01",
+  "lien": "https://legilux.public.lu/eli/etat/leg/loi/2023/08/07/a554/consolide/20270101",
   "articles": 59,
-  "ko": 102,
-  "vu": "2026-12-28"
+  "ko": 103,
+  "vu": "2027-01-01"
  },
  "logement-abordable": {
   "nom": "Logement abordable",
@@ -27,7 +27,7 @@
   "lien": "https://legilux.public.lu/eli/etat/leg/loi/2023/08/07/a611/consolide/20261002",
   "articles": 100,
   "ko": 165,
-  "vu": "2026-12-28"
+  "vu": "2027-01-01"
  },
  "subvention-loyer": {
   "nom": "Subvention de loyer",
@@ -37,7 +37,7 @@
   "lien": "https://legilux.public.lu/eli/etat/leg/loi/2022/07/22/a396/consolide/20220801",
   "articles": 18,
   "ko": 25,
-  "vu": "2026-12-28"
+  "vu": "2027-01-01"
  },
  "copropriete": {
   "nom": "Copropriété",
@@ -47,17 +47,17 @@
   "lien": "https://legilux.public.lu/eli/etat/leg/loi/1975/05/16/n1/consolide/20240301",
   "articles": 43,
   "ko": 37,
-  "vu": "2026-12-28"
+  "vu": "2027-01-01"
  },
  "travail": {
   "nom": "Code du travail",
   "titre": "Code du travail",
   "theme": "Travail",
-  "date": "2026-12-19",
-  "lien": "https://legilux.public.lu/eli/etat/leg/loi/2006/07/31/n2/consolide/20261219",
+  "date": "2027-01-01",
+  "lien": "https://legilux.public.lu/eli/etat/leg/loi/2006/07/31/n2/consolide/20270101",
   "articles": 1187,
   "ko": 1733,
-  "vu": "2026-12-28"
+  "vu": "2027-01-01"
  },
  "immigration": {
   "nom": "Séjour et immigration",
@@ -67,7 +67,7 @@
   "lien": "https://legilux.public.lu/eli/etat/leg/loi/2008/08/29/n1/consolide/20261205",
   "articles": 203,
   "ko": 370,
-  "vu": "2026-12-28"
+  "vu": "2027-01-01"
  },
  "nationalite": {
   "nom": "Nationalité",
@@ -77,7 +77,7 @@
   "lien": "https://legilux.public.lu/eli/etat/leg/loi/2017/03/08/a289/consolide/20241224",
   "articles": 109,
   "ko": 87,
-  "vu": "2026-12-28"
+  "vu": "2027-01-01"
  },
  "registre": {
   "nom": "Déclaration d'arrivée, carte d'identité",
@@ -87,17 +87,17 @@
   "lien": "https://legilux.public.lu/eli/etat/leg/loi/2013/06/19/n3/consolide/20220731",
   "articles": 55,
   "ko": 71,
-  "vu": "2026-12-28"
+  "vu": "2027-01-01"
  },
  "revis": {
   "nom": "Revis, revenu d'inclusion",
   "titre": "Loi modifiée du 28 juillet 2018 relative au revenu d'inclusion sociale",
   "theme": "Aides et santé",
-  "date": "2026-06-12",
-  "lien": "https://legilux.public.lu/eli/etat/leg/loi/2018/07/28/a630/consolide/20260612",
+  "date": "2027-01-01",
+  "lien": "https://legilux.public.lu/eli/etat/leg/loi/2018/07/28/a630/consolide/20270101",
   "articles": 55,
-  "ko": 65,
-  "vu": "2026-12-28"
+  "ko": 66,
+  "vu": "2027-01-01"
  },
  "etudes": {
   "nom": "Aide aux études",
@@ -107,7 +107,7 @@
   "lien": "https://legilux.public.lu/eli/etat/leg/loi/2014/07/24/n1/consolide/20220801",
   "articles": 14,
   "ko": 34,
-  "vu": "2026-12-28"
+  "vu": "2027-01-01"
  },
  "jeunesse": {
   "nom": "Garde d'enfants, chèque-service",
@@ -117,7 +117,7 @@
   "lien": "https://legilux.public.lu/eli/etat/leg/loi/2008/07/04/n1/consolide/20260101",
   "articles": 46,
   "ko": 83,
-  "vu": "2026-12-28"
+  "vu": "2027-01-01"
  },
  "partenariat": {
   "nom": "Partenariat (Pacs)",
@@ -127,7 +127,7 @@
   "lien": "https://legilux.public.lu/eli/etat/leg/loi/2004/07/09/n3/consolide/20181101",
   "articles": 35,
   "ko": 69,
-  "vu": "2026-12-28"
+  "vu": "2027-01-01"
  },
  "civil": {
   "nom": "Code civil",
@@ -137,7 +137,7 @@
   "lien": "https://legilux.public.lu/eli/etat/leg/loi/1804/03/21/n1/consolide/20261201",
   "articles": 2263,
   "ko": 1099,
-  "vu": "2026-12-28"
+  "vu": "2027-01-01"
  },
  "consommation": {
   "nom": "Code de la consommation",
@@ -147,7 +147,7 @@
   "lien": "https://legilux.public.lu/eli/etat/leg/loi/2011/04/08/n2/consolide/20261120",
   "articles": 389,
   "ko": 884,
-  "vu": "2026-12-28"
+  "vu": "2027-01-01"
  },
  "assurance": {
   "nom": "Contrat d'assurance",
@@ -157,6 +157,6 @@
   "lien": "https://legilux.public.lu/eli/etat/leg/loi/1997/07/27/n10/consolide/20251125",
   "articles": 148,
   "ko": 129,
-  "vu": "2026-12-28"
+  "vu": "2027-01-01"
  }
 }
