@@ -8,6 +8,7 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "how does a joint account with my husband work": "banque", "can I go to the gym while on sick leave": "maladie", "which language do they speak at the nursery": "garde",
     "ING is closing my account, what now": "banque", "what welcome offers do the banks have in Luxembourg": "banque",
     "why is my net salary lower in January": "impots_classes",
     "what is Wero": "banque", "send money to my family in Brazil": "banque", "how do I cancel a direct debit from my account": "banque",
@@ -121,6 +122,7 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "posso trabalhar durante a baixa médica": "maladie",
     "o ING fecha a minha conta, o que fazer": "banque",
     "porque o meu salário líquido baixou em janeiro": "impots_classes",
     "enviar dinheiro para Cabo Verde": "banque", "quero fechar a minha conta do banco": "banque",
@@ -235,6 +237,7 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "darf ich krankgeschrieben Sport treiben": "maladie",
     "ING schließt mein Konto, was nun": "banque",
     "warum ist mein Nettogehalt im Januar niedriger": "impots_classes",
     "Geld nach Brasilien schicken": "banque", "was ist der Nachfolger von Payconiq": "banque",
@@ -348,6 +351,7 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "che lingua parlano i bambini all'asilo nido": "garde",
     "offerte di benvenuto delle banche in Lussemburgo": "banque",
     "voglio mandare soldi alla mia famiglia in Brasile": "banque",
     "quale banca scegliere in Lussemburgo": "banque",
@@ -461,6 +465,7 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "abrir una cuenta conjunta con mi pareja": "banque",
     "ofertas de bienvenida de los bancos en Luxemburgo": "banque",
     "enviar dinero a mi familia en Brasil": "banque",
     "qué banco elegir en Luxemburgo": "banque",

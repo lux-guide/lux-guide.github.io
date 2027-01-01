@@ -123,6 +123,8 @@ window.CHAT = (function () {
   // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
+    [/^.{0,20}(vacances|voyage|partir|voyager).{0,25}(arret|conge) (de )?maladie.{0,15}$/, "ai je le droit de sortir ou de partir a l etranger pendant un arret maladie"],
+    [/^.{0,15}vendre (ma|sa|une) voiture (en|a l) ?(france|belgique|allemagne|etranger).{0,10}$/, "comment vendre ma voiture au luxembourg"],
     [/^(mon |ma )?(enfant|bebe|fils|fille) (est )?malade.{0,30}$/, "mon enfant est malade puis je rester a la maison"],
     [/^(travailler|je travaille|dois je travailler) (le )?(1er|premier|1) (janvier|mai|novembre).{0,20}$/, "mon patron peut il me faire travailler un jour ferie"],
     [/^.{0,20}(combien de temps|quel delai|delai).{0,20}passeport.{0,15}$/, "comment faire un passeport"],
