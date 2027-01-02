@@ -8,6 +8,7 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "I inherited money from abroad": "deces", "how to become an apprentice": "etudes", "early retirement at 57": "pension",
     "my overtime is taxed in Germany": "frontalier", "cross-border worker parental leave": "conge_parental",
     "can they fire me while I am sick": "maladie", "where can I get free food": "coup_dur",
     "I feel so depressed, what can I do": "sante_pratique", "my father can't live alone anymore": "handicap", "nursing home cost": "handicap",
@@ -146,6 +147,7 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "herança do estrangeiro": "deces", "reforma antecipada": "pension", "prémio bicicleta elétrica": "transport",
     "fronteiriço licença parental": "conge_parental",
     "onde posso comer grátis": "coup_dur",
     "o meu filho tem febre": "sante_pratique",
@@ -284,6 +286,7 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "Erbe aus dem Ausland": "deces", "mein Diplom anerkennen lassen": "emploi",
     "Grenzgänger Überstunden Steuergutschrift": "frontalier", "Grenzgänger Elternzeit": "conge_parental",
     "wo gibt es kostenlos Essen": "coup_dur",
     "ich suche einen Frauenarzt": "sante_pratique", "ich habe mich ausgesperrt": "probleme_logement",
@@ -424,6 +427,7 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "eredità dall'estero": "deces", "pensione anticipata": "pension", "tirocinio pagato": "etudes", "bonus bici elettrica": "transport",
     "frontaliere congedo parentale": "conge_parental",
     "dove trovo il banco alimentare": "coup_dur",
     "mio figlio ha la febbre": "sante_pratique", "sono depresso da mesi": "sante_pratique",
@@ -563,6 +567,7 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "herencia del extranjero": "deces", "jubilación anticipada": "pension",
     "fronterizo permiso parental": "conge_parental",
     "dónde hay un banco de alimentos": "coup_dur",
     "mi hijo tiene fiebre": "sante_pratique", "busco un ginecólogo": "sante_pratique",

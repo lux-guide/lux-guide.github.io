@@ -123,6 +123,15 @@ window.CHAT = (function () {
   // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
+    [/^(je suis )?enceinte.{0,20}(dis|dire|annonce|annoncer|previens|prevenir).{0,20}(patron|employeur|chef|travail)$|^quand (dire|annoncer) ma grossesse.{0,25}$/, "je suis enceinte que dois je faire"],
+    [/^(logement|appartement) (social|abordable).{0,12}(comment (faire|demander|avoir)|demande|inscription)$/, "comment demander un logement social ou abordable a louer"],
+    [/^(jour ferie travaille|travailler? (un|les) jours? feries?).{0,12}(paye|combien).{0,12}$/, "mon patron peut il me faire travailler un jour ferie"],
+    [/^.{0,20}(mi temps|temps partiel).{0,20}heures? supp?(lementaires?)?$/, "puis je refuser les heures supplementaires"],
+    [/^changer d assurance (auto|voiture|habitation)$/, "comment resilier mon assurance auto ou habitation"],
+    [/^.{0,20}(voiture|auto|vehicule).{0,30}(fourriere|enlevee?|remorquee?)$/, "ma voiture est a la fourriere comment la recuperer"],
+    [/^.{0,20}(recois|recu|touche|fait) un heritage (de|a) l etranger$|^.{0,12}herit(e|age).{0,12} (a|de) l etranger$/, "j herite d un parent qui vivait dans un autre pays dois je payer ici"],
+    [/^.{0,25}(devenir|etre) apprentie?$/, "comment faire un apprentissage"],
+    [/^cheques? formation$|^formation payee par (l employeur|le patron|l entreprise)$/, "puis je avoir un conge pour suivre une formation"],
     [/^(je suis )?frontalier.{0,15} carte vitale$/, "je suis frontalier puis je voir un medecin dans mon pays"],
     [/^.{0,12}(quitter|quitte) (thionville|metz|nancy|arlon|longwy|treves|trier) pour (vivre|habiter|m installer)( au luxembourg| au| le)?$/, "dans quel ordre faire les demarches en arrivant"],
     [/^je travaille (au |le )?(luxembourg )?.{0,20}habite en (belgique|france|allemagne) ou .{0,12}paie.{0,3} .{0,6}impots?$/, "ou un frontalier paie t il ses impots"],
