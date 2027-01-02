@@ -8,6 +8,8 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "where can I park for free": "transport", "when do I get paid child benefit": "allocations", "how do I get health insurance": "assurance_sante",
+    "how do I register at the commune": "arrivee", "can my wife work here": "titre_sejour", "can my husband work in Luxembourg": "titre_sejour", "can I bring my dog from the UK": "animaux", "how much is childcare": "garde", "I have a European licence, can I drive here": "permis", "my employer asks for my tax card": "conseil_fiscal",
     "I missed a registered letter": "administration", "take my kids on holiday during school time": "ecole", "someone parked in front of my garage": "probleme_logement", "my car was broken into": "assurance_auto",
     "my son has dyslexia at school": "ecole", "I want a second medical opinion": "sante_pratique", "hold my mail while I am away": "demenager", "bike sharing in the city": "transport", "rent a car by the hour": "transport", "the doctor is not taking new patients": "sante_pratique",
     "my aunt left me money, do I pay tax": "deces", "unmarried couple inheritance tax": "deces",
@@ -155,6 +157,8 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "onde estacionar de graça na cidade": "transport", "quero trazer a minha mãe de Cabo Verde": "couple", "como inscrever o meu filho na escola": "ecole",
+    "como me registo na comuna": "arrivee", "a minha carta de condução é válida aqui": "permis", "a carta portuguesa é válida no Luxemburgo": "permis", "como funciona a baixa médica": "maladie", "estou doente e não posso ir trabalhar": "maladie", "como obter a ficha de impostos": "conseil_fiscal", "quanto vou pagar de impostos no salário": "impots_classes",
     "alguém estacionou à frente da minha garagem": "probleme_logement", "assaltaram o meu carro na rua": "assurance_auto",
     "a minha filha tem dislexia na escola": "ecole", "alugar carro à hora na cidade": "transport", "o médico não aceita novos pacientes": "sante_pratique",
     "a minha tia deixou-me dinheiro, pago imposto": "deces", "casal não casado herança imposto": "deces",
@@ -302,6 +306,8 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "wo kann ich kostenlos parken": "transport", "welche Schule für mein Kind": "ecole",
+    "ich bin krank was muss ich dem Arbeitgeber schicken": "maladie", "ist mein deutscher Führerschein in Luxemburg gültig": "permis", "ich bin neu hier wo muss ich mich anmelden": "arrivee",
     "jemand parkt vor meiner Garage": "probleme_logement", "mein Auto wurde aufgebrochen": "assurance_auto",
     "mein Sohn hat eine Leseschwäche in der Schule": "ecole", "ich möchte eine zweite Meinung vom Arzt": "sante_pratique", "der Arzt nimmt keine neuen Patienten": "sante_pratique",
     "meine Tante hat mir Geld hinterlassen": "deces", "unverheiratetes Paar Erbe Steuer": "deces",
@@ -451,6 +457,8 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "devo fare la dichiarazione dei redditi": "declaration_impot",
+    "come mi iscrivo al comune": "arrivee", "come funziona la malattia sul lavoro": "maladie", "sono malato e non posso andare al lavoro": "maladie", "il padrone di casa non mi restituisce la cauzione": "bail", "come ottenere la scheda delle imposte": "conseil_fiscal",
     "qualcuno ha parcheggiato davanti al mio garage": "probleme_logement",
     "mia figlia ha la dislessia a scuola": "ecole", "noleggiare una macchina a ore": "transport",
     "mia zia mi ha lasciato dei soldi in eredità": "deces", "coppia non sposata eredità imposta": "deces",
@@ -599,6 +607,7 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "cómo me registro en el ayuntamiento": "arrivee", "mi carnet de conducir español vale aquí": "permis", "cómo funciona la baja por enfermedad": "maladie", "estoy enfermo y no puedo ir a trabajar": "maladie", "cómo pedir la tarjeta de impuestos": "conseil_fiscal",
     "alguien ha aparcado delante de mi garaje": "probleme_logement", "me han forzado el coche en la calle": "assurance_auto",
     "mi hija tiene dislexia en la escuela": "ecole", "quiero una segunda opinión médica": "sante_pratique",
     "mi tía me ha dejado una herencia": "deces", "pareja no casada herencia impuesto": "deces",
