@@ -1574,7 +1574,7 @@
       schemasDemandes = [];
       var c = document.createElement("link"), n = document.createElement("script");
       c.rel = "stylesheet"; c.href = "app/schemas.css?v=1";
-      n.src = "app/schemas.js?v=2";
+      n.src = "app/schemas.js?v=3";
       n.onload = function () { schemasDemandes.forEach(function (f) { f(); }); };
       document.head.appendChild(c); document.head.appendChild(n);
     }

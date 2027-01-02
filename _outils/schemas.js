@@ -428,5 +428,91 @@ module.exports = {
       de: { t: "Vier Fragen an den Versicherer", i: [["Der Selbstbehalt", "Wie viel zahle ich selbst?", "Bei jedem Schaden"], ["Die Möbel", "Neuwert oder Zeitwert?", "Bei neueren Möbeln macht das viel aus"], ["Die Wertsachen", "Bis zu welchem Betrag?", "Oft weit unter der allgemeinen Grenze"], ["Eine lange Abwesenheit", "Bin ich noch versichert?", "Ein häufiger Ausschluss, den kaum jemand liest"]] },
       it: { t: "Quattro domande da fare all'assicuratore", i: [["La franchigia", "Quanto resta a mio carico?", "A ogni sinistro"], ["I mobili", "Valore a nuovo, o con l'usura?", "Cambia tutto per mobili recenti"], ["Gli oggetti di valore", "Fino a quale importo?", "Spesso ben sotto il massimale generale"], ["Un'assenza lunga", "Sono ancora coperto?", "Un'esclusione frequente e raramente letta"]] },
       es: { t: "Cuatro preguntas para la aseguradora", i: [["La franquicia", "¿Cuánto pago yo?", "En cada siniestro"], ["Los muebles", "¿Valor de nuevo, o con desgaste?", "Lo cambia todo con muebles recientes"], ["Los objetos de valor", "¿Hasta qué importe?", "A menudo muy por debajo del límite general"], ["Una ausencia larga", "¿Sigo cubierto?", "Una exclusión frecuente y poco leída"]] } }
+  ],
+  administration: [
+    { h: 2, type: "etapes", ic: ["village", "identite", "ecole"],
+      fr: { t: "Une démarche ouvre la suivante", i: [["D'abord","Déclarez votre arrivée à la commune","Rien n'avance sans elle"],["Elle vous donne","Le certificat de résidence","Souvent remis tout de suite au guichet"],["Il ouvre","Le chèque-service et l'école","Impossible sans ce certificat"]] },
+      en: { t: "One step opens the next", i: [["First","Declare your arrival at the commune","Nothing moves without it"],["It gives you","The residence certificate","Often handed over on the spot"],["Which opens","Childcare vouchers and school","Not possible without this certificate"]] },
+      pt: { t: "Um passo abre o seguinte", i: [["Primeiro","Declare a chegada na comuna","Nada avança sem isso"],["Recebe","O certificado de residência","Muitas vezes entregue logo ao balcão"],["Ele abre","O cheque-serviço e a escola","Impossível sem este certificado"]] },
+      de: { t: "Ein Schritt öffnet den nächsten", i: [["Zuerst","Ankunft bei der Gemeinde melden","Ohne sie geht nichts weiter"],["Sie bekommen","Die Wohnsitzbescheinigung","Oft sofort am Schalter"],["Damit geht","Betreuungsgutschein und Schule","Ohne diese Bescheinigung nicht möglich"]] },
+      it: { t: "Un passo apre il successivo", i: [["Prima","Dichiari l'arrivo al comune","Senza, non si va avanti"],["Riceve","Il certificato di residenza","Spesso consegnato subito allo sportello"],["Apre","Il buono per l'asilo e la scuola","Impossibile senza questo certificato"]] },
+      es: { t: "Un trámite abre el siguiente", i: [["Primero","Declare su llegada en el ayuntamiento","Sin eso, nada avanza"],["Recibe","El certificado de residencia","A menudo en el acto, en ventanilla"],["Abre","El cheque de guardería y la escuela","Imposible sin este certificado"]] } }
+  ],
+  luxtrust: [
+    { h: 1, type: "choix", ic: ["banque", "identite", "avion"],
+      fr: { t: "Trois clés pour entrer dans MyGuichet", i: [["LuxTrust","Par votre banque au Luxembourg","Souvent gratuit ; payant sans compte"],["La carte luxembourgeoise","Si ses certificats sont activés","À demander en même temps que la carte"],["La clé d'un autre pays","L'identité eIDAS de votre pays","Acceptée par MyGuichet"]] },
+      en: { t: "Three keys to get into MyGuichet", i: [["LuxTrust","Through your bank in Luxembourg","Often free; you pay without an account"],["The Luxembourg ID card","If its certificates are active","Ask for them when you order the card"],["A key from another country","Your country's eIDAS identity","Accepted by MyGuichet"]] },
+      pt: { t: "Três chaves para entrar no MyGuichet", i: [["LuxTrust","Pelo seu banco no Luxemburgo","Muitas vezes grátis; pago sem conta"],["O cartão luxemburguês","Se os certificados estiverem ativos","Peça-os ao mesmo tempo que o cartão"],["A chave de outro país","A identidade eIDAS do seu país","Aceite pelo MyGuichet"]] },
+      de: { t: "Drei Schlüssel zu MyGuichet", i: [["LuxTrust","Über Ihre Bank in Luxemburg","Oft kostenlos; ohne Konto kostet es"],["Der Luxemburger Ausweis","Wenn die Zertifikate aktiv sind","Beim Antrag des Ausweises mitbestellen"],["Ein Schlüssel aus dem Ausland","Die eIDAS-Identität Ihres Landes","MyGuichet erkennt sie an"]] },
+      it: { t: "Tre chiavi per entrare in MyGuichet", i: [["LuxTrust","Tramite la banca in Lussemburgo","Spesso gratis; a pagamento senza conto"],["La carta lussemburghese","Se i certificati sono attivi","Da chiedere insieme alla carta"],["La chiave di un altro Paese","L'identità eIDAS del Suo Paese","Accettata da MyGuichet"]] },
+      es: { t: "Tres llaves para entrar en MyGuichet", i: [["LuxTrust","Por su banco en Luxemburgo","A menudo gratis; de pago sin cuenta"],["El documento luxemburgués","Si sus certificados están activos","Pídalos al solicitar el documento"],["La llave de otro país","La identidad eIDAS de su país","MyGuichet la acepta"]] } }
+  ],
+  logement_abordable: [
+    { h: 3, type: "etapes", ic: ["maison", "hausse", "alerte"],
+      fr: { t: "Comment se calcule le prix de rachat", i: [["On part de","Votre prix d'achat","Moins les primes et avantages reçus"],["On ajoute","La hausse des coûts de construction","Pas celle du marché"],["On retire","L'usure et les dégâts","S'il y en a"]] },
+      en: { t: "How the buy-back price is worked out", i: [["Start with","The price you paid","Minus the grants and benefits you received"],["Add","The rise in building costs","Not the rise in the market"],["Take away","Wear and damage","If there is any"]] },
+      pt: { t: "Como se calcula o preço de recompra", i: [["Parte-se do","Preço que pagou","Menos os prémios e vantagens recebidos"],["Soma-se","A subida dos custos de construção","Não a do mercado"],["Retira-se","O desgaste e os danos","Se existirem"]] },
+      de: { t: "So wird der Rückkaufpreis berechnet", i: [["Am Anfang steht","Ihr Kaufpreis","Abzüglich der erhaltenen Prämien und Vorteile"],["Dazu kommt","Der Anstieg der Baukosten","Nicht der des Marktes"],["Abgezogen werden","Abnutzung und Schäden","Falls vorhanden"]] },
+      it: { t: "Come si calcola il prezzo di riacquisto", i: [["Si parte dal","Prezzo che ha pagato","Meno i premi e i vantaggi ricevuti"],["Si aggiunge","L'aumento dei costi di costruzione","Non quello del mercato"],["Si tolgono","L'usura e i danni","Se ci sono"]] },
+      es: { t: "Cómo se calcula el precio de recompra", i: [["Se parte del","Precio que usted pagó","Menos las primas y ventajas recibidas"],["Se suma","La subida del coste de construcción","No la del mercado"],["Se restan","El desgaste y los daños","Si los hay"]] } }
+  ],
+  impatries: [
+    { h: 2, type: "frise", p: [9,4],
+      fr: { t: "Un avantage qui a une fin", i: [["9 années au plus","La moitié du brut sans impôt","L'année d'arrivée et les huit suivantes"],["Ensuite","Impôt normal","Calculez votre prêt sur ce revenu-là"]] },
+      en: { t: "A benefit that comes to an end", i: [["9 years at most","Half of gross pay untaxed","The year you start and the next eight"],["After that","Normal tax","Base your mortgage on this income"]] },
+      pt: { t: "Uma vantagem que tem fim", i: [["9 anos no máximo","Metade do bruto sem imposto","O ano da chegada e os oito seguintes"],["Depois","Imposto normal","Calcule o empréstimo com este rendimento"]] },
+      de: { t: "Ein Vorteil mit Enddatum", i: [["Höchstens 9 Jahre","Die Hälfte des Bruttos steuerfrei","Das Startjahr und die acht folgenden"],["Danach","Normale Steuer","Planen Sie den Kredit mit diesem Einkommen"]] },
+      it: { t: "Un vantaggio che finisce", i: [["Al massimo 9 anni","Metà del lordo senza imposta","L'anno di arrivo e gli otto successivi"],["Poi","Imposta normale","Calcoli il mutuo su questo reddito"]] },
+      es: { t: "Una ventaja que se acaba", i: [["9 años como máximo","La mitad del bruto sin impuesto","El año de llegada y los ocho siguientes"],["Después","Impuesto normal","Calcule la hipoteca con estos ingresos"]] } }
+  ],
+  conges: [
+    { h: 1, type: "choix", ic: ["soleil", "calendrier", "montre"],
+      fr: { t: "Un jour férié tombe…", i: [["Un dimanche","Un jour de congé à la place","Pour tout le monde"],["Un jour où vous ne travaillez pas","Un jour de congé aussi","Le samedi, ou votre mercredi libre"],["Un jour de 4 heures ou moins","Une demi-journée en plus","Avec le salaire des heures prévues"]], n: "À prendre dans les trois mois." },
+      en: { t: "A public holiday falls…", i: [["On a Sunday","A day off instead","For everyone"],["On a day you do not work","A day off too","Saturday, or your free Wednesday"],["On a day of 4 hours or less","An extra half day","On top of pay for the planned hours"]], n: "To be taken within three months." },
+      pt: { t: "Um feriado calha…", i: [["Num domingo","Um dia de folga em troca","Para todos"],["Num dia em que não trabalha","Também um dia de folga","O sábado, ou a sua quarta-feira livre"],["Num dia de 4 horas ou menos","Mais meio dia","Além do salário das horas previstas"]], n: "A gozar nos três meses seguintes." },
+      de: { t: "Ein Feiertag fällt …", i: [["Auf einen Sonntag","Dafür ein freier Tag","Für alle"],["Auf Ihren arbeitsfreien Tag","Auch ein freier Tag","Samstag oder Ihr freier Mittwoch"],["Auf einen Tag mit höchstens 4 Stunden","Ein halber Tag zusätzlich","Plus Lohn für die geplanten Stunden"]], n: "Innerhalb von drei Monaten zu nehmen." },
+      it: { t: "Un giorno festivo cade…", i: [["Di domenica","Un giorno libero in cambio","Per tutti"],["In un giorno in cui non lavora","Anche un giorno libero","Il sabato, o il Suo mercoledì libero"],["In un giorno di 4 ore o meno","Mezza giornata in più","Oltre alla paga delle ore previste"]], n: "Da prendere entro tre mesi." },
+      es: { t: "Un festivo cae…", i: [["En domingo","Un día libre a cambio","Para todos"],["En un día que no trabaja","También un día libre","El sábado, o su miércoles libre"],["En un día de 4 horas o menos","Medio día más","Además del sueldo de las horas previstas"]], n: "Se toma en los tres meses siguientes." } }
+  ],
+  assurance_auto: [
+    { h: 1, type: "etapes", ic: ["dossier", "bouclier", "voiture"],
+      fr: { t: "Dans quel ordre s'y prendre", i: [["Avant de résilier","Demandez le relevé d'information","Votre assureur a 15 jours pour le donner"],["Puis","Signez l'assurance au Luxembourg","Le relevé joue sur le prix"],["En dernier","Immatriculez la voiture","L'attestation d'assurance est exigée"]] },
+      en: { t: "In what order to do it", i: [["Before you cancel","Ask for your claims record","Your insurer has 15 days to send it"],["Then","Sign your insurance in Luxembourg","The record affects the price"],["Last","Register the car","Proof of insurance is required"]] },
+      pt: { t: "Por que ordem fazer", i: [["Antes de rescindir","Peça o certificado de sinistralidade","A seguradora tem 15 dias para o dar"],["Depois","Assine o seguro no Luxemburgo","O certificado influencia o preço"],["Por fim","Matricule o carro","É exigida a prova do seguro"]] },
+      de: { t: "In welcher Reihenfolge", i: [["Vor der Kündigung","Schadenverlauf anfordern","Der Versicherer hat dafür 15 Tage"],["Dann","Versicherung in Luxemburg abschließen","Der Schadenverlauf bestimmt den Preis mit"],["Zuletzt","Auto anmelden","Der Versicherungsnachweis ist Pflicht"]] },
+      it: { t: "In che ordine procedere", i: [["Prima di disdire","Chieda l'attestato di rischio","L'assicuratore ha 15 giorni per darlo"],["Poi","Firmi l'assicurazione in Lussemburgo","L'attestato incide sul prezzo"],["Per ultimo","Immatricoli l'auto","Serve la prova dell'assicurazione"]] },
+      es: { t: "En qué orden hacerlo", i: [["Antes de anular","Pida el certificado de siniestralidad","Su aseguradora tiene 15 días para darlo"],["Después","Firme el seguro en Luxemburgo","El certificado influye en el precio"],["Por último","Matricule el coche","Se exige la prueba del seguro"]] } }
+  ],
+  papiers: [
+    { h: 2, type: "choix", ic: ["passeport", "avion"],
+      fr: { t: "Le passeport : normal ou urgent", i: [["Normal","7 jours ouvrables","50 euros pour un adulte"],["Urgent","3 jours","150 euros"]] },
+      en: { t: "The passport: standard or urgent", i: [["Standard","7 working days","50 euros for an adult"],["Urgent","3 days","150 euros"]] },
+      pt: { t: "O passaporte: normal ou urgente", i: [["Normal","7 dias úteis","50 euros para um adulto"],["Urgente","3 dias","150 euros"]] },
+      de: { t: "Der Pass: normal oder eilig", i: [["Normal","7 Werktage","50 Euro für Erwachsene"],["Eilig","3 Tage","150 Euro"]] },
+      it: { t: "Il passaporto: normale o urgente", i: [["Normale","7 giorni lavorativi","50 euro per un adulto"],["Urgente","3 giorni","150 euro"]] },
+      es: { t: "El pasaporte: normal o urgente", i: [["Normal","7 días laborables","50 euros para un adulto"],["Urgente","3 días","150 euros"]] } },
+    { h: 3, type: "etapes", ic: ["banque", "dossier", "village"],
+      fr: { t: "Portefeuille perdu ou volé", i: [["Tout de suite","Bloquez vos cartes bancaires","Appelez votre banque"],["Ensuite","Déclarez à la police","Au commissariat ou sur MyGuichet"],["Puis","Prévenez la commune et Guichet.lu","Carte luxembourgeoise : annulée après 7 jours ouvrables"]] },
+      en: { t: "Wallet lost or stolen", i: [["Right away","Block your bank cards","Call your bank"],["Next","Report it to the police","At a station or on MyGuichet"],["Then","Tell the commune and Guichet.lu","A Luxembourg card is cancelled after 7 working days"]] },
+      pt: { t: "Carteira perdida ou roubada", i: [["De imediato","Bloqueie os cartões do banco","Ligue ao seu banco"],["A seguir","Declare à polícia","Na esquadra ou no MyGuichet"],["Depois","Avise a comuna e o Guichet.lu","Cartão luxemburguês: anulado após 7 dias úteis"]] },
+      de: { t: "Geldbörse verloren oder gestohlen", i: [["Sofort","Bankkarten sperren lassen","Rufen Sie Ihre Bank an"],["Danach","Bei der Polizei melden","Auf der Wache oder über MyGuichet"],["Dann","Gemeinde und Guichet.lu informieren","Luxemburger Ausweis: nach 7 Werktagen ungültig"]] },
+      it: { t: "Portafoglio perso o rubato", i: [["Subito","Blocchi le carte bancarie","Chiami la banca"],["Poi","Denunci alla polizia","Al commissariato o su MyGuichet"],["Infine","Avvisi il comune e Guichet.lu","Carta lussemburghese: annullata dopo 7 giorni lavorativi"]] },
+      es: { t: "Cartera perdida o robada", i: [["Enseguida","Bloquee sus tarjetas bancarias","Llame a su banco"],["Luego","Denúncielo a la policía","En comisaría o en MyGuichet"],["Después","Avise al ayuntamiento y a Guichet.lu","Documento luxemburgués: anulado tras 7 días laborables"]] } }
+  ],
+  telecom: [
+    { h: 1, type: "etapes", ic: ["contrat", "montre", "reseau"],
+      fr: { t: "De la commande à la connexion", i: [["D'abord","Commandez, et demandez une box 4G","Plusieurs opérateurs en prêtent une"],["2 à 3 semaines","Attendez le technicien","Plus d'un mois parfois, de juin à septembre"],["Le jour dit","Soyez présent","Un rendez-vous manqué peut être facturé"]] },
+      en: { t: "From order to connection", i: [["First","Order, and ask for a 4G box","Several providers lend one"],["2 to 3 weeks","Wait for the technician","Sometimes over a month, June to September"],["On the day","Be at home","A missed appointment may be charged"]] },
+      pt: { t: "Do pedido à ligação", i: [["Primeiro","Encomende e peça uma box 4G","Vários operadores emprestam uma"],["2 a 3 semanas","Espere pelo técnico","Às vezes mais de um mês, de junho a setembro"],["No dia marcado","Esteja em casa","Uma visita falhada pode ser cobrada"]] },
+      de: { t: "Von der Bestellung zum Anschluss", i: [["Zuerst","Bestellen und 4G-Box verlangen","Mehrere Anbieter verleihen eine"],["2 bis 3 Wochen","Auf den Techniker warten","Von Juni bis September manchmal über einen Monat"],["Am Termin","Zu Hause sein","Ein verpasster Termin kann Geld kosten"]] },
+      it: { t: "Dall'ordine alla connessione", i: [["Prima","Ordini e chieda un box 4G","Diversi operatori ne prestano uno"],["Da 2 a 3 settimane","Aspetti il tecnico","A volte oltre un mese, da giugno a settembre"],["Il giorno fissato","Sia in casa","Un appuntamento mancato può essere addebitato"]] },
+      es: { t: "Del pedido a la conexión", i: [["Primero","Pida la línea y un router 4G","Varios operadores lo prestan"],["De 2 a 3 semanas","Espere al técnico","A veces más de un mes, de junio a septiembre"],["El día fijado","Esté en casa","Una cita fallida se puede cobrar"]] } },
+    { h: 4, type: "etapes", ic: ["lettre", "montre", "balance"],
+      fr: { t: "Un litige avec l'opérateur", i: [["1","Écrivez à l'opérateur","Un appel ne compte pas"],["2","Attendez sa réponse","Gardez une copie de votre lettre"],["3","Saisissez la médiation de l'ILR","Gratuite, si la réponse manque ou ne vous va pas"]] },
+      en: { t: "A dispute with your provider", i: [["1","Write to the provider","A phone call does not count"],["2","Wait for the answer","Keep a copy of your letter"],["3","Go to the ILR mediator","Free, if the answer is missing or poor"]] },
+      pt: { t: "Um conflito com o operador", i: [["1","Escreva ao operador","Um telefonema não conta"],["2","Espere pela resposta","Guarde uma cópia da carta"],["3","Recorra à mediação do ILR","Gratuita, se a resposta faltar ou não convencer"]] },
+      de: { t: "Streit mit dem Anbieter", i: [["1","Schreiben Sie dem Anbieter","Ein Anruf zählt nicht"],["2","Antwort abwarten","Kopie Ihres Schreibens aufheben"],["3","Schlichtung beim ILR beantragen","Kostenlos, wenn die Antwort fehlt oder nicht genügt"]] },
+      it: { t: "Una lite con l'operatore", i: [["1","Scriva all'operatore","Una telefonata non conta"],["2","Aspetti la risposta","Conservi una copia della lettera"],["3","Si rivolga alla mediazione dell'ILR","Gratuita, se la risposta manca o non La soddisfa"]] },
+      es: { t: "Un conflicto con el operador", i: [["1","Escriba al operador","Una llamada no cuenta"],["2","Espere la respuesta","Guarde una copia de la carta"],["3","Acuda a la mediación del ILR","Gratuita, si no hay respuesta o no le convence"]] } }
   ]
 };
