@@ -123,6 +123,16 @@ window.CHAT = (function () {
   // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
+    [/^(j ai recu une |ma )?(lettre recommandee|recommande) .{0,40}$/, "j ai un avis de passage pour un recommande combien de temps ai je"],
+    [/^(mon (fils|enfant|ado)|ma fille) (ne veut plus|refuse d|ne veut pas|a peur d)e? ?aller a l ecole$/, "mon enfant ne veut plus aller a l ecole que faire"],
+    [/^partir en vacances .{0,20}(avant la fin de l ecole|pendant l ecole|hors vacances scolaires)$/, "puis je retirer mon enfant de l ecole quelques jours"],
+    [/^.{0,30}gare(e|nt)? devant (mon garage|chez moi|ma maison|ma porte)$/, "une voiture bloque mon garage que faire"],
+    [/^(on (a|m a) |ils ont )casse (la |une )?vitre (de|a) ma voiture$/, "on a casse la vitre de ma voiture pour voler dedans que faire"],
+    [/^(mon (enfant|fils|bebe)|ma fille) a (de la |beaucoup de |40 de )?fievre$/, "mon bebe ou mon enfant est malade en pleine nuit ou aller"],
+    [/^(comment )?contester (mon|une|l) ?augmentation (de|du) loyer$/, "comment saisir la commission des loyers"],
+    [/^(je quitte|quitter|je pars du)( le| du)?( luxembourg| pays| grand duche)?( (quoi faire|que faire|quelles demarches))?$/, "je pars vivre dans un autre pays que faire avant de quitter le luxembourg"],
+    [/^(ma |la )?banque (m )?a bloque mon compte$/, "la banque ferme mon compte ou me le refuse que faire"],
+    [/^.{0,10}(prendre )?(un )?(rendez vous|rdv) chez (le|un) (dermato|dermatologue|ophtalmo|ophtalmologue|gyneco|gynecologue|cardiologue)$/, "comment trouver un medecin ou un pediatre"],
     [/^(le |mon |un )?medecin .{0,20}refuse.{0,30}$/, "un medecin peut il refuser de me prendre"],
     [/^.{0,30}vacances.{0,20}(courrier|boite aux lettres)$/, "je pars en vacances qui garde mon courrier"],
     [/^(louer )?(un |des )?velos? en libre service$/, "comment louer un velo en libre service a luxembourg"],

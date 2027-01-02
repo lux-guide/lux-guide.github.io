@@ -5,6 +5,10 @@
 "use strict";
 module.exports = {
   en: {
+    "Someone broke my car window to steal from it, what can I do?": ["my car was broken into"],
+    "A car is blocking my garage, what can I do?": ["someone parked in front of my garage"],
+    "Can I take my child out of school for a few days?": ["take my kids on holiday during school time"],
+    "I have a notice for a registered letter, how long do I have?": ["I missed a registered letter"],
     "Can a doctor refuse to take me as a patient?": ["the doctor is not taking new patients"],
     "Can I hire a car for just a few hours?": ["rent a car by the hour"],
     "How do I hire a shared bike in Luxembourg City?": ["bike sharing in the city"],
@@ -315,6 +319,8 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "Partiram o vidro do meu carro para roubar, que fazer?": ["assaltaram o meu carro na rua"],
+    "Um carro bloqueia a minha garagem, que fazer?": ["alguém estacionou à frente da minha garagem"],
     "Um médico pode recusar-me como paciente?": ["o médico não aceita novos pacientes"],
     "Posso alugar um carro só por algumas horas?": ["alugar carro à hora na cidade"],
     "O meu filho é disléxico, que ajuda há na escola?": ["a minha filha tem dislexia na escola"],
@@ -586,6 +592,8 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["cheque serviço creche", "quanto custa a creche", "quanto custa a creche"]
   },
   de: {
+    "Mein Autofenster wurde für einen Diebstahl eingeschlagen, was tun?": ["mein Auto wurde aufgebrochen"],
+    "Ein Auto blockiert meine Garage, was tun?": ["jemand parkt vor meiner Garage"],
     "Darf ein Arzt mich als Patienten ablehnen?": ["der Arzt nimmt keine neuen Patienten"],
     "Kann ich eine zweite Meinung bei einem anderen Arzt einholen?": ["ich möchte eine zweite Meinung vom Arzt"],
     "Mein Kind hat Legasthenie, welche Hilfe gibt es in der Schule?": ["mein Sohn hat eine Leseschwäche in der Schule"],
@@ -884,6 +892,7 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["Kita Kosten", "was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Un'auto blocca il mio garage, che cosa fare?": ["qualcuno ha parcheggiato davanti al mio garage"],
     "Si può noleggiare un'auto solo per qualche ora?": ["noleggiare una macchina a ore"],
     "Mio figlio è dislessico, quale aiuto c'è a scuola?": ["mia figlia ha la dislessia a scuola"],
     "Non siamo sposati: il mio compagno paga un'imposta se eredita da me?": ["coppia non sposata eredità imposta"],
@@ -1166,6 +1175,8 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido", "quanto costa l'asilo nido"]
   },
   es: {
+    "Me han roto el cristal del coche para robar, ¿qué hago?": ["me han forzado el coche en la calle"],
+    "Un coche bloquea mi garaje, ¿qué hago?": ["alguien ha aparcado delante de mi garaje"],
     "¿Puedo pedir una segunda opinión a otro médico?": ["quiero una segunda opinión médica"],
     "Mi hijo es disléxico, ¿qué ayuda hay en la escuela?": ["mi hija tiene dislexia en la escuela"],
     "No estamos casados: ¿paga mi pareja un impuesto si hereda de mí?": ["pareja no casada herencia impuesto"],

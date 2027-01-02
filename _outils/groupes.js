@@ -35,7 +35,7 @@ var G = {
   ],
   probleme_logement: [
     ["outil", /réparation|en panne|rats|dégât des eaux|moisissure|frelons/, ["Pannes, humidité, insectes", "Breakdowns, damp, insects", "Avarias, humidade, insetos", "Defekte, Feuchtigkeit, Insekten", "Guasti, umidità, insetti", "Averías, humedad, insectos"]],
-    ["village", /voisin|pelouse|neige|avions|chantier|haie/, ["Voisins et bruit", "Neighbours and noise", "Vizinhos e barulho", "Nachbarn und Lärm", "Vicini e rumore", "Vecinos y ruido"]],
+    ["village", /voisin|pelouse|mon garage|neige|avions|chantier|haie/, ["Voisins et bruit", "Neighbours and noise", "Vizinhos e barulho", "Nachbarn und Lärm", "Vicini e rumore", "Vecinos y ruido"]],
     ["eclair", /facture/, ["Factures trop élevées", "Bills that are too high", "Faturas demasiado altas", "Zu hohe Rechnungen", "Bollette troppo alte", "Facturas demasiado altas"]],
     ["cle", /./, ["Propriétaire et départ", "Landlord and moving out", "Senhorio e saída", "Vermieter und Auszug", "Proprietario e uscita", "Propietario y salida"]]
   ],
@@ -48,8 +48,8 @@ var G = {
   ecole: [
     ["ecole", /quelle école choisir|quel lycée|une autre commune|école européenne|institution européenne|inscription|à quel âge|ado arrive|à la maison/, ["Choisir et inscrire", "Choosing and enrolling", "Escolher e inscrever", "Wählen und anmelden", "Scegliere e iscrivere", "Elegir e inscribir"]],
     ["langues", /français|traduire/, ["Langues", "Languages", "Línguas", "Sprachen", "Lingue", "Idiomas"]],
-    ["main", /harcelé|du mal à l'école|maladie|handicapé|dyslexique/, ["Aide et difficultés", "Support and difficulties", "Apoio e dificuldades", "Hilfe und Schwierigkeiten", "Aiuto e difficoltà", "Ayuda y dificultades"]],
-    ["calendrier", /vacances|musique|redoubler|livres|qui décide dans|quitter l'école/, ["L'année et l'orientation", "The school year and next steps", "O ano e a orientação", "Schuljahr und weiterer Weg", "L'anno e l'orientamento", "El curso y la orientación"]]
+    ["main", /harcelé|du mal à l'école|maladie|handicapé|dyslexique|ne veut plus aller/, ["Aide et difficultés", "Support and difficulties", "Apoio e dificuldades", "Hilfe und Schwierigkeiten", "Aiuto e difficoltà", "Ayuda y dificultades"]],
+    ["calendrier", /vacances|quelques jours|musique|redoubler|livres|qui décide dans|quitter l'école/, ["L'année et l'orientation", "The school year and next steps", "O ano e a orientação", "Schuljahr und weiterer Weg", "L'anno e l'orientamento", "El curso y la orientación"]]
   ],
   transport: [
     ["tram", /train est en retard|aéroport|bus la nuit|objet dans le bus|bus scolaire|première classe|passer la frontière|train gratuit|le train est-il|transports publics/, ["Bus, tram et train", "Bus, tram and train", "Autocarro, elétrico e comboio", "Bus, Tram und Bahn", "Autobus, tram e treno", "Autobús, tranvía y tren"]],
@@ -87,6 +87,11 @@ var G = {
     ["impot", /impôt|imposé|déclarer|csg/, ["Impôts", "Taxes", "Impostos", "Steuern", "Imposte", "Impuestos"]],
     ["soin", /sécurité sociale|accoucher|médecin|télétravail/, ["Santé, sécurité sociale, télétravail", "Health, social security, home working", "Saúde, segurança social, teletrabalho", "Gesundheit, Sozialversicherung, Homeoffice", "Salute, previdenza, telelavoro", "Salud, seguridad social, teletrabajo"]],
     ["frontiere", /./, ["Habiter et acheter de l'autre côté", "Living and shopping across the border", "Viver e comprar do outro lado", "Jenseits der Grenze wohnen und einkaufen", "Vivere e comprare oltre confine", "Vivir y comprar al otro lado"]]
+  ],
+  assurance_auto: [
+    ["alerte", /accident|panne|abîmé|cassé/, ["Accident, panne, vol", "Accident, breakdown, theft", "Acidente, avaria, roubo", "Unfall, Panne, Diebstahl", "Incidente, guasto, furto", "Accidente, avería, robo"]],
+    ["contrat", /assurance|tous risques|assurer|au contrat/, ["Choisir ou changer d'assurance", "Choosing or changing insurance", "Escolher ou mudar de seguro", "Versicherung wählen oder wechseln", "Scegliere o cambiare assicurazione", "Elegir o cambiar de seguro"]],
+    ["route", /pneus|vitesse|alcool|siège|ceinture|conduire/, ["Règles de la route", "Rules of the road", "Regras da estrada", "Regeln im Verkehr", "Regole della strada", "Normas de circulación"]]
   ],
   conges: [
     ["calendrier", /férié/, ["Jours fériés", "Public holidays", "Feriados", "Feiertage", "Giorni festivi", "Festivos"]],
