@@ -8,6 +8,9 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "my father died in Portugal": "deces", "my mother passed away": "deces", "my mother needs help at home": "handicap",
+    "my husband is sick": "sante_pratique", "my wife is very ill": "sante_pratique", "my husband wants to learn German": "langues",
+    "my husband is violent": "violences", "my wife hits me": "violences", "my partner threatens me": "violences", "my husband lost his job": "chomage", "I am sick and cannot go to work": "maladie", "my husband has a job in Luxembourg and me": "emploi",
     "where can I park for free": "transport", "when do I get paid child benefit": "allocations", "how do I get health insurance": "assurance_sante",
     "how do I register at the commune": "arrivee", "can my wife work here": "titre_sejour", "can my husband work in Luxembourg": "titre_sejour", "can I bring my dog from the UK": "animaux", "how much is childcare": "garde", "I have a European licence, can I drive here": "permis", "my employer asks for my tax card": "conseil_fiscal",
     "I missed a registered letter": "administration", "take my kids on holiday during school time": "ecole", "someone parked in front of my garage": "probleme_logement", "my car was broken into": "assurance_auto",
@@ -157,6 +160,9 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "o meu pai faleceu": "deces", "a minha mãe morreu": "deces", "a minha mãe precisa de ajuda em casa": "handicap",
+    "o meu marido está doente": "sante_pratique",
+    "o meu marido é violento": "violences", "a minha mulher bate-me": "violences", "o meu companheiro ameaça-me": "violences", "o meu marido perdeu o emprego": "chomage",
     "onde estacionar de graça na cidade": "transport", "quero trazer a minha mãe de Cabo Verde": "couple", "como inscrever o meu filho na escola": "ecole",
     "como me registo na comuna": "arrivee", "a minha carta de condução é válida aqui": "permis", "a carta portuguesa é válida no Luxemburgo": "permis", "como funciona a baixa médica": "maladie", "estou doente e não posso ir trabalhar": "maladie", "como obter a ficha de impostos": "conseil_fiscal", "quanto vou pagar de impostos no salário": "impots_classes",
     "alguém estacionou à frente da minha garagem": "probleme_logement", "assaltaram o meu carro na rua": "assurance_auto",
@@ -306,6 +312,8 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "mein Mann ist krank": "sante_pratique",
+    "mein Mann ist gewalttätig": "violences", "mein Mann schlägt mich": "violences", "mein Partner bedroht mich": "violences", "ich habe Angst vor meinem Mann": "violences", "mein Mann hat seine Arbeit verloren": "chomage",
     "wo kann ich kostenlos parken": "transport", "welche Schule für mein Kind": "ecole",
     "ich bin krank was muss ich dem Arbeitgeber schicken": "maladie", "ist mein deutscher Führerschein in Luxemburg gültig": "permis", "ich bin neu hier wo muss ich mich anmelden": "arrivee",
     "jemand parkt vor meiner Garage": "probleme_logement", "mein Auto wurde aufgebrochen": "assurance_auto",
@@ -457,6 +465,9 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "mia madre ha bisogno di aiuto in casa": "handicap",
+    "mio marito è malato": "sante_pratique",
+    "mio marito è violento": "violences", "mia moglie mi picchia": "violences", "il mio compagno mi minaccia": "violences", "mio marito ha perso il lavoro": "chomage", "mio marito può lavorare in Lussemburgo": "titre_sejour",
     "devo fare la dichiarazione dei redditi": "declaration_impot",
     "come mi iscrivo al comune": "arrivee", "come funziona la malattia sul lavoro": "maladie", "sono malato e non posso andare al lavoro": "maladie", "il padrone di casa non mi restituisce la cauzione": "bail", "come ottenere la scheda delle imposte": "conseil_fiscal",
     "qualcuno ha parcheggiato davanti al mio garage": "probleme_logement",
@@ -607,6 +618,9 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "mi madre ha fallecido": "deces", "mi madre necesita ayuda en casa": "handicap",
+    "mi marido está enfermo": "sante_pratique",
+    "mi marido es violento": "violences", "mi mujer me pega": "violences", "mi pareja me amenaza": "violences", "mi marido ha perdido el trabajo": "chomage", "puede trabajar mi marido aquí": "titre_sejour",
     "cómo me registro en el ayuntamiento": "arrivee", "mi carnet de conducir español vale aquí": "permis", "cómo funciona la baja por enfermedad": "maladie", "estoy enfermo y no puedo ir a trabajar": "maladie", "cómo pedir la tarjeta de impuestos": "conseil_fiscal",
     "alguien ha aparcado delante de mi garaje": "probleme_logement", "me han forzado el coche en la calle": "assurance_auto",
     "mi hija tiene dislexia en la escuela": "ecole", "quiero una segunda opinión médica": "sante_pratique",

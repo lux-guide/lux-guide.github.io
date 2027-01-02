@@ -123,6 +123,10 @@ window.CHAT = (function () {
   // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
+    [/^(mon (mari|compagnon|conjoint|pere)|ma (femme|compagne|mere)) est (tres |gravement )?malade$/, "comment trouver un medecin ou un pediatre"],
+    [/^(mon (mari|compagnon|conjoint)|ma (femme|compagne)) (veut|voudrait|cherche a) travailler( ici)?$/, "comment trouver un travail"],
+    [/^.{0,30}(ma |la |une )facade.{0,30}$/, "faut il un permis pour un abri de jardin ou de petits travaux"],
+    [/^(je veux |je voudrais )?louer une chambre (de|dans) (ma maison|mon appartement|mon logement)$/, "je veux louer mon appartement quelles sont mes obligations"],
     [/^(j ai recu une |ma )?(lettre recommandee|recommande) .{0,40}$/, "j ai un avis de passage pour un recommande combien de temps ai je"],
     [/^(mon (fils|enfant|ado)|ma fille) (ne veut plus|refuse d|ne veut pas|a peur d)e? ?aller a l ecole$/, "mon enfant ne veut plus aller a l ecole que faire"],
     [/^partir en vacances .{0,20}(avant la fin de l ecole|pendant l ecole|hors vacances scolaires)$/, "puis je retirer mon enfant de l ecole quelques jours"],
