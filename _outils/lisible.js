@@ -21,7 +21,11 @@ function icone(n) {
   if (!trace) throw new Error("Icône inconnue : " + n);
   return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + trace + "</svg>";
 }
-function dire(v, l) { return String(v).replace(".", l === "en" ? "." : ","); }
+// La virgule des décimales et la séparation des milliers, selon la langue.
+function dire(v, l) {
+  var p = String(v).split("."), m = l === "en" ? "," : l === "fr" || l === "pt" ? "\u00a0" : ".";
+  return p[0].replace(/\B(?=(\d{3})+$)/g, m) + (p[1] ? (l === "en" ? "." : ",") + p[1] : "");
+}
 function schema(x, l) {
   var T = x[l], corps;
   if (!T) throw new Error("Schéma sans texte en " + l + " : " + x.fr.t);
