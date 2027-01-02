@@ -240,3 +240,10 @@ Dans `_outils/forums.js`, `plus` donne les questions repliées d'un thème et `d
 ## Le graphe du guide
 
 `_outils/graphe.js` dit ce qui va avec quoi : quelle démarche se fait avant, à quoi elle donne droit, ce qu'elle change, où aller si elle se passe mal. Une ligne par lien : `bail > emmenagement : mot-preuve`. Le mot-preuve doit se trouver dans le texte d'une des deux fiches, sinon `pages.js` s'arrête et dit quel lien relire. Une nouvelle fiche doit avoir au moins un lien. Le bloc des fiches, la page `plan/` et `graphe.json` se refont avec `node _outils/pages.js`.
+
+## Les questions rangées par thème
+
+Les fiches qui ont dix-sept questions ou plus les rangent par thème, avec un sommaire : voir
+`_outils/groupes.js`. Une nouvelle question se place toute seule d'après ses mots. Si
+`node _outils/pages.js` écrit « Sans thème », ajouter un mot au bon thème dans ce fichier. Quand une
+autre fiche dépasse dix-sept questions, lui donner aussi ses thèmes, en six langues.

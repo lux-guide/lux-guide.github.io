@@ -136,9 +136,23 @@ function titreSeo(f) { return /Luxembourg/i.test(f.titre) ? f.titre : f.titre + 
 // compte plus de vingt, soit dix-huit écrans de téléphone tout ouvert. L'ancre est sur la réponse et
 // non sur le titre : le navigateur ouvre alors le repli tout seul, sans script.
 var REPLI = 5;
-function questionsPage(faq, id_) {
+// Une longue fiche range ses questions par thème (_outils/groupes.js), avec un sommaire en tête.
+// « cles » : les mêmes questions en français, car le thème se lit sur elles.
+function questionsPage(faq, id_, l, cles) {
   // La page d'aide en cas de violences ne cache jamais rien.
-  var plie = faq.length > REPLI && id_ !== "violences";
+  var plie = faq.length > REPLI && id_ !== "violences", R = GROUPES.ranger(id_, cles, l);
+  if (R) {
+    var th = COULEUR[ficheDe(id_).cat];
+    return '<nav class="fp-sommaire ' + th + '" aria-label="' + (l === "fr" ? "Questions par thème" : LG[l].questions[1]) + '">' + R.map(function (r) {
+      return '<a href="#q-' + ancre(r.nom) + '"><span class="ico-c">' + ICONES.icone(r.ic, "../") + "</span><span>" + esc(r.nom) + "</span><small>" + r.n.length + "</small></a>";
+    }).join("") + "</nav>\n" + R.map(function (r) {
+      return '<section class="fp-groupe ' + th + '" aria-labelledby="q-' + ancre(r.nom) + '">\n<h3 id="q-' + ancre(r.nom) + '"><span class="ico-c">' + ICONES.icone(r.ic, "../") + "</span>" + esc(r.nom) + "</h3>\n" +
+        questionsListe(r.n.map(function (i) { return faq[i]; }), plie).replace(/<(\/?)h3/g, "<$1h4") + "</section>\n";
+    }).join("");
+  }
+  return questionsListe(faq, plie);
+}
+function questionsListe(faq, plie) {
   return faq.map(function (q) {
     var id = ' id="' + ancre(q[0]) + '"', titre = esc(q[0]);
     return plie ? '<details class="fp-q"><summary><h3>' + titre + "</h3></summary><p" + id + ">" + appels(q[1]) + "</p></details>\n"
@@ -190,7 +204,7 @@ function tete(o) {
     '<link rel="preload" href="../assets/polices/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>\n' +
     '<link rel="preload" href="../assets/polices/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>\n' +
     '<link rel="stylesheet" href="../' + v("app/styles.css") + '">\n<link rel="stylesheet" href="../' + v("app/entete.css") + '">\n' +
-    '<link rel="stylesheet" href="../fiches/page.css?v=15">\n' + (o.tableau ? '<link rel="stylesheet" href="../app/tableau.css?v=2">\n<script src="../app/tableau.js?v=1" defer></script>\n' : "") + (o.css ? '<link rel="stylesheet" href="' + o.css + '">\n' : "") +
+    '<link rel="stylesheet" href="../fiches/page.css?v=16">\n' + (o.tableau ? '<link rel="stylesheet" href="../app/tableau.css?v=2">\n<script src="../app/tableau.js?v=1" defer></script>\n' : "") + (o.css ? '<link rel="stylesheet" href="' + o.css + '">\n' : "") +
     '<script type="application/ld+json">' + JSON.stringify(o.ld).replace(/</g, "\\u003c") + "</script>\n" +
     '<script src="../' + v("app/mesure.js") + '" defer' + sujetDe(o) + '></script>\n</head>\n<body>\n\n' +
     (o.la ? enteteTrad(o.la, o.langues) : '<header class="top" id="entete" data-racine="../"></header>\n<script src="../' + v("app/entete.js") + '"></script>\n\n');
@@ -286,7 +300,7 @@ function fiche(f) {
   h.push(autour(f.id, "fr"));
   if (qs.length) {
     h.push('<h2 id="questions">' + (qs.length > 1 ? "Questions fréquentes" : "Question fréquente") + "</h2>\n");
-    h.push(questionsPage(qs.map(function (q) { return [q.q, q.a]; }), f.id));
+    h.push(questionsPage(qs.map(function (q) { return [q.q, q.a]; }), f.id, "fr", qs.map(function (q) { return q.q; })));
   }
   h.push('</article>\n<aside class="detail-cote">\n<div class="bloc cle" id="essentiel"><h2>À retenir</h2><ul>' +
     f.aRetenir.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul></div>\n");
@@ -310,7 +324,7 @@ function fiche(f) {
   } };
 }
 
-var ICONES = require("./icones.js");
+var ICONES = require("./icones.js"), GROUPES = require("./groupes.js");
 // La couleur d'un thème est celle de sa famille dans le menu (app/entete.css).
 var COULEUR = { Administratif: "th-demarches", Sante: "th-vivre", Logement: "th-logement", Travail: "th-travail", Quotidien: "th-vivre", Impots: "th-argent", Famille: "th-vivre", Finances: "th-argent", Mobilite: "th-demarches" };
 function sommaire() {
@@ -729,7 +743,7 @@ function ficheTrad(l, id) {
     h.push(table(x));
   });
   h.push(autour(id, l));
-  h.push('<h2 id="questions">' + L.questions[faq.length > 1 ? 1 : 0] + "</h2>\n" + questionsPage(faq, id));
+  h.push('<h2 id="questions">' + L.questions[faq.length > 1 ? 1 : 0] + "</h2>\n" + questionsPage(faq, id, l, l === "en" ? qs.map(function (q) { return q.q; }) : t.faq.map(function (x) { return x[0]; })));
   h.push('</article>\n<aside class="detail-cote">\n<div class="bloc cle" id="essentiel"><h2>' + L.cle + "</h2><ul>" + t.aRetenir.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul></div>\n");
   // Le nom d'une source reste en français hors anglais : c'est celui de la page qu'on va lire.
   h.push('<div class="bloc" id="sources"><h2>' + L.sources + '</h2><p class="hint">' + L.resume + "</p>" + replierSources(f.sources.map(function (s, i) {

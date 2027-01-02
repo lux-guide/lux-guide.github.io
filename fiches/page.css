@@ -14,15 +14,23 @@
 .fp-q summary, .fp-plus summary { cursor: pointer; list-style: none; }
 .fp-q summary::-webkit-details-marker, .fp-plus summary::-webkit-details-marker { display: none; }
 .fp-q summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 48px; padding: 12px 0; }
-.fp-q summary h3 { margin: 0; line-height: 1.4; }
+.fp-q summary h3, .fp-q summary h4 { margin: 0; line-height: 1.4; }
+.fp-q summary h4 { font-size: 16.5px; }
 .fp-q summary::after { content: "+"; flex: none; font-size: 22px; line-height: 1; color: var(--muted); }
 .fp-q[open] summary::after { content: "\2212"; }
-.fp-q summary:hover h3 { text-decoration: underline; text-underline-offset: 3px; }
+.fp-q summary:hover h3, .fp-q summary:hover h4 { text-decoration: underline; text-underline-offset: 3px; }
 .fp-q summary h2 { margin: 0; }
 .fp-q summary h2 small { margin-left: 4px; font: 500 15px var(--sans, sans-serif); color: var(--muted); }
 .fp-theme { scroll-margin-top: 8px; }
 .fp-theme .fp-liste { margin: 14px 0 34px; }
 .fp-q p { margin: 0 0 18px; scroll-margin-top: 170px; }
+/* Une longue fiche : ses questions rangées par thème, et le sommaire des thèmes. */
+.fp-sommaire { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 8px; margin: 16px 0 8px; }
+.fp-sommaire a { display: flex; align-items: center; gap: 12px; min-height: 52px; box-sizing: border-box; padding: 8px 14px 8px 10px; border: 1px solid var(--border); border-radius: 12px; color: inherit; font-size: 15px; font-weight: 550; line-height: 1.3; text-decoration: none; }
+.fp-sommaire a:hover, .fp-sommaire a:focus-visible { border-color: currentColor; }
+.fp-sommaire small { margin-left: auto; font-size: 14px; font-weight: 500; color: var(--muted); }
+.fp-groupe h3 { display: flex; align-items: center; gap: 12px; margin: 38px 0 12px; font-size: 19px; line-height: 1.3; scroll-margin-top: 90px; }
+@media print { .fp-sommaire { display: none; } }
 .fp-plus summary { padding: 10px 0; font-weight: 600; }
 .fp-plus summary::before { content: "+ "; }
 .fp-plus[open] summary::before { content: "\2212  "; }
