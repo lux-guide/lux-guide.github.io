@@ -1,5 +1,19 @@
 [
  {
+  "id": "declaration-2026",
+  "date": "2027-01-02",
+  "fin": "2027-04-12",
+  "theme": "Impôts",
+  "titre": "Déclaration d'impôt 2026 : les formulaires arrivent le 5 avril",
+  "resume": "Le fisc mettra en ligne les formulaires de l'année 2026 le lundi 5 avril 2027. Vous aurez ensuite jusqu'au 31 décembre 2027 pour déclarer.",
+  "change": "Inutile de chercher le formulaire de 2026 avant cette date. Préparez votre certificat de salaire et vos attestations d'assurance, de prêt ou de garde d'enfants.",
+  "source": [
+   "Administration des contributions directes, formulaires des particuliers",
+   "https://impotsdirects.public.lu/fr/formulaires/pers_physiques.html"
+  ],
+  "fiche": "declaration_impot"
+ },
+ {
   "id": "vie-chere-2027",
   "date": "2026-12-31",
   "une": true,
@@ -396,5 +410,19 @@
    "Guichet.lu, 12 novembre 2026",
    "https://guichet.public.lu/fr/citoyens/actualites/2026/novembre/12-phishing.html"
   ]
+ },
+ {
+  "id": "housing-bond-2027",
+  "date": "2027-01-01",
+  "fin": "2027-01-22",
+  "theme": "Argent",
+  "titre": "Housing Bond : prêter à l'État du 14 au 22 janvier",
+  "resume": "L'État emprunte 250 millions d'euros aux particuliers pour payer des logements abordables. On peut prêter de 1 000 à 100 000 euros par personne et par banque, pour 3 ans.",
+  "change": "Cela se fait auprès de sa banque, dès le 14 janvier à 14 heures. Le taux est annoncé à ce moment-là, et celle de 2026 était partie en moins d'une journée.",
+  "source": [
+   "Spuerkeess, Housing Bond",
+   "https://www.spuerkeess.lu/fr/housing-bond/"
+  ],
+  "fiche": "banque"
  }
 ]

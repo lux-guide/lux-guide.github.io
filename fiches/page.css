@@ -334,3 +334,6 @@ a.btn { text-decoration: none; }
   .gr-r dd { gap: 10px 18px; }
 }
 @media print { .gr { display: none; } }
+/* Un numéro à appeler : en gras, d'un seul tenant, avec assez de place autour pour le doigt. */
+a[href^="tel:"] { font-weight: 650; text-decoration: none !important; white-space: nowrap; padding: .28em .3em; margin: 0 -.12em; border-radius: 7px; background: color-mix(in srgb, currentColor 8%, transparent); }
+a[href^="tel:"]:hover, a[href^="tel:"]:focus-visible { background: color-mix(in srgb, currentColor 16%, transparent); }

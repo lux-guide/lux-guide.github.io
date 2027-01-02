@@ -12,7 +12,7 @@ Reste, dès que c'est publié :
 
 - `app/loyer.js` (ANNEE, COEF) : les coefficients de 2027, quand logement.public.lu met sa calculatrice
   à jour (le fichier du 1er janvier s'arrête à 2026).
-- `banque`, l'obligation d'État : le taux et la date (communiqué attendu mi-janvier), six langues.
+- `banque`, l'obligation d'État : dates écrites le 1er janvier 2027. Le 14 janvier après 14 heures, ajouter le taux en six langues (réponse, `_outils/offres_banques.js`, nouvelle `housing-bond-2027`). Après le 22 janvier, parler au passé.
 - Plafonds de revenu 2027 du logement abordable.
 - Barème 2027 de l'ACD : comparer les déductions de `app/bareme.js`.
 - Carburants : la taxe réduite finit le 28 février 2027, relire Legilux à cette date.

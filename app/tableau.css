@@ -58,3 +58,21 @@
   .tc td > b.tc-v { font-size: 22px; }
 }
 @media print { .tc thead { position: static; } .tc-choix { display: none; } }
+
+/* Les offres ponctuelles des banques : le gain, les deux dates, et ce qu'il reste de temps. */
+.of[hidden], .of li[hidden] { display: none; }
+.detail-texte .of ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin: 18px 0 12px; padding: 0; list-style: none; }
+.detail-texte .of li { position: relative; display: flex; flex-direction: column; margin: 0; padding: 18px; border: 1px solid var(--border); border-radius: 16px; background: var(--surface); }
+.of li::before, .of li::marker { content: none; }
+.of li small { font-size: 13.5px; font-weight: 600; color: var(--text-2); }
+.of li b { margin: 4px 0 8px; font-family: var(--serif); font-size: 25px; font-weight: 400; line-height: 1.15; color: var(--text); }
+.detail-texte .of li p { margin: 0 0 14px; font-size: 14.5px; line-height: 1.5; color: var(--text-2); }
+.of dl { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: auto 0 12px; padding-top: 12px; border-top: 1px solid var(--border); }
+.of dt { font-size: 12.5px; color: var(--muted); }
+.of dd { margin: 2px 0 0; font-size: 14px; font-weight: 600; line-height: 1.35; color: var(--text); }
+.detail-texte .of li .of-sans { margin: auto 0 12px; padding-top: 12px; border-top: 1px solid var(--border); font-size: 14px; color: var(--muted); }
+.of em { align-self: flex-start; margin: 0 0 10px; padding: 4px 11px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-size: 13px; font-style: normal; font-weight: 600; }
+.of em[hidden] { display: none; }
+.of em.of-tot { background: none; box-shadow: inset 0 0 0 1px var(--border-fort); color: var(--text-2); }
+.of li a { display: inline-flex; align-items: center; min-height: 40px; color: var(--accent); font-size: 14.5px; font-weight: 550; text-decoration: none; }
+.of li a:hover, .of li a:focus-visible { text-decoration: underline; text-underline-offset: 3px; }

@@ -111,7 +111,8 @@
     "es": "https://lux-guide.github.io/es/seguro-de-salud.html"
    },
    "organismes": [
-    "cns"
+    "cns",
+    "commune"
    ]
   },
   {
@@ -198,7 +199,9 @@
     "it": "https://lux-guide.github.io/it/scegliere-dove-vivere.html",
     "es": "https://lux-guide.github.io/es/elegir-donde-vivir.html"
    },
-   "organismes": []
+   "organismes": [
+    "police"
+   ]
   },
   {
    "id": "frontalier",
@@ -378,7 +381,9 @@
     "it": "https://lux-guide.github.io/it/comprare-casa.html",
     "es": "https://lux-guide.github.io/es/comprar-vivienda.html"
    },
-   "organismes": []
+   "organismes": [
+    "commune"
+   ]
   },
   {
    "id": "logement_abordable",
@@ -399,7 +404,9 @@
     "it": "https://lux-guide.github.io/it/casa-a-prezzo-accessibile.html",
     "es": "https://lux-guide.github.io/es/vivienda-asequible.html"
    },
-   "organismes": []
+   "organismes": [
+    "guichet"
+   ]
   },
   {
    "id": "impots_classes",
@@ -623,7 +630,8 @@
     "es": "https://lux-guide.github.io/es/banco.html"
    },
    "organismes": [
-    "commune"
+    "commune",
+    "guichet"
    ]
   },
   {
@@ -714,6 +722,7 @@
     "es": "https://lux-guide.github.io/es/guarderia.html"
    },
    "organismes": [
+    "guichet",
     "cae"
    ]
   },
@@ -1063,7 +1072,8 @@
     "es": "https://lux-guide.github.io/es/violencia-ayuda.html"
    },
    "organismes": [
-    "police"
+    "police",
+    "itm"
    ]
   },
   {
@@ -1300,7 +1310,8 @@
    },
    "organismes": [
     "commune",
-    "adem"
+    "adem",
+    "police"
    ]
   },
   {
@@ -1355,12 +1366,16 @@
     "fr": "Venir d'un pays hors de l'Union",
     "en": "Coming from outside the EU",
     "pt": "Vir de um país fora da União Europeia",
+    "de": "Aus einem Land außerhalb der EU kommen",
+    "it": "Venire da un Paese fuori dall'Unione europea",
     "es": "Venir de un país de fuera de la Unión Europea"
    },
    "page": {
     "fr": "https://lux-guide.github.io/fiches/titre-sejour.html",
     "en": "https://lux-guide.github.io/en/residence-permit.html",
     "pt": "https://lux-guide.github.io/pt/autorizacao-de-residencia.html",
+    "de": "https://lux-guide.github.io/de/aufenthaltstitel.html",
+    "it": "https://lux-guide.github.io/it/permesso-di-soggiorno.html",
     "es": "https://lux-guide.github.io/es/permiso-de-residencia.html"
    },
    "organismes": [

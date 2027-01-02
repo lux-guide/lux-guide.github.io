@@ -37,7 +37,7 @@
   // Les 906 communes de l'autre côté de la frontière : 120 Ko une fois
   // compressées, donc jamais demandées d'avance (voir frontaliersVoulus).
   var URL_FRONTALIERS = "cartes/frontaliers_kb.js?v=1";
-  var URL_GUIDE = ["app/fiches/vehicule.js?v=11", "app/kb.js?v=97", "app/avantages.js?v=12"];
+  var URL_GUIDE = ["app/fiches/vehicule.js?v=12", "app/kb.js?v=98", "app/avantages.js?v=12"];
 
   var entete = document.getElementById("entete");
   var racine = entete ? (entete.getAttribute("data-racine") || "") : "";
@@ -386,7 +386,8 @@
           panneau: it.panneau || null, page: it.page || null, rubrique: it.rubrique || null });
       });
     });
-    liste.push({ g: "outil", id: "assistant", titre: "Poser une question", sous: "Vos mots sont comparés aux fiches et aux questions du guide", meta: "", panneau: "assistant" });
+    // Le chatbot est caché de la barre (ASSISTANT_VISIBLE, app/entete.js) : la palette suit.
+    if (document.querySelector(".tab-assistant")) liste.push({ g: "outil", id: "assistant", titre: "Poser une question", sous: "Vos mots sont comparés aux fiches et aux questions du guide", meta: "", panneau: "assistant" });
     liste.push({ g: "outil", id: "admin", titre: "Paramètres", sous: "Thème, profil, vos données enregistrées", meta: "", panneau: "admin" });
     liste.forEach(function (o) {
       o.champs = [champ(o.titre, 10), champ(o.sous, 4), champ(o.meta, 3)];
