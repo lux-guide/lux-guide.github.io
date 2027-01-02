@@ -689,7 +689,10 @@
    "Mon conjoint est décédé, ai-je droit à une pension ?": "9b5a1a7bb5cd",
    "Puis-je refuser un héritage, par exemple s'il y a des dettes ?": "28b692fcb6c8",
    "Puis-je donner de l'argent à mon enfant sans passer chez le notaire ?": "c53a96e9711e",
-   "J'hérite d'un parent qui vivait dans un autre pays, dois-je payer ici ?": "af0242163334"
+   "J'hérite d'un parent qui vivait dans un autre pays, dois-je payer ici ?": "af0242163334",
+   "J'hérite d'un oncle, d'une tante, d'un frère ou d'un voisin, combien d'impôt ?": "3bf3f4aa213d",
+   "Nous ne sommes pas mariés : mon compagnon paie-t-il un impôt s'il hérite de moi ?": "3896110166ce",
+   "Combien coûte un don à un frère ou à un neveu ?": "5a354f3b2383"
   },
   "handicap": {
    "corps": "b4e74b802751",
@@ -1600,7 +1603,10 @@
    "Mon conjoint est décédé, ai-je droit à une pension ?": "9b5a1a7bb5cd",
    "Puis-je refuser un héritage, par exemple s'il y a des dettes ?": "28b692fcb6c8",
    "Puis-je donner de l'argent à mon enfant sans passer chez le notaire ?": "c53a96e9711e",
-   "J'hérite d'un parent qui vivait dans un autre pays, dois-je payer ici ?": "af0242163334"
+   "J'hérite d'un parent qui vivait dans un autre pays, dois-je payer ici ?": "af0242163334",
+   "J'hérite d'un oncle, d'une tante, d'un frère ou d'un voisin, combien d'impôt ?": "3bf3f4aa213d",
+   "Nous ne sommes pas mariés : mon compagnon paie-t-il un impôt s'il hérite de moi ?": "3896110166ce",
+   "Combien coûte un don à un frère ou à un neveu ?": "5a354f3b2383"
   },
   "handicap": {
    "corps": "b4e74b802751",
@@ -2531,7 +2537,10 @@
    "Mon conjoint est décédé, ai-je droit à une pension ?": "9b5a1a7bb5cd",
    "Puis-je refuser un héritage, par exemple s'il y a des dettes ?": "28b692fcb6c8",
    "Puis-je donner de l'argent à mon enfant sans passer chez le notaire ?": "c53a96e9711e",
-   "J'hérite d'un parent qui vivait dans un autre pays, dois-je payer ici ?": "af0242163334"
+   "J'hérite d'un parent qui vivait dans un autre pays, dois-je payer ici ?": "af0242163334",
+   "J'hérite d'un oncle, d'une tante, d'un frère ou d'un voisin, combien d'impôt ?": "3bf3f4aa213d",
+   "Nous ne sommes pas mariés : mon compagnon paie-t-il un impôt s'il hérite de moi ?": "3896110166ce",
+   "Combien coûte un don à un frère ou à un neveu ?": "5a354f3b2383"
   },
   "handicap": {
    "corps": "b4e74b802751",
@@ -3488,7 +3497,10 @@
    "Mon conjoint est décédé, ai-je droit à une pension ?": "9b5a1a7bb5cd",
    "Puis-je refuser un héritage, par exemple s'il y a des dettes ?": "28b692fcb6c8",
    "Puis-je donner de l'argent à mon enfant sans passer chez le notaire ?": "c53a96e9711e",
-   "J'hérite d'un parent qui vivait dans un autre pays, dois-je payer ici ?": "af0242163334"
+   "J'hérite d'un parent qui vivait dans un autre pays, dois-je payer ici ?": "af0242163334",
+   "J'hérite d'un oncle, d'une tante, d'un frère ou d'un voisin, combien d'impôt ?": "3bf3f4aa213d",
+   "Nous ne sommes pas mariés : mon compagnon paie-t-il un impôt s'il hérite de moi ?": "3896110166ce",
+   "Combien coûte un don à un frère ou à un neveu ?": "5a354f3b2383"
   },
   "handicap": {
    "corps": "b4e74b802751",

@@ -123,6 +123,17 @@ window.CHAT = (function () {
   // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
+    [/^je donne .{1,20} a (mon|ma) (frere|soeur|neveu|niece|ami|amie)$/, "combien coute un don a un frere ou a un neveu"],
+    [/^(mon (parrain|cousin|voisin)|ma (marraine|cousine|voisine)) m(e| a) (laisse|legue) .{1,25}$/, "j herite d un oncle d une tante d un frere ou d un voisin combien d impot"],
+    [/^on vit ensemble sans etre maries .{0,12}heritage$/, "nous ne sommes pas maries mon compagnon paie t il un impot s il herite de moi"],
+    [/^je (recois|viens de recevoir|vais recevoir|touche) un heritage d.{1,12}(tante|oncle|frere|soeur|ami|amie|cousin|cousine)$/, "j herite d un oncle d une tante d un frere ou d un voisin combien d impot"],
+    [/^mon (oncle|frere) est (mort|decede) combien .{0,20}$/, "j herite d un oncle d une tante d un frere ou d un voisin combien d impot"],
+    [/^ma (tante|soeur) est (morte|decedee) combien .{0,20}$/, "j herite d un oncle d une tante d un frere ou d un voisin combien d impot"],
+    [/^(mon (oncle|frere|ami)|ma (tante|soeur)) m a (laisse|legue) .{1,30}$/, "j herite d un oncle d une tante d un frere ou d un voisin combien d impot"],
+    [/^on (n )?est pas maries? .{0,15}(meurs|meurt|deces|heritage|herite).{0,15}$/, "nous ne sommes pas maries mon compagnon paie t il un impot s il herite de moi"],
+    [/^(le )?pacs (et )?(l )?heritage$/, "nous ne sommes pas maries mon compagnon paie t il un impot s il herite de moi"],
+    [/^heritage (et )?(le )?(pacs|concubin|concubinage)$/, "nous ne sommes pas maries mon compagnon paie t il un impot s il herite de moi"],
+    [/^(faire un don|donner de l argent|donner .{1,15}) a (mon|ma|un|une) (neveu|niece|frere|soeur|ami|amie)$/, "combien coute un don a un frere ou a un neveu"],
     [/^.{0,25}(ferme|fermee) en aout.{0,60}conges$/, "mon patron peut il m imposer mes dates de conge"],
     [/^je (rentre|retourne) .{2,20} (et )?ma retraite$/, "est ce que je perds ma retraite luxembourgeoise si je quitte le pays"],
     [/^racket( .{0,20})?$/, "mon enfant est harcele a l ecole que faire"],

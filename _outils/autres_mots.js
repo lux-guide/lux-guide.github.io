@@ -5,6 +5,8 @@
 "use strict";
 module.exports = {
   en: {
+    "We are not married: will my partner pay tax on what I leave them?": ["unmarried couple inheritance tax"],
+    "I am inheriting from an uncle, aunt, brother, sister or friend: how much tax?": ["my aunt left me money, do I pay tax"],
     "Can my boss force me to take leave on certain dates?": ["my company forces me to take holidays"],
     "Can my employer cancel or move leave that was already approved?": ["my boss cancelled my holidays"],
     "Is a session with a therapist reimbursed?": ["is a therapist covered by insurance"],
@@ -307,6 +309,8 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "Não somos casados: o meu companheiro paga imposto se herdar de mim?": ["casal não casado herança imposto"],
+    "Herdo de um tio, de uma tia, de um irmão ou de um amigo: quanto imposto pago?": ["a minha tia deixou-me dinheiro, pago imposto"],
     "O meu patrão pode impor-me as datas das férias?": ["o patrão obriga-me a tirar férias"],
     "O meu empregador pode cancelar ou mudar férias já aceites?": ["o patrão cancelou as minhas férias"],
     "A creche é gratuita durante algumas horas?": ["creche grátis para o meu filho"],
@@ -573,6 +577,8 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["cheque serviço creche", "quanto custa a creche", "quanto custa a creche"]
   },
   de: {
+    "Wir sind nicht verheiratet: Zahlt mein Partner Steuern, wenn er von mir erbt?": ["unverheiratetes Paar Erbe Steuer"],
+    "Ich erbe von Onkel, Tante, Geschwistern oder Freunden: Wie viel Steuer zahle ich?": ["meine Tante hat mir Geld hinterlassen"],
     "Darf mein Chef mir die Urlaubstermine vorschreiben?": ["mein Chef zwingt mich, Urlaub zu nehmen"],
     "Darf mein Arbeitgeber einen schon genehmigten Urlaub streichen oder verschieben?": ["mein Chef hat meinen Urlaub gestrichen"],
     "Werden Benzin, Heizöl und Flaschengas 2027 teurer?": ["wird Tanken in Luxemburg teurer"],
@@ -866,6 +872,8 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["Kita Kosten", "was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Non siamo sposati: il mio compagno paga un'imposta se eredita da me?": ["coppia non sposata eredità imposta"],
+    "Eredito da uno zio, una zia, un fratello o un amico: quanta imposta pago?": ["mia zia mi ha lasciato dei soldi in eredità"],
     "Il mio capo può impormi le date delle ferie?": ["il capo mi obbliga a prendere le ferie"],
     "Il datore di lavoro può annullare o spostare ferie già accettate?": ["il capo mi ha annullato le ferie"],
     "Come ottengo o rinnovo la carta d'identità?": ["carta d'identità scaduta"],
@@ -1144,6 +1152,8 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido", "quanto costa l'asilo nido"]
   },
   es: {
+    "No estamos casados: ¿paga mi pareja un impuesto si hereda de mí?": ["pareja no casada herencia impuesto"],
+    "Heredo de un tío, una tía, un hermano o un amigo: ¿cuánto impuesto pago?": ["mi tía me ha dejado una herencia"],
     "¿Puede mi jefe imponerme las fechas de vacaciones?": ["mi jefe me obliga a coger vacaciones"],
     "¿Puede mi empresa anular o cambiar unas vacaciones ya aceptadas?": ["mi jefe me ha anulado las vacaciones"],
     "¿Se reconoce mi título extranjero en Luxemburgo?": ["quiero homologar mi título"],
