@@ -1684,7 +1684,7 @@
         bs.appendChild(a);
       });
       // Une fiche ajoutée après la vérification d'ensemble porte sa propre date.
-      if (f.verifie) {
+      if (f.verifie && !f.sources.some(function (s) { return /page lue le/.test(s.t); })) {
         var MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
         var dv = String(f.verifie).split("-");
         bs.appendChild(el("p", "hint", "Relevé sur ces pages en " + (MOIS[Number(dv[1]) - 1] || "") + " " + dv[0] + "."));

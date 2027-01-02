@@ -17,8 +17,13 @@ var SITUATIONS = [
   ["frontalier", "outil:frontaliers", "frontalier", "chomage", "etudes"],
   ["probleme", "violences", "probleme_logement", "probleme_travail", "coup_dur", "outil:lettres"]
 ];
+// Le dessin de chaque situation, et la couleur de sa famille dans le menu.
+var ICONES = {
+  arriver: ["avion", "th-demarches"], habiter: ["maison", "th-logement"], emploi: ["mallette", "th-travail"], demenager: ["carton", "th-logement"],
+  moins: ["portefeuille", "th-argent"], reste: ["calculette", "th-argent"], frontalier: ["frontiere", "th-travail"], probleme: ["bouee", "th-aide"]
+};
 module.exports = {
-  SITUATIONS: SITUATIONS,
+  SITUATIONS: SITUATIONS, ICONES: ICONES,
   en: {
     situations: { titre: "Where do I start?", arriver: "I am moving here soon", habiter: "I am looking for a place to live", emploi: "I am looking for a job", demenager: "I live here and want to move", moins: "I want to pay less tax", reste: "What will I have left each month?", frontalier: "I work here and live across the border", probleme: "I have a problem and need help" },
     nouvelles: { titre: "What is changing now", jusqu: "Until", source: "official page, in French",

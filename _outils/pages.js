@@ -293,7 +293,8 @@ function fiche(f) {
   h.push('<div class="bloc" id="sources"><h2>Sources officielles</h2>' + replierSources(f.sources.map(function (s) {
     return /^https:\/\//.test(s.u || "") ? '<a href="' + esc(s.u) + '" target="_blank" rel="noopener">' + esc(s.t) + "</a>" : "<span>" + esc(s.t) + "</span>";
   }), function (n) { return "Voir les " + n + " autres sources"; }));
-  if (f.verifie) { var d = f.verifie.split("-"); h.push('<p class="hint">Relevé sur ces pages en ' + MOIS[Number(d[1]) - 1] + " " + d[0] + ".</p>"); }
+  // Chaque source porte déjà sa date : la mention générale vieillissait à côté.
+  if (f.verifie && !f.sources.some(function (s) { return /page lue le/.test(s.t); })) { var d = f.verifie.split("-"); h.push('<p class="hint">Relevé sur ces pages en ' + MOIS[Number(d[1]) - 1] + " " + d[0] + ".</p>"); }
   h.push('</div>\n<div class="bloc"><h2>Pour aller plus loin</h2><a href="../' + outil[0] + '"><b>' + esc(outil[1]) + '</b></a><p class="hint">' + esc(outil[2]) + "</p>" +
     '<a href="../#fiche/' + f.id + '">' + (f.guide ? "La version interactive de cette fiche, étape par étape" : "Cette fiche dans le guide") + "</a></div>\n");
   if (f.pages) h.push('<div class="bloc"><h2>Sur ce site</h2>' + f.pages.map(function (p) { return '<a href="../' + p[0] + '">' + esc(p[1]) + "</a>"; }).join("\n") + "</div>\n");
@@ -766,7 +767,8 @@ function situationsTrad(l) {
   var X = ACCUEIL[l].situations, T = TRAD[l], O = OUTILS_LANGUES[l];
   return '<section class="acc-debut"><h2>' + X.titre + '</h2>\n<div>' + ACCUEIL.SITUATIONS.map(function (s) {
     if (!X[s[0]]) throw new Error(l + "/accueil : situation sans phrase, " + s[0]);
-    return "<div><h3>" + X[s[0]] + "</h3><ul>" + s.slice(1).map(function (c) {
+    var i = ACCUEIL.ICONES[s[0]];
+    return '<div class="' + i[1] + '"><h3><span class="ico-c">' + ICONES.icone(i[0], "../") + "</span>" + X[s[0]] + "</h3><ul>" + s.slice(1).map(function (c) {
       var o = c.indexOf("outil:") === 0 && O[c.slice(6)], f = o ? { fichier: o.fichier, titre: o.h1 } : T[c];
       return f ? '<li><a href="' + f.fichier + '.html">' + esc(f.titre) + "</a></li>" : "";
     }).join("") + "</ul></div>";
@@ -800,7 +802,7 @@ function sommaireTrad(l) {
     '<script>(function(){var t=[].slice.call(document.querySelectorAll(".fp-theme"));if(innerWidth>700)t.forEach(function(d){d.open=true});function v(){var d=document.getElementById(location.hash.slice(1));if(d&&t.indexOf(d)>=0){d.open=true;d.scrollIntoView()}}v();addEventListener("hashchange",v);[].forEach.call(document.querySelectorAll(".fp-themes a"),function(a){a.addEventListener("click",function(){var h=(a.getAttribute("href")||"").split("#")[1],d=h&&document.getElementById(h);if(d&&t.indexOf(d)>=0)d.open=true})})})()</script>\n' +
     "</main>\n" + '<script src="../' + v("app/langues.js") + '" defer></script>\n';
   return { fichier: l + "/index.html", corps: h, rendre: function () {
-    return tete({ la: l, titre: I.titre(ids.length), desc: I.desc(ids.length), url: SITE + l + "/", type: "website", css: "../app/accueil.css?v=11", langues: SOMMAIRES, ld: { "@context": "https://schema.org", "@graph": [fil([[I.ariane, l + "/"]])] } }) + h + piedTrad(l);
+    return tete({ la: l, titre: I.titre(ids.length), desc: I.desc(ids.length), url: SITE + l + "/", type: "website", css: "../app/accueil.css?v=12", langues: SOMMAIRES, ld: { "@context": "https://schema.org", "@graph": [fil([[I.ariane, l + "/"]])] } }) + h + piedTrad(l);
   } };
 }
 
@@ -938,7 +940,7 @@ function blocAccueil() {
   // Trois lignes, plus une de réserve si l'une d'elles expire.
   return '<!-- nouvelles : écrit par _outils/pages.js depuis actualites/nouvelles.json -->\n    <section class="acc-nouvelles" aria-labelledby="nouvelles-titre">\n      <h2 id="nouvelles-titre">Ce qui change en ce moment</h2>\n      <ul>' +
     nouvellesUne().map(function (n) { return "<li" + (n.fin ? ' data-fin="' + n.fin + '"' : "") + '><a href="actualites/#' + n.id + '"><small>' + (n.fin ? "Jusqu'au " + dateDite(n.fin) : dateDite(n.date)) + ", " + esc(n.theme.toLowerCase()) + "</small><b>" + esc(n.titre) + "</b></a></li>"; }).join("") +
-    '</ul>\n      <p><a href="actualites/">Toutes les nouvelles utiles</a></p>\n      ' + PASSE + "\n    </section>\n    <!-- /nouvelles -->";
+    '</ul>\n      <p class="acc-portes"><a href="actualites/">Toutes les nouvelles utiles</a></p>\n      ' + PASSE + "\n    </section>\n    <!-- /nouvelles -->";
 }
 
 // ---------- Mes échéances ----------

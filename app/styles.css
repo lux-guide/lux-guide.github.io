@@ -83,7 +83,9 @@ body {
    une fois pour toutes, au lieu de le rattraper au cas par cas. */
 [hidden] { display: none !important; }
 
-a { color: var(--accent); text-underline-offset: 3px; }
+/* Un trait gris et fin : souligné en plein bleu, le lien criait plus que le texte. */
+a { color: var(--accent); text-decoration-color: var(--border-fort); text-underline-offset: 4px; }
+a:hover { text-decoration-color: currentColor; }
 img { max-width: 100%; display: block; }
 ::selection { background: color-mix(in srgb, var(--accent) 24%, transparent); }
 
