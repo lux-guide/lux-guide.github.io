@@ -451,7 +451,7 @@ window.CHAT = (function () {
       var titre = d.titre, mienne = d.mienne, communs = titre.filter(function (r) { return termes.indexOf(r) !== -1; }).length;
       var s = couverture(d.p, termes, I, true) + .12 * (titre.length ? communs / titre.length : 0);
       // Une question du guide posée telle quelle ouvre sa propre réponse, jamais celle d'une voisine.
-      if (titre.join() === termes.join()) s += 1;
+      if (titre.join() === termes.join()) s += normaliser(d.o.q) === normaliser(question) ? 2 : 1;
       if (s > bestScore && termes.some(function (t) { return mienne.indexOf(t) !== -1; })) { bestScore = s; best = d.o; }
     });
     return bestScore >= .6 ? { item: best, score: bestScore } : null;
