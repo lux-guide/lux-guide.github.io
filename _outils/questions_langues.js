@@ -8,6 +8,8 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "my landlord enters without permission": "probleme_logement", "mould in my flat": "probleme_logement", "how to get Luxembourg citizenship": "nationalite", "can I vote here as a foreigner": "vote", "what is the best bank for newcomers": "banque", "send money home cheaply": "banque", "mortgage down payment": "achat", "is a therapist covered by insurance": "assurance_sante",
+    "my kid needs a pediatrician": "sante_pratique", "landlord wants three months rent upfront": "bail", "I want to cancel my gym membership": "cout_vie", "I got a parking ticket": "permis", "salary for software engineer": "cout_vie", "bring my parents to live with me": "couple", "which internet provider to choose": "telecom", "I am pregnant, what are my rights": "conge_parental", "how to get a doctor's note": "maladie",
     "is IVF reimbursed here": "assurance_sante", "gradual early retirement at 57 after night work": "pension",
     "lost passport on holiday": "papiers", "motorway toll": "transport", "work from Spain for a month": "contrat_travail", "I need a VAT number": "independant",
     "I inherited money from abroad": "deces", "how to become an apprentice": "etudes", "early retirement at 57": "pension",
@@ -149,6 +151,8 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "qual é o melhor banco": "banque", "enviar dinheiro para Portugal": "banque", "vinheta do carro imposto anual": "vehicule", "cartão de cidadão caducado": "papiers", "creche grátis para o meu filho": "garde",
+    "quanto ganha uma empregada de limpeza": "contrat_travail", "trabalhar nas obras quanto se ganha": "contrat_travail", "trazer a minha mulher para o Luxemburgo": "titre_sejour", "o seguro do carro é caro, quero mudar": "assurance_auto", "cheque serviço creche": "garde",
     "pré-reforma trabalho noturno": "pension", "a fecundação in vitro é reembolsada": "assurance_sante",
     "perdi o passaporte nas férias": "papiers", "trabalhar de Portugal durante um mês": "contrat_travail", "como pedir um número de IVA": "independant",
     "herança do estrangeiro": "deces", "reforma antecipada": "pension", "prémio bicicleta elétrica": "transport",
@@ -290,6 +294,8 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "Welche Nummer für den Notruf": "sante_pratique", "zahlt die Kasse die Psychotherapie": "assurance_sante", "Welche ist die beste Bank": "banque", "Eigenkapital für den Hauskauf": "achat", "ich will die Steuerklasse wechseln": "impots_classes", "luxemburgische Staatsbürgerschaft bekommen": "nationalite", "bekomme ich Wohngeld für die Miete": "bail", "Sonderurlaub für den Umzug": "conges", "wird Tanken in Luxemburg teurer": "energie",
+    "Wie viel Miete ist normal": "bail", "Arbeitslosengeld als Grenzgänger": "chomage", "Führerschein umtauschen": "permis", "Handwerker hat schlecht gearbeitet": "reclamation", "Ausweis abgelaufen": "papiers", "Elternzeit beantragen": "conge_parental", "Rente aus Luxemburg im Ausland": "pension",
     "Vorruhestand wegen Nachtschicht": "pension", "Kinderwunschbehandlung Kosten Erstattung": "assurance_sante",
     "Reisepass im Urlaub verloren": "papiers", "Autobahn Maut in Luxemburg": "transport", "Homeoffice aus Spanien machen": "contrat_travail", "Sperrmüll abholen lassen": "dechets",
     "Erbe aus dem Ausland": "deces", "mein Diplom anerkennen lassen": "emploi",
@@ -433,6 +439,8 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "qual è lo stipendio minimo": "contrat_travail", "quale banca scegliere": "banque", "mandare soldi in Italia": "banque", "il mio contratto a tempo determinato finisce": "contrat_travail", "ho la macchina con targa italiana": "vehicule", "carta d'identità scaduta": "papiers", "mi hanno rubato la bici": "assurance_habitation", "quanto è la cauzione per l'affitto": "bail", "preavviso per lasciare l'affitto": "demenager",
+    "cerco un pediatra": "sante_pratique", "busta paga cosa significa": "contrat_travail", "malattia quanto mi pagano": "maladie", "licenziamento cosa fare": "chomage", "mi hanno licenziato": "chomage", "matrimonio in comune": "couple",
     "prepensionamento lavoro notturno": "pension", "la fecondazione in vitro è rimborsata": "assurance_sante",
     "pedaggio autostrada": "transport", "lavorare dall'Italia per un mese": "contrat_travail", "partita IVA": "independant",
     "eredità dall'estero": "deces", "pensione anticipata": "pension", "tirocinio pagato": "etudes", "bonus bici elettrica": "transport",
@@ -575,6 +583,8 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "la calefacción está rota": "probleme_logement", "baja de maternidad cuánto dura": "conge_parental", "cuál es el mejor banco": "banque", "cuánto es la fianza del alquiler": "bail", "tengo un perro, qué debo hacer": "animaux", "quiero homologar mi título": "emploi",
+    "baja por enfermedad cuánto cobro": "maladie", "carné de conducir argentino": "permis", "guardería precio": "garde",
     "prejubilación trabajo de noche": "pension", "la fecundación in vitro se reembolsa": "assurance_sante",
     "peaje autopista": "transport", "teletrabajar desde España": "contrat_travail", "perdí el pasaporte de vacaciones": "papiers",
     "herencia del extranjero": "deces", "jubilación anticipada": "pension",
