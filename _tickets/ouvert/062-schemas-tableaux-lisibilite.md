@@ -4,7 +4,7 @@ Demandé le 31 décembre 2026 : faciliter la lecture et la compréhension, fiche
 
 ## Fait
 
-- Vingt-sept schémas en six langues (`_outils/schemas.js`, posés par `_outils/lisible.js`) : arrêt maladie, préavis, congé parental, arrivée, achat, chômage, bail, classes d'impôt, déclaration, permis, nationalité, allocations, pension, déménagement, école, garde, indépendant, titre de séjour, frontaliers, décès, séparation, complémentaire santé, énergie (en français). La fiche véhicule a déjà ses étapes.
+- Trente-trois schémas en six langues (`_outils/schemas.js`, posés par `_outils/lisible.js`) : arrêt maladie, préavis, congé parental, arrivée, achat, chômage, bail, classes d'impôt, déclaration, permis, nationalité, allocations, pension, déménagement, école, garde, indépendant, titre de séjour, frontaliers, décès, séparation, complémentaire santé, énergie, départ, vote, réclamation, problème de logement, problème au travail. La fiche véhicule a déjà ses étapes.
 - Délais et montants en gras, liens entre fiches dans le texte.
 - Tableau comparatif commun (`comparatif()` dans `_outils/pages.js`, `app/tableau.css`, `app/tableau.js`) : assurance vie, comparaison des lois, garde d'enfants, assurance auto, banques (`_outils/tableaux.js`, posé au bout du texte d'une fiche).
 - Les mêmes schémas dans le guide interactif (`app/schemas.js`, fabriqué ; monter son `?v=` dans `app/ui.js` après une mise en ligne).
