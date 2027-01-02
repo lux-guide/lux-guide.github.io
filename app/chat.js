@@ -123,6 +123,16 @@ window.CHAT = (function () {
   // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
+    [/^(le |mon |un )?medecin .{0,20}refuse.{0,30}$/, "un medecin peut il refuser de me prendre"],
+    [/^.{0,30}vacances.{0,20}(courrier|boite aux lettres)$/, "je pars en vacances qui garde mon courrier"],
+    [/^(louer )?(un |des )?velos? en libre service$/, "comment louer un velo en libre service a luxembourg"],
+    [/^(prix |tarif |abonnement )?vel oh( .{0,15})?$/, "comment louer un velo en libre service a luxembourg"],
+    [/^(carloh|autopartage|carsharing)( .{0,15})?$/, "peut on louer une voiture juste pour quelques heures"],
+    [/^louer une voiture (a l heure|pour (une|quelques) heures?|a la journee)$/, "peut on louer une voiture juste pour quelques heures"],
+    [/^(mon (fils|enfant)|ma fille) .{0,25}dys(lexie|lexique|calculie|calculique|praxie|praxique|orthographie)$/, "mon enfant est dyslexique quelle aide a l ecole"],
+    [/^acheter sur (amazon|internet|temu|shein|aliexpress) .{0,15}(tva|taxe|taxes|douane)$/, "que vais je payer sur un colis venu de loin"],
+    [/^(c est quoi |comment marche |le )?revis( comment ca marche| c est quoi)?$/, "qu est ce que le revis et qui y a droit"],
+    [/^(ma fille|mon fils|mon ado) .{0,15}veut travailler$/, "quel est le salaire d un job d ete"],
     [/^je donne .{1,20} a (mon|ma) (frere|soeur|neveu|niece|ami|amie)$/, "combien coute un don a un frere ou a un neveu"],
     [/^(mon (parrain|cousin|voisin)|ma (marraine|cousine|voisine)) m(e| a) (laisse|legue) .{1,25}$/, "j herite d un oncle d une tante d un frere ou d un voisin combien d impot"],
     [/^on vit ensemble sans etre maries .{0,12}heritage$/, "nous ne sommes pas maries mon compagnon paie t il un impot s il herite de moi"],

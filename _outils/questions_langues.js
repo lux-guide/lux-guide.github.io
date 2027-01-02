@@ -8,6 +8,7 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "my son has dyslexia at school": "ecole", "I want a second medical opinion": "sante_pratique", "hold my mail while I am away": "demenager", "bike sharing in the city": "transport", "rent a car by the hour": "transport", "the doctor is not taking new patients": "sante_pratique",
     "my aunt left me money, do I pay tax": "deces", "unmarried couple inheritance tax": "deces",
     "my boss cancelled my holidays": "conges", "my company forces me to take holidays": "conges",
     "my landlord enters without permission": "probleme_logement", "mould in my flat": "probleme_logement", "how to get Luxembourg citizenship": "nationalite", "can I vote here as a foreigner": "vote", "what is the best bank for newcomers": "banque", "send money home cheaply": "banque", "mortgage down payment": "achat", "is a therapist covered by insurance": "assurance_sante",
@@ -153,6 +154,7 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "a minha filha tem dislexia na escola": "ecole", "alugar carro à hora na cidade": "transport", "o médico não aceita novos pacientes": "sante_pratique",
     "a minha tia deixou-me dinheiro, pago imposto": "deces", "casal não casado herança imposto": "deces",
     "o patrão cancelou as minhas férias": "conges", "o patrão obriga-me a tirar férias": "conges",
     "qual é o melhor banco": "banque", "enviar dinheiro para Portugal": "banque", "vinheta do carro imposto anual": "vehicule", "cartão de cidadão caducado": "papiers", "creche grátis para o meu filho": "garde",
@@ -298,6 +300,7 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "mein Sohn hat eine Leseschwäche in der Schule": "ecole", "ich möchte eine zweite Meinung vom Arzt": "sante_pratique", "der Arzt nimmt keine neuen Patienten": "sante_pratique",
     "meine Tante hat mir Geld hinterlassen": "deces", "unverheiratetes Paar Erbe Steuer": "deces",
     "mein Chef hat meinen Urlaub gestrichen": "conges", "mein Chef zwingt mich, Urlaub zu nehmen": "conges",
     "Welche Nummer für den Notruf": "sante_pratique", "zahlt die Kasse die Psychotherapie": "assurance_sante", "Welche ist die beste Bank": "banque", "Eigenkapital für den Hauskauf": "achat", "ich will die Steuerklasse wechseln": "impots_classes", "luxemburgische Staatsbürgerschaft bekommen": "nationalite", "bekomme ich Wohngeld für die Miete": "bail", "Sonderurlaub für den Umzug": "conges", "wird Tanken in Luxemburg teurer": "energie",
@@ -445,6 +448,7 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "mia figlia ha la dislessia a scuola": "ecole", "noleggiare una macchina a ore": "transport",
     "mia zia mi ha lasciato dei soldi in eredità": "deces", "coppia non sposata eredità imposta": "deces",
     "il capo mi ha annullato le ferie": "conges", "il capo mi obbliga a prendere le ferie": "conges",
     "qual è lo stipendio minimo": "contrat_travail", "quale banca scegliere": "banque", "mandare soldi in Italia": "banque", "il mio contratto a tempo determinato finisce": "contrat_travail", "ho la macchina con targa italiana": "vehicule", "carta d'identità scaduta": "papiers", "mi hanno rubato la bici": "assurance_habitation", "quanto è la cauzione per l'affitto": "bail", "preavviso per lasciare l'affitto": "demenager",
@@ -591,6 +595,7 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "mi hija tiene dislexia en la escuela": "ecole", "quiero una segunda opinión médica": "sante_pratique",
     "mi tía me ha dejado una herencia": "deces", "pareja no casada herencia impuesto": "deces",
     "mi jefe me ha anulado las vacaciones": "conges", "mi jefe me obliga a coger vacaciones": "conges",
     "la calefacción está rota": "probleme_logement", "baja de maternidad cuánto dura": "conge_parental", "cuál es el mejor banco": "banque", "cuánto es la fianza del alquiler": "bail", "tengo un perro, qué debo hacer": "animaux", "quiero homologar mi título": "emploi",

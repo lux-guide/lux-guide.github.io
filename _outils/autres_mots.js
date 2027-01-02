@@ -5,6 +5,12 @@
 "use strict";
 module.exports = {
   en: {
+    "Can a doctor refuse to take me as a patient?": ["the doctor is not taking new patients"],
+    "Can I hire a car for just a few hours?": ["rent a car by the hour"],
+    "How do I hire a shared bike in Luxembourg City?": ["bike sharing in the city"],
+    "I am going on holiday, who keeps my mail?": ["hold my mail while I am away"],
+    "Can I get a second opinion from another doctor?": ["I want a second medical opinion"],
+    "My child is dyslexic, what help is there at school?": ["my son has dyslexia at school"],
     "We are not married: will my partner pay tax on what I leave them?": ["unmarried couple inheritance tax"],
     "I am inheriting from an uncle, aunt, brother, sister or friend: how much tax?": ["my aunt left me money, do I pay tax"],
     "Can my boss force me to take leave on certain dates?": ["my company forces me to take holidays"],
@@ -309,6 +315,9 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "Um médico pode recusar-me como paciente?": ["o médico não aceita novos pacientes"],
+    "Posso alugar um carro só por algumas horas?": ["alugar carro à hora na cidade"],
+    "O meu filho é disléxico, que ajuda há na escola?": ["a minha filha tem dislexia na escola"],
     "Não somos casados: o meu companheiro paga imposto se herdar de mim?": ["casal não casado herança imposto"],
     "Herdo de um tio, de uma tia, de um irmão ou de um amigo: quanto imposto pago?": ["a minha tia deixou-me dinheiro, pago imposto"],
     "O meu patrão pode impor-me as datas das férias?": ["o patrão obriga-me a tirar férias"],
@@ -577,6 +586,9 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["cheque serviço creche", "quanto custa a creche", "quanto custa a creche"]
   },
   de: {
+    "Darf ein Arzt mich als Patienten ablehnen?": ["der Arzt nimmt keine neuen Patienten"],
+    "Kann ich eine zweite Meinung bei einem anderen Arzt einholen?": ["ich möchte eine zweite Meinung vom Arzt"],
+    "Mein Kind hat Legasthenie, welche Hilfe gibt es in der Schule?": ["mein Sohn hat eine Leseschwäche in der Schule"],
     "Wir sind nicht verheiratet: Zahlt mein Partner Steuern, wenn er von mir erbt?": ["unverheiratetes Paar Erbe Steuer"],
     "Ich erbe von Onkel, Tante, Geschwistern oder Freunden: Wie viel Steuer zahle ich?": ["meine Tante hat mir Geld hinterlassen"],
     "Darf mein Chef mir die Urlaubstermine vorschreiben?": ["mein Chef zwingt mich, Urlaub zu nehmen"],
@@ -872,6 +884,8 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["Kita Kosten", "was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Si può noleggiare un'auto solo per qualche ora?": ["noleggiare una macchina a ore"],
+    "Mio figlio è dislessico, quale aiuto c'è a scuola?": ["mia figlia ha la dislessia a scuola"],
     "Non siamo sposati: il mio compagno paga un'imposta se eredita da me?": ["coppia non sposata eredità imposta"],
     "Eredito da uno zio, una zia, un fratello o un amico: quanta imposta pago?": ["mia zia mi ha lasciato dei soldi in eredità"],
     "Il mio capo può impormi le date delle ferie?": ["il capo mi obbliga a prendere le ferie"],
@@ -1152,6 +1166,8 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido", "quanto costa l'asilo nido"]
   },
   es: {
+    "¿Puedo pedir una segunda opinión a otro médico?": ["quiero una segunda opinión médica"],
+    "Mi hijo es disléxico, ¿qué ayuda hay en la escuela?": ["mi hija tiene dislexia en la escuela"],
     "No estamos casados: ¿paga mi pareja un impuesto si hereda de mí?": ["pareja no casada herencia impuesto"],
     "Heredo de un tío, una tía, un hermano o un amigo: ¿cuánto impuesto pago?": ["mi tía me ha dejado una herencia"],
     "¿Puede mi jefe imponerme las fechas de vacaciones?": ["mi jefe me obliga a coger vacaciones"],

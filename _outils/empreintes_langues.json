@@ -187,7 +187,8 @@
    "Mon enfant doit-il redoubler, et qui décide ?": "7b1266fb603d",
    "Les livres scolaires du lycée sont-ils gratuits ?": "e6d54fc7afdd",
    "Qui décide dans quel lycée ou quelle section mon enfant ira ?": "6b92813c8697",
-   "Mon ado peut-il quitter l'école à 16 ans ?": "cf1f5f6084d2"
+   "Mon ado peut-il quitter l'école à 16 ans ?": "cf1f5f6084d2",
+   "Mon enfant est dyslexique, quelle aide à l'école ?": "bd1f1be94ca5"
   },
   "impots_classes": {
    "corps": "3cd43f39e2fa",
@@ -362,7 +363,9 @@
    "Combien coûte le bus pour passer la frontière ?": "4e2da033c75e",
    "Qui peut prendre la voie de covoiturage sur l'autoroute A3 ?": "300108cd4521",
    "Puis-je prendre mon vélo dans le train, le bus ou le tram ?": "94dff4bc1840",
-   "L'autoroute est-elle payante au Luxembourg ?": "1a30403f34de"
+   "L'autoroute est-elle payante au Luxembourg ?": "1a30403f34de",
+   "Comment louer un vélo en libre service à Luxembourg ?": "723a770878cf",
+   "Peut-on louer une voiture juste pour quelques heures ?": "f05473026f55"
   },
   "permis": {
    "corps": "3964c9b3c54c",
@@ -509,7 +512,9 @@
    "Peut-on boire l'eau du robinet au Luxembourg ?": "3ee2c4a70dc9",
    "Mon bébé ou mon enfant est malade en pleine nuit, où aller ?": "a5ce7fffa4c6",
    "J'ai perdu l'ordonnance du médecin, que faire ?": "bb30df4467e8",
-   "Douleur dans la poitrine, visage de travers, parole confuse : que faire ?": "f034d60644b0"
+   "Douleur dans la poitrine, visage de travers, parole confuse : que faire ?": "f034d60644b0",
+   "Puis-je demander un deuxième avis à un autre médecin ?": "4183f3eb83ac",
+   "Un médecin peut-il refuser de me prendre ?": "91136c1b0d3a"
   },
   "declaration_impot": {
    "corps": "129d527d6c44",
@@ -593,7 +598,8 @@
    "Sous quel délai le propriétaire doit-il rendre la garantie locative ?": "e691da411c05",
    "Le propriétaire peut-il me demander de partir ?": "288dc3433846",
    "Je déménage à l'intérieur du Luxembourg, que déclarer ?": "8157771306d0",
-   "Je déménage, comment faire suivre mon courrier ?": "6122b5cfead2"
+   "Je déménage, comment faire suivre mon courrier ?": "6122b5cfead2",
+   "Je pars en vacances, qui garde mon courrier ?": "6ee354afedaa"
   },
   "telecom": {
    "corps": "ac4d81bd6a3a",
@@ -1121,7 +1127,8 @@
    "Mon enfant doit-il redoubler, et qui décide ?": "7b1266fb603d",
    "Les livres scolaires du lycée sont-ils gratuits ?": "e6d54fc7afdd",
    "Qui décide dans quel lycée ou quelle section mon enfant ira ?": "6b92813c8697",
-   "Mon ado peut-il quitter l'école à 16 ans ?": "cf1f5f6084d2"
+   "Mon ado peut-il quitter l'école à 16 ans ?": "cf1f5f6084d2",
+   "Mon enfant est dyslexique, quelle aide à l'école ?": "bd1f1be94ca5"
   },
   "impots_classes": {
    "corps": "3cd43f39e2fa",
@@ -1276,7 +1283,9 @@
    "Combien coûte le bus pour passer la frontière ?": "4e2da033c75e",
    "Qui peut prendre la voie de covoiturage sur l'autoroute A3 ?": "300108cd4521",
    "Puis-je prendre mon vélo dans le train, le bus ou le tram ?": "94dff4bc1840",
-   "L'autoroute est-elle payante au Luxembourg ?": "1a30403f34de"
+   "L'autoroute est-elle payante au Luxembourg ?": "1a30403f34de",
+   "Comment louer un vélo en libre service à Luxembourg ?": "723a770878cf",
+   "Peut-on louer une voiture juste pour quelques heures ?": "f05473026f55"
   },
   "permis": {
    "corps": "3964c9b3c54c",
@@ -1423,7 +1432,9 @@
    "Peut-on boire l'eau du robinet au Luxembourg ?": "3ee2c4a70dc9",
    "Mon bébé ou mon enfant est malade en pleine nuit, où aller ?": "a5ce7fffa4c6",
    "J'ai perdu l'ordonnance du médecin, que faire ?": "bb30df4467e8",
-   "Douleur dans la poitrine, visage de travers, parole confuse : que faire ?": "f034d60644b0"
+   "Douleur dans la poitrine, visage de travers, parole confuse : que faire ?": "f034d60644b0",
+   "Puis-je demander un deuxième avis à un autre médecin ?": "4183f3eb83ac",
+   "Un médecin peut-il refuser de me prendre ?": "91136c1b0d3a"
   },
   "declaration_impot": {
    "corps": "129d527d6c44",
@@ -1507,7 +1518,8 @@
    "Sous quel délai le propriétaire doit-il rendre la garantie locative ?": "e691da411c05",
    "Le propriétaire peut-il me demander de partir ?": "288dc3433846",
    "Je déménage à l'intérieur du Luxembourg, que déclarer ?": "8157771306d0",
-   "Je déménage, comment faire suivre mon courrier ?": "6122b5cfead2"
+   "Je déménage, comment faire suivre mon courrier ?": "6122b5cfead2",
+   "Je pars en vacances, qui garde mon courrier ?": "6ee354afedaa"
   },
   "telecom": {
    "corps": "ac4d81bd6a3a",
@@ -2055,7 +2067,8 @@
    "Mon enfant doit-il redoubler, et qui décide ?": "7b1266fb603d",
    "Les livres scolaires du lycée sont-ils gratuits ?": "e6d54fc7afdd",
    "Qui décide dans quel lycée ou quelle section mon enfant ira ?": "6b92813c8697",
-   "Mon ado peut-il quitter l'école à 16 ans ?": "cf1f5f6084d2"
+   "Mon ado peut-il quitter l'école à 16 ans ?": "cf1f5f6084d2",
+   "Mon enfant est dyslexique, quelle aide à l'école ?": "bd1f1be94ca5"
   },
   "impots_classes": {
    "corps": "3cd43f39e2fa",
@@ -2210,7 +2223,9 @@
    "Combien coûte le bus pour passer la frontière ?": "4e2da033c75e",
    "Qui peut prendre la voie de covoiturage sur l'autoroute A3 ?": "300108cd4521",
    "Puis-je prendre mon vélo dans le train, le bus ou le tram ?": "94dff4bc1840",
-   "L'autoroute est-elle payante au Luxembourg ?": "1a30403f34de"
+   "L'autoroute est-elle payante au Luxembourg ?": "1a30403f34de",
+   "Comment louer un vélo en libre service à Luxembourg ?": "723a770878cf",
+   "Peut-on louer une voiture juste pour quelques heures ?": "f05473026f55"
   },
   "permis": {
    "corps": "3964c9b3c54c",
@@ -2357,7 +2372,9 @@
    "Peut-on boire l'eau du robinet au Luxembourg ?": "3ee2c4a70dc9",
    "Mon bébé ou mon enfant est malade en pleine nuit, où aller ?": "a5ce7fffa4c6",
    "J'ai perdu l'ordonnance du médecin, que faire ?": "bb30df4467e8",
-   "Douleur dans la poitrine, visage de travers, parole confuse : que faire ?": "f034d60644b0"
+   "Douleur dans la poitrine, visage de travers, parole confuse : que faire ?": "f034d60644b0",
+   "Puis-je demander un deuxième avis à un autre médecin ?": "4183f3eb83ac",
+   "Un médecin peut-il refuser de me prendre ?": "91136c1b0d3a"
   },
   "declaration_impot": {
    "corps": "129d527d6c44",
@@ -2441,7 +2458,8 @@
    "Sous quel délai le propriétaire doit-il rendre la garantie locative ?": "e691da411c05",
    "Le propriétaire peut-il me demander de partir ?": "288dc3433846",
    "Je déménage à l'intérieur du Luxembourg, que déclarer ?": "8157771306d0",
-   "Je déménage, comment faire suivre mon courrier ?": "6122b5cfead2"
+   "Je déménage, comment faire suivre mon courrier ?": "6122b5cfead2",
+   "Je pars en vacances, qui garde mon courrier ?": "6ee354afedaa"
   },
   "telecom": {
    "corps": "ac4d81bd6a3a",
@@ -2980,7 +2998,9 @@
    "Peut-on boire l'eau du robinet au Luxembourg ?": "3ee2c4a70dc9",
    "Mon bébé ou mon enfant est malade en pleine nuit, où aller ?": "a5ce7fffa4c6",
    "J'ai perdu l'ordonnance du médecin, que faire ?": "bb30df4467e8",
-   "Douleur dans la poitrine, visage de travers, parole confuse : que faire ?": "f034d60644b0"
+   "Douleur dans la poitrine, visage de travers, parole confuse : que faire ?": "f034d60644b0",
+   "Puis-je demander un deuxième avis à un autre médecin ?": "4183f3eb83ac",
+   "Un médecin peut-il refuser de me prendre ?": "91136c1b0d3a"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -3005,7 +3025,8 @@
    "Mon enfant doit-il redoubler, et qui décide ?": "7b1266fb603d",
    "Les livres scolaires du lycée sont-ils gratuits ?": "e6d54fc7afdd",
    "Qui décide dans quel lycée ou quelle section mon enfant ira ?": "6b92813c8697",
-   "Mon ado peut-il quitter l'école à 16 ans ?": "cf1f5f6084d2"
+   "Mon ado peut-il quitter l'école à 16 ans ?": "cf1f5f6084d2",
+   "Mon enfant est dyslexique, quelle aide à l'école ?": "bd1f1be94ca5"
   },
   "impots_classes": {
    "corps": "3cd43f39e2fa",
@@ -3243,7 +3264,9 @@
    "Combien coûte le bus pour passer la frontière ?": "4e2da033c75e",
    "Qui peut prendre la voie de covoiturage sur l'autoroute A3 ?": "300108cd4521",
    "Puis-je prendre mon vélo dans le train, le bus ou le tram ?": "94dff4bc1840",
-   "L'autoroute est-elle payante au Luxembourg ?": "1a30403f34de"
+   "L'autoroute est-elle payante au Luxembourg ?": "1a30403f34de",
+   "Comment louer un vélo en libre service à Luxembourg ?": "723a770878cf",
+   "Peut-on louer une voiture juste pour quelques heures ?": "f05473026f55"
   },
   "pension": {
    "corps": "5412bd267415",
@@ -3361,7 +3384,8 @@
    "Sous quel délai le propriétaire doit-il rendre la garantie locative ?": "e691da411c05",
    "Le propriétaire peut-il me demander de partir ?": "288dc3433846",
    "Je déménage à l'intérieur du Luxembourg, que déclarer ?": "8157771306d0",
-   "Je déménage, comment faire suivre mon courrier ?": "6122b5cfead2"
+   "Je déménage, comment faire suivre mon courrier ?": "6122b5cfead2",
+   "Je pars en vacances, qui garde mon courrier ?": "6ee354afedaa"
   },
   "assurance_sante": {
    "corps": "287bd67535c9",
