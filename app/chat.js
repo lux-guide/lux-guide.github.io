@@ -123,6 +123,20 @@ window.CHAT = (function () {
   // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
+    [/^.{0,25}(ferme|fermee) en aout.{0,60}conges$/, "mon patron peut il m imposer mes dates de conge"],
+    [/^je (rentre|retourne) .{2,20} (et )?ma retraite$/, "est ce que je perds ma retraite luxembourgeoise si je quitte le pays"],
+    [/^racket( .{0,20})?$/, "mon enfant est harcele a l ecole que faire"],
+    [/^mes (vacances|conges) (ont ete|sont|etaient) refus.{1,3}$/, "mon employeur peut il refuser mes dates de conge"],
+    [/^mon augmentation .{0,20}impots?$/, "pourquoi mon salaire net est il plus bas que le brut"],
+    [/^(mon )?(chef|patron|employeur)?.{0,12}(veut que je|me demande de|m a demande de) (rentre|rentrer|revienne|revenir|travaille|travailler) pendant mes (vacances|conges)$/, "mon employeur peut il annuler ou deplacer mes conges deja acceptes"],
+    [/^.{0,25}(annule|deplace|decale) mes (vacances|conges)$/, "mon employeur peut il annuler ou deplacer mes conges deja acceptes"],
+    [/^.{0,25}(m oblige|m impose|me force) (a |de )?(prendre )?(des|mes|les) (vacances|conges)$/, "mon patron peut il m imposer mes dates de conge"],
+    [/^.{0,25}rackett.{0,20}$/, "mon enfant est harcele a l ecole que faire"],
+    [/^je (veux|voudrais|souhaite) (louer|mettre en location) mon (appart|appartement|logement|studio)$/, "je veux louer mon appartement quelles sont mes obligations"],
+    [/^mon bail (arrive a (la|sa) fin|se termine|finit)$/, "mon bail arrive a sa fin dois je partir"],
+    [/^j ai travaille .{1,25} et je (rentre|retourne|pars) .{1,20}$/, "est ce que je perds ma retraite luxembourgeoise si je quitte le pays"],
+    [/^(mon (fils|enfant|ado)|ma fille) .{0,20}un stage$/, "mon stage doit il etre paye"],
+    [/^j ai (ete augmente|eu une augmentation) mais .{0,25}$/, "pourquoi mon salaire net est il plus bas que le brut"],
     [/^.{0,20}preretraite.{0,12}$/, "puis je partir en preretraite a 57 ans"],
     [/^(la )?(pma|fiv|insemination)( .{0,20})?$/, "la pma ou la fiv est elle remboursee"],
     [/^(modele (de )?)?lettre de demission( modele)?$/, "je veux changer de travail comment demissionner"],

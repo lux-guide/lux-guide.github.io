@@ -435,7 +435,10 @@
    "Mon patron peut-il me faire travailler un jour férié ?": "b623ac92dffe",
    "Je viens de commencer, quand puis-je prendre des congés ?": "0f554c564141",
    "Que deviennent mes congés non pris à la fin de l'année ?": "691963765cb9",
-   "Mon père ou ma mère est malade, puis-je prendre un congé pour l'aider ?": "ebcc06f23f37"
+   "Mon père ou ma mère est malade, puis-je prendre un congé pour l'aider ?": "ebcc06f23f37",
+   "Mon employeur peut-il annuler ou déplacer mes congés déjà acceptés ?": "8e2023fcc843",
+   "Mon chef ne répond pas à ma demande de congé, puis-je partir ?": "1080a61a239c",
+   "Mon patron peut-il m'imposer mes dates de congé ?": "746f1d7a91a6"
   },
   "conge_parental": {
    "corps": "43012308d14b",
@@ -1343,7 +1346,10 @@
    "Mon patron peut-il me faire travailler un jour férié ?": "b623ac92dffe",
    "Je viens de commencer, quand puis-je prendre des congés ?": "0f554c564141",
    "Que deviennent mes congés non pris à la fin de l'année ?": "691963765cb9",
-   "Mon père ou ma mère est malade, puis-je prendre un congé pour l'aider ?": "ebcc06f23f37"
+   "Mon père ou ma mère est malade, puis-je prendre un congé pour l'aider ?": "ebcc06f23f37",
+   "Mon employeur peut-il annuler ou déplacer mes congés déjà acceptés ?": "8e2023fcc843",
+   "Mon chef ne répond pas à ma demande de congé, puis-je partir ?": "1080a61a239c",
+   "Mon patron peut-il m'imposer mes dates de congé ?": "746f1d7a91a6"
   },
   "conge_parental": {
    "corps": "43012308d14b",
@@ -2271,7 +2277,10 @@
    "Mon patron peut-il me faire travailler un jour férié ?": "b623ac92dffe",
    "Je viens de commencer, quand puis-je prendre des congés ?": "0f554c564141",
    "Que deviennent mes congés non pris à la fin de l'année ?": "691963765cb9",
-   "Mon père ou ma mère est malade, puis-je prendre un congé pour l'aider ?": "ebcc06f23f37"
+   "Mon père ou ma mère est malade, puis-je prendre un congé pour l'aider ?": "ebcc06f23f37",
+   "Mon employeur peut-il annuler ou déplacer mes congés déjà acceptés ?": "8e2023fcc843",
+   "Mon chef ne répond pas à ma demande de congé, puis-je partir ?": "1080a61a239c",
+   "Mon patron peut-il m'imposer mes dates de congé ?": "746f1d7a91a6"
   },
   "conge_parental": {
    "corps": "43012308d14b",
@@ -3079,7 +3088,10 @@
    "Mon patron peut-il me faire travailler un jour férié ?": "b623ac92dffe",
    "Je viens de commencer, quand puis-je prendre des congés ?": "0f554c564141",
    "Que deviennent mes congés non pris à la fin de l'année ?": "691963765cb9",
-   "Mon père ou ma mère est malade, puis-je prendre un congé pour l'aider ?": "ebcc06f23f37"
+   "Mon père ou ma mère est malade, puis-je prendre un congé pour l'aider ?": "ebcc06f23f37",
+   "Mon employeur peut-il annuler ou déplacer mes congés déjà acceptés ?": "8e2023fcc843",
+   "Mon chef ne répond pas à ma demande de congé, puis-je partir ?": "1080a61a239c",
+   "Mon patron peut-il m'imposer mes dates de congé ?": "746f1d7a91a6"
   },
   "titre_sejour": {
    "corps": "a9d4ecab39a8",

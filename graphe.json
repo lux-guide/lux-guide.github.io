@@ -584,7 +584,9 @@
     "it": "https://lux-guide.github.io/it/ferie-e-festivi.html",
     "es": "https://lux-guide.github.io/es/vacaciones-y-festivos.html"
    },
-   "organismes": []
+   "organismes": [
+    "itm"
+   ]
   },
   {
    "id": "emploi",

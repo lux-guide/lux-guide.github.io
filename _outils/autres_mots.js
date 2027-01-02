@@ -5,6 +5,8 @@
 "use strict";
 module.exports = {
   en: {
+    "Can my boss force me to take leave on certain dates?": ["my company forces me to take holidays"],
+    "Can my employer cancel or move leave that was already approved?": ["my boss cancelled my holidays"],
     "Is a session with a therapist reimbursed?": ["is a therapist covered by insurance"],
     "What does it cost to send money abroad?": ["send money home cheaply"],
     "Which bank is the cheapest in Luxembourg?": ["what is the best bank for newcomers"],
@@ -305,6 +307,8 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "O meu patrão pode impor-me as datas das férias?": ["o patrão obriga-me a tirar férias"],
+    "O meu empregador pode cancelar ou mudar férias já aceites?": ["o patrão cancelou as minhas férias"],
     "A creche é gratuita durante algumas horas?": ["creche grátis para o meu filho"],
     "Como peço ou renovo o cartão de identidade?": ["cartão de cidadão caducado"],
     "Quanto custa enviar dinheiro para o estrangeiro?": ["enviar dinheiro para Portugal"],
@@ -569,6 +573,8 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["cheque serviço creche", "quanto custa a creche", "quanto custa a creche"]
   },
   de: {
+    "Darf mein Chef mir die Urlaubstermine vorschreiben?": ["mein Chef zwingt mich, Urlaub zu nehmen"],
+    "Darf mein Arbeitgeber einen schon genehmigten Urlaub streichen oder verschieben?": ["mein Chef hat meinen Urlaub gestrichen"],
     "Werden Benzin, Heizöl und Flaschengas 2027 teurer?": ["wird Tanken in Luxemburg teurer"],
     "Wie viele freie Tage gibt es für Hochzeit oder Umzug?": ["Sonderurlaub für den Umzug"],
     "Welche Bank ist in Luxemburg am günstigsten?": ["Welche ist die beste Bank"],
@@ -860,6 +866,8 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["Kita Kosten", "was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "Il mio capo può impormi le date delle ferie?": ["il capo mi obbliga a prendere le ferie"],
+    "Il datore di lavoro può annullare o spostare ferie già accettate?": ["il capo mi ha annullato le ferie"],
     "Come ottengo o rinnovo la carta d'identità?": ["carta d'identità scaduta"],
     "Quanto costa mandare soldi all'estero?": ["mandare soldi in Italia"],
     "Qual è la banca meno cara in Lussemburgo?": ["quale banca scegliere"],
@@ -1136,6 +1144,8 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido", "quanto costa l'asilo nido"]
   },
   es: {
+    "¿Puede mi jefe imponerme las fechas de vacaciones?": ["mi jefe me obliga a coger vacaciones"],
+    "¿Puede mi empresa anular o cambiar unas vacaciones ya aceptadas?": ["mi jefe me ha anulado las vacaciones"],
     "¿Se reconoce mi título extranjero en Luxemburgo?": ["quiero homologar mi título"],
     "¿Cómo declarar mi perro en Luxemburgo?": ["tengo un perro, qué debo hacer"],
     "¿Cuánta fianza puede pedir el propietario?": ["cuánto es la fianza del alquiler"],
