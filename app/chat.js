@@ -123,6 +123,9 @@ window.CHAT = (function () {
   // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
+    [/^(je suis )?frontalier.{0,15} carte vitale$/, "je suis frontalier puis je voir un medecin dans mon pays"],
+    [/^.{0,12}(quitter|quitte) (thionville|metz|nancy|arlon|longwy|treves|trier) pour (vivre|habiter|m installer)( au luxembourg| au| le)?$/, "dans quel ordre faire les demarches en arrivant"],
+    [/^je travaille (au |le )?(luxembourg )?.{0,20}habite en (belgique|france|allemagne) ou .{0,12}paie.{0,3} .{0,6}impots?$/, "ou un frontalier paie t il ses impots"],
     [/^(je suis )?frontalier.{0,12} (et )?(malade|en arret maladie|en maladie)$/, "je suis frontalier et malade a qui envoyer mon arret"],
     [/^(je dois|il faut|comment) (rembourser|payer) (les|mes|des) impots.{0,12}$/, "je ne peux pas payer mes impots d un coup que faire"],
     [/^mon ex( mari| femme)? ne (me )?(paie|paye|verse|donne) (pas|rien|plus)( la pension| l argent| pour les enfants)?$/, "l autre parent ne paie pas la pension alimentaire que faire"],
@@ -447,6 +450,8 @@ window.CHAT = (function () {
       if (!d.titre) { d.titre = racines(d.o.q); d.mienne = d.titre.concat(racines(d.o.mots || "")); }
       var titre = d.titre, mienne = d.mienne, communs = titre.filter(function (r) { return termes.indexOf(r) !== -1; }).length;
       var s = couverture(d.p, termes, I, true) + .12 * (titre.length ? communs / titre.length : 0);
+      // Une question du guide posée telle quelle ouvre sa propre réponse, jamais celle d'une voisine.
+      if (titre.join() === termes.join()) s += 1;
       if (s > bestScore && termes.some(function (t) { return mienne.indexOf(t) !== -1; })) { bestScore = s; best = d.o; }
     });
     return bestScore >= .6 ? { item: best, score: bestScore } : null;

@@ -279,7 +279,9 @@
    "J'habite en France, en Belgique ou en Allemagne sans être européen : puis-je travailler au Luxembourg ?": "f33965a97f9f",
    "Qu'est-ce qui coûte moins cher de l'autre côté de la frontière ?": "22d969eceac6",
    "Frontalier français : dois-je déclarer mon salaire luxembourgeois en France ?": "5715d9bf0526",
-   "Je déménage de l'autre côté de la frontière et je garde mon travail au Luxembourg, que faire ?": "4b3a85959f3a"
+   "Je déménage de l'autre côté de la frontière et je garde mon travail au Luxembourg, que faire ?": "4b3a85959f3a",
+   "J'habite en Allemagne : mes heures supplémentaires sont-elles imposées ?": "5c24259f913d",
+   "Frontalier français : dois-je payer la CSG et la CRDS ?": "af4d69ceaae3"
   },
   "assurance_sante": {
    "corps": "287bd67535c9",
@@ -447,7 +449,8 @@
    "Comment reconnaître mon enfant si nous ne sommes pas mariés ?": "a31535507083",
    "Puis-je allaiter ou tirer mon lait pendant le travail ?": "5cadfbde4afb",
    "Puis-je travailler pendant mon congé parental ?": "132656de6063",
-   "Mon bébé vient de naître, quelles démarches ?": "1a4ff8f6bd5b"
+   "Mon bébé vient de naître, quelles démarches ?": "1a4ff8f6bd5b",
+   "Je suis frontalier, ai-je droit au congé parental luxembourgeois ?": "fa4999f954e4"
   },
   "pension": {
    "corps": "5412bd267415",
@@ -1176,7 +1179,9 @@
    "J'habite en France : dois-je déclarer mon compte luxembourgeois ?": "923b0e9ca90a",
    "Qu'est-ce qui coûte moins cher de l'autre côté de la frontière ?": "22d969eceac6",
    "Frontalier français : dois-je déclarer mon salaire luxembourgeois en France ?": "5715d9bf0526",
-   "Je déménage de l'autre côté de la frontière et je garde mon travail au Luxembourg, que faire ?": "4b3a85959f3a"
+   "Je déménage de l'autre côté de la frontière et je garde mon travail au Luxembourg, que faire ?": "4b3a85959f3a",
+   "J'habite en Allemagne : mes heures supplémentaires sont-elles imposées ?": "5c24259f913d",
+   "Frontalier français : dois-je payer la CSG et la CRDS ?": "af4d69ceaae3"
   },
   "assurance_sante": {
    "corps": "287bd67535c9",
@@ -1344,7 +1349,8 @@
    "Comment reconnaître mon enfant si nous ne sommes pas mariés ?": "a31535507083",
    "Puis-je allaiter ou tirer mon lait pendant le travail ?": "5cadfbde4afb",
    "Puis-je travailler pendant mon congé parental ?": "132656de6063",
-   "Mon bébé vient de naître, quelles démarches ?": "1a4ff8f6bd5b"
+   "Mon bébé vient de naître, quelles démarches ?": "1a4ff8f6bd5b",
+   "Je suis frontalier, ai-je droit au congé parental luxembourgeois ?": "fa4999f954e4"
   },
   "pension": {
    "corps": "5412bd267415",
@@ -2093,7 +2099,9 @@
    "J'ai un emploi au Luxembourg et un petit travail dans mon pays : quelle sécurité sociale ?": "f58f67853b00",
    "Qu'est-ce qui coûte moins cher de l'autre côté de la frontière ?": "22d969eceac6",
    "Frontalier français : dois-je déclarer mon salaire luxembourgeois en France ?": "5715d9bf0526",
-   "Je déménage de l'autre côté de la frontière et je garde mon travail au Luxembourg, que faire ?": "4b3a85959f3a"
+   "Je déménage de l'autre côté de la frontière et je garde mon travail au Luxembourg, que faire ?": "4b3a85959f3a",
+   "J'habite en Allemagne : mes heures supplémentaires sont-elles imposées ?": "5c24259f913d",
+   "Frontalier français : dois-je payer la CSG et la CRDS ?": "af4d69ceaae3"
   },
   "assurance_sante": {
    "corps": "287bd67535c9",
@@ -2261,7 +2269,8 @@
    "Comment reconnaître mon enfant si nous ne sommes pas mariés ?": "a31535507083",
    "Puis-je allaiter ou tirer mon lait pendant le travail ?": "5cadfbde4afb",
    "Puis-je travailler pendant mon congé parental ?": "132656de6063",
-   "Mon bébé vient de naître, quelles démarches ?": "1a4ff8f6bd5b"
+   "Mon bébé vient de naître, quelles démarches ?": "1a4ff8f6bd5b",
+   "Je suis frontalier, ai-je droit au congé parental luxembourgeois ?": "fa4999f954e4"
   },
   "pension": {
    "corps": "5412bd267415",
@@ -3083,7 +3092,9 @@
    "J'habite en France, en Belgique ou en Allemagne sans être européen : puis-je travailler au Luxembourg ?": "f33965a97f9f",
    "Qu'est-ce qui coûte moins cher de l'autre côté de la frontière ?": "22d969eceac6",
    "Frontalier français : dois-je déclarer mon salaire luxembourgeois en France ?": "5715d9bf0526",
-   "Je déménage de l'autre côté de la frontière et je garde mon travail au Luxembourg, que faire ?": "4b3a85959f3a"
+   "Je déménage de l'autre côté de la frontière et je garde mon travail au Luxembourg, que faire ?": "4b3a85959f3a",
+   "J'habite en Allemagne : mes heures supplémentaires sont-elles imposées ?": "5c24259f913d",
+   "Frontalier français : dois-je payer la CSG et la CRDS ?": "af4d69ceaae3"
   },
   "maladie": {
    "corps": "d1f9901755e6",
@@ -3132,7 +3143,8 @@
    "Comment reconnaître mon enfant si nous ne sommes pas mariés ?": "a31535507083",
    "Puis-je allaiter ou tirer mon lait pendant le travail ?": "5cadfbde4afb",
    "Puis-je travailler pendant mon congé parental ?": "132656de6063",
-   "Mon bébé vient de naître, quelles démarches ?": "1a4ff8f6bd5b"
+   "Mon bébé vient de naître, quelles démarches ?": "1a4ff8f6bd5b",
+   "Je suis frontalier, ai-je droit au congé parental luxembourgeois ?": "fa4999f954e4"
   },
   "choisir_commune": {
    "corps": "681b8f746416",
