@@ -248,3 +248,33 @@ Calcul fait par moi, à partir des taux et du plafond lus sur Guichet.lu (crédi
 6. Deux acheteurs, crédits jamais utilisés : 2 × 45 000 = 90 000 euros, supérieur à 49 000 ; il reste le minimum de perception de 100 euros.
 
 Ce que le calcul ne couvre pas : les honoraires du notaire, un logement neuf ou en construction (TVA, autre assiette), un crédit déjà entamé, la part de chacun quand les acheteurs n'achètent pas à parts égales. Le minimum de 100 euros vient de la même page ; il n'est pas relu dans la loi.
+
+## Retiré le 2 janvier 2027 : deux réponses de déduction sur pages anciennes
+
+Retirées des six langues, jusqu'à lecture d'une source de moins de deux ans. Les questions des lecteurs sur ces sujets ouvrent maintenant la réponse générale « Qu'est-ce qui se déduit des impôts ? », qui ne donne aucun montant. Textes retirés, pour mémoire, NON vérifiés en vigueur :
+
+  > « Mon trajet pour aller au travail réduit-il mes impôts ? » : Oui, et c'est automatique : aucun ticket à garder, que vous veniez en voiture, en train ou à vélo. On compte la distance en ligne droite entre votre commune et celle du travail. Les 4 premiers kilomètres ne comptent pas. Ensuite, chaque kilomètre retire 99 € de votre revenu imposable de l'année, jusqu'à 2 574 €. À 20 km, cela fait 1 584 € de revenu non imposé. Les frontaliers y ont droit aussi. Le montant est écrit sur votre fiche de retenue d'impôt : vérifiez-le après un déménagement.
+  > Sources d'alors : Guichet.lu, frais professionnels, page du 9 mars 2021 ; Contributions directes, frais d'obtention du salarié, page du 23 août 2022
+
+  > « Les frais de crèche ou de femme de ménage réduisent-ils mes impôts ? » : Oui, par un abattement forfaitaire qui couvre trois sortes de frais : l'aide de ménage déclarée à la sécurité sociale, les aides et soins d'une personne dépendante, et la garde d'un enfant de moins de 14 ans dans une crèche, un foyer de jour ou une garderie agréés, ou chez une personne agréée. Il vaut au plus 5 400 euros par an, sans dépasser vos frais réels ni 450 euros par mois, et il n'est accordé qu'une fois même si vous avez plusieurs de ces frais. Exemple : 300 euros de crèche par mois donnent 3 600 euros d'abattement sur l'année ; 700 euros par mois donnent 5 400 euros. L'abattement réduit le revenu imposable, pas l'impôt lui-même. Il se demande dans la déclaration d'impôt, modèle 100, ou dans le décompte annuel, modèle 163.
+  > Sources d'alors : Contributions directes, abattement forfaitaire, page du 21 juin 2021 ; Guichet.lu, engager du personnel de ménage, page du 6 février 2024 (le plafond de 450 euros par mois n'y figure pas)
+
+## Signalement : « Mon logement reste vide, dois-je payer une taxe ? » (réponse de l'autre session)
+
+La réponse donne 18 mois d'inoccupation et 3 mois pour contester. Sa source Guichet.lu « taxe communale sur les immeubles inoccupés » date du 2 novembre 2015. Réponse non touchée par moi ; à relire par la session qui la tient.
+
+## Où reprendre la liste fiscale
+
+Liste arrêtée le 2 janvier 2027 à la demande de l'auteur (« finis tranquillement », aucun sujet neuf). Traité : déclaration d'impôt (délai de paiement, intérêts, bourse et crypto, dividendes retirée), fiche additionnelle, épargne-logement, trajet et abattement (retirées). Pas relu, dans l'ordre où reprendre :
+
+1. frontalier : télétravail (page du 7 mars 2023), conventions (30 juin 2022), revenus de source étrangère (2 décembre 2021), lettre d'information de 2019 ;
+2. chèque-repas, rubrique contrat de travail (lettre d'information du 29 septembre 2023) ;
+3. droits de succession, rubriques décès, couple et achat (page du 22 octobre 2019) ; succession avec testament (21 mars 2023) ;
+4. achat : impôt foncier (13 octobre 2022), loyers à déclarer (6 janvier 2023) ;
+5. indépendant : payer l'impôt dû (11 juin 2018) ; le taux de 0,6 % et les quatre dates d'avances sont, eux, sur des pages de 2025 ;
+6. pension : pension légale à déclarer (10 janvier 2014) ;
+7. rubrique déductions : les sources de 2021 et 2022 restent citées pour la réponse générale sans montant ; à remplacer quand une page récente sera lue.
+
+Autre point ouvert : pre-prod (19 commits) et main (12 commits) ont avancé depuis la dernière fusion dans cette branche ; la fusion n'a pas été refaite le 2 janvier, pour ne rien ouvrir de neuf.
+
+Essais retirés avec ces deux réponses : trois phrases d'essai traduites qui les visaient (deux en allemand, une en italien). Les phrases françaises correspondantes ouvrent maintenant la réponse générale.
