@@ -5,6 +5,11 @@
 "use strict";
 module.exports = {
   en: {
+    "Can I take early retirement leave (préretraite) at 57?": ["gradual early retirement at 57 after night work"],
+    "Is fertility treatment or IVF covered?": ["is IVF reimbursed here"],
+    "Can I refuse to work overtime?": ["can my boss force me to do overtime"],
+    "Can I work remotely from another country for a few weeks?": ["work from Spain for a month", "work from abroad for a few weeks"],
+    "Do you have to pay to use the motorway in Luxembourg?": ["motorway toll", "do I need a motorway vignette"],
     "At what age can I retire in Luxembourg?": ["early retirement at 57"],
     "How do I do an apprenticeship in Luxembourg?": ["how to become an apprentice"],
     "I am inheriting from a parent who lived in another country, do I pay here?": ["I inherited money from abroad"],
@@ -290,6 +295,9 @@ module.exports = {
     "How much do you get when a child is born?": ["is there a baby bonus", "money for a new baby"]
   },
   pt: {
+    "A procriação assistida ou a FIV é reembolsada?": ["a fecundação in vitro é reembolsada", "tratamento de fertilidade"],
+    "Posso entrar em pré-reforma aos 57 anos?": ["pré-reforma trabalho noturno"],
+    "Posso fazer teletrabalho a partir de outro país durante algumas semanas?": ["trabalhar de Portugal durante um mês", "teletrabalho no estrangeiro"],
     "Que ajuda há para comprar uma bicicleta?": ["prémio bicicleta elétrica"],
     "Com que idade me posso reformar no Luxemburgo?": ["reforma antecipada", "reformar-me aos 57 anos"],
     "Como fazer uma aprendizagem no Luxemburgo?": ["quero ser aprendiz"],
@@ -415,7 +423,7 @@ module.exports = {
     "Posso alugar a minha casa no Airbnb?": ["posso alugar a minha casa no airbnb"],
     "Um estudante estrangeiro pode trabalhar durante os estudos?": ["posso trabalhar com visto de estudante"],
     "O que é um médico de referência (médecin référent)?": ["quero mudar de médico"],
-    "Onde deitar fora um sofá velho ou um móvel?": ["onde deitar um colchão velho"],
+    "Onde deitar fora um sofá velho ou um móvel?": ["recolha de lixo volumoso", "onde deitar um colchão velho"],
     "Posso trabalhar e receber a reforma?": ["quanto posso ganhar além da reforma"],
     "Como ser ama de crianças em minha casa?": ["quero trabalhar como ama"],
     "A CNS recusa reembolsar-me, como contestar?": ["a CNS não me reembolsa"],
@@ -545,6 +553,11 @@ module.exports = {
     "Quanto paga o Estado pela creche?": ["quanto custa a creche", "quanto custa a creche"]
   },
   de: {
+    "Wird eine Kinderwunschbehandlung oder IVF erstattet?": ["Kinderwunschbehandlung Kosten Erstattung", "künstliche Befruchtung bezahlt die Kasse"],
+    "Kann ich mit 57 in den Vorruhestand gehen?": ["Vorruhestand wegen Nachtschicht"],
+    "Wie bekomme ich eine Mehrwertsteuernummer?": ["Umsatzsteuer-Identifikationsnummer beantragen", "ich brauche eine Mehrwertsteuernummer"],
+    "Kann ich ein paar Wochen aus einem anderen Land im Homeoffice arbeiten?": ["Homeoffice aus Spanien machen", "Homeoffice im Ausland"],
+    "Kostet die Autobahn in Luxemburg etwas?": ["Autobahn Maut in Luxemburg", "Brauche ich eine Vignette für die Autobahn?"],
     "Welche Hilfe gibt es für Solaranlagen?": ["Förderung für eine Solaranlage"],
     "Ich erbe von einem Elternteil, der in einem anderen Land lebte: Zahle ich hier?": ["Erbe aus dem Ausland", "ich habe aus dem Ausland geerbt"],
     "Mein Tier ist nachts oder am Sonntag krank: Wohin?": ["meine Katze ist krank"],
@@ -674,7 +687,7 @@ module.exports = {
     "Dürfen ausländische Studierende neben dem Studium arbeiten?": ["darf ich mit Studentenvisum arbeiten"],
     "Kann ich in Teilzeit wechseln?": ["ich will Teilzeit arbeiten"],
     "Was ist ein Hausarzt oder Vertrauensarzt (médecin référent)?": ["ich will den Hausarzt wechseln"],
-    "Wohin mit einem alten Sofa oder Möbelstück?": ["Sperrmüll entsorgen", "wo entsorge ich alte Möbel", "wohin mit einer alten Matratze"],
+    "Wohin mit einem alten Sofa oder Möbelstück?": ["Sperrmüll abholen lassen", "Sperrmüll entsorgen", "wo entsorge ich alte Möbel", "wohin mit einer alten Matratze"],
     "Darf ich neben der Rente arbeiten?": ["wie viel darf ich neben der Rente verdienen"],
     "Wie werde ich Tagesmutter oder Tagesvater?": ["ich möchte als Tagesmutter arbeiten"],
     "Die CNS will nicht erstatten, wie kann ich widersprechen?": ["Krankenkasse zahlt nicht"],
@@ -822,6 +835,9 @@ module.exports = {
     "Wie viel zahlt der Staat für die Kita?": ["Kita Kosten", "was kostet eine Kinderkrippe", "was kostet die Kita"]
   },
   it: {
+    "La procreazione assistita o la FIV è rimborsata?": ["la fecondazione in vitro è rimborsata", "cure per la fertilità"],
+    "Posso andare in prepensionamento a 57 anni?": ["prepensionamento lavoro notturno"],
+    "Posso lavorare da remoto da un altro paese per qualche settimana?": ["lavorare dall'Italia per un mese", "telelavoro dall'estero"],
     "Il mio titolo di studio straniero è riconosciuto?": ["il mio diploma è riconosciuto"],
     "Lo stage deve essere pagato?": ["tirocinio pagato"],
     "A che età si può andare in pensione in Lussemburgo?": ["pensione anticipata"],
@@ -959,7 +975,7 @@ module.exports = {
     "Uno studente straniero può lavorare durante gli studi?": ["posso lavorare con il visto da studente"],
     "Posso chiedere di passare al tempo parziale?": ["voglio lavorare part time"],
     "Che cos'è il medico di riferimento (médecin référent)?": ["voglio cambiare medico"],
-    "Dove buttare un vecchio divano o un mobile?": ["dove butto un vecchio materasso"],
+    "Dove buttare un vecchio divano o un mobile?": ["rifiuti ingombranti", "dove butto un vecchio materasso"],
     "Posso lavorare e ricevere la pensione?": ["quanto posso guadagnare oltre alla pensione"],
     "Come diventare assistente per l'infanzia a casa propria?": ["voglio lavorare come babysitter a casa mia"],
     "La CNS rifiuta di rimborsarmi, come contestare?": ["la CNS non mi rimborsa"],
@@ -1091,6 +1107,10 @@ module.exports = {
     "Quanto paga lo Stato per l'asilo nido?": ["quanto costa l'asilo nido", "quanto costa l'asilo nido"]
   },
   es: {
+    "¿Se reembolsa la reproducción asistida o la FIV?": ["la fecundación in vitro se reembolsa", "tratamiento de fertilidad"],
+    "¿Puedo prejubilarme a los 57 años?": ["prejubilación trabajo de noche"],
+    "¿Dónde hay un rastro o un mercadillo de antigüedades?": ["rastro de segunda mano"],
+    "¿Puedo teletrabajar unas semanas desde otro país?": ["teletrabajar desde España", "teletrabajo en el extranjero"],
     "¿A qué edad me puedo jubilar en Luxemburgo?": ["jubilación anticipada"],
     "¿Qué ayuda hay para comprar una bicicleta?": ["ayuda para bicicleta eléctrica"],
     "¿Cómo cancelo mi contrato de internet o de teléfono?": ["cancelar el móvil"],

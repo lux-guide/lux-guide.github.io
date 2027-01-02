@@ -8,6 +8,8 @@ require("../app/langues.js");
 var L = globalThis.LANGUES;
 var ATTENDU = {
   en: {
+    "is IVF reimbursed here": "assurance_sante", "gradual early retirement at 57 after night work": "pension",
+    "lost passport on holiday": "papiers", "motorway toll": "transport", "work from Spain for a month": "contrat_travail", "I need a VAT number": "independant",
     "I inherited money from abroad": "deces", "how to become an apprentice": "etudes", "early retirement at 57": "pension",
     "my overtime is taxed in Germany": "frontalier", "cross-border worker parental leave": "conge_parental",
     "can they fire me while I am sick": "maladie", "where can I get free food": "coup_dur",
@@ -147,6 +149,8 @@ var ATTENDU = {
     "Do I get child benefit?": "allocations", "My visa expires soon, how do I renew my residence permit?": "titre_sejour", "Where can I buy a parrot?": null, "What is the best pizza in town?": null
   },
   pt: {
+    "pré-reforma trabalho noturno": "pension", "a fecundação in vitro é reembolsada": "assurance_sante",
+    "perdi o passaporte nas férias": "papiers", "trabalhar de Portugal durante um mês": "contrat_travail", "como pedir um número de IVA": "independant",
     "herança do estrangeiro": "deces", "reforma antecipada": "pension", "prémio bicicleta elétrica": "transport",
     "fronteiriço licença parental": "conge_parental",
     "onde posso comer grátis": "coup_dur",
@@ -286,6 +290,8 @@ var ATTENDU = {
     "Até quando posso entregar a declaração de impostos?": "declaration_impot", "Que entrada preciso para comprar uma casa?": "achat", "Sou brasileiro, preciso de visto?": "titre_sejour", "Onde posso comprar um papagaio?": null, "Qual é a melhor pizza da cidade?": null
   },
   de: {
+    "Vorruhestand wegen Nachtschicht": "pension", "Kinderwunschbehandlung Kosten Erstattung": "assurance_sante",
+    "Reisepass im Urlaub verloren": "papiers", "Autobahn Maut in Luxemburg": "transport", "Homeoffice aus Spanien machen": "contrat_travail", "Sperrmüll abholen lassen": "dechets",
     "Erbe aus dem Ausland": "deces", "mein Diplom anerkennen lassen": "emploi",
     "Grenzgänger Überstunden Steuergutschrift": "frontalier", "Grenzgänger Elternzeit": "conge_parental",
     "wo gibt es kostenlos Essen": "coup_dur",
@@ -427,6 +433,8 @@ var ATTENDU = {
     "Bis wann muss ich die Steuererklärung abgeben?": "declaration_impot", "Wie viel Eigenkapital brauche ich für ein Haus?": "achat", "Wo kann ich einen Papagei kaufen?": null, "Was ist die beste Pizza der Stadt?": null
   },
   it: {
+    "prepensionamento lavoro notturno": "pension", "la fecondazione in vitro è rimborsata": "assurance_sante",
+    "pedaggio autostrada": "transport", "lavorare dall'Italia per un mese": "contrat_travail", "partita IVA": "independant",
     "eredità dall'estero": "deces", "pensione anticipata": "pension", "tirocinio pagato": "etudes", "bonus bici elettrica": "transport",
     "frontaliere congedo parentale": "conge_parental",
     "dove trovo il banco alimentare": "coup_dur",
@@ -567,6 +575,8 @@ var ATTENDU = {
     "Entro quando devo fare la dichiarazione dei redditi?": "declaration_impot", "Che anticipo serve per comprare una casa?": "achat", "Dove posso comprare un pappagallo?": null, "Qual è la pizza migliore della città?": null
   },
   es: {
+    "prejubilación trabajo de noche": "pension", "la fecundación in vitro se reembolsa": "assurance_sante",
+    "peaje autopista": "transport", "teletrabajar desde España": "contrat_travail", "perdí el pasaporte de vacaciones": "papiers",
     "herencia del extranjero": "deces", "jubilación anticipada": "pension",
     "fronterizo permiso parental": "conge_parental",
     "dónde hay un banco de alimentos": "coup_dur",

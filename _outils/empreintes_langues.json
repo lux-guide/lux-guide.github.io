@@ -161,7 +161,8 @@
    "Comment savoir si mon employeur m'a déclaré ?": "433f73ab9bd3",
    "Mon employeur doit-il payer mes frais de télétravail ?": "bca43c3e3b71",
    "Mon employeur peut-il refuser le télétravail ?": "be95a525540e",
-   "Que vérifier avant de signer un contrat de travail ?": "45f5bfdbbbf2"
+   "Que vérifier avant de signer un contrat de travail ?": "45f5bfdbbbf2",
+   "Puis-je télétravailler quelques semaines depuis un autre pays ?": "4e242ab50bcf"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -310,7 +311,8 @@
    "C'est quoi la CMCM ?": "810ea9cd2cc5",
    "Une couronne, un bridge ou un implant dentaire, que paie la CNS ?": "d67c9fd4c01a",
    "Combien d'échographies sont remboursées pendant la grossesse ?": "1007762c8f01",
-   "Je n'ai pas assez d'argent pour le médecin, qui peut m'aider ?": "25355a6645f6"
+   "Je n'ai pas assez d'argent pour le médecin, qui peut m'aider ?": "25355a6645f6",
+   "La PMA ou la FIV est-elle remboursée ?": "92eeee6977ed"
   },
   "banque": {
    "corps": "a22754196a34",
@@ -359,7 +361,8 @@
    "Combien coûte la première classe en train ?": "119c5da92be9",
    "Combien coûte le bus pour passer la frontière ?": "4e2da033c75e",
    "Qui peut prendre la voie de covoiturage sur l'autoroute A3 ?": "300108cd4521",
-   "Puis-je prendre mon vélo dans le train, le bus ou le tram ?": "94dff4bc1840"
+   "Puis-je prendre mon vélo dans le train, le bus ou le tram ?": "94dff4bc1840",
+   "L'autoroute est-elle payante au Luxembourg ?": "1a30403f34de"
   },
   "permis": {
    "corps": "3964c9b3c54c",
@@ -468,7 +471,8 @@
    "Quel jour la pension est-elle versée ?": "7821f526e11e",
    "J'ai travaillé dans plusieurs pays, qui paie ma pension ?": "7370989366e9",
    "Quelle est la pension minimum au Luxembourg ?": "555e512f6352",
-   "Je quitte mon entreprise, que devient ma pension complémentaire ?": "6e1feddceff1"
+   "Je quitte mon entreprise, que devient ma pension complémentaire ?": "6e1feddceff1",
+   "Puis-je partir en préretraite à 57 ans ?": "17ef4542e5f6"
   },
   "sante_pratique": {
    "corps": "9c3e15276e63",
@@ -609,7 +613,8 @@
    "Faut-il une autorisation pour vendre en ligne ?": "e249de432e96",
    "Puis-je vendre des gâteaux ou des confitures faits maison ?": "c94b83eeada3",
    "Mon client ne paie pas ma facture, que faire ?": "f3757fcc6432",
-   "Comment ouvrir un salon de coiffure ou un institut de beauté ?": "4f1137e075bf"
+   "Comment ouvrir un salon de coiffure ou un institut de beauté ?": "4f1137e075bf",
+   "Comment obtenir un numéro de TVA ?": "345c3a3f9ad7"
   },
   "etudes": {
    "corps": "0653a7f266e7",
@@ -779,7 +784,8 @@
    "J'ai trouvé un portefeuille ou un téléphone, que faire ?": "793a7b899c28",
    "Puis-je voyager seul avec mon enfant ?": "a060b9e7c6e6",
    "Quelqu'un peut-il retirer ma carte d'identité ou mon passeport à ma place ?": "da022496e4bc",
-   "Comment obtenir une copie de mon acte de naissance ?": "df31baaae78c"
+   "Comment obtenir une copie de mon acte de naissance ?": "df31baaae78c",
+   "J'ai perdu mon passeport luxembourgeois à l'étranger, que faire ?": "c69fe9931956"
   },
   "administration": {
    "corps": "2fcedf1de262",
@@ -885,7 +891,8 @@
    "Peut-on visiter le palais grand-ducal ?": "e50e155721ea",
    "Où faire du vélo au Luxembourg ?": "4c12104cae86",
    "Combien coûte la piscine, et où apprendre à nager ?": "8be0880797ce",
-   "Où mon enfant peut-il faire du sport, et que demande le club ?": "ab93be12bdc1"
+   "Où mon enfant peut-il faire du sport, et que demande le club ?": "ab93be12bdc1",
+   "Où trouver une brocante ou un marché aux puces ?": "8e173a4f3b4e"
   },
   "changements_2027": {
    "corps": "923e73bb31a8",
@@ -1082,7 +1089,8 @@
    "Comment savoir si mon employeur m'a déclaré ?": "433f73ab9bd3",
    "Mon employeur doit-il payer mes frais de télétravail ?": "bca43c3e3b71",
    "Mon employeur peut-il refuser le télétravail ?": "be95a525540e",
-   "Que vérifier avant de signer un contrat de travail ?": "45f5bfdbbbf2"
+   "Que vérifier avant de signer un contrat de travail ?": "45f5bfdbbbf2",
+   "Puis-je télétravailler quelques semaines depuis un autre pays ?": "4e242ab50bcf"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -1211,7 +1219,8 @@
    "C'est quoi la CMCM ?": "810ea9cd2cc5",
    "Une couronne, un bridge ou un implant dentaire, que paie la CNS ?": "d67c9fd4c01a",
    "Combien d'échographies sont remboursées pendant la grossesse ?": "1007762c8f01",
-   "Je n'ai pas assez d'argent pour le médecin, qui peut m'aider ?": "25355a6645f6"
+   "Je n'ai pas assez d'argent pour le médecin, qui peut m'aider ?": "25355a6645f6",
+   "La PMA ou la FIV est-elle remboursée ?": "92eeee6977ed"
   },
   "banque": {
    "corps": "a22754196a34",
@@ -1260,7 +1269,8 @@
    "Combien coûte la première classe en train ?": "119c5da92be9",
    "Combien coûte le bus pour passer la frontière ?": "4e2da033c75e",
    "Qui peut prendre la voie de covoiturage sur l'autoroute A3 ?": "300108cd4521",
-   "Puis-je prendre mon vélo dans le train, le bus ou le tram ?": "94dff4bc1840"
+   "Puis-je prendre mon vélo dans le train, le bus ou le tram ?": "94dff4bc1840",
+   "L'autoroute est-elle payante au Luxembourg ?": "1a30403f34de"
   },
   "permis": {
    "corps": "3964c9b3c54c",
@@ -1369,7 +1379,8 @@
    "Quel jour la pension est-elle versée ?": "7821f526e11e",
    "J'ai travaillé dans plusieurs pays, qui paie ma pension ?": "7370989366e9",
    "Quelle est la pension minimum au Luxembourg ?": "555e512f6352",
-   "Je quitte mon entreprise, que devient ma pension complémentaire ?": "6e1feddceff1"
+   "Je quitte mon entreprise, que devient ma pension complémentaire ?": "6e1feddceff1",
+   "Puis-je partir en préretraite à 57 ans ?": "17ef4542e5f6"
   },
   "sante_pratique": {
    "corps": "9c3e15276e63",
@@ -1510,7 +1521,8 @@
    "Faut-il une autorisation pour vendre en ligne ?": "e249de432e96",
    "Puis-je vendre des gâteaux ou des confitures faits maison ?": "c94b83eeada3",
    "Mon client ne paie pas ma facture, que faire ?": "f3757fcc6432",
-   "Comment ouvrir un salon de coiffure ou un institut de beauté ?": "4f1137e075bf"
+   "Comment ouvrir un salon de coiffure ou un institut de beauté ?": "4f1137e075bf",
+   "Comment obtenir un numéro de TVA ?": "345c3a3f9ad7"
   },
   "etudes": {
    "corps": "0653a7f266e7",
@@ -1680,7 +1692,8 @@
    "J'ai trouvé un portefeuille ou un téléphone, que faire ?": "793a7b899c28",
    "Puis-je voyager seul avec mon enfant ?": "a060b9e7c6e6",
    "Quelqu'un peut-il retirer ma carte d'identité ou mon passeport à ma place ?": "da022496e4bc",
-   "Comment obtenir une copie de mon acte de naissance ?": "df31baaae78c"
+   "Comment obtenir une copie de mon acte de naissance ?": "df31baaae78c",
+   "J'ai perdu mon passeport luxembourgeois à l'étranger, que faire ?": "c69fe9931956"
   },
   "administration": {
    "corps": "2fcedf1de262",
@@ -1786,7 +1799,8 @@
    "Peut-on visiter le palais grand-ducal ?": "e50e155721ea",
    "Où faire du vélo au Luxembourg ?": "4c12104cae86",
    "Combien coûte la piscine, et où apprendre à nager ?": "8be0880797ce",
-   "Où mon enfant peut-il faire du sport, et que demande le club ?": "ab93be12bdc1"
+   "Où mon enfant peut-il faire du sport, et que demande le club ?": "ab93be12bdc1",
+   "Où trouver une brocante ou un marché aux puces ?": "8e173a4f3b4e"
   },
   "changements_2027": {
    "corps": "923e73bb31a8",
@@ -2003,7 +2017,8 @@
    "Comment savoir si mon employeur m'a déclaré ?": "433f73ab9bd3",
    "Mon employeur doit-il payer mes frais de télétravail ?": "bca43c3e3b71",
    "Mon employeur peut-il refuser le télétravail ?": "be95a525540e",
-   "Que vérifier avant de signer un contrat de travail ?": "45f5bfdbbbf2"
+   "Que vérifier avant de signer un contrat de travail ?": "45f5bfdbbbf2",
+   "Puis-je télétravailler quelques semaines depuis un autre pays ?": "4e242ab50bcf"
   },
   "ecole": {
    "corps": "e789d2d0969e",
@@ -2132,7 +2147,8 @@
    "C'est quoi la CMCM ?": "810ea9cd2cc5",
    "Une couronne, un bridge ou un implant dentaire, que paie la CNS ?": "d67c9fd4c01a",
    "Combien d'échographies sont remboursées pendant la grossesse ?": "1007762c8f01",
-   "Je n'ai pas assez d'argent pour le médecin, qui peut m'aider ?": "25355a6645f6"
+   "Je n'ai pas assez d'argent pour le médecin, qui peut m'aider ?": "25355a6645f6",
+   "La PMA ou la FIV est-elle remboursée ?": "92eeee6977ed"
   },
   "banque": {
    "corps": "a22754196a34",
@@ -2181,7 +2197,8 @@
    "Combien coûte la première classe en train ?": "119c5da92be9",
    "Combien coûte le bus pour passer la frontière ?": "4e2da033c75e",
    "Qui peut prendre la voie de covoiturage sur l'autoroute A3 ?": "300108cd4521",
-   "Puis-je prendre mon vélo dans le train, le bus ou le tram ?": "94dff4bc1840"
+   "Puis-je prendre mon vélo dans le train, le bus ou le tram ?": "94dff4bc1840",
+   "L'autoroute est-elle payante au Luxembourg ?": "1a30403f34de"
   },
   "permis": {
    "corps": "3964c9b3c54c",
@@ -2290,7 +2307,8 @@
    "Quel jour la pension est-elle versée ?": "7821f526e11e",
    "J'ai travaillé dans plusieurs pays, qui paie ma pension ?": "7370989366e9",
    "Quelle est la pension minimum au Luxembourg ?": "555e512f6352",
-   "Je quitte mon entreprise, que devient ma pension complémentaire ?": "6e1feddceff1"
+   "Je quitte mon entreprise, que devient ma pension complémentaire ?": "6e1feddceff1",
+   "Puis-je partir en préretraite à 57 ans ?": "17ef4542e5f6"
   },
   "sante_pratique": {
    "corps": "9c3e15276e63",
@@ -2431,7 +2449,8 @@
    "Faut-il une autorisation pour vendre en ligne ?": "e249de432e96",
    "Puis-je vendre des gâteaux ou des confitures faits maison ?": "c94b83eeada3",
    "Mon client ne paie pas ma facture, que faire ?": "f3757fcc6432",
-   "Comment ouvrir un salon de coiffure ou un institut de beauté ?": "4f1137e075bf"
+   "Comment ouvrir un salon de coiffure ou un institut de beauté ?": "4f1137e075bf",
+   "Comment obtenir un numéro de TVA ?": "345c3a3f9ad7"
   },
   "etudes": {
    "corps": "0653a7f266e7",
@@ -2601,7 +2620,8 @@
    "J'ai trouvé un portefeuille ou un téléphone, que faire ?": "793a7b899c28",
    "Puis-je voyager seul avec mon enfant ?": "a060b9e7c6e6",
    "Quelqu'un peut-il retirer ma carte d'identité ou mon passeport à ma place ?": "da022496e4bc",
-   "Comment obtenir une copie de mon acte de naissance ?": "df31baaae78c"
+   "Comment obtenir une copie de mon acte de naissance ?": "df31baaae78c",
+   "J'ai perdu mon passeport luxembourgeois à l'étranger, que faire ?": "c69fe9931956"
   },
   "administration": {
    "corps": "2fcedf1de262",
@@ -2707,7 +2727,8 @@
    "Peut-on visiter le palais grand-ducal ?": "e50e155721ea",
    "Où faire du vélo au Luxembourg ?": "4c12104cae86",
    "Combien coûte la piscine, et où apprendre à nager ?": "8be0880797ce",
-   "Où mon enfant peut-il faire du sport, et que demande le club ?": "ab93be12bdc1"
+   "Où mon enfant peut-il faire du sport, et que demande le club ?": "ab93be12bdc1",
+   "Où trouver une brocante ou un marché aux puces ?": "8e173a4f3b4e"
   },
   "changements_2027": {
    "corps": "923e73bb31a8",
@@ -2888,7 +2909,8 @@
    "Comment savoir si mon employeur m'a déclaré ?": "433f73ab9bd3",
    "Mon employeur doit-il payer mes frais de télétravail ?": "bca43c3e3b71",
    "Mon employeur peut-il refuser le télétravail ?": "be95a525540e",
-   "Que vérifier avant de signer un contrat de travail ?": "45f5bfdbbbf2"
+   "Que vérifier avant de signer un contrat de travail ?": "45f5bfdbbbf2",
+   "Puis-je télétravailler quelques semaines depuis un autre pays ?": "4e242ab50bcf"
   },
   "chomage": {
    "corps": "4db5e95c91fe",
@@ -3199,7 +3221,8 @@
    "Combien coûte la première classe en train ?": "119c5da92be9",
    "Combien coûte le bus pour passer la frontière ?": "4e2da033c75e",
    "Qui peut prendre la voie de covoiturage sur l'autoroute A3 ?": "300108cd4521",
-   "Puis-je prendre mon vélo dans le train, le bus ou le tram ?": "94dff4bc1840"
+   "Puis-je prendre mon vélo dans le train, le bus ou le tram ?": "94dff4bc1840",
+   "L'autoroute est-elle payante au Luxembourg ?": "1a30403f34de"
   },
   "pension": {
    "corps": "5412bd267415",
@@ -3217,7 +3240,8 @@
    "Quel jour la pension est-elle versée ?": "7821f526e11e",
    "J'ai travaillé dans plusieurs pays, qui paie ma pension ?": "7370989366e9",
    "Quelle est la pension minimum au Luxembourg ?": "555e512f6352",
-   "Je quitte mon entreprise, que devient ma pension complémentaire ?": "6e1feddceff1"
+   "Je quitte mon entreprise, que devient ma pension complémentaire ?": "6e1feddceff1",
+   "Puis-je partir en préretraite à 57 ans ?": "17ef4542e5f6"
   },
   "deductions": {
    "corps": "9fb149ce3cf6",
@@ -3345,7 +3369,8 @@
    "C'est quoi la CMCM ?": "810ea9cd2cc5",
    "Une couronne, un bridge ou un implant dentaire, que paie la CNS ?": "d67c9fd4c01a",
    "Combien d'échographies sont remboursées pendant la grossesse ?": "1007762c8f01",
-   "Je n'ai pas assez d'argent pour le médecin, qui peut m'aider ?": "25355a6645f6"
+   "Je n'ai pas assez d'argent pour le médecin, qui peut m'aider ?": "25355a6645f6",
+   "La PMA ou la FIV est-elle remboursée ?": "92eeee6977ed"
   },
   "achat": {
    "corps": "64be16e8e6a0",
@@ -3395,7 +3420,8 @@
    "Faut-il une autorisation pour vendre en ligne ?": "e249de432e96",
    "Puis-je vendre des gâteaux ou des confitures faits maison ?": "c94b83eeada3",
    "Mon client ne paie pas ma facture, que faire ?": "f3757fcc6432",
-   "Comment ouvrir un salon de coiffure ou un institut de beauté ?": "4f1137e075bf"
+   "Comment ouvrir un salon de coiffure ou un institut de beauté ?": "4f1137e075bf",
+   "Comment obtenir un numéro de TVA ?": "345c3a3f9ad7"
   },
   "etudes": {
    "corps": "0653a7f266e7",
@@ -3548,7 +3574,8 @@
    "J'ai trouvé un portefeuille ou un téléphone, que faire ?": "793a7b899c28",
    "Puis-je voyager seul avec mon enfant ?": "a060b9e7c6e6",
    "Quelqu'un peut-il retirer ma carte d'identité ou mon passeport à ma place ?": "da022496e4bc",
-   "Comment obtenir une copie de mon acte de naissance ?": "df31baaae78c"
+   "Comment obtenir une copie de mon acte de naissance ?": "df31baaae78c",
+   "J'ai perdu mon passeport luxembourgeois à l'étranger, que faire ?": "c69fe9931956"
   },
   "administration": {
    "corps": "2fcedf1de262",
@@ -3648,7 +3675,8 @@
    "Peut-on visiter le palais grand-ducal ?": "e50e155721ea",
    "Où faire du vélo au Luxembourg ?": "4c12104cae86",
    "Combien coûte la piscine, et où apprendre à nager ?": "8be0880797ce",
-   "Où mon enfant peut-il faire du sport, et que demande le club ?": "ab93be12bdc1"
+   "Où mon enfant peut-il faire du sport, et que demande le club ?": "ab93be12bdc1",
+   "Où trouver une brocante ou un marché aux puces ?": "8e173a4f3b4e"
   },
   "changements_2027": {
    "corps": "923e73bb31a8",

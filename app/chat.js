@@ -123,6 +123,17 @@ window.CHAT = (function () {
   // Le mot du visiteur, puis celui du guide. Remplaces des deux cotes : la question
   // et les textes. L'ordre compte, les expressions longues d'abord.
   var PROCHES = [
+    [/^.{0,20}preretraite.{0,12}$/, "puis je partir en preretraite a 57 ans"],
+    [/^(la )?(pma|fiv|insemination)( .{0,20})?$/, "la pma ou la fiv est elle remboursee"],
+    [/^(modele (de )?)?lettre de demission( modele)?$/, "je veux changer de travail comment demissionner"],
+    [/^mon (patron|employeur|chef) me doit (de l argent|un salaire|des heures|mon salaire)$/, "mon salaire n est pas arrive ou est paye en retard que faire"],
+    [/^(mon (fils|enfant|ado)|ma fille) (a rate|a echoue|va rater|rate) .{0,25}$/, "mon enfant doit il redoubler et qui decide"],
+    [/^teletravail(ler)? (depuis|a partir de|en|au|a) (l )?(espagne|portugal|italie|grece|etranger|un autre pays)$/, "puis je teletravailler quelques semaines depuis un autre pays"],
+    [/^(carte d identite|passeport|papiers) (perdue?s?|volee?s?) (a l etranger|en vacances|en voyage)$/, "j ai perdu mon passeport luxembourgeois a l etranger que faire"],
+    [/^(vignette|peage)( d)? autoroutes?( luxembourg)?$/, "l autoroute est elle payante au luxembourg"],
+    [/^(je veux )?quitter la ville( pour (la campagne|un village))?$|^(quelle|meilleure) commune( pour (une|ma) famille.{0,15})?$/, "sur quels criteres choisir sa commune"],
+    [/^(dechets )?encombrants?( ramassage)?$/, "ou jeter un vieux canape ou un meuble"],
+    [/^.{0,12}piscine.{0,20}$/, "combien coute la piscine et ou apprendre a nager"],
     [/^(je suis )?enceinte.{0,20}(dis|dire|annonce|annoncer|previens|prevenir).{0,20}(patron|employeur|chef|travail)$|^quand (dire|annoncer) ma grossesse.{0,25}$/, "je suis enceinte que dois je faire"],
     [/^(logement|appartement) (social|abordable).{0,12}(comment (faire|demander|avoir)|demande|inscription)$/, "comment demander un logement social ou abordable a louer"],
     [/^(jour ferie travaille|travailler? (un|les) jours? feries?).{0,12}(paye|combien).{0,12}$/, "mon patron peut il me faire travailler un jour ferie"],
